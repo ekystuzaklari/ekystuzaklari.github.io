@@ -1,0 +1,308 @@
+{
+ "konu": "ink-b12",
+ "ad": "Eşleştirmeler: Kongre, Cephe, Antlaşma, İlke ve İlkler",
+ "alt": "12 anlatım, 23 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Genelgeler ve kongreler",
+   "alt": "Cephe, savaş ve antlaşma",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q02",
+     "olay": "\"Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.\"",
+     "soru": "Bu ifadenin yer aldığı belge hangisidir?",
+     "dogru": "Amasya Genelgesi",
+     "yanlis": "Havza Genelgesi",
+     "dogruSolda": true,
+     "tabela": "Amasya Genelgesi",
+     "aciklama": "Misak-ı Millî millî iradeyi anlattığı için seçilir. Bu ifade Amasya Genelgesi'ndedir; Kurtuluş Savaşı'nın gerekçesi, amacı ve yöntemi burada belirlendi.",
+     "yanlisNeden": "Önceki belge: Miting çağrısıdır.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** İnkılap sorularının çoğu bir eşleştirmedir; olayı doğru kongreye, antlaşmaya, ilkeye ya da \"ilk\"e bağla.",
+      "**Genelgeler ve kongreler**\n\n• **İşgallerin mitinglerle protesto edilmesi**: **Havza Genelgesi**\n• **Kurtuluş Savaşı'nın gerekçe, amaç ve yöntemi**: **Amasya Genelgesi**\n• **\"Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır\"**: **Amasya Genelgesi**\n• **Toplanış bakımından bölgesel, kararları bakımından ulusal**: **Erzurum Kongresi**\n• **Millî sınırlardan ilk kez söz edilmesi**: **Erzurum Kongresi**"
+     ]
+    },
+    {
+     "id": "q22",
+     "olay": "Aşağıdaki ilk - gelişme eşleştirmelerinden hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Millî egemenlikten ilk kez söz edilen belge – Havza Genelgesi",
+     "yanlis": "TBMM'nin ilk askerî ve siyasi başarısı – Gümrü Antlaşması",
+     "dogruSolda": false,
+     "tabela": "Genelgeler ve kongreler",
+     "aciklama": "Millî egemenlikten ilk kez söz eden belge Amasya Genelgesi'dir. Havza Genelgesi işgallerin mitinglerle protestosunu ister."
+    },
+    {
+     "id": "q01",
+     "olay": "Erzurum ve Sivas kongreleri, Millî Mücadele'nin hazırlık döneminde alınan kararlar bakımından önemli benzerlikler ve farklılıklar taşır.",
+     "soru": "Hangisi Erzurum Kongresi'nde değil, Sivas Kongresi'nde gerçekleşmiştir?",
+     "dogru": "Bütün cemiyetlerin tek çatı altında birleştirilmesi",
+     "yanlis": "Manda ve himayenin ilk kez reddedilmesi",
+     "dogruSolda": false,
+     "tabela": "Genelgeler ve kongreler",
+     "aciklama": "Cemiyetlerin birleştirilmesi Sivas'tadır. Millî sınırlar, mandanın ilk reddi ve Temsil Heyeti'nin kurulması Erzurum'dadır.",
+     "yanlisNeden": "Erzurum'a ait: \"İlk\" ret Erzurum'dadır.",
+     "anlat": [
+      "**Genelgeler ve kongreler**\n\n• **Bütün cemiyetlerin Anadolu ve Rumeli Müdafaa-i Hukuk adı altında birleşmesi**: **Sivas Kongresi**\n• **Manda ve himayenin kesin olarak reddi**: **Sivas Kongresi**\n• **İrade-i Millîye gazetesi**: **Sivas**\nBak hocam: Manda ve himaye Erzurum'da da reddedildi; **kesin** ret ve Temsil Heyeti'nin **bütün yurdu** temsil etmesi Sivas'tadır. \"İlk kez\" diye sorulursa Erzurum, \"kesin\" diye sorulursa Sivas."
+     ]
+    },
+    {
+     "id": "q20",
+     "olay": "Aşağıdaki gazete veya kurum ile kuruldukları yer eşleştirmelerinden hangisi doğrudur?",
+     "soru": "",
+     "dogru": "İrade-i Millîye – Sivas",
+     "yanlis": "İrade-i Millîye – Ankara",
+     "dogruSolda": false,
+     "tabela": "İrade-i Millîye – Sivas",
+     "aciklama": "İrade-i Millîye Sivas Kongresi sırasında Sivas'ta (1919), Hâkimiyet-i Millîye ve Anadolu Ajansı Ankara'da (1920) çıkarıldı."
+    },
+    {
+     "id": "q05",
+     "olay": "Kurtuluş Savaşı'nda her cephedeki mücadele bir antlaşmayla sonuçlanmıştır.",
+     "soru": "Aşağıdaki cephe - antlaşma eşleştirmelerinden hangisi doğrudur?",
+     "dogru": "Güney Cephesi - Ankara Antlaşması",
+     "yanlis": "Güney Cephesi - Kars Antlaşması",
+     "dogruSolda": true,
+     "tabela": "Cephe, savaş ve antlaşma",
+     "aciklama": "Doğu Cephesi Gümrü, Güney Cephesi Ankara Antlaşması, Batı Cephesi Mudanya Ateşkesi ile kapandı.",
+     "yanlisNeden": "Cephe değiştirildi: Kars doğu sınırıdır.",
+     "anlat": [
+      "**Cephe, savaş ve antlaşma**\n\n• **Doğu Cephesi (Ermenistan)**: **Gümrü Antlaşması** (3 Aralık 1920)\n• **Sovyet Rusya ile ilişkiler, I. İnönü sonrası**: **Moskova Antlaşması** (16 Mart 1921)\n• **Kafkas cumhuriyetleriyle doğu sınırı**: **Kars Antlaşması** (13 Ekim 1921)\n• **Güney Cephesi (Fransa), Sakarya sonrası**: **Ankara Antlaşması** (20 Ekim 1921)\n• **Batı Cephesi, Büyük Taarruz sonrası**: **Mudanya Ateşkesi** (11 Ekim 1922)"
+     ]
+    },
+    {
+     "id": "q16",
+     "olay": "Kafkas cumhuriyetleriyle doğu sınırının belirlendiği antlaşma hangisidir?",
+     "soru": "",
+     "dogru": "Kars Antlaşması",
+     "yanlis": "Gümrü Antlaşması",
+     "dogruSolda": false,
+     "tabela": "Kars Antlaşması",
+     "aciklama": "Kars Antlaşması 13 Ekim 1921'dir; Moskova Sovyet Rusya ile, Gümrü Ermenistan iledir."
+    },
+    {
+     "id": "q21",
+     "olay": "Aşağıdaki antlaşma - imzalandığı taraf eşleştirmelerinden hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Mudanya Ateşkes Antlaşması – Bulgaristan",
+     "yanlis": "Brest-Litovsk Antlaşması – Rusya",
+     "dogruSolda": true,
+     "tabela": "Cephe, savaş ve antlaşma",
+     "aciklama": "Mudanya Ateşkesi İtilaf Devletleri ile yapıldı; Yunanistan da sonradan katıldı. Bulgaristan'la ilgisi yoktur."
+    },
+    {
+     "id": "q23",
+     "olay": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Kars Antlaşması – İngiltere",
+     "yanlis": "Ankara Antlaşması – Fransa",
+     "dogruSolda": false,
+     "tabela": "Kars Antlaşması – İngiltere",
+     "aciklama": "Kars Antlaşması 1921'de Kafkas cumhuriyetleriyle imzalandı; İngiltere ile değil."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Cephe, savaş ve antlaşma",
+   "alt": "\"İlk\"ler, İnkılap → ilke",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q03",
+     "olay": "TBMM'nin ilk askerî ve siyasi başarısı ile düzenli ordunun ilk zaferi sırasıyla hangisinde verilmiştir?",
+     "soru": "",
+     "dogru": "Gümrü Antlaşması - I. İnönü Savaşı",
+     "yanlis": "I. İnönü Savaşı - Gümrü Antlaşması",
+     "dogruSolda": true,
+     "tabela": "\"İlk\"ler",
+     "aciklama": "Sıra tersine çevrilir. Gümrü TBMM'nin ilk askerî ve siyasi başarısıdır; düzenli ordunun ilk zaferi I. İnönü'dür.",
+     "yanlisNeden": "Sıra ters çevrildi.",
+     "anlat": [
+      "**Cephe, savaş ve antlaşma**\n\n• **Millî Mücadele'nin bütün sonucu**: **Lozan Antlaşması** (24 Temmuz 1923)\n• **I. Dünya Savaşı'nın sonu (Osmanlı)**: **Mondros Ateşkesi** (30 Ekim 1918)\n• **İstanbul Hükûmeti'nin imzaladığı, yürürlüğe girmeyen**: **Sevr Antlaşması** (10 Ağustos 1920)",
+      "**\"İlk\"ler**\n\n• **İlk silahlı direniş**: **Dörtyol** (Fransızlara karşı)\n• **Millî egemenlikten ilk kez söz edilmesi**: **Amasya Genelgesi**\n• **TBMM'nin ilk askerî ve siyasi başarısı**: **Gümrü Antlaşması**\n• **Resmî bir antlaşmada \"Türkiye\" adının ilk geçişi**: **Gümrü Antlaşması**\n• **Düzenli ordunun ilk zaferi**: **I. İnönü**\n• **TBMM'yi tanıyan ilk İtilaf Devleti**: **Fransa** (Ankara Antlaşması)"
+     ]
+    },
+    {
+     "id": "q04",
+     "olay": "TBMM'yi tanıyan ilk İtilaf Devleti ve bu tanımanın gerçekleştiği antlaşma hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "Fransa - Ankara Antlaşması",
+     "yanlis": "Fransa - Lozan Antlaşması",
+     "dogruSolda": true,
+     "tabela": "Fransa - Ankara Antlaşması",
+     "aciklama": "Sovyet Rusya İtilaf Devleti değildir. Fransa 20 Ekim 1921 Ankara Antlaşması ile TBMM'yi tanıyan ilk İtilaf Devleti oldu.",
+     "yanlisNeden": "İkinci öğe değiştirildi: Ülke doğru, antlaşma yanlış."
+    },
+    {
+     "id": "q15",
+     "olay": "TBMM'yi tanıyan ilk İtilaf Devleti hangisidir?",
+     "soru": "",
+     "dogru": "Fransa",
+     "yanlis": "İtalya",
+     "dogruSolda": true,
+     "tabela": "Fransa",
+     "aciklama": "Fransa, Sakarya sonrası 20 Ekim 1921 Ankara Antlaşması ile TBMM'yi tanıyan ilk İtilaf Devleti oldu. Sovyet Rusya İtilaf Devleti değildir."
+    },
+    {
+     "id": "q14",
+     "olay": "Hangisi Cumhuriyet döneminde çıkan rejim karşıtı ilk büyük ayaklanmadır?",
+     "soru": "",
+     "dogru": "Şeyh Sait İsyanı",
+     "yanlis": "Koçgiri Ayaklanması",
+     "dogruSolda": false,
+     "tabela": "Şeyh Sait İsyanı",
+     "aciklama": "Çerkez Ethem ve Koçgiri daha önce olduğu için seçilir; ama onlar TBMM döneminde, Cumhuriyetten öncedir. Cumhuriyet döneminin rejim karşıtı ilk büyük ayaklanması Şubat 1925'teki Şeyh Sait İsyanı'dır.",
+     "yanlisNeden": "Dönem karıştırıldı: 1921, TBMM dönemidir.",
+     "anlat": [
+      "**\"İlk\"ler**\n\n• **TBMM döneminin ilk anayasası**: **Teşkilat-ı Esasiye** (1921)\n• **\"Millî eğitim\" anlayışının ilk kez ortaya konması**: **Maarif Kongresi** (1921)\n• **Cumhuriyetin ilk siyasi partisi**: **Halk Fırkası** (1923)\n• **Çok partili hayata ilk geçiş denemesi**: **Terakkiperver Cumhuriyet Fırkası** (1924)\n• **İlk millî banka**: **Türkiye İş Bankası** (1924)\n• **Rejim karşıtı ilk büyük ayaklanma**: **Şeyh Sait İsyanı** (1925)"
+     ]
+    },
+    {
+     "id": "q19",
+     "olay": "Atatürk döneminde ilk millî bankamız hangisidir?",
+     "soru": "",
+     "dogru": "Türkiye İş Bankası",
+     "yanlis": "Ziraat Bankası",
+     "dogruSolda": false,
+     "tabela": "Türkiye İş Bankası",
+     "aciklama": "İş Bankası 1924'te kurulan ilk millî bankadır."
+    },
+    {
+     "id": "q17",
+     "olay": "Menemen Olayı'nda (1930) şehit edilen öğretmen asteğmen hangisidir?",
+     "soru": "",
+     "dogru": "Mustafa Fehmi Kubilay",
+     "yanlis": "Yörük Ali Efe",
+     "dogruSolda": true,
+     "tabela": "Mustafa Fehmi Kubilay",
+     "aciklama": "Hasan Tahsin İzmir'de ilk kurşunla, Şahin Bey Antep, Sütçü İmam Maraş savunmasıyla anılır.",
+     "anlat": [
+      "**\"İlk\"ler**\n\n• **Kadınların ilk seçme-seçilme hakkı**: **Belediye seçimleri** (1930)\n• **İlk beş yıllık sanayi planı**: **1934**"
+     ]
+    },
+    {
+     "id": "q07",
+     "olay": "Türk karasularında taşımacılık hakkını Türk vatandaşlarına bırakan Kabotaj Kanunu, Atatürk ilkelerinden hangisiyle doğrudan ilgilidir?",
+     "soru": "",
+     "dogru": "Milliyetçilik",
+     "yanlis": "Devletçilik",
+     "dogruSolda": false,
+     "tabela": "Milliyetçilik",
+     "aciklama": "Ekonomi konusu olduğu için devletçilik seçilir. Kabotaj ekonomik bağımsızlığı sağlar; milliyetçilikle ilgilidir. Devletçilik 1929 sonrası devlet yatırımlarıdır.",
+     "yanlisNeden": "Konu tuzağı: Ekonomi = devletçilik sanılır; 1926 devletçilik öncesidir.",
+     "anlat": [
+      "**İnkılap → ilke**\n\nBir inkılap birden çok ilkeyle ilgili olabilir; soru genelde **en doğrudan** ilişkiyi sorar.\n• **Cumhuriyetin ilanı, saltanatın kaldırılması**: **Cumhuriyetçilik**\n• **Halifeliğin kaldırılması, tekke ve zaviyelerin kapatılması**: **Laiklik**\n• **Tevhid-i Tedrisat**: **Laiklik** (eğitimde birlik)\n• **Kabotaj Kanunu, Türk Tarih ve Türk Dil Kurumları**: **Milliyetçilik**"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. İnkılap → ilke",
+   "alt": "Neden-sonuç zincirleri",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q09",
+     "olay": "Halifeliğin kaldırılması ile tekke ve zaviyelerin kapatılması, Atatürk ilkelerinden en çok hangisiyle ilgilidir?",
+     "soru": "",
+     "dogru": "Laiklik",
+     "yanlis": "İnkılapçılık",
+     "dogruSolda": true,
+     "tabela": "Laiklik",
+     "aciklama": "Genel olarak inkılapçılık seçilir. Din ve devlet işlerinin ayrılması laikliktir.",
+     "yanlisNeden": "Genel ilke tuzağı: Her inkılap inkılapçılığa bağlanabilir."
+    },
+    {
+     "id": "q06",
+     "olay": "Lakap ve unvanların kaldırılması ile Soyadı Kanunu'nun kabulü, Atatürk ilkelerinden en çok hangisiyle ilgilidir?",
+     "soru": "",
+     "dogru": "Halkçılık",
+     "yanlis": "Laiklik",
+     "dogruSolda": true,
+     "tabela": "Halkçılık",
+     "aciklama": "Ağa, bey, paşa gibi unvanların kaldırılması ve soyadının herkese verilmesi kanun önünde eşitliği sağlar; halkçılıkla ilgilidir.",
+     "yanlisNeden": "Din çağrışımı: \"Hacı, hafız\" laiklik çağrıştırır.",
+     "anlat": [
+      "**İnkılap → ilke**\n\n• **Lakap ve unvanların kaldırılması, Soyadı Kanunu, Aşar'ın kaldırılması**: **Halkçılık**\n• **Beş yıllık planlar, Sümerbank, Etibank**: **Devletçilik**\n• **Bütün inkılapları koruma ve geliştirme**: **İnkılapçılık**\nSakın düşme: **Medeni Kanun** hem **laiklik** (hukukun dinden ayrılması) hem **halkçılık** (kanun önünde eşitlik) ile ilgilidir. Soru \"kadın-erkek eşitliği\" diyorsa halkçılık, \"hukukun laikleşmesi\" diyorsa laiklik."
+     ]
+    },
+    {
+     "id": "q08",
+     "olay": "Türk Medeni Kanunu'nun kadın ile erkeğe miras ve tanıklıkta eşit haklar tanıması, Atatürk ilkelerinden en çok hangisiyle ilgilidir?",
+     "soru": "",
+     "dogru": "Halkçılık",
+     "yanlis": "Laiklik",
+     "dogruSolda": true,
+     "tabela": "Halkçılık",
+     "aciklama": "Medeni Kanun laiklikle de anıldığı için laiklik seçilir. Soru eşitliği vurguladığı için cevap halkçılıktır; kanun önünde eşitlik halkçılıktır.",
+     "yanlisNeden": "Vurgu kaydırıldı: Hukukun dinden ayrılması yönü laikliktir; soru eşitliği soruyor."
+    },
+    {
+     "id": "q10",
+     "olay": "Atatürk ilkelerinden biri, diğer ilkelerin koruyucusu ve güvencesi olarak kabul edildiği için \"dinamik\" ilke olarak bilinir.",
+     "soru": "Bu ilke hangisidir?",
+     "dogru": "İnkılapçılık",
+     "yanlis": "Cumhuriyetçilik",
+     "dogruSolda": false,
+     "tabela": "İnkılapçılık",
+     "aciklama": "Cumhuriyetçilik rejimin temeli olduğu için seçilir. İnkılapçılık yapılan inkılapları korumayı ve geliştirmeyi ifade eder; diğer ilkelerin koruyucusudur.",
+     "yanlisNeden": "Temel-güvence karıştırıldı."
+    },
+    {
+     "id": "q11",
+     "olay": "Hangisi Kütahya-Eskişehir Muharebeleri'nin sonuçları arasında yer alır?",
+     "soru": "",
+     "dogru": "Mustafa Kemal'e Başkomutanlık yetkisi verilmesi",
+     "yanlis": "Mustafa Kemal'e Gazilik ve Mareşallik verilmesi",
+     "dogruSolda": false,
+     "tabela": "Neden-sonuç zincirleri",
+     "aciklama": "Gazilik ve Mareşallik Sakarya'dan sonradır. Kütahya-Eskişehir yenilgisinden sonra Başkomutanlık Kanunu çıkarıldı.",
+     "yanlisNeden": "Sonraki zaferin sonucu: Sakarya'dır.",
+     "anlat": [
+      "**Neden-sonuç zincirleri**\n\n• **Mondros'un 7. maddesi**: İşgallerin başlaması\n• **İzmir'in işgali**: Kuvayımilliye'nin yaygınlaşması\n• **İstanbul'un resmen işgali, Mebusan Meclisi'nin dağıtılması**: **TBMM'nin açılması**\n• **Kütahya-Eskişehir yenilgisi**: **Başkomutanlık Kanunu**, Tekâlif-i Millîye\n• **Saltanatın kaldırılması sonrası halifeliğin rejim karşıtlarına merkez olması**: **Halifeliğin kaldırılması**"
+     ]
+    },
+    {
+     "id": "q13",
+     "olay": "16 Mart 1920'de İstanbul'un İtilaf Devletleri tarafından resmen işgal edilmesi ve Mebusan Meclisi'nin dağıtılmasının doğrudan sonucu hangisidir?",
+     "soru": "",
+     "dogru": "TBMM'nin açılması",
+     "yanlis": "Misak-ı Millî'nin kabulü",
+     "dogruSolda": true,
+     "tabela": "TBMM'nin açılması",
+     "aciklama": "Misak-ı Millî işgale sebep olmuştur, sonuç değildir. 16 Mart 1920 işgali üzerine 23 Nisan 1920'de TBMM açıldı.",
+     "yanlisNeden": "Sebep-sonuç ters: Misak-ı Millî işgalden önce (Ocak 1920) kabul edildi."
+    },
+    {
+     "id": "q12",
+     "olay": "1929 Dünya Ekonomik Bunalımı'nın Türkiye'deki en önemli sonucu hangisidir?",
+     "soru": "",
+     "dogru": "Ekonomide devletçilik ilkesinin uygulanmaya başlanması",
+     "yanlis": "İzmir İktisat Kongresi'nin toplanması",
+     "dogruSolda": true,
+     "tabela": "Neden-sonuç zincirleri",
+     "aciklama": "Ekonomi olaylarının hepsi bunalımla ilişkilendirilir. Bunalımdan sonra devletçilik uygulandı; diğerleri bunalımdan öncedir.",
+     "yanlisNeden": "Önce: 1923.",
+     "anlat": [
+      "**Neden-sonuç zincirleri**\n\n• **Şeyh Sait İsyanı**: **Takrir-i Sükûn**, Terakkiperver'in kapatılması, Musul'da zayıflama\n• **1929 Dünya Ekonomik Bunalımı**: **Devletçilik**\n• **İtalya ve Almanya'nın yayılmacılığı**: **Balkan Antantı**, **Sadabat Paktı**"
+     ]
+    },
+    {
+     "id": "q18",
+     "olay": "I. 1929 Dünya Ekonomik Bunalımı – Devletçilik\nII. Kütahya-Eskişehir yenilgisi – Başkomutanlık Kanunu\nIII. Şeyh Sait İsyanı – Halifeliğin kaldırılması",
+     "soru": "Yukarıdaki neden - sonuç eşleştirmelerinden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "Yalnız I",
+     "dogruSolda": true,
+     "tabela": "Neden-sonuç zincirleri",
+     "aciklama": "Halifelik 1924'te, Şeyh Sait İsyanı'ndan (1925) önce kaldırıldı. Şeyh Sait'in sonucu Takrir-i Sükûn'dur."
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

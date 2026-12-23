@@ -1,0 +1,284 @@
+{
+ "konu": "eb-b5",
+ "ad": "Karar Verme, İletişim, Örgüt Kültürü ve İklimi",
+ "alt": "11 anlatım, 21 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Karar Verme",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q13",
+     "olay": "Bir okul müdürü, zaman ve bilgi sınırlılığı nedeniyle okul gezisi için akla gelebilecek bütün seçenekleri değerlendirememiş; beklentilerini karşılayan ilk uygun seçeneği seçmiştir.",
+     "soru": "Yöneticinin en iyi değil tatmin edici seçeneği seçmesi aşağıdaki kavramlardan hangisiyle açıklanır?",
+     "dogru": "Sınırlı rasyonellik",
+     "yanlis": "Klasik (rasyonel) karar modeli",
+     "dogruSolda": false,
+     "tabela": "Sınırlı rasyonellik",
+     "aciklama": "Çöp tenekesi modeli düzensiz karar ortamını anlatır; tatmin edici seçeneği seçmek Simon'ın sınırlı rasyonelliğidir.",
+     "yanlisNeden": "Zıt kavram: Klasik model en iyi seçeneği arar.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Yönetici sınırlı bilgiyle karar verir, iletişimle yönetir; okulun derin değerleri kültürü, çalışanların algısı iklimi oluşturur.",
+      "**Karar Verme**\n\n• **Herbert Simon** yönetimi bir **karar verme süreci** olarak tanımladı. **Sınırlı rasyonellik:** Yöneticiler tüm seçenekleri bilemez; en iyiyi değil **\"tatmin edici\"** olanı seçer.\n• **Karar verme aşamaları:** sorunun tanımlanması → seçeneklerin belirlenmesi → seçeneklerin değerlendirilmesi → karar → uygulama ve değerlendirme."
+     ]
+    },
+    {
+     "id": "q19",
+     "olay": "Bir okul müdürü, karar verirken bütün seçenekleri bilemeyeceğini kabul etmekte ve en iyisi yerine \"tatmin edici\" bulduğu seçeneği uygulamaktadır.",
+     "soru": "Müdürün bu tutumu aşağıdaki kavramlardan hangisiyle açıklanır?",
+     "dogru": "Sınırlı rasyonellik",
+     "yanlis": "Çöp tenekesi modeli",
+     "dogruSolda": false,
+     "tabela": "Sınırlı rasyonellik",
+     "aciklama": "Sınırlı rasyonellik Simon'ındır: yönetici en iyiyi değil tatmin edici olanı seçer."
+    },
+    {
+     "id": "q14",
+     "olay": "Bir il millî eğitim müdürlüğü okul güvenliği konusunda farklı illerdeki uzmanların görüşlerini almak istemektedir. Uzmanlar hiç bir araya gelmeden görüşlerini birkaç tur hâlinde yazılı olarak iletmekte, her turda diğerlerinin görüşlerinin özetini görerek ortak bir sonuca ulaşmaktadır.",
+     "soru": "Bu karar verme tekniği hangisidir?",
+     "dogru": "Delphi tekniği",
+     "yanlis": "Nominal grup tekniği",
+     "dogruSolda": false,
+     "tabela": "Delphi tekniği",
+     "aciklama": "Beyin fırtınası ve nominal grup yüz yüze yapılır; uzmanların yüz yüze gelmeden yazılı turlarla uzlaştığı teknik Delphi'dir.",
+     "yanlisNeden": "Benzer teknik: Nominal grupta da yazılı görüş vardır ama katılımcılar aynı ortamdadır; en çok düşülen şık budur.",
+     "anlat": [
+      "**Karar Verme**\n\n• **Çöp tenekesi modeli** (Cohen, March, Olsen): Okul gibi belirsiz örgütlerde sorunlar, çözümler ve katılımcılar rastlantısal biçimde bir araya gelir.\n• **Grup karar teknikleri:** Beyin fırtınası, **Delphi** (uzmanların yüz yüze gelmeden yazılı görüş birliği), **nominal grup tekniği** (bireysel fikir üretimi ve oylama).\n• **Grup düşüncesi (groupthink):** Uyum baskısı nedeniyle eleştirel düşüncenin bastırılması."
+     ]
+    },
+    {
+     "id": "q15",
+     "olay": "Bir okulun karar organında üyeler, uyumu bozmamak ve grubun dışında kalmamak için bir projeye ilişkin çekincelerini dile getirmemiş; karar oy birliğiyle alınmış, ancak uygulamada ciddi sorunlar ortaya çıkmıştır.",
+     "soru": "Bu karar sürecinde yaşanan durum aşağıdaki kavramlardan hangisiyle açıklanır?",
+     "dogru": "Grup düşüncesi",
+     "yanlis": "Grup kutuplaşması",
+     "dogruSolda": true,
+     "tabela": "Grup düşüncesi",
+     "aciklama": "Herkesin onaylaması katılım sanılır; uyum baskısıyla itirazın susması grup düşüncesidir.",
+     "yanlisNeden": "Benzer grup olgusu: Kutuplaşma grubun daha uç bir karara kaymasıdır."
+    },
+    {
+     "id": "q17",
+     "olay": "Okullar gibi amaçları ve teknolojisi belirsiz, katılımcıları sürekli değişen örgütlerde kararlar çoğu zaman sistematik bir süreçle değil; sorunların, çözümlerin ve katılımcıların rastlantısal biçimde bir araya gelmesiyle oluşur.",
+     "soru": "Bu görüşü savunan karar modeli hangisidir?",
+     "dogru": "Çöp tenekesi modeli",
+     "yanlis": "Sınırlı rasyonellik modeli",
+     "dogruSolda": true,
+     "tabela": "Çöp tenekesi modeli",
+     "aciklama": "Sınırlı rasyonellik de \"mükemmel olmayan karar\" anlattığı için seçilir. Rastlantısal buluşma çöp tenekesi modelidir (Cohen, March, Olsen).",
+     "yanlisNeden": "Yakın kavram: Simon'ın modeli tatmin edici seçeneği seçmektir."
+    },
+    {
+     "id": "q20",
+     "olay": "Okul gelişim planı için görüş toplayan bir müdür, uzmanların yüz yüze gelmeden yazılı olarak birkaç tur görüş bildirmesini ve sonunda görüş birliğine varılmasını sağlıyor.",
+     "soru": "Kullanılan grup karar tekniği hangisidir?",
+     "dogru": "Delphi tekniği",
+     "yanlis": "Nominal grup tekniği",
+     "dogruSolda": false,
+     "tabela": "Delphi tekniği",
+     "aciklama": "Uzmanların yüz yüze gelmeden yazılı görüş birliği Delphi'dir. Nominal grupta kişiler bir aradadır, fikir üretip oylar."
+    },
+    {
+     "id": "q23",
+     "olay": "Bir okul geliştirme ekibinde her üye önce kendi önerilerini tek başına yazmış, öneriler daha sonra paylaşılıp oylanarak bir karara varılmıştır.",
+     "soru": "Bu ekipte kullanılan grup karar tekniği hangisidir?",
+     "dogru": "Nominal grup tekniği",
+     "yanlis": "Delphi tekniği",
+     "dogruSolda": false,
+     "tabela": "Nominal grup tekniği",
+     "aciklama": "Nominal grupta bireyler önce tek başına fikir üretir, sonra oylanır. Delphi'de uzmanlar yüz yüze gelmeden yazılı turlarla görüş birliğine varır."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Karar Verme (2)",
+   "alt": "Örgütsel İletişim, Örgüt Kültürü ve İklimi",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q24",
+     "olay": "Kararların, sorunlar, çözümler, katılımcılar ve fırsatların rastlantısal olarak bir araya gelmesiyle alındığını öne süren karar verme modeli hangisidir?",
+     "soru": "",
+     "dogru": "Çöp tenekesi modeli",
+     "yanlis": "Sınırlı rasyonellik modeli",
+     "dogruSolda": false,
+     "tabela": "Çöp tenekesi modeli",
+     "aciklama": "Çöp tenekesi modeline göre örgütsel anarşide kararlar sorun, çözüm, katılımcı ve fırsatların rastlantısal buluşmasıyla alınır."
+    },
+    {
+     "id": "q06",
+     "olay": "Bir okulda öğretmenler arasında, yeni dönemde bazı öğretmenlerin başka okullara görevlendirileceğine ilişkin bir söylenti yayılmıştır.",
+     "soru": "Bu durumda okul müdürünün göstereceği en uygun davranış hangisidir?",
+     "dogru": "Doğru ve zamanında bilgi vererek informal iletişimi yönetmek",
+     "yanlis": "Söylenti yayan öğretmeni cezalandırmak",
+     "dogruSolda": false,
+     "tabela": "Örgütsel İletişim",
+     "aciklama": "İnformal iletişim tamamen önlenemez; doğru bilgiyle beslenerek yönetilir.",
+     "yanlisNeden": "Cezalandırmak güveni zedeler, sorunu çözmez.",
+     "anlat": [
+      "**Örgütsel İletişim**\n\n• **İletişim süreci**: Kaynak → ileti → kanal → alıcı → **geri bildirim**; arada **gürültü** (engel)\n• **Dikey iletişim**: Yukarıdan aşağı (emir, bilgi) ve aşağıdan yukarı (öneri, rapor)\n• **Yatay iletişim**: Aynı düzeydekiler arasında (zümre öğretmenleri)\n• **Çapraz iletişim**: Farklı birim ve düzeyler arasında\n• **Formal ve informal iletişim**: Resmî kanallar ve **söylenti (dedikodu) zinciri**"
+     ]
+    },
+    {
+     "id": "q12",
+     "olay": "Bir okulda matematik ve fen bilimleri zümre başkanları, ortak bir bilim şenliği düzenlemek için doğrudan birbirleriyle görüşmektedir.",
+     "soru": "Aynı düzeydeki bu iki zümre başkanı arasındaki iletişim hangisidir?",
+     "dogru": "Yatay",
+     "yanlis": "Dikey",
+     "dogruSolda": false,
+     "tabela": "Yatay",
+     "aciklama": "Aynı hiyerarşik düzeydekiler arasındaki iletişim yataydır.",
+     "yanlisNeden": "Dikey iletişim üst-ast arasındadır."
+    },
+    {
+     "id": "q18",
+     "olay": "Bir okulun rehber öğretmeni, bir öğrencinin nakli konusunda doğrudan başka bir okulun müdür yardımcısıyla görüşmüştür.",
+     "soru": "Farklı birimlerde ve farklı düzeylerde bulunan kişiler arasındaki bu iletişim hangisidir?",
+     "dogru": "Çapraz iletişim",
+     "yanlis": "Yatay iletişim",
+     "dogruSolda": false,
+     "tabela": "Çapraz iletişim",
+     "aciklama": "Yatay iletişim aynı düzeydekiler arasındadır; birim ve düzey farklıysa çapraz iletişimdir.",
+     "yanlisNeden": "Düzey tuzağı: Aynı düzeydekiler arasındadır."
+    },
+    {
+     "id": "q01",
+     "olay": "Schein örgüt kültürünü yapay ürünler, benimsenen değerler ve temel varsayımlar olmak üzere üç düzeyde ele alır.",
+     "soru": "Buna göre örgüt kültürünün en derin, çoğu zaman farkında olunmayan ve değiştirilmesi en zor düzeyi hangisidir?",
+     "dogru": "Temel varsayımlar",
+     "yanlis": "Benimsenen değerler",
+     "dogruSolda": false,
+     "tabela": "Temel varsayımlar",
+     "aciklama": "Temel varsayımlar sorgulanmadan kabul edilen, çoğu zaman bilinçsiz inançlardır; en derin düzeydir.",
+     "yanlisNeden": "Benimsenen değerler orta düzeydir.",
+     "anlat": [
+      "**Örgütsel İletişim**\n\n• **Etkin dinleme, empati**: Sağlıklı iletişimin temel becerileri",
+      "**Örgüt Kültürü ve İklimi**\n\n• **Örgüt kültürü:** Örgüt üyelerince paylaşılan **değer, inanç, norm ve varsayımlar**dır; derin ve kalıcıdır. Schein'e göre üç düzeyi vardır: **yapay ürünler** (semboller, törenler), **benimsenen değerler**, **temel varsayımlar**."
+     ]
+    },
+    {
+     "id": "q02",
+     "olay": "Bir okulda her pazartesi yapılan bayrak töreni, okulun logosu ve koridorlardaki panolar, okula ilk kez gelen bir ziyaretçinin hemen fark edebildiği kültür öğeleridir.",
+     "soru": "Schein'e göre bu öğeler örgüt kültürünün aşağıdaki düzeylerinden hangisinde yer alır?",
+     "dogru": "Yapay ürünler",
+     "yanlis": "Örgüt iklimi",
+     "dogruSolda": false,
+     "tabela": "Yapay ürünler",
+     "aciklama": "Törenler, logolar ve fiziksel düzen kültürün en görünür düzeyi olan yapay ürünlerdir.",
+     "yanlisNeden": "Örgüt iklimi çalışanların algısıdır."
+    },
+    {
+     "id": "q03",
+     "olay": "Örgüt iklimiyle ilgili\nI. Çalışanların örgüte ilişkin ortak algılarını yansıtır.\nII. Örgüt kültürüne göre daha kısa sürede değişebilir.\nIII. Örgüt kültürünün en derin ve değiştirilmesi en zor düzeyidir.",
+     "soru": "ifadelerinden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "Yalnız III",
+     "dogruSolda": true,
+     "tabela": "Örgüt Kültürü ve İklimi",
+     "aciklama": "III seçilir; en derin ve değiştirilmesi en zor düzey iklim değil, kültürün temel varsayımlarıdır (Schein). İklim çalışanların algılarıdır ve kültüre göre daha çabuk değişir.",
+     "yanlisNeden": "Yanlış öncül: En derin düzey kültürün temel varsayımlarıdır."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Örgüt Kültürü ve İklimi",
+   "alt": "Örgüt sağlığı, Johari Penceresi ve Etkili Okul",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q16",
+     "olay": "Bir okulda yapılan anket çalışmasında öğretmenlerin büyük çoğunluğu okulu \"destekleyici, adil ve güven veren bir yer\" olarak nitelendirmiştir.",
+     "soru": "Çalışanların okul hakkındaki bu ortak algıları aşağıdaki kavramlardan hangisiyle ifade edilir?",
+     "dogru": "Örgüt iklimi",
+     "yanlis": "Örgüt kültürü",
+     "dogruSolda": false,
+     "tabela": "Örgüt iklimi",
+     "aciklama": "Kültür paylaşılan değer ve inançlardır; çalışanların okula ilişkin ortak algısı örgüt iklimidir.",
+     "yanlisNeden": "Yakın kavram: Kültür paylaşılan değer, inanç ve varsayımlardır; en çok düşülen şık budur."
+    },
+    {
+     "id": "q21",
+     "olay": "Bir okulda yıllardır süren mezuniyet töreni, okulun kahramanlarına dair anlatılan hikâyeler ve okul arması gibi unsurlar dikkat çekmektedir.",
+     "soru": "Schein'e göre bu unsurlar örgüt kültürünün aşağıdaki düzeylerinden hangisinde yer alır?",
+     "dogru": "Yapay ürünler",
+     "yanlis": "Örgüt iklimi",
+     "dogruSolda": false,
+     "tabela": "Yapay ürünler",
+     "aciklama": "Tören, hikâye, sembol gibi görünen unsurlar kültürün yapay ürünleridir. En derin düzey temel varsayımlardır."
+    },
+    {
+     "id": "q04",
+     "olay": "Bir okulda öğretmenler birbirine ve müdüre güvenmekte; müdür öğretmenlere destek olmakta, ilişkiler içten ve samimi bir biçimde sürmektedir.",
+     "soru": "Bu okulun iklimi hangisiyle adlandırılır?",
+     "dogru": "Açık iklim",
+     "yanlis": "Kopuk iklim",
+     "dogruSolda": false,
+     "tabela": "Açık iklim",
+     "aciklama": "Halpin ve Croft'a göre açık iklimde ilişkiler içten ve güvene dayalıdır.",
+     "yanlisNeden": "\"Kopuk\" iklim Halpin-Croft'un tipleri arasında bu adla geçmez.",
+     "anlat": [
+      "**Örgüt Kültürü ve İklimi**\n\n• **Örgüt iklimi:** Çalışanların örgüt hakkındaki **algıları** ve örgütün \"kişiliği\"dir; kültüre göre daha yüzeysel ve değişkendir. Halpin ve Croft okul iklimini **açık**tan **kapalı**ya uzanan tiplerle sınıflandırdı.\n**Kültür mü iklim mi?** **Değerler, inançlar, varsayımlar** → kültür. **Algı, his, atmosfer** → iklim. Okulun yıllardır süren törenleri, hikâyeleri, kahramanları → kültür (yapay ürünler)."
+     ]
+    },
+    {
+     "id": "q22",
+     "olay": "I. Değerler, inançlar ve varsayımlar kültürle ilgilidir.\nII. Çalışanların örgüt hakkındaki algıları iklimle ilgilidir.\nIII. İklim kültüre göre daha derin ve kalıcıdır.",
+     "soru": "Örgüt kültürü ve iklimiyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "I ve III",
+     "dogruSolda": true,
+     "tabela": "Örgüt Kültürü ve İklimi",
+     "aciklama": "Kültür derin ve kalıcı, iklim ise daha yüzeysel ve değişkendir."
+    },
+    {
+     "id": "q25",
+     "olay": "Hangisi sağlıklı bir örgütün özelliği değildir?",
+     "soru": "",
+     "dogru": "Sorunlar ortaya çıktıktan sonra tepki vermesi",
+     "yanlis": "Örgütsel bağlılığın gelişmiş olması",
+     "dogruSolda": true,
+     "tabela": "Örgüt sağlığı",
+     "aciklama": "Sağlıklı örgüt proaktiftir, sorun çıkmadan önlem alır; yalnızca sorun çıktıktan sonra tepki vermek sağlıksız örgütün özelliğidir.",
+     "yanlisNeden": "Sağlıklı örgütte örgütsel bağlılık ve moral yüksektir.",
+     "anlat": [
+      "**Örgüt sağlığı**\n\n**Örgüt sağlığı (Miles):** Örgütün yalnızca bugün işini yapması değil, **uzun vadede** varlığını sürdürmesi, çevreye uyum sağlaması ve gelişmesidir.\n• **Uzun vadede etkili**: Uzun vadede etkili değil\n• **Yeniliğe ve gelişime açık**: Yeniliğe kapalı\n• Çalışanlar kararlara **katılır**: Kararları tepe yönetim alır, çalışan uygular\n• **Örgütsel bağlılık ve moral yüksek**: Bağlılık ve moral düşük",
+      "**Örgüt sağlığı**\n\n• **Proaktif**: sorun çıkmadan önlem alır: **Reaktif**: sorun çıktıktan sonra tepki verir\n• **İş stresi, devamsızlık ve işten ayrılma az**: İş stresi, devamsızlık ve işten ayrılma çok\n• **İletişim açık ve güçlü**: İletişim zayıf\nBak hocam: \"Örgüt iklimi\" çalışanların örgütü nasıl **algıladığıdır**; \"örgüt sağlığı\" örgütün **uzun vadede yaşama ve gelişme gücüdür**."
+     ]
+    },
+    {
+     "id": "q05",
+     "olay": "Bir okul müdürü, öğretmenlere gönderdiği duyuruların doğru anlaşılıp anlaşılmadığını öğrenmek için onlardan görüş istemekte ve gelen yanıtlara göre mesajını yeniden düzenlemektedir.",
+     "soru": "İletişimi tek yönlü olmaktan çıkaran bu öğe hangisidir?",
+     "dogru": "Geri bildirim",
+     "yanlis": "Gürültü",
+     "dogruSolda": false,
+     "tabela": "Geri bildirim",
+     "aciklama": "Geri bildirim, alıcının kaynağa dönüt vermesidir ve iletişimi iki yönlü yapar.",
+     "yanlisNeden": "Gürültü iletişimi bozan engeldir.",
+     "anlat": [
+      "**Johari Penceresi ve Etkili Okul**\n\n**Johari Penceresi (Luft ve Ingham):** Kişinin kendisi hakkında bildiği ile başkalarının bildiği.\n• **Başkaları biliyor**: Ben biliyorum: **Açık** alan; Ben bilmiyorum: **Kör** alan\n• **Başkaları bilmiyor**: Ben biliyorum: **Gizli** alan; Ben bilmiyorum: **Bilinmeyen** alan\n• Kör alan **geri bildirimle**, gizli alan **kendini açmayla** küçülür; açık alan büyüdükçe iletişim güçlenir."
+     ]
+    },
+    {
+     "id": "q26",
+     "olay": "Etkili okul araştırmalarına göre bir okulun \"etkili\" sayılmasındaki temel ölçüt hangisidir?",
+     "soru": "",
+     "dogru": "Bütün öğrencilerin temel becerileri kazanması",
+     "yanlis": "Öğrencilerin sınavla seçilerek alınması",
+     "dogruSolda": false,
+     "tabela": "Johari Penceresi ve Etkili",
+     "aciklama": "Donanım ve gelir akla gelir. Etkili okul, öğrencinin sosyoekonomik durumuna bakmadan herkesin temel becerileri kazandığı okuldur.",
+     "yanlisNeden": "Seçme etkisi: Başarı okuldan değil seçimden gelir.",
+     "anlat": [
+      "**Johari Penceresi ve Etkili Okul**\n\n**Etkili okul (Edmonds):** Öğrencilerin tamamının, **sosyoekonomik durumuna bakılmadan**, temel becerileri kazandığı okul. Özellikleri: **güçlü öğretim liderliği**, yüksek başarı beklentisi, güvenli ve düzenli ortam, temel becerilere odaklanma, başarının **sürekli izlenmesi**.\nBak hocam: Etkili okul zengin okul değildir. Ölçü, dezavantajlı öğrencinin de öğrenmesidir."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

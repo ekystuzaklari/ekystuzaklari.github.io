@@ -1,0 +1,534 @@
+{
+ "konu": "maa-b10",
+ "ad": "Öğrenci Profili",
+ "alt": "12 anlatım, 42 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Öğrenci Profilinin Dayandığı Dört Kavram",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q08",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğrenci profili, çeşitli bütünlük kavramlarına dayanmaktadır.",
+     "soru": "Bu kavramlardan \"ruh ve beden bütünlüğü\" hangisidir?",
+     "dogru": "Ontolojik bütünlük",
+     "yanlis": "Zamansal bütünlük",
+     "dogruSolda": true,
+     "tabela": "Ontolojik bütünlük",
+     "aciklama": "Ontolojik bütünlük varlıkla ilgilidir ve ruh ile beden bütünlüğünü ifade eder.",
+     "yanlisNeden": "Zamansal bütünlük geçmiş-gelecektir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Öğrenci profili, modelin yetiştirmek istediği insanı on özellikle tarif eder.",
+      "**Öğrenci Profilinin Dayandığı Dört Kavram**\n\nÖğrenci profili, modelin yetiştirmeyi hedeflediği insanı tanımlar. Profil dört kavrama dayanır: **üç bütünlük ve bir olgunluk**. İnsana bakışta ontolojik bütünlük, bilgiye bakışta epistemolojik bütünlük, eğitim sürecine bakışta zamansal bütünlük, değerlere bakışta **aksiyolojik olgunluk**.\n• **Ontolojik bütünlük**: **Ruh-beden** bütünlüğü; insanın varlık olarak bütün hâlinde ele alınması"
+     ]
+    },
+    {
+     "id": "q15",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğrenci profili, birbirini tamamlayan bütünlük kavramlarına dayanmaktadır.",
+     "soru": "Bilgi ile bilgelik arasındaki bütünlük aşağıdaki kavramlardan hangisiyle ifade edilir?",
+     "dogru": "Epistemolojik bütünlük",
+     "yanlis": "Ontolojik bütünlük",
+     "dogruSolda": false,
+     "tabela": "Epistemolojik bütünlük",
+     "aciklama": "Ontoloji varlık felsefesidir; bilgi ile bilgelik arasındaki bütünlük epistemolojik bütünlüktür.",
+     "yanlisNeden": "Felsefe terimi karıştırıldı: Ontoloji insana/varlığa bakıştır."
+    },
+    {
+     "id": "q17",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğrenci profili, modelin bütün bileşenlerine yön veren temel bir yapı olarak ele alınmaktadır.",
+     "soru": "Modelde öğrenci profilinin tanımladığı unsur hangisidir?",
+     "dogru": "Modelin yetiştirmeyi hedeflediği insanı",
+     "yanlis": "Öğrenme çıktılarının ölçme araçlarını",
+     "dogruSolda": false,
+     "tabela": "Öğrenci Profilinin Dayandığı",
+     "aciklama": "\"Ne bilmeli\" sorusu içerik çerçevesinin sorusudur; profil, yetiştirilmek istenen insanı tanımlar.",
+     "yanlisNeden": "Bileşen karıştırıldı: Ölçme araçları öğrenme kanıtlarındadır."
+    },
+    {
+     "id": "q23",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde öğrenci profili, çeşitli bütünlük ve olgunluk kavramlarına dayanmaktadır.",
+     "soru": "Değerlere bakışta öğrenci profiline temel oluşturan kavram hangisidir?",
+     "dogru": "Aksiyolojik olgunluk",
+     "yanlis": "Aksiyolojik bütünlük",
+     "dogruSolda": true,
+     "tabela": "Aksiyolojik olgunluk",
+     "aciklama": "Ortak Metin'e göre insana bakışta ontolojik bütünlük, bilgiye bakışta epistemolojik bütünlük, eğitim sürecine bakışta zamansal bütünlük, değerlere bakışta aksiyolojik olgunluk profile temel teşkil eder.",
+     "yanlisNeden": "Tek kelime değiştirildi: Diğer üçünün kalıbına uydurularak \"olgunluk\" yerine \"bütünlük\" yazılmış."
+    },
+    {
+     "id": "q25",
+     "olay": "I. Ontolojik bütünlük\nII. Aksiyolojik bütünlük\nIII. Epistemolojik bütünlük\nIV. Zamansal bütünlük",
+     "soru": "Yukarıdakilerden hangileri Türkiye Yüzyılı Maarif Modeli'nde öğrenci profilinin dayandığı kavramlardandır?",
+     "dogru": "I, III ve IV",
+     "yanlis": "II, III ve IV",
+     "dogruSolda": true,
+     "tabela": "Öğrenci Profilinin Dayandığı",
+     "aciklama": "Dördüncü kavram aksiyolojik bütünlük değil, aksiyolojik olgunluktur. Profil üç bütünlük ve bir olgunluğa dayanır."
+    },
+    {
+     "id": "q30",
+     "olay": "\"İnsanın ruh ve beden bütünlüğü içinde, bir varlık olarak bütün hâlinde ele alınması\"",
+     "soru": "Bu açıklama öğrenci profilinin aşağıdaki dayanaklarından hangisine aittir?",
+     "dogru": "Ontolojik bütünlük",
+     "yanlis": "Zamansal bütünlük",
+     "dogruSolda": false,
+     "tabela": "Ontolojik bütünlük",
+     "aciklama": "İnsana bakış ontolojik, bilgiye bakış epistemolojik, eğitim sürecine bakış zamansal, değerlere bakış aksiyolojiktir."
+    },
+    {
+     "id": "q40",
+     "olay": "Öğrenci profilinin dayandığı kavramlardan \"aksiyolojik\" olan hangisidir?",
+     "soru": "",
+     "dogru": "Aksiyolojik olgunluk",
+     "yanlis": "Aksiyolojik bütünlük",
+     "dogruSolda": true,
+     "tabela": "Aksiyolojik olgunluk",
+     "aciklama": "Profil üç bütünlük ve bir olgunluğa dayanır; dördüncüsü aksiyolojik olgunluktur."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Öğrenci Profilinin Dayandığı Dört Kavram (2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q42",
+     "olay": "Öğrenci profilinin dayandığı bütünlüklerden \"ruh-beden bütünlüğü\" hangisidir?",
+     "soru": "",
+     "dogru": "Ontolojik bütünlük",
+     "yanlis": "Zamansal bütünlük",
+     "dogruSolda": true,
+     "tabela": "Ontolojik bütünlük",
+     "aciklama": "Ontolojik bütünlük ruh-beden bütünlüğüdür; epistemolojik bütünlük bilgi-bilgeliktir."
+    },
+    {
+     "id": "q02",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğrenci profili, çeşitli bütünlük kavramlarına dayanmaktadır.",
+     "soru": "Bu kavramlardan \"bilgi ile bilgeliğin bütünlüğü\" hangisidir?",
+     "dogru": "Epistemolojik bütünlük",
+     "yanlis": "Ontolojik bütünlük",
+     "dogruSolda": false,
+     "tabela": "Epistemolojik bütünlük",
+     "aciklama": "Epistemoloji bilgiyle ilgilidir; epistemolojik bütünlük bilgi ve bilgeliğin bütünlüğüdür.",
+     "yanlisNeden": "Ontolojik bütünlük ruh-bedendir.",
+     "anlat": [
+      "**Öğrenci Profilinin Dayandığı Dört Kavram**\n\n• **Epistemolojik bütünlük**: **Bilgi-bilgelik** bütünlüğü; bilginin hikmete dönüşmesi\n• **Zamansal bütünlük**: **Geçmişten geleceğe** uzanan bir bilinç; köklerine bağlı, geleceğe yönelen birey\n• **Aksiyolojik olgunluk**: **Ahlaki bilinç ve estetik bakış açısı**; etik ve estetik değer yargılarının olgunlaşması\nSakın düşme: Dördüncüsü \"aksiyolojik bütünlük\" değil, **aksiyolojik olgunluktur**."
+     ]
+    },
+    {
+     "id": "q03",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğrenci profili, değerlere bakışı ifade eden bir kavrama dayanmaktadır. Bu kavram ahlaki bilinç ve estetik bakışı kapsamaktadır.",
+     "soru": "Bu kavram hangisidir?",
+     "dogru": "Aksiyolojik olgunluk",
+     "yanlis": "Epistemolojik bütünlük",
+     "dogruSolda": false,
+     "tabela": "Aksiyolojik olgunluk",
+     "aciklama": "Aksiyoloji değer bilimidir; aksiyolojik olgunluk ahlaki bilinç ve estetik bakışı kapsar.",
+     "yanlisNeden": "Epistemolojik bütünlük bilgi-bilgeliktir."
+    },
+    {
+     "id": "q07",
+     "olay": "I. Ontolojik bütünlük - Ruh ve beden\nII. Zamansal bütünlük - Geçmişten geleceğe\nIII. Epistemolojik bütünlük - Ahlak ve estetik",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre yukarıdaki eşleştirmelerden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "Yalnız I",
+     "dogruSolda": true,
+     "tabela": "Öğrenci Profilinin Dayandığı",
+     "aciklama": "III yanlıştır: Epistemolojik bütünlük bilgi ve bilgelikle ilgilidir; ahlak ve estetik aksiyolojik olgunluğun konusudur.",
+     "yanlisNeden": "II de doğrudur."
+    },
+    {
+     "id": "q09",
+     "olay": "Bir öğretmen, öğrencilerin geçmişin mirasını bugüne taşıyarak geleceği inşa etme bilinci kazanmalarını hedeflemektedir.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'nde \"geçmişten geleceğe uzanan bütünlük\" aşağıdaki kavramlardan hangisiyle ifade edilir?",
+     "dogru": "Zamansal bütünlük",
+     "yanlis": "Ontolojik bütünlük",
+     "dogruSolda": false,
+     "tabela": "Zamansal bütünlük",
+     "aciklama": "Zamansal bütünlük geçmişten geleceğe uzanan bütünlüğü ifade eder.",
+     "yanlisNeden": "Ontolojik bütünlük ruh-bedendir."
+    },
+    {
+     "id": "q16",
+     "olay": "Bir tarih öğretmeni, öğrencilerinin geçmişin birikimini anlayarak bugünü değerlendirmelerini ve geleceğe yönelik sorumluluk bilinci kazanmalarını amaçlamaktadır.",
+     "soru": "Geçmişten geleceğe uzanan bu bilinç, Türkiye Yüzyılı Maarif Modeli'nde aşağıdaki bütünlüklerden hangisiyle ilgilidir?",
+     "dogru": "Zamansal bütünlük",
+     "yanlis": "Tarihsel bütünlük",
+     "dogruSolda": true,
+     "tabela": "Zamansal bütünlük",
+     "aciklama": "Aksiyoloji değer felsefesidir; geçmişle geleceği bağlayan bilinç zamansal bütünlüktür.",
+     "yanlisNeden": "Ad uyduruldu: \"Geçmiş\" kelimesi tarihi çağrıştırır ama modeldeki terim \"zamansal\"dır."
+    },
+    {
+     "id": "q26",
+     "olay": "Bir öğretmen, öğrencilerinin öğrendikleri bilgileri yalnız ezberlemesini değil, hayatlarında hikmetle ve yerinde kullanmalarını hedeflemektedir.",
+     "soru": "Öğretmenin bu hedefi öğrenci profilinin aşağıdaki dayanaklarından hangisiyle en çok ilişkilidir?",
+     "dogru": "Epistemolojik bütünlük",
+     "yanlis": "Aksiyolojik bütünlük",
+     "dogruSolda": false,
+     "tabela": "Epistemolojik bütünlük",
+     "aciklama": "Bilgi-bilgelik bütünlüğü, yani bilginin hikmete dönüşmesi epistemolojik bütünlüktür."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Öğrenci Profilinin Dayandığı Dört Kavram (3)",
+   "alt": "On Profil Özelliği, Profilin Okul Yönetimine Yansıması",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q27",
+     "olay": "Bir okul, öğrencilerinin köklerine bağlı kalarak geleceğe yönelmelerini sağlamak amacıyla geçmişten bugüne uzanan bir tarih ve gelecek tasarımı projesi yürütmektedir.",
+     "soru": "Bu proje öğrenci profilinin aşağıdaki dayanaklarından hangisini yansıtır?",
+     "dogru": "Zamansal bütünlük",
+     "yanlis": "Ontolojik bütünlük",
+     "dogruSolda": true,
+     "tabela": "Zamansal bütünlük",
+     "aciklama": "Geçmişten geleceğe uzanan bilinç zamansal bütünlüktür."
+    },
+    {
+     "id": "q34",
+     "olay": "Öğrenci profilinin dayandığı kavramlardan biri ahlaki bilinç ve estetik bakış açısını, yani etik ve estetik değer yargılarının olgunlaşmasını ifade eder.",
+     "soru": "Bu kavram hangisidir?",
+     "dogru": "Aksiyolojik olgunluk",
+     "yanlis": "Ontolojik bütünlük",
+     "dogruSolda": false,
+     "tabela": "Aksiyolojik olgunluk",
+     "aciklama": "Profil üç bütünlük ve bir olgunluğa dayanır; ahlaki bilinç ve estetik bakış açısı aksiyolojik olgunluktur."
+    },
+    {
+     "id": "q04",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğrenci profili, modelin yetiştirmeyi hedeflediği insanın özelliklerini tanımlamaktadır.",
+     "soru": "Hangisi bu öğrenci profilinde yer alan özelliklerden biri değildir?",
+     "dogru": "Rekabetçi",
+     "yanlis": "Cesaretli",
+     "dogruSolda": false,
+     "tabela": "Rekabetçi",
+     "aciklama": "Öğrenci profilinin on özelliği: ahlaklı, bilge, cesaretli, estetik, iradeli, merhametli, sağlıklı, sorgulayıcı, üretken, vatansever.",
+     "yanlisNeden": "Cesaretli profil özelliğidir.",
+     "anlat": [
+      "**On Profil Özelliği**\n\nÖğrenci profili **10 özellikten** oluşur. Ortak metinde alfabetik sıralanırlar:\n• **Ahlaklı**\n• **Bilge**\n• **Cesaretli**\n• **Estetik** (estetik duyarlılığa sahip)\n• **İradeli**\n• **Merhametli**\n• **Sağlıklı**\n• **Sorgulayıcı**\n• **Üretken**\n• **Vatansever**"
+     ]
+    },
+    {
+     "id": "q39",
+     "olay": "Maarif Modeli'nde öğrenci profili kaç özellikten oluşur?",
+     "soru": "",
+     "dogru": "10",
+     "yanlis": "12",
+     "dogruSolda": true,
+     "tabela": "10",
+     "aciklama": "Öğrenci profili 10 özellikten oluşur."
+    },
+    {
+     "id": "q41",
+     "olay": "Hangisi Maarif Modeli'ndeki öğrenci profili özelliklerinden biri değildir?",
+     "soru": "",
+     "dogru": "Rekabetçi",
+     "yanlis": "İradeli",
+     "dogruSolda": true,
+     "tabela": "Rekabetçi",
+     "aciklama": "Profil özellikleri ahlaklı, bilge, cesaretli, estetik, iradeli, merhametli, sağlıklı, sorgulayıcı, üretken ve vatanseverdir."
+    },
+    {
+     "id": "q29",
+     "olay": "Hangisi hem öğrenci profili özelliği hem de Erdem-Değer-Eylem Çerçevesi'nde değer olarak yer alır?",
+     "soru": "",
+     "dogru": "Merhamet",
+     "yanlis": "İradeli",
+     "dogruSolda": true,
+     "tabela": "Merhamet",
+     "aciklama": "Merhamet, estetik ve vatanseverlik hem profil özelliği hem değerdir. Soru \"profil mi değer mi\" diye ayrım yapabilir.",
+     "anlat": [
+      "**On Profil Özelliği**\n\n**Profil ile diğer çerçevelerin ilişkisi** **Merhamet** ve **estetik**, hem profil özelliği hem de Erdem-Değer-Eylem çerçevesinde **değerdir**. **Vatanseverlik** hem profil özelliği (\"vatansever\") hem de değerdir. Soru \"profil özelliği\" mi yoksa \"değer\" mi diye sorduğuna göre okunmalıdır. Profil **kimi yetiştirmek istediğimizi**, değerler **hangi ahlaki ilkeleri kazandırmak istediğimizi** anlatır."
+     ]
+    },
+    {
+     "id": "q32",
+     "olay": "Bir okul müdürü, okulun vizyon ve misyon metnini öğrenci profiliyle uyumlu olacak biçimde yeniden yazdırmaktadır.",
+     "soru": "Bu çalışmanın hizmet ettiği amaç hangisidir?",
+     "dogru": "Profilin okul yönetimine yansıması",
+     "yanlis": "Merkezî sınav başarısını artırma",
+     "dogruSolda": true,
+     "tabela": "Profilin Okul Yönetimine",
+     "aciklama": "Profil, vizyon-misyon, etkinlik ve değerlendirmede okul yönetimine yansır.",
+     "anlat": [
+      "**Profilin Okul Yönetimine Yansıması**\n\n• Okulun vizyon ve misyon metinleri profil özellikleriyle uyumlu yazılabilir.\n• Sosyal etkinlikler, kulüpler ve sosyal sorumluluk çalışmaları profil özelliklerini besleyecek biçimde planlanır.\n• Öğrenci başarısı yalnızca sınav puanıyla değil, profil özelliklerinin gelişimiyle birlikte değerlendirilir."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Profilin Okul Yönetimine Yansıması",
+   "alt": "Yetkinlik ve Erdem, Profil Özelliklerinin Bileşenleri",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q33",
+     "olay": "Öğrenci başarısının değerlendirilmesinde öğrenci profili açısından hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Başarı yalnız sınav puanıyla değil, profil özelliklerinin gelişimiyle birlikte değerlendirilir.",
+     "yanlis": "Başarı yalnız sınav puanıyla değerlendirilir",
+     "dogruSolda": true,
+     "tabela": "Profilin Okul Yönetimine",
+     "aciklama": "Başarı profil özelliklerinin gelişimiyle birlikte değerlendirilir."
+    },
+    {
+     "id": "q01",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde yetkin ve erdemli insan yetiştirme hedefi, bazı temel kavramlar üzerinden açıklanmaktadır.",
+     "soru": "Modelde \"belli bir alanda gerekli bilgi ve becerilere sahip olmak\" aşağıdaki kavramlardan hangisiyle tanımlanır?",
+     "dogru": "Yetkinlik",
+     "yanlis": "Bilgelik",
+     "dogruSolda": true,
+     "tabela": "Yetkinlik",
+     "aciklama": "Yetkinlik alanda gerekli bilgi ve beceriye sahip olmaktır; erdem ise ruhsal olgunluk ve ahlaken övülen niteliklerin bütünüdür.",
+     "yanlisNeden": "Bilgelik epistemolojik bütünlükle ilgilidir; bu tanım değildir.",
+     "anlat": [
+      "**Yetkinlik ve Erdem**\n\n• Modelin **nihai hedefi** yetkin ve erdemli insan yetiştirmektir. **Yetkinlik** belli bir alanda gerekli **bilgi ve becerilere** sahip olmak; **erdem** ise **ruhsal olgunluk**, ahlaken övülen meziyetlerdir.\n• Model insanı **ruh ve bedenden** oluşan bir varlık olarak görür.\n• Ortak Metin'e göre öğrenci profilini oluşturan **iki bütünlük alanı** (yetkin ve erdemli insan) **on profil özelliğine** ayrılmıştır."
+     ]
+    },
+    {
+     "id": "q24",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde yetkin ve erdemli insan kavramları ayrı ayrı tanımlanmaktadır.",
+     "soru": "Ortak Metin'e göre erdem kavramı hangisinde doğru olarak tanımlanmıştır?",
+     "dogru": "Ruhsal olgunluk, ahlaken övülen meziyetler",
+     "yanlis": "Değerleri bilmek ve doğru tanımlayabilmek",
+     "dogruSolda": true,
+     "tabela": "Yetkinlik ve Erdem",
+     "aciklama": "Ortak Metin yetkinliği belli bir alanda gerekli bilgi ve becerilere sahip olmak, erdemi ise ruhsal olgunluk yani ahlaken övülen meziyetler olarak tanımlar.",
+     "yanlisNeden": "Bilgi-erdem karıştırıldı: Değerleri bilmek erdem değildir."
+    },
+    {
+     "id": "q38",
+     "olay": "Ortak Metin'e göre \"yetkinlik\" ve \"erdem\" kavramları hangisinde doğru olarak açıklanmıştır?",
+     "soru": "",
+     "dogru": "Yetkinlik belli bir alanda gerekli bilgi ve becerilere sahip olmak, erdem ruhsal olgunluk ve ahlaken övülen meziyetlerdir.",
+     "yanlis": "Yetkinlik ruhsal olgunluk, erdem bilgi ve beceriye sahip olmaktır.",
+     "dogruSolda": true,
+     "tabela": "Yetkinlik ve Erdem",
+     "aciklama": "Yetkinlik bir alanda gerekli bilgi ve becerilere sahip olmak; erdem ruhsal olgunluk ve ahlaken övülen meziyetlerdir."
+    },
+    {
+     "id": "q10",
+     "olay": "Bir öğrenci, arkadaşları arasında anlaşmazlık çıktığında taraf tutmadan karar vermekte, verdiği sözü tutmakta ve herkese karşı saygılı davranmaktadır.",
+     "soru": "Öğrenci profilinde \"adil, güvenilir, saygılı, dürüst\" bileşenleri aşağıdaki özelliklerden hangisine aittir?",
+     "dogru": "Ahlaklı",
+     "yanlis": "İradeli",
+     "dogruSolda": false,
+     "tabela": "Ahlaklı",
+     "aciklama": "Adil, güvenilir, saygılı ve dürüst olmak \"ahlaklı\" profil özelliğinin bileşenleridir.",
+     "yanlisNeden": "İradeli kararlılık, tutarlılık, ilkeliliktir.",
+     "anlat": [
+      "**Profil Özelliklerinin Bileşenleri**\n\nSınav bir bileşeni verip hangi profil özelliğine ait olduğunu sorabilir. Ortak Metin'deki bileşenler:\n• **Ahlaklı**: Adil, başkalarının haklarına saygı duyan, tabiata ve toplumsal sorunlara duyarlı, güvenilir, saygılı, doğru, dürüst\n• **Bilge**: Bağımsız ve özgür düşünen, **belagat sahibi**, bilgilerini paylaşan, **ilme ulaşan**, estetik duyarlılık sahibi"
+     ]
+    },
+    {
+     "id": "q11",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğrenci profilinin her özelliği belirli bileşenlerle açıklanmaktadır.",
+     "soru": "\"Bağımsız ve özgür düşünen, belagat sahibi, bilgisini paylaşan\" bileşenleri aşağıdaki özelliklerden hangisine aittir?",
+     "dogru": "Bilge",
+     "yanlis": "Üretken",
+     "dogruSolda": false,
+     "tabela": "Bilge",
+     "aciklama": "Bu bileşenler \"bilge\" profil özelliğine aittir.",
+     "yanlisNeden": "Üretken çalışkan, azimli, yaratıcıdır."
+    },
+    {
+     "id": "q18",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'ndeki öğrenci profilinde her özellik belirli bileşenlerle açıklanmaktadır.",
+     "soru": "\"Belagat sahibi\" ve \"ilme ulaşan\" bileşenleri aşağıdaki profil özelliklerinden hangisine aittir?",
+     "dogru": "Bilge",
+     "yanlis": "Üretken",
+     "dogruSolda": true,
+     "tabela": "Bilge",
+     "aciklama": "Bilge özelliğinin bileşenleri bağımsız ve özgür düşünen, belagat sahibi, bilgilerini paylaşan, ilme ulaşan ve estetik duyarlılık sahibidir. Meraklı ve araştırmacı sorgulayıcının bileşenidir.",
+     "yanlisNeden": "Komşu özellik: Üretkenin bileşenleri çalışkan, azimli gibi öğelerdir."
+    }
+   ]
+  },
+  {
+   "id": "y5",
+   "ad": "5. Profil Özelliklerinin Bileşenleri",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q35",
+     "olay": "\"Belagat sahibi, ilme ulaşan, bilgilerini paylaşan, bağımsız ve özgür düşünen\" bileşenleri aşağıdaki profil özelliklerinden hangisine aittir?",
+     "soru": "",
+     "dogru": "Bilge",
+     "yanlis": "Ahlaklı",
+     "dogruSolda": false,
+     "tabela": "Bilge",
+     "aciklama": "Bu bileşenler \"bilge\" profil özelliğine aittir."
+    },
+    {
+     "id": "q12",
+     "olay": "Bir öğrenci, aldığı kararların arkasında durmakta, davranışlarında tutarlı olmakta ve üstlendiği görevlerin sorumluluğunu yerine getirmektedir.",
+     "soru": "Öğrenci profilinde \"kararlı, tutarlı, ilkeli, sorumluluk alan\" bileşenleri aşağıdaki özelliklerden hangisini tanımlar?",
+     "dogru": "İradeli",
+     "yanlis": "Ahlaklı",
+     "dogruSolda": true,
+     "tabela": "İradeli",
+     "aciklama": "Kararlı, tutarlı, ilkeli olmak ve sorumluluk almak \"iradeli\" profil özelliğinin bileşenleridir.",
+     "yanlisNeden": "Ahlaklı adil, dürüst, güvenilirdir.",
+     "anlat": [
+      "**Profil Özelliklerinin Bileşenleri**\n\n• **Cesaretli**: Yiğit ve mert, **risk alan**, **inisiyatif alan**, öfkesini kontrol eden, destekleyici, **girişimci**\n• **Estetik**: Güzelliğe duyarlı, olgun, **seçici**, zarif, ölçülü, sanatsal yeteneklerini bilen ve kullanan\n• **İradeli**: Kararlı ve iddialı, tutarlı, ilkeli, kendine güvenen, öfkesini kontrol eden, sorumluluk alan\n• **Merhametli**: Şefkatli, **affedici**, iyiliksever, yardımsever, paylaşımcı, sevecen"
+     ]
+    },
+    {
+     "id": "q19",
+     "olay": "Bir öğrenci, sınıf projesinde kimse üstlenmek istemediği hâlde liderlik görevini almış ve okul yönetimine yeni bir etkinlik önerisi sunmuştur.",
+     "soru": "Öğrenci profilinde \"risk alan\", \"inisiyatif alan\" ve \"girişimci\" bileşenleri aşağıdaki profil özelliklerinden hangisinin altında yer alır?",
+     "dogru": "Cesaretli",
+     "yanlis": "İradeli",
+     "dogruSolda": true,
+     "tabela": "Cesaretli",
+     "aciklama": "Bu bileşenler cesaretli özelliğine aittir. İradeli özelliği kararlı ve iddialı, tutarlı, ilkeli, kendine güvenen, öfkesini kontrol eden ve sorumluluk alan bileşenlerinden oluşur.",
+     "yanlisNeden": "Yakın özellik: İradeli kararlı, ilkeli, kendine güvenendir; en çok düşülen şık budur."
+    },
+    {
+     "id": "q22",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde estetik profil özelliği belirli bileşenlerle açıklanmaktadır.",
+     "soru": "Hangisi estetik profil özelliğinin bileşenlerinden biridir?",
+     "dogru": "Seçici",
+     "yanlis": "Tutarlı",
+     "dogruSolda": false,
+     "tabela": "Seçici",
+     "aciklama": "Estetik özelliğinin bileşenleri güzelliğe duyarlı, olgun, seçici, zarif, ölçülü ve sanatsal yeteneklerini bilen ve kullanandır. Belagat sahibi bilge, affedici merhametli, araştırmacı sorgulayıcı, tutarlı iradeli özelliğine aittir.",
+     "yanlisNeden": "Özellik karıştırıldı: Tutarlı iradelinin bileşenidir."
+    },
+    {
+     "id": "q36",
+     "olay": "Bir öğrenci, okul projesinde risk alarak inisiyatif kullanmış ve yeni bir girişim başlatmıştır.",
+     "soru": "Bu davranışlar öğrenci profilindeki aşağıdaki özelliklerden hangisinin bileşenleridir?",
+     "dogru": "Cesaretli",
+     "yanlis": "Üretken",
+     "dogruSolda": true,
+     "tabela": "Cesaretli",
+     "aciklama": "Risk alan, inisiyatif alan ve girişimci bileşenleri \"cesaretli\" profil özelliğindedir."
+    },
+    {
+     "id": "q20",
+     "olay": "Bir okul müdürü, \"yaratıcı\" ifadesinin Türkiye Yüzyılı Maarif Modeli'ndeki on öğrenci profili özelliğinden biri olduğunu düşünmektedir.",
+     "soru": "Ortak Metin'e göre \"yaratıcı\" ifadesinin öğrenci profilinde yer alış biçimi hangisidir?",
+     "dogru": "Üretken profil özelliğinin bileşenidir",
+     "yanlis": "Estetik profil özelliğinin bileşenidir",
+     "dogruSolda": false,
+     "tabela": "Profil Özelliklerinin",
+     "aciklama": "Yaratıcı on profil özelliği arasında yoktur; üretken özelliğinin bileşenleri arasında yer alır (hayal ve hedefleri olan, çalışkan, öğrenmeye istekli, azimli ve sabırlı, iletişime ve dayanışmaya açık, yaratıcı).",
+     "yanlisNeden": "Sanat çağrışımı: Yaratıcılık estetikle ilişkilendirilir.",
+     "anlat": [
+      "**Profil Özelliklerinin Bileşenleri**\n\n• **Sağlıklı**: Sağlıklı beslenen, düzenli uyuyan ve dinlenen, düzenli spor yapan, temiz, bağımlılıktan kaçınan ve mücadele eden, **manevi sağlığını koruyan**\n• **Sorgulayıcı**: Meraklı, eleştirel düşünen, araştırmacı, esnek, iş birliği yapan, problem çözen\n• **Üretken**: Hayal ve hedefleri olan, çalışkan, öğrenmeye istekli, azimli ve sabırlı, iletişime ve dayanışmaya açık, **yaratıcı**"
+     ]
+    },
+    {
+     "id": "q21",
+     "olay": "Bir okulda bağımlılıkla mücadele haftası kapsamında öğrencilerin hem manevi sağlıklarını korumaları hem de zararlı alışkanlıklardan uzak durmaları hedeflenmiştir.",
+     "soru": "\"Manevi sağlığını koruyan\" ve \"bağımlılıktan kaçınan ve bağımlılıkla mücadele eden\" bileşenleri aşağıdaki profil özelliklerinden hangisine aittir?",
+     "dogru": "Sağlıklı",
+     "yanlis": "Ahlaklı",
+     "dogruSolda": true,
+     "tabela": "Sağlıklı",
+     "aciklama": "Sağlıklı özelliği beden sağlığının yanında manevi sağlığı da kapsar: sağlıklı beslenen, düzenli uyuyan ve dinlenen, düzenli spor yapan, temiz, bağımlılıktan kaçınan ve manevi sağlığını koruyan.",
+     "yanlisNeden": "\"Manevi\" tuzağı: Manevi kelimesi ahlakı çağrıştırır."
+    }
+   ]
+  },
+  {
+   "id": "y6",
+   "ad": "6. Profil Özelliklerinin Bileşenleri (2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q37",
+     "olay": "\"Manevi sağlığını koruyan\" bileşeni aşağıdaki profil özelliklerinden hangisinde yer alır?",
+     "soru": "",
+     "dogru": "Sağlıklı",
+     "yanlis": "Ahlaklı",
+     "dogruSolda": false,
+     "tabela": "Sağlıklı",
+     "aciklama": "Sağlıklı profil özelliği beslenme, uyku, spor, temizlik, bağımlılıktan kaçınma ve manevi sağlığı korumayı kapsar."
+    },
+    {
+     "id": "q13",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğrenci profilinin her özelliği belirli bileşenlerle açıklanmaktadır.",
+     "soru": "\"Bayrağını seven, Türkçeye sahip çıkan, millî kültürüne bağlı\" bileşenleri aşağıdaki özelliklerden hangisine aittir?",
+     "dogru": "Vatansever",
+     "yanlis": "Cesaretli",
+     "dogruSolda": false,
+     "tabela": "Vatansever",
+     "aciklama": "Bu bileşenler \"vatansever\" profil özelliğine aittir.",
+     "yanlisNeden": "Cesaretli risk ve inisiyatif almaktır.",
+     "anlat": [
+      "**Profil Özelliklerinin Bileşenleri**\n\n• **Vatansever**: Bayrağını seven, Türkçeye sahip çıkan, vatanını ve milletini seven ve savunan, **gelişmiş bir devlet bilincine sahip olan**, ülke çıkarlarını üstün tutan, vatandaşlık hak ve sorumluluklarını bilen, millî kültürüne ve manevi değerlere bağlı"
+     ]
+    },
+    {
+     "id": "q05",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğrenci profilinin her özelliği belirli bileşenlerle açıklanmaktadır.",
+     "soru": "\"Manevi sağlığını koruyan\" bileşeni aşağıdaki profil özelliklerinden hangisinin altında yer alır?",
+     "dogru": "Sağlıklı",
+     "yanlis": "Ahlaklı",
+     "dogruSolda": true,
+     "tabela": "Sağlıklı",
+     "aciklama": "\"Sağlıklı\" özelliği beden sağlığının yanında manevi sağlığı korumayı da kapsar.",
+     "yanlisNeden": "Ahlaklı adil, dürüst, güvenilir gibi bileşenlerdir.",
+     "anlat": [
+      "**Profil Özelliklerinin Bileşenleri**\n\nBak hocam: **\"Yaratıcı\"** profil özelliği değildir ama **üretken** özelliğinin bileşenidir. **\"Girişimci\"** de profil özelliği değil, **cesaretli** özelliğinin bileşenidir. **\"Öfkesini kontrol eden\"** hem cesaretli hem iradeli altında geçer. **\"Manevi sağlığını koruyan\"** sağlıklı özelliğindedir."
+     ]
+    },
+    {
+     "id": "q06",
+     "olay": "Bir öğrenci okulda bir geri dönüşüm projesi başlatmak için kimse ondan istemeden harekete geçmiş, başarısız olma ihtimalini göze alarak girişimde bulunmuştur.",
+     "soru": "Öğrenci profilinde \"risk alan, inisiyatif alan, girişimci\" bileşenleri aşağıdaki özelliklerden hangisine aittir?",
+     "dogru": "Cesaretli",
+     "yanlis": "Vatansever",
+     "dogruSolda": true,
+     "tabela": "Cesaretli",
+     "aciklama": "Bu bileşenler \"cesaretli\" özelliğinin altında yer alır.",
+     "yanlisNeden": "Vatansever bayrağını, vatanını, milletini sevendir."
+    },
+    {
+     "id": "q14",
+     "olay": "Bir okul müdürü, okul panosunda Türkiye Yüzyılı Maarif Modeli'nin öğrenci profili özelliklerini sergilemek istemektedir.",
+     "soru": "Hangisi bu öğrenci profili özelliklerinden biri değildir?",
+     "dogru": "Yaratıcı",
+     "yanlis": "Sağlıklı",
+     "dogruSolda": true,
+     "tabela": "Yaratıcı",
+     "aciklama": "Yaratıcılık profil özelliği değil, entelektüel eğilimdir ve üretken özelliğinin bileşenidir; bilge, iradeli, üretken ve sağlıklı profil özellikleridir.",
+     "yanlisNeden": "Doğru bilgi: Sağlıklı profil özelliğidir."
+    },
+    {
+     "id": "q28",
+     "olay": "I. Sorgulayıcı\nII. Girişimci\nIII. İradeli\nIV. Merhametli",
+     "soru": "Yukarıdakilerden hangileri Türkiye Yüzyılı Maarif Modeli'ndeki öğrenci profilinin özellikleri arasında yer alır?",
+     "dogru": "I, III ve IV",
+     "yanlis": "II, III ve IV",
+     "dogruSolda": false,
+     "tabela": "Profil Özelliklerinin",
+     "aciklama": "\"Girişimci\" profil özelliği değildir; kulağa yakın gelen \"girişkenlik\" bir sosyal eğilimdir."
+    },
+    {
+     "id": "q31",
+     "olay": "Öğrenci profilinin on özelliği arasında yer almayan hangisidir?",
+     "soru": "",
+     "dogru": "Rekabetçi",
+     "yanlis": "Cesaretli",
+     "dogruSolda": false,
+     "tabela": "Rekabetçi",
+     "aciklama": "Rekabetçi profil özelliği değildir."
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

@@ -1,0 +1,524 @@
+{
+ "konu": "maa-b4",
+ "ad": "Sosyal-Duygusal Öğrenme Becerileri",
+ "alt": "12 anlatım, 41 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Sosyal-Duygusal Öğrenme Becerilerinin Yeri",
+   "alt": "Üç Grup",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q02",
+     "olay": "Bir okul müdürü, sosyal-duygusal öğrenme becerilerinin okulda nasıl kazandırılacağı konusunda öğretmenleri bilgilendirmektedir.",
+     "soru": "Bu becerilerin programdaki yeriyle ilgili hangisi doğrudur?",
+     "dogru": "Programlar arası bir bileşendir; bütün programlara yayılır",
+     "yanlis": "Yalnız ortaöğretimde not hesabına katılır",
+     "dogruSolda": false,
+     "tabela": "Sosyal-Duygusal Öğrenme",
+     "aciklama": "SDB programlar arası bileşendir ve bütün programlara yayılır.",
+     "yanlisNeden": "Not hesabına katılan bir bileşen değildir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Sosyal-duygusal beceriler kişinin kendini tanıyıp yönetmesi ve başkalarıyla sağlıklı ilişki kurmasıdır.",
+      "**Sosyal-Duygusal Öğrenme Becerilerinin Yeri**\n\nSosyal-duygusal öğrenme becerileri (SDB), **programlar arası bileşenlerden** biridir. Diğer programlar arası bileşenler **Erdem-Değer-Eylem çerçevesi** ve **okuryazarlık becerileri**dir; bunlara **sistem düşüncesi** de eklenir. Programlar arası bileşenler bütün derslere **nüfuz eder**; ayrı bir ders olarak değil, programa kaynaşık biçimde işlenir."
+     ]
+    },
+    {
+     "id": "q27",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde sosyal-duygusal öğrenme becerileri, okuryazarlık becerileri ve Erdem-Değer-Eylem Çerçevesi programlar arası bileşenler olarak yer almaktadır.",
+     "soru": "Programlar arası bileşenlerin işlenişi hangisinde doğru olarak verilmiştir?",
+     "dogru": "Bütün derslere kaynaşık işlenir",
+     "yanlis": "Bütün derslere kaynaşık işlenir; her derste ayrı bir öğrenme çıktısıyla ölçülür.",
+     "dogruSolda": true,
+     "tabela": "Sosyal-Duygusal Öğrenme",
+     "aciklama": "Ayrı bir ders yoktur; programlar arası bileşenler bütün derslere nüfuz eder.",
+     "yanlisNeden": "Doğruya yanlış ekleme yapıldı: Ayrı öğrenme çıktısı yazılmaz."
+    },
+    {
+     "id": "q01",
+     "olay": "Seviye: evet\nTürkiye Yüzyılı Maarif Modeli'nde sosyal-duygusal öğrenme becerileri benlik becerileri (SDB1), sosyal yaşam becerileri (SDB2) ve ortak/birleşik beceriler (SDB3) olmak üzere üç grupta ele alınmaktadır.",
+     "soru": "Hangisi benlik becerilerinden (SDB1) biridir?",
+     "dogru": "Kendini düzenleme (öz düzenleme)",
+     "yanlis": "Sosyal farkındalık",
+     "dogruSolda": false,
+     "tabela": "Üç Grup",
+     "aciklama": "Benlik becerileri kendini tanıma, kendini düzenleme ve kendine uyarlamadır.",
+     "yanlisNeden": "Sosyal farkındalık SDB2'dir.",
+     "anlat": [
+      "**Üç Grup**\n\n• **SDB1 Benlik becerileri**: Beceriler: **Kendini tanıma (öz farkındalık), kendini düzenleme (öz düzenleme), kendine uyarlama (öz yansıtma)**; Anlamı: Bireyin duygu, düşünce ve davranışlarını tanıması ve yönetmesi\n• **SDB2 Sosyal yaşam becerileri**: Beceriler: **İletişim, iş birliği, sosyal farkındalık**; Anlamı: Başkalarıyla sağlıklı ilişki kurma"
+     ]
+    },
+    {
+     "id": "q08",
+     "olay": "Bir öğrenci, arkadaşıyla tartışırken öfkelendiğini fark etmiş; derin nefes alarak sakinleşmiş ve sesini yükseltmeden konuşmaya devam etmiştir.",
+     "soru": "Öğrencinin bu davranışı aşağıdaki sosyal-duygusal öğrenme becerilerinden hangisiyle en çok ilgilidir?",
+     "dogru": "Kendini düzenleme (öz düzenleme)",
+     "yanlis": "Sosyal farkındalık",
+     "dogruSolda": false,
+     "tabela": "Üç Grup",
+     "aciklama": "Duygu ve davranışlarını yönetmek kendini düzenleme (öz düzenleme) becerisidir.",
+     "yanlisNeden": "Sosyal farkındalık başkalarının duygu ve bakışını anlamaktır."
+    },
+    {
+     "id": "q09",
+     "olay": "Bir proje ödevinde öğrenciler görevleri aralarında paylaşmış, birbirlerinin fikirlerini dinlemiş ve ortak bir ürün ortaya koymuştur.",
+     "soru": "Öğrencilerin kullandığı sosyal yaşam becerisi hangisidir?",
+     "dogru": "İş birliği",
+     "yanlis": "Kendini tanıma",
+     "dogruSolda": true,
+     "tabela": "İş birliği",
+     "aciklama": "Ortak amaç için birlikte çalışmak iş birliği becerisidir (SDB2.2).",
+     "yanlisNeden": "Kendini tanıma SDB1 benlik becerisidir."
+    },
+    {
+     "id": "q12",
+     "olay": "Bir öğrenci, hangi durumlarda kaygılandığını, güçlü ve zayıf yönlerinin neler olduğunu fark etmeye başlamıştır.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'nde \"kendini tanıma\" olarak adlandırılan bu becerinin diğer adı hangisidir?",
+     "dogru": "Öz farkındalık",
+     "yanlis": "Öz yeterlilik",
+     "dogruSolda": true,
+     "tabela": "Öz farkındalık",
+     "aciklama": "Kendini tanıma öz farkındalık becerisidir (SDB1.1).",
+     "yanlisNeden": "Öz yeterlilik SDB adı değildir."
+    },
+    {
+     "id": "q15",
+     "olay": "Bir öğrenci, sınıf başkanlığı seçiminde düşüncelerini açık ve anlaşılır bir şekilde ifade etmiş, arkadaşlarını etkin biçimde dinlemiştir.",
+     "soru": "Öğrencinin kullandığı \"iletişim\" becerisi, sosyal-duygusal öğrenme becerilerinin aşağıdaki gruplarından hangisinde yer alır?",
+     "dogru": "SDB2 Sosyal yaşam becerileri",
+     "yanlis": "SDB3 Ortak/birleşik beceriler",
+     "dogruSolda": false,
+     "tabela": "SDB2 Sosyal yaşam becerileri",
+     "aciklama": "İletişim, iş birliği ve sosyal farkındalık SDB2 sosyal yaşam becerileridir.",
+     "yanlisNeden": "SDB3 uyum, esneklik, sorumlu karar vermedir."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Üç Grup",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q17",
+     "olay": "Bir öğrenci, sınavdan sonra hangi çalışma yöntemlerinin işe yaradığını düşünmüş ve bir sonraki sınav için çalışma planını buna göre değiştirmiştir.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'nde \"öz yansıtma\" aşağıdaki becerilerden hangisinin diğer adıdır?",
+     "dogru": "Kendine uyarlama",
+     "yanlis": "Kendini düzenleme",
+     "dogruSolda": false,
+     "tabela": "Kendine uyarlama",
+     "aciklama": "Öz yansıtma \"kendine uyarlama\" (SDB1.3) becerisidir.",
+     "yanlisNeden": "Kendini düzenleme öz düzenlemedir."
+    },
+    {
+     "id": "q23",
+     "olay": "Bir öğrenci, sınıfa yeni gelen ve farklı bir kültürden gelen arkadaşının duygularını ve bakış açısını anlamaya çalışmakta, ona göre davranmaktadır.",
+     "soru": "Öğrencinin kullandığı \"sosyal farkındalık\" becerisi aşağıdaki gruplardan hangisinde yer alır?",
+     "dogru": "SDB2 Sosyal yaşam becerileri",
+     "yanlis": "SDB3 Ortak/birleşik beceriler",
+     "dogruSolda": false,
+     "tabela": "SDB2 Sosyal yaşam becerileri",
+     "aciklama": "Sosyal farkındalık SDB2 sosyal yaşam becerilerindendir.",
+     "yanlisNeden": "SDB3 uyum, esneklik, sorumlu karar vermedir."
+    },
+    {
+     "id": "q26",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde sosyal-duygusal öğrenme becerileri üç grupta ele alınmaktadır.",
+     "soru": "İletişim, iş birliği ve sosyal farkındalık becerileri aşağıdaki gruplardan hangisinde yer alır?",
+     "dogru": "SDB2 sosyal yaşam becerileri",
+     "yanlis": "SDB3 ortak/birleşik beceriler",
+     "dogruSolda": false,
+     "tabela": "SDB2 sosyal yaşam becerileri",
+     "aciklama": "Empati ve girişkenlik sosyal eğilimdir; iletişim, iş birliği ve sosyal farkındalık SDB2 sosyal yaşam becerileridir.",
+     "yanlisNeden": "Grup kaydırıldı: SDB3 uyum, esneklik, sorumlu karar vermedir."
+    },
+    {
+     "id": "q33",
+     "olay": "Bir öğrenci sınavdan önce yoğun kaygı duyduğunu fark etmiş ve kendi kendine nefes egzersizi yaparak sakinleşmiştir.",
+     "soru": "Öğrencinin bu davranışı aşağıdaki sosyal-duygusal öğrenme becerilerinden hangisidir?",
+     "dogru": "Kendini düzenleme (öz düzenleme)",
+     "yanlis": "Sorumlu karar verme",
+     "dogruSolda": true,
+     "tabela": "Üç Grup",
+     "aciklama": "Duyguyu fark etme kısmı \"farkındalık\" kelimesini çağırır. Kendi duygusunu yönetmek benlik becerilerinden (SDB1) kendini düzenlemedir; sosyal farkındalık başkalarıyla ilgilidir.",
+     "yanlisNeden": "Grup karıştırıldı: SDB3'tür; bir seçim yapılmıyor."
+    },
+    {
+     "id": "q43",
+     "olay": "Bir öğrenci grup çalışmasında arkadaşlarıyla iletişim kurmakta, iş birliği yapmakta ve sınıftaki farklılıkları fark etmektedir.",
+     "soru": "Öğrencinin bu becerileri aşağıdaki gruplardan hangisinde yer alır?",
+     "dogru": "Sosyal yaşam becerileri (SDB2)",
+     "yanlis": "Ortak/birleşik beceriler (SDB3)",
+     "dogruSolda": false,
+     "tabela": "Üç Grup",
+     "aciklama": "İletişim, iş birliği ve sosyal farkındalık SDB2'dir."
+    },
+    {
+     "id": "q50",
+     "olay": "Sosyal-duygusal öğrenme becerilerinde \"kendini tanıma, kendini düzenleme ve kendine uyarlama\" hangi grupta yer alır?",
+     "soru": "",
+     "dogru": "SDB1 Benlik becerileri",
+     "yanlis": "E1 Benlik eğilimleri",
+     "dogruSolda": false,
+     "tabela": "SDB1 Benlik becerileri",
+     "aciklama": "Öz farkındalık, öz düzenleme ve öz yansıtma SDB1 benlik becerileridir."
+    },
+    {
+     "id": "q03",
+     "olay": "Bir öğretmen, öğrencilerinden bir sınıf sorununa çözüm ararken seçeneklerin kendileri ve arkadaşları üzerindeki etkilerini düşünerek etik ilkelere uygun bir karar vermelerini istemiştir.",
+     "soru": "Öğretmenin hedeflediği \"sorumlu karar verme\" becerisi aşağıdaki gruplardan hangisinde yer alır?",
+     "dogru": "Ortak/birleşik beceriler",
+     "yanlis": "Benlik becerileri",
+     "dogruSolda": false,
+     "tabela": "Ortak/birleşik beceriler",
+     "aciklama": "Sorumlu karar verme, uyum ve esneklikle birlikte ortak/birleşik becerilerdendir (SDB3.3).",
+     "yanlisNeden": "Benlik becerileri öz farkındalık, öz düzenleme, öz yansıtmadır.",
+     "anlat": [
+      "**Üç Grup**\n\n• **SDB3 Ortak/birleşik beceriler**: Beceriler: **Uyum, esneklik, sorumlu karar verme**; Anlamı: Birey ve toplum arasında denge kurma, değişime uyum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Üç Grup (2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q16",
+     "olay": "Bir öğrenci, okul gezisinin planı son anda değiştiğinde yeni duruma kısa sürede alışmış ve farklı bir yol izlemeyi kabul etmiştir.",
+     "soru": "Öğrencinin sergilediği \"uyum\" ve \"esneklik\" becerileri aşağıdaki gruplardan hangisinde yer alır?",
+     "dogru": "SDB3 Ortak/birleşik beceriler",
+     "yanlis": "SDB2 Sosyal yaşam becerileri",
+     "dogruSolda": true,
+     "tabela": "Üç Grup",
+     "aciklama": "Uyum, esneklik ve sorumlu karar verme SDB3 ortak/birleşik becerileridir.",
+     "yanlisNeden": "SDB2 iletişim, iş birliği, sosyal farkındalıktır."
+    },
+    {
+     "id": "q29",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde bir sosyal-duygusal beceri grubu, benlik becerileri ile sosyal yaşam becerilerinin kesişim noktasında yer almakta ve alan yazındaki sınıflamalardan farklı olarak modele özgü tanımlanmaktadır.",
+     "soru": "Bu beceri grubu hangisidir?",
+     "dogru": "Ortak/birleşik beceriler",
+     "yanlis": "Bütünleşik beceriler",
+     "dogruSolda": false,
+     "tabela": "Ortak/birleşik beceriler",
+     "aciklama": "Ortak/birleşik beceriler (uyum, esneklik, sorumlu karar verme) benlik ve sosyal yaşam becerilerinin kesişim noktasındadır. Bütünleşik beceriler kavramsal beceri basamağıdır.",
+     "yanlisNeden": "Ad benzerliği: \"Birleşik\" ile \"bütünleşik\" karışır; bütünleşik KB2'dir."
+    },
+    {
+     "id": "q37",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde \"sorumlu karar verme\" becerisinin yer aldığı grup hangisidir?",
+     "soru": "",
+     "dogru": "Ortak/birleşik beceriler (SDB3)",
+     "yanlis": "Sosyal yaşam becerileri (SDB2)",
+     "dogruSolda": true,
+     "tabela": "Üç Grup",
+     "aciklama": "Sorumlu karar verme SDB3'tedir. Yalın \"karar verme\" ise üst düzey düşünme becerisidir (KB3)."
+    },
+    {
+     "id": "q44",
+     "olay": "Okul değiştiren bir öğrenci yeni ortama hızla uyum sağlamakta ve değişen koşullara göre esnek davranmaktadır.",
+     "soru": "Öğrencinin bu becerileri aşağıdaki gruplardan hangisinde yer alır?",
+     "dogru": "Ortak/birleşik beceriler (SDB3)",
+     "yanlis": "Sosyal yaşam becerileri (SDB2)",
+     "dogruSolda": true,
+     "tabela": "Üç Grup",
+     "aciklama": "Uyum, esneklik ve sorumlu karar verme SDB3'tür."
+    },
+    {
+     "id": "q51",
+     "olay": "\"Sorumlu karar verme\" becerisi Maarif Modeli'nde hangi grupta yer alır?",
+     "soru": "",
+     "dogru": "SDB3 Ortak/birleşik beceriler",
+     "yanlis": "Okuryazarlık becerileri",
+     "dogruSolda": true,
+     "tabela": "Üç Grup",
+     "aciklama": "Sorumlu karar verme SDB3'tedir; yalın karar verme KB3'tedir."
+    },
+    {
+     "id": "q24",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde sosyal-duygusal öğrenme becerilerinin bir grubu, bireyin kendisine yönelik becerilerinden oluşmaktadır.",
+     "soru": "Benlik becerileri (SDB1) hangisinde birlikte verilmiştir?",
+     "dogru": "Öz farkındalık, öz düzenleme, öz yansıtma",
+     "yanlis": "Öz farkındalık, öz düzenleme, empati",
+     "dogruSolda": false,
+     "tabela": "Üç Grup",
+     "aciklama": "Merak ve azim benlik eğilimidir; SDB1 benlik becerileri öz farkındalık, öz düzenleme ve öz yansıtmadır.",
+     "yanlisNeden": "Tek öğe değiştirildi: Empati sosyal eğilimdir.",
+     "anlat": [
+      "**Üç Grup**\n\n**Karıştırılan üç çift** **Sorumlu karar verme** SDB3'tedir; yalın **karar verme** KB3'tedir. **Benlik becerileri** (SDB1: öz farkındalık, öz düzenleme, öz yansıtma) ile **benlik eğilimleri** (E1: merak, bağımsızlık, azim...) farklıdır. **Empati** eğilimdir; SDB2'deki karşılığı **sosyal farkındalık**tır."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Üç Grup (3)",
+   "alt": "Okulda Uygulama, Programlar Arası Bileşenlerin Ortak Özellikleri (Ortak Metin 1.4.4)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q34",
+     "olay": "Grup çalışmasında bir öğrenci, sınıfa yeni gelen arkadaşının sınıf kurallarını bilmediğini ve gruba katılmakta zorlandığını fark ederek grubun iş bölümünü buna göre düzenlemeyi önermiştir.",
+     "soru": "Bu davranışta öne çıkan sosyal-duygusal öğrenme becerisi hangisidir?",
+     "dogru": "Sosyal farkındalık",
+     "yanlis": "Kendine uyarlama",
+     "dogruSolda": false,
+     "tabela": "Sosyal farkındalık",
+     "aciklama": "Başkasının durumunu anlamak \"empati\" diye cevaplanır; ama modelde empati bir eğilimdir. Soru sosyal-duygusal öğrenme becerisini sorduğu için cevap SDB2'deki sosyal farkındalıktır.",
+     "yanlisNeden": "Grup karıştırıldı: Öz yansıtma kendi süreciyle ilgilidir."
+    },
+    {
+     "id": "q36",
+     "olay": "I. Öz farkındalık\nII. Öz düzenleme\nIII. Öz yansıtma\nIV. Empati",
+     "soru": "Yukarıdakilerden hangileri sosyal-duygusal öğrenme becerilerinden benlik becerileri (SDB1) grubunda yer alır?",
+     "dogru": "I, II ve III",
+     "yanlis": "II, III ve IV",
+     "dogruSolda": false,
+     "tabela": "Üç Grup",
+     "aciklama": "Empati sosyal-duygusal beceri değil, sosyal eğilimdir. SDB2'deki karşılığı sosyal farkındalıktır."
+    },
+    {
+     "id": "q38",
+     "olay": "Bir öğretmen, öğrencisinin üzgün bir arkadaşının duygusunu anlamaya istekli olduğunu ve kendini onun yerine koyduğunu gözlemlemektedir.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre öğretmenin gözlemlediği \"empati\" hangisinin içinde yer alır?",
+     "dogru": "Sosyal eğilimler",
+     "yanlis": "Sosyal yaşam becerileri (SDB2)",
+     "dogruSolda": true,
+     "tabela": "Sosyal eğilimler",
+     "aciklama": "Empati bir eğilimdir (E2). Sosyal-duygusal becerilerde ona en yakın kavram sosyal farkındalıktır."
+    },
+    {
+     "id": "q42",
+     "olay": "Bir öğrenci kendi duygularını fark etmekte, öfkesini kontrol ederek davranışını düzenlemektedir.",
+     "soru": "Öğrencinin bu becerileri sosyal-duygusal öğrenme becerilerinin aşağıdaki gruplarından hangisinde yer alır?",
+     "dogru": "Benlik becerileri (SDB1)",
+     "yanlis": "Benlik eğilimleri (E1)",
+     "dogruSolda": true,
+     "tabela": "Benlik becerileri (SDB1)",
+     "aciklama": "Öz farkındalık ve öz düzenleme SDB1'dir; benlik eğilimleriyle karıştırma."
+    },
+    {
+     "id": "q41",
+     "olay": "Bir okul müdürü, sınıf kurallarının öğrencilerle birlikte belirlenmesi, sohbet çemberleri ve akran arabuluculuğu gibi uygulamaları yaygınlaştırmak istiyor.",
+     "soru": "Bu uygulamaların başarılı olması için ön koşul olarak görülen durum hangisidir?",
+     "dogru": "Güven, aidiyet ve şiddetsizliğe dayalı bir okul iklimi",
+     "yanlis": "Ayrı bir sosyal-duygusal öğrenme dersinin açılması",
+     "dogruSolda": false,
+     "tabela": "Okulda Uygulama",
+     "aciklama": "Sosyal-duygusal becerilerin gelişmesinin ön koşulu okul iklimidir; akademik başarı ya da disiplin kurulu değil.",
+     "anlat": [
+      "**Okulda Uygulama**\n\n• Sınıf kurallarının öğrencilerle birlikte belirlenmesi, duyguların adlandırıldığı sohbet çemberleri, akran arabuluculuğu gibi uygulamalar SDB'yi geliştirir.\n• Rehberlik servisi ve sınıf rehber öğretmeni, SDB etkinliklerinde okul yöneticisinin en önemli iş birlikçisidir.\n• Okul iklimi (güven, aidiyet, şiddetsizlik) SDB'nin gelişmesinin ön koşuludur."
+     ]
+    },
+    {
+     "id": "q31",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde programlar arası bileşenlerin özellikleri açıklanmaktadır.",
+     "soru": "Programlar arası bileşenlerle ilgili hangisi yanlıştır?",
+     "dogru": "Belirli bir ünitede tamamlanması gereken yapılardır",
+     "yanlis": "Öğretim programlarının tamamlayıcısı niteliğindedir",
+     "dogruSolda": true,
+     "tabela": "Programlar Arası",
+     "aciklama": "Programlar arası bileşenler herhangi bir ünitede, derste veya kademede değil, bütün süreç içinde geliştirilip tamamlanması gereken bir yapı olarak ele alınır.",
+     "yanlisNeden": "Doğru bilgi: Programların tamamlayıcısıdır.",
+     "anlat": [
+      "**Programlar Arası Bileşenlerin Ortak Özellikleri (Ortak Metin 1.4.4)**\n\n• Programlar arası bileşenler insanın **kişisel, sosyal, entelektüel ve ahlaki** bütüncül gelişimini hedefler; programların **tamamlayıcısıdır**.\n• **Eğitimin örtük hedeflerini** özetler.\n• **Okul öncesinden ortaöğretimin sonuna kadar sarmal** bir yapıda geliştirilir; tek bir ünitede ya da kademede değil, **bütün süreç içinde** tamamlanır."
+     ]
+    },
+    {
+     "id": "q39",
+     "olay": "I. Okul öncesinden ortaöğretimin sonuna kadar sarmal bir yapıda geliştirilir.\nII. Her biri ayrı bir öğrenme çıktısı olarak yazılır.\nIII. Eğitimin örtük hedeflerini özetler.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'ndeki programlar arası bileşenlerle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "dogru": "I ve III",
+     "yanlis": "II ve III",
+     "dogruSolda": false,
+     "tabela": "Programlar Arası",
+     "aciklama": "Programlar arası bileşenler ayrı öğrenme çıktısı olarak verilmez; bütün derslere nüfuz eder."
+    }
+   ]
+  },
+  {
+   "id": "y5",
+   "ad": "5. Programlar Arası Bileşenlerin Ortak Özellikleri (Ortak Metin 1.4.4)",
+   "alt": "Sosyal-Duygusal Öğrenme Becerilerinin Ayrıntısı (1.4.4.1)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q45",
+     "olay": "Maarif Modeli'nde programlar arası bileşenlerin genel özellikleriyle ilgili hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Tek bir ünitede ya da kademede tamamlanır",
+     "yanlis": "Programların tamamlayıcısıdır",
+     "dogruSolda": true,
+     "tabela": "Programlar Arası",
+     "aciklama": "Programlar arası bileşenler tek bir ünitede ya da kademede değil, bütün süreç içinde tamamlanır."
+    },
+    {
+     "id": "q52",
+     "olay": "Maarif Modeli'nde programlar arası bileşenlerle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Okul öncesinden ortaöğretimin sonuna kadar sarmal yapıda geliştirilir.",
+     "yanlis": "Her ünitede ayrı öğrenme çıktısı olarak yazılır",
+     "dogruSolda": false,
+     "tabela": "Programlar Arası",
+     "aciklama": "Programlar arası bileşenler bütün derslere nüfuz eder ve okul öncesinden ortaöğretimin sonuna kadar sarmal yapıda geliştirilir."
+    },
+    {
+     "id": "q11",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde bazı kavramlar birden fazla çerçevede yer alabilmektedir.",
+     "soru": "Modelde \"sorumluluk\" kavramıyla ilgili hangisi doğrudur?",
+     "dogru": "Hem kök değer (D16) hem sosyal eğilimdir (E2.2)",
+     "yanlis": "Yalnız bir sosyal eğilimdir",
+     "dogruSolda": false,
+     "tabela": "Programlar Arası",
+     "aciklama": "Sorumluluk hem Erdem-Değer-Eylem çerçevesinde kök değer hem de sosyal eğilimdir.",
+     "yanlisNeden": "Yalnız sosyal eğilim değildir.",
+     "anlat": [
+      "**Programlar Arası Bileşenlerin Ortak Özellikleri (Ortak Metin 1.4.4)**\n\n• Ortak Metin'deki adları: (1) sosyal-duygusal öğrenme becerileri, (2) **ahlaki pusula olarak** millî ve manevi değerlerimiz: Erdem-Değer-Eylem Çerçevesi, (3) öğretim programlarını **zenginleştiren** sistem düşüncesi ve okuryazarlık becerileri."
+     ]
+    },
+    {
+     "id": "q14",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde sosyal-duygusal öğrenme becerileri belirli gruplar altında sınıflandırılmıştır.",
+     "soru": "Bu becerilerin grup ve beceri sayısı hangisinde doğru olarak verilmiştir?",
+     "dogru": "3 grupta 9 beceri",
+     "yanlis": "3 grupta 6 beceri",
+     "dogruSolda": true,
+     "tabela": "3 grupta 9 beceri",
+     "aciklama": "SDB üç grupta (benlik, sosyal yaşam, ortak/birleşik) dokuz beceriden oluşur.",
+     "yanlisNeden": "Altı beceri değil."
+    },
+    {
+     "id": "q25",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde bazı bileşenler tek bir derse ait olmayıp bütün öğretim programlarına yayılmaktadır.",
+     "soru": "Hangisi bu programlar arası bileşenlerden biri değildir?",
+     "dogru": "Kavramsal beceriler",
+     "yanlis": "Okuryazarlık becerileri",
+     "dogruSolda": false,
+     "tabela": "Kavramsal beceriler",
+     "aciklama": "Kavramsal beceriler beceriler çerçevesindedir; programlar arası bileşenler SDB, Erdem-Değer-Eylem ve okuryazarlık becerileridir.",
+     "yanlisNeden": "Doğru bilgi: Okuryazarlıklar programlar arası bileşendir."
+    },
+    {
+     "id": "q47",
+     "olay": "Ortak Metin'de programlar arası bileşenlerden Erdem-Değer-Eylem Çerçevesi için kullanılan nitelendirme hangisidir?",
+     "soru": "",
+     "dogru": "Ahlaki pusula",
+     "yanlis": "Öğrenme kanıtı",
+     "dogruSolda": false,
+     "tabela": "Ahlaki pusula",
+     "aciklama": "Ortak Metin, millî ve manevi değerlerimizi \"ahlaki pusula olarak\" Erdem-Değer-Eylem Çerçevesi şeklinde adlandırır."
+    },
+    {
+     "id": "q30",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde \"sosyal-duygusal öğrenme becerileri\" kavramında yer alan \"öğrenme\" kelimesinin özellikle tercih edildiği belirtilmektedir.",
+     "soru": "Bu kelimenin gösterdiği durum hangisidir?",
+     "dogru": "Becerilerin öğrenme yaşantıları sonucunda geliştiğini",
+     "yanlis": "Becerilerin öğrenme çıktısıyla ölçülmesi gerektiğini",
+     "dogruSolda": true,
+     "tabela": "Sosyal-Duygusal Öğrenme",
+     "aciklama": "Ortak Metin \"öğrenme\" kelimesinin becerilerin öğrenme yaşantıları sonucunda geliştiğini gösterdiğini; bu becerilerin öğrenilebilir, öğretilebilir, gelişebilir ve değişebilir olduğunu belirtir.",
+     "yanlisNeden": "Kelime çağrışımı: \"Öğrenme\" kelimesi öğrenme çıktısıyla karıştırılmış.",
+     "anlat": [
+      "**Sosyal-Duygusal Öğrenme Becerilerinin Ayrıntısı (1.4.4.1)**\n\n• **Tanım:** Kişinin kendisi ve çevresiyle olumlu ilişki kurabilmesi, **duygularını yönetebilmesi, empati yapabilmesi** ve böylece **sağlıklı bir benlik** geliştirebilmesi için gerekli beceriler.\n• Ad içindeki **\"öğrenme\"** kelimesi, bu becerilerin **öğrenme yaşantıları sonucunda geliştiğini** gösterir. Beceriler öğrenilebilir, öğretilebilir, gelişebilir ve değişebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y6",
+   "ad": "6. Sosyal-Duygusal Öğrenme Becerilerinin Ayrıntısı (1.4.4.1)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q40",
+     "olay": "\"Sosyal-duygusal öğrenme becerileri\" ifadesindeki \"öğrenme\" kelimesinin bu becerilerle ilgili vurguladığı husus hangisidir?",
+     "soru": "",
+     "dogru": "Öğrenme yaşantıları sonucunda geliştiklerini",
+     "yanlis": "Yalnız okul öncesinde kazandırıldıklarını",
+     "dogruSolda": true,
+     "tabela": "Sosyal-Duygusal Öğrenme",
+     "aciklama": "Ad, bu becerilerin öğrenilebilir, öğretilebilir ve gelişebilir olduğunu gösterir."
+    },
+    {
+     "id": "q28",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde sosyal-duygusal öğrenme becerilerinin öğretim programlarındaki yeri açıklanmaktadır.",
+     "soru": "Bu becerilerin programlarda yer alış biçimi hangisidir?",
+     "dogru": "Ayrı bir içerik veya öğrenme çıktısı olarak değil, programların tamamına nüfuz eden bir beceri seti olarak",
+     "yanlis": "Programların tamamına nüfuz eden ve her ünitede ayrı bir öğrenme çıktısıyla ölçülen bir beceri seti olarak",
+     "dogruSolda": false,
+     "tabela": "Sosyal-Duygusal Öğrenme",
+     "aciklama": "Ortak Metin SDB'nin ayrı bir içerik veya öğrenme çıktısı olarak değil, programların tamamına nüfuz eden ve diğer becerilerin gelişimini destekleyen bir beceri seti olarak işlev gördüğünü belirtir.",
+     "yanlisNeden": "Doğruya yanlış ekleme yapıldı: Ayrı öğrenme çıktısı yazılmaz.",
+     "anlat": [
+      "**Sosyal-Duygusal Öğrenme Becerilerinin Ayrıntısı (1.4.4.1)**\n\n• SDB **ayrı bir içerik veya öğrenme çıktısı olarak verilmez**; programların tamamına nüfuz eder ve alan becerileri ile kavramsal becerilerle **harmanlanarak** kazandırılır.\n• Geçmişin \"öğrenen insan\" modeli yerine bugün **\"öğrenmeyi öğrenen, sorgulayan, yeni durumlara uyum sağlayan, sosyal ve duygusal yönden de gelişen insan\"** profili hedeflenir."
+     ]
+    },
+    {
+     "id": "q35",
+     "olay": "Bir okul müdürü, sosyal-duygusal becerileri geliştirmek için haftalık programa ayrı bir \"duygu dersi\" saati eklemek ve bu derse öğrenme çıktısı yazdırmak istemektedir.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'ne göre müdürün bu düşüncesiyle ilgili en doğru değerlendirme hangisidir?",
+     "dogru": "Yanlıştır; SDB ayrı bir içerik veya öğrenme çıktısı olarak verilmez, bütün programlara nüfuz eder.",
+     "yanlis": "Doğrudur; her SDB için ayrı öğrenme çıktısı yazılmalıdır",
+     "dogruSolda": true,
+     "tabela": "Sosyal-Duygusal Öğrenme",
+     "aciklama": "Önemli bir beceri için ayrı ders açmak iyi niyetli görünür. SDB programlar arası bileşendir; ayrı içerik ya da çıktı olarak verilmez, derslere kaynaştırılır.",
+     "yanlisNeden": "Tersine çevrildi: Ayrı öğrenme çıktısı yazılmaz."
+    },
+    {
+     "id": "q46",
+     "olay": "Bir zümre, sosyal-duygusal öğrenme becerileri için ünite planına ayrı öğrenme çıktıları yazmayı önermektedir.",
+     "soru": "Maarif Modeli'ne göre bu öneri ile ilgili hangisi doğrudur?",
+     "dogru": "Uygun değildir; SDB öbür becerilerle harmanlanarak kazandırılır.",
+     "yanlis": "Uygundur; her SDB için ayrı öğrenme çıktısı yazılır",
+     "dogruSolda": true,
+     "tabela": "Sosyal-Duygusal Öğrenme",
+     "aciklama": "SDB ayrı bir içerik veya öğrenme çıktısı olarak verilmez; programların tamamına nüfuz eder."
+    },
+    {
+     "id": "q48",
+     "olay": "Ortak Metin'e göre geçmişin \"öğrenen insan\" modeli yerine bugün hedeflenen insan profili hangisidir?",
+     "soru": "",
+     "dogru": "Öğrenmeyi öğrenen, sorgulayan ve uyum sağlayan insan",
+     "yanlis": "Bilgiyi ezberleyen ve sınavda başarılı olan insan",
+     "dogruSolda": false,
+     "tabela": "Sosyal-Duygusal Öğrenme",
+     "aciklama": "Bugün öğrenmeyi öğrenen, sorgulayan, uyum sağlayan, sosyal ve duygusal yönden de gelişen insan profili hedeflenir."
+    },
+    {
+     "id": "q32",
+     "olay": "Bir okul müdürü, okulunda sosyal-duygusal öğrenme becerilerini geliştirmeye yönelik bir eylem planı hazırlamaktadır.",
+     "soru": "Ortak Metin'e göre bu becerileri geliştirmeye yönelik uygulamalar hangisini kapsayacak şekilde planlanmalıdır?",
+     "dogru": "Öğretmenler, öğrenciler, okul yöneticileri, veliler ve diğer paydaşlar",
+     "yanlis": "Öğrenciler, öğretmenler ve okul yöneticileri",
+     "dogruSolda": true,
+     "tabela": "Sosyal-Duygusal Öğrenme",
+     "aciklama": "Ortak Metin uygulamaların tüm paydaşları kapsayacak şekilde planlanmasını ve paydaşların davranışlarıyla rol model olmasını ister.",
+     "yanlisNeden": "Kapsam daraltıldı: Veliler atılmış.",
+     "anlat": [
+      "**Sosyal-Duygusal Öğrenme Becerilerinin Ayrıntısı (1.4.4.1)**\n\n• Uygulamalar **öğretmen, öğrenci, okul yöneticisi, veli ve diğer paydaşları** kapsayacak şekilde planlanır; paydaşlar davranışlarıyla **rol model** olmalıdır.\n• **SDB3 ortak/birleşik beceriler**, alan yazındaki sınıflamalardan farklı, **modele özgü** bir settir; **benlik becerileri ile sosyal yaşam becerilerinin kesişim noktasında** yer alır.\n• Süreç bileşenleri ve gösterge tabloları Ortak Metin'in **Ek-11**'indedir."
+     ]
+    },
+    {
+     "id": "q49",
+     "olay": "Maarif Modeli'ne göre sosyal-duygusal öğrenme becerilerine yönelik uygulamaların planlanmasıyla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Öğretmen, öğrenci, yönetici ve veliyi birlikte kapsar",
+     "yanlis": "Yalnız rehber öğretmen tarafından yürütülür",
+     "dogruSolda": true,
+     "tabela": "Sosyal-Duygusal Öğrenme",
+     "aciklama": "SDB uygulamaları bütün paydaşları kapsayacak şekilde planlanır; paydaşlar davranışlarıyla rol model olmalıdır.",
+     "anlat": [
+      "**Sosyal-Duygusal Öğrenme Becerilerinin Ayrıntısı (1.4.4.1)**\n\n• **SDB1 Benlik**: Kişinin ihtiyacı olan **kişisel kaynakları** geliştirerek kullanabilmesi; kendiliği ve kişiliğiyle ilgili süreçler\n• **SDB2 Sosyal yaşam**: **Toplumsal hayata etkin katılmak** ve günlük problemlerin üstesinden gelmek için kullanılan beceriler\n• **SDB3 Ortak/birleşik**: Benlik ve sosyal yaşam becerilerinin **kesişimi**; birey hem kişisel hem toplumsal yönden beslenir"
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

@@ -1,0 +1,298 @@
+{
+ "konu": "eb-b7",
+ "ad": "Eğitim Denetimi ve Denetim Modelleri",
+ "alt": "7 anlatım, 23 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Denetim Kavramı",
+   "alt": "Denetim Yaklaşımları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q01",
+     "olay": "Bir okul müdürü sınıf ziyaretlerinde öğretmenlerin eksiklerini kayda geçirmek yerine, onlarla birlikte öğretimi nasıl daha nitelikli hâle getirebileceklerini konuşmakta ve gelişimleri için destek sağlamaktadır.",
+     "soru": "Bu müdürün yaklaşımı, çağdaş eğitim denetiminin aşağıdaki amaçlarından hangisiyle örtüşmektedir?",
+     "dogru": "Öğretimi ve öğretmeni geliştirmek",
+     "yanlis": "Öğretmen sayısını belirlemek",
+     "dogruSolda": true,
+     "tabela": "Denetim Kavramı",
+     "aciklama": "Çağdaş denetim kontrol ve hata aramaktan çok rehberlik ve gelişime odaklanır; asıl amaç öğretimin geliştirilmesidir.",
+     "yanlisNeden": "Öğretmen sayısı norm kadro işidir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Denetim, hata aramaktan öğretmeni geliştirmeye doğru evrilmiştir; klinik, geliştirici, farklılaştırılmış ve sanatsal modeller bunun örnekleridir.",
+      "**Denetim Kavramı**\n\n**Denetim**, örgütün amaçlarına uygun işleyip işlemediğinin belirlenmesi ve geliştirilmesi sürecidir. Eğitimde denetimin amacı **öğretimin niteliğini geliştirmek**tir; yalnızca hata aramak değildir. Denetim sürecinin aşamaları: **durum saptama, değerlendirme, düzeltme, geliştirme.**"
+     ]
+    },
+    {
+     "id": "q02",
+     "olay": "Eğitim denetimi; var olan durumun belirlenmesi, bu durumun ölçütlere göre yorumlanması, aksaklıkların giderilmesi ve sistemin daha ileri bir düzeye taşınması gibi aşamalardan oluşan bir süreçtir.",
+     "soru": "Denetim sürecinin aşamaları hangisinde doğru sırayla verilmiştir?",
+     "dogru": "Durum saptama, değerlendirme, düzeltme, geliştirme",
+     "yanlis": "Değerlendirme, durum saptama, geliştirme, düzeltme",
+     "dogruSolda": false,
+     "tabela": "Denetim Kavramı",
+     "aciklama": "Denetim durum saptama ile başlar, değerlendirme ve düzeltme ile sürer, geliştirme ile tamamlanır.",
+     "yanlisNeden": "Değerlendirme durum saptamadan önce gelemez."
+    },
+    {
+     "id": "q17",
+     "olay": "Bir ilçede yapılan denetimlerde denetçilerin, hataları tespit edip raporlamaktan çok öğretmenlerin sınıf içi uygulamalarını iyileştirmeye yönelik rehberlik yapmaları istenmektedir.",
+     "soru": "Bu uygulama, çağdaş anlayışa göre eğitim denetiminin aşağıdaki temel amaçlarından hangisini yansıtmaktadır?",
+     "dogru": "Öğretimin niteliğini geliştirmek",
+     "yanlis": "Okulun kaynak kullanımını denetlemek",
+     "dogruSolda": true,
+     "tabela": "Denetim Kavramı",
+     "aciklama": "Denetim hata arayıp cezalandırmak sanılır; çağdaş denetimin amacı öğretimin niteliğini geliştirmektir.",
+     "yanlisNeden": "Kapsam kaydırıldı: Kaynak denetimi malî denetimin konusudur."
+    },
+    {
+     "id": "q21",
+     "olay": "I. Kurum düzeyinde denetim ve rehberlik Maarif müfettişlerince yürütülür.\nII. Öğretmenlerin derslerinin izlenmesi ve rehberlik görevi okul müdürlerine verilmiştir.\nIII. Denetimin temel amacı hata bulup cezalandırmaktır.",
+     "soru": "Türkiye'de eğitim denetimiyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "I ve III",
+     "dogruSolda": true,
+     "tabela": "Denetim Kavramı",
+     "aciklama": "Eğitimde denetimin amacı öğretimin niteliğini geliştirmektir; yalnız hata aramak değildir."
+    },
+    {
+     "id": "q03",
+     "olay": "Bir müdür yardımcısı, bir öğretmenle önceden görüşerek gözlenecek ders için birlikte hedefler belirlemiş, dersi gözlemiş ve ardından elde ettiği verileri öğretmenle eşit düzeyde, yüz yüze tartışmıştır. Süreç boyunca odak noktası öğretmenin sınıf içi öğretim davranışları olmuştur.",
+     "soru": "Bu uygulama aşağıdaki denetim modellerinden hangisine uygundur?",
+     "dogru": "Klinik denetim",
+     "yanlis": "Sanatsal denetim",
+     "dogruSolda": false,
+     "tabela": "Klinik denetim",
+     "aciklama": "Klinik denetim, sınıf içi gözleme dayanan, denetmen ile öğretmen arasında yüz yüze iş birliği gerektiren döngüsel bir modeldir.",
+     "yanlisNeden": "Sanatsal denetim öğretimi sanat olarak görür.",
+     "anlat": [
+      "**Denetim Yaklaşımları**\n\n• **Geleneksel (teftiş) yaklaşım**: Kurallara uygunluğu kontrol, hata arama, otoriter tutum\n• **Bilimsel denetim**: Verilere ve ölçülebilir sonuçlara dayanma; Taylor'ın etkisi\n• **İnsancıl (demokratik) denetim**: İnsan ilişkileri, iş birliği, katılım\n• **Klinik denetim** (Goldhammer, Cogan): Sınıf içi öğretimi **gözlem ve yüz yüze görüşmelerle** geliştirme; öğretmenle **meslektaş** ilişkisi"
+     ]
+    },
+    {
+     "id": "q09",
+     "olay": "Bir denetim anlayışında öğretmenin performansı ölçülebilir göstergelerle değerlendirilmekte, önceden belirlenmiş standartlara uygunluk aranmakta ve verimlilik ön planda tutulmaktadır.",
+     "soru": "Bu denetim anlayışı aşağıdaki kuramlardan hangisinin etkisindedir?",
+     "dogru": "Klasik kuram (bilimsel yönetim)",
+     "yanlis": "İnsan ilişkileri kuramı",
+     "dogruSolda": true,
+     "tabela": "Denetim Yaklaşımları",
+     "aciklama": "Bilimsel denetim, Taylor'ın bilimsel yönetim anlayışının etkisiyle ölçme, standart ve verimliliği öne çıkarır.",
+     "yanlisNeden": "İnsan ilişkileri kuramı verimlilikten çok insana bakar."
+    },
+    {
+     "id": "q12",
+     "olay": "Geleneksel teftiş anlayışı, çağdaş denetim yaklaşımları ortaya çıkmadan önce okullarda yaygın olarak uygulanmıştır.",
+     "soru": "Hangisi geleneksel teftişin özelliklerinden biridir?",
+     "dogru": "Hata arama ve kontrol etmeye odaklanması",
+     "yanlis": "Öğretmenin gelişim düzeyini dikkate alması",
+     "dogruSolda": false,
+     "tabela": "Denetim Yaklaşımları",
+     "aciklama": "Geleneksel teftiş kontrol ve hata aramaya, emir-komuta ilişkisine dayanır. Diğer seçenekler çağdaş denetimin özellikleridir.",
+     "yanlisNeden": "Gelişim düzeyine bakmak Glickman'ın yaklaşımıdır."
+    },
+    {
+     "id": "q14",
+     "olay": "Bir müdür yardımcısı, bir öğretmenin dersini gözlemlemeden önce onunla görüşüp gözlem odağını birlikte belirlemiş; dersten sonra da elde edilen verileri öğretmenle değerlendirerek öğretimi geliştirmek için birlikte plan yapmıştır.",
+     "soru": "Bu uygulama aşağıdaki denetim modellerinden hangisine uygundur?",
+     "dogru": "Klinik denetim",
+     "yanlis": "Sanatsal denetim",
+     "dogruSolda": false,
+     "tabela": "Klinik denetim",
+     "aciklama": "Geleneksel teftiş hata arar; gözlem öncesi ve sonrası görüşmelerle öğretimi geliştiren model klinik denetimdir (Goldhammer, Cogan).",
+     "yanlisNeden": "Benzer model: Sanatsal denetim sınıfı bir eleştirmen gözüyle betimler."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Denetim Yaklaşımları",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q05",
+     "olay": "Bir okul müdürü, öğretmenlerini soyut düşünme ve mesleğe adanmışlık düzeylerine göre gruplandırmış; her gruba yönlendirici, iş birlikçi ya da yönlendirici olmayan farklı bir denetim yaklaşımı uygulamıştır.",
+     "soru": "Müdürün uyguladığı gelişimsel denetim modeli aşağıdaki kuramcılardan hangisine aittir?",
+     "dogru": "Glickman",
+     "yanlis": "Glatthorn",
+     "dogruSolda": false,
+     "tabela": "Glickman",
+     "aciklama": "Gelişimsel denetim Glickman'a aittir. Öğretmenin soyut düşünme ve adanmışlık düzeyine göre yönlendirici, iş birlikçi veya yönlendirici olmayan yaklaşım seçilir.",
+     "yanlisNeden": "Glatthorn farklılaştırılmış denetimle bilinir.",
+     "anlat": [
+      "**Denetim Yaklaşımları**\n\n• **Geliştirici denetim** (Glickman): Öğretmenin **gelişim düzeyine** göre **yönlendirici, iş birlikçi veya yönlendirici olmayan** yaklaşım seçimi\n• **Farklılaştırılmış denetim** (Glatthorn): Öğretmene **seçenek** sunma: yoğun geliştirme, iş birlikli mesleki gelişim (akran), öz yönelimli gelişim, yönetsel izleme\n• **Sanatsal denetim** (Eisner): Öğretimi bir sanat olarak görme; **eğitsel eleştiri** ve \"uzmanlık\""
+     ]
+    },
+    {
+     "id": "q06",
+     "olay": "Bir okulda soyut düşünme ve mesleğe adanmışlık düzeyi yüksek, kendi öğretimini sürekli sorgulayan ve geliştiren deneyimli bir öğretmen bulunmaktadır.",
+     "soru": "Glickman'a göre okul müdürünün bu öğretmene uygulaması gereken denetim yaklaşımı hangisidir?",
+     "dogru": "Yönlendirici olmayan",
+     "yanlis": "Yönlendirici",
+     "dogruSolda": false,
+     "tabela": "Yönlendirici olmayan",
+     "aciklama": "Gelişim düzeyi yüksek öğretmene yönlendirici olmayan yaklaşım uygulanır; öğretmen kendi kararını verir, denetmen dinler ve destekler.",
+     "yanlisNeden": "Yönlendirici yaklaşım gelişim düzeyi düşük öğretmen içindir."
+    },
+    {
+     "id": "q07",
+     "olay": "Bir okul müdürü yıl başında öğretmenlere klinik denetim, iş birlikli mesleki gelişim ve kendini yönlendirerek gelişim gibi seçenekler sunmuş; her öğretmenin kendisine uygun denetim biçimini seçmesine olanak tanımıştır.",
+     "soru": "Bu uygulama aşağıdaki denetim modellerinden hangisine uygundur?",
+     "dogru": "Farklılaştırılmış denetim",
+     "yanlis": "Gelişimsel denetim",
+     "dogruSolda": false,
+     "tabela": "Farklılaştırılmış denetim",
+     "aciklama": "Glatthorn'un farklılaştırılmış denetiminde yoğun gelişim, iş birlikli mesleki gelişim, kendini yönlendirerek gelişim ve yönetici izlemesi seçenekleri sunulur.",
+     "yanlisNeden": "Gelişimsel denetimde yaklaşımı denetmen seçer."
+    },
+    {
+     "id": "q08",
+     "olay": "Bir denetmen, öğretmenin dersini bir sanat eleştirmeni gibi gözlemlemekte; sınıftaki olayların ince ayrıntılarını fark etmek için \"eğitsel uzmanlık\" birikimini, gözlemlerini öğretmene betimlemek ve yorumlamak için de \"eğitsel eleştiri\" becerisini kullanmaktadır.",
+     "soru": "Bu denetmenin yaklaşımı hangisidir?",
+     "dogru": "Sanatsal denetim",
+     "yanlis": "Bilimsel denetim",
+     "dogruSolda": false,
+     "tabela": "Sanatsal denetim",
+     "aciklama": "Eisner'in sanatsal (estetik) denetimi öğretimi bir sanat olarak görür ve eğitsel uzmanlık ile eğitsel eleştiri kavramlarına dayanır.",
+     "yanlisNeden": "Bilimsel denetim ölçülebilir standartlara dayanır."
+    },
+    {
+     "id": "q10",
+     "olay": "Glatthorn'un Farklılaştırılmış Denetim Modeli'nde öğretmenlerin gereksinimlerine göre farklı seçenekler sunulur. Bir okula göreve yeni başlamış ve yoğun desteğe ihtiyaç duyan bir öğretmen bulunmaktadır.",
+     "soru": "Bu öğretmen için en uygun seçenek hangisidir?",
+     "dogru": "Yoğun gelişim",
+     "yanlis": "İş birlikli mesleki gelişim",
+     "dogruSolda": false,
+     "tabela": "Yoğun gelişim",
+     "aciklama": "Yoğun gelişim seçeneği klinik denetime benzer ve özellikle yeni, desteğe ihtiyaç duyan öğretmenler için uygundur.",
+     "yanlisNeden": "İş birlikli mesleki gelişim akranlarla çalışmadır."
+    },
+    {
+     "id": "q13",
+     "olay": "Bir okul müdürü, öğretmenlerin derslerine önceden haber vermeden kısa ve sık ziyaretler yaparak okuldaki öğretim çalışmalarını genel olarak izlemektedir.",
+     "soru": "Bu uygulama Glatthorn'un Farklılaştırılmış Denetim Modeli'ndeki seçeneklerden hangisine uygundur?",
+     "dogru": "Yönetici izlemesi",
+     "yanlis": "Klinik denetim",
+     "dogruSolda": false,
+     "tabela": "Yönetici izlemesi",
+     "aciklama": "Yönetici izlemesi, yöneticinin kısa ve sık ziyaretlerle öğretimi izlemesine dayanan farklılaştırılmış denetim seçeneğidir.",
+     "yanlisNeden": "Klinik denetim ayrı bir modeldir."
+    },
+    {
+     "id": "q15",
+     "olay": "Bir okul müdürü, öğretmenin gelişim düzeyini dikkate alarak düşük düzeydeki öğretmenlere yönlendirici, orta düzeydekilere iş birlikçi, yüksek düzeydekilere ise yönlendirici olmayan bir yaklaşım uygulamaktadır.",
+     "soru": "Bu uygulama aşağıdaki denetim modellerinden hangisine dayanmaktadır?",
+     "dogru": "Geliştirici denetim (Glickman)",
+     "yanlis": "Klinik denetim (Goldhammer)",
+     "dogruSolda": false,
+     "tabela": "Denetim Yaklaşımları",
+     "aciklama": "Glatthorn öğretmene seçenek sunar; yaklaşımı öğretmenin gelişim düzeyine göre seçen Glickman'ın geliştirici denetimidir.",
+     "yanlisNeden": "Benzer model: Klinik denetim gözlem döngüsüne dayanır."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Denetim Yaklaşımları (2)",
+   "alt": "Klinik Denetimin Aşamaları, Türkiye'de Eğitim Denetimi",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q16",
+     "olay": "Bir okulda deneyimli öğretmenler kendi mesleki gelişim planlarını hazırlamayı, bazı öğretmenler meslektaşlarıyla birlikte çalışmayı, yeni öğretmenler ise yoğun rehberlik almayı tercih etmiş; müdür bu tercihlerin hepsine olanak tanımıştır.",
+     "soru": "Öğretmenlere denetim biçimi konusunda seçenek sunan bu model hangisidir?",
+     "dogru": "Farklılaştırılmış denetim (Glatthorn)",
+     "yanlis": "Geliştirici denetim (Glickman)",
+     "dogruSolda": false,
+     "tabela": "Denetim Yaklaşımları",
+     "aciklama": "Glickman'da yaklaşımı denetmen seçer; öğretmene seçenek sunan model Glatthorn'un farklılaştırılmış denetimidir.",
+     "yanlisNeden": "Rol yer değiştirdi: Glickman'da seçimi denetmen yapar."
+    },
+    {
+     "id": "q18",
+     "olay": "Bir okul müdürü, öğretmenin gelişim düzeyine göre denetim tarzını seçiyor: deneyimsiz öğretmene yönlendirici, deneyimli öğretmene yönlendirici olmayan bir yaklaşım uyguluyor.",
+     "soru": "Müdürün uyguladığı denetim modeli hangisidir?",
+     "dogru": "Geliştirici denetim (Glickman)",
+     "yanlis": "Klinik denetim (Goldhammer)",
+     "dogruSolda": false,
+     "tabela": "Denetim Yaklaşımları",
+     "aciklama": "Öğretmenin gelişim düzeyine göre tarz seçmek Glickman'ın geliştirici denetimidir. Glatthorn öğretmene seçenek sunar."
+    },
+    {
+     "id": "q19",
+     "olay": "Bir okul müdürü, öğretmenlere yoğun geliştirme, akranlarla iş birlikli gelişim ya da öz yönelimli gelişim seçeneklerinden birini seçme imkânı vermektedir.",
+     "soru": "Bu uygulama aşağıdaki denetim modellerinden hangisine aittir?",
+     "dogru": "Farklılaştırılmış denetim",
+     "yanlis": "Geliştirici denetim",
+     "dogruSolda": false,
+     "tabela": "Farklılaştırılmış denetim",
+     "aciklama": "Öğretmene seçenek sunmak Glatthorn'un farklılaştırılmış denetimidir."
+    },
+    {
+     "id": "q22",
+     "olay": "Bir denetmen, öğretimi bir sanat olarak görmekte; sınıfta gördüklerini eğitsel uzmanlık ve eğitsel eleştiri yoluyla yorumlamaktadır.",
+     "soru": "Denetmenin benimsediği denetim modeli hangisidir?",
+     "dogru": "Sanatsal denetim",
+     "yanlis": "Klinik denetim",
+     "dogruSolda": true,
+     "tabela": "Sanatsal denetim",
+     "aciklama": "Öğretimi sanat, denetimi eğitsel eleştiri olarak gören model Eisner'in sanatsal denetimidir."
+    },
+    {
+     "id": "q11",
+     "olay": "Bir okulda aynı zümredeki öğretmenler, belirli aralıklarla birbirlerinin derslerini gözlemlemekte ve gözlemlerinden sonra birbirlerine yapıcı geri bildirim vermektedir.",
+     "soru": "Bu uygulama aşağıdaki denetim türlerinden hangisine örnektir?",
+     "dogru": "Akran (meslektaş) denetimi",
+     "yanlis": "Bilimsel denetim",
+     "dogruSolda": false,
+     "tabela": "Akran (meslektaş) denetimi",
+     "aciklama": "Akran denetiminde öğretmenler iş birliği içinde birbirlerini gözler ve gelişim için geri bildirim verir.",
+     "yanlisNeden": "Bilimsel denetim standartlara uygunluğa bakar.",
+     "anlat": [
+      "**Denetim Yaklaşımları**\n\n• **Akran denetimi**: Öğretmenlerin birbirini gözlemleyip geri bildirim vermesi"
+     ]
+    },
+    {
+     "id": "q04",
+     "olay": "Goldhammer'in klinik denetim modeli, birbirini izleyen aşamalardan oluşan bir döngü biçiminde uygulanır.",
+     "soru": "Bu döngünün ilk aşaması hangisidir?",
+     "dogru": "Gözlem öncesi görüşme",
+     "yanlis": "Gözlem sonrası görüşme",
+     "dogruSolda": false,
+     "tabela": "Gözlem öncesi görüşme",
+     "aciklama": "Döngü gözlem öncesi görüşme ile başlar; ardından gözlem, analiz ve strateji, gözlem sonrası görüşme ve görüşme sonrası analiz gelir.",
+     "yanlisNeden": "Gözlem sonrası görüşme dördüncü aşamadır.",
+     "anlat": [
+      "**Klinik Denetimin Aşamaları**\n\n• **Gözlem öncesi görüşme (ön görüşme):** Gözlemin amacı ve odak noktası birlikte belirlenir.\n• **Sınıf gözlemi:** Veriler nesnel biçimde toplanır.\n• **Analiz ve strateji:** Veriler çözümlenir.\n• **Gözlem sonrası görüşme:** Sonuçlar öğretmenle paylaşılır, gelişim planı yapılır.\n• **Sonrası değerlendirme (eleştiri):** Sürecin kendisi değerlendirilir."
+     ]
+    },
+    {
+     "id": "q20",
+     "olay": "Klinik denetimde gözlemin amacı ve odak noktası, aşağıdaki aşamalardan hangisinde öğretmenle birlikte belirlenir?",
+     "soru": "",
+     "dogru": "Gözlem öncesi görüşme",
+     "yanlis": "Gözlem sonrası görüşme",
+     "dogruSolda": true,
+     "tabela": "Gözlem öncesi görüşme",
+     "aciklama": "Amaç ve odak ön görüşmede birlikte belirlenir; gelişim planı gözlem sonrası görüşmede yapılır."
+    },
+    {
+     "id": "q23",
+     "olay": "Öğretmenle birlikte planlanan, sınıf içi gözlem ve gözlem sonrası görüşmeyle yürütülen denetim modeli hangisidir?",
+     "soru": "",
+     "dogru": "Klinik denetim",
+     "yanlis": "Bilimsel denetim",
+     "dogruSolda": false,
+     "tabela": "Klinik denetim",
+     "aciklama": "Klinik denetimde ön görüşme, gözlem, analiz ve gözlem sonrası görüşme aşamaları vardır.",
+     "anlat": [
+      "**Türkiye'de Eğitim Denetimi**\n\n• Kurum düzeyinde denetim ve rehberlik **Maarif müfettişleri** tarafından yürütülür.\n• **Ders denetimi**: Öğretmenlerin derslerinin izlenmesi ve rehberlik görevi **okul müdürlerine** verilmiştir. Bu yüzden müdürün **öğretim liderliği** ve gözlem becerisi sınav açısından önemlidir.\n**Denetimin \"olmazsa olmaz\"ları** Nesnellik, sürekli olma, iş birliği, gelişime odaklanma, gizlilik ve öğretmenin onurunun korunması."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

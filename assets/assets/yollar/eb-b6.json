@@ -1,0 +1,350 @@
+{
+ "konu": "eb-b6",
+ "ad": "Ölçme ve Değerlendirme",
+ "alt": "11 anlatım, 26 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Temel Kavramlar",
+   "alt": "Ölçek Türleri",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q20",
+     "olay": "Bir öğretmen yazılı sınavda geçme notunu 50 olarak önceden belirliyor ve her öğrencinin puanını bu ölçütle karşılaştırıyor.",
+     "soru": "Öğretmenin yaptığı değerlendirme türü hangisidir?",
+     "dogru": "Ölçüt dayanaklı (mutlak) değerlendirme",
+     "yanlis": "Norm dayanaklı (bağıl) değerlendirme",
+     "dogruSolda": false,
+     "tabela": "Temel Kavramlar",
+     "aciklama": "Önceden belirlenmiş ölçüte göre karşılaştırma mutlak değerlendirmedir. Bağıl değerlendirmede ölçüt grubun başarısıdır.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Ölçme sayıya döker, değerlendirme ölçütle karşılaştırıp karar verir; iyi bir ölçme aracı geçerli ve güvenilirdir.",
+      "**Temel Kavramlar**\n\n• **Ölçme:** Bir niteliğin gözlenip sonucun sayı ya da sembolle ifade edilmesi.\n• **Değerlendirme:** Ölçme sonuçlarının bir **ölçütle karşılaştırılarak** karara varılması. Değerlendirme = ölçme sonucu + ölçüt + karar.\n• **Ölçüt dayanaklı (mutlak) değerlendirme:** Öğrencinin performansı önceden belirlenmiş bir **ölçütle** karşılaştırılır (ör. 50 puan geçme notu)."
+     ]
+    },
+    {
+     "id": "q08",
+     "olay": "Bir öğretmen, sınav sonunda öğrencilerin puanlarını sıraya koymuş ve en yüksek puanlı yüzde 10'luk gruba \"pekiyi\" notu vermiştir. Bir öğrencinin notu, belirlenen bir ölçüte göre değil sınıftaki diğer öğrencilerin başarısına göre belirlenmiştir.",
+     "soru": "Öğretmenin kullandığı değerlendirme yaklaşımı hangisidir?",
+     "dogru": "Norm dayanaklı",
+     "yanlis": "Ölçüt dayanaklı",
+     "dogruSolda": false,
+     "tabela": "Norm dayanaklı",
+     "aciklama": "Norm dayanaklı değerlendirmede öğrenci grubun geri kalanıyla karşılaştırılır.",
+     "yanlisNeden": "Ölçüt dayanaklı sabit ölçüte göre karar verir.",
+     "anlat": [
+      "**Temel Kavramlar**\n\n• **Norm dayanaklı (bağıl) değerlendirme:** Öğrencinin performansı **grubun performansıyla** karşılaştırılır (ör. sınıfın en iyi %10'u)."
+     ]
+    },
+    {
+     "id": "q17",
+     "olay": "Bir öğretmen notlandırmada sabit bir geçme puanı belirlememiş; her öğrencinin notunu, aldığı puanın sınıf ortalamasının ne kadar üstünde ya da altında olduğuna göre vermiştir.",
+     "soru": "Bu öğretmenin kullandığı değerlendirme yaklaşımı hangisidir?",
+     "dogru": "Norm dayanaklı (bağıl) değerlendirme",
+     "yanlis": "Ölçüt dayanaklı (bağıl) değerlendirme",
+     "dogruSolda": false,
+     "tabela": "Temel Kavramlar",
+     "aciklama": "Ölçüt dayanaklı değerlendirmede başarı önceden belirlenen ölçüte göredir; gruba göre değerlendirme norm dayanaklıdır.",
+     "yanlisNeden": "Etiket karıştırıldı: \"Ölçüt dayanaklı\" ile \"bağıl\" yanlış eşleştirilmiş."
+    },
+    {
+     "id": "q02",
+     "olay": "Bir öğretmen, fen bilimleri dersinde iki gün arasındaki hava sıcaklığı farkını santigrat derece ile karşılaştırmaktadır. Öğretmen, 20 °C'nin 10 °C'nin iki katı sıcak olduğunun söylenemeyeceğini, çünkü 0 °C'nin sıcaklığın hiç olmadığı anlamına gelmediğini vurgulamaktadır.",
+     "soru": "Santigrat derece ile yapılan bu ölçme aşağıdaki ölçek türlerinden hangisine örnektir?",
+     "dogru": "Eşit aralıklı",
+     "yanlis": "Sınıflama",
+     "dogruSolda": true,
+     "tabela": "Eşit aralıklı",
+     "aciklama": "0 °C sıcaklığın yokluğu değildir; aralıklar eşittir ama mutlak sıfır yoktur.",
+     "yanlisNeden": "Sınıflama yalnız ayırt eder.",
+     "anlat": [
+      "**Ölçek Türleri**\n\n• **Sınıflama**: Özellik: Yalnızca ayırt etme; sayı etiket işlevi görür; Örnek: Cinsiyet, okul numarası, forma numarası\n• **Sıralama**: Özellik: Büyüklük-küçüklük sırası var, aralıklar eşit değil; Örnek: Yarışma derecesi, başarı sıralaması\n• **Eşit aralıklı**: Özellik: Eşit aralıklar var, **mutlak sıfır yok**; Örnek: Santigrat sıcaklık, sınav puanı"
+     ]
+    },
+    {
+     "id": "q01",
+     "olay": "Seviye: evet\nBir ölçekte sıfır noktasının ölçülen özelliğin hiç bulunmadığını gösterdiği, bu nedenle \"iki katı\" ya da \"yarısı\" gibi oranlı yorumların yapılabildiği bilinmektedir. Örneğin 40 kg ağırlığındaki bir öğrencinin 20 kg ağırlığındaki bir öğrencinin iki katı ağırlıkta olduğu söylenebilir.",
+     "soru": "Bu özelliği taşıyan ölçek türü hangisidir?",
+     "dogru": "Oranlı",
+     "yanlis": "Likert",
+     "dogruSolda": true,
+     "tabela": "Oranlı",
+     "aciklama": "Oranlı ölçekte sıfır, ölçülen özelliğin yokluğunu gösterir (boy, ağırlık).",
+     "yanlisNeden": "Likert bir ölçek türü değil, tutum ölçme biçimidir.",
+     "anlat": [
+      "**Ölçek Türleri**\n\n• **Oranlı**: Özellik: Eşit aralık + **mutlak (gerçek) sıfır**; Örnek: Boy, kilo, uzunluk, zaman"
+     ]
+    },
+    {
+     "id": "q13",
+     "olay": "I. Okul numarası - Sınıflama ölçeği\nII. Yarışmadaki derece - Sıralama ölçeği\nIII. Ağırlık - Eşit aralıklı ölçek",
+     "soru": "Yukarıdaki ölçme örneği - ölçek türü eşleştirmelerinden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "Yalnız I",
+     "dogruSolda": true,
+     "tabela": "Ölçek Türleri",
+     "aciklama": "III yanlıştır: Ağırlıkta mutlak sıfır vardır; oranlı ölçektir.",
+     "yanlisNeden": "II de doğrudur."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Ölçek Türleri",
+   "alt": "Ölçme Aracının Nitelikleri",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q14",
+     "olay": "Bir öğretmen, sınıf termometresinde ölçülen sabah sıcaklığı 10 °C, öğle sıcaklığı 20 °C olduğunda öğrencilerine aradaki farkın 10 derece olduğunu, ancak öğle sıcaklığının sabahın iki katı olduğunun söylenemeyeceğini açıklamıştır.",
+     "soru": "Santigrat derece ile ölçülen sıcaklık aşağıdaki ölçek türlerinden hangisindedir?",
+     "dogru": "Eşit aralıklı ölçek",
+     "yanlis": "Oranlı ölçek",
+     "dogruSolda": true,
+     "tabela": "Eşit aralıklı ölçek",
+     "aciklama": "Oranlı ölçekte mutlak sıfır vardır; 0 °C sıcaklığın yokluğu olmadığı için santigrat eşit aralıklı ölçektir.",
+     "yanlisNeden": "Bir basamak yukarı: Oranlı ölçekte mutlak sıfır vardır."
+    },
+    {
+     "id": "q21",
+     "olay": "Bir okulda öğrencilerin boy uzunlukları ölçülerek kaydedilmiştir.",
+     "soru": "Bu ölçmede kullanılan ölçek türü hangisidir?",
+     "dogru": "Oranlı ölçek",
+     "yanlis": "Biçimlendirici ölçek",
+     "dogruSolda": true,
+     "tabela": "Oranlı ölçek",
+     "aciklama": "Boy, kilo ve zaman mutlak sıfır içerdiği için oranlı ölçektir. Santigrat ve sınav puanı eşit aralıklıdır."
+    },
+    {
+     "id": "q03",
+     "olay": "Bir öğretmen, öğrencilerin problem çözme becerisini ölçmek amacıyla hazırladığı sınavda soruların büyük bölümünü uzun okuma metinlerinden oluşturmuştur. Sonuçta sınav, problem çözme becerisinden çok okuduğunu anlama becerisini ölçmüştür.",
+     "soru": "Bu sınavda aşağıdaki niteliklerden hangisi sağlanamamıştır?",
+     "dogru": "Geçerlik",
+     "yanlis": "Güvenirlik",
+     "dogruSolda": false,
+     "tabela": "Geçerlik",
+     "aciklama": "Geçerlik testin amaçlanan özelliği ölçmesidir; güvenirlik ise sonuçların tutarlılığıdır.",
+     "yanlisNeden": "Güvenirlik sonuçların tutarlılığıdır; sorun tutarlılık değil, yanlış özelliğin ölçülmesidir.",
+     "anlat": [
+      "**Ölçme Aracının Nitelikleri**\n\n• **Geçerlik:** Aracın ölçmek istediği özelliği **doğru** ölçmesi. Türleri: **kapsam geçerliği** (belirtke tablosu ile), yapı geçerliği, ölçüt geçerliği.\n• **Güvenirlik:** Ölçme sonuçlarının **tutarlılığı**, hatalardan arınık olması. Yöntemler: test-tekrar test, paralel formlar, iki yarıya bölme, iç tutarlılık (KR-20, Cronbach alfa).\n• **Kullanışlılık:** Ekonomiklik, kolay uygulanma, kolay puanlanma."
+     ]
+    },
+    {
+     "id": "q12",
+     "olay": "Bir araştırmacı geliştirdiği tutum ölçeğini bir gruba uygulamış, üç hafta sonra aynı ölçeği aynı gruba yeniden uygulamış ve iki uygulamadan elde edilen puanlar arasındaki tutarlılığı incelemiştir.",
+     "soru": "Araştırmacının kullandığı güvenirlik belirleme yöntemi hangisidir?",
+     "dogru": "Test-tekrar test",
+     "yanlis": "İki yarıya bölme",
+     "dogruSolda": false,
+     "tabela": "Test-tekrar test",
+     "aciklama": "Test-tekrar test yöntemi güvenirliği zaman içindeki tutarlılıkla belirler.",
+     "yanlisNeden": "İki yarıya bölme tek uygulamada testi ikiye ayırır."
+    },
+    {
+     "id": "q26",
+     "olay": "Bir ölçme aracının ölçmek istediği özelliği başka özelliklerle karıştırmadan ölçebilmesi hangisidir?",
+     "soru": "",
+     "dogru": "Geçerlik",
+     "yanlis": "Güvenirlik",
+     "dogruSolda": true,
+     "tabela": "Geçerlik",
+     "aciklama": "Geçerlik, aracın ölçmek istediğini doğru ölçmesidir; güvenirlik tutarlılıktır."
+    },
+    {
+     "id": "q04",
+     "olay": "Bir öğretmen sınav sorularını hazırlarken ünitedeki konuları ve kazanımları dengeli biçimde temsil edebilmek için bir belirtke tablosu kullanmaktadır.",
+     "soru": "Öğretmenin bu uygulamayla öncelikle sağlamaya çalıştığı nitelik hangisidir?",
+     "dogru": "Kapsam geçerliği",
+     "yanlis": "Yordama geçerliği",
+     "dogruSolda": false,
+     "tabela": "Kapsam geçerliği",
+     "aciklama": "Belirtke tablosu kapsam geçerliğini sağlamanın temel aracıdır.",
+     "yanlisNeden": "Yordama geçerliği gelecekteki başarıyı kestirmedir.",
+     "anlat": [
+      "**Ölçme Aracının Nitelikleri**\n\n**Geçerlik-güvenirlik ilişkisi** **Güvenirlik geçerliğin ön koşuludur.** Güvenilir olmayan bir test geçerli olamaz; ama güvenilir bir test geçerli olmayabilir. Belirtke tablosu **kapsam geçerliğini** artırır."
+     ]
+    },
+    {
+     "id": "q05",
+     "olay": "Geçerlik ve güvenirlik ilişkisiyle ilgili\nI. Geçerli bir test aynı zamanda güvenilirdir.\nII. Güvenilir her test aynı zamanda geçerlidir.\nIII. Güvenirlik, geçerliğin ön koşuludur.",
+     "soru": "ifadelerinden hangileri doğrudur?",
+     "dogru": "I ve III",
+     "yanlis": "II ve III",
+     "dogruSolda": true,
+     "tabela": "Ölçme Aracının Nitelikleri",
+     "aciklama": "II seçilir; tutarlı ölçen her test istenen özelliği ölçmeyebilir. Geçerli bir test güvenilir olmak zorundadır, bu yüzden güvenirlik geçerliğin ön koşuludur; tersi doğru değildir.",
+     "yanlisNeden": "II yanlıştır, I doğrudur."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Ölçme Aracının Nitelikleri",
+   "alt": "Değerlendirme Türleri, Madde Analizi",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q11",
+     "olay": "Bir öğretmen, matematik sınavından 50 ve üzeri puan alan öğrencileri başarılı saymıştır. Öğrencilerin sınav puanlarını bu ölçütle karşılaştırarak her biri için \"başarılı\" ya da \"başarısız\" kararını vermiştir.",
+     "soru": "Hangisi bu değerlendirme sürecinin öğelerinden biri değildir?",
+     "dogru": "Belirtke tablosu",
+     "yanlis": "Ölçme sonucu",
+     "dogruSolda": true,
+     "tabela": "Belirtke tablosu",
+     "aciklama": "Değerlendirmenin öğeleri ölçme sonucu, ölçüt ve karardır. Belirtke tablosu test geliştirme aracıdır.",
+     "yanlisNeden": "Ölçme sonucu değerlendirmenin öğesidir."
+    },
+    {
+     "id": "q16",
+     "olay": "Bir öğretmen, hazırladığı testin farklı zamanlarda uygulandığında tutarlı sonuçlar verdiğini, ancak ölçmek istediği beceriyi ölçüp ölçmediğinden emin olamadığını belirtmiştir.",
+     "soru": "Geçerlik ve güvenirlik ilişkisi dikkate alındığında hangisi doğrudur?",
+     "dogru": "Geçerli bir test güvenilirdir; güvenilir bir test geçerli olmayabilir.",
+     "yanlis": "Güvenilir bir test geçerlidir; geçerli bir test güvenilir olmayabilir.",
+     "dogruSolda": false,
+     "tabela": "Ölçme Aracının Nitelikleri",
+     "aciklama": "Güvenirlik geçerliğin ön koşuludur; geçerli bir test mutlaka güvenilirdir ama tersi doğru değildir.",
+     "yanlisNeden": "Yönler yer değiştirdi: Doğru cümlenin iki yarısı ters çevrilmiş."
+    },
+    {
+     "id": "q22",
+     "olay": "I. Güvenirlik geçerliğin ön koşuludur.\nII. Güvenilir bir test her zaman geçerlidir.\nIII. Belirtke tablosu kapsam geçerliğini artırır.",
+     "soru": "Geçerlik ve güvenirlikle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "dogru": "I ve III",
+     "yanlis": "II ve III",
+     "dogruSolda": true,
+     "tabela": "Ölçme Aracının Nitelikleri",
+     "aciklama": "Güvenilir bir test geçerli olmayabilir; ama güvenilir olmayan bir test geçerli olamaz."
+    },
+    {
+     "id": "q06",
+     "olay": "Bir matematik öğretmeni, kesirler ünitesine başlamadan önce öğrencilerin bu üniteyi öğrenmek için gerekli ön bilgilere sahip olup olmadığını belirlemek amacıyla kısa bir sınav uygulamıştır.",
+     "soru": "Öğretmenin yaptığı bu değerlendirme hangisidir?",
+     "dogru": "Tanıma (tanılayıcı) değerlendirme",
+     "yanlis": "Biçimlendirme değerlendirmesi",
+     "dogruSolda": false,
+     "tabela": "Değerlendirme Türleri",
+     "aciklama": "Tanıma değerlendirmesi öğretim öncesinde hazır bulunuşluğu ve ön bilgileri belirler.",
+     "yanlisNeden": "Biçimlendirme süreç içinde yapılır.",
+     "anlat": [
+      "**Değerlendirme Türleri**\n\n• **Tanıma (tanılayıcı) / yerleştirme**: Öğretim **başında**; hazır bulunuşluk ve ön bilgileri belirleme\n• **Biçimlendirici (izleme)**: Öğretim **sürecinde**; öğrenme eksiklerini belirleyip düzeltme; **not amacı taşımaz**\n• **Düzey belirleme (özetleyici, ürünü değerlendirme)**: Öğretim **sonunda**; not verme, karar verme"
+     ]
+    },
+    {
+     "id": "q07",
+     "olay": "Bir öğretmen, ünite devam ederken her konunun sonunda kısa sınavlar yapmakta; bu sınavları not vermek için değil, öğrencilerin öğrenme eksiklerini belirleyip gidermek için kullanmaktadır.",
+     "soru": "Öğretmenin yaptığı bu değerlendirme hangisidir?",
+     "dogru": "Biçimlendirme (izleme)",
+     "yanlis": "Düzey belirleme",
+     "dogruSolda": false,
+     "tabela": "Biçimlendirme (izleme)",
+     "aciklama": "Biçimlendirme değerlendirmesi süreçte yapılır ve eksikleri gidermeye yöneliktir.",
+     "yanlisNeden": "Düzey belirleme not vermeye yöneliktir."
+    },
+    {
+     "id": "q25",
+     "olay": "Bir öğretmen ünite ilerlerken kısa izleme testleri uygulamakta ve öğrencilerin eksik öğrenmelerini belirleyip hemen tamamlatmaktadır.",
+     "soru": "Öğretmenin yaptığı değerlendirme türü hangisidir?",
+     "dogru": "Biçimlendirme (izleme) değerlendirmesi",
+     "yanlis": "Düzey belirleme değerlendirmesi",
+     "dogruSolda": true,
+     "tabela": "Değerlendirme Türleri",
+     "aciklama": "Süreç içinde eksikleri belirleyip gidermeye yönelik değerlendirme biçimlendirme (izleme) değerlendirmesidir."
+    },
+    {
+     "id": "q09",
+     "olay": "Bir öğretmen 40 kişilik bir sınıfa uyguladığı testteki bir maddeyi 34 öğrencinin doğru yanıtladığını belirlemiş ve madde güçlük indeksini 0,85 olarak hesaplamıştır.",
+     "soru": "Buna göre bu maddeyle ilgili hangisi söylenebilir?",
+     "dogru": "Madde kolaydır",
+     "yanlis": "Madde çok zordur",
+     "dogruSolda": true,
+     "tabela": "Madde kolaydır",
+     "aciklama": "Madde güçlük indeksi doğru cevaplayanların oranıdır; büyüdükçe madde kolaylaşır.",
+     "yanlisNeden": "Zor madde için p küçük olurdu.",
+     "anlat": [
+      "**Madde Analizi**\n\n• **Madde güçlük indeksi (p):** Maddeyi doğru cevaplayanların oranı; 0–1 arası. **p yükseldikçe madde kolaylaşır.**\n• **Ayırt edicilik indeksi (r veya D):** Maddenin başarılı ve başarısız öğrencileri ayırma gücü; **0,40 ve üzeri çok iyi**, 0,20'nin altı düzeltilmeli ya da atılmalı."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Madde Analizi",
+   "alt": "İstatistik Yorumları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q10",
+     "olay": "Bir öğretmen madde analizi sonucunda bir maddenin ayırt edicilik indeksini 0,15 olarak bulmuştur. Bu maddeyi başarılı ve başarısız öğrenciler hemen hemen aynı oranda doğru yanıtlamıştır.",
+     "soru": "Bu madde için verilecek en uygun karar hangisidir?",
+     "dogru": "Madde düzeltilmeli ya da testten çıkarılmalıdır",
+     "yanlis": "Madde çok iyidir, aynen kullanılmalıdır",
+     "dogruSolda": true,
+     "tabela": "Madde Analizi",
+     "aciklama": "0,19 ve altındaki ayırt edicilik çok düşüktür; madde testten çıkarılmalıdır (0,20-0,29 arası düzeltilerek kullanılabilir).",
+     "yanlisNeden": "Ayırt etmeyen madde iyi değildir."
+    },
+    {
+     "id": "q15",
+     "olay": "Madde güçlük indeksi (p), bir maddeyi doğru yanıtlayan öğrenci sayısının maddeyi yanıtlayan toplam öğrenci sayısına oranıdır.",
+     "soru": "Buna göre bir maddenin güçlük indeksinin (p) artması, o madde için hangisini gösterir?",
+     "dogru": "Kolaylaşır",
+     "yanlis": "Zorlaşır",
+     "dogruSolda": false,
+     "tabela": "Kolaylaşır",
+     "aciklama": "Adı \"güçlük\" olduğu için zorlaşır sanılır; p doğru cevaplayanların oranıdır, arttıkça madde kolaylaşır.",
+     "yanlisNeden": "Ad tuzağı: \"Güçlük\" kelimesi yüzünden ters yorum yapılmış."
+    },
+    {
+     "id": "q24",
+     "olay": "Bir sınav maddesinin güçlük indeksi (p) 0,85 olarak hesaplanmıştır.",
+     "soru": "Bu madde için hangisi söylenebilir?",
+     "dogru": "Öğrencilerin çoğunun doğru cevapladığı kolay bir maddedir",
+     "yanlis": "Öğrencilerin çoğunun yanlış cevapladığı zor bir maddedir",
+     "dogruSolda": true,
+     "tabela": "Madde Analizi",
+     "aciklama": "p doğru cevaplayanların oranıdır; p yükseldikçe madde kolaylaşır."
+    },
+    {
+     "id": "q18",
+     "olay": "Bir okulda öğrencilerin günlük kitap okuma süreleri ile Türkçe dersi başarı puanları arasında pozitif yönlü bir korelasyon bulunmuştur.",
+     "soru": "Buna göre aşağıdaki yorumlardan hangisi kesinlikle yapılamaz?",
+     "dogru": "Değişkenlerden biri diğerinin nedenidir",
+     "yanlis": "Bir değişken arttıkça diğeri de artma eğilimindedir",
+     "dogruSolda": true,
+     "tabela": "İstatistik Yorumları",
+     "aciklama": "Korelasyon ilişkinin yönünü ve gücünü gösterir ama neden-sonuç ilişkisi kurmaz.",
+     "yanlisNeden": "Doğru yorum: Pozitif korelasyon birlikte artma eğilimidir.",
+     "anlat": [
+      "**İstatistik Yorumları**\n\n• **Korelasyon katsayısı** iki değişken arasındaki ilişkiyi gösterir; **-1 ile +1** arasındadır. İşaret ilişkinin **yönünü**, büyüklük **gücünü** gösterir. Pozitif ilişkide biri artarken diğeri de artma **eğilimindedir**.\n• **Korelasyon neden-sonuç göstermez.** \"Tutum azaldığı için başarı düştü\" gibi bir neden-sonuç yorumu korelasyondan çıkarılamaz."
+     ]
+    },
+    {
+     "id": "q19",
+     "olay": "Bir öğretmenin hazırladığı sınavın çok kolay olduğu ve öğrencilerin büyük çoğunluğunun yüksek puan aldığı görülmüştür.",
+     "soru": "Bu sınavdan elde edilen puanların dağılımı hangisi gibi olur?",
+     "dogru": "Sola (negatif) çarpık",
+     "yanlis": "Sağa (pozitif) çarpık",
+     "dogruSolda": false,
+     "tabela": "Sola (negatif) çarpık",
+     "aciklama": "Kolay sınavda puanlar yüksek uçta toplanır ve kuyruk sola uzanır; bu sola (negatif) çarpık dağılımdır.",
+     "yanlisNeden": "Yön ters çevrildi: Sağa çarpık zor sınavın dağılımıdır; en çok düşülen şık budur.",
+     "anlat": [
+      "**İstatistik Yorumları**\n\n• **Merkezî eğilim:** aritmetik ortalama, ortanca (medyan), tepe değer (mod). **Yayılım:** ranj, standart sapma; standart sapma büyükse grup **heterojendir**.\n• **Çarpıklık:** Sınav **kolaysa** puanlar yüksekte toplanır ve dağılım **sola (negatif) çarpık** olur; sınav **zorsa** dağılım **sağa (pozitif) çarpık** olur.\nSakın düşme: \"Kesinlikle doğrudur\" diye sorulan korelasyon sorusunda neden-sonuç içeren yorum yanlıştır."
+     ]
+    },
+    {
+     "id": "q23",
+     "olay": "Bir öğretmen çok kolay bir sınav yapıyor ve öğrencilerin çoğu yüksek puan alıyor.",
+     "soru": "Bu sınavın puan dağılımı için hangisi söylenebilir?",
+     "dogru": "Sola (negatif) çarpıktır",
+     "yanlis": "Sağa (pozitif) çarpıktır",
+     "dogruSolda": true,
+     "tabela": "Sola (negatif) çarpıktır",
+     "aciklama": "Kolay sınavda puanlar yüksekte toplanır, dağılım sola (negatif) çarpık olur. Kolay maddede güçlük indeksi (p) yüksektir."
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

@@ -1,0 +1,405 @@
+{
+ "konu": "mev-b20",
+ "ad": "Derece-Kademe, Aylıklar ve Görevden Ayrılma",
+ "alt": "9 anlatım, 20 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Derece ve Kademe",
+   "alt": "Aylıklar, Görevden Ayrılma",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q19",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre kademe ilerlemesi için memurun bulunduğu kademede çalışmış olması gereken en kısa süre hangisidir?",
+     "soru": "",
+     "dogru": "1 yıl",
+     "yanlis": "3 yıl",
+     "dogruSolda": false,
+     "tabela": "1 yıl",
+     "aciklama": "Kademe ilerlemesi için bulunduğu kademede en az bir yıl çalışmış olmak ve derecesinde ilerleyebileceği bir kademe bulunması gerekir.",
+     "yanlisNeden": "Üç yıl derece yükselmesi için aranır.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Derece ve kademe ilerlemesi, aylık ve görevden ayrılma; 10 gün kesintisiz gelmeyen çekilmiş sayılır.",
+      "**Derece ve Kademe**\n\n• 657 sayılı Kanunda memur kadroları **15 derece** üzerinden düzenlenir; **1. derece en yüksek**, 15. derece en düşük derecedir. Her derece içinde **kademeler** bulunur.\n• **Kademe ilerlemesi:** Memur, bulunduğu kademede **1 yıl** çalışmış olmak şartıyla, her yıl bir üst kademeye ilerler."
+     ]
+    },
+    {
+     "id": "q20",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre Devlet memurlarının aylık derecelerinden en yükseği hangisidir?",
+     "soru": "",
+     "dogru": "1. derece",
+     "yanlis": "1. derecenin 9. kademesi",
+     "dogruSolda": false,
+     "tabela": "1. derece",
+     "aciklama": "Büyük sayı yüksek derece sanılır; derecelerde en yükseği 1, en düşüğü 15'tir.",
+     "yanlisNeden": "Kavram karıştırıldı: Soru dereceyi soruyor; kademe ayrı bir kavramdır."
+    },
+    {
+     "id": "q22",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre dört yıllık yükseköğrenim mezunu bir öğretmenin memurluğa başlayacağı derece ve kademe hangisidir?",
+     "soru": "",
+     "dogru": "9. derecenin 1. kademesi",
+     "yanlis": "8. derecenin 1. kademesi",
+     "dogruSolda": true,
+     "tabela": "9. derecenin 1. kademesi",
+     "aciklama": "Dört yıllık yükseköğrenim mezunları 9/1'den başlar; 1. derece en yüksek, 15. derece en düşüktür.",
+     "anlat": [
+      "**Derece ve Kademe**\n\n• **Ödül kademesi:** **Son 8 yıl** içinde hiç disiplin cezası almayan memura, derece yükselmesinde dikkate alınmak üzere **1 kademe** ilerlemesi uygulanır.\n• **Derece yükselmesi:** Bir üst dereceye yükselmek için o derecede **boş kadro** bulunması, bulunduğu derecede **en az 3 yıl** çalışmış olması (3 kademe ilerlemesi) gibi şartlar aranır.",
+      "**Derece ve Kademe**\n\n• **Giriş derecesi:** Memurluğa girişte öğrenim durumuna göre başlangıç derece ve kademesi belirlenir; **dört yıllık yükseköğrenim** mezunları (öğretmenler dahil) **9. derecenin 1. kademesinden** başlar. Lisansüstü öğrenim kademe ilerlemesi sağlar."
+     ]
+    },
+    {
+     "id": "q21",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre memur aylıklarının ödeme zamanı hangisidir?",
+     "soru": "",
+     "dogru": "Her ayın 15'inde peşin",
+     "yanlis": "Her ayın 1'inde peşin",
+     "dogruSolda": false,
+     "tabela": "Her ayın 15'inde peşin",
+     "aciklama": "Ay sonu çeldiricidir; memur aylıkları her ayın 15'inde peşin ödenir.",
+     "yanlisNeden": "Gün değiştirildi: 15 yerine 1 yazılmış.",
+     "anlat": [
+      "**Aylıklar**\n\n• Memurlara aylıkları **her ayın 15'inde peşin** olarak ödenir.\n• Aylık, **gösterge**, **ek gösterge** ve **aylık katsayısı** ile hesaplanır; kıdem aylığı, yan ödemeler ve tazminatlar ayrıca ödenir.\n• Ölüm hâlinde, peşin ödenmiş aylık **geri alınmaz**.\n• **Öğretmenlere** haftalık zorunlu ders saatinin üzerinde verdikleri dersler için **ek ders ücreti** ödenir (md. 176 ve ilgili karar)."
+     ]
+    },
+    {
+     "id": "q24",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre ay içinde ölen memura peşin ödenmiş olan aylıkla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Geri alınmaz",
+     "yanlis": "Yarısı geri alınır",
+     "dogruSolda": false,
+     "tabela": "Geri alınmaz",
+     "aciklama": "Aylık her ayın 15'inde peşin ödenir ve ölüm hâlinde peşin ödenmiş aylık geri alınmaz."
+    },
+    {
+     "id": "q02",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre izinsiz ve kabul edilebilir bir mazereti olmaksızın görevini kesintisiz olarak aşağıdaki sürelerin hangisi kadar terk eden memur çekilme isteğinde bulunmuş sayılır?",
+     "soru": "",
+     "dogru": "10",
+     "yanlis": "15",
+     "dogruSolda": true,
+     "tabela": "10",
+     "aciklama": "Görevin izinsiz ve mazeretsiz terk edilmesi ve bunun kesintisiz 10 gün sürmesi hâlinde, yazılı başvuru aranmadan çekilme isteğinde bulunulmuş sayılır.",
+     "yanlisNeden": "15 gün değil.",
+     "anlat": [
+      "**Görevden Ayrılma**\n\n• **İstifa (md. 94)**: Memur yazılı olarak istifa eder; ancak **yerine atanan kişi gelinceye kadar** görevine devam eder; bu süre **en fazla 1 ay**dır\n• **Çekilmiş sayılma (md. 94)**: Kurumunca kabul edilebilir bir mazereti olmaksızın **görevini terk eden** veya **izinsiz ya da kesintisiz 10 gün** görevine gelmeyen memur **çekilmiş (müstafi) sayılır**"
+     ]
+    },
+    {
+     "id": "q04",
+     "olay": "Bir memur, kurumuna dilekçe vererek memurluktan çekilmek istediğini bildirmiştir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu memurla ilgili hangisi doğrudur?",
+     "dogru": "Yerine atanan gelinceye veya isteği kabul edilinceye kadar görevine devam eder.",
+     "yanlis": "Çekilme isteği kabul edilmezse memur en az 3 ay daha çalışmak zorundadır.",
+     "dogruSolda": false,
+     "tabela": "Görevden Ayrılma",
+     "aciklama": "Çekilmek isteyen memur, yerine atanan gelinceye veya isteği kabul edilinceye kadar görevine devam eder. Yerine atanan 1 aya kadar gelmezse veya vekil atanmazsa üstüne haber vererek ayrılabilir.",
+     "yanlisNeden": "Üç ay çalışma zorunluluğu yoktur."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Görevden Ayrılma",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q10",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre çekilme isteğinde bulunan memurun, yerine atanan kişi gelmezse üstüne haber vererek görevini bırakabilmesi için beklemesi gereken en uzun süre hangisidir?",
+     "soru": "",
+     "dogru": "1 ay",
+     "yanlis": "10 gün",
+     "dogruSolda": true,
+     "tabela": "1 ay",
+     "aciklama": "Yerine atanan kimse bir aya kadar gelmez veya yerine vekil atanmazsa memur üstüne haber vererek görevini bırakabilir.",
+     "yanlisNeden": "On gün devamsızlık süresidir."
+    },
+    {
+     "id": "q15",
+     "olay": "Bir memur, özürsüz olarak kesintisiz 10 gün görevine gelmemiştir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu memur hakkında yapılacak işlem ve memurun yeniden memurluğa dönebilmesi için geçmesi gereken süre hangisinde doğru olarak verilmiştir?",
+     "dogru": "Çekilmiş sayılır - 1 yıl geçmeden dönemez",
+     "yanlis": "Çekilmiş sayılır - 6 ay geçmeden dönemez",
+     "dogruSolda": true,
+     "tabela": "Görevden Ayrılma",
+     "aciklama": "Kesintisiz 10 gün ile bir yılda toplam 20 gün karıştırılır. Kesintisiz 10 gün gelmeyen memur disiplin cezası almaz, çekilmiş sayılır ve 1 yıl geçmeden dönemez.",
+     "yanlisNeden": "Altı ay usulüne uygun çekilenler içindir."
+    },
+    {
+     "id": "q03",
+     "olay": "Bir öğretmen, izinsiz ve kabul edilebilir bir mazereti olmaksızın görevini kesintisiz 10 gün terk ettiği için çekilmiş sayılmıştır.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu öğretmenin yeniden Devlet memurluğuna alınabilmesi için geçmesi gereken süre hangisidir?",
+     "dogru": "1 yıl",
+     "yanlis": "3 yıl",
+     "dogruSolda": true,
+     "tabela": "1 yıl",
+     "aciklama": "Çekilmiş sayılanlar 1 yıl geçmeden memurluğa alınamaz. Kurallara uygun çekilenlerde bu süre 6 ay, devir-teslim yapmadan ayrılanlarda 3 yıldır.",
+     "yanlisNeden": "Üç yıl devir-teslim yapmadan ayrılanlar içindir.",
+     "anlat": [
+      "**Görevden Ayrılma**\n\n• **Yeniden atanma (md. 97)**: **Çekilen** memurlar **6 ay**, **çekilmiş sayılanlar** ise **1 yıl** geçmedikçe tekrar memurluğa atanamaz\n• **Emeklilik ve yaş haddi**: Memurluk; emeklilik, yaş haddi, ölüm, devlet memurluğundan çıkarma cezası gibi hâllerde sona erer"
+     ]
+    },
+    {
+     "id": "q09",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre hangisi memurluğu sona erdiren hâllerden biri değildir?",
+     "soru": "",
+     "dogru": "Aylıksız izne ayrılma",
+     "yanlis": "Emekliye ayrılma",
+     "dogruSolda": false,
+     "tabela": "Aylıksız izne ayrılma",
+     "aciklama": "Memurluk; memurluktan çıkarılma, şartların kaybı veya sonradan anlaşılması, çekilme, emeklilik ve ölüm hâllerinde sona erer. Aylıksız izin memurluğu sona erdirmez.",
+     "yanlisNeden": "Emeklilik memurluğu sona erdirir."
+    },
+    {
+     "id": "q11",
+     "olay": "Devir ve teslim yükümlülüğü bulunan bir okul müdürü, bu yükümlülüğünü yerine getirmeden görevinden ayrılmıştır.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu kişinin yeniden Devlet memurluğuna alınabilmesi için geçmesi gereken süre hangisidir?",
+     "dogru": "3 yıl",
+     "yanlis": "1 yıl",
+     "dogruSolda": true,
+     "tabela": "3 yıl",
+     "aciklama": "Olağanüstü hâldeki \"hiçbir surette\" kuralı buraya taşınır. Olağan dönemde devir-teslim yapmadan ayrılan 3 yıl geçmeden yeniden memur olamaz.",
+     "yanlisNeden": "Bir yıl çekilmiş sayılanlar içindir."
+    },
+    {
+     "id": "q12",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre kurallara uygun olarak memurluktan çekilen bir kişinin yeniden memur olabilmesi için geçmesi gereken süre hangisidir?",
+     "soru": "",
+     "dogru": "6 ay",
+     "yanlis": "1 yıl",
+     "dogruSolda": true,
+     "tabela": "6 ay",
+     "aciklama": "Usulüne uygun çekilenler altı ay geçmeden Devlet memurluğuna alınamaz.",
+     "yanlisNeden": "Bir yıl çekilmiş sayılanlar içindir."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Görevden Ayrılma (2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q16",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre çekilme isteğinde bulunan memurun yerine atanan kişi gelmezse memurun en az ne kadar süre görevine devam ettikten sonra üstüne haber vererek görevini bırakabileceği ve bu şekilde ayrılan memurun ne kadar süre geçmeden yeniden memur olamayacağı sırasıyla hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "1 ay - 6 ay",
+     "yanlis": "1 ay - 1 yıl",
+     "dogruSolda": true,
+     "tabela": "1 ay - 6 ay",
+     "aciklama": "Bir ay beklemeden ayrılanlara 1 yıl uygulanır. Bir ay bekleyip kurallara uygun ayrılan memur ise 6 ay geçmeden yeniden memur olamaz.",
+     "yanlisNeden": "Bir yıl çekilmiş sayılanlar içindir."
+    },
+    {
+     "id": "q17",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre devir ve teslimle yükümlü olup bu işlemleri tamamlamadan görevini bırakan Devlet memurlarının yeniden Devlet memurluğuna alınabilmesi için geçmesi gereken süre hangisidir?",
+     "soru": "",
+     "dogru": "3 yıl",
+     "yanlis": "1 yıl",
+     "dogruSolda": true,
+     "tabela": "3 yıl",
+     "aciklama": "Usulüne uygun çekilenler 6 ay, yerine geleni beklemeden çekilenler 1 yıl, devir-teslim zorunluluğu olup devir yapmadan ayrılanlar ise 3 yıl geçmeden yeniden devlet memurluğuna alınamazlar.",
+     "yanlisNeden": "Başka hükümden sayı alındı: 1 yıl yerine geleni beklemeden çekilenler içindir."
+    },
+    {
+     "id": "q23",
+     "olay": "Kendi isteğiyle memurluktan çekilen bir öğretmen, yeniden memurluğa atanmak istemektedir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu öğretmenin yeniden atanabilmesi için geçmesi gereken en az süre hangisidir?",
+     "dogru": "6 ay",
+     "yanlis": "3 ay",
+     "dogruSolda": true,
+     "tabela": "6 ay",
+     "aciklama": "Çekilen 6 ay, çekilmiş sayılan 1 yıl bekler."
+    },
+    {
+     "id": "q05",
+     "olay": "Olağanüstü hâl ilan edilen bir bölgede görev yapan bir memur, çekilme isteği kabul edilmeden ve yerine atanan kişi gelmeden görevini bırakmıştır.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu memurla ilgili hangisi doğrudur?",
+     "dogru": "Hiçbir surette Devlet memurluğuna alınamaz",
+     "yanlis": "1 yıl sonra yeniden memur olabilir",
+     "dogruSolda": true,
+     "tabela": "Görevden Ayrılma",
+     "aciklama": "Olağanüstü hâl, seferberlik, savaş veya afet bölgelerinde md. 96'ya aykırı olarak görevini bırakanlar hiçbir surette Devlet memurluğuna alınamaz.",
+     "yanlisNeden": "Bir yıl çekilmiş sayılanlar içindir.",
+     "anlat": [
+      "**Görevden Ayrılma**\n\n**Çekilmiş sayılma ile disiplin** **İzinsiz ve kesintisiz 10 gün** göreve gelmemek → **çekilmiş sayılma** (657 md. 94). Daha kısa süreli özürsüz devamsızlıklar ise **disiplin** hükümlerine göre değerlendirilir (bkz. Cilt 1).\n• Olağanüstü hâl, seferberlik, savaş veya afet bölgelerinde **md. 96'ya aykırı olarak görevini bırakanlar** **hiçbir surette** Devlet memurluğuna alınamaz."
+     ]
+    },
+    {
+     "id": "q14",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre olağan dönemde devir ve teslimle yükümlü bir okul müdürü bu işlemi yapmadan görevinden çekilirse (I); olağanüstü hâlde bir memur, yerine atanan gelmeden görevini bırakırsa (II) yeniden Devlet memurluğuna alınamaz.",
+     "soru": "Bu ifadede boş bırakılan yerlere sırasıyla hangisi getirilmelidir?",
+     "dogru": "3 yıl geçmeden - hiçbir surette",
+     "yanlis": "1 yıl geçmeden - 3 yıl geçmeden",
+     "dogruSolda": true,
+     "tabela": "Görevden Ayrılma",
+     "aciklama": "İki madde yan yana sorulur. Devir-teslim yapmadan ayrılan 3 yıl geçmeden dönemez; olağanüstü hâlde görevini bırakan ise hiçbir surette yeniden memur olamaz.",
+     "yanlisNeden": "Bir yıl çekilmiş sayılanlar içindir."
+    },
+    {
+     "id": "q18",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre olağanüstü hâl, seferberlik ve savaş hâllerinde veya genel hayata müessir afetlere uğrayan yerlerde görevli Devlet memurlarından çekilme isteğinde bulunanlar, yerlerine atananlar gelip işe başlamadan görevlerini bırakırsa uygulanacak yaptırım hangisidir?",
+     "soru": "",
+     "dogru": "Hiçbir surette bir daha devlet memurluğuna alınmazlar",
+     "yanlis": "3 yıl geçmedikçe devlet memurluğuna alınmazlar",
+     "dogruSolda": true,
+     "tabela": "Görevden Ayrılma",
+     "aciklama": "657 Sayılı Kanun'un 96. ve 97. maddelerine göre olağanüstü hâl, seferberlik ve savaş hâllerinde yerine gelen başlamadan görevini bırakanlar hiçbir surette bir daha devlet memurluğuna alınmazlar.",
+     "yanlisNeden": "Başka hükümden sayı alındı: 3 yıl devir-teslim yapmadan ayrılanlar içindir."
+    },
+    {
+     "id": "q13",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre kendi isteğiyle memurluktan çekilenlerin yeniden memurluğa dönmesiyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "İki defadan fazla olmamak üzere dönebilirler",
+     "yanlis": "Yalnız bir defa dönebilirler",
+     "dogruSolda": false,
+     "tabela": "Görevden Ayrılma",
+     "aciklama": "Kendi isteğiyle çekilen veya çekilmiş sayılanlar, iki defadan fazla olmamak üzere memurluğa dönebilir.",
+     "yanlisNeden": "Bir defayla sınırlı değildir.",
+     "anlat": [
+      "**Görevden Ayrılma**\n\n• Kendi isteğiyle çekilen ya da çekilmiş sayılanlar **iki defadan fazla olmamak üzere** memurluğa dönebilir."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": [
+  {
+   "id": "e-1k4cxor",
+   "olay": "657'de kaç derece vardır, en yükseği hangisidir?",
+   "soru": "",
+   "dogru": "15 derece; 1. derece en yüksek",
+   "yanlis": "12 derece; 1. derece en yüksek",
+   "dogruSolda": false,
+   "tabela": "Derece-Kademe, Aylıklar",
+   "aciklama": "Her derecede kademeler vardır. 15. derece en düşüktür.",
+   "kart": "1k4cxor"
+  },
+  {
+   "id": "e-yi0qj7",
+   "olay": "Memur bir üst dereceye nasıl yükselir?",
+   "soru": "",
+   "dogru": "Boş kadro varsa ve o derecede en az 3 yıl çalışmışsa",
+   "yanlis": "O derecede 1 yıl çalışınca",
+   "dogruSolda": true,
+   "tabela": "Derece-Kademe, Aylıklar",
+   "aciklama": "Üç kademe ilerlemesi gerekir. Bir yıl kademe ilerlemesi içindir.",
+   "kart": "yi0qj7"
+  },
+  {
+   "id": "e-7eijpn",
+   "olay": "Dört yıllık fakülte mezunu öğretmen hangi derece ve kademeden başlar?",
+   "soru": "",
+   "dogru": "9. derece 1. kademe",
+   "yanlis": "8. derece 1. kademe",
+   "dogruSolda": false,
+   "tabela": "9. derece 1. kademe",
+   "aciklama": "Dört yıllık yükseköğrenim mezunları buradan başlar. Lisansüstü öğrenim kademe ilerlemesi sağlar.",
+   "kart": "7eijpn"
+  },
+  {
+   "id": "e-17rcnm2",
+   "olay": "Memur aylığı ne zaman ödenir?",
+   "soru": "",
+   "dogru": "Her ayın 15'inde peşin",
+   "yanlis": "Her ayın 1'inde",
+   "dogruSolda": false,
+   "tabela": "Her ayın 15'inde peşin",
+   "aciklama": "Gösterge, ek gösterge ve katsayı ile hesaplanır. Ay sonunda ödenmez.",
+   "kart": "17rcnm2"
+  },
+  {
+   "id": "e-nxhz9w",
+   "olay": "Ayın 20'sinde vefat eden memurun peşin ödenen aylığı ne olur?",
+   "soru": "",
+   "dogru": "Geri alınmaz",
+   "yanlis": "Kalan günler mirasçıdan geri alınır",
+   "dogruSolda": true,
+   "tabela": "Geri alınmaz",
+   "aciklama": "Mirasçıdan istenmez. Kıst aylık hesaplanmaz.",
+   "kart": "nxhz9w"
+  },
+  {
+   "id": "e-1egltul",
+   "olay": "Ek ders ücreti neye karşılık ödenir?",
+   "soru": "",
+   "dogru": "Zorunlu ders saatinin üstündeki derse",
+   "yanlis": "Aylığın bir parçası olarak her ay sabit",
+   "dogruSolda": true,
+   "tabela": "Derece-Kademe, Aylıklar",
+   "aciklama": "md. 176 ve karar. Aylığa dahil değildir.",
+   "kart": "1egltul"
+  },
+  {
+   "id": "e-7o8lwf",
+   "olay": "İstifa dilekçesi veren memur ne zaman ayrılabilir?",
+   "soru": "",
+   "dogru": "Yerine gelen gelene kadar en çok 1 ay devam eder",
+   "yanlis": "3 ay devam etmek zorundadır",
+   "dogruSolda": false,
+   "tabela": "Derece-Kademe, Aylıklar",
+   "aciklama": "İstifa yazılı olur; md. 94. Dilekçeyi verip hemen ayrılamaz.",
+   "kart": "7o8lwf"
+  },
+  {
+   "id": "e-7g5tzk",
+   "olay": "Mazeretsiz ve izinsiz kesintisiz 10 gün gelmeyen memur ne olur?",
+   "soru": "",
+   "dogru": "Çekilmiş (müstafi) sayılır",
+   "yanlis": "Aylıktan kesme cezası alır",
+   "dogruSolda": true,
+   "tabela": "Çekilmiş (müstafi) sayılır",
+   "aciklama": "Kabul edilebilir mazeret yoksa. Daha kısa devamsızlık disiplin konusudur.",
+   "kart": "7g5tzk"
+  },
+  {
+   "id": "e-4ef63i",
+   "olay": "Görevini mazeretsiz terk eden memur ne olur?",
+   "soru": "",
+   "dogru": "Çekilmiş sayılır",
+   "yanlis": "Kınama cezası alır",
+   "dogruSolda": true,
+   "tabela": "Çekilmiş sayılır",
+   "aciklama": "Mazeretsiz terk. Bu bir disiplin cezası değildir.",
+   "kart": "4ef63i"
+  },
+  {
+   "id": "e-aq0tp9",
+   "olay": "İstifa eden memur ne zaman yeniden atanabilir?",
+   "soru": "",
+   "dogru": "6 ay sonra",
+   "yanlis": "1 yıl sonra",
+   "dogruSolda": true,
+   "tabela": "6 ay sonra",
+   "aciklama": "md. 97. 1 yıl çekilmiş sayılanlar içindir.",
+   "kart": "aq0tp9"
+  },
+  {
+   "id": "e-u7j65u",
+   "olay": "Çekilmiş sayılan memur ne zaman yeniden atanabilir?",
+   "soru": "",
+   "dogru": "1 yıl sonra; en çok iki defa",
+   "yanlis": "6 ay sonra",
+   "dogruSolda": true,
+   "tabela": "1 yıl sonra; en çok iki defa",
+   "aciklama": "Dönüş en çok iki defa olur. 6 ay istifa edenler içindir.",
+   "kart": "u7j65u"
+  },
+  {
+   "id": "e-1keonr3",
+   "olay": "Olağanüstü hâl bölgesinde görevini bırakan memur yeniden memur olabilir mi?",
+   "soru": "",
+   "dogru": "Hiçbir surette olamaz",
+   "yanlis": "1 yıl sonra olabilir",
+   "dogruSolda": false,
+   "tabela": "Hiçbir surette olamaz",
+   "aciklama": "md. 96'ya aykırılık. Süre beklemekle düzelmez.",
+   "kart": "1keonr3"
+  }
+ ]
+}

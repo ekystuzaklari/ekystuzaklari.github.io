@@ -1,0 +1,460 @@
+{
+ "konu": "ink-b5",
+ "ad": "Hukuk ve Toplumsal Hayatta İnkılaplar",
+ "alt": "10 anlatım, 36 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Hukuk Alanında İnkılaplar",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q14",
+     "olay": "Şer'iye mahkemelerinin kaldırılmasıyla hangisi sağlanmıştır?",
+     "soru": "",
+     "dogru": "Yargı birliği",
+     "yanlis": "Ölçü birliği",
+     "dogruSolda": false,
+     "tabela": "Yargı birliği",
+     "aciklama": "Öğretim birliği seçilir; o Tevhid-i Tedrisat'ın sonucudur. 8 Nisan 1924'te şer'iye mahkemelerinin kaldırılmasıyla yargı birliği sağlandı.",
+     "yanlisNeden": "Başka düzenleme: Ölçüler Kanunu'dur.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Medeni Kanun, şapka, soyadı ve takvim gibi düzenlemelerle hukuk ve toplumsal hayat çağdaşlaştı.",
+      "**Hukuk Alanında İnkılaplar**\n\nOsmanlı'da hukuk, din kurallarına dayanan **şer'i hukuk** ile padişah iradesine dayanan **örfi hukukun** yanında Tanzimat'la gelen Batılı kanunlardan oluşan **ikili bir yapıdaydı**. Gayrimüslimler kendi cemaat mahkemelerinde yargılanıyor, yabancılar kapitülasyonlardan yararlanıyordu. Cumhuriyet, **hukuk birliğini** sağlamak ve **laik hukuk** sistemine geçmek için şu adımları attı:\n• **1924:** **Şer'iye mahkemeleri** kaldırıldı; mahkemeler birleştirildi."
+     ]
+    },
+    {
+     "id": "q01",
+     "olay": "Hukuk alanında yapılan inkılaplar çerçevesinde hazırlanan Türk Medeni Kanunu, aşağıdaki ülkelerden hangisinin medeni kanunu örnek alınarak hazırlanmıştır?",
+     "soru": "",
+     "dogru": "İsviçre",
+     "yanlis": "Almanya",
+     "dogruSolda": false,
+     "tabela": "İsviçre",
+     "aciklama": "Fransa seçilir; Medeni Kanun İsviçre'den alındı.",
+     "yanlisNeden": "Kanun karıştırıldı: Almanya Ticaret Kanunu'nun kaynağıdır.",
+     "anlat": [
+      "**Hukuk Alanında İnkılaplar**\n\n• **Türk Medeni Kanunu**: Kaynak ülke: **İsviçre**; Not: 17 Şubat 1926'da kabul, **4 Ekim 1926**'da yürürlüğe girdi\n• **Borçlar Kanunu**: Kaynak ülke: **İsviçre**; Not: 1926\n• **Ceza Kanunu**: Kaynak ülke: **İtalya**; Not: 1926\n• **Ticaret Kanunu**: Kaynak ülke: **Almanya**; Not: 1926\n**Türk Medeni Kanunu'nun getirdikleri:**\n• **Resmî nikâh** zorunlu oldu; **tek eşlilik** esas alındı."
+     ]
+    },
+    {
+     "id": "q02",
+     "olay": "Aile hukukunda köklü değişiklikler getiren Türk Medeni Kanunu aşağıdaki tarihlerin hangisinde yürürlüğe girmiştir?",
+     "soru": "",
+     "dogru": "4 Ekim 1926",
+     "yanlis": "1 Ocak 1926",
+     "dogruSolda": false,
+     "tabela": "4 Ekim 1926",
+     "aciklama": "17 Şubat 1926 seçilir; o kabul tarihidir, yürürlük 4 Ekim 1926'dır.",
+     "yanlisNeden": "Başka olay: Miladi takvimin uygulamaya geçişidir."
+    },
+    {
+     "id": "q03",
+     "olay": "Cumhuriyetin ilk yıllarında hukuk alanında çağdaş bir yapı oluşturmak amacıyla Avrupa ülkelerinin kanunları örnek alınmıştır.",
+     "soru": "Aşağıdaki kanun - örnek alındığı ülke eşleştirmelerinden hangisi yanlıştır?",
+     "dogru": "Borçlar Kanunu - Fransa",
+     "yanlis": "Ticaret Kanunu - Almanya",
+     "dogruSolda": true,
+     "tabela": "Borçlar Kanunu - Fransa",
+     "aciklama": "Borçlar Kanunu'nu Fransa'ya vermek yaygın hatadır; Borçlar da Medeni Kanun gibi İsviçre'dendir.",
+     "yanlisNeden": "Doğru bilgi: Ticaret Kanunu Almanya'dandır."
+    },
+    {
+     "id": "q15",
+     "olay": "Türk Ceza Kanunu aşağıdaki ülkelerden hangisinin kanunu örnek alınarak hazırlanmıştır?",
+     "soru": "",
+     "dogru": "İtalya",
+     "yanlis": "Fransa",
+     "dogruSolda": false,
+     "tabela": "İtalya",
+     "aciklama": "Almanya seçilir; 1926'da kabul edilen Ceza Kanunu İtalya'dan alındı.",
+     "yanlisNeden": "Gelenek tuzağı: Fransız hukuku Tanzimat'ta etkiliydi."
+    },
+    {
+     "id": "q16",
+     "olay": "Türk Ticaret Kanunu aşağıdaki ülkelerden hangisinin kanunu örnek alınarak hazırlanmıştır?",
+     "soru": "",
+     "dogru": "Almanya",
+     "yanlis": "İsviçre",
+     "dogruSolda": false,
+     "tabela": "Almanya",
+     "aciklama": "İsviçre seçilir; Ticaret Kanunu Almanya'dan alındı.",
+     "yanlisNeden": "En bilinen kaynak: Medeni Kanun'un kaynağıdır."
+    },
+    {
+     "id": "q24",
+     "olay": "Aşağıdaki kanun - örnek alındığı ülke eşleştirmelerinden hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Borçlar Kanunu - İsviçre",
+     "yanlis": "Ceza Kanunu - İsviçre",
+     "dogruSolda": false,
+     "tabela": "Borçlar Kanunu - İsviçre",
+     "aciklama": "Ülkeler sık karıştırılır. Medeni ve Borçlar kanunları İsviçre'den, Ceza Kanunu İtalya'dan, Ticaret Kanunu Almanya'dan alındı.",
+     "yanlisNeden": "Ülke değiştirildi: Ceza İtalya'dandır."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Hukuk Alanında İnkılaplar (2)",
+   "alt": "Toplumsal Hayatta İnkılaplar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q27",
+     "olay": "I. Medeni Kanun - İsviçre\nII. Ceza Kanunu - Almanya\nIII. Ticaret Kanunu - Almanya",
+     "soru": "Cumhuriyet'in ilk yıllarında hazırlanan kanunlar ile örnek alınan ülkelere ilişkin yukarıdaki eşleştirmelerden hangileri doğrudur?",
+     "dogru": "I ve III",
+     "yanlis": "II ve III",
+     "dogruSolda": false,
+     "tabela": "Hukuk Alanında İnkılaplar",
+     "aciklama": "Ceza Kanunu İtalya'dan, Ticaret Kanunu Almanya'dan örnek alınmıştır."
+    },
+    {
+     "id": "q32",
+     "olay": "Cumhuriyetin ilk yıllarında hukuk alanında yapılan düzenlemeler ile örnek alınan ülkeler eşleştirilmiştir.",
+     "soru": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "dogru": "Ticaret Kanunu – Fransa",
+     "yanlis": "Borçlar Kanunu – İsviçre",
+     "dogruSolda": false,
+     "tabela": "Ticaret Kanunu – Fransa",
+     "aciklama": "Ticaret Kanunu Almanya'dan alındı. Fransa listede yoktur."
+    },
+    {
+     "id": "q35",
+     "olay": "Türk Medeni Kanunu hangi yıl kabul edilmiştir?",
+     "soru": "",
+     "dogru": "1926",
+     "yanlis": "1924",
+     "dogruSolda": true,
+     "tabela": "1926",
+     "aciklama": "Türk Medeni Kanunu 17 Şubat 1926'da kabul edildi, 4 Ekim 1926'da yürürlüğe girdi."
+    },
+    {
+     "id": "q29",
+     "olay": "I. Resmî nikâh zorunlu olmuştur.\nII. Tek eşlilik esas alınmıştır.\nIII. Kadın ile erkek miras ve boşanmada eşit sayılmıştır.\nIV. Kadınlara milletvekili seçme hakkı verilmiştir.",
+     "soru": "Yukarıdakilerden hangileri Türk Medeni Kanunu'nun getirdiği yeniliklerdendir?",
+     "dogru": "I, II ve III",
+     "yanlis": "I, III ve IV",
+     "dogruSolda": true,
+     "tabela": "Hukuk Alanında İnkılaplar",
+     "aciklama": "Milletvekili seçme ve seçilme hakkı 1934'te anayasa değişikliğiyle verildi, Medeni Kanunla değil.",
+     "anlat": [
+      "**Hukuk Alanında İnkılaplar**\n\n• Kadın ile erkek **miras**, **boşanma** ve **mahkemede tanıklık** konusunda **eşit** sayıldı.\n• Kadınlara istediği mesleği seçme hakkı tanındı.\n• Din ve mezhep farkı gözetilmeksizin herkes aynı kanuna tabi oldu; **laik hukuk** düzeni kuruldu."
+     ]
+    },
+    {
+     "id": "q06",
+     "olay": "Kılık kıyafette çağdaşlaşmayı amaçlayan Şapka Kanunu aşağıdaki tarihlerin hangisinde kabul edilmiştir?",
+     "soru": "",
+     "dogru": "25 Kasım 1925",
+     "yanlis": "30 Kasım 1925",
+     "dogruSolda": true,
+     "tabela": "25 Kasım 1925",
+     "aciklama": "30 Kasım 1925 seçilir; o tekke ve zaviyelerin kapatılmasıdır. Şapka Kanunu 25 Kasım 1925'te kabul edildi.",
+     "yanlisNeden": "Beş gün kaydırıldı: Tekke ve zaviyelerin kapatılmasıdır.",
+     "anlat": [
+      "**Toplumsal Hayatta İnkılaplar**\n\n• **Şapka Kanunu**: Tarih: **25 Kasım 1925**; Amaç: Kılık kıyafette çağdaşlaşma. Atatürk ilk kez **Kastamonu** gezisinde (Ağustos 1925) şapkayı tanıttı\n• **Tekke, zaviye ve türbelerin kapatılması**: Tarih: **30 Kasım 1925**; Amaç: Laikliğin yerleşmesi; \"şeyh, derviş, mürit\" gibi unvanların kaldırılması"
+     ]
+    },
+    {
+     "id": "q09",
+     "olay": "Laiklik ilkesi Anayasa'ya aşağıdaki yıllardan hangisinde girmiştir?",
+     "soru": "",
+     "dogru": "1937",
+     "yanlis": "1928",
+     "dogruSolda": true,
+     "tabela": "1937",
+     "aciklama": "1928 seçilir; o \"devletin dini\" maddesinin çıkarıldığı yıldır. Laiklik 5 Şubat 1937'de diğer Atatürk ilkeleriyle birlikte Anayasaya girdi.",
+     "yanlisNeden": "İkiz olay: \"Devletin dini\" maddesinin çıkarılmasıdır."
+    },
+    {
+     "id": "q13",
+     "olay": "I. Soyadı Kanunu'nun kabulü\nII. Şapka Kanunu'nun kabulü\nIII. Türk Medeni Kanunu'nun kabulü\nIV. Lakap ve unvanların kaldırılması",
+     "soru": "Yukarıdaki gelişmelerin kronolojik sıralaması hangisinde doğru olarak verilmiştir?",
+     "dogru": "II - III - I - IV",
+     "yanlis": "II - III - IV - I",
+     "dogruSolda": false,
+     "tabela": "Toplumsal Hayatta İnkılaplar",
+     "aciklama": "Medeni Kanun ile Şapka Kanunu'nun sırası karıştırılır. Şapka 1925, Medeni Kanun 1926, Soyadı Haziran 1934, lakap ve unvanların kaldırılması Kasım 1934.",
+     "yanlisNeden": "Son ikisi yer değiştirdi: Lakaplar soyadından sonra kaldırıldı."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Toplumsal Hayatta İnkılaplar",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q17",
+     "olay": "Mustafa Kemal, Şapka Kanunu'nun kabulünden önce yeni kıyafeti halka tanıtmak amacıyla bir gezi düzenlemiş ve şapkayı ilk kez bu gezide giymiştir.",
+     "soru": "Bu gezi aşağıdaki şehirlerden hangisine düzenlenmiştir?",
+     "dogru": "Kastamonu",
+     "yanlis": "İzmir",
+     "dogruSolda": false,
+     "tabela": "Kastamonu",
+     "aciklama": "İzmir seçilir; şapka ilk kez Kastamonu gezisinde tanıtıldı. Şapka Kanunu 25 Kasım 1925'te, Kastamonu gezisinden sonra kabul edildi.",
+     "yanlisNeden": "Büyük şehir tuzağı: İzmir İktisat Kongresi ile karıştırılır."
+    },
+    {
+     "id": "q18",
+     "olay": "Tekke, zaviye ve türbelerin kapatılması aşağıdaki tarihlerin hangisinde gerçekleşmiştir?",
+     "soru": "",
+     "dogru": "30 Kasım 1925",
+     "yanlis": "25 Kasım 1925",
+     "dogruSolda": false,
+     "tabela": "30 Kasım 1925",
+     "aciklama": "25 Kasım 1925 seçilir; o Şapka Kanunu'dur. Tekke, zaviye ve türbeler 30 Kasım 1925'te kapatıldı.",
+     "yanlisNeden": "Beş gün kaydırıldı: Şapka Kanunu'dur."
+    },
+    {
+     "id": "q33",
+     "olay": "Atatürk ilk kez Kastamonu gezisinde tanıttığı bir yeniliği kısa süre sonra kanunlaştırmıştır.",
+     "soru": "Bu kanun hangisidir?",
+     "dogru": "Şapka Kanunu",
+     "yanlis": "Soyadı Kanunu",
+     "dogruSolda": false,
+     "tabela": "Şapka Kanunu",
+     "aciklama": "Atatürk şapkayı Ağustos 1925'te Kastamonu'da tanıttı; Şapka Kanunu 25 Kasım 1925'te çıktı."
+    },
+    {
+     "id": "q10",
+     "olay": "Ölçü birimlerinde birlik sağlamak amacıyla metre, kilogram ve litre gibi uluslararası ölçü birimlerinin kabul edildiği kanun aşağıdaki yıllardan hangisinde çıkarılmıştır?",
+     "soru": "",
+     "dogru": "1931",
+     "yanlis": "1925",
+     "dogruSolda": false,
+     "tabela": "1931",
+     "aciklama": "1925 seçilir; o takvim ve saat düzenlemesidir. Ölçüler Kanunu 1931'de kabul edildi.",
+     "yanlisNeden": "\"Ölçme\" çağrışımı: Takvim ve saat 1925'tir.",
+     "anlat": [
+      "**Toplumsal Hayatta İnkılaplar**\n\n• **Uluslararası saat ve takvim**: Tarih: **26 Aralık 1925** (1 Ocak 1926'da yürürlük); Amaç: **Miladi takvim** ve **uluslararası saat** benimsendi\n• **Ölçüler Kanunu**: Tarih: **1931**; Amaç: Metre, kilogram, litre (Arşın, okka, endaze kaldırıldı)\n• **Soyadı Kanunu**: Tarih: **21 Haziran 1934**; Amaç: Hukuki ve toplumsal düzeni sağlamak; karışıklıkları gidermek"
+     ]
+    },
+    {
+     "id": "q19",
+     "olay": "Miladi takvim aşağıdaki tarihlerin hangisinden itibaren uygulanmaya başlamıştır?",
+     "soru": "",
+     "dogru": "1 Ocak 1926",
+     "yanlis": "1 Ocak 1929",
+     "dogruSolda": false,
+     "tabela": "1 Ocak 1926",
+     "aciklama": "26 Aralık 1925 seçilir; o kanunun kabulüdür, uygulama 1 Ocak 1926'da başladı.",
+     "yanlisNeden": "Aynı gün tuzağı: Millet Mekteplerinin açılışıdır."
+    },
+    {
+     "id": "q20",
+     "olay": "Toplumsal hayatta karışıklıkları gidermek ve hukuki işlemleri kolaylaştırmak amacıyla çıkarılan Soyadı Kanunu aşağıdaki tarihlerin hangisinde kabul edilmiştir?",
+     "soru": "",
+     "dogru": "21 Haziran 1934",
+     "yanlis": "24 Kasım 1934",
+     "dogruSolda": false,
+     "tabela": "21 Haziran 1934",
+     "aciklama": "1934'ün dört tarihi karıştırılır. Soyadı Kanunu 21 Haziran, \"Atatürk\" soyadı 24 Kasım, lakapların kaldırılması 26 Kasım, kadınlara milletvekilliği hakkı 5 Aralık 1934'tür.",
+     "yanlisNeden": "Kanun-uygulama karıştırıldı: \"Atatürk\" soyadının verilişidir."
+    },
+    {
+     "id": "q25",
+     "olay": "Aşağıdaki gelişmelerden hangisi 1925 yılında gerçekleşmemiştir?",
+     "soru": "",
+     "dogru": "Soyadı Kanunu'nun kabulü",
+     "yanlis": "Şapka Kanunu'nun kabulü",
+     "dogruSolda": true,
+     "tabela": "Soyadı Kanunu'nun kabulü",
+     "aciklama": "1925'te birçok inkılap üst üste gelir: Şapka, tekke ve zaviyeler, takvim ve saat, aşar. Soyadı Kanunu ise 1934'tür.",
+     "yanlisNeden": "Doğru bilgi: 1925."
+    },
+    {
+     "id": "q30",
+     "olay": "Aşağıdaki inkılaplardan hangisi diğerlerinden daha sonra gerçekleşmiştir?",
+     "soru": "",
+     "dogru": "Soyadı Kanunu",
+     "yanlis": "Şapka Kanunu",
+     "dogruSolda": true,
+     "tabela": "Soyadı Kanunu",
+     "aciklama": "Soyadı 1934; diğerleri 1925-1926'dır."
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Toplumsal Hayatta İnkılaplar (2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q07",
+     "olay": "Soyadı Kanunu'nun kabulünden sonra çıkarılan özel bir kanunla Mustafa Kemal'e \"Atatürk\" soyadı aşağıdaki tarihlerin hangisinde verilmiştir?",
+     "soru": "",
+     "dogru": "24 Kasım 1934",
+     "yanlis": "26 Kasım 1934",
+     "dogruSolda": true,
+     "tabela": "24 Kasım 1934",
+     "aciklama": "21 Haziran 1934 seçilir; o Soyadı Kanunu'dur. \"Atatürk\" soyadı 24 Kasım 1934'te kanunla verildi.",
+     "yanlisNeden": "İki gün kaydırıldı: Lakap ve unvanların kaldırılmasıdır.",
+     "anlat": [
+      "**Toplumsal Hayatta İnkılaplar**\n\n• **Atatürk soyadı**: Tarih: **24 Kasım 1934**; Amaç: TBMM tarafından verildi\n• **Lakap ve unvanların kaldırılması**: Tarih: **26 Kasım 1934**; Amaç: Ağa, hacı, hafız, hoca, molla, efendi, bey, paşa gibi unvanlar kaldırıldı; **eşitlik**\n• **Hafta tatili**: Tarih: **1935**; Amaç: Tatil Cuma'dan **Pazar**'a alındı; Batı ile ekonomik uyum"
+     ]
+    },
+    {
+     "id": "q12",
+     "olay": "Batı ile ekonomik ve sosyal ilişkileri kolaylaştırmak amacıyla hafta tatilinin cumadan pazara alınması aşağıdaki yıllardan hangisinde gerçekleşmiştir?",
+     "soru": "",
+     "dogru": "1935",
+     "yanlis": "1925",
+     "dogruSolda": false,
+     "tabela": "1935",
+     "aciklama": "1925 seçilir; o şapka ve takvim yılıdır. Hafta tatili 1935'te cumadan pazara alındı.",
+     "yanlisNeden": "Takvim çağrışımı: Takvim ve saat 1925'tir."
+    },
+    {
+     "id": "q21",
+     "olay": "Lakap ve unvanların kaldırılmasıyla hangisi kaldırılmıştır?",
+     "soru": "",
+     "dogru": "Paşa",
+     "yanlis": "Avukat",
+     "dogruSolda": false,
+     "tabela": "Paşa",
+     "aciklama": "Doktor, öğretmen, mühendis meslek adlarıdır, kaldırılmadı. 26 Kasım 1934'te ağa, hacı, hafız, hoca, paşa gibi lakap ve unvanlar kaldırıldı.",
+     "yanlisNeden": "Meslek-unvan karıştırıldı."
+    },
+    {
+     "id": "q28",
+     "olay": "Ağa, hacı, hafız, hoca, efendi, bey ve paşa gibi lakap ve unvanların kaldırılması Atatürk ilkelerinden en çok hangisiyle ilişkilidir?",
+     "soru": "",
+     "dogru": "Halkçılık",
+     "yanlis": "Devletçilik",
+     "dogruSolda": false,
+     "tabela": "Halkçılık",
+     "aciklama": "Unvanların kaldırılması kanun önünde eşitliği sağlar; halkçılıktır."
+    },
+    {
+     "id": "q31",
+     "olay": "Hafta tatilinin cumadan pazara alınması aşağıdaki yıllardan hangisinde gerçekleşmiştir?",
+     "soru": "",
+     "dogru": "1935",
+     "yanlis": "1931",
+     "dogruSolda": true,
+     "tabela": "1935",
+     "aciklama": "Hafta tatili 1935'te Pazar'a alındı."
+    },
+    {
+     "id": "q08",
+     "olay": "1924 Anayasası'nda yer alan \"Devletin dini İslam'dır\" ifadesi Anayasa'dan aşağıdaki yıllardan hangisinde çıkarılmıştır?",
+     "soru": "",
+     "dogru": "1928",
+     "yanlis": "1924",
+     "dogruSolda": false,
+     "tabela": "1928",
+     "aciklama": "1937 seçilir; o laikliğin anayasaya girdiği yıldır. Bu ifade 10 Nisan 1928'de Anayasadan çıkarıldı.",
+     "yanlisNeden": "Anayasa yılı tuzağı: 1924 Anayasası bu ifadeyi içeriyordu.",
+     "anlat": [
+      "**Toplumsal Hayatta İnkılaplar**\n\n**Kılık kıyafet ve kadın** 1934'te çıkarılan kanunla din adamlarının dinî kıyafetlerini yalnızca ibadet yerlerinde ve törenlerde giymesi kararlaştırıldı. Kadınların kıyafetine ilişkin **yasal bir zorlama getirilmedi**; değişim teşvik ve örnek olma yoluyla sağlandı."
+     ]
+    },
+    {
+     "id": "q34",
+     "olay": "Cumhuriyet döneminde kılık kıyafet alanındaki değişimle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Kadın kıyafetinde değişim teşvik ve örnek olma yoluyla sağlanmıştır.",
+     "yanlis": "Kadınların kıyafetiyle ilgili 1934'te zorunlu bir kanun çıkarılmıştır.",
+     "dogruSolda": false,
+     "tabela": "Toplumsal Hayatta İnkılaplar",
+     "aciklama": "Kadın kıyafetine yasal zorlama getirilmedi. 1934 kanunu din adamlarının dinî kıyafetini yalnız ibadet yerleri ve törenlerle sınırladı."
+    }
+   ]
+  },
+  {
+   "id": "y5",
+   "ad": "5. Sağlık ve Sosyal Hayat",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q04",
+     "olay": "Türk kadını milletvekili seçme ve seçilme hakkını aşağıdaki tarihlerin hangisinde kazanmıştır?",
+     "soru": "",
+     "dogru": "5 Aralık 1934",
+     "yanlis": "1930",
+     "dogruSolda": false,
+     "tabela": "5 Aralık 1934",
+     "aciklama": "1930 seçilir; o belediye seçimlerindeki haktır. Kadınlar 5 Aralık 1934'te milletvekili seçme ve seçilme hakkını kazandı.",
+     "yanlisNeden": "Hak sırası kaydırıldı: Belediye hakkıdır.",
+     "anlat": [
+      "**Sağlık ve Sosyal Hayat**\n\n• **Sağlık ve Sosyal Yardım Vekâleti** 1920'de kuruldu; ilk bakan **Dr. Adnan Adıvar**. **Refik Saydam** döneminde sağlık teşkilatı yaygınlaştı.\n• Sıtma, verem, trahom gibi salgın hastalıklarla mücadele edildi; **Umumi Hıfzıssıhha Kanunu** (1930) çıkarıldı.\n• **Kızılay** (Hilal-i Ahmer) ve **Çocuk Esirgeme Kurumu** çalışmaları desteklendi.\n• Spor: Türkiye İdman Cemiyetleri İttifakı (1922), daha sonra Türk Spor Kurumu kuruldu.",
+      "**Sağlık ve Sosyal Hayat**\n\n**Kadınlara siyasi haklar sırası:** **Belediye** seçimleri (1930) → **muhtarlık** (1933) → **milletvekilliği** (1934). Kadınların katıldığı ilk genel seçim **1935**'te yapıldı ve Meclis'e **on sekiz** kadın milletvekili girdi."
+     ]
+    },
+    {
+     "id": "q05",
+     "olay": "Türk kadınına siyasi haklar aşamalı olarak tanınmıştır.",
+     "soru": "Kadınlara tanınan siyasi hakların sıralaması hangisinde doğru olarak verilmiştir?",
+     "dogru": "Belediye - muhtarlık - milletvekilliği",
+     "yanlis": "Muhtarlık - belediye - milletvekilliği",
+     "dogruSolda": true,
+     "tabela": "Sağlık ve Sosyal Hayat",
+     "aciklama": "Milletvekilliğini önce sanmak yaygın hatadır; sıra belediye (1930), muhtarlık (1933), milletvekilliğidir (1934).",
+     "yanlisNeden": "İlk ikisi yer değiştirdi: Muhtarlık en küçük birim diye önce sanılır."
+    },
+    {
+     "id": "q11",
+     "olay": "Türk Medeni Kanunu, aile hayatı ve kadının toplumdaki yeri bakımından köklü yenilikler getirmiştir.",
+     "soru": "Hangisi bu Kanun'un getirdiği yeniliklerden biri değildir?",
+     "dogru": "Kadınlara milletvekili seçme hakkı",
+     "yanlis": "Boşanmada kadın-erkek eşitliği",
+     "dogruSolda": false,
+     "tabela": "Sağlık ve Sosyal Hayat",
+     "aciklama": "Medeni Kanun kadın haklarıyla anıldığı için siyasi haklar da ona verilir; milletvekili seçme hakkı 1934'te ayrı bir düzenlemeyle verildi.",
+     "yanlisNeden": "Doğru bilgi: Medeni Kanun getirdi."
+    },
+    {
+     "id": "q22",
+     "olay": "Türk kadını belediye seçimlerinde seçme ve seçilme hakkını aşağıdaki yıllardan hangisinde kazanmıştır?",
+     "soru": "",
+     "dogru": "1930",
+     "yanlis": "1926",
+     "dogruSolda": true,
+     "tabela": "1930",
+     "aciklama": "1934 seçilir; o milletvekilliği hakkıdır. Kadınlar 1930'da belediye, 1933'te muhtarlık, 1934'te milletvekili seçme ve seçilme hakkını kazandı.",
+     "yanlisNeden": "Kadın hakları tuzağı: Medeni Kanun yılıdır."
+    },
+    {
+     "id": "q23",
+     "olay": "1935 genel seçimlerinde Türkiye Büyük Millet Meclisine giren kadın milletvekili sayısı hangisidir?",
+     "soru": "",
+     "dogru": "18",
+     "yanlis": "24",
+     "dogruSolda": false,
+     "tabela": "18",
+     "aciklama": "24 ya da 12 seçilir; 1935 seçimlerinde 18 kadın milletvekili Meclis'e girdi.",
+     "yanlisNeden": "Yakın sayı: Akla gelen yuvarlak sayılardan biridir."
+    },
+    {
+     "id": "q26",
+     "olay": "Kadınlara milletvekili seçme ve seçilme hakkının tanınmasından sonra yapılan ilk genel seçimde Meclis'e giren kadın milletvekili sayısı hangisidir?",
+     "soru": "",
+     "dogru": "On sekiz",
+     "yanlis": "Sekiz",
+     "dogruSolda": true,
+     "tabela": "On sekiz",
+     "aciklama": "Hak 1934'te verildiği için o yılın sayısı aranır; ilk seçim 1935'te yapıldı ve on sekiz kadın girdi.",
+     "yanlisNeden": "Küçük sayı tuzağı."
+    },
+    {
+     "id": "q36",
+     "olay": "Türk kadınının milletvekili seçme ve seçilme hakkını elde ettiği yıl hangisidir?",
+     "soru": "",
+     "dogru": "1934",
+     "yanlis": "1926",
+     "dogruSolda": true,
+     "tabela": "1934",
+     "aciklama": "Kadınlar 1930'da belediye, 1933'te muhtarlık, 5 Aralık 1934'te milletvekili seçme ve seçilme hakkı elde etti."
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

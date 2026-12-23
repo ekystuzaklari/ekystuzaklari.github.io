@@ -1,0 +1,352 @@
+{
+ "konu": "mev-b10",
+ "ad": "Memurluğa Giriş ve Adaylık",
+ "alt": "5 anlatım, 19 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Memurluğa Giriş ve Adaylık",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q27",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre adaylık süresinin en az ve en çok sınırları hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "En az 1, en çok 2 yıl",
+     "yanlis": "En az 1, en çok 3 yıl",
+     "dogruSolda": false,
+     "tabela": "En az 1, en çok 2 yıl",
+     "aciklama": "Adaylık 1-2 yıldır ve bu sürede başka kuruma nakil yapılamaz.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Memurluğa giriş şartları, 1-2 yıllık adaylık; 2026da adaylıkta ilişik kesme sebepleri değişti."
+     ]
+    },
+    {
+     "id": "q28",
+     "olay": "Adaylık süresi içinde bir memura bir kez uyarma cezası veriliyor.",
+     "soru": "2026 değişikliğine göre bu durumda hangisi doğrudur?",
+     "dogru": "Tek uyarma cezası tek başına ilişik kesme sebebi değildir",
+     "yanlis": "Adaylık süresi 1 yıl uzatılır",
+     "dogruSolda": true,
+     "tabela": "Genel bakış",
+     "aciklama": "İlişik kesme için birden fazla uyarma ve/veya kınama ya da aylıktan kesme veya kademe durdurma cezası gerekir."
+    },
+    {
+     "id": "q09",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre Devlet memuru olabilmek için genel olarak tamamlanması gereken yaş hangisidir?",
+     "soru": "",
+     "dogru": "18",
+     "yanlis": "21",
+     "dogruSolda": false,
+     "tabela": "18",
+     "aciklama": "Genel olarak 18 yaşını tamamlayanlar Devlet memuru olabilir.",
+     "yanlisNeden": "21 yaş genel memurluk şartı değildir.",
+     "anlat": [
+      "**Genel bakış**\n\n• **Genel Şartlar (Md. 48):** Türk vatandaşı olmak, genel olarak 18 yaşını tamamlamak (meslek/sanat okulu bitirenler kazai rüşt kararıyla 15 yaş), kamu haklarından mahrum bulunmamak, kasten işlenen bir suçtan dolayı 1 yıl veya daha fazla hapis cezası almamış olmak (yüz kızartıcı suçlarda süreye bakılmaz), askerlikle ilişiği olmamak, görevini yapmaya engel akıl hastalığı bulunmamak. Öğrenim şartı genel şart değildir; girilecek sınıfa göre aranan **özel şarttır**."
+     ]
+    },
+    {
+     "id": "q16",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre memurluğa alınma şartlarıyla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Kasten işlenen bir suçtan 1 yıl veya daha fazla hapis cezası alan kişi memur olamaz.",
+     "yanlis": "Kasten işlenen bir suçtan 6 ay hapis cezası alan kişi hiçbir durumda memur olamaz.",
+     "dogruSolda": false,
+     "tabela": "Genel bakış",
+     "aciklama": "Rüşvet, hırsızlık gibi sayılan suçlarda cezanın süresine bakılmaz, af da engeli kaldırmaz. Öteki kasıtlı suçlarda sınır 1 yıl ve üzeri hapistir.",
+     "yanlisNeden": "6 ay hapis, 1 yıl sınırının altında kalır; sayılan suçlardan değilse engel değildir."
+    },
+    {
+     "id": "q29",
+     "olay": "I. Türk vatandaşı olmak\nII. Kamu haklarından mahrum bulunmamak\nIII. Yükseköğrenim mezunu olmak",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre yukarıdakilerden hangileri Devlet memurluğuna girişte aranan genel şartlardandır?",
+     "dogru": "I ve II",
+     "yanlis": "Yalnız I",
+     "dogruSolda": true,
+     "tabela": "Genel bakış",
+     "aciklama": "Öğrenim şartı genel şart değil, girilecek sınıfa göre aranan özel şarttır."
+    },
+    {
+     "id": "q02",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre aday memurun adaylık süresiyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "En az 1 yıl, en çok 2 yıldır",
+     "yanlis": "En az 6 ay, en çok 1 yıldır",
+     "dogruSolda": true,
+     "tabela": "En az 1 yıl, en çok 2 yıldır",
+     "aciklama": "Adaylık süresi bir yıldan az, iki yıldan çok olamaz. Bu süre içinde aday memurun başka kuruma nakli yapılamaz.",
+     "yanlisNeden": "6 ay adaylık için çok kısa; alt sınır 1 yıldır.",
+     "anlat": [
+      "**Genel bakış**\n\n• **Adaylık Süresi (Md. 54-56):** En az 1 yıl, en çok 2 yıldır. Adaylık içinde başka kurumlara nakil yapılamaz. **Adaylıkta ilişik kesme (md. 56, 7573 sayılı Kanunla 2026 değişikliği):** Adaylık süresi içinde (1) temel eğitim, hazırlayıcı eğitim veya stajın herhangi birinde **başarısız olanlar**, (2) **birden fazla uyarma ve/veya kınama** cezası alanlar, (3) **aylıktan kesme ya da kademe ilerlemesinin durdurulması** cezası alanlar, disiplin amirinin teklifi ve atamaya yetkili amirin onayıyla ilişiği kesilir; durum derhal Kamu Personel Bilgi Sistemine bildirilir. İlişiği kesilenler (**sağlık nedenleri hariç**) **3 yıl** Devlet memurluğuna alınmaz. Eski metindeki \"memuriyetle bağdaşmayan hâl ve hareketler\" ibaresi artık yoktur; adaylık sonunda başarısızlığı düzenleyen 57. madde de kaldırılmıştır."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Memurluğa Giriş ve Adaylık (2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q10",
+     "olay": "Adaylık süresi devam eden bir memur, eşinin görev yeri nedeniyle başka bir kuruma nakil olmak istemektedir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu memurun nakliyle ilgili hangisi doğrudur?",
+     "dogru": "Adaylık süresince nakli yapılamaz",
+     "yanlis": "Adaylığın ilk 6 ayından sonra yapılabilir",
+     "dogruSolda": false,
+     "tabela": "Genel bakış",
+     "aciklama": "Adaylık süresi içinde aday memurun başka kurumlara nakli yapılamaz.",
+     "yanlisNeden": "Altı aylık bir ara sınır yoktur; yasak adaylığın tamamı içindir."
+    },
+    {
+     "id": "q17",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre aday memurlukla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Adaylık süresi en az 1, en çok 2 yıldır ve bu sürede başka kuruma nakil yapılamaz.",
+     "yanlis": "Adaylık süresi en az 6 ay, en çok 1 yıldır",
+     "dogruSolda": false,
+     "tabela": "Genel bakış",
+     "aciklama": "Süreler kaydırılarak sorulur. Adaylık en az 1, en çok 2 yıldır ve aday memurun başka kuruma nakli yapılamaz.",
+     "yanlisNeden": "6 ay - 1 yıl yanlış; alt sınır 1, üst sınır 2 yıldır."
+    },
+    {
+     "id": "q20",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre aday memurluk süresi ile adaylık devresinde başarısızlık nedeniyle ilişiği kesilenlerin yeniden Devlet memurluğuna alınamayacağı süre sırasıyla hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "1 yıl - 2 yıl / 3 yıl",
+     "yanlis": "1 yıl - 3 yıl / 3 yıl",
+     "dogruSolda": true,
+     "tabela": "1 yıl - 2 yıl / 3 yıl",
+     "aciklama": "Adaylık süresi en az 1 yıl, en çok 2 yıldır. Adaylıkta başarısız olup görevine son verilenler 3 yıl boyunca yeniden devlet memurluğuna alınmazlar.",
+     "yanlisNeden": "Sayı değiştirildi: Üst sınır 2 yerine 3 yazılmış; sonraki 3 yıl ile karışması için."
+    },
+    {
+     "id": "q24",
+     "olay": "657 sayılı Devlet Memurları Kanunu'nun 2026 yılında değiştirilen 56. maddesine göre adaylık süresinde bazı durumlarda aday memurun ilişiği kesilmektedir.",
+     "soru": "Aşağıdaki aday memurlardan hangisinin ilişiği kesilmez?",
+     "dogru": "Adaylık süresinde yalnızca bir kez uyarma cezası alan",
+     "yanlis": "Adaylık süresinde bir kez uyarma ve bir kez kınama cezası alan",
+     "dogruSolda": false,
+     "tabela": "Genel bakış",
+     "aciklama": "Yeni 56. maddeye göre birden fazla uyarma ve/veya kınama, aylıktan kesme ya da kademe durdurma cezası alanlar ile temel eğitim, hazırlayıcı eğitim veya stajda başarısız olanların ilişiği kesilir. Tek bir uyarma ilişik kesme sebebi değildir.",
+     "yanlisNeden": "Doğru bilgi: Uyarma ve kınama birlikte de \"birden fazla ceza\" sayılır."
+    },
+    {
+     "id": "q25",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre adaylık süresinde ilişiği kesilenlerin, sağlık nedenleri hariç, Devlet memurluğuna alınamayacağı süre hangisidir?",
+     "soru": "",
+     "dogru": "3 yıl",
+     "yanlis": "1 yıl",
+     "dogruSolda": true,
+     "tabela": "3 yıl",
+     "aciklama": "Md. 56'ya göre ilişiği kesilenler (sağlık nedenleri hariç) üç yıl süreyle Devlet memurluğuna alınmaz. Çekilmiş sayılanlar 1 yıl, çekilenler 6 ay geçmeden atanamaz; bunlar farklı hükümlerdir.",
+     "yanlisNeden": "Başka hükümden sayı alındı: 1 yıl çekilmiş sayılanların bekleme süresidir."
+    },
+    {
+     "id": "q26",
+     "olay": "Adaylık süresinde disiplin cezası alan bir aday memurun ilişiğinin kesilmesi gündeme gelmiştir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre aday memurun ilişiğinin kesilmesiyle ilgili hangisi doğrudur?",
+     "dogru": "Disiplin amirinin teklifi ve atamaya yetkili amirin onayıyla kesilir.",
+     "yanlis": "Atamaya yetkili amirin teklifi ve disiplin amirinin onayıyla kesilir.",
+     "dogruSolda": true,
+     "tabela": "Genel bakış",
+     "aciklama": "Md. 56'ya göre aday memurun ilişiği disiplin amirlerinin teklifi ve atamaya yetkili amirin onayı ile kesilir ve durum derhal Kamu Personel Bilgi Sistemi'nin bulunduğu kuruma bildirilir.",
+     "yanlisNeden": "Roller yer değiştirdi: Teklif eden ile onaylayan ters çevrilmiş."
+    },
+    {
+     "id": "q08",
+     "olay": "Bir öğretmen, son 8 yıl içinde hiçbir disiplin cezası almamıştır.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu öğretmene hangisi uygulanır?",
+     "dogru": "Derece yükselmesinde dikkate alınmak üzere bir kademe ilerlemesi",
+     "yanlis": "Bir derece yükselmesi",
+     "dogruSolda": false,
+     "tabela": "Genel bakış",
+     "aciklama": "Son sekiz yıl içinde disiplin cezası almayan memurlara, aylık derecelerinin yükseltilmesinde dikkate alınmak üzere bir kademe ilerlemesi uygulanır.",
+     "yanlisNeden": "Doğrudan derece yükselmesi verilmez; tek kademe verilir.",
+     "anlat": [
+      "**Genel bakış**\n\n• **Asli Memurluğa Atanma ve Yemin:** Adaylığı başarıyla tamamlayanlar yemin ederek asli memur olurlar.\n• **Kademe ve derece (kısaca):** Asli memur olunca her yıl bir kademe ilerlenir; son 8 yılda disiplin cezası almayana 1 kademe ödül. Ayrıntı **Derece-Kademe, Aylıklar** bölümünde. İstisnai memurluklar (Vali, Bakan Yardımcısı, Özel Kalem Müdürü vb.) sınav şartına tabi değildir."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Memurluğa Giriş ve Adaylık (3)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q21",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre herhangi bir disiplin cezası almayan memurlara, aylık derecelerinin yükseltilmesinde dikkate alınmak üzere bir kademe ilerlemesi uygulanması için cezasız geçirilmesi gereken son süre hangisidir?",
+     "soru": "",
+     "dogru": "8 yıl",
+     "yanlis": "6 yıl",
+     "dogruSolda": false,
+     "tabela": "8 yıl",
+     "aciklama": "657 Sayılı Kanun'un 64. maddesine göre son 8 yıl içinde herhangi bir disiplin cezası almayan memurlara 1 kademe ilerlemesi verilir (eski uygulamada 6 yıldı).",
+     "yanlisNeden": "Eski mevzuat: 6 yıl eski hükümdür; en çok düşülen şık budur."
+    },
+    {
+     "id": "q23",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre disiplin cezası almayan memurlara uygulanan kademe ilerlemesiyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Son 8 yılda ceza almayana 1 kademe",
+     "yanlis": "Son 6 yılda ceza almayana 1 kademe",
+     "dogruSolda": false,
+     "tabela": "Genel bakış",
+     "aciklama": "6 yıl eski hükümdür; güncel kanuna göre son 8 yılda herhangi bir disiplin cezası almayan memura 1 kademe verilir.",
+     "yanlisNeden": "Eski mevzuat: 6 yıl eski hükümdür."
+    },
+    {
+     "id": "q30",
+     "olay": "Göreve başladığı günden bu yana hiç disiplin cezası almayan bir öğretmen, ek kademe ilerlemesi hakkını sormaktadır.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu öğretmene bir kademe ilerlemesi uygulanabilmesi için hangisi gerekir?",
+     "dogru": "Son 8 yıl içinde disiplin cezası almamış olmak",
+     "yanlis": "Son 3 yıl içinde disiplin cezası almamış olmak",
+     "dogruSolda": true,
+     "tabela": "Genel bakış",
+     "aciklama": "Son 8 yıl içinde disiplin cezası almayan memura bir kademe ilerlemesi uygulanır."
+    },
+    {
+     "id": "q04",
+     "olay": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinde Devlet memurluğuna alınacaklarda aranacak genel ve özel şartlar ayrı ayrı sayılmıştır.",
+     "soru": "Hangisi Devlet memurluğuna alınmada aranan genel şartlardan biri değildir?",
+     "dogru": "Hizmet sınıfı için gereken okuldan diploma almış olmak",
+     "yanlis": "Görevini yapmasına engel akıl hastalığı bulunmamak",
+     "dogruSolda": false,
+     "tabela": "Genel bakış",
+     "aciklama": "Hizmet sınıfı için gereken okuldan diploma almış olmak özel şarttır. Diğerleri md. 48'deki genel şartlardır.",
+     "yanlisNeden": "Görevini yapmaya engel akıl hastalığı bulunmamak da genel şarttır.",
+     "anlat": [
+      "**Genel bakış**\n\n**Genel şart – özel şart:** Md. 48'deki şartlar **genel şartlar**dır (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, askerlikle ilişiği olmamak vb.). \"Hizmet sınıfı için gereken okuldan diploma almış olmak\" **özel şart**tır. **Rüşvet, zimmet, irtikâp, hırsızlık, dolandırıcılık, sahtecilik** gibi md. 48'de sayılan suçlardan mahkûm olanlar **affa uğrasalar bile** memur olamaz."
+     ]
+    },
+    {
+     "id": "q05",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre bazı suçlardan mahkûm olanlar, cezaları affa uğramış olsa bile Devlet memuru olamaz.",
+     "soru": "Aşağıdaki suçlardan hangisi bu suçlardan biridir?",
+     "dogru": "Rüşvet",
+     "yanlis": "Hakaret",
+     "dogruSolda": true,
+     "tabela": "Rüşvet",
+     "aciklama": "Rüşvet, zimmet, irtikâp, hırsızlık, dolandırıcılık, sahtecilik gibi md. 48'de sayılan suçlardan mahkûm olanlar, affa uğramış olsalar bile memur olamaz.",
+     "yanlisNeden": "Hakaret de bu özel listede yer almaz."
+    },
+    {
+     "id": "q22",
+     "olay": "Kasten işlenen bir suçtan 8 ay hapis cezası almış bir kişi, Devlet memurluğuna başvurmak istemektedir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu kişinin memuriyete girişiyle ilgili hangisi doğrudur?",
+     "dogru": "Suç zimmet, rüşvet, hırsızlık gibi sayılan suçlardan değilse memur olmasına engel değildir.",
+     "yanlis": "Ceza 1 yıldan az olduğu için suçun türü ne olursa olsun memur olabilir.",
+     "dogruSolda": true,
+     "tabela": "Genel bakış",
+     "aciklama": "Kasten işlenen suçlarda engel sınırı 1 yıl veya daha fazla hapistir; zimmet, rüşvet, hırsızlık gibi suçlarda ise süreye bakılmaz.",
+     "yanlisNeden": "İstisna silindi: \"Suçun türü ne olursa olsun\" denerek sayılan suçlar istisnası atılmış."
+    }
+   ]
+  }
+ ],
+ "egzersiz": [
+  {
+   "id": "e-32fh30",
+   "olay": "Hangisi memurluğa girişte genel şartlardan biri değildir?",
+   "soru": "",
+   "dogru": "Hizmet sınıfının gerektirdiği diploma",
+   "yanlis": "Kamu haklarından mahrum olmamak",
+   "dogruSolda": false,
+   "tabela": "Memurluğa Giriş ve Adaylık",
+   "aciklama": "Genel şartlar md. 48'dedir; meslek okulu bitirenler kazai rüştle 15 yaşında girebilir. Öğrenim şartı genel değil, özel şarttır.",
+   "kart": "32fh30"
+  },
+  {
+   "id": "e-1pr26f9",
+   "olay": "Girilecek hizmet sınıfının istediği diploma hangi şarttır?",
+   "soru": "",
+   "dogru": "Özel şart",
+   "yanlis": "Genel şart",
+   "dogruSolda": true,
+   "tabela": "Özel şart",
+   "aciklama": "Girilecek sınıfa göre aranır. Genel şart sayılmaz.",
+   "kart": "1pr26f9"
+  },
+  {
+   "id": "e-1udzyv0",
+   "olay": "Zimmet suçundan 3 ay hapis cezası alan kişi memur olabilir mi?",
+   "soru": "",
+   "dogru": "Olamaz; zimmette süreye bakılmaz",
+   "yanlis": "Olabilir; ceza 1 yıldan az",
+   "dogruSolda": false,
+   "tabela": "Memurluğa Giriş ve Adaylık",
+   "aciklama": "Kasten işlenen suçtan 1 yıl ya da fazla hapis engeldir; rüşvet, zimmet, irtikâp, hırsızlık, dolandırıcılık, sahtecilikte süreye bakılmaz. Bu suçlarda af da engeli kaldırmaz.",
+   "kart": "1udzyv0"
+  },
+  {
+   "id": "e-13ub2l8",
+   "olay": "Adaylık süresi ne kadardır?",
+   "soru": "",
+   "dogru": "En az 1, en çok 2 yıl",
+   "yanlis": "En az 1, en çok 3 yıl",
+   "dogruSolda": true,
+   "tabela": "En az 1, en çok 2 yıl",
+   "aciklama": "Adaylıkta başka kuruma nakil olmaz. Üç yıl değildir.",
+   "kart": "13ub2l8"
+  },
+  {
+   "id": "e-1q2ksgc",
+   "olay": "Aday memurun ilişiği hangi durumda kesilir?",
+   "soru": "",
+   "dogru": "Aylıktan kesme cezası alması",
+   "yanlis": "Tek bir uyarma cezası alması",
+   "dogruSolda": true,
+   "tabela": "Aylıktan kesme cezası alması",
+   "aciklama": "Eğitim ya da stajda başarısızlık, birden fazla uyarma-kınama, aylıktan kesme ya da kademe durdurma; disiplin amirinin teklifi ve atamaya yetkili amirin onayıyla (7573, 2026). Tek bir uyarma ilişik kestirmez.",
+   "kart": "1q2ksgc"
+  },
+  {
+   "id": "e-1jafofe",
+   "olay": "Adaylıktan ilişiği kesilen kişi kaç yıl memur olamaz?",
+   "soru": "",
+   "dogru": "3 yıl (sağlık nedeni hariç)",
+   "yanlis": "1 yıl",
+   "dogruSolda": true,
+   "tabela": "3 yıl (sağlık nedeni hariç)",
+   "aciklama": "Sağlık nedeniyle ilişiği kesilene bu yasak uygulanmaz. \"Memuriyetle bağdaşmayan hâl\" ibaresi artık yok; md. 57 kaldırıldı.",
+   "kart": "1jafofe"
+  },
+  {
+   "id": "e-v92m9h",
+   "olay": "Adaylığı başarıyla bitiren kişi nasıl asli memur olur?",
+   "soru": "",
+   "dogru": "Yemin ederek",
+   "yanlis": "Yeni bir sınavı kazanarak",
+   "dogruSolda": false,
+   "tabela": "Yemin ederek",
+   "aciklama": "Adaylığı başarıyla tamamlayanlar yemin eder. Yemin etmeden asli olunmaz.",
+   "kart": "v92m9h"
+  },
+  {
+   "id": "e-a4ou3q",
+   "olay": "Son yıllarında disiplin cezası almayan memura ödül olarak kademe verilir. Kaç yıla bakılır?",
+   "soru": "",
+   "dogru": "Son 8 yılda ceza almayana 1 kademe",
+   "yanlis": "Son 8 yılda ceza almayana 1 derece",
+   "dogruSolda": true,
+   "tabela": "Memurluğa Giriş ve Adaylık",
+   "aciklama": "Kademe ilerlemesi için bulunulan kademede en az 1 yıl gerekir. 5 yıl değil, 8 yıldır.",
+   "kart": "a4ou3q"
+  },
+  {
+   "id": "e-1t30pd",
+   "olay": "Hangisi istisnai memurluk değildir?",
+   "soru": "",
+   "dogru": "Okul müdürü",
+   "yanlis": "Özel kalem müdürü",
+   "dogruSolda": true,
+   "tabela": "Okul müdürü",
+   "aciklama": "İstisnai memurluklara sınavsız atanır: vali, bakan yardımcısı, özel kalem müdürü. Okul müdürü istisnai memur değildir.",
+   "kart": "1t30pd"
+  }
+ ]
+}

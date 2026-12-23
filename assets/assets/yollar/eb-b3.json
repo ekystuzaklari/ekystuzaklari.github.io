@@ -1,0 +1,360 @@
+{
+ "konu": "eb-b3",
+ "ad": "Liderlik Kuramları",
+ "alt": "13 anlatım, 27 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Liderlik ve Yöneticilik",
+   "alt": "Liderlik Kuramları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q17",
+     "olay": "Bir okulda öğretmenler ölçme ve değerlendirme konusunda karşılaştıkları sorunlarda müdürün görüşüne başvurmaktadır; çünkü müdürün bu alanda derin bilgi ve deneyime sahip olduğunu düşünmektedirler.",
+     "soru": "Öğretmenlerin müdürü bu nedenle dinlemesi aşağıdaki güç kaynaklarından hangisiyle açıklanır?",
+     "dogru": "Uzmanlık gücü",
+     "yanlis": "Ödüllendirme gücü",
+     "dogruSolda": true,
+     "tabela": "Uzmanlık gücü",
+     "aciklama": "Yasal güç makamdan gelir; bilgiden ve uzmanlıktan gelen etki uzmanlık gücüdür.",
+     "yanlisNeden": "Benzer kavram: Ödüllendirme gücü ödül verebilmekten gelir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Liderlik anlayışı doğuştan özelliklerden davranışlara, oradan duruma ve dönüşüme doğru gelişmiştir.",
+      "**Liderlik ve Yöneticilik**\n\n**Liderlik**, bir grubu ortak amaçlar doğrultusunda **etkileme** sürecidir. Yönetici yetkisini **makamdan (formal)** alır; lider ise etkisini kişisel özelliklerinden ve izleyenlerin kabulünden de alabilir. İyi bir okul müdürü hem yönetici hem lider olmalıdır.\n• **Güç kaynakları (French ve Raven):** **Yasal, ödül, zorlayıcı, uzmanlık, karizmatik (beğeni/kişilik)**."
+     ]
+    },
+    {
+     "id": "q21",
+     "olay": "I. Yasal güç\nII. Uzmanlık gücü\nIII. Zorlayıcı güç\nIV. Sembolik güç",
+     "soru": "Yukarıdakilerden hangileri French ve Raven'in güç kaynakları arasında yer alır?",
+     "dogru": "I, II ve III",
+     "yanlis": "I, III ve IV",
+     "dogruSolda": false,
+     "tabela": "Liderlik ve Yöneticilik",
+     "aciklama": "Güç kaynakları yasal, ödül, zorlayıcı, uzmanlık ve karizmatik güçtür. Sembolik, Sergiovanni'nin liderlik güçlerindendir."
+    },
+    {
+     "id": "q01",
+     "olay": "Seviye: evet\nBlake ve Mouton'un Yönetim Tarzı Ağı'nda liderlik, üretime (göreve) ilgi ve insana ilgi boyutlarıyla açıklanır.",
+     "soru": "Buna göre her iki boyutta da en yüksek ilgiyi gösteren ve en etkili kabul edilen liderlik tarzı hangisidir?",
+     "dogru": "9,9 Takım yönetimi",
+     "yanlis": "9,1 Görev yönetimi",
+     "dogruSolda": false,
+     "tabela": "9,9 Takım yönetimi",
+     "aciklama": "9,9 takım yönetimi hem üretime hem insana yüksek ilgiyi gösterir ve en etkili tarz kabul edilir.",
+     "yanlisNeden": "9,1 görev yönetiminde insana ilgi düşüktür.",
+     "anlat": [
+      "**Liderlik Kuramları**\n\n• **Özellikler yaklaşımı**: Liderler doğuştan bazı **kişilik özelliklerine** sahiptir\n• **Davranışsal yaklaşım**: Liderin ne yaptığına odaklanır. **Ohio Devlet Ü.:** **görev (yapıyı kurma)** ve **insan (anlayış gösterme)** boyutları. **Michigan Ü.:** iş merkezli – çalışan merkezli. **Blake-Mouton yönetim ızgarası:** 1.1 zayıf, 9.1 görev, 1.9 country club (insan), 5.5 orta yol, **9.9 takım (ideal)**"
+     ]
+    },
+    {
+     "id": "q02",
+     "olay": "Bir okul müdürü öğretmenlerle çok iyi ilişkiler kurmakta ve okulda herkesin mutlu olmasına özen göstermekte; ancak okulun akademik hedeflerini ve başarı düzeyini ihmal etmektedir.",
+     "soru": "Bu müdür, Blake ve Mouton'un Yönetim Tarzı Ağı'nda aşağıdaki konumlardan hangisindedir?",
+     "dogru": "1,9",
+     "yanlis": "9,1",
+     "dogruSolda": false,
+     "tabela": "1,9",
+     "aciklama": "1,9 köy kulübü yönetimidir: insana yüksek, üretime (işe) düşük ilgi.",
+     "yanlisNeden": "9,1 işe yüksek, insana düşük ilgidir."
+    },
+    {
+     "id": "q03",
+     "olay": "Ohio State Üniversitesinde yürütülen liderlik araştırmalarında, liderin görevleri ve rolleri düzenlemeye yönelik davranışları ile izleyenlerin duygu ve gereksinimlerine yönelik davranışları iki ayrı boyut olarak tanımlanmıştır.",
+     "soru": "Bu iki boyut hangisinde doğru olarak verilmiştir?",
+     "dogru": "Yapıyı kurma - anlayış gösterme",
+     "yanlis": "İş merkezli - çalışan merkezli",
+     "dogruSolda": false,
+     "tabela": "Liderlik Kuramları",
+     "aciklama": "Ohio State araştırmaları yapıyı kurma (inisiyatif) ve anlayış (ilgi gösterme) boyutlarını buldu. İş merkezli-çalışan merkezli ayrımı Michigan araştırmalarına aittir.",
+     "yanlisNeden": "İş merkezli-çalışan merkezli Michigan araştırmalarıdır."
+    },
+    {
+     "id": "q13",
+     "olay": "I. Özellikler kuramı\nII. Durumsal kuramlar\nIII. Davranışçı kuramlar",
+     "soru": "Liderlik kuramlarının tarihsel gelişim sırası hangisinde doğru olarak verilmiştir?",
+     "dogru": "I - III - II",
+     "yanlis": "I - II - III",
+     "dogruSolda": false,
+     "tabela": "Liderlik Kuramları",
+     "aciklama": "Önce özellikler kuramı, sonra davranışçı kuramlar, en son durumsal kuramlar geliştirildi.",
+     "yanlisNeden": "Durumsal kuramlar davranışçılardan sonra gelir."
+    },
+    {
+     "id": "q15",
+     "olay": "Bir okul müdürü hem akademik hedeflere ulaşmaya hem de öğretmenlerin gereksinimlerine en üst düzeyde önem vermekte, kararları ekip olarak almakta ve okulda yüksek bağlılık sağlamaktadır.",
+     "soru": "Bu müdürün tarzı, Blake ve Mouton'un yönetim ızgarasında hangisine karşılık gelir?",
+     "dogru": "9.9 takım yönetimi",
+     "yanlis": "9.1 görev yönetimi",
+     "dogruSolda": false,
+     "tabela": "9.9 takım yönetimi",
+     "aciklama": "5.5 dengeli göründüğü için seçilir; ızgarada ideal tarz hem insana hem işe en yüksek ilgiyi gösteren 9.9 takım yönetimidir.",
+     "yanlisNeden": "Tek boyut yüksek: 9.1 yalnız işe yüksek ilgidir."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Liderlik Kuramları",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q23",
+     "olay": "Blake ve Mouton'un yönetim ızgarasında hem işe hem insana en yüksek düzeyde önem veren ideal liderlik tarzı hangisidir?",
+     "soru": "",
+     "dogru": "9.9 takım yönetimi",
+     "yanlis": "9.1 görev yönetimi",
+     "dogruSolda": false,
+     "tabela": "9.9 takım yönetimi",
+     "aciklama": "5.5 ideal değil, orta yoldur. İdeal tarz hem işe hem insana 9 olan 9.9 takım yönetimidir."
+    },
+    {
+     "id": "q04",
+     "olay": "Fiedler'in Durumsallık Kuramı'na göre hangisi liderin etkililiğini belirleyen durumsal değişkenlerden biri değildir?",
+     "soru": "",
+     "dogru": "İzleyenlerin olgunluk düzeyi",
+     "yanlis": "Liderin pozisyon gücü",
+     "dogruSolda": true,
+     "tabela": "İzleyenlerin olgunluk düzeyi",
+     "aciklama": "İzleyenlerin olgunluk düzeyi Hersey ve Blanchard'ın kuramına aittir.",
+     "yanlisNeden": "Pozisyon gücü Fiedler'in değişkenidir.",
+     "anlat": [
+      "**Liderlik Kuramları**\n\n• **Durumsal yaklaşımlar**: **Fiedler:** Etkili liderlik lider tarzı ile durumun uyumuna bağlıdır; lider-üye ilişkisi, görev yapısı, pozisyon gücü. **Hersey-Blanchard:** İzleyenlerin **olgunluk (hazır bulunuşluk)** düzeyine göre **anlatma, satma, katılma, devretme**. **House – Yol-amaç:** Lider, izleyenlerin amaca giden yolunu açar"
+     ]
+    },
+    {
+     "id": "q07",
+     "olay": "Fiedler'e göre liderlik tarzı kolay değişmeyen bir özelliktir. Görev odaklı bir müdürün liderlik tarzı ile görev yaptığı okulun koşulları birbirine uymamaktadır.",
+     "soru": "Fiedler'in kuramına göre bu durumda yapılması gereken hangisidir?",
+     "dogru": "Durum lidere uydurulmalı ya da lider uygun duruma yerleştirilmelidir.",
+     "yanlis": "Lider tarzını hemen değiştirmelidir",
+     "dogruSolda": true,
+     "tabela": "Liderlik Kuramları",
+     "aciklama": "Fiedler liderin tarzının kolay değişmeyeceğini savunur; bu yüzden durum lidere uydurulur.",
+     "yanlisNeden": "Fiedler'e göre tarz kolay değişmez."
+    },
+    {
+     "id": "q08",
+     "olay": "Bir okul müdürü öğretmenlerin kişisel hedeflerini öğrenmiş, bu hedeflere ulaşmalarının önündeki engelleri kaldırmış ve okulun hedefleri başarıldığında kendi hedeflerine de ulaşacaklarını göstererek onları isteklendirmiştir.",
+     "soru": "Bu müdürün davranışı aşağıdaki liderlik kuramlarından hangisiyle açıklanır?",
+     "dogru": "Yol-Amaç Kuramı",
+     "yanlis": "Özellikler Kuramı",
+     "dogruSolda": false,
+     "tabela": "Yol-Amaç Kuramı",
+     "aciklama": "House'un Yol-Amaç Kuramı'na göre lider izleyenlerin amaçlarına giden yolu açar.",
+     "yanlisNeden": "Özellikler kuramı doğuştan niteliklere bakar."
+    },
+    {
+     "id": "q24",
+     "olay": "Bir araştırmacı, okul müdürlerinin etkililiğini lider-üye ilişkisi, görev yapısı ve pozisyon gücü değişkenlerine bakarak açıklamaktadır.",
+     "soru": "Araştırmacının yararlandığı liderlik yaklaşımı hangisidir?",
+     "dogru": "Fiedler'in durumsallık modeli",
+     "yanlis": "Hersey ve Blanchard'ın durumsal liderlik modeli",
+     "dogruSolda": false,
+     "tabela": "Liderlik Kuramları",
+     "aciklama": "Fiedler durumu (lider-üye ilişkisi, görev yapısı, pozisyon gücü) esas alır. Hersey ve Blanchard izleyenin olgunluğuna bakar."
+    },
+    {
+     "id": "q25",
+     "olay": "Hersey ve Blanchard'ın durumsal liderlik kuramında liderin davranışını belirleyen temel değişken hangisidir?",
+     "soru": "",
+     "dogru": "İzleyenlerin olgunluk düzeyi",
+     "yanlis": "Liderin kişilik özellikleri",
+     "dogruSolda": false,
+     "tabela": "İzleyenlerin olgunluk düzeyi",
+     "aciklama": "Hersey ve Blanchard'a göre liderlik tarzı izleyenlerin olgunluk (hazırbulunuşluk) düzeyine göre belirlenir."
+    },
+    {
+     "id": "q09",
+     "olay": "Bir okul müdürü öğretmenleri okulun geleceğine ilişkin ortak bir vizyon etrafında birleştirmiş; onları kendi çıkarlarının ötesine geçerek okulun gelişimi için çaba göstermeye yöneltmiştir.",
+     "soru": "Bu müdürün liderlik tarzı hangisidir?",
+     "dogru": "Dönüşümcü liderlik",
+     "yanlis": "Otokratik liderlik",
+     "dogruSolda": true,
+     "tabela": "Dönüşümcü liderlik",
+     "aciklama": "İzleyeni ortak vizyona bağlayıp kendi çıkarının ötesine geçiren liderlik dönüşümcü liderliktir.",
+     "yanlisNeden": "Otokratik lider tek başına karar verir.",
+     "anlat": [
+      "**Liderlik Kuramları**\n\n• **Etkileşimci (transaksiyonel) liderlik**: Ödül-ceza alışverişi; beklenen performans karşılığında ödül\n• **Dönüşümcü liderlik (Burns, Bass)**: İzleyenlerin değerlerini ve vizyonunu dönüştürür; **idealleştirilmiş etki (karizma), ilham verici motivasyon, entelektüel uyarım, bireysel ilgi** (\"4İ\")"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Liderlik Kuramları (2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q10",
+     "olay": "Bir okul müdürü, hedeflere ulaşan öğretmenleri teşekkür belgesi ve ders programında kolaylık sağlayarak ödüllendirmekte; hedeflere ulaşamayanlara ise bu olanakları tanımamaktadır.",
+     "soru": "Müdür ile öğretmenler arasındaki ilişkinin bu tür bir alışverişe dayandığı liderlik tarzı hangisidir?",
+     "dogru": "Etkileşimci liderlik",
+     "yanlis": "Öğretimsel liderlik",
+     "dogruSolda": true,
+     "tabela": "Etkileşimci liderlik",
+     "aciklama": "Etkileşimci (işlemsel) liderlikte hedefe ulaşan ödüllendirilir; ilişki bir alışveriştir.",
+     "yanlisNeden": "Öğretimsel liderlik öğretime odaklanır."
+    },
+    {
+     "id": "q11",
+     "olay": "Bass'ın modeline göre hangisi dönüşümcü liderliğin bileşenlerinden biri değildir?",
+     "soru": "",
+     "dogru": "Koşullu ödül",
+     "yanlis": "Bireysel ilgi",
+     "dogruSolda": true,
+     "tabela": "Koşullu ödül",
+     "aciklama": "Koşullu ödül etkileşimci liderliğin özelliğidir.",
+     "yanlisNeden": "Bireysel ilgi dönüşümcü bileşendir."
+    },
+    {
+     "id": "q16",
+     "olay": "Bir okul müdürü öğretmenlere ilham vermekte, onları alışılmış yöntemleri sorgulamaya ve yeni fikirler üretmeye teşvik etmekte, her birinin gelişim gereksinimiyle ayrı ayrı ilgilenmektedir.",
+     "soru": "Bu müdürün liderlik tarzı hangisidir?",
+     "dogru": "Dönüşümcü liderlik",
+     "yanlis": "Hizmetkâr liderlik",
+     "dogruSolda": false,
+     "tabela": "Dönüşümcü liderlik",
+     "aciklama": "Etkileşimci lider ödül-ceza alışverişiyle yönetir; vizyon, ilham ve entelektüel uyarım dönüşümcü liderliktir.",
+     "yanlisNeden": "Benzer kavram: Hizmetkâr lider önce çalışanın ihtiyacına hizmet eder."
+    },
+    {
+     "id": "q19",
+     "olay": "Bir okul müdürü, öğretmenlerine yüksek bir vizyon kazandırıyor, onlara ilham veriyor, entelektüel olarak uyarıyor ve her birine bireysel ilgi gösteriyor.",
+     "soru": "Müdürün liderlik tarzı hangisidir?",
+     "dogru": "Dönüşümcü liderlik",
+     "yanlis": "Hizmetkâr liderlik",
+     "dogruSolda": false,
+     "tabela": "Dönüşümcü liderlik",
+     "aciklama": "İdealleştirilmiş etki, ilham verici motivasyon, entelektüel uyarım ve bireysel ilgi (4İ) dönüşümcü liderliktir. Etkileşimci liderlik ödül-ceza alışverişidir."
+    },
+    {
+     "id": "q26",
+     "olay": "Liderin izleyenlere vizyon kazandırıp onların bireysel çıkarlarının ötesine geçmesini sağladığı liderlik türü hangisidir?",
+     "soru": "",
+     "dogru": "Dönüşümcü liderlik",
+     "yanlis": "Otokratik liderlik",
+     "dogruSolda": true,
+     "tabela": "Dönüşümcü liderlik",
+     "aciklama": "Dönüşümcü liderlik vizyon, ilham ve bireysel ilgiyle izleyenleri dönüştürür."
+    },
+    {
+     "id": "q12",
+     "olay": "Bir okul müdürü zamanının büyük bölümünü sınıf gözlemlerine, öğretmenlere öğretim konusunda geri bildirim vermeye ve öğrenci başarısını izlemeye ayırmaktadır.",
+     "soru": "Bu müdürün liderlik anlayışı hangisidir?",
+     "dogru": "Öğretimsel liderlik",
+     "yanlis": "Karizmatik liderlik",
+     "dogruSolda": false,
+     "tabela": "Öğretimsel liderlik",
+     "aciklama": "Öğretimsel liderlik okulun amaçlarını belirleme, öğretim programını yönetme ve olumlu öğrenme iklimi oluşturmaya odaklanır.",
+     "yanlisNeden": "Karizmatik liderlik kişisel çekiciliğe dayanır.",
+     "anlat": [
+      "**Liderlik Kuramları**\n\n• **Öğretimsel liderlik**: Okulun misyonunu belirleme, öğretim programını yönetme, olumlu öğrenme iklimi geliştirme; odak **öğrenme ve öğretim**\n• **Dağıtılmış (paylaşılan) liderlik**: Liderlik tek kişide değil, okuldaki birçok kişiye yayılmıştır\n• **Hizmetkâr liderlik (Greenleaf)**: Lider önce izleyenlerine hizmet eder\n• **Etik, otantik, kültürel liderlik**: Değerlere, öz farkındalığa ve okul kültürüne dayanan liderlik"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Liderlik Kuramları (3)",
+   "alt": "Diğer Liderlik Türleri, Likert'in Yönetim Sistemleri ve Duygusal Zekâ",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q05",
+     "olay": "Bir okulda yıllardır görev yapan, alanında uzman ve işini isteyerek yapan bir öğretmene müdür, sorumluluğu tamamen bırakmakta ve yalnızca sonuçları izlemektedir.",
+     "soru": "Hersey ve Blanchard'ın Durumsal Liderlik Kuramı'na göre müdürün bu öğretmene yönelik liderlik tarzı hangisidir?",
+     "dogru": "Devretme",
+     "yanlis": "Katılma",
+     "dogruSolda": true,
+     "tabela": "Devretme",
+     "aciklama": "Olgunluğu çok yüksek izleyene yetki devredilir; lider yönlendirmeyi ve desteği en aza indirir.",
+     "yanlisNeden": "Katılma oldukça gelişmiş izleyen içindir.",
+     "anlat": [
+      "**Liderlik Kuramları**\n\n**Hersey-Blanchard tablosu** Olgunluğu **düşük** izleyen → **Anlatma (yönlendirme)** Biraz gelişmiş → **Satma (ikna etme)** Oldukça gelişmiş → **Katılma** Çok yüksek → **Devretme (yetki verme)**"
+     ]
+    },
+    {
+     "id": "q14",
+     "olay": "Bir okul müdürü, deneyimli ve istekli öğretmenlerden oluşan bir zümreye karar verme ve uygulama sorumluluğunu tamamen bırakmıştır.",
+     "soru": "Hersey ve Blanchard'a göre müdürün bu zümreye uyguladığı liderlik tarzı hangisidir?",
+     "dogru": "Devretme (yetki verme)",
+     "yanlis": "Katılma (destekleme)",
+     "dogruSolda": true,
+     "tabela": "Devretme (yetki verme)",
+     "aciklama": "Katılma, istekli olmayan ama yetenekli izleyenler içindir; hem yetenekli hem istekli olanlara görev devredilir.",
+     "yanlisNeden": "Bir basamak geri kaydırıldı: Katılma, yetenekli ama isteksiz izleyen içindir."
+    },
+    {
+     "id": "q20",
+     "olay": "Mesleğe yeni başlamış, deneyimi ve hazır bulunuşluğu düşük bir öğretmene müdür ne yapması gerektiğini açıkça anlatıyor ve adım adım yönlendiriyor.",
+     "soru": "Hersey-Blanchard'a göre müdürün kullandığı tarz hangisidir?",
+     "dogru": "Anlatma",
+     "yanlis": "Uzlaşma",
+     "dogruSolda": false,
+     "tabela": "Anlatma",
+     "aciklama": "Olgunluk düşükken anlatma, biraz gelişince satma, oldukça gelişince katılma, çok yüksekken devretme kullanılır."
+    },
+    {
+     "id": "q18",
+     "olay": "Bir okul müdürü; okulun geçmişine dair hikâyeleri, sloganları, törenleri ve okul armasını taşıyan kıyafetleri okul kültürünün önemli öğeleri olarak görmekte ve bunları bilinçli olarak kullanmaktadır.",
+     "soru": "Bu müdürün gösterdiği liderlik türü hangisidir?",
+     "dogru": "Sembolik",
+     "yanlis": "Hizmetkâr",
+     "dogruSolda": false,
+     "tabela": "Sembolik",
+     "aciklama": "Hizmetkâr lider önce çalışanına hizmet eder, öğretimsel lider öğretime odaklanır; semboller, törenler ve hikâyelerle anlam yaratan sembolik liderdir.",
+     "yanlisNeden": "Benzer kavram: Hizmetkâr lider önce çalışanına hizmet eder.",
+     "anlat": [
+      "**Diğer Liderlik Türleri**\n\n• **Sembolik liderlik**: Törenler, **sloganlar**, okulun **hikâyeleri**, arma ve semboller aracılığıyla anlam ve **okul kültürü** oluşturur\n• **Güçlendirici liderlik**: Yetki ve sorumluluk paylaşır, çalışanların **özerkliğini** ve kendine güvenini artırır\n• **Kültürel liderlik**: Okulun değer ve inançlarını geliştirir\n• **Sergiovanni'nin beş liderlik gücü**: **Teknik**, **insancıl**, **eğitimsel**, **sembolik**, **kültürel**"
+     ]
+    },
+    {
+     "id": "q22",
+     "olay": "Bir müdür okulunda törenler, sloganlar, okulun hikâyeleri ve sembolleri aracılığıyla ortak bir anlam ve okul kültürü oluşturuyor.",
+     "soru": "Müdürün sergilediği liderlik türü hangisidir?",
+     "dogru": "Sembolik liderlik",
+     "yanlis": "Öğretimsel liderlik",
+     "dogruSolda": false,
+     "tabela": "Sembolik liderlik",
+     "aciklama": "Tören, slogan, hikâye ve sembol gördüğün an sembolik liderlik."
+    },
+    {
+     "id": "q06",
+     "olay": "Göreve yeni başlamış, işini henüz bilmeyen ve isteksiz görünen bir öğretmene müdür; neyi, nasıl ve ne zaman yapacağını açıkça söylemekte ve çalışmalarını yakından izlemektedir.",
+     "soru": "Hersey ve Blanchard'a göre müdürün bu öğretmene uyguladığı liderlik tarzı hangisidir?",
+     "dogru": "Söyleme",
+     "yanlis": "Katılma",
+     "dogruSolda": false,
+     "tabela": "Söyleme",
+     "aciklama": "Olgunluğu çok düşük izleyene açık talimat veren söyleme (yönlendirme) tarzı uygundur.",
+     "yanlisNeden": "Katılma oldukça gelişmiş izleyen içindir.",
+     "anlat": [
+      "**Diğer Liderlik Türleri**\n\n• **Bolman ve Deal'in dört çerçevesi**: **Yapısal**, **insan kaynakları**, **politik**, **sembolik**\nBak hocam: Senaryoda tören, slogan, okulun geçmişine dair hikâyeler, arma, okul kıyafeti geçiyorsa cevap **sembolik liderliktir**.",
+      "**Diğer Liderlik Türleri**\n\n**Hersey-Blanchard'da tarzların diğer adları:** Anlatma = **söyleme** = yönlendirme · Satma = ikna etme · Katılma = **destekleme** · Devretme = yetki verme. Sınavda bu adlardan herhangi biri kullanılabilir."
+     ]
+    },
+    {
+     "id": "q27",
+     "olay": "Kendisine öfkeyle bağıran veliye karşı sakinliğini koruyan ve tepkisini denetleyen bir müdür yardımcısı, duygusal zekânın aşağıdaki boyutlarından hangisini en belirgin biçimde göstermektedir?",
+     "soru": "",
+     "dogru": "Öz düzenleme",
+     "yanlis": "Sosyal beceri",
+     "dogruSolda": false,
+     "tabela": "Öz düzenleme",
+     "aciklama": "Karşıda bir veli olduğu için empati seçilir. Soruda veliyi anlamak değil, kendi tepkisini denetlemek anlatılıyor.",
+     "yanlisNeden": "İlişki kurma ve yönetme becerisidir.",
+     "anlat": [
+      "**Likert'in Yönetim Sistemleri ve Duygusal Zekâ**\n\n**Likert – Sistem 1'den Sistem 4'e:** Yönetici, çalışana ne kadar güveniyor?\n• **1**: Adı: İstismarcı otokratik; Güven ve katılım: Güven yok; korku ve ceza\n• **2**: Adı: Yardımsever (babacan) otokratik; Güven ve katılım: Az güven; ödül var, karar yine üstte\n• **3**: Adı: Katılımcı (danışmacı); Güven ve katılım: Görüş alınır, son karar üstte",
+      "**Likert'in Yönetim Sistemleri ve Duygusal Zekâ**\n\n• **4**: Adı: Demokratik (grup); Güven ve katılım: **Tam güven**, kararlara katılım; Likert'e göre **en verimli**\n**Duygusal zekâ (Goleman):** Kişinin kendi ve başkalarının duygularını tanıyıp yönetmesi. Beş boyutu: **öz farkındalık, öz düzenleme, motivasyon, empati, sosyal beceri**. İlk üçü kişinin kendisiyle, son ikisi başkalarıyla ilgilidir.",
+      "**Likert'in Yönetim Sistemleri ve Duygusal Zekâ**\n\nSakın düşme: Likert'te 3. sistem \"danışır ama kendi karar verir\", 4. sistem \"birlikte karar verir\". \"Görüş aldı, sonra kendisi karar verdi\" ifadesi Sistem 3'tür."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

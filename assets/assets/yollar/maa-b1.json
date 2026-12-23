@@ -1,0 +1,543 @@
+{
+ "konu": "maa-b1",
+ "ad": "Modelin Felsefesi, Hedefi ve Temel Yaklaşımları",
+ "alt": "12 anlatım, 43 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Modelin Hedefi",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q01",
+     "olay": "Seviye: evet\nTürkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'ne göre modelin bütün bileşenleri tek bir nihai hedefe hizmet etmektedir.",
+     "soru": "Bu nihai hedef hangisidir?",
+     "dogru": "Yetkin ve erdemli insan yetiştirmek",
+     "yanlis": "Sınavlarda başarılı öğrenci yetiştirmek",
+     "dogruSolda": true,
+     "tabela": "Modelin Hedefi",
+     "aciklama": "Modelin nihai hedefi yetkin ve erdemli insan yetiştirmektir.",
+     "yanlisNeden": "Sınav başarısı modelin hedefi değildir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Maarif Modeli bilgi, beceri, eğilim ve değerlere sahip yetkin ve erdemli insanı beş denge içinde yetiştirmeyi hedefler.",
+      "**Modelin Hedefi**\n\nTürkiye Yüzyılı Maarif Modeli'nin tek cümlelik hedefi, bilgi, beceri, eğilim ve değerlere sahip **\"yetkin ve erdemli insan\"** yetiştirmektir. Model, öğrenciyi yalnızca bilgi yüklenen bir birey olarak değil; aklı, kalbi ve zevki birlikte gelişen bir bütün olarak görür.\n• **Denge:** Madde-mana, akıl-duygu, insan-toplum dengesi; **akıl-kalp-zevk** bütünlüğü."
+     ]
+    },
+    {
+     "id": "q14",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde bir kavram \"ruhsal olgunluk; ahlaken övülen niteliklerin bütünü\" olarak tanımlanmaktadır.",
+     "soru": "Bu tanım aşağıdaki kavramlardan hangisine aittir?",
+     "dogru": "Erdem",
+     "yanlis": "Beceri",
+     "dogruSolda": true,
+     "tabela": "Erdem",
+     "aciklama": "Erdem, ruhsal olgunluk ve ahlaken övülen niteliklerin bütünüdür. Belli bir alanda gerekli bilgi ve becerilere sahip olmak ise yetkinliktir.",
+     "yanlisNeden": "Beceri bilgiyi kullanabilme gücüdür."
+    },
+    {
+     "id": "q23",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğrenci profili, birbirini tamamlayan iki bütünlük alanı üzerinden tanımlanmaktadır.",
+     "soru": "Bu iki bütünlük alanı hangisidir?",
+     "dogru": "Yetkin insan ve erdemli insan",
+     "yanlis": "Bilgi ve beceri",
+     "dogruSolda": false,
+     "tabela": "Modelin Hedefi",
+     "aciklama": "Öğrenci profili iki bütünlük alanından (yetkin insan ve erdemli insan) oluşur ve bunlar on profil özelliğine ayrılır.",
+     "yanlisNeden": "Bilgi ve beceri öğrenme çıktısının unsurlarıdır."
+    },
+    {
+     "id": "q24",
+     "olay": "Bir okul müdürü, öğretmenler kurulunda Türkiye Yüzyılı Maarif Modeli'ni tanıtırken modelin bütün bileşenlerinin yöneldiği temel hedefi vurgulamıştır.",
+     "soru": "Müdürün vurguladığı bu temel hedef hangisidir?",
+     "dogru": "Yetkin ve erdemli insan yetiştirmek",
+     "yanlis": "Erdemli ve meslek sahibi insan yetiştirmek",
+     "dogruSolda": false,
+     "tabela": "Modelin Hedefi",
+     "aciklama": "Akademik başarı ve 21. yüzyıl becerileri hedefin kendisi sanılır; modelin temel hedefi yetkin (bilgi + beceri) ve erdemli (değer + eylem) insandır.",
+     "yanlisNeden": "Yarısı değiştirildi: \"Yetkin\" yerine \"meslek sahibi\" yazılmış."
+    },
+    {
+     "id": "q28",
+     "olay": "Ortak Metin'e göre Türkiye Yüzyılı Maarif Modeli'nin gözettiği dengeler arasında hangisi yer almaz?",
+     "soru": "",
+     "dogru": "Birey-devlet",
+     "yanlis": "Nefis-vicdan",
+     "dogruSolda": true,
+     "tabela": "Birey-devlet",
+     "aciklama": "Model madde-mana, akıl-duygu, nefis-vicdan, insan-toplum ve zaman-mekân dengesini gözetir. Birey-devlet dengesi sayılmaz.",
+     "yanlisNeden": "Doğru bilgi: Nefis-vicdan bir dengedir."
+    },
+    {
+     "id": "q33",
+     "olay": "Bir okul müdürü, öğretmenler kurulunda Türkiye Yüzyılı Maarif Modeli'ni tek cümleyle tanıtmak istiyor.",
+     "soru": "Müdürün modelin hedefi olarak vurgulaması gereken ifade hangisidir?",
+     "dogru": "Bilgi, beceri, eğilim ve değerlere sahip yetkin ve erdemli insan yetiştirmek",
+     "yanlis": "Millî kültüre bağlı, sınavlara iyi hazırlanmış öğrenci yetiştirmek",
+     "dogruSolda": true,
+     "tabela": "Modelin Hedefi",
+     "aciklama": "Diğer şıklar kulağa çağdaş gelir ama modelin tek cümlelik hedefi \"yetkin ve erdemli insan\"dır."
+    },
+    {
+     "id": "q42",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde \"maarif\" kavramıyla ifade edilen anlayış hangisidir?",
+     "soru": "",
+     "dogru": "Bilgiyi hikmetle, değerle ve eylemle buluşturmak",
+     "yanlis": "Bilgiyi yalnızca öğrenciye aktarmak",
+     "dogruSolda": true,
+     "tabela": "Modelin Hedefi",
+     "aciklama": "Maarif kavramı bilgiyi yalnızca aktarmayı değil, bilgiyi hikmetle, değerle ve eylemle buluşturmayı ifade eder.",
+     "anlat": [
+      "**Modelin Hedefi**\n\n• **Maarif kavramı:** Bilgiyi yalnızca aktarmayı değil, bilgiyi hikmetle, değerle ve eylemle buluşturmayı ifade eder.\n• **Kanuni dayanak:** Öğretim programları **1739 sayılı Millî Eğitim Temel Kanunu'nun 2. maddesindeki** genel amaç ve temel ilkelere dayanır."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Temel Yaklaşımlar",
+   "alt": "Uygulamaya Geçiş",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q25",
+     "olay": "Bir öğretmen, Türkiye Yüzyılı Maarif Modeli'nin bilgiyi önemsizleştirdiğini, yalnızca becerilere odaklandığını düşünmektedir.",
+     "soru": "Modelin bilgi ile beceri ilişkisine bakışıyla ilgili hangisi doğrudur?",
+     "dogru": "Beceri temellidir ama bilgiyi dışlamaz; bilgi kümesini beceriyle birleştirir.",
+     "yanlis": "Beceri temellidir; bilgiyi becerinin ön koşulu olmaktan çıkarır.",
+     "dogruSolda": true,
+     "tabela": "Temel Yaklaşımlar",
+     "aciklama": "\"Yalnızca\" kelimesi çeldiricidir; model beceri temellidir ama bilgiyi dışlamaz.",
+     "yanlisNeden": "İlk yarı doğru, ikinci yarı bozuk: Bilgi değersizleştirilmiş.",
+     "anlat": [
+      "**Temel Yaklaşımlar**\n\n• **Bütüncül eğitim**: Zihinsel, sosyal, duygusal, fiziksel ve ahlaki gelişim birlikte ele alınır\n• **Beceri temelli yapı**: Bilgi, beceri, eğilim ve değer birlikte işler. Model **bilgiyi dışlamaz**; bilgi kümesini beceriyle birleştirir\n• **Fırsat eşitliği**: Her öğrencinin potansiyelini gerçekleştirmesi için eşit erişim\n• **Türkçenin doğru öğretimi**: Temel eğitim politikası olarak bütün derslerde"
+     ]
+    },
+    {
+     "id": "q11",
+     "olay": "Türkiye Yüzyılı Maarif Modeli, öğretim programlarını yönlendiren çeşitli çerçeve ve bileşenlerden oluşmaktadır.",
+     "soru": "Hangisi bu bileşenlerden biri değildir?",
+     "dogru": "Merkezî sınav sistemi",
+     "yanlis": "Eğilimler çerçevesi",
+     "dogruSolda": false,
+     "tabela": "Merkezî sınav sistemi",
+     "aciklama": "Ortak Metne göre model; öğretim programlarının temel yaklaşımı, öğrenci profili, Erdem-Değer-Eylem Çerçevesi ve Beceriler Çerçevesi bileşenlerinden oluşur.",
+     "yanlisNeden": "Eğilimler modelin yapısında yer alır.",
+     "anlat": [
+      "**Temel Yaklaşımlar**\n\n• **Disiplinler arası yaklaşım**: Dersler arasında anlamlı bağlantılar kurulması\n• **Esnek ve sadeleşmiş programlar**: İçerik yoğunluğu azaltıldı; derinlemesine öğrenmeye ve okul temelli planlamaya alan açıldı",
+      "**Temel Yaklaşımlar**\n\n**Kazanımdan öğrenme çıktısına** Eski programlardaki **\"kazanım\"** kavramının yerini **\"öğrenme çıktısı\"** aldı. Öğrenme çıktısı, bir bilgi kümesi ile bir beceriyi birlikte içerir ve gözlenebilir süreç bileşenleriyle ifade edilir (Ünite 4)."
+     ]
+    },
+    {
+     "id": "q38",
+     "olay": "I. Model bilgiyi dışlayıp yerine beceriyi koyar.\nII. Eski programlardaki \"kazanım\" kavramının yerini \"öğrenme çıktısı\" almıştır.\nIII. Programlar 1739 sayılı Kanun'un 2. maddesindeki genel amaç ve temel ilkelere dayanır.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'nin temel yaklaşımlarıyla ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "dogru": "II ve III",
+     "yanlis": "I, II ve III",
+     "dogruSolda": true,
+     "tabela": "Temel Yaklaşımlar",
+     "aciklama": "Model bilgiyi dışlamaz; bilgi kümesini beceriyle birleştirir. I. öncül en sık kullanılan çeldiricidir."
+    },
+    {
+     "id": "q46",
+     "olay": "Maarif Modeli'nde eski programlardaki \"kazanım\" kavramının yerini alan kavram hangisidir?",
+     "soru": "",
+     "dogru": "Öğrenme çıktısı",
+     "yanlis": "Beceri basamağı",
+     "dogruSolda": true,
+     "tabela": "Öğrenme çıktısı",
+     "aciklama": "Kazanımın yerini öğrenme çıktısı aldı; öğrenme çıktısı bir bilgi kümesi ile bir beceriyi birlikte içerir."
+    },
+    {
+     "id": "q22",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'ne göre hazırlanan yeni öğretim programları, kademeli geçiş anlayışıyla 2024-2025 eğitim öğretim yılında bazı sınıf düzeylerinde uygulanmaya başlamıştır.",
+     "soru": "Yeni programların ilk uygulandığı sınıf düzeyleri hangisidir?",
+     "dogru": "Okul öncesi, 1., 5. ve 9. sınıflardan",
+     "yanlis": "Yalnız 1. sınıflardan",
+     "dogruSolda": false,
+     "tabela": "Uygulamaya Geçiş",
+     "aciklama": "Yeni programlar 2024-2025 eğitim öğretim yılında okul öncesi, 1., 5. ve 9. sınıflardan başlayarak kademeli olarak uygulanmaya başladı.",
+     "yanlisNeden": "Yalnız 1. sınıfla başlamadı.",
+     "anlat": [
+      "**Uygulamaya Geçiş**\n\nYeni öğretim programları **2024–2025** eğitim-öğretim yılında **okul öncesi, 1., 5. ve 9. sınıflarda** uygulanmaya başladı ve sonraki yıllarda kademeli olarak diğer sınıflara yayıldı. Okul yöneticisi açısından bu geçiş; zümre planlamaları, okul temelli planlama süreleri ve ölçme-değerlendirme uygulamalarının yeniden düzenlenmesi anlamına gelir."
+     ]
+    },
+    {
+     "id": "q27",
+     "olay": "Bir okul müdürü, 2024-2025 eğitim öğretim yılında okulunda hangi sınıf düzeylerinde yeni öğretim programlarının uygulanacağını öğretmenlere duyurmaktadır.",
+     "soru": "Yeni öğretim programları 2024-2025 eğitim öğretim yılında aşağıdaki sınıf düzeylerinin hangisinde uygulanmaya başlamıştır?",
+     "dogru": "Okul öncesi, 1., 5. ve 9. sınıflar",
+     "yanlis": "Okul öncesi, 1., 4., 5. ve 9. sınıflar",
+     "dogruSolda": false,
+     "tabela": "Uygulamaya Geçiş",
+     "aciklama": "Bütün sınıflarda birden başladığı sanılır; okul öncesi ve her kademenin ilk sınıfıyla başladı, diğer sınıflar kademeli geçiyor.",
+     "yanlisNeden": "Öğe eklendi: 4. sınıf ilk yıl yoktu."
+    },
+    {
+     "id": "q37",
+     "olay": "Bir okul müdürü, 2024-2025 eğitim-öğretim yılında okulunda yeni öğretim programlarının uygulanmasını planlamaktadır.",
+     "soru": "Yeni programlara geçişin ilk yılında uygulamanın başladığı kademe ve sınıflar hangisinde doğru olarak verilmiştir?",
+     "dogru": "Okul öncesi ile 1., 5. ve 9. sınıflar",
+     "yanlis": "Yalnız okul öncesi ve 9. sınıflar",
+     "dogruSolda": false,
+     "tabela": "Uygulamaya Geçiş",
+     "aciklama": "Yeni programlar 2024-2025'te okul öncesi, 1., 5. ve 9. sınıflarda başladı, sonraki yıllarda kademeli olarak yayıldı."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Uygulamaya Geçiş",
+   "alt": "Temel Yaklaşımın Ayrıntıları (Ortak Metin 1.1)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q48",
+     "olay": "Maarif Modeli'ne göre yeni öğretim programları 2024-2025 eğitim-öğretim yılında hangi sınıf düzeylerinde uygulanmaya başlamıştır?",
+     "soru": "",
+     "dogru": "Okul öncesi, 1., 5. ve 9. sınıflarda",
+     "yanlis": "Yalnız 1. sınıflarda",
+     "dogruSolda": false,
+     "tabela": "Uygulamaya Geçiş",
+     "aciklama": "Yeni programlar 2024-2025'te okul öncesi, 1., 5. ve 9. sınıflarda başladı ve kademeli olarak yayıldı."
+    },
+    {
+     "id": "q07",
+     "olay": "Türkiye Yüzyılı Maarif Modeli, medeniyetimizin üzerine inşa edildiği bazı temel kavramlara sahip nesiller yetiştirmeyi amaçlamaktadır.",
+     "soru": "Modelde \"aklıselim\" ve \"kalbiselim\" ile birlikte anılan kavram hangisidir?",
+     "dogru": "Zevkiselim",
+     "yanlis": "Hüsnühat",
+     "dogruSolda": false,
+     "tabela": "Zevkiselim",
+     "aciklama": "Modelin temel kavramları aklıselim, kalbiselim ve zevkiselimdir.",
+     "yanlisNeden": "Hüsnühat güzel yazı sanatıdır.",
+     "anlat": [
+      "**Temel Yaklaşımın Ayrıntıları (Ortak Metin 1.1)**\n\n• Model, medeniyetimizin üzerine kurulduğu üç kavramı esas alır: **aklıselim, kalbiselim ve zevkiselim** nesiller.\n• Bunun için **beş dengeyi** gözetir: **madde-mana, akıl-duygu, nefis-vicdan, insan-toplum, zaman-mekân**.\n• Türk eğitim sistemi **bütün ideolojilerin üstünde millî bir şahsiyetin** oluşumuna katkıyı hedefler; yalnız medeniyete uyum sağlayan değil, **medeniyet kurucusu ve geliştiricisi** nesiller ister."
+     ]
+    },
+    {
+     "id": "q29",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'ne göre model, medeniyetimizin üzerine inşa edildiği bazı temel kavramlara sahip nesiller yetiştirmeyi amaçlamaktadır.",
+     "soru": "Bu kavramlar hangisinde birlikte verilmiştir?",
+     "dogru": "Aklıselim, kalbiselim, zevkiselim",
+     "yanlis": "Aklıselim, kalbiselim, nefsiselim",
+     "dogruSolda": true,
+     "tabela": "Temel Yaklaşımın Ayrıntıları",
+     "aciklama": "Model aklıselim, kalbiselim ve zevkiselim nesiller yetiştirmek için beş dengeyi gözetir. Adalet, saygı ve sorumluluk çatı değerlerdir.",
+     "yanlisNeden": "Tek öğe değiştirildi: \"Zevkiselim\" yerine dengelerden çağrışımla \"nefsiselim\" yazılmış."
+    },
+    {
+     "id": "q34",
+     "olay": "I. Madde-mana\nII. Nefis-vicdan\nIII. Zaman-mekân\nIV. Bilgi-beceri",
+     "soru": "Yukarıdakilerden hangileri Türkiye Yüzyılı Maarif Modeli'nin gözettiği dengeler arasında yer alır?",
+     "dogru": "I, II ve III",
+     "yanlis": "I, III ve IV",
+     "dogruSolda": false,
+     "tabela": "Temel Yaklaşımın Ayrıntıları",
+     "aciklama": "Beş denge madde-mana, akıl-duygu, nefis-vicdan, insan-toplum ve zaman-mekândır. \"Bilgi-beceri\" kulağa uygun gelen ama listede olmayan çeldiricidir."
+    },
+    {
+     "id": "q39",
+     "olay": "Bir okul müdürü, Maarif Modeli'nin medeniyetimizin üzerine kurulduğu üç kavramı öğretmenlere anlatıyor.",
+     "soru": "Bu üç kavram hangisinde doğru verilmiştir?",
+     "dogru": "Aklıselim, kalbiselim, zevkiselim",
+     "yanlis": "Farkındalık, işlevsellik, eylemsellik",
+     "dogruSolda": true,
+     "tabela": "Temel Yaklaşımın Ayrıntıları",
+     "aciklama": "Diğer üçlüler modelde başka yerlere aittir: çatı değerler, profil dayanakları, okuryazarlık düzeyleri."
+    },
+    {
+     "id": "q43",
+     "olay": "Maarif Modeli'nde gözetilen beş denge hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "Madde-mana, akıl-duygu, nefis-vicdan, insan-toplum, zaman-mekân",
+     "yanlis": "Madde-mana, akıl-duygu, birey-devlet, insan-toplum, dünya-ahiret",
+     "dogruSolda": true,
+     "tabela": "Temel Yaklaşımın Ayrıntıları",
+     "aciklama": "Beş denge madde-mana, akıl-duygu, nefis-vicdan, insan-toplum ve zaman-mekândır."
+    },
+    {
+     "id": "q47",
+     "olay": "Türkiye Yüzyılı Maarif Modeli beş denge üzerine kurulmuştur. Bunlardan üçü madde-mana, akıl-duygu ve nefis-vicdan dengesidir.",
+     "soru": "Buna göre öbür iki denge hangisinde birlikte verilmiştir?",
+     "dogru": "İnsan-toplum ve zaman-mekân",
+     "yanlis": "Birey-devlet ve zaman-mekân",
+     "dogruSolda": false,
+     "tabela": "İnsan-toplum ve zaman-mekân",
+     "aciklama": "\"Birey-devlet\" ve \"teori-pratik\" kulağa uygun gelir, ama beş dengenin içinde yoktur."
+    },
+    {
+     "id": "q49",
+     "olay": "Maarif Modeli'nin medeniyetimizin üzerine kurulduğunu belirttiği üç kavram hangisidir?",
+     "soru": "",
+     "dogru": "Aklıselim, kalbiselim, zevkiselim",
+     "yanlis": "Saygı, sevgi, sorumluluk",
+     "dogruSolda": false,
+     "tabela": "Temel Yaklaşımın Ayrıntıları",
+     "aciklama": "Model aklıselim, kalbiselim ve zevkiselim nesiller yetiştirmeyi esas alır."
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Temel Yaklaşımın Ayrıntıları (Ortak Metin 1.1)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q52",
+     "olay": "Türkiye Yüzyılı Maarif Modeli, aklıselim, kalbiselim ve zevkiselim nesiller yetiştirmek için çeşitli dengeleri gözetmektedir.",
+     "soru": "Hangisi bu dengeler arasında yer almaz?",
+     "dogru": "Rekabet-başarı",
+     "yanlis": "İnsan-toplum",
+     "dogruSolda": true,
+     "tabela": "Rekabet-başarı",
+     "aciklama": "Model madde-mana, akıl-duygu, nefis-vicdan, insan-toplum ve zaman-mekân dengesini gözetir. Rekabet-başarı bu dengeler arasında yer almaz.",
+     "yanlisNeden": "İnsan-toplum dengedir."
+    },
+    {
+     "id": "q12",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde eğitim, herkes için temel bir hak olarak ele alınmaktadır.",
+     "soru": "Modelin eğitim hakkına bakışıyla ilgili hangisi doğrudur?",
+     "dogru": "Eğitim herkesin hayat boyu erişebildiği temel bir haktır; fırsat eşitliği esastır.",
+     "yanlis": "Eğitim yalnız zorunlu eğitim çağındaki bireylere yöneliktir.",
+     "dogruSolda": false,
+     "tabela": "Temel Yaklaşımın Ayrıntıları",
+     "aciklama": "Model eğitimi herkesin hayat boyu erişebildiği temel hak olarak görür ve dezavantajları gideren tedbirleri esas alır.",
+     "yanlisNeden": "Yalnız zorunlu eğitim çağıyla sınırlı değildir.",
+     "anlat": [
+      "**Temel Yaklaşımın Ayrıntıları (Ortak Metin 1.1)**\n\n• **Eğitim:** herkesin hayat boyu erişiminin teminat altına alındığı **temel hak**; aynı zamanda toplum için bir **ödevdir**. Öğrenciler inanç, kimlik ya da sosyoekonomik durum nedeniyle dezavantajlı olmamalıdır.\n• **Bilme ile sorumluluk** birbirini bütünleyen iki temel kavramdır; bilgiye sahip olmak sorumluluk da yükler.\n• **Değerler** ayrı bir konu olarak değil, programların **ruhunda tabii bir şekilde** yer alır."
+     ]
+    },
+    {
+     "id": "q31",
+     "olay": "Ortak Metin'e göre hangisi Maarif Modeli'nin temel yaklaşımıyla bağdaşmaz?",
+     "soru": "",
+     "dogru": "Değerler programlardan ayrı bir ders konusu olarak işlenir",
+     "yanlis": "Türkçenin öğretimi ve geliştirilmesi temel bir politikadır",
+     "dogruSolda": true,
+     "tabela": "Temel Yaklaşımın Ayrıntıları",
+     "aciklama": "Ortak Metin'e göre değerler geniş bir temel yaklaşımla programların ruhunda tabii bir şekilde yer alır; ayrı bir ders konusu olarak işlenmez.",
+     "yanlisNeden": "Doğru bilgi: Türkçe öğretimi temel politikadır."
+    },
+    {
+     "id": "q44",
+     "olay": "Ortak Metin'e göre eğitim hangisi olarak tanımlanır?",
+     "soru": "",
+     "dogru": "Herkesin hayat boyu erişiminin teminat altına alındığı temel bir hak ve toplum için bir ödev",
+     "yanlis": "Yalnız bireyin kendi sorumluluğunda olan bir tercih",
+     "dogruSolda": false,
+     "tabela": "Temel Yaklaşımın Ayrıntıları",
+     "aciklama": "Eğitim herkesin hayat boyu erişiminin teminat altına alındığı temel hak ve toplum için bir ödevdir; öğrenciler inanç, kimlik veya sosyoekonomik durum nedeniyle dezavantajlı olmamalıdır."
+    },
+    {
+     "id": "q50",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde birbirini bütünleyen iki temel kavram olarak vurgulanan ve bilgiye sahip olmanın sorumluluk da yüklediğini anlatan ikili hangisidir?",
+     "soru": "",
+     "dogru": "Bilme ve sorumluluk",
+     "yanlis": "Bilgi ve beceri",
+     "dogruSolda": true,
+     "tabela": "Bilme ve sorumluluk",
+     "aciklama": "Akıl-duygu ve madde-mana beş dengenin parçalarıdır. Bilme ile sorumluluk birbirini bütünleyen iki temel kavram olarak geçer."
+    },
+    {
+     "id": "q51",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde modelin temel yaklaşımı açıklanırken birbirini bütünleyen iki kavram özellikle vurgulanmaktadır.",
+     "soru": "Bu iki kavram hangisidir?",
+     "dogru": "Bilme ve sorumluluk",
+     "yanlis": "Rekabet ve başarı",
+     "dogruSolda": true,
+     "tabela": "Bilme ve sorumluluk",
+     "aciklama": "Ortak Metin'e göre Maarif Modeli'nde bilme ile sorumluluk birbirini bütünleyen iki temel kavramdır.",
+     "yanlisNeden": "Rekabet ve başarı modelin vurgusu değildir."
+    },
+    {
+     "id": "q56",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde eğitimin niteliğine ilişkin bir bakış açısı ortaya konmaktadır.",
+     "soru": "Modelde eğitimin nasıl görüldüğü hangisinde doğru olarak verilmiştir?",
+     "dogru": "Herkes için temel bir hak ve ödev",
+     "yanlis": "Yalnız devletin sunduğu bir hizmet",
+     "dogruSolda": true,
+     "tabela": "Temel Yaklaşımın Ayrıntıları",
+     "aciklama": "Maarif Modeli'nde eğitim, herkesin hayat boyu erişiminin teminat altına alındığı temel bir hak, aynı zamanda bir ödev olarak görülür.",
+     "yanlisNeden": "Yalnız devlet hizmeti olarak görülmez."
+    }
+   ]
+  },
+  {
+   "id": "y5",
+   "ad": "5. Temel Yaklaşımın Ayrıntıları (Ortak Metin 1.1) (2)",
+   "alt": "Genel Amaçlar (1.2)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q08",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'ne göre bir unsur, hem öğrenmenin aracı hem de bütün programlarda gözetilen temel bir politika olarak kabul edilmektedir.",
+     "soru": "Bu unsur hangisidir?",
+     "dogru": "Türkçe",
+     "yanlis": "Yabancı dil",
+     "dogruSolda": false,
+     "tabela": "Türkçe",
+     "aciklama": "Model Türkçeyi temel politika ve öğrenmenin aracı olarak kabul eder.",
+     "yanlisNeden": "Yabancı dil bu konumda değildir.",
+     "anlat": [
+      "**Temel Yaklaşımın Ayrıntıları (Ortak Metin 1.1)**\n\n• **Dil:** insanın varlık dünyasına erişiminin ve düşünce oluşturmasının temel aracıdır. **Türkçenin öğretimi ve geliştirilmesi temel bir politikadır.**\n• **Disiplinler arası** yaklaşımlar **esastır**; gerektiğinde **disiplinler üstü** ve **disiplinler ötesi** yaklaşımlardan da yararlanılır.\n• Programlar, \"**maarif yaklaşımımızın**\" somut tezahürleridir; gerektiğinde **yenilenen, güncellenen, sadeleşen** bir esnekliğe sahiptir."
+     ]
+    },
+    {
+     "id": "q09",
+     "olay": "Bir okulda \"su\" teması; fen bilimleri, sosyal bilgiler ve Türkçe öğretmenlerinin ortak planlamasıyla birlikte ele alınmış, gerektiğinde dersler arasındaki sınırlar tamamen kaldırılarak öğrencilerin gerçek bir sorun üzerinde çalışması sağlanmıştır.",
+     "soru": "Bu uygulama, Türkiye Yüzyılı Maarif Modeli'nin disiplinlere bakışıyla ilgili aşağıdaki ifadelerden hangisiyle örtüşmektedir?",
+     "dogru": "Disiplinler arası yaklaşım esastır; gerektiğinde disiplinler üstü yaklaşıma geçilir.",
+     "yanlis": "Disiplinler yalnızca proje haftalarında birleştirilir",
+     "dogruSolda": true,
+     "tabela": "Temel Yaklaşımın Ayrıntıları",
+     "aciklama": "Model disiplinler arası yaklaşımı esas alır; gerektiğinde disiplinler üstü/ötesi yaklaşıma yer verir.",
+     "yanlisNeden": "Birleştirme proje haftalarıyla sınırlı değildir."
+    },
+    {
+     "id": "q30",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'ne göre eğitim süreçlerinin zenginleştirilmesinde, dersler arasındaki ilişkilerin kurulmasını sağlayan bir yaklaşım esas alınmaktadır.",
+     "soru": "Modelde esas alınan bu yaklaşım hangisidir?",
+     "dogru": "Disiplinler arası yaklaşım",
+     "yanlis": "Disiplinler ötesi yaklaşım",
+     "dogruSolda": false,
+     "tabela": "Disiplinler arası yaklaşım",
+     "aciklama": "Ortak Metin'e göre disiplinler arası yaklaşımlar esastır; gerektiğinde disiplinler üstü ve disiplinler ötesi yaklaşımlardan da yararlanılır.",
+     "yanlisNeden": "Destek esas yapıldı: Disiplinler ötesi gerektiğinde kullanılır."
+    },
+    {
+     "id": "q45",
+     "olay": "Ortak Metin'e göre disiplinlerle ilgili yaklaşım hangisidir?",
+     "soru": "",
+     "dogru": "Disiplinler arası yaklaşım esastır; gerektiğinde disiplinler üstü ve ötesi yaklaşımlardan yararlanılır.",
+     "yanlis": "Disiplinler üstü yaklaşım esastır; disiplinler arası yaklaşım kullanılmaz.",
+     "dogruSolda": false,
+     "tabela": "Temel Yaklaşımın Ayrıntıları",
+     "aciklama": "Disiplinler arası yaklaşım esastır; disiplinler üstü ve ötesi yaklaşımlar gerektiğinde kullanılır."
+    },
+    {
+     "id": "q26",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'ne göre hazırlanan öğretim programları, Türk millî eğitiminin genel amaçları ve temel ilkelerine dayanmaktadır.",
+     "soru": "Bu genel amaçlar aşağıdaki düzenlemelerden hangisinde yer alır?",
+     "dogru": "1739 sayılı Kanun md. 2",
+     "yanlis": "1739 sayılı Kanun md. 43",
+     "dogruSolda": false,
+     "tabela": "1739 sayılı Kanun md. 2",
+     "aciklama": "222 ilköğretimi düzenler; programların dayandığı genel amaçlar Temel Kanun'da, 1739 md. 2'dedir.",
+     "yanlisNeden": "Madde değiştirildi: Kanun doğru, madde yanlış; md. 43 öğretmenliği tanımlar.",
+     "anlat": [
+      "**Genel Amaçlar (1.2)**\n\n• Programlar 1739 sayılı Kanun'un **2. maddesindeki** genel amaçlar ve **temel ilkeler** esas alınarak hazırlanmıştır.\n• Okul öncesi, ilköğretim ve ortaöğretimdeki bütün çalışmalar **birbirinin tamamlayıcısıdır**.\n• Programlar **Türkiye Yeterlilikler Çerçevesi**'ndeki yetkinlikleri kazanmış, öğrencileri **mesleğe, yükseköğrenime ve hayata** hazırlamaya yöneliktir."
+     ]
+    },
+    {
+     "id": "q32",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'ne göre öğretim programları, öğrencileri belirli bir ulusal çerçevede ifadesini bulan yetkinlikleri kazanmış olarak mesleğe, yükseköğrenime ve hayata hazırlamayı amaçlamaktadır.",
+     "soru": "Bu çerçeve hangisidir?",
+     "dogru": "Türkiye Yeterlilikler Çerçevesi",
+     "yanlis": "Avrupa Yeterlilikler Çerçevesi",
+     "dogruSolda": true,
+     "tabela": "Genel Amaçlar (1.2)",
+     "aciklama": "Ortak Metin programların bütünüyle Türkiye Yeterlilikler Çerçevesi'nde ifadesini bulan yetkinlikleri kazanmış öğrenciler yetiştirmeye yönelik olduğunu belirtir. Ulusal meslek standartları mesleki eğitimin çerçeve programlarında referanstır.",
+     "yanlisNeden": "Ad benzerliği: Avrupa çerçevesi TYÇ'nin uyumlu olduğu üst çerçevedir."
+    },
+    {
+     "id": "q40",
+     "olay": "Ortak Metin'e göre programlar öğrencileri hangisinde yer alan yetkinlikleri kazanmış olarak hayata hazırlamayı amaçlar?",
+     "soru": "",
+     "dogru": "Türkiye Yeterlilikler Çerçevesi",
+     "yanlis": "Öğretmenlik Mesleği Genel Yeterlikleri",
+     "dogruSolda": true,
+     "tabela": "Genel Amaçlar (1.2)",
+     "aciklama": "Programlar Türkiye Yeterlilikler Çerçevesi'ndeki yetkinliklere dayanır."
+    }
+   ]
+  },
+  {
+   "id": "y6",
+   "ad": "6. Genel Amaçlar (1.2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q41",
+     "olay": "Ortak Metin'e göre okul öncesi, ilköğretim ve ortaöğretimdeki bütün çalışmalar arasındaki ilişki hangisidir?",
+     "soru": "",
+     "dogru": "Birbirinin tamamlayıcısıdır",
+     "yanlis": "Birbirinden bağımsızdır",
+     "dogruSolda": false,
+     "tabela": "Birbirinin tamamlayıcısıdır",
+     "aciklama": "Kademeler birbirinin tamamlayıcısıdır."
+    },
+    {
+     "id": "q53",
+     "olay": "Türkiye Yüzyılı Maarif Modeli öğretim programları, öğrencileri belirli bir ulusal çerçevede ifadesini bulan yetkinlikleri kazanmış olarak hayata hazırlamayı amaçlamaktadır.",
+     "soru": "Bu çerçeve hangisidir?",
+     "dogru": "Türkiye Yeterlilikler Çerçevesi",
+     "yanlis": "TIMSS çerçevesi",
+     "dogruSolda": false,
+     "tabela": "Genel Amaçlar (1.2)",
+     "aciklama": "Programlar, Türkiye Yeterlilikler Çerçevesi'nde ifadesini bulan yetkinlikleri kazandırmaya yöneliktir.",
+     "yanlisNeden": "TIMSS uluslararası bir sınavdır."
+    },
+    {
+     "id": "q54",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde okul öncesi, ilköğretim ve ortaöğretim programları bütüncül bir anlayışla hazırlanmıştır.",
+     "soru": "Bu kademelerin programları arasındaki ilişki hangisiyle tanımlanır?",
+     "dogru": "Birbirinin tamamlayıcısıdır",
+     "yanlis": "Birbirinin alternatifidir",
+     "dogruSolda": true,
+     "tabela": "Birbirinin tamamlayıcısıdır",
+     "aciklama": "Okul öncesi, ilköğretim ve ortaöğretim düzeylerindeki program çalışmaları birbirinin tamamlayıcısıdır.",
+     "yanlisNeden": "Alternatif değil, tamamlayıcıdır."
+    },
+    {
+     "id": "q57",
+     "olay": "Bir okul müdürü, velilere yeni öğretim programlarının öğrencileri neye hazırladığını anlatmaktadır.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli öğretim programlarının öğrencileri hazırlamayı amaçladığı alanlar hangisidir?",
+     "dogru": "Bir mesleğe, yükseköğretime ve hayata",
+     "yanlis": "Yalnız yükseköğretime",
+     "dogruSolda": false,
+     "tabela": "Genel Amaçlar (1.2)",
+     "aciklama": "Programlar, ilgi ve yetenekleri doğrultusunda öğrencilerin bir mesleğe, yükseköğretime ve hayata hazır olmalarını sağlamaya yöneliktir.",
+     "yanlisNeden": "Yalnız yükseköğretim değildir."
+    },
+    {
+     "id": "q35",
+     "olay": "Bir ilçe millî eğitim müdürlüğü; ders kitabı inceleme, ölçme-değerlendirme, rehberlik ve öğretmen mesleki gelişimi çalışmalarının hepsinde Ortak Metin'den yararlanılmasını istemektedir.",
+     "soru": "Bu durum Ortak Metin'in aşağıdaki niteliklerinden hangisini gösterir?",
+     "dogru": "Birçok alanda yararlanılan bir başvuru metni olması",
+     "yanlis": "Ders kitabı yazımını düzenleyen bir yönetmelik olması",
+     "dogruSolda": true,
+     "tabela": "Genel Amaçlar (1.2)",
+     "aciklama": "Ortak Metin tek bir işe ait değildir; program, ders kitabı, ölçme, rehberlik, öğrenme ortamı ve öğretmen gelişiminde başvurulan metindir.",
+     "anlat": [
+      "**Genel Amaçlar (1.2)**\n\n• **Ortak Metin** bir **başvuru metnidir**: program geliştirme, ders kitabı ve materyal hazırlama, ölçme-değerlendirme, rehberlik, öğrenme ortamı tasarımı ve öğretmen mesleki gelişiminde kullanılır.\nSakın düşme: Ortak Metin'de disiplinler arası yaklaşım **esastır**; disiplinler üstü ve ötesi yaklaşımlar **gerektiğinde** kullanılır. \"Disiplinler ötesi esastır\" şıkkı yanlıştır."
+     ]
+    },
+    {
+     "id": "q36",
+     "olay": "I. Disiplinler arası yaklaşım esastır.\nII. Disiplinler ötesi yaklaşım esastır.\nIII. Disiplinler üstü yaklaşım gerektiğinde kullanılır.",
+     "soru": "Ortak Metin'de disiplinlerle ilgili yaklaşımlara ilişkin yukarıdaki ifadelerden hangileri doğrudur?",
+     "dogru": "I ve III",
+     "yanlis": "II ve III",
+     "dogruSolda": true,
+     "tabela": "Genel Amaçlar (1.2)",
+     "aciklama": "Esas olan disiplinler arası yaklaşımdır; disiplinler üstü ve ötesi yalnız gerektiğinde kullanılır. \"Disiplinler ötesi esastır\" ifadesi yanlıştır."
+    },
+    {
+     "id": "q55",
+     "olay": "Bir okul müdürü, Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nin okuldaki hangi çalışmalarda kullanılacağını öğretmenlere açıklamaktadır.",
+     "soru": "Ortak Metin'in işlevi hangisidir?",
+     "dogru": "Program, materyal, ölçme ve rehberlikte başvuru metnidir",
+     "yanlis": "Yalnız velilere yönelik bir bilgilendirme metnidir",
+     "dogruSolda": false,
+     "tabela": "Genel Amaçlar (1.2)",
+     "aciklama": "Ortak Metin; öğretim programlarının geliştirilmesi, ders kitabı ve materyal hazırlama, ölçme-değerlendirme, rehberlik, öğrenme ortamlarının tasarımı ve öğretmenlerin mesleki gelişiminde başvuru metnidir.",
+     "yanlisNeden": "Yalnız velilere yönelik değildir."
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

@@ -1,0 +1,699 @@
+{
+ "konu": "mev-b4",
+ "ad": "4483 Sayılı Kanun: Ön İnceleme, İzin Kararı ve İtiraz",
+ "alt": "8 anlatım, 40 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Kanunun Amacı ve Kapsamı",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q23",
+     "olay": "Bir ilçede görev yapan öğretmen hakkında, görevi sebebiyle işlediği iddia edilen bir suç için soruşturma izni verecek merci hangisidir?",
+     "soru": "",
+     "dogru": "Kaymakam",
+     "yanlis": "Bakan",
+     "dogruSolda": true,
+     "tabela": "Kaymakam",
+     "aciklama": "İlçedeki öğretmen için kaymakam, il merkezindeki öğretmen için vali yetkilidir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Memurun görevi sebebiyle işlediği suçlarda soruşturma için izin gerekir; izni ilçede kaymakam, ilde vali verir."
+     ]
+    },
+    {
+     "id": "q26",
+     "olay": "4483 sayılı Kanun'a göre ilçede görev yapan memurlar için soruşturma izni vermeye yetkili makam hangisidir?",
+     "soru": "",
+     "dogru": "Kaymakam",
+     "yanlis": "Bakan",
+     "dogruSolda": false,
+     "tabela": "Kaymakam",
+     "aciklama": "İlçede görev yapan memurlar ve kamu görevlileri hakkında kaymakam, ilde vali soruşturma izni verir."
+    },
+    {
+     "id": "q45",
+     "olay": "4483 sayılı Kanun'a göre il merkezinde görev yapan bir öğretmen hakkında soruşturma izni vermeye yetkili merci hangisidir?",
+     "soru": "",
+     "dogru": "Vali",
+     "yanlis": "Bakan",
+     "dogruSolda": true,
+     "tabela": "Vali",
+     "aciklama": "İlçedeki öğretmen için kaymakam, il merkezindeki öğretmen için vali izin verir."
+    },
+    {
+     "id": "q18",
+     "olay": "Memurlar ve diğer kamu görevlilerinin görevleri sebebiyle işledikleri suçlardan dolayı yargılanabilmeleri için gerekli izin usulünü düzenleyen 4483 sayılı Kanun aşağıdaki yılların hangisinde çıkarılmıştır?",
+     "soru": "",
+     "dogru": "1999",
+     "yanlis": "1965",
+     "dogruSolda": false,
+     "tabela": "1999",
+     "aciklama": "Kamu görevlileriyle ilgili diğer kanunların yılları karıştırılır. 4483 sayılı Kanun 1999 tarihlidir.",
+     "yanlisNeden": "Kanun karıştırıldı: 657 sayılı Kanun'un yılıdır.",
+     "anlat": [
+      "**Kanunun Amacı ve Kapsamı**\n\n• **4483 sayılı Kanun (1999)**, memurlar ve diğer kamu görevlilerinin **görevleri sebebiyle** işledikleri suçlardan dolayı yargılanabilmeleri için **soruşturma izni** verilmesine ilişkin usulü düzenler.\n• Amaç, kamu görevlilerini asılsız iddialardan korumak ve kamu hizmetinin aksamamasını sağlamaktır; ancak suç işleyen kamu görevlisinin cezasız kalması amaçlanmaz."
+     ]
+    },
+    {
+     "id": "q30",
+     "olay": "İl merkezindeki bir lisede görevli bir öğretmen hakkında, görevi sebebiyle suç işlediği iddiasıyla ihbarda bulunulmuştur.",
+     "soru": "4483 sayılı Kanun'a göre bu öğretmen hakkında soruşturma izni vermeye yetkili merci hangisidir?",
+     "dogru": "Vali",
+     "yanlis": "Kaymakam",
+     "dogruSolda": true,
+     "tabela": "Vali",
+     "aciklama": "İlde ve merkez ilçede görevli memurlar için izin mercii validir.",
+     "yanlisNeden": "Kaymakam ilçedekiler içindir."
+    },
+    {
+     "id": "q35",
+     "olay": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre\nI. Merci kararını en geç 30 gün içinde verir.\nII. Karara itiraz süresi tebliğden itibaren 10 gündür.\nIII. Kaymakamın kararına itiraz idare mahkemesine yapılır.",
+     "soru": "ifadelerinden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "Yalnız I",
+     "dogruSolda": false,
+     "tabela": "Kanunun Amacı ve Kapsamı",
+     "aciklama": "III yanlıştır: kaymakam ve valinin kararlarına itiraz bölge idare mahkemesine yapılır.",
+     "yanlisNeden": "II de doğrudur."
+    },
+    {
+     "id": "q37",
+     "olay": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre ilçede görevli bir öğretmen hakkında soruşturma izni vermeye yetkili merci hangisidir?",
+     "soru": "",
+     "dogru": "Kaymakam",
+     "yanlis": "İlçe millî eğitim müdürü",
+     "dogruSolda": false,
+     "tabela": "Kaymakam",
+     "aciklama": "İlçe millî eğitim müdürü öğretmenin amiridir ama ilçede görevli memurlar için soruşturma izni kaymakamındır.",
+     "yanlisNeden": "Meslek amiri seçildi: İlçe millî eğitim müdürü amirdir ama izin mercii değildir; en çok düşülen şık budur."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Kanunun Amacı ve Kapsamı (2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q46",
+     "olay": "Okul müdürünün hastalık izninde olduğu dönemde müdürlüğe vekâlet eden öğretmen hakkında, vekâlet görevi sebebiyle işlediği ileri sürülen bir suçtan dolayı şikâyette bulunulmuştur.",
+     "soru": "4483 sayılı Kanun'a göre bu durumla ilgili hangisi doğrudur?",
+     "dogru": "Vekil, asilin tabi olduğu usule tabidir",
+     "yanlis": "Vekâlet geçici olduğundan genel hükümler uygulanır",
+     "dogruSolda": false,
+     "tabela": "Kanunun Amacı ve Kapsamı",
+     "aciklama": "\"Vekil asıl memur değil\" diye izin aranmayacağı sanılır. Md. 14: vekiller, asillerin tabi olduğu usule tabidir.",
+     "yanlisNeden": "Geçicilik çeldiricisi: Vekâletin süresi usulü değiştirmez."
+    },
+    {
+     "id": "q47",
+     "olay": "Bir ilçede şube müdürü ile memuru, aynı fiile birlikte katılarak görevleri sebebiyle suç işlemiştir. Fiile, memur olmayan bir esnaf da katılmıştır.",
+     "soru": "4483 sayılı Kanun'a göre hangisi doğrudur?",
+     "dogru": "Üçü de aynı mahkemede yargılanır",
+     "yanlis": "İzin, ast memurun amirinden istenir",
+     "dogruSolda": false,
+     "tabela": "Kanunun Amacı ve Kapsamı",
+     "aciklama": "Statüleri farklı olduğu için ayrı ayrı yargılanacakları sanılır. Md. 10: iştirakte memur olmayan memurla, ast da üstle aynı mahkemede yargılanır; izin üstün bağlı olduğu makamdan istenir.",
+     "yanlisNeden": "Ast ile üst yer değiştirdi."
+    },
+    {
+     "id": "q01",
+     "olay": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre memurlar hakkında soruşturma izni aşağıdaki suçlardan hangisi için aranır?",
+     "soru": "",
+     "dogru": "Memurun görevi sebebiyle işlediği suçlar için",
+     "yanlis": "Yalnızca özel hayatına ilişkin suçlar için",
+     "dogruSolda": true,
+     "tabela": "Kanunun Amacı ve Kapsamı",
+     "aciklama": "Kanun, memurların görevleri sebebiyle işledikleri suçlarda uygulanır. Görevle ilgisi olmayan kişisel suçlar genel hükümlere tabidir.",
+     "yanlisNeden": "Özel hayatla ilgili suçlar görev dışıdır, izin aranmaz.",
+     "anlat": [
+      "**Kanunun Amacı ve Kapsamı**\n\n• **Kapsam:** **Görev sebebiyle** işlenen suçlar. Görevle ilgisi olmayan **kişisel suçlar** bu kanunun kapsamında değildir (genel hükümlere göre soruşturulur)."
+     ]
+    },
+    {
+     "id": "q14",
+     "olay": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'un kapsamına giren suçlar hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "Memurların görevleri sebebiyle işlediği suçlar",
+     "yanlis": "Memurların görev sırasında işlediği bütün suçlar",
+     "dogruSolda": false,
+     "tabela": "Kanunun Amacı ve Kapsamı",
+     "aciklama": "\"Görev sırasında\" ile \"görev sebebiyle\" aynı şey değildir. Kanun, görev sebebiyle işlenen suçları kapsar.",
+     "yanlisNeden": "Kelime değiştirildi: Ölçüt suçun işlendiği an değil, görevle bağlantısıdır."
+    },
+    {
+     "id": "q22",
+     "olay": "Bir öğretmen, hafta sonu görevle hiçbir ilgisi olmayan bir trafik tartışmasında başka bir sürücüyü yaraladığı iddiasıyla şikâyet edilmiştir.",
+     "soru": "Bu olayın soruşturulmasıyla ilgili hangisi doğrudur?",
+     "dogru": "Kişisel suçtur; genel hükümlere göre soruşturulur",
+     "yanlis": "Öğretmen memur olduğu için soruşturulamaz",
+     "dogruSolda": true,
+     "tabela": "Kanunun Amacı ve Kapsamı",
+     "aciklama": "Kişi memur olduğu için her suçta izin gerektiği sanılır. 4483 yalnız görev sebebiyle işlenen suçları kapsar; kişisel suçlar genel hükümlere göre soruşturulur.",
+     "yanlisNeden": "Abartı: Memurluk dokunulmazlık sağlamaz."
+    },
+    {
+     "id": "q25",
+     "olay": "I. Ağır cezayı gerektiren suçüstü hâlleri\nII. Görevle ilgisi olmayan kişisel suçlar\nIII. Görev sebebiyle işlenen suçlar",
+     "soru": "Yukarıdakilerden hangileri 4483 sayılı Kanun'un kapsamı dışında kalır?",
+     "dogru": "I ve II",
+     "yanlis": "I ve III",
+     "dogruSolda": false,
+     "tabela": "Kanunun Amacı ve Kapsamı",
+     "aciklama": "Görev sebebiyle işlenen suçlar 4483'ün tam kapsamındadır."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Kanunun Amacı ve Kapsamı (3)",
+   "alt": "Kapsam Dışında Kalan Durumlar, İhbar ve Şikâyet",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q28",
+     "olay": "Bir okul müdürü hafta sonu trafikte çıkan bir tartışmada bir kişiyi yaralamıştır. Aynı müdürün okul kantininin kiralanmasında usulsüzlük yaptığı da iddia edilmektedir.",
+     "soru": "4483 sayılı Kanun'a göre bu iki olayla ilgili hangisi doğrudur?",
+     "dogru": "Yaralama genel hükümlere göre soruşturulur; kantin usulsüzlüğü için soruşturma izni gerekir.",
+     "yanlis": "Yaralama soruşturma iznine tabidir; kantin usulsüzlüğü genel hükümlere göre soruşturulur.",
+     "dogruSolda": true,
+     "tabela": "Kanunun Amacı ve Kapsamı",
+     "aciklama": "Görevle ilgisi olmayan yaralama kişisel suçtur; kantin kiralamasındaki usulsüzlük görev sebebiyle işlendiği için 4483 kapsamındadır.",
+     "yanlisNeden": "Tersidir; izin kantin usulsüzlüğü için gerekir."
+    },
+    {
+     "id": "q42",
+     "olay": "İlçedeki bir ortaokulda görev yapan bir öğretmen hakkında, göreviyle ilgili olarak bir öğrencinin sınav kâğıdını kasıtla değiştirdiği iddiasıyla şikâyette bulunulmuştur.",
+     "soru": "4483 sayılı Kanun'a göre okul müdürünün izlemesi gereken yol hangisidir?",
+     "dogru": "Durumu ön inceleme ve soruşturma izni için kaymakama bildirmek",
+     "yanlis": "Durumu soruşturma izni için valiye bildirmek",
+     "dogruSolda": false,
+     "tabela": "Kanunun Amacı ve Kapsamı",
+     "aciklama": "Suç iddiası olduğu için doğrudan savcılığa gidileceği sanılır. Görev sebebiyle işlendiği iddia edilen suçta önce izin süreci işler; ilçede görevli öğretmen için yetkili merci kaymakamdır.",
+     "yanlisNeden": "Yer karıştırıldı: Vali il ve merkez ilçede yetkilidir."
+    },
+    {
+     "id": "q02",
+     "olay": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre aşağıdaki durumların hangisinde soruşturma izni aranmaz?",
+     "soru": "",
+     "dogru": "Ağır cezalık suçüstü hâlinde yakalanan memur",
+     "yanlis": "Görevini ihmal ettiği iddia edilen öğretmen",
+     "dogruSolda": false,
+     "tabela": "Kapsam Dışında Kalan",
+     "aciklama": "Ağır cezalık suçüstü hâli genel hükümlere tabidir; soruşturma izni aranmaz.",
+     "yanlisNeden": "Görevi ihmal iddiasında izin aranır.",
+     "anlat": [
+      "**Kapsam Dışında Kalan Durumlar**\n\n• **Ağır cezayı gerektiren suçüstü** hâlleri.\n• Özel kanunlarında soruşturma usulü ayrıca düzenlenmiş olanlar (ör. **hâkim ve savcılar**, **askerî** suçlar, Türk Ceza Kanunu'nun belirli suçları gibi kanunla ayrık tutulanlar)."
+     ]
+    },
+    {
+     "id": "q17",
+     "olay": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre aşağıdaki durumların hangisinde soruşturma izni aranmaz?",
+     "soru": "",
+     "dogru": "Ağır cezayı gerektiren suçüstü hâllerinde",
+     "yanlis": "Ağır cezayı gerektiren veya suçüstü hâllerinde",
+     "dogruSolda": false,
+     "tabela": "Kapsam Dışında Kalan",
+     "aciklama": "Hafif suç istisna değildir; ağır cezayı gerektiren suçüstü hâllerinde soruşturma izni aranmaz. İki şart birlikte aranır.",
+     "yanlisNeden": "\"ve\" yerine \"veya\": Şartlardan birinin yetmesi gibi gösterilmiş."
+    },
+    {
+     "id": "q20",
+     "olay": "4483 sayılı Kanun, memurlar ve diğer kamu görevlilerinin görev suçlarından dolayı yargılanmasında genel bir izin usulü getirmiştir; ancak bazı görevliler hakkında soruşturma kendi özel kanunlarındaki usule göre yürütülür.",
+     "soru": "Hangisi hakkında 4483 sayılı Kanun'a göre izin alınmaz?",
+     "dogru": "Hâkimler ve savcılar",
+     "yanlis": "İl millî eğitim müdürü",
+     "dogruSolda": false,
+     "tabela": "Hâkimler ve savcılar",
+     "aciklama": "Üst düzey görevliler 4483 dışında sanılır. Hâkim ve savcıların soruşturma usulü kendi özel kanunlarında düzenlendiği için 4483 uygulanmaz.",
+     "yanlisNeden": "Rütbe tuzağı: Üst düzey olduğu için dışarıda sanılır; izin valiyle ilgilidir."
+    },
+    {
+     "id": "q40",
+     "olay": "Bir öğretmen hakkında aynı fiil nedeniyle hem 4483 sayılı Kanun'a göre ceza soruşturması izni süreci hem de disiplin soruşturması başlatılmıştır.",
+     "soru": "Bu iki süreç arasındaki ilişki hangisidir?",
+     "dogru": "Birbirinden bağımsızdır; disiplin süreci 657'ye göre ayrıca yürür.",
+     "yanlis": "Birbirinden bağımsızdır; ancak disiplin cezası verilmişse soruşturma izni verilemez.",
+     "dogruSolda": false,
+     "tabela": "Kapsam Dışında Kalan",
+     "aciklama": "Ceza süreci disiplini bekletir sanılır; ikisi bağımsızdır, disiplin soruşturması 657'ye göre ayrıca yürütülür.",
+     "yanlisNeden": "Doğruya bağımlılık eklendi: Disiplin cezası soruşturma iznine engel değildir."
+    },
+    {
+     "id": "q16",
+     "olay": "Bir kaymakam, bir okul müdürü hakkında yapılan şikâyet üzerine ön incelemeyi kendisi yapmayacak, bu iş için birini görevlendirecektir.",
+     "soru": "4483 sayılı Kanun'a göre görevlendirilecek kişiyle ilgili hangisi doğrudur?",
+     "dogru": "Denetim elemanı ya da müdürün üstü konumundaki bir memur olabilir.",
+     "yanlis": "Yalnız denetim elemanı olabilir; başka bir memur görevlendirilemez.",
+     "dogruSolda": false,
+     "tabela": "Ön İnceleme",
+     "aciklama": "\"Aynı derecede olması yeter\" sanılır. Kanun, denetim elemanı ya da incelenen kişinin üstü konumundaki memur der.",
+     "yanlisNeden": "Kesin ifade eklendi: Üst konumdaki memur da görevlendirilebilir.",
+     "anlat": [
+      "**İhbar ve Şikâyet**\n\n• İhbar ve şikâyet dilekçelerinde **ad-soyad, imza, iş veya yerleşim yeri adresi** bulunmalıdır; iddiaların **ciddi bulgu ve belgelere** dayanması gerekir. Aksi hâlde ihbar ve şikâyet **işleme konulmaz** (genel ve soyut nitelikteki iddialar dahil).",
+      "**Ön İnceleme**\n\n• İzin vermeye yetkili merci, suçu öğrendiğinde **ön inceleme** yapar veya yaptırır. Ön inceleme, **yetkili merciin kendisi** veya görevlendireceği **muhakkik** (müfettiş ya da görevli personel) tarafından yapılır. Bu kişi **denetim elemanı** (ör. müfettiş) ya da incelenen kişinin **üstü konumundaki** bir memur olmalıdır (md. 5). Aynı derecede olması yetmez."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Ön İnceleme",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q19",
+     "olay": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre soruşturma izni verilmeden önce ön inceleme yapılmaktadır.",
+     "soru": "Ön incelemeyi yapacak olan hangisidir?",
+     "dogru": "Yetkili merciin kendisi veya görevlendireceği muhakkik tarafından",
+     "yanlis": "Yalnız il millî eğitim müdürü tarafından",
+     "dogruSolda": false,
+     "tabela": "Ön İnceleme",
+     "aciklama": "Savcılık ceza soruşturmasını yürüttüğü için ön incelemeyi de yapar sanılır. Ön incelemeyi yetkili merci bizzat yapar ya da muhakkik (müfettiş veya görevli personel) eliyle yaptırır.",
+     "yanlisNeden": "Daraltma: Merci kendisi de yapabilir, muhakkik görevlendirebilir."
+    },
+    {
+     "id": "q29",
+     "olay": "Bir ilçedeki ortaokulda görevli bir öğretmen hakkında, görevi sebebiyle suç işlediği iddiasıyla şikâyette bulunulmuştur.",
+     "soru": "4483 sayılı Kanun'a göre bu öğretmen hakkında soruşturma izni vermeye yetkili merci hangisidir?",
+     "dogru": "Kaymakam",
+     "yanlis": "Okul müdürü",
+     "dogruSolda": false,
+     "tabela": "Kaymakam",
+     "aciklama": "İlçede görevli memurlar için izin vermeye yetkili merci kaymakamdır.",
+     "yanlisNeden": "Okul müdürü izin mercii değildir."
+    },
+    {
+     "id": "q32",
+     "olay": "4483 sayılı Kanun'a göre valinin soruşturma izni konusundaki kararına karşı itiraz aşağıdaki mercilerden hangisine yapılır?",
+     "soru": "",
+     "dogru": "Bölge idare mahkemesi",
+     "yanlis": "İdare mahkemesi",
+     "dogruSolda": true,
+     "tabela": "Bölge idare mahkemesi",
+     "aciklama": "Kaymakam ve valilerin kararlarına karşı itiraz mercii bölge idare mahkemesidir.",
+     "yanlisNeden": "İdare mahkemesine değil, bölge idare mahkemesine yapılır."
+    },
+    {
+     "id": "q34",
+     "olay": "Bir kaymakamlığa, ilçedeki bir okul müdürünün görevini kötüye kullandığına ilişkin bir şikâyet dilekçesi ulaşmıştır.",
+     "soru": "4483 sayılı Kanun'a göre izin vermeye yetkili merci, bu şikâyet üzerine önce hangisini yapar?",
+     "dogru": "Ön inceleme yapar veya yaptırır",
+     "yanlis": "Memuru görevden uzaklaştırır",
+     "dogruSolda": false,
+     "tabela": "Ön İnceleme",
+     "aciklama": "Merci, karar vermeden önce ön inceleme yapar ya da müfettiş veya üst görevdeki bir memura yaptırır.",
+     "yanlisNeden": "Görevden uzaklaştırma bu aşamada zorunlu adım değildir."
+    },
+    {
+     "id": "q36",
+     "olay": "4483 sayılı Kanun'a göre izin vermeye yetkili merci, ön incelemeyi hangisine yaptırabilir?",
+     "soru": "",
+     "dogru": "Müfettişe veya soruşturulan memurdan üst görevdeki bir memura",
+     "yanlis": "Soruşturulan memurla aynı görevdeki bir memura",
+     "dogruSolda": true,
+     "tabela": "Ön İnceleme",
+     "aciklama": "Merci ön incelemeyi bizzat yapabilir ya da müfettişe veya soruşturulan memurdan üst görevdeki bir memura yaptırabilir.",
+     "yanlisNeden": "Aynı görevdeki memur yapamaz, üst görevdeki olmalıdır."
+    },
+    {
+     "id": "q39",
+     "olay": "4483 sayılı Kanun'a göre kaymakamın soruşturma izni konusundaki kararına karşı itiraz hangisine yapılır?",
+     "soru": "",
+     "dogru": "Bölge idare mahkemesine",
+     "yanlis": "İdare mahkemesine",
+     "dogruSolda": true,
+     "tabela": "Bölge idare mahkemesine",
+     "aciklama": "Danıştay merkezdeki mercilerin kararları içindir; kaymakam ve valinin kararlarına itiraz bölge idare mahkemesine yapılır.",
+     "yanlisNeden": "Kademe aşağı kaydırıldı: İlk derece idare mahkemesi bu itirazlara bakmaz."
+    },
+    {
+     "id": "q43",
+     "olay": "Vali tarafından verilen soruşturma izni kararına karşı itiraz mercii hangisidir?",
+     "soru": "",
+     "dogru": "Bölge idare mahkemesi",
+     "yanlis": "İdare mahkemesi",
+     "dogruSolda": false,
+     "tabela": "Bölge idare mahkemesi",
+     "aciklama": "Kaymakam ve vali kararlarına itiraz bölge idare mahkemesine, merkezdeki mercilerin kararlarına Danıştay'a yapılır."
+    }
+   ]
+  },
+  {
+   "id": "y5",
+   "ad": "5. Ön İnceleme (2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q05",
+     "olay": "Bir okul müdürünün okul bütçesini usulsüz harcadığına ilişkin bir ihbar, izin vermeye yetkili merciye ulaşmıştır.",
+     "soru": "4483 sayılı Kanun'a göre yetkili merciin, soruşturma izni konusundaki kararını suçun öğrenilmesinden itibaren vermesi gereken en geç süre hangisidir?",
+     "dogru": "30",
+     "yanlis": "45",
+     "dogruSolda": false,
+     "tabela": "30",
+     "aciklama": "Karar en geç 30 gün içinde verilir; zorunlu hâllerde bu süre 15 günü geçmemek üzere uzatılabilir.",
+     "yanlisNeden": "45 gün uzatılmış en uzun süredir, asıl süre değildir.",
+     "anlat": [
+      "**Ön İnceleme**\n\n• **Süre:** Soruşturma izni verilip verilmemesine ilişkin karar, **suçun öğrenilmesinden itibaren en geç 30 gün** içinde verilir; zorunlu hâllerde bu süre **15 gün** uzatılabilir.\n• Ön inceleme sırasında ilgili kişinin **ifadesi alınır**; delil toplanır; sonunda **ön inceleme raporu** düzenlenir."
+     ]
+    },
+    {
+     "id": "q06",
+     "olay": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre soruşturma izni için öngörülen karar süresinin zorunlu hâllerde uzatılabileceği en uzun süre hangisidir?",
+     "soru": "",
+     "dogru": "15 gün",
+     "yanlis": "45 gün",
+     "dogruSolda": true,
+     "tabela": "15 gün",
+     "aciklama": "30 günlük süre zorunlu hâllerde 15 günü geçmemek üzere uzatılabilir.",
+     "yanlisNeden": "45 gün toplam en uzun süredir, uzatma değildir."
+    },
+    {
+     "id": "q15",
+     "olay": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre soruşturma izni verilip verilmeyeceğine ilişkin karar süresi hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "Suçun öğrenilmesinden itibaren en geç 30 gün; zorunlu hâllerde 15 gün uzatılabilir",
+     "yanlis": "İhbarın alınmasından itibaren en geç 30 gün; zorunlu hâllerde 15 gün uzatılabilir",
+     "dogruSolda": false,
+     "tabela": "Ön İnceleme",
+     "aciklama": "15 gün uzatma süresidir; asıl süre suçun öğrenilmesinden itibaren 30 gündür.",
+     "yanlisNeden": "Başlangıç anı kaydırıldı: \"Öğrenme\" yerine \"ihbar\" yazılmış. Sayılar doğru olduğu için en çok düşülen şık budur."
+    },
+    {
+     "id": "q21",
+     "olay": "Bir öğretmen hakkında yapılan şikâyet üzerine 4483 sayılı Kanun'a göre ön inceleme başlatılmıştır.",
+     "soru": "Ön inceleme sırasında yapılan işlemlerle ilgili hangisi doğrudur?",
+     "dogru": "İlgilinin ifadesi alınır, deliller toplanır ve sonunda ön inceleme raporu düzenlenir.",
+     "yanlis": "Ön inceleme raporu düzenlenmez; karar sözlü bildirilir",
+     "dogruSolda": true,
+     "tabela": "Ön İnceleme",
+     "aciklama": "Ön inceleme ile disiplin soruşturması karıştırılır. Ön incelemede ilgilinin ifadesi alınır, deliller toplanır ve ön inceleme raporu düzenlenir; sonuç soruşturma izni kararıdır, ceza değildir.",
+     "yanlisNeden": "Tersine çevrildi: Rapor düzenlenir."
+    },
+    {
+     "id": "q24",
+     "olay": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre soruşturma izni verilip verilmemesine ilişkin kararın süresiyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "30 gün; zorunlu hâllerde 15 gün uzatılabilir",
+     "yanlis": "15 gün; zorunlu hâllerde 15 gün uzatılabilir",
+     "dogruSolda": false,
+     "tabela": "Ön İnceleme",
+     "aciklama": "30 + 15 gün. 10 gün izin kararına itiraz süresidir."
+    },
+    {
+     "id": "q27",
+     "olay": "4483 sayılı Kanun'la ilgili aşağıdaki ifadeler veriliyor:\nI. Görevle ilgisi olmayan kişisel suçlar Kanun'un kapsamı dışındadır.\nII. Ön incelemeyi yapacak muhakkik, incelenen kişiden alt derecede olabilir.\nIII. Soruşturma izni kararı suçun öğrenilmesinden itibaren en geç 30 gün içinde verilir; zorunlu hâllerde 15 gün uzatılabilir.\nIV. Ağır cezayı gerektiren suçüstü hâllerinde de soruşturma izni gerekir.",
+     "soru": "Bu ifadelerden hangileri doğrudur?",
+     "dogru": "I ve III",
+     "yanlis": "II ve III",
+     "dogruSolda": false,
+     "tabela": "Ön İnceleme",
+     "aciklama": "Muhakkik denetim elemanı ya da incelenen kişinin üstü konumundaki bir memur olmalıdır; ağır cezalık suçüstü hâlleri kapsam dışıdır. I ve III doğrudur.",
+     "yanlisNeden": "II yanlıştır."
+    }
+   ]
+  },
+  {
+   "id": "y6",
+   "ad": "6. Ön İnceleme (3)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q31",
+     "olay": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre soruşturma izni verilmesine veya verilmemesine dair karara karşı itiraz süresi hangisidir?",
+     "soru": "",
+     "dogru": "Tebliğden itibaren 10 gün",
+     "yanlis": "Tebliğden itibaren 15 gün",
+     "dogruSolda": false,
+     "tabela": "Tebliğden itibaren 10 gün",
+     "aciklama": "İtiraz, kararın tebliğinden itibaren 10 gün içinde yapılır.",
+     "yanlisNeden": "15 gün bilgi edinme itiraz süresidir."
+    },
+    {
+     "id": "q38",
+     "olay": "Bir öğretmen hakkında kaymakam tarafından soruşturma izni verilmiş ve karar öğretmene bildirilmiştir.",
+     "soru": "4483 sayılı Kanun'a göre öğretmenin bu karara itiraz süresi hangisidir?",
+     "dogru": "Bildirimden itibaren 10 gün",
+     "yanlis": "Bildirimden itibaren 30 gün",
+     "dogruSolda": true,
+     "tabela": "Bildirimden itibaren 10 gün",
+     "aciklama": "30 gün çeldiricidir; 4483'e göre itiraz süresi kararın bildiriminden itibaren 10 gündür.",
+     "yanlisNeden": "Sayı değiştirildi: 30 gün izin kararının verilme süresidir."
+    },
+    {
+     "id": "q41",
+     "olay": "4483 sayılı Kanun'a göre soruşturma izni kararına yapılan itirazlarla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "İtirazlar öncelikle incelenir ve en geç 3 ay içinde karara bağlanır; karar kesindir.",
+     "yanlis": "İtirazlar en geç 1 yıl içinde karara bağlanır ve temyiz edilebilir.",
+     "dogruSolda": true,
+     "tabela": "Ön İnceleme",
+     "aciklama": "Ön incelemedeki 30 günlük süre itiraz incelemesine taşınır. İtirazlar öncelikle incelenir, en geç 3 ayda karara bağlanır ve karar kesindir.",
+     "yanlisNeden": "Süre ve kesinlik değiştirildi."
+    },
+    {
+     "id": "q44",
+     "olay": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre soruşturma izni kararına yapılan itirazın karara bağlanması gereken en geç süre hangisidir?",
+     "soru": "",
+     "dogru": "3 ay",
+     "yanlis": "6 ay",
+     "dogruSolda": false,
+     "tabela": "3 ay",
+     "aciklama": "İtiraz süresi 10 gün, karar süresi en geç 3 aydır ve karar kesindir."
+    },
+    {
+     "id": "q48",
+     "olay": "Bir öğretmene, onu mağdur etmek amacıyla uydurma bir suç yüklendiği yargılama sonunda sabit olmuştur.",
+     "soru": "4483 sayılı Kanun'a göre haksız isnatta bulunan hakkında soruşturmayı kim, nasıl başlatır?",
+     "dogru": "Cumhuriyet başsavcılığı, kendiliğinden",
+     "yanlis": "Kaymakam, öğretmenin yazılı isteğiyle",
+     "dogruSolda": false,
+     "tabela": "Ön İnceleme",
+     "aciklama": "Öğretmenin şikâyeti şart sanılır. Md. 15'e göre yetkili Cumhuriyet başsavcılığı kendiliğinden harekete geçer; öğretmenin tazminat davası hakkı da saklıdır.",
+     "yanlisNeden": "Makam değiştirildi: Kaymakam izin verir, soruşturma açmaz."
+    },
+    {
+     "id": "q11",
+     "olay": "Bir ilçe millî eğitim müdürlüğüne çeşitli ihbar ve şikâyetler ulaşmıştır.",
+     "soru": "4483 sayılı Kanun'a göre aşağıdaki ihbar ve şikâyetlerden hangisi işleme konulmaz?",
+     "dogru": "\"Okulda yolsuzluk var\" diyen, kişi ve olay belirtmeyen ihbar",
+     "yanlis": "Okul müdürünün harcamalarını faturalarla gösteren ihbar",
+     "dogruSolda": false,
+     "tabela": "Ön İnceleme",
+     "aciklama": "Kişi veya olay belirtmeyen, ciddi bulgu ve belgeye dayanmayan soyut ve genel nitelikteki ihbar ve şikâyetler işleme konulmaz.",
+     "yanlisNeden": "Faturalı ihbar işleme konulur.",
+     "anlat": [
+      "**Ön İnceleme**\n\n**İşleme konmayan ihbar ve şikâyetler:** Kişi veya olay belirtmeyen, ciddi bulgu ve belgeye dayanmayan **soyut ve genel** nitelikteki ihbar ve şikâyetler işleme konmaz (ör. \"Okulda yolsuzluk var\" diyen ihbar)."
+     ]
+    },
+    {
+     "id": "q33",
+     "olay": "4483 sayılı Kanun'a göre soruşturma izni verilmemesi kararına karşı itiraz edebilecek olanlar hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "Cumhuriyet başsavcılığı veya şikâyetçi",
+     "yanlis": "Yalnız disiplin amiri",
+     "dogruSolda": true,
+     "tabela": "Ön İnceleme",
+     "aciklama": "İzin verilmemesine karşı Cumhuriyet başsavcılığı veya şikâyetçi; izin verilmesine karşı ilgili memur itiraz eder.",
+     "yanlisNeden": "Disiplin amiri itiraz edemez."
+    }
+   ]
+  }
+ ],
+ "egzersiz": [
+  {
+   "id": "e-dvdy1t",
+   "olay": "Öğretmen, sınav notlarını değiştirdiği iddiasıyla şikâyet edildi. Savcı doğrudan soruşturma yapabilir mi?",
+   "soru": "",
+   "dogru": "Yapamaz; görev sebebiyle işlenen suçta soruşturma izni gerekir",
+   "yanlis": "Yapabilir; öğretmen 4483'e tabi değildir",
+   "dogruSolda": false,
+   "tabela": "4483 Sayılı Kanun: Ön",
+   "aciklama": "1999 tarihli 4483 sayılı Kanun. Amaç cezasızlık değil, memuru asılsız iddiadan korumaktır.",
+   "kart": "dvdy1t"
+  },
+  {
+   "id": "e-kgo4hf",
+   "olay": "Müdür trafikte bir sürücüyle kavga etti. 4483 izni gerekir mi?",
+   "soru": "",
+   "dogru": "Gerekmez; görevle ilgisiz kişisel suç genel hükümlere tabidir",
+   "yanlis": "Gerekir; kaymakam izin verir",
+   "dogruSolda": false,
+   "tabela": "4483 Sayılı Kanun: Ön",
+   "aciklama": "Görev sebebiyle değilse izin aranmaz. Trafikteki kavga 4483'e girmez.",
+   "kart": "kgo4hf"
+  },
+  {
+   "id": "e-16a4bhm",
+   "olay": "Memur ağır cezalık bir suçta suçüstü yakalandı. 4483 izni aranır mı?",
+   "soru": "",
+   "dogru": "Aranmaz; ağır cezalık suçüstü kapsam dışıdır",
+   "yanlis": "Hafif suçüstünde de aranmaz",
+   "dogruSolda": false,
+   "tabela": "4483 Sayılı Kanun: Ön",
+   "aciklama": "İzin olmadan soruşturulur. Hafif suçüstü bu istisnaya girmez.",
+   "kart": "16a4bhm"
+  },
+  {
+   "id": "e-1lppgit",
+   "olay": "Hangisi 4483 yerine kendi özel kanununa tabidir?",
+   "soru": "",
+   "dogru": "Hâkim ve savcılar",
+   "yanlis": "Okul müdürü",
+   "dogruSolda": true,
+   "tabela": "Hâkim ve savcılar",
+   "aciklama": "Hâkim-savcılar ve askerî suçlar özel kanunlarına tabidir. Öğretmen bu istisnada değildir.",
+   "kart": "1lppgit"
+  },
+  {
+   "id": "e-phcii9",
+   "olay": "\"Okulda yolsuzluk var\" diyen, imzasız ve belgesiz bir ihbar geldi. Ne yapılır?",
+   "soru": "",
+   "dogru": "İşleme konmaz",
+   "yanlis": "Ön inceleme başlatılır",
+   "dogruSolda": false,
+   "tabela": "İşleme konmaz",
+   "aciklama": "Ad-soyad, imza, adres ve ciddi bulgu ya da belge şarttır. Soyut ihbar işleme konmaz.",
+   "kart": "phcii9"
+  },
+  {
+   "id": "e-1vpai6t",
+   "olay": "Ön incelemeyi kim yapabilir?",
+   "soru": "",
+   "dogru": "Yetkili merci ya da görevlendirdiği muhakkik",
+   "yanlis": "İlgiliyle aynı derecedeki bir memur",
+   "dogruSolda": true,
+   "tabela": "4483 Sayılı Kanun: Ön",
+   "aciklama": "Müfettiş ya da görevli personel olabilir. Denetim elemanı ya da ilgilinin üstü olmalı; aynı derece yetmez.",
+   "kart": "1vpai6t"
+  },
+  {
+   "id": "e-1xdr0qz",
+   "olay": "Yetkili merci izin kararını en geç ne zaman verir?",
+   "soru": "",
+   "dogru": "Öğrenmeden itibaren 30 gün; zorunlu hâlde 15 gün uzatılır",
+   "yanlis": "15 gün; 30 gün uzatılır",
+   "dogruSolda": false,
+   "tabela": "4483 Sayılı Kanun: Ön",
+   "aciklama": "Toplam en çok 45 gündür. 10 gün itiraz süresidir.",
+   "kart": "1xdr0qz"
+  },
+  {
+   "id": "e-918kg8",
+   "olay": "Ön incelemede hangisi yapılmaz?",
+   "soru": "",
+   "dogru": "Disiplin savunması alınıp ceza verilmesi",
+   "yanlis": "Delil toplanması",
+   "dogruSolda": false,
+   "tabela": "4483 Sayılı Kanun: Ön",
+   "aciklama": "İfade alınır, delil toplanır, ön inceleme raporu düzenlenir. Savunma 657'deki disiplin işlemidir.",
+   "kart": "918kg8"
+  },
+  {
+   "id": "e-10crx5p",
+   "olay": "Merkez dışındaki bir ilçede çalışan okul müdürü için soruşturma iznini kim verir?",
+   "soru": "",
+   "dogru": "Kaymakam",
+   "yanlis": "Vali",
+   "dogruSolda": true,
+   "tabela": "Kaymakam",
+   "aciklama": "4483 md. 3. İl millî eğitim müdürü izin vermez.",
+   "kart": "10crx5p"
+  },
+  {
+   "id": "e-1wy9r0x",
+   "olay": "Merkez ilçedeki bir okulun öğretmeni için izni kim verir?",
+   "soru": "",
+   "dogru": "Vali",
+   "yanlis": "Kaymakam",
+   "dogruSolda": true,
+   "tabela": "Vali",
+   "aciklama": "İldeki ve merkez ilçedeki memurlar ile kaymakamlar için vali. Okulun hangi ilçede olduğuna bak.",
+   "kart": "1wy9r0x"
+  },
+  {
+   "id": "e-1vynbli",
+   "olay": "Bakanlık merkez teşkilatındaki bir memur için izni kim verir?",
+   "soru": "",
+   "dogru": "Kurumun en üst amiri",
+   "yanlis": "Çankaya Kaymakamı",
+   "dogruSolda": true,
+   "tabela": "Kurumun en üst amiri",
+   "aciklama": "Bakan yardımcıları ve valiler için Bakan; bazıları için Cumhurbaşkanı. Kaymakam merkez personeline izin vermez.",
+   "kart": "1vynbli"
+  },
+  {
+   "id": "e-vu7pxn",
+   "olay": "İzin kararına itiraz süresi ne kadardır?",
+   "soru": "",
+   "dogru": "Bildirimden itibaren 10 gün",
+   "yanlis": "30 gün",
+   "dogruSolda": true,
+   "tabela": "Bildirimden itibaren 10 gün",
+   "aciklama": "İlgili de şikâyetçi de itiraz edebilir. 7 gün disiplin cezasına itirazdır.",
+   "kart": "vu7pxn"
+  },
+  {
+   "id": "e-4n0b28",
+   "olay": "Kaymakamın izin kararına itiraz nereye yapılır?",
+   "soru": "",
+   "dogru": "Bölge idare mahkemesi",
+   "yanlis": "İdare mahkemesi",
+   "dogruSolda": false,
+   "tabela": "Bölge idare mahkemesi",
+   "aciklama": "Merkezdeki merci kararı Danıştay'a götürülür. İdare mahkemesine değil, bölge idare mahkemesine.",
+   "kart": "4n0b28"
+  },
+  {
+   "id": "e-12qob7o",
+   "olay": "İtiraz mercii ne kadar sürede karar verir?",
+   "soru": "",
+   "dogru": "Öncelikle, en geç 3 ay; karar kesindir",
+   "yanlis": "30 gün; temyiz edilebilir",
+   "dogruSolda": false,
+   "tabela": "4483 Sayılı Kanun: Ön",
+   "aciklama": "Temyiz yoktur. 30 gün ön incelemedir.",
+   "kart": "12qob7o"
+  },
+  {
+   "id": "e-cs1kyq",
+   "olay": "Soruşturma izni verildi ve kesinleşti. Dosya ne olur?",
+   "soru": "",
+   "dogru": "Cumhuriyet başsavcılığına gönderilir",
+   "yanlis": "Disiplin kuruluna gönderilir",
+   "dogruSolda": true,
+   "tabela": "4483 Sayılı Kanun: Ön",
+   "aciklama": "Soruşturma genel hükümlere göre yürür. İzin mahkûmiyet demek değildir.",
+   "kart": "cs1kyq"
+  },
+  {
+   "id": "e-1etc5b8",
+   "olay": "Soruşturma izni verilmedi ve kesinleşti. Aynı fiilden disiplin soruşturması yapılabilir mi?",
+   "soru": "",
+   "dogru": "Yapılabilir",
+   "yanlis": "Yapılamaz; dosya kapanmıştır",
+   "dogruSolda": false,
+   "tabela": "Yapılabilir",
+   "aciklama": "Yeni delil olmadıkça aynı fiilden ceza soruşturması yapılmaz. Disiplin soruşturması yine yapılabilir.",
+   "kart": "1etc5b8"
+  },
+  {
+   "id": "e-1ujj64x",
+   "olay": "Disiplin cezası vermek için 4483 izninin ya da ceza davasının sonucunu beklemek gerekir mi?",
+   "soru": "",
+   "dogru": "Gerekmez; disiplin 657'ye göre bağımsızdır",
+   "yanlis": "Ceza davası bitmeden verilemez",
+   "dogruSolda": false,
+   "tabela": "4483 Sayılı Kanun: Ön",
+   "aciklama": "4483 ceza soruşturması iznidir. Disiplin için 4483 izni gerekmez.",
+   "kart": "1ujj64x"
+  }
+ ]
+}

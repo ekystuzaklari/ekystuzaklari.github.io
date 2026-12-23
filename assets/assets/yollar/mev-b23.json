@@ -1,0 +1,519 @@
+{
+ "konu": "mev-b23",
+ "ad": "Yürütme ve İdare",
+ "alt": "16 anlatım, 25 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Cumhurbaşkanı",
+   "alt": "Cumhurbaşkanlığı Kararnamesi (md. 104)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q06",
+     "olay": "1982 Anayasası'na göre Cumhurbaşkanı adayında aranan yaş şartı hangisidir?",
+     "soru": "",
+     "dogru": "40",
+     "yanlis": "30",
+     "dogruSolda": false,
+     "tabela": "40",
+     "aciklama": "Cumhurbaşkanı kırk yaşını doldurmuş, yükseköğrenim yapmış, milletvekili seçilme yeterliliğine sahip Türk vatandaşları arasından halk tarafından seçilir.",
+     "yanlisNeden": "30 değil.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Yürütme yetkisi Cumhurbaşkanındadır; idare merkezden ve yerinden yönetim esasına dayanır.",
+      "**Cumhurbaşkanı**\n\n• **Seçilme şartları:** **40 yaşını doldurmuş**, **yükseköğrenim** yapmış, milletvekili seçilme yeterliliğine sahip Türk vatandaşı.\n• **Görev süresi** **5 yıl**; bir kimse en fazla **iki defa** Cumhurbaşkanı seçilebilir (ikinci dönemde TBMM seçimlerin yenilenmesine karar verirse bir kez daha aday olabilir)."
+     ]
+    },
+    {
+     "id": "q19",
+     "olay": "Cumhurbaşkanı seçilebilmek için gereken yaş ve öğrenim şartı hangisidir?",
+     "soru": "",
+     "dogru": "40 yaşını doldurmuş olmak ve yükseköğrenim yapmış olmak",
+     "yanlis": "35 yaşını doldurmuş olmak ve yükseköğrenim yapmış olmak",
+     "dogruSolda": false,
+     "tabela": "Cumhurbaşkanı",
+     "aciklama": "Cumhurbaşkanı 40 yaş ve yükseköğrenim; milletvekili 18 yaş ve ilköğretim."
+    },
+    {
+     "id": "q21",
+     "olay": "1982 Anayasası'na göre Cumhurbaşkanının görev süresi ve seçilebileceği en fazla dönem sayısı hangisinde birlikte verilmiştir?",
+     "soru": "",
+     "dogru": "5 yıl – iki dönem",
+     "yanlis": "5 yıl – bir dönem",
+     "dogruSolda": true,
+     "tabela": "5 yıl – iki dönem",
+     "aciklama": "Cumhurbaşkanının görev süresi 5 yıldır; bir kişi en fazla iki defa Cumhurbaşkanı seçilebilir."
+    },
+    {
+     "id": "q08",
+     "olay": "1982 Anayasası'na göre Türkiye Büyük Millet Meclisi üyeleri hangisini temsil eder?",
+     "soru": "",
+     "dogru": "Bütün Milleti",
+     "yanlis": "Yalnız seçildikleri ili",
+     "dogruSolda": true,
+     "tabela": "Bütün Milleti",
+     "aciklama": "TBMM üyeleri, seçildikleri bölgeyi veya kendilerini seçenleri değil, bütün Milleti temsil ederler.",
+     "yanlisNeden": "Yalnız ilini temsil etmez.",
+     "anlat": [
+      "**Cumhurbaşkanı**\n\n• Halk tarafından **doğrudan** seçilir; ilk oylamada geçerli oyların **salt çoğunluğu** aranır, çıkmazsa ikinci oylama yapılır.\n• Cumhurbaşkanının **partisiyle ilişkisi kesilmez** (2017 değişikliği).\n• Cumhurbaşkanı yardımcılarını ve bakanları **atar ve görevden alır**; bakanlar **TBMM üyesi değildir**; milletvekili bakan olursa milletvekilliği sona erer."
+     ]
+    },
+    {
+     "id": "q14",
+     "olay": "1982 Anayasası'na göre hangisi Cumhurbaşkanı adayında aranan şartlardan biri değildir?",
+     "soru": "",
+     "dogru": "TBMM üyesi olmak",
+     "yanlis": "Türk vatandaşı olmak",
+     "dogruSolda": false,
+     "tabela": "TBMM üyesi olmak",
+     "aciklama": "Cumhurbaşkanını halk doğrudan seçer; adayın TBMM üyesi olması şart değildir.",
+     "yanlisNeden": "Doğru bilgi: Türk vatandaşlığı, milletvekili seçilme yeterliliğinin parçasıdır."
+    },
+    {
+     "id": "q07",
+     "olay": "1982 Anayasası'na göre Cumhurbaşkanlığı kararnamesi ile kanunda aynı konuda farklı hükümler bulunması hâlinde hangisi gerçekleşir?",
+     "soru": "",
+     "dogru": "Kanun hükümleri uygulanır",
+     "yanlis": "İkisi birlikte uygulanır",
+     "dogruSolda": true,
+     "tabela": "Kanun hükümleri uygulanır",
+     "aciklama": "Md. 104'e göre Cumhurbaşkanlığı kararnamesi ile kanunlarda farklı hükümler bulunması hâlinde kanun hükümleri uygulanır.",
+     "yanlisNeden": "İkisi birlikte uygulanmaz.",
+     "anlat": [
+      "**Cumhurbaşkanlığı Kararnamesi (md. 104)**\n\n• **Konu**: **Yürütme yetkisine ilişkin** konularda çıkarılır\n• **Yasak alan**: **Temel haklar, kişi hakları ve ödevleri ile siyasi haklar ve ödevler** CBK ile düzenlenemez\n• **Kanunda düzenlenen konu**: **Kanunda açıkça düzenlenen** konularda CBK çıkarılamaz\n• **Çatışma**: CBK ile kanun arasında farklı hüküm varsa **kanun hükümleri** uygulanır\n• **Kanunla düzenleme**: TBMM aynı konuda kanun çıkarırsa **CBK hükümsüz** hâle gelir"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Cumhurbaşkanlığı Kararnamesi (md. 104)",
+   "alt": "İdarenin Esasları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q13",
+     "olay": "1982 Anayasası'na göre bütçe kanununun süresinde yürürlüğe konulamaması hâlinde hangisi yapılır?",
+     "soru": "",
+     "dogru": "Geçici bütçe kanunu çıkarılır",
+     "yanlis": "Cumhurbaşkanı kararnameyle bütçe yapar",
+     "dogruSolda": true,
+     "tabela": "Cumhurbaşkanlığı Kararnamesi",
+     "aciklama": "Bütçe kanunu süresinde yürürlüğe konulamazsa geçici bütçe kanunu çıkarılır; o da çıkarılamazsa önceki yılın bütçesi yeniden değerleme oranına göre artırılarak uygulanır.",
+     "yanlisNeden": "Cumhurbaşkanı kararnameyle bütçe yapamaz."
+    },
+    {
+     "id": "q15",
+     "olay": "1982 Anayasası'na göre hangisi Cumhurbaşkanlığı kararnamesiyle düzenlenemez?",
+     "soru": "",
+     "dogru": "Temel haklar, kişi hakları ve siyasi haklar",
+     "yanlis": "Üst kademe yöneticilerin atanması",
+     "dogruSolda": true,
+     "tabela": "Cumhurbaşkanlığı Kararnamesi",
+     "aciklama": "Teşkilat ve atama CBK ile düzenlenebilir; temel haklar, kişi hakları ve siyasi haklar CBK ile düzenlenemez.",
+     "yanlisNeden": "Doğru bilgi: Üst kademe atamaları CBK ile düzenlenebilir."
+    },
+    {
+     "id": "q17",
+     "olay": "Cumhurbaşkanlığı kararnamesinde yer alan bir hüküm ile aynı konuyu düzenleyen bir kanun hükmü birbiriyle çelişmektedir.",
+     "soru": "1982 Anayasası'na göre bu durumda hangisi uygulanır?",
+     "dogru": "Kanun hükümleri",
+     "yanlis": "Cumhurbaşkanlığı kararnamesi",
+     "dogruSolda": false,
+     "tabela": "Kanun hükümleri",
+     "aciklama": "\"Sonra çıkan uygulanır\" çeldiricidir; CBK ile kanun çatışırsa kanun hükümleri uygulanır.",
+     "yanlisNeden": "Tersine çevrildi: Yürütme işlemi kanunun önüne geçirilmiş."
+    },
+    {
+     "id": "q18",
+     "olay": "Cumhurbaşkanlığı kararnamesi ile kanun arasında farklı hüküm bulunması hâlinde hangisi uygulanır?",
+     "soru": "",
+     "dogru": "Kanun hükümleri",
+     "yanlis": "Cumhurbaşkanlığı kararnamesi hükümleri",
+     "dogruSolda": false,
+     "tabela": "Kanun hükümleri",
+     "aciklama": "Çatışmada kanun uygulanır; TBMM aynı konuda kanun çıkarırsa CBK hükümsüz olur."
+    },
+    {
+     "id": "q20",
+     "olay": "I. Temel haklar\nII. Kişi hakları ve ödevleri\nIII. Siyasi haklar ve ödevler\nIV. Yürütme yetkisine ilişkin konular",
+     "soru": "Anayasa'ya göre yukarıdakilerden hangileri Cumhurbaşkanlığı kararnamesiyle düzenlenemez?",
+     "dogru": "I, II ve III",
+     "yanlis": "I, III ve IV",
+     "dogruSolda": true,
+     "tabela": "Cumhurbaşkanlığı Kararnamesi",
+     "aciklama": "CBK zaten yürütme yetkisine ilişkin konularda çıkarılır."
+    },
+    {
+     "id": "q05",
+     "olay": "Bir öğretmen, yaklaşan genel seçimlerde milletvekili adayı olmak istemektedir.",
+     "soru": "İlgili mevzuata göre bu öğretmenin yapması gereken hangisidir?",
+     "dogru": "Görevinden çekilmelidir",
+     "yanlis": "Aylıksız izne ayrılmalıdır",
+     "dogruSolda": true,
+     "tabela": "Görevinden çekilmelidir",
+     "aciklama": "Kamu kurum ve kuruluşlarının memur statüsündeki görevlileri görevlerinden çekilmedikçe aday olamaz ve milletvekili seçilemez.",
+     "yanlisNeden": "Aylıksız izin yeterli değildir.",
+     "anlat": [
+      "**Cumhurbaşkanlığı Kararnamesi (md. 104)**\n\n• **Örnek**: **1 Sayılı CBK** (Cumhurbaşkanlığı Teşkilatı): bakanlıkların teşkilatı burada düzenlenir (bkz. M-8)",
+      "**İdarenin Esasları**\n\n• **md. 123 – Bütünlük:** İdare kuruluş ve görevleriyle bir bütündür ve kanunla düzenlenir. Kuruluş ve görevleri **merkezden yönetim** ve **yerinden yönetim** esaslarına dayanır."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. İdarenin Esasları",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q09",
+     "olay": "1982 Anayasası'na göre kamu tüzel kişiliği hangisiyle kurulur?",
+     "soru": "",
+     "dogru": "Kanunla veya Cumhurbaşkanlığı kararnamesiyle",
+     "yanlis": "Bakanlar Kurulu kararıyla",
+     "dogruSolda": false,
+     "tabela": "İdarenin Esasları",
+     "aciklama": "Md. 123'e göre kamu tüzel kişiliği ancak kanunla veya Cumhurbaşkanlığı kararnamesiyle kurulur.",
+     "yanlisNeden": "Bakanlar Kurulu 2017'de kaldırıldı."
+    },
+    {
+     "id": "q12",
+     "olay": "1982 Anayasası'na göre illerin idaresi aşağıdaki esaslardan hangisine dayanır?",
+     "soru": "",
+     "dogru": "Yetki genişliği",
+     "yanlis": "Federal yönetim",
+     "dogruSolda": false,
+     "tabela": "Yetki genişliği",
+     "aciklama": "Anayasa md. 126'ya göre illerin idaresi yetki genişliği esasına dayanır.",
+     "yanlisNeden": "Türkiye üniter devlettir, federal değildir.",
+     "anlat": [
+      "**İdarenin Esasları**\n\n• **md. 126 – Merkezî idare:** Ülke, merkezî idare kuruluşu bakımından coğrafya durumu, ekonomik şartlar ve kamu hizmetlerinin gereklerine göre **illere**, iller de **diğer kademeli bölümlere** ayrılır. İllerin idaresi **yetki genişliği** esasına dayanır (bkz. 5442)."
+     ]
+    },
+    {
+     "id": "q10",
+     "olay": "1982 Anayasası'na göre mahallî idareler, il, belediye veya köy halkının mahallî müşterek ihtiyaçlarını karşılamak üzere kurulan kamu tüzel kişileridir.",
+     "soru": "Hangisi mahallî idarelerden biri değildir?",
+     "dogru": "Valilik",
+     "yanlis": "Belediye",
+     "dogruSolda": true,
+     "tabela": "Valilik",
+     "aciklama": "Mahallî idareler il özel idaresi, belediye ve köydür. Valilik merkezî idarenin taşra teşkilatıdır.",
+     "yanlisNeden": "Belediye mahallî idaredir.",
+     "anlat": [
+      "**İdarenin Esasları**\n\n• **md. 127 – Mahallî idareler:** İl, belediye ve köy halkının mahallî müşterek ihtiyaçlarını karşılamak üzere kurulan kamu tüzel kişileri; merkezî idare bunlar üzerinde **idari vesayet** yetkisine sahiptir."
+     ]
+    },
+    {
+     "id": "q01",
+     "olay": "1982 Anayasası'na göre Devletin, kamu iktisadi teşebbüslerinin ve diğer kamu tüzel kişilerinin genel idare esaslarına göre yürütmekle yükümlü oldukları kamu hizmetlerinin gerektirdiği asli ve sürekli görevler hangisi eliyle görülür?",
+     "soru": "",
+     "dogru": "Memurlar ve diğer kamu görevlileri",
+     "yanlis": "Kamu iktisadi teşebbüsleri",
+     "dogruSolda": true,
+     "tabela": "İdarenin Esasları",
+     "aciklama": "Anayasa md. 128: Asli ve sürekli görevler memurlar ve diğer kamu görevlileri eliyle görülür.",
+     "yanlisNeden": "KİT bir kurumdur, görevi yürüten personel değildir.",
+     "anlat": [
+      "**İdarenin Esasları**\n\n• **md. 128 – Kamu görevlileri:** Devletin, kamu iktisadi teşebbüsleri ve diğer kamu tüzel kişilerinin genel idare esaslarına göre yürüttükleri kamu hizmetlerinin gerektirdiği **asli ve sürekli görevler**, **memurlar ve diğer kamu görevlileri** eliyle görülür."
+     ]
+    },
+    {
+     "id": "q02",
+     "olay": "Bir öğretmen, kendisine verilen uyarma cezasına karşı dava açmak istemektedir.",
+     "soru": "1982 Anayasası'na göre disiplin kararlarıyla ilgili hangisi doğrudur?",
+     "dogru": "Disiplin kararları yargı denetimi dışında bırakılamaz",
+     "yanlis": "Yalnız memurluktan çıkarma cezası yargı denetimine açıktır",
+     "dogruSolda": false,
+     "tabela": "İdarenin Esasları",
+     "aciklama": "Anayasa md. 129'a göre disiplin kararları yargı denetimi dışında bırakılamaz.",
+     "yanlisNeden": "Bütün cezalar yargı denetimine açıktır.",
+     "anlat": [
+      "**İdarenin Esasları**\n\n• **md. 129 – Disiplin kararları:** Memurlar ve diğer kamu görevlileri hakkında **savunma hakkı tanınmadıkça disiplin cezası verilemez**; disiplin kararları **yargı denetimi dışında bırakılamaz**."
+     ]
+    },
+    {
+     "id": "q03",
+     "olay": "1982 Anayasası'na göre memura disiplin cezası verilebilmesi için hangisi şarttır?",
+     "soru": "",
+     "dogru": "Savunma hakkının tanınması",
+     "yanlis": "Muhtarın görüşü",
+     "dogruSolda": true,
+     "tabela": "Savunma hakkının tanınması",
+     "aciklama": "Memurlara savunma hakkı tanınmadıkça disiplin cezası verilemez.",
+     "yanlisNeden": "Muhtarın görüşüyle ilgisi yoktur."
+    },
+    {
+     "id": "q16",
+     "olay": "1982 Anayasası'na göre disiplin kararlarının yargı denetimiyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Hiçbir disiplin kararı yargı denetimi dışında bırakılamaz",
+     "yanlis": "Uyarma ve kınama dışındaki disiplin kararları yargı denetimine tabidir.",
+     "dogruSolda": false,
+     "tabela": "İdarenin Esasları",
+     "aciklama": "Uyarma ve kınamanın yargı dışı olduğu eski hükümdür; 2010 değişikliğinden beri hiçbir disiplin kararı yargı denetimi dışında değildir.",
+     "yanlisNeden": "Eski mevzuat: Uyarma ve kınama istisnası 2010'da kaldırıldı."
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. İdarenin Esasları (2)",
+   "alt": "Cumhurbaşkanı: Adaylık, Vekâlet, Sorumluluk (md. 101, 105, 106), Başkomutanlık, Meslek Kuruluşları, Kanunsuz Emir",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q04",
+     "olay": "Bir öğretmenin görevini yaparken kusuruyla bir öğrenci zarar görmüş ve öğrencinin velisi tazminat davası açmak istemiştir.",
+     "soru": "1982 Anayasası'na göre veli tazminat davasını hangisine karşı açar?",
+     "dogru": "İdareye",
+     "yanlis": "Öğretmen ve idareye birlikte",
+     "dogruSolda": true,
+     "tabela": "İdareye",
+     "aciklama": "Görev kusurundan doğan tazminat davası ancak idare aleyhine açılabilir; idare kusurlu memura rücu eder.",
+     "yanlisNeden": "Birlikte de açılamaz; muhatap idaredir.",
+     "anlat": [
+      "**İdarenin Esasları**\n\n• **md. 125 – Yargı yolu:** İdarenin her türlü eylem ve işlemine karşı **yargı yolu açıktır**. İdari işlemlere karşı açılacak davalarda süre, **yazılı bildirim tarihinden** başlar. İdare, kendi eylem ve işlemlerinden doğan zararı ödemekle yükümlüdür.\n**Mahallî idareler:** **İl özel idaresi, belediye ve köy**dür. **Valilik** ise merkezî idarenin **taşra teşkilatı**dır."
+     ]
+    },
+    {
+     "id": "q22",
+     "olay": "Anayasa'ya göre Cumhurbaşkanı adayı gösterme yetkisiyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "En az yüz bin seçmen aday gösterebilir",
+     "yanlis": "Yalnız Mecliste grubu bulunan partiler gösterebilir",
+     "dogruSolda": false,
+     "tabela": "Cumhurbaşkanı: Adaylık",
+     "aciklama": "\"Yirmi milletvekili\" 2017 öncesinin kuralıdır. Bugün parti grupları, en az yüzde 5 alan partiler ve en az yüz bin seçmen aday gösterebilir.",
+     "yanlisNeden": "\"Yalnız\" tuzağı: Başka yollar da vardır.",
+     "anlat": [
+      "**Cumhurbaşkanı: Adaylık, Vekâlet, Sorumluluk (md. 101, 105, 106)**\n\n**Kim aday gösterebilir?** Siyasi parti grupları; son genel seçimde tek başına ya da birlikte geçerli oyların **en az yüzde 5'ini** alan partiler; **en az 100 bin seçmen**.\n• **Makam boşalırsa**: **45 gün** içinde Cumhurbaşkanı seçimi yapılır\n• **Genel seçime 1 yıl ya da daha az kalmışsa**: TBMM seçimi de onunla birlikte yenilenir"
+     ]
+    },
+    {
+     "id": "q11",
+     "olay": "Görevi ile ilgili bir suç nedeniyle hakkında soruşturma açılan bir belediye başkanının geçici bir tedbir olarak görevden uzaklaştırılması gündeme gelmiştir.",
+     "soru": "1982 Anayasası'na göre bu tedbiri almaya yetkili olan hangisidir?",
+     "dogru": "İçişleri Bakanı",
+     "yanlis": "Belediye meclisi",
+     "dogruSolda": true,
+     "tabela": "İçişleri Bakanı",
+     "aciklama": "Anayasa md. 127'ye göre İçişleri Bakanı, görevle ilgili suç nedeniyle soruşturma veya kovuşturma açılan mahallî idare organlarını geçici tedbir olarak kesin hükme kadar uzaklaştırabilir.",
+     "yanlisNeden": "Belediye meclisinin böyle yetkisi yoktur.",
+     "anlat": [
+      "**Cumhurbaşkanı: Adaylık, Vekâlet, Sorumluluk (md. 101, 105, 106)**\n\n• **Hastalık, yurt dışı gibi geçici ayrılma**: **Cumhurbaşkanı yardımcısı** vekâlet eder; TBMM Başkanı değil\n**Suç isnadında üç sayı:**\n• **301** (salt çoğunluk): soruşturma **önergesi**\n• **360** (beşte üç, gizli oy): soruşturma **açılması**\n• **400** (üçte iki, gizli oy): **Yüce Divan'a sevk**"
+     ]
+    },
+    {
+     "id": "q23",
+     "olay": "I. Soruşturma önergesi verilmesi\nII. Soruşturma açılması\nIII. Yüce Divan'a sevk",
+     "soru": "Cumhurbaşkanı hakkındaki suç isnadında bu işlemler için gereken en az milletvekili sayısı hangisinde sırasıyla verilmiştir?",
+     "dogru": "301 – 360 – 400",
+     "yanlis": "301 – 301 – 400",
+     "dogruSolda": true,
+     "tabela": "301 – 360 – 400",
+     "aciklama": "Önerge sayısı, Anayasa değişikliği teklifindeki 200 ile karıştırılır. Md. 105: önerge salt çoğunluk (301), açılma beşte üç (360), sevk üçte iki (400).",
+     "yanlisNeden": "İkinci basamak küçültüldü."
+    },
+    {
+     "id": "q24",
+     "olay": "Anayasa'ya göre \"Türkiye Büyük Millet Meclisinin manevi varlığından ayrılamaz ve Cumhurbaşkanı tarafından temsil olunur\" ifadesi hangisi için kullanılmıştır?",
+     "soru": "",
+     "dogru": "Başkomutanlık",
+     "yanlis": "Olağanüstü hâl ilanı",
+     "dogruSolda": true,
+     "tabela": "Başkomutanlık",
+     "aciklama": "Askerî çağrışımla Genelkurmay Başkanlığı seçilir. Md. 117 bu ifadeyi başkomutanlık için kullanır.",
+     "yanlisNeden": "Kavram karıştırıldı: OHAL md. 119'dadır.",
+     "anlat": [
+      "**Başkomutanlık, Meslek Kuruluşları, Kanunsuz Emir**\n\n• **md. 117:** Başkomutanlık **TBMM'nin manevi varlığından ayrılamaz**, Cumhurbaşkanı tarafından **temsil olunur**. Millî güvenliğin sağlanmasından Cumhurbaşkanı **TBMM'ye karşı** sorumludur."
+     ]
+    },
+    {
+     "id": "q25",
+     "olay": "Anayasa'ya göre kalkınma planlarını onaylama yetkisi hangisine aittir?",
+     "soru": "",
+     "dogru": "Türkiye Büyük Millet Meclisine",
+     "yanlis": "Hazine ve Maliye Bakanlığına",
+     "dogruSolda": false,
+     "tabela": "Başkomutanlık, Meslek",
+     "aciklama": "Aynı maddede geçtiği için Ekonomik ve Sosyal Konsey seçilir. Konsey yalnız görüş bildirir; plan TBMM'ce onaylanır.",
+     "yanlisNeden": "Makam karıştırıldı: Bakanlık hazırlık ve uygulamada görev alır.",
+     "anlat": [
+      "**Başkomutanlık, Meslek Kuruluşları, Kanunsuz Emir**\n\n• **md. 135:** Kamu kurumu niteliğindeki meslek kuruluşları (baro, tabip odası gibi) **kanunla kurulur**; organlarını kendi üyeleri **yargı gözetiminde, gizli oyla** seçer. Amaçları dışında faaliyet gösteremez. Kamuda **asli ve sürekli** görevde çalışanlar için üyelik zorunlu değildir.",
+      "**Başkomutanlık, Meslek Kuruluşları, Kanunsuz Emir**\n\n• **md. 137:** Kanunsuz emir: yazıyla yenilenirse yerine getirilir, sorumluluk emri verenindir. **Konusu suç olan emir hiçbir suretle** yerine getirilmez.\n• **md. 166:** Kalkınma planları **TBMM'ce onaylanır**. **Ekonomik ve Sosyal Konsey** bu maddede yer alır; Cumhurbaşkanına **istişari** nitelikte görüş bildirir."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": [
+  {
+   "id": "e-hx6jbh",
+   "olay": "Cumhurbaşkanı seçilmek için kaç yaşını doldurmak gerekir?",
+   "soru": "",
+   "dogru": "40",
+   "yanlis": "35",
+   "dogruSolda": true,
+   "tabela": "40",
+   "aciklama": "Yükseköğrenim ve milletvekili seçilme yeterliliği de gerekir. 18 milletvekilleri içindir.",
+   "kart": "hx6jbh"
+  },
+  {
+   "id": "e-1xga006",
+   "olay": "Cumhurbaşkanının görev süresi nedir?",
+   "soru": "",
+   "dogru": "5 yıl, en fazla iki defa",
+   "yanlis": "7 yıl, bir defa",
+   "dogruSolda": false,
+   "tabela": "5 yıl, en fazla iki defa",
+   "aciklama": "İkinci dönemde TBMM yenileme kararı verirse bir kez daha aday olabilir. Yedi yıl eski sistemdir.",
+   "kart": "1xga006"
+  },
+  {
+   "id": "e-udxr0j",
+   "olay": "Cumhurbaşkanı nasıl seçilir?",
+   "soru": "",
+   "dogru": "Halk doğrudan seçer; ilk turda geçerli oyların salt çoğunluğu",
+   "yanlis": "İlk turda en çok oyu alan seçilir",
+   "dogruSolda": false,
+   "tabela": "Yürütme ve İdare",
+   "aciklama": "Çıkmazsa ikinci oylama yapılır. TBMM seçmez (2007'den beri).",
+   "kart": "udxr0j"
+  },
+  {
+   "id": "e-1p1ekz0",
+   "olay": "Cumhurbaşkanı seçilen kişinin partisiyle ilişiği kesilir mi?",
+   "soru": "",
+   "dogru": "Kesilmez",
+   "yanlis": "Kesilir",
+   "dogruSolda": false,
+   "tabela": "Kesilmez",
+   "aciklama": "2017 değişikliği. Eskiden kesilirdi.",
+   "kart": "1p1ekz0"
+  },
+  {
+   "id": "e-k50ago",
+   "olay": "Milletvekili bakan olarak atanırsa ne olur?",
+   "soru": "",
+   "dogru": "Milletvekilliği düşer",
+   "yanlis": "TBMM güvenoyu gerekir",
+   "dogruSolda": false,
+   "tabela": "Milletvekilliği düşer",
+   "aciklama": "Bakanları Cumhurbaşkanı atar ve görevden alır; TBMM üyesi değildir. Meclis güvenoyu yoktur.",
+   "kart": "k50ago"
+  },
+  {
+   "id": "e-138j0oj",
+   "olay": "Cumhurbaşkanlığı kararnamesi hangi konularda çıkarılabilir?",
+   "soru": "",
+   "dogru": "Yürütme yetkisine ilişkin konularda",
+   "yanlis": "Yalnız bütçe konusunda",
+   "dogruSolda": false,
+   "tabela": "Yürütme ve İdare",
+   "aciklama": "1 sayılı CBK bakanlık teşkilatını düzenler. Her konuda CBK çıkarılamaz.",
+   "kart": "138j0oj"
+  },
+  {
+   "id": "e-i71p8w",
+   "olay": "Hangisi CBK ile düzenlenebilir?",
+   "soru": "",
+   "dogru": "Sosyal ve ekonomik haklar",
+   "yanlis": "Siyasi haklar",
+   "dogruSolda": false,
+   "tabela": "Sosyal ve ekonomik haklar",
+   "aciklama": "Temel haklar, kişi hakları ve siyasi haklar CBK ile düzenlenemez. Sosyal ve ekonomik haklar bu yasağın dışındadır.",
+   "kart": "i71p8w"
+  },
+  {
+   "id": "e-1gk1ebg",
+   "olay": "Kanunda açıkça düzenlenmiş bir konuda CBK çıkarılabilir mi?",
+   "soru": "",
+   "dogru": "Çıkarılamaz",
+   "yanlis": "Çıkarılabilir",
+   "dogruSolda": true,
+   "tabela": "Çıkarılamaz",
+   "aciklama": "Kanunda açıkça düzenlenen konular CBK'ya kapalıdır. Kanun boşluğu yoksa CBK olmaz.",
+   "kart": "1gk1ebg"
+  },
+  {
+   "id": "e-1shipuh",
+   "olay": "CBK ile kanun arasında çatışma olursa ne olur?",
+   "soru": "",
+   "dogru": "Kanun uygulanır",
+   "yanlis": "CBK uygulanır",
+   "dogruSolda": false,
+   "tabela": "Kanun uygulanır",
+   "aciklama": "TBMM aynı konuda kanun çıkarırsa CBK hükümsüz olur. CBK kanunu değiştiremez.",
+   "kart": "1shipuh"
+  },
+  {
+   "id": "e-15udjsf",
+   "olay": "İdarenin bütünlüğü ilkesi hangi maddededir?",
+   "soru": "",
+   "dogru": "md. 123",
+   "yanlis": "md. 126",
+   "dogruSolda": false,
+   "tabela": "md. 123",
+   "aciklama": "İdare merkezden ve yerinden yönetim esasına dayanır; kanunla düzenlenir. Federal yapı yoktur.",
+   "kart": "15udjsf"
+  },
+  {
+   "id": "e-ufh5xm",
+   "olay": "Valilik nasıl bir idaredir?",
+   "soru": "",
+   "dogru": "Merkezî idarenin taşra teşkilatı (md. 126)",
+   "yanlis": "Hizmet yönünden yerinden yönetim",
+   "dogruSolda": true,
+   "tabela": "Yürütme ve İdare",
+   "aciklama": "İller ve ilçeler, yetki genişliği. Valilik mahallî idare değildir.",
+   "kart": "ufh5xm"
+  },
+  {
+   "id": "e-1quqkb6",
+   "olay": "Merkezî idarenin mahallî idareler üzerindeki yetkisi nedir?",
+   "soru": "",
+   "dogru": "İdari vesayet (md. 127)",
+   "yanlis": "Hiçbir yetkisi yoktur",
+   "dogruSolda": true,
+   "tabela": "İdari vesayet (md. 127)",
+   "aciklama": "Mahallî idareler il özel idaresi, belediye ve köydür. Hiyerarşi değil, vesayet denetimidir.",
+   "kart": "1quqkb6"
+  },
+  {
+   "id": "e-1bj3eyh",
+   "olay": "Asli ve sürekli kamu görevleri kimlerce görülür?",
+   "soru": "",
+   "dogru": "Memurlar ve diğer kamu görevlileri (md. 128)",
+   "yanlis": "Sözleşmeli işçiler",
+   "dogruSolda": true,
+   "tabela": "Yürütme ve İdare",
+   "aciklama": "Öğretmenlik asli ve sürekli görevdir. Sözleşmeli işçi ile karıştırma.",
+   "kart": "1bj3eyh"
+  },
+  {
+   "id": "e-1j4rilg",
+   "olay": "Anayasa md. 129'a göre disiplin cezası için hangisi doğrudur?",
+   "soru": "",
+   "dogru": "Savunma alınmadan verilemez; yargı denetimi dışında bırakılamaz",
+   "yanlis": "Savunma alınmadan verilebilir",
+   "dogruSolda": true,
+   "tabela": "Yürütme ve İdare",
+   "aciklama": "Uyarı ve kınama dahil bütün cezalar yargıya açıktır. \"Uyarı kesindir\" demek yanlıştır.",
+   "kart": "1j4rilg"
+  },
+  {
+   "id": "e-1qbk942",
+   "olay": "İdari işleme karşı dava açma süresi ne zaman başlar?",
+   "soru": "",
+   "dogru": "Yazılı bildirim (tebliğ) tarihinden",
+   "yanlis": "İşlemi öğrenmeden bir yıl sonra",
+   "dogruSolda": false,
+   "tabela": "Yürütme ve İdare",
+   "aciklama": "md. 125: idarenin her eylem ve işlemine yargı yolu açıktır; idare zararı öder. Süre işlemin yapıldığı günden değil, tebliğden başlar.",
+   "kart": "1qbk942"
+  }
+ ]
+}

@@ -1,0 +1,269 @@
+{
+ "konu": "eb-b13",
+ "ad": "Yönetim Kavramı ve Yönetim Süreçleri",
+ "alt": "9 anlatım, 20 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Temel Kavramlar",
+   "alt": "Yönetim Süreçleri",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q13",
+     "olay": "Bir okulda müdür, okulun amaçlarını gerçekleştirmek için öğretmenleri, personeli, bütçeyi ve araç-gereci bir araya getirerek uyum içinde çalışmalarını sağlamaktadır.",
+     "soru": "Örgütün amaçlarını gerçekleştirmek için insan ve madde kaynaklarını eşgüdümleyerek başkalarına iş yaptırma süreci hangisidir?",
+     "dogru": "Yönetim",
+     "yanlis": "Denetim",
+     "dogruSolda": false,
+     "tabela": "Yönetim",
+     "aciklama": "Liderlik de başkalarını etkilediği için seçilir. Başkalarına iş yaptırma süreci yönetimin tanımıdır; planlama, örgütleme ve denetim onun alt süreçleridir.",
+     "yanlisNeden": "Alt süreç: Denetim yönetimin bir aşamasıdır.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Yönetim, amaçlara insan ve kaynakla ulaşma sürecidir; Fayol, Gulick-Urwick ve Gregg bu süreci farklı adımlarla sıralar.",
+      "**Temel Kavramlar**\n\n• **Yönetim:** Örgütün amaçlarını gerçekleştirmek için insan ve madde kaynaklarını eşgüdümleyerek **başkalarına iş yaptırma** sürecidir.\n• **Eğitim yönetimi:** Eğitim örgütlerinin amaçlarını etkili ve verimli biçimde gerçekleştirmek için kaynakların yönetilmesidir. **Okul yönetimi** ise eğitim yönetiminin okul düzeyindeki uygulamasıdır."
+     ]
+    },
+    {
+     "id": "q07",
+     "olay": "Bir okul, yıl başında belirlediği \"okuma başarısını yüzde 20 artırma\" hedefine yıl sonunda tam olarak ulaşmıştır.",
+     "soru": "Okulun hedeflerine ulaşma derecesi aşağıdaki kavramlardan hangisiyle ifade edilir?",
+     "dogru": "Etkililik",
+     "yanlis": "Verimlilik",
+     "dogruSolda": false,
+     "tabela": "Etkililik",
+     "aciklama": "Verimlilik kaynak-çıktı oranıdır; amaca ulaşma derecesi etkililiktir.",
+     "yanlisNeden": "Benzer kavram: Verimlilik girdi-çıktı oranıdır.",
+     "anlat": [
+      "**Temel Kavramlar**\n\n• **Etkililik:** Amaçlara ulaşma derecesi (\"doğru işi yapmak\"). **Verimlilik:** Girdi-çıktı oranı, kaynakları en iyi kullanma (\"işi doğru yapmak\").\n• **Yetki:** Başkalarına iş yaptırma hakkı; **sorumluluk:** görevi yapma yükümlülüğü. Yetki ile sorumluluk **denk** olmalıdır."
+     ]
+    },
+    {
+     "id": "q09",
+     "olay": "Bir okul müdürü, bir müdür yardımcısını okul bahçesinin düzenlenmesinden sorumlu tutmuş; ancak bu iş için gerekli harcama ve görevlendirme yetkisini vermemiştir.",
+     "soru": "Yönetim ilkelerine göre yetki ile sorumluluk arasındaki ilişkiyle ilgili hangisi doğrudur?",
+     "dogru": "Denk olmalıdır",
+     "yanlis": "Sorumluluk yetkiden fazla olmalıdır",
+     "dogruSolda": false,
+     "tabela": "Denk olmalıdır",
+     "aciklama": "Yetkisi olmayan sorumluluk da sorumluluğu olmayan yetki de sorun üretir; ikisi denk olmalıdır.",
+     "yanlisNeden": "Denge bozuldu: Yetkisiz sorumluluk adaletsizdir."
+    },
+    {
+     "id": "q10",
+     "olay": "Bir okul müdürü, aynı bütçe ve personelle önceki yıla göre daha fazla etkinlik düzenlemiş; kaynakları israf etmeden en iyi şekilde kullanmıştır.",
+     "soru": "\"İşi doğru yapmak\" olarak özetlenen ve girdi-çıktı oranını anlatan bu kavram hangisidir?",
+     "dogru": "Verimlilik",
+     "yanlis": "Sorumluluk",
+     "dogruSolda": true,
+     "tabela": "Verimlilik",
+     "aciklama": "Etkililik ile verimlilik karıştırılır. Etkililik amaçlara ulaşma derecesidir (\"doğru işi yapmak\"); verimlilik girdi-çıktı oranıdır (\"işi doğru yapmak\").",
+     "yanlisNeden": "Kavram karıştırıldı: Sorumluluk görevi yapma yükümlülüğüdür."
+    },
+    {
+     "id": "q14",
+     "olay": "Bir müdür okulun amaçlarına ulaşma derecesini değerlendirirken \"doğru işi yapıyor muyuz?\" sorusunu soruyor.",
+     "soru": "Müdürün sorguladığı kavram hangisidir?",
+     "dogru": "Etkililik",
+     "yanlis": "Verimlilik",
+     "dogruSolda": true,
+     "tabela": "Etkililik",
+     "aciklama": "Etkililik amaca ulaşma derecesi (doğru işi yapmak), verimlilik girdi-çıktı oranıdır (işi doğru yapmak)."
+    },
+    {
+     "id": "q21",
+     "olay": "Yönetimle ilgili aşağıdaki ifadeler veriliyor:\nI. Etkililik \"işi doğru yapmak\" demektir.\nII. Verimlilik girdi-çıktı oranıyla ilgilidir.\nIII. Yetki ile sorumluluk denk olmalıdır.\nIV. POSDCORB sınıflamasında bütçeleme ve rapor verme yer alır.",
+     "soru": "Bu ifadelerden hangileri doğrudur?",
+     "dogru": "II, III ve IV",
+     "yanlis": "I, II ve III",
+     "dogruSolda": false,
+     "tabela": "Temel Kavramlar",
+     "aciklama": "Etkililik \"doğru işi yapmak\"tır; \"işi doğru yapmak\" verimliliktir. II, III ve IV doğrudur.",
+     "yanlisNeden": "I yanlıştır, IV eksik kalmıştır."
+    },
+    {
+     "id": "q01",
+     "olay": "Bir okul müdürü yeni öğretim yılına hazırlanırken önce yıllık hedefleri belirlemiş, ardından görev dağılımını yapmış, öğretmenlere talimatlar vermiş, birimler arasında uyumu sağlamış ve son olarak çalışmaları denetlemiştir.",
+     "soru": "Müdürün izlediği bu yönetim süreçleri aşağıdaki kuramcılardan hangisine aittir?",
+     "dogru": "Fayol",
+     "yanlis": "Weber",
+     "dogruSolda": false,
+     "tabela": "Fayol",
+     "aciklama": "Yönetim süreçlerini beşe ayıran ve 14 ilkeyi yazan Henri Fayol'dur.",
+     "yanlisNeden": "Weber bürokrasiyle bilinir.",
+     "anlat": [
+      "**Yönetim Süreçleri**\n\nYönetim sürecini farklı yazarlar farklı aşamalarla açıklamıştır. Sınavda en çok bu sınıflamaların **sahipleri** sorulur.\n• **Henri Fayol**: **Planlama, örgütleme, emir-komuta, eşgüdümleme, denetim** (\"PÖKED\")\n• **Gulick ve Urwick**: **POSDCORB**: Planlama, Örgütleme, Personel sağlama (Staffing), Yöneltme (Directing), Eşgüdüm (Co-ordinating), Rapor verme (Reporting), Bütçeleme (Budgeting)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Yönetim Süreçleri",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q02",
+     "olay": "Yönetim süreçleri; planlama, örgütleme, personel sağlama, yöneltme, eşgüdümleme, rapor verme ve bütçeleme olarak sıralanmış ve bu süreçler İngilizce baş harflerinden oluşan bir kısaltmayla ifade edilmiştir.",
+     "soru": "POSDCORB olarak bilinen bu sınıflamayı yapanlar hangisidir?",
+     "dogru": "Gulick ve Urwick",
+     "yanlis": "Blake ve Mouton",
+     "dogruSolda": false,
+     "tabela": "Gulick ve Urwick",
+     "aciklama": "Gulick ve Urwick süreçleri planlama, örgütleme, personel sağlama, yöneltme, koordinasyon, raporlama ve bütçeleme olarak sıraladı.",
+     "yanlisNeden": "Blake ve Mouton yönetim ızgarasıyla bilinir."
+    },
+    {
+     "id": "q08",
+     "olay": "Bir okul müdürünün yönetim anlayışında planlama, örgütleme, emir-komuta, eşgüdümleme ve denetim süreçleri yer almaktadır.",
+     "soru": "Bu yönetim süreçleri hangisine aittir?",
+     "dogru": "Henri Fayol",
+     "yanlis": "Max Weber",
+     "dogruSolda": true,
+     "tabela": "Henri Fayol",
+     "aciklama": "Weber bürokrasi kuramının sahibidir. Bu beş süreç Fayol'a aittir.",
+     "yanlisNeden": "Dönem benzerliği: Weber bürokrasi kuramcısıdır."
+    },
+    {
+     "id": "q16",
+     "olay": "I. Personel sağlama\nII. Rapor verme\nIII. Bütçeleme\nIV. Emir-komuta",
+     "soru": "Yukarıdakilerden hangileri Gulick'in POSDCORB kısaltmasında yer alan yönetim süreçlerindendir?",
+     "dogru": "I, II ve III",
+     "yanlis": "I, III ve IV",
+     "dogruSolda": false,
+     "tabela": "Yönetim Süreçleri",
+     "aciklama": "Emir-komuta Fayol'un sürecidir. POSDCORB: planlama, örgütleme, personel, yöneltme, eşgüdüm, rapor, bütçe."
+    },
+    {
+     "id": "q18",
+     "olay": "Hangisi Fayol'un saydığı yönetim süreçlerinden biri değildir?",
+     "soru": "",
+     "dogru": "Bütçeleme",
+     "yanlis": "Örgütleme",
+     "dogruSolda": false,
+     "tabela": "Bütçeleme",
+     "aciklama": "Fayol'un süreçleri planlama, örgütleme, emir-komuta, eşgüdüm ve denetimdir. Bütçeleme Gulick'in POSDCORB kısaltmasındadır."
+    },
+    {
+     "id": "q19",
+     "olay": "Fayol'a göre yönetim süreçleri arasında hangisi yer almaz?",
+     "soru": "",
+     "dogru": "Bütçeleme",
+     "yanlis": "Örgütleme",
+     "dogruSolda": false,
+     "tabela": "Bütçeleme",
+     "aciklama": "Fayol'un yönetim süreçleri planlama, örgütleme, emir-komuta, eşgüdüm ve denetimdir; bütçeleme POSDCORB'da (Gulick) yer alır."
+    },
+    {
+     "id": "q17",
+     "olay": "Eğitim yönetimine özgü bir yönetim süreci sınıflaması yapan kuruluş hangisidir?",
+     "soru": "",
+     "dogru": "AASA",
+     "yanlis": "OECD",
+     "dogruSolda": false,
+     "tabela": "AASA",
+     "aciklama": "Eğitime özgü sınıflama AASA'nındır: planlama, kaynak sağlama, uyarma, eşgüdümleme, değerlendirme.",
+     "anlat": [
+      "**Yönetim Süreçleri**\n\n• **Gregg**: **Karar verme**, planlama, örgütleme, iletişim, etkileme, eşgüdümleme, değerlendirme\n• **Sears**: Planlama, örgütleme, yöneltme, eşgüdümleme, denetim\n• **AASA (Amerikan Okul Yöneticileri Derneği)**: Planlama, kaynak sağlama, uyarma (etkileme), eşgüdümleme, değerlendirme"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Yönetim Süreçleri (2)",
+   "alt": "Okul Yöneticisinin Rolleri, Eğitim planlaması yaklaşımları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q20",
+     "olay": "Yönetim sürecini \"planlama, örgütleme, yöneltme, eşgüdümleme, denetim\" aşamalarıyla açıklayan yazar hangisidir?",
+     "soru": "",
+     "dogru": "Sears",
+     "yanlis": "Gregg",
+     "dogruSolda": true,
+     "tabela": "Sears",
+     "aciklama": "Bu beşli Sears'ın sınıflamasıdır. Fayol'da \"yöneltme\" yerine \"emir-komuta\" vardır.",
+     "yanlisNeden": "Gregg süreci karar verme ile başlatır."
+    },
+    {
+     "id": "q05",
+     "olay": "Bazı yazarlar Fayol'un yönetim süreçlerini genişleterek bu sürece bütçeleme ve rapor verme basamaklarını da eklemiştir.",
+     "soru": "Yönetim sürecine bütçeleme ve rapor vermeyi de dâhil eden yazarlar hangisidir?",
+     "dogru": "Gulick ve Urwick",
+     "yanlis": "Frederick Taylor",
+     "dogruSolda": false,
+     "tabela": "Gulick ve Urwick",
+     "aciklama": "Fayol'un sürecinde bütçe ve rapor yoktur. Bütçe ve rapor POSDCORB kısaltmasıyla Gulick ve Urwick'e aittir.",
+     "yanlisNeden": "Dönem benzerliği: Taylor süreç değil, iş düzeyinde verimlilik kuramcısıdır.",
+     "anlat": [
+      "**Yönetim Süreçleri**\n\n**Ayırt edici ipuçları** **Bütçeleme** ve **rapor verme** görürsen → **Gulick-Urwick (POSDCORB)**. Süreci **karar verme** ile başlatan → **Gregg**. **Emir-komuta** ifadesi → **Fayol**. Eğitim yönetimine özgü sınıflama → **AASA**."
+     ]
+    },
+    {
+     "id": "q06",
+     "olay": "Eğitim yönetimine ilişkin bir sınıflamada yönetim süreci karar verme ile başlatılmış; planlama, örgütleme, iletişim, etkileme, eşgüdümleme ve değerlendirme süreçleri bunu izlemiştir.",
+     "soru": "Yönetim sürecini karar verme ile başlatan bu yazar hangisidir?",
+     "dogru": "Gregg",
+     "yanlis": "Fayol",
+     "dogruSolda": true,
+     "tabela": "Gregg",
+     "aciklama": "Fayol planlama ile başlar. Süreci karar verme ile başlatan Gregg'dir.",
+     "yanlisNeden": "Başlangıç basamağı farklı: Fayol planlamayla başlar."
+    },
+    {
+     "id": "q11",
+     "olay": "Eğitim yönetimine özgü bir sınıflamada yönetim süreçleri planlama, kaynak sağlama, uyarma (etkileme), eşgüdümleme ve değerlendirme olarak sıralanmıştır.",
+     "soru": "Bu sınıflamayı yapan hangisidir?",
+     "dogru": "AASA",
+     "yanlis": "Gregg",
+     "dogruSolda": false,
+     "tabela": "AASA",
+     "aciklama": "Gregg de eğitim yönetimiyle anıldığı için seçilir; ama onun sınıflaması karar vermeyle başlar. Eğitim yönetimine özgü bu sınıflama AASA'nındır.",
+     "yanlisNeden": "Eğitim çağrışımı: Gregg süreci karar vermeyle başlatır."
+    },
+    {
+     "id": "q15",
+     "olay": "Yönetim sürecini \"karar verme\" ile başlatan yazar hangisidir?",
+     "soru": "",
+     "dogru": "Gregg",
+     "yanlis": "Fayol",
+     "dogruSolda": false,
+     "tabela": "Gregg",
+     "aciklama": "Süreci karar verme ile başlatan Gregg'dir. Bütçeleme ve rapor görürsen Gulick-Urwick, emir-komuta görürsen Fayol."
+    },
+    {
+     "id": "q12",
+     "olay": "Bir okul müdürü veli toplantıları düzenlemekte, okulun çevresindeki kurumlarla iş birliği yapmakta ve okulu yerel toplulukla bütünleştiren etkinlikler yürütmektedir.",
+     "soru": "Müdürün bu çalışmaları aşağıdaki rollerinden hangisiyle ilgilidir?",
+     "dogru": "Toplum lideri",
+     "yanlis": "Öğretim lideri",
+     "dogruSolda": false,
+     "tabela": "Toplum lideri",
+     "aciklama": "Yönetici rolü her şeyi kapsıyor sanılır. Okul-çevre ve okul-aile ilişkileri toplum lideri rolüdür.",
+     "yanlisNeden": "Rol karıştırıldı: Öğretim lideri öğretimin niteliğiyle ilgilenir.",
+     "anlat": [
+      "**Okul Yöneticisinin Rolleri**\n\n• **Öğretim lideri:** Öğretimin niteliğini geliştirme, öğretmenlere rehberlik.\n• **Yönetici:** Kaynak, personel, bütçe ve mevzuatın yönetimi.\n• **Toplum lideri:** Okul-çevre ve okul-aile ilişkilerinin yönetimi."
+     ]
+    },
+    {
+     "id": "q22",
+     "olay": "Bir ilde mesleki ve teknik eğitim okullarının alan ve kontenjanları, bölgedeki sanayi kuruluşlarının önümüzdeki yıllarda ihtiyaç duyacağı ara eleman sayısına göre belirlenmiştir.",
+     "soru": "Bu uygulama aşağıdaki eğitim planlaması yaklaşımlarından hangisine örnektir?",
+     "dogru": "İnsangücü gereksinimi",
+     "yanlis": "Stratejik planlama",
+     "dogruSolda": false,
+     "tabela": "İnsangücü gereksinimi",
+     "aciklama": "Eğitimin ekonominin gelecekteki nitelikli iş gücü ihtiyacına göre planlanması insangücü gereksinimi yaklaşımıdır.",
+     "yanlisNeden": "Stratejik planlama kurumun misyon, vizyon ve hedeflerini belirleme sürecidir; planlama yaklaşımı türü değildir.",
+     "anlat": [
+      "**Eğitim planlaması yaklaşımları**\n\n• **Toplumsal istem (sosyal talep)**: Bireylerin ve toplumun **eğitim talebine**; ne kadar kişi okumak istiyorsa o kadar okul ve kontenjan\n• **İnsangücü gereksinimi**: Ekonominin gelecekte ihtiyaç duyacağı **nitelikli iş gücüne**; hangi meslekte kaç kişi gerekiyorsa ona göre eğitim\n• **Maliyet-yarar (getiri oranı)**: Eğitim yatırımının **maliyeti ile sağlayacağı ekonomik getiriyi** karşılaştırır",
+      "**Eğitim planlaması yaklaşımları**\n\n• **Maliyet-etkililik**: Aynı amaca ulaşan seçenekler içinden **en az maliyetli** olanı seçer\nSakın düşme: \"Talep\" geçiyorsa toplumsal istem; \"sektörlerin ihtiyaç duyduğu meslek elemanı\" geçiyorsa insangücü; \"yatırımın getirisi\" geçiyorsa maliyet-yarar."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

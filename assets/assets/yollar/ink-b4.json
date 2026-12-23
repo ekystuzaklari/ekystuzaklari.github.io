@@ -1,0 +1,648 @@
+{
+ "konu": "ink-b4",
+ "ad": "Eğitim, Kültür ve Ekonomi Alanında İnkılaplar",
+ "alt": "17 anlatım, 50 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Eğitim Alanında İnkılaplar",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q01",
+     "olay": "Seviye: evet",
+     "soru": "Cumhuriyetin ilk yıllarında eğitimde birlik sağlamak amacıyla bütün eğitim ve öğretim kurumlarını Maarif Vekâleti'ne bağlayan kanun hangisidir?",
+     "dogru": "Tevhid-i Tedrisat Kanunu",
+     "yanlis": "Maarif Teşkilatı Kanunu",
+     "dogruSolda": false,
+     "tabela": "Tevhid-i Tedrisat Kanunu",
+     "aciklama": "Maarif Teşkilatı Kanunu da eğitim kanunu olduğu için seçilir; o 1926'dadır ve birleştirme yapmaz. 3 Mart 1924 tarihli Tevhid-i Tedrisat Kanunu ile öğretim birliği sağlandı.",
+     "yanlisNeden": "Ad tuzağı: \"Maarif\" kelimesi geçer ama 1926'dadır, birleştirme yapmaz.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Tevhid-i Tedrisat ve Harf İnkılabıyla eğitim birleşti; ekonomide önce liberal, 1929 sonrası devletçi yol izlendi.",
+      "**Eğitim Alanında İnkılaplar**\n\nOsmanlı'nın son döneminde eğitimde de ikili bir yapı vardı: **medreseler**, **Batı tarzı okullar**, **azınlık ve yabancı okullar** yan yana bulunuyordu. Bu durum toplumda farklı düşüncelerde insanlar yetişmesine yol açıyordu.\n• **Maarif Kongresi (16 Temmuz 1921):** Sakarya Savaşı'nın hemen öncesinde, Ankara'da toplandı. Atatürk cepheden gelip kongreyi açtı. \"**Millî eğitim**\" anlayışı ilk kez burada ortaya kondu.",
+      "**Eğitim Alanında İnkılaplar**\n\n• **Tevhid-i Tedrisat Kanunu (3 Mart 1924):** Bütün okullar **Maarif Vekâleti**'ne bağlandı; **medreseler kapatıldı**. Eğitimde **birlik** ve **laiklik** sağlandı.\n• **John Dewey (1924):** ABD'li eğitimci Türkiye'ye davet edildi ve eğitim sistemi hakkında bir rapor hazırladı.\n• **Maarif Teşkilatı Kanunu (1926):** Eğitim teşkilatı yeniden düzenlendi."
+     ]
+    },
+    {
+     "id": "q10",
+     "olay": "3 Mart 1924'te kabul edilen Tevhid-i Tedrisat Kanunu'yla hangisi kapatılmıştır?",
+     "soru": "",
+     "dogru": "Medreseler",
+     "yanlis": "Darülfünun",
+     "dogruSolda": false,
+     "tabela": "Medreseler",
+     "aciklama": "Tekke ve zaviyeler de dinî kurumlar olduğu için seçilir; onlar 1925'te ayrı kanunla kapatıldı. Tevhid-i Tedrisat ile medreseler kapatıldı.",
+     "yanlisNeden": "Yıl kaydırıldı: Darülfünun 1933'te kapandı."
+    },
+    {
+     "id": "q12",
+     "olay": "Tevhid-i Tedrisat Kanunu'nun eğitim alanındaki en önemli sonucu hangisidir?",
+     "soru": "",
+     "dogru": "Mektep-medrese ikiliği sona erdi",
+     "yanlis": "Zorunlu ilköğretim başladı",
+     "dogruSolda": true,
+     "tabela": "Eğitim Alanında İnkılaplar",
+     "aciklama": "\"Karma eğitim\" seçilir; Tevhid-i Tedrisat'ın asıl sonucu mektep-medrese ikiliğinin bitmesidir.",
+     "yanlisNeden": "Abartı: Zorunlu ilköğretim Anayasa ve sonraki düzenlemelerle geldi."
+    },
+    {
+     "id": "q14",
+     "olay": "Tevhid-i Tedrisat Kanunu'yla bütün eğitim kurumları hangisine bağlanmıştır?",
+     "soru": "",
+     "dogru": "Maarif Vekâleti",
+     "yanlis": "Şer'iye ve Evkaf Vekâleti",
+     "dogruSolda": true,
+     "tabela": "Maarif Vekâleti",
+     "aciklama": "Şer'iye ve Evkaf Vekâleti seçilir; o aynı gün kaldırıldı, okullar Maarif Vekâleti'ne bağlandı.",
+     "yanlisNeden": "Aynı gün tuzağı: Şer'iye ve Evkaf aynı gün kaldırıldı."
+    },
+    {
+     "id": "q15",
+     "olay": "Tevhid-i Tedrisat Kanunu'yla eğitimde aşağıdaki ikiliklerden hangisi sona ermiştir?",
+     "soru": "",
+     "dogru": "Mektep-medrese ikiliği",
+     "yanlis": "Kız-erkek okulu ikiliği",
+     "dogruSolda": true,
+     "tabela": "Mektep-medrese ikiliği",
+     "aciklama": "\"Kız-erkek okulu ikiliği\" seçilir; sona eren mektep-medrese ikiliğidir.",
+     "yanlisNeden": "Karma eğitim tuzağı: Kız-erkek ayrımı ayrı bir konudur."
+    },
+    {
+     "id": "q38",
+     "olay": "Bütün okulların Maarif Vekâleti'ne bağlandığı ve medreselerin kapatıldığı düzenleme hangisidir?",
+     "soru": "",
+     "dogru": "Tevhid-i Tedrisat Kanunu",
+     "yanlis": "Maarif Teşkilatı Kanunu",
+     "dogruSolda": true,
+     "tabela": "Tevhid-i Tedrisat Kanunu",
+     "aciklama": "Eğitimde birlik ve laiklik 3 Mart 1924 Tevhid-i Tedrisat ile sağlandı."
+    },
+    {
+     "id": "q02",
+     "olay": "Okuma yazma oranını artırmak ve Türkçenin yapısına uygun bir alfabe kullanmak amacıyla yeni Türk harfleri aşağıdaki tarihlerin hangisinde kabul edilmiştir?",
+     "soru": "",
+     "dogru": "1 Kasım 1928",
+     "yanlis": "24 Kasım 1928",
+     "dogruSolda": true,
+     "tabela": "1 Kasım 1928",
+     "aciklama": "24 Kasım 1928 seçilir; o Başöğretmenlik tarihidir. Türk Harflerinin Kabul ve Tatbiki Hakkında Kanun 1 Kasım 1928'de kabul edildi.",
+     "yanlisNeden": "Aynı ay tuzağı: Başöğretmenliğin kabulüdür.",
+     "anlat": [
+      "**Eğitim Alanında İnkılaplar**\n\n• **Harf İnkılabı (1 Kasım 1928):** Arap harfleri yerine **Latin kökenli Türk alfabesi** kabul edildi. Amaç okuma-yazmayı kolaylaştırmak ve Batı ile kültürel bağ kurmaktı. Atatürk \"**Başöğretmen**\" olarak yurdu dolaştı."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Eğitim Alanında İnkılaplar (2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q46",
+     "olay": "Latin harflerine dayalı yeni Türk alfabesinin kabulü hangi yıldır?",
+     "soru": "",
+     "dogru": "1928",
+     "yanlis": "1926",
+     "dogruSolda": false,
+     "tabela": "1928",
+     "aciklama": "Yeni Türk harfleri 1 Kasım 1928'de kabul edildi."
+    },
+    {
+     "id": "q03",
+     "olay": "Harf inkılabından sonra açılan Millet Mektepleri'nin temel amacı hangisidir?",
+     "soru": "",
+     "dogru": "Yetişkinlere yeni harflerle okuma yazma öğretmek",
+     "yanlis": "Çocuklara yeni harfleri öğretmek",
+     "dogruSolda": false,
+     "tabela": "Eğitim Alanında İnkılaplar",
+     "aciklama": "\"Medreselerin yerini almak\" seçilir; medreseler Tevhid-i Tedrisat ile kapandı, Millet Mektepleri yetişkinler içindir.",
+     "yanlisNeden": "Kişi değiştirildi: Çocuklar örgün okulda öğrendi; Millet Mektepleri yetişkinler içindir.",
+     "anlat": [
+      "**Eğitim Alanında İnkılaplar**\n\n• **Millet Mektepleri (1 Ocak 1929):** Yetişkinlere yeni harfleri öğretmek için açıldı. Yönetmeliği **24 Kasım 1928**'de yürürlüğe girdi; Atatürk bu okulların **başöğretmeni** kabul edildi. **24 Kasım Öğretmenler Günü** buradan gelir.\n• **Üniversite Reformu (1933):** **Darülfünun** kapatıldı, yerine **İstanbul Üniversitesi** kuruldu. Almanya'dan gelen bilim insanlarından yararlanıldı."
+     ]
+    },
+    {
+     "id": "q17",
+     "olay": "Yetişkinlere yeni Türk harfleriyle okuma yazma öğretmek amacıyla Millet Mektepleri aşağıdaki tarihlerin hangisinde açılmıştır?",
+     "soru": "",
+     "dogru": "1 Ocak 1929",
+     "yanlis": "1 Kasım 1928",
+     "dogruSolda": true,
+     "tabela": "1 Ocak 1929",
+     "aciklama": "1 Kasım 1928 seçilir; o harf inkılabıdır. Millet Mektepleri 1 Ocak 1929'da açıldı.",
+     "yanlisNeden": "Sebep tarihi: Harf inkılabıdır."
+    },
+    {
+     "id": "q18",
+     "olay": "Türkiye'de her yıl 24 Kasım'da Öğretmenler Günü kutlanmaktadır.",
+     "soru": "Öğretmenler Günü'nün 24 Kasım'da kutlanması hangisine dayanır?",
+     "dogru": "Atatürk'ün başöğretmenliği kabulüne",
+     "yanlis": "Tevhid-i Tedrisat'ın kabulüne",
+     "dogruSolda": true,
+     "tabela": "Eğitim Alanında İnkılaplar",
+     "aciklama": "Harf inkılabı seçilir; 24 Kasım, Başöğretmenliğin kabul edildiği gündür.",
+     "yanlisNeden": "Eğitim çağrışımı: Tevhid-i Tedrisat 3 Mart'tır."
+    },
+    {
+     "id": "q39",
+     "olay": "24 Kasım'ın Öğretmenler Günü olarak kutlanması hangisiyle ilgilidir?",
+     "soru": "",
+     "dogru": "Atatürk'ün Millet Mekteplerinin başöğretmeni kabul edilmesi",
+     "yanlis": "Harf İnkılabı'nın kabul edilmesi",
+     "dogruSolda": true,
+     "tabela": "Eğitim Alanında İnkılaplar",
+     "aciklama": "Millet Mektepleri yönetmeliği 24 Kasım 1928'de yürürlüğe girdi ve Atatürk başöğretmen kabul edildi. Atatürk soyadı da 24 Kasım'dır (1934) ama Öğretmenler Günü'nün kaynağı değildir."
+    },
+    {
+     "id": "q07",
+     "olay": "Halkevleriyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Türk Ocakları'nın kapatılmasının ardından, inkılapları halka benimsetmek için 1932'de açıldı.",
+     "yanlis": "Türk Ocakları'nın yerine 1929'da açıldı",
+     "dogruSolda": true,
+     "tabela": "Eğitim Alanında İnkılaplar",
+     "aciklama": "1929'da açılan kurumla karıştırılır; okuma yazma için açılanlar Millet Mektepleri'dir. Halkevleri 19 Şubat 1932'de açıldı.",
+     "yanlisNeden": "Yıl değiştirildi: İlk yarı doğru, yıl Millet Mekteplerinden taşınmış.",
+     "anlat": [
+      "**Eğitim Alanında İnkılaplar**\n\n• **Halkevleri (19 Şubat 1932):** Halkın kültür düzeyini yükseltmek için kuruldu; 1940'ta köylerde **Halkodaları** açıldı."
+     ]
+    },
+    {
+     "id": "q21",
+     "olay": "Halkevleri aşağıdaki kurumlardan hangisinin kapatılmasının ardından açılmıştır?",
+     "soru": "",
+     "dogru": "Türk Ocakları",
+     "yanlis": "Köy Enstitüleri",
+     "dogruSolda": false,
+     "tabela": "Türk Ocakları",
+     "aciklama": "Millet Mektepleri ile Halkevleri karıştırılır. Halkevleri 1932'de, 1931'de kapatılan Türk Ocakları'nın yerine açıldı.",
+     "yanlisNeden": "Sonraki kurum: Köy Enstitüleri 1940'tadır."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Kültür Alanında İnkılaplar",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q05",
+     "olay": "Türk Tarih Tezi'ni geliştirmek ve Türk tarihini bilimsel yöntemlerle araştırmak amacıyla kurulan kurum hangisidir?",
+     "soru": "",
+     "dogru": "Türk Tarih Kurumu",
+     "yanlis": "Türk Dil Kurumu",
+     "dogruSolda": true,
+     "tabela": "Türk Tarih Kurumu",
+     "aciklama": "Türk Dil Kurumu da aynı yıllarda kurulduğu için seçilir; Türk Tarih Tezi Türk Tarih Kurumu'nundur.",
+     "yanlisNeden": "İkiz kurum: Dil Kurumu dille ilgilidir.",
+     "anlat": [
+      "**Kültür Alanında İnkılaplar**\n\n• **Türk Tarih Kurumu:** 15 Nisan 1931'de **Türk Tarihi Tetkik Cemiyeti** adıyla kuruldu. **Türk Tarih Tezi** ile Türk tarihinin yalnızca Osmanlı tarihinden ibaret olmadığı gösterilmek istendi. **I. Türk Tarih Kongresi** 1932'de toplandı."
+     ]
+    },
+    {
+     "id": "q06",
+     "olay": "Türkçeyi yabancı dillerin etkisinden kurtararak sadeleştirmek amacıyla kurulan Türk Dil Kurumu aşağıdaki tarihlerin hangisinde kurulmuştur?",
+     "soru": "",
+     "dogru": "12 Temmuz 1932",
+     "yanlis": "19 Şubat 1932",
+     "dogruSolda": false,
+     "tabela": "12 Temmuz 1932",
+     "aciklama": "15 Nisan 1931 seçilir; o Türk Tarih Kurumu'nun kuruluşudur. Türk Dil Kurumu 12 Temmuz 1932'de Türk Dili Tetkik Cemiyeti adıyla kuruldu.",
+     "yanlisNeden": "Aynı yıl tuzağı: Halkevlerinin açılışıdır."
+    },
+    {
+     "id": "q19",
+     "olay": "Türk Tarih Kurumu (Türk Tarihi Tetkik Cemiyeti) aşağıdaki tarihlerin hangisinde kurulmuştur?",
+     "soru": "",
+     "dogru": "15 Nisan 1931",
+     "yanlis": "19 Şubat 1932",
+     "dogruSolda": false,
+     "tabela": "15 Nisan 1931",
+     "aciklama": "12 Temmuz 1932 seçilir; o Türk Dil Kurumu'nun kuruluşudur. Türk Tarih Kurumu 15 Nisan 1931'de kuruldu.",
+     "yanlisNeden": "Başka kurum: Halkevleridir."
+    },
+    {
+     "id": "q42",
+     "olay": "I. Türk Dili Tetkik Cemiyetinin kurulması\nII. Türk Tarihi Tetkik Cemiyetinin kurulması\nIII. İstanbul Üniversitesinin açılması",
+     "soru": "Yukarıdaki gelişmelerin eskiden yeniye doğru sıralanışı hangisinde doğru verilmiştir?",
+     "dogru": "II - I - III",
+     "yanlis": "I - II - III",
+     "dogruSolda": false,
+     "tabela": "Kültür Alanında İnkılaplar",
+     "aciklama": "Önce Tarih (1931), sonra Dil (1932), en son üniversite (1933)."
+    },
+    {
+     "id": "q48",
+     "olay": "Türk Tarih Kurumu (Türk Tarihi Tetkik Cemiyeti) hangi yıl kurulmuştur?",
+     "soru": "",
+     "dogru": "1931",
+     "yanlis": "1923",
+     "dogruSolda": false,
+     "tabela": "1931",
+     "aciklama": "Türk Tarihi Tetkik Cemiyeti 1931'de kuruldu; Türk Dili Tetkik Cemiyeti 1932'de kuruldu."
+    },
+    {
+     "id": "q20",
+     "olay": "Türkçenin dünya dillerinin kaynağı olduğunu ileri süren Güneş Dil Teorisi aşağıdaki kurumlardan hangisinin çalışmalarıyla ilgilidir?",
+     "soru": "",
+     "dogru": "Türk Dil Kurumu",
+     "yanlis": "Türk Tarih Kurumu",
+     "dogruSolda": true,
+     "tabela": "Türk Dil Kurumu",
+     "aciklama": "Türk Tarih Kurumu seçilir; Güneş Dil Teorisi bir dil kuramıdır ve Türk Dil Kurumu'nun çalışmalarıyla ilgilidir.",
+     "yanlisNeden": "İkiz tez tuzağı: Türk Tarih Tezi ile karıştırılır.",
+     "anlat": [
+      "**Kültür Alanında İnkılaplar**\n\n• **Türk Dil Kurumu:** 12 Temmuz 1932'de **Türk Dili Tetkik Cemiyeti** adıyla kuruldu. Türkçeyi yabancı kelimelerden arındırmak ve zenginleştirmek amaçlandı. **I. Türk Dil Kurultayı** 26 Eylül 1932'de toplandı (bugün Dil Bayramı). **Güneş-Dil Teorisi** ortaya atıldı.\n• Ezanın Türkçe okunması (1932), Türkçe hutbe gibi uygulamalar yapıldı."
+     ]
+    },
+    {
+     "id": "q45",
+     "olay": "Türk Dili Tetkik Cemiyeti adıyla kurulan Türk Dil Kurumu'nun I. Türk Dil Kurultayı'nın toplandığı tarih bugün hangi adla kutlanmaktadır?",
+     "soru": "",
+     "dogru": "Dil Bayramı",
+     "yanlis": "Zafer Bayramı",
+     "dogruSolda": true,
+     "tabela": "Dil Bayramı",
+     "aciklama": "I. Türk Dil Kurultayı 26 Eylül 1932'de toplandı; bu gün Dil Bayramı olarak kutlanır."
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Kültür Alanında İnkılaplar (2)",
+   "alt": "Ekonomi Alanında İnkılaplar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q30",
+     "olay": "Millî ekonominin temel ilkelerinin belirlendiği İzmir İktisat Kongresi aşağıdaki tarihlerin hangisinde toplanmıştır?",
+     "soru": "",
+     "dogru": "17 Şubat 1923",
+     "yanlis": "29 Ekim 1923",
+     "dogruSolda": false,
+     "tabela": "17 Şubat 1923",
+     "aciklama": "29 Ekim 1923 seçilir; İzmir İktisat Kongresi Cumhuriyetten önce, Lozan görüşmeleri kesildiğinde toplandı.",
+     "yanlisNeden": "Sonraki olay: Cumhuriyetin ilanıdır.",
+     "anlat": [
+      "**Kültür Alanında İnkılaplar**\n\n• **Güzel sanatlar:** Musiki Muallim Mektebi (1924), Devlet Konservatuvarı (1936), resim ve heykel sergileri desteklendi.",
+      "**Ekonomi Alanında İnkılaplar**\n\n**İzmir İktisat Kongresi (17 Şubat – 4 Mart 1923):** Lozan görüşmeleri kesildiğinde toplandı. Çiftçi, tüccar, sanayici ve işçi temsilcileri katıldı. **Misak-ı İktisadi** (Ekonomi Andı) kabul edildi. Kongre, Lozan'da ekonomik bağımsızlıktan taviz verilmeyeceğini dünyaya gösterdi. **Millî ekonomi** ve **yerli malı** kullanımı esas alındı."
+     ]
+    },
+    {
+     "id": "q43",
+     "olay": "Bir kongre Lozan görüşmelerinin kesildiği sırada toplanmış; çiftçi, tüccar, sanayici ve işçi temsilcilerinin katıldığı bu kongrede Misak-ı İktisadi kabul edilmiştir.",
+     "soru": "Sözü edilen kongre hangisidir?",
+     "dogru": "İzmir İktisat Kongresi",
+     "yanlis": "I. Türk Tarih Kongresi",
+     "dogruSolda": true,
+     "tabela": "İzmir İktisat Kongresi",
+     "aciklama": "İzmir İktisat Kongresi (1923), ekonomik bağımsızlıktan taviz verilmeyeceğini dünyaya gösterdi."
+    },
+    {
+     "id": "q28",
+     "olay": "1933 yılında hazırlanan ve sanayileşmenin devlet eliyle planlı biçimde gerçekleştirilmesini amaçlayan I. Beş Yıllık Sanayi Planı, Atatürk ilkelerinden hangisinin uygulamasıdır?",
+     "soru": "",
+     "dogru": "Devletçilik",
+     "yanlis": "İnkılapçılık",
+     "dogruSolda": true,
+     "tabela": "Devletçilik",
+     "aciklama": "Milliyetçilik seçilir; devletin sanayiye yatırım yapması devletçiliktir. 1934'te uygulanan I. Beş Yıllık Sanayi Planı devletçilik ilkesinin uygulamasıdır.",
+     "yanlisNeden": "Genel ilke tuzağı: Her yenilik inkılapçılıkla bağlanabilir ama doğrudan ilke devletçiliktir.",
+     "anlat": [
+      "**Ekonomi Alanında İnkılaplar**\n\n• **Tarım**: **Aşar vergisi** kaldırıldı (**1925**); Ziraat Bankası desteklendi; örnek çiftlikler (Atatürk Orman Çiftliği) kuruldu; tarım makineleri dağıtıldı\n• **Sanayi**: **Teşvik-i Sanayi Kanunu (1927)**: özel girişim desteklendi. 1929 Dünya Ekonomik Bunalımı'ndan sonra **devletçilik** uygulandı; **I. Beş Yıllık Sanayi Planı (1934)**; **Sümerbank (1933)**, **Etibank (1935)**"
+     ]
+    },
+    {
+     "id": "q31",
+     "olay": "1927 yılında çıkarılan Teşvik-i Sanayi Kanunu'nun amacı hangisidir?",
+     "soru": "",
+     "dogru": "Sanayi yatırımı yapan özel girişimcileri desteklemek",
+     "yanlis": "Bütün sanayi kuruluşlarını devletleştirmek",
+     "dogruSolda": true,
+     "tabela": "Ekonomi Alanında İnkılaplar",
+     "aciklama": "\"Bütün sanayiyi devletleştirmek\" seçilir; 1927 liberal dönemdir, özel girişim desteklendi. Devletçiliğe 1929 bunalımından sonra geçildi.",
+     "yanlisNeden": "Dönem kaydırıldı: Devletçilik 1930'lardadır."
+    },
+    {
+     "id": "q32",
+     "olay": "Maden kaynaklarının işletilmesi ve bu alanın finansmanı amacıyla kurulan Etibank aşağıdaki yıllardan hangisinde kurulmuştur?",
+     "soru": "",
+     "dogru": "1935",
+     "yanlis": "1924",
+     "dogruSolda": true,
+     "tabela": "1935",
+     "aciklama": "1933 seçilir; o Sümerbank'ın kuruluş yılıdır. Devletçilik döneminde Sümerbank 1933'te, Etibank 1935'te kuruldu.",
+     "yanlisNeden": "Başka banka: İş Bankası'dır."
+    },
+    {
+     "id": "q35",
+     "olay": "Türkiye'de devletçilik politikasına geçişi hızlandıran dünya olayı hangisidir?",
+     "soru": "",
+     "dogru": "1929 Dünya Ekonomik Bunalımı",
+     "yanlis": "II. Dünya Savaşı",
+     "dogruSolda": false,
+     "tabela": "1929 Dünya Ekonomik Bunalımı",
+     "aciklama": "Lozan seçilir; devletçiliği hızlandıran 1929 Dünya Ekonomik Bunalımı'dır.",
+     "yanlisNeden": "Kronoloji: Devletçilikten sonradır."
+    },
+    {
+     "id": "q41",
+     "olay": "I. 1923-1929 yılları arasında özel girişimcilik desteklenmiştir.\nII. 1929 Dünya Ekonomik Bunalımı'ndan sonra devletçiliğe geçilmiştir.\nIII. Türkiye İş Bankası, devletçilik döneminde kurulan ilk kamu bankasıdır.",
+     "soru": "Atatürk dönemi ekonomisiyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "Yalnız I",
+     "dogruSolda": false,
+     "tabela": "Ekonomi Alanında İnkılaplar",
+     "aciklama": "İş Bankası 1924'te liberal dönemde kurulan ilk millî bankadır."
+    },
+    {
+     "id": "q47",
+     "olay": "Aşar vergisinin kaldırılması hangi yıl gerçekleşmiştir?",
+     "soru": "",
+     "dogru": "1925",
+     "yanlis": "1923",
+     "dogruSolda": false,
+     "tabela": "1925",
+     "aciklama": "Köylüyü ağır yükten kurtarmak için aşar vergisi 1925'te kaldırıldı."
+    }
+   ]
+  },
+  {
+   "id": "y5",
+   "ad": "5. Ekonomi Alanında İnkılaplar",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q27",
+     "olay": "Kabotaj Kanunu'yla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Türk karasularında taşımacılık yalnız Türk gemilerine bırakıldı; milliyetçilikle ilgilidir.",
+     "yanlis": "Türk karasularında taşımacılık devlete bırakıldı; devletçilikle ilgilidir.",
+     "dogruSolda": false,
+     "tabela": "Ekonomi Alanında İnkılaplar",
+     "aciklama": "Devletçilik seçilir; Kabotaj ekonomik bağımsızlıktır, milliyetçilikle ilgilidir. 1926 Kabotaj Kanunu ile karasularında taşıma hakkı Türk gemilerine verildi.",
+     "yanlisNeden": "İlke ve içerik kaydırıldı: Hak devlete değil, Türk gemilerine (özel dahil) verildi.",
+     "anlat": [
+      "**Ekonomi Alanında İnkılaplar**\n\n• **Bankacılık**: **Türkiye İş Bankası (1924)**: ilk millî bankamız; **Merkez Bankası (1930)**, Sanayi ve Maadin Bankası (1925)\n• **Ticaret ve ulaşım**: **Kabotaj Kanunu (1926)**: Türk karasularında taşımacılık hakkı **yalnızca Türk gemilerine** verildi (1 Temmuz Denizcilik ve Kabotaj Bayramı). Demiryolları **millîleştirildi**; \"demir ağlarla örme\" politikası"
+     ]
+    },
+    {
+     "id": "q33",
+     "olay": "Türk karasularında yük ve yolcu taşımacılığını Türk gemilerine bırakan Kabotaj Kanunu aşağıdaki yıllardan hangisinde çıkarılmıştır?",
+     "soru": "",
+     "dogru": "1926",
+     "yanlis": "1923",
+     "dogruSolda": false,
+     "tabela": "1926",
+     "aciklama": "1929 seçilir; Kabotaj Kanunu 1926'dadır.",
+     "yanlisNeden": "Başka olay: İzmir İktisat Kongresi yılıdır."
+    },
+    {
+     "id": "q36",
+     "olay": "Türk karasularında taşımacılık hakkını yalnız Türk gemilerine veren düzenleme hangisidir?",
+     "soru": "",
+     "dogru": "Kabotaj Kanunu",
+     "yanlis": "Ölçüler Kanunu",
+     "dogruSolda": false,
+     "tabela": "Kabotaj Kanunu",
+     "aciklama": "Montrö deniz konusu olduğu için seçilir; o Boğazların denetimidir. Karasularında taşıma hakkı 1926 Kabotaj Kanunu ile Türk gemilerine bırakıldı.",
+     "yanlisNeden": "Düzenleme karıştırıldı: Ölçüler Kanunu birimleri değiştirdi."
+    },
+    {
+     "id": "q29",
+     "olay": "Türkiye'de 1930'lu yıllarda devletçilik politikasına geçilmesinin başlıca nedeni hangisidir?",
+     "soru": "",
+     "dogru": "1929 Dünya Ekonomik Bunalımı ve özel sermayenin yetersiz kalması",
+     "yanlis": "Teşvik-i Sanayi Kanunu'nun başarısı",
+     "dogruSolda": true,
+     "tabela": "Ekonomi Alanında İnkılaplar",
+     "aciklama": "Lozan seçilir; devletçiliğin sebebi 1929 bunalımı ve özel sermayenin yetersizliğidir.",
+     "yanlisNeden": "Tersine çevrildi: Özel girişim desteği beklenen sonucu vermediği için devletçiliğe geçildi.",
+     "anlat": [
+      "**Ekonomi Alanında İnkılaplar**\n\n• **Borçlar**: Osmanlı borçlarının ilk taksiti **1929**'da ödendi; son taksit **1954**'te ödendi\n**Ekonomide iki dönem** **1923–1929:** Özel girişimciliğin desteklendiği **liberal** dönem (İzmir İktisat Kongresi, Teşvik-i Sanayi). **1930–1939:** 1929 bunalımı ve sermaye yetersizliği yüzünden **devletçilik** dönemi (beş yıllık planlar, KİT'ler)."
+     ]
+    },
+    {
+     "id": "q34",
+     "olay": "Türkiye İş Bankası'nın kuruluş yılı ve kuruluş biçimi hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "1924, özel sermayeyle",
+     "yanlis": "1924, devlet sermayesiyle",
+     "dogruSolda": false,
+     "tabela": "1924, özel sermayeyle",
+     "aciklama": "Devletçilik dönemi akla gelince devlet sermayesi seçilir. İş Bankası 1924'te özel sermayeyle kuruldu.",
+     "yanlisNeden": "İkinci öğe değiştirildi: Yıl doğru, sermaye özeldir."
+    },
+    {
+     "id": "q37",
+     "olay": "I. Teşvik-i Sanayi Kanunu'nun çıkarılması\nII. I. Beş Yıllık Sanayi Planı'nın hazırlanması\nIII. İzmir İktisat Kongresi'nin toplanması",
+     "soru": "Yukarıdaki ekonomik gelişmelerin kronolojik sıralaması hangisinde doğru olarak verilmiştir?",
+     "dogru": "III - I - II",
+     "yanlis": "I - II - III",
+     "dogruSolda": false,
+     "tabela": "Ekonomi Alanında İnkılaplar",
+     "aciklama": "Teşvik-i Sanayi önce sanılır; sıra İzmir İktisat Kongresi (1923), Teşvik-i Sanayi (1927), Beş Yıllık Plan (1934).",
+     "yanlisNeden": "Numara-kronoloji karışması: Romen rakamı sırası kronoloji sanıldı."
+    },
+    {
+     "id": "q40",
+     "olay": "Osmanlı Devleti'nden kalan borçların ödenmesiyle ilgili olarak ilk ve son taksitlerin ödendiği yıllar hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "1929 - 1954",
+     "yanlis": "1923 - 1945",
+     "dogruSolda": false,
+     "tabela": "1929 - 1954",
+     "aciklama": "Osmanlı borçlarının ilk taksiti 1929'da, son taksiti 1954'te ödendi. 1954'ü Köy Enstitülerinin kapatılmasıyla karıştırma."
+    }
+   ]
+  },
+  {
+   "id": "y6",
+   "ad": "6. Ekonomi Alanında İnkılaplar (2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q44",
+     "olay": "Atatürk dönemi ekonomisinde 1923-1929 yılları liberal dönem, 1930-1939 yılları devletçilik dönemi olarak adlandırılır.",
+     "soru": "Devletçilik dönemine geçilmesinin temel nedeni hangisidir?",
+     "dogru": "1929 Dünya Ekonomik Bunalımı ve sermaye yetersizliği",
+     "yanlis": "Osmanlı borçlarının son taksitinin ödenmesi",
+     "dogruSolda": false,
+     "tabela": "Ekonomi Alanında İnkılaplar",
+     "aciklama": "1929 bunalımı ve özel sermayenin yetersizliği devletçiliği zorunlu kıldı; beş yıllık planlar ve KİT'ler bu dönemdedir."
+    },
+    {
+     "id": "q04",
+     "olay": "Mustafa Kemal'e \"Başöğretmen\" unvanı verilmesi aşağıdaki gelişmelerden hangisiyle ilgilidir?",
+     "soru": "",
+     "dogru": "Millet Mektepleri'nin genel başkanlığını üstlenmesi",
+     "yanlis": "Türk Tarih Kurumu'nun kurulması",
+     "dogruSolda": false,
+     "tabela": "Ekonomi Alanında İnkılaplar",
+     "aciklama": "Tevhid-i Tedrisat eğitimle ilgili olduğu için seçilir; \"Başöğretmen\" Millet Mektepleri'nden gelir.",
+     "yanlisNeden": "Eğitim çağrışımı: Tarih Kurumu bilimsel bir kurumdur.",
+     "anlat": [
+      "**Ekonomi Alanında İnkılaplar**\n\n**Sıralar ve amaçlar:** **Uluslararası rakamlar** Mayıs **1928**'de, yeni Türk harfleri Kasım **1928**'de kabul edildi; yani rakamlar harf inkılabından **önce**dir. **Millet Mektepleri** 1929'da açıldı; Mustafa Kemal genel başkanlığını üstlendiği için \"**Başöğretmen**\" unvanını aldı. **Türk Dil Kurumu** (1932) Türkçeyi yabancı dillerin etkisinden kurtarıp **sadeleştirmek** amacıyla kuruldu."
+     ]
+    },
+    {
+     "id": "q09",
+     "olay": "Hangisi harf inkılabından önce gerçekleşmiştir?",
+     "soru": "",
+     "dogru": "Uluslararası rakamların kabulü",
+     "yanlis": "Millet Mektepleri'nin açılması",
+     "dogruSolda": true,
+     "tabela": "Ekonomi Alanında İnkılaplar",
+     "aciklama": "Millet Mektepleri harf inkılabıyla ilgili olduğu için önce sanılır; Millet Mektepleri 1929'dadır. Uluslararası rakamlar 1928'de, harf inkılabından önce kabul edildi.",
+     "yanlisNeden": "Konu bağı tuzağı: Harf inkılabıyla ilgili olduğu için önce sanılır; 1929'dadır."
+    },
+    {
+     "id": "q11",
+     "olay": "Türk Dil Kurumu'nun kuruluş amacı hangisidir?",
+     "soru": "",
+     "dogru": "Türkçeyi yabancı dillerin etkisinden kurtarıp sadeleştirmek",
+     "yanlis": "Millet Mekteplerini yönetmek",
+     "dogruSolda": true,
+     "tabela": "Ekonomi Alanında İnkılaplar",
+     "aciklama": "\"Yeni alfabeyi hazırlamak\" seçilir; alfabe 1928'de, Dil Kurumu 1932'de kuruldu.",
+     "yanlisNeden": "Kurum karıştırıldı: Millet Mekteplerini Bakanlık yönetti."
+    },
+    {
+     "id": "q13",
+     "olay": "I. Millet Mektepleri'nin açılması\nII. Tevhid-i Tedrisat Kanunu'nun kabulü\nIII. Türk Tarih Kurumu'nun kurulması\nIV. Harf inkılabı",
+     "soru": "Yukarıdaki gelişmelerin kronolojik sıralaması hangisinde doğru olarak verilmiştir?",
+     "dogru": "II - IV - I - III",
+     "yanlis": "II - I - IV - III",
+     "dogruSolda": true,
+     "tabela": "Ekonomi Alanında İnkılaplar",
+     "aciklama": "Millet Mektepleri ile harf inkılabının sırası karıştırılır; önce harf (1928), sonra Millet Mektepleri (1929). Tevhid-i Tedrisat 1924, Türk Tarih Kurumu 1931.",
+     "yanlisNeden": "Orta ikisi yer değiştirdi: En sık hata."
+    },
+    {
+     "id": "q16",
+     "olay": "Uluslararası rakamlar aşağıdaki yıllardan hangisinde kabul edilmiştir?",
+     "soru": "",
+     "dogru": "1928",
+     "yanlis": "1924",
+     "dogruSolda": false,
+     "tabela": "1928",
+     "aciklama": "1926 seçilir; o Medeni Kanun'un yılıdır. Uluslararası rakamlar 1928'de kabul edildi.",
+     "yanlisNeden": "Başka olay: Tevhid-i Tedrisat'tır."
+    },
+    {
+     "id": "q24",
+     "olay": "I. Millet Mektepleri'nin açılması\nII. Uluslararası rakamların kabulü\nIII. Türk Tarihi Tetkik Cemiyeti'nin kurulması",
+     "soru": "Yukarıdaki gelişmelerin kronolojik sıralaması hangisinde doğru olarak verilmiştir?",
+     "dogru": "II - I - III",
+     "yanlis": "I - II - III",
+     "dogruSolda": true,
+     "tabela": "Ekonomi Alanında İnkılaplar",
+     "aciklama": "Rakamlar harflerden bile önce, Mayıs 1928'de kabul edildi. Sonra Millet Mektepleri (1929) ve Türk Tarihi Tetkik Cemiyeti (1931) gelir.",
+     "yanlisNeden": "İlk ikisi yer değiştirdi: Rakamlar Millet Mekteplerinden öncedir."
+    }
+   ]
+  },
+  {
+   "id": "y7",
+   "ad": "7. Ekonomi Alanında İnkılaplar (3)",
+   "alt": "Tarım kurumları ve üniversite reformu",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q25",
+     "olay": "Mustafa Kemal'in yeni Türk harflerini halka ilk kez tanıttığı yer hangisidir?",
+     "soru": "",
+     "dogru": "İstanbul Sarayburnu",
+     "yanlis": "Ankara Çankaya Köşkü",
+     "dogruSolda": false,
+     "tabela": "İstanbul Sarayburnu",
+     "aciklama": "Ankara seçilir; yeni harfler ilk kez İstanbul Sarayburnu'nda tanıtıldı. Mustafa Kemal 9 Ağustos 1928'de İstanbul Sarayburnu'nda halka yeni harfleri anlattı.",
+     "yanlisNeden": "Başkent tuzağı: Ankara akla ilk gelen yerdir."
+    },
+    {
+     "id": "q23",
+     "olay": "Türk dili ve tarihi alanında bilimsel çalışmalar yapmak amacıyla Ankara'da Dil ve Tarih-Coğrafya Fakültesi aşağıdaki yıllardan hangisinde açılmıştır?",
+     "soru": "",
+     "dogru": "1936",
+     "yanlis": "1925",
+     "dogruSolda": false,
+     "tabela": "1936",
+     "aciklama": "1933 üniversite reformu yılıdır, 1925 ise Hukuk Mektebi'nin açılışıdır. Dil ve Tarih-Coğrafya Fakültesi 1936'da açıldı.",
+     "yanlisNeden": "Başka kurum: Hukuk Mektebi'dir.",
+     "anlat": [
+      "**Tarım kurumları ve üniversite reformu**\n\n• **Atatürk Orman Çiftliği**: Tarih: 1925; Amaç: Örnek çiftlik; modern tarımı halka göstermek\n• **Tarım Kredi Kooperatifleri**: Tarih: 1935 (kanun); Amaç: Çiftçiye uygun koşullu kredi\n• **Yüksek Ziraat Enstitüsü**: Tarih: 1933 (Ankara); Amaç: Tarım alanında **yükseköğretim** ve araştırma; bugünkü Ankara Üniversitesi Ziraat Fakültesi'nin temeli"
+     ]
+    },
+    {
+     "id": "q08",
+     "olay": "1933 yılında gerçekleştirilen üniversite reformuyla hangisi gerçekleşmiştir?",
+     "soru": "",
+     "dogru": "Darülfünun kapatılıp yerine İstanbul Üniversitesi kuruldu",
+     "yanlis": "Ankara Üniversitesi kuruldu",
+     "dogruSolda": true,
+     "tabela": "Tarım kurumları",
+     "aciklama": "\"Ankara Üniversitesi kuruldu\" ya da \"DTCF açıldı\" seçilir; 1933'te Darülfünun kapatıldı ve İstanbul Üniversitesi kuruldu. Hukuk Mektebi 1925'te, DTCF 1936'da açıldı.",
+     "yanlisNeden": "Yıl kaydırıldı: Ankara Üniversitesi çok sonra kuruldu.",
+     "anlat": [
+      "**Tarım kurumları ve üniversite reformu**\n\n• **Toprak Mahsulleri Ofisi (TMO)**: Tarih: 1938; Amaç: Tahıl fiyatlarını koruyup **üreticiyi desteklemek**\n• **Üniversite reformu (1933):** İsviçreli profesör **Albert Malche**'ın hazırladığı rapor üzerine **Darülfünun** kapatıldı, yerine **İstanbul Üniversitesi** kuruldu."
+     ]
+    },
+    {
+     "id": "q22",
+     "olay": "1933 üniversite reformuyla Darülfünun'un yerine aşağıdaki kurumlardan hangisi kurulmuştur?",
+     "soru": "",
+     "dogru": "İstanbul Üniversitesi",
+     "yanlis": "İstanbul Teknik Üniversitesi",
+     "dogruSolda": false,
+     "tabela": "İstanbul Üniversitesi",
+     "aciklama": "Ankara Üniversitesi ve Dil ve Tarih-Coğrafya Fakültesi de bu dönemin kurumlarıdır. 1933 reformuyla Darülfünun'un yerine İstanbul Üniversitesi kuruldu.",
+     "yanlisNeden": "Şehir tuzağı: İTÜ de İstanbul'dadır ama Darülfünun'un yerine kurulmadı."
+    },
+    {
+     "id": "q26",
+     "olay": "Darülfünun'un kapatılıp yerine İstanbul Üniversitesi'nin kurulması aşağıdaki yıllardan hangisinde gerçekleşmiştir?",
+     "soru": "",
+     "dogru": "1933",
+     "yanlis": "1924",
+     "dogruSolda": false,
+     "tabela": "1933",
+     "aciklama": "1936 seçilir; o DTCF'nin açılış yılıdır. 1933 üniversite reformu ile Darülfünun kapatıldı ve İstanbul Üniversitesi kuruldu.",
+     "yanlisNeden": "Eğitim yılı tuzağı: Tevhid-i Tedrisat'tır."
+    },
+    {
+     "id": "q50",
+     "olay": "1933 üniversite reformuyla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Darülfünun kapatılarak yerine İstanbul Üniversitesi kurulmuştur.",
+     "yanlis": "Ankara Üniversitesi bu reformla kurulmuştur",
+     "dogruSolda": true,
+     "tabela": "Tarım kurumları",
+     "aciklama": "Albert Malche'ın raporu üzerine 1933'te Darülfünun kapatıldı, yerine İstanbul Üniversitesi kuruldu.",
+     "yanlisNeden": "Ankara Üniversitesi 1946'da kuruldu."
+    },
+    {
+     "id": "q49",
+     "olay": "Atatürk döneminde tarım alanında yapılan aşağıdaki çalışmalardan hangisi doğrudan tarım eğitimine yöneliktir?",
+     "soru": "",
+     "dogru": "Yüksek Ziraat Enstitüsü'nün açılması",
+     "yanlis": "Ziraat Bankası'nın desteklenmesi",
+     "dogruSolda": true,
+     "tabela": "Tarım kurumları",
+     "aciklama": "1933'te Ankara'da açılan Yüksek Ziraat Enstitüsü tarım alanında yükseköğretim veren bir kurumdur.",
+     "yanlisNeden": "Ziraat Bankası tarım kredisi veren bir bankadır.",
+     "anlat": [
+      "**Tarım kurumları ve üniversite reformu**\n\nSakın düşme: **Yüksek Ziraat Enstitüsü** bir eğitim kurumudur; TMO ise üreticiyi destekleyen bir ekonomik kurumdur. Soruda \"tarımda eğitim\" geçiyorsa cevap enstitüdür."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

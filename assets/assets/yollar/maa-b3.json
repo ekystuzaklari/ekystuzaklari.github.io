@@ -1,0 +1,1137 @@
+{
+ "konu": "maa-b3",
+ "ad": "Kavramsal Beceriler, Alan ve Fiziksel Beceriler",
+ "alt": "22 anlatım, 89 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Beceriler Çerçevesinin Yapısı",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q88",
+     "olay": "Bir öğretmen, \"karşılaştırma\" becerisini hem tarih hem fen bilimleri dersinde kullanırken \"tarihsel empati\" becerisini yalnızca tarih dersinde kullanmaktadır.",
+     "soru": "Alan becerileri ile kavramsal beceriler arasındaki fark hangisinde doğru olarak verilmiştir?",
+     "dogru": "Alan becerileri derse özgüdür; kavramsal beceriler bütün derslerde ortaktır.",
+     "yanlis": "Alan becerileri bütün derslerde ortaktır; kavramsal beceriler derse özgüdür.",
+     "dogruSolda": false,
+     "tabela": "Genel bakış",
+     "aciklama": "Alan becerileri bir derse özgüdür; kavramsal beceriler bütün derslerde ortak kullanılır.",
+     "yanlisNeden": "Tanımlar ters verilmiştir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Beceriler üç katlıdır: bütün derslerde ortak kavramsal beceriler, derse özgü alan becerileri ve fiziksel beceriler."
+     ]
+    },
+    {
+     "id": "q03",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde kavramsal beceriler, karmaşıklık düzeylerine göre üç boyutta sınıflandırılmaktadır.",
+     "soru": "Karmaşık süreç gerektirmeyen ve doğrudan gözlenebilen kavramsal beceriler aşağıdaki boyutlardan hangisinde yer alır?",
+     "dogru": "Temel beceriler (KB1)",
+     "yanlis": "Fiziksel beceriler",
+     "dogruSolda": false,
+     "tabela": "Temel beceriler (KB1)",
+     "aciklama": "Sayma, okuma, yazma gibi temel beceriler KB1 boyutundadır.",
+     "yanlisNeden": "Fiziksel beceriler bedensel hareketlerle ilgilidir.",
+     "anlat": [
+      "**Beceriler Çerçevesinin Yapısı**\n\nBeceriler çerçevesi üç ana gruptan oluşur: **kavramsal beceriler**, **alan becerileri** ve **fiziksel beceriler**. Kavramsal beceriler bütün derslerde kullanılan düşünme becerileridir ve üç basamakta sıralanır.\n• **KB1 Temel beceriler**: Beceriler: Saymak, okumak, yazmak, çizmek, bulmak, seçmek, belirlemek, işaret etmek, ölçmek, sunmak, çevirmek, kaydetmek; Not: En basit düzey; diğer becerilerin temeli"
+     ]
+    },
+    {
+     "id": "q06",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde temel beceriler (KB1), karmaşık süreç gerektirmeyen ve doğrudan gözlenebilen becerilerdir.",
+     "soru": "Hangisi temel becerilerden (KB1) biridir?",
+     "dogru": "Kaydetme",
+     "yanlis": "Eleştirel düşünme",
+     "dogruSolda": false,
+     "tabela": "Kaydetme",
+     "aciklama": "Kaydetme bir temel beceridir (KB1). Sentezleme ve muhakeme bütünleşik, eleştirel düşünme üst düzey düşünme becerisidir.",
+     "yanlisNeden": "Eleştirel düşünme KB3'tür."
+    },
+    {
+     "id": "q16",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde temel beceriler (KB1), karmaşık süreç gerektirmeyen ve doğrudan gözlenebilen becerilerdir.",
+     "soru": "Modelde tanımlanan temel beceri sayısı hangisidir?",
+     "dogru": "12",
+     "yanlis": "20",
+     "dogruSolda": true,
+     "tabela": "12",
+     "aciklama": "Temel beceriler on ikidir: sayma, okuma, yazma, çizim yapma, bulma, seçme, belirleme, işaret etme, ölçme, sunma, çevirme, kaydetme.",
+     "yanlisNeden": "20 KB2'nin sayısıdır."
+    },
+    {
+     "id": "q18",
+     "olay": "Bir fen bilimleri öğretmeni, öğrencilerin cetvel ve terazi kullanarak nesnelerin uzunluk ve kütlelerini belirlemelerini istemiştir.",
+     "soru": "Öğretmenin hedeflediği \"ölçme\" becerisi, Türkiye Yüzyılı Maarif Modeli'nde aşağıdaki boyutlardan hangisinde yer alır?",
+     "dogru": "Temel beceriler (KB1)",
+     "yanlis": "Alan becerileri",
+     "dogruSolda": false,
+     "tabela": "Temel beceriler (KB1)",
+     "aciklama": "Ölçme, karmaşık süreç gerektirmeyen ve gözlenebilen temel becerilerdendir.",
+     "yanlisNeden": "Alan becerisi değil."
+    },
+    {
+     "id": "q21",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde temel beceriler (KB1), karmaşık süreç gerektirmeyen ve doğrudan gözlenebilen becerilerdir.",
+     "soru": "Hangisi temel becerilerden (KB1) biri değildir?",
+     "dogru": "Çözümleme",
+     "yanlis": "Kaydetme",
+     "dogruSolda": false,
+     "tabela": "Çözümleme",
+     "aciklama": "Çözümleme (KB2.4) bütünleşik beceridir. Sayma, kaydetme ve işaret etme temel becerilerdir.",
+     "yanlisNeden": "Kaydetme KB1'dir."
+    },
+    {
+     "id": "q23",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde fiziksel beceriler, öğretim programlarında öğrencilerin kazanması hedeflenen beceriler arasında yer almaktadır.",
+     "soru": "Fiziksel beceriler aşağıdaki çerçevelerden hangisinin bileşenidir?",
+     "dogru": "Öğrenme çıktıları çerçevesi",
+     "yanlis": "Okuryazarlık çerçevesi",
+     "dogruSolda": true,
+     "tabela": "Öğrenme çıktıları çerçevesi",
+     "aciklama": "Öğrenme çıktıları çerçevesinin dört bileşeni kavramsal beceriler, fiziksel beceriler, eğilimler ve alan becerileridir.",
+     "yanlisNeden": "Okuryazarlık becerileri programlar arası bileşendir."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Beceriler Çerçevesinin Yapısı (2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q78",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde hangisi KB1 temel becerilerinden biridir?",
+     "soru": "",
+     "dogru": "Saymak",
+     "yanlis": "Çözümleme",
+     "dogruSolda": false,
+     "tabela": "Saymak",
+     "aciklama": "Saymak, okumak, yazmak, ölçmek gibi beceriler KB1 temel becerilerdir. Çözümleme, sorgulama ve sentezleme KB2, karar verme KB3'tür."
+    },
+    {
+     "id": "q86",
+     "olay": "Maarif Modeli'ne göre hangisi KB1 temel becerilerinden biridir?",
+     "soru": "",
+     "dogru": "Ölçmek",
+     "yanlis": "Sorgulama",
+     "dogruSolda": true,
+     "tabela": "Ölçmek",
+     "aciklama": "Saymak, okumak, yazmak, çizmek, ölçmek gibi beceriler KB1 temel becerileridir; diğerleri KB2 ve KB3'tedir."
+    },
+    {
+     "id": "q04",
+     "olay": "Bir öğretmen, öğrencilerden bir projenin güçlü ve zayıf yönlerini belirlenen ölçütlere göre inceleyerek bir yargıya varmalarını istemiştir.",
+     "soru": "Öğretmenin geliştirmeyi hedeflediği \"değerlendirme\" becerisi, Türkiye Yüzyılı Maarif Modeli'nde aşağıdaki boyutlardan hangisinde yer alır?",
+     "dogru": "Bütünleşik beceriler",
+     "yanlis": "Alan becerileri",
+     "dogruSolda": false,
+     "tabela": "Bütünleşik beceriler",
+     "aciklama": "Değerlendirme KB2.17 kodlu bütünleşik bir beceridir.",
+     "yanlisNeden": "Alan becerileri derse özgüdür.",
+     "anlat": [
+      "**Beceriler Çerçevesinin Yapısı**\n\n• **KB2 Bütünleşik beceriler (20)**: Beceriler: Çelişki giderme, gözlemleme, özetleme, çözümleme, sınıflandırma, bilgi toplama, karşılaştırma, sorgulama, genelleme, çıkarım yapma, gözleme dayalı tahmin, mevcut bilgiye/veriye dayalı tahmin, yapılandırma, yorumlama, yansıtma, **muhakeme** (tümevarımsal, tümdengelimsel, analojik), değerlendirme, tartışma, mantıksal denetleme, sentezleme; Not: Muhakemenin üç türü KB2 altındadır"
+     ]
+    },
+    {
+     "id": "q07",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde süreç modellemesi yapılabilen kavramsal beceriler, bütünleşik beceriler (KB2) boyutunda toplanmıştır.",
+     "soru": "Modelde tanımlanan bütünleşik beceri sayısı hangisidir?",
+     "dogru": "20",
+     "yanlis": "12",
+     "dogruSolda": true,
+     "tabela": "20",
+     "aciklama": "KB2.1 Çelişki giderme'den KB2.20 Sentezleme'ye kadar 20 bütünleşik beceri vardır.",
+     "yanlisNeden": "12 KB1'in sayısıdır."
+    },
+    {
+     "id": "q12",
+     "olay": "Bir öğretmen, Çanakkale Savaşı'na ilişkin mektuplar, fotoğraflar ve tarih kitaplarındaki bilgileri öğrencilerin bir araya getirerek yeni ve bütünlüklü bir sergi hazırlamasını istemiştir.",
+     "soru": "Bu etkinlik aşağıdaki becerilerden hangisiyle ilgilidir?",
+     "dogru": "Sentezleme",
+     "yanlis": "İşaret etme",
+     "dogruSolda": true,
+     "tabela": "Sentezleme",
+     "aciklama": "Farklı parçaları birleştirip bütünlüklü yeni bir ürün oluşturmak sentezlemedir (KB2.20).",
+     "yanlisNeden": "İşaret etme KB1'dir."
+    },
+    {
+     "id": "q13",
+     "olay": "I. Okuma - Temel beceri\nII. Sorgulama - Bütünleşik beceri\nIII. Özetleme - Üst düzey düşünme becerisi",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre yukarıdaki beceri - boyut eşleştirmelerinden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "Yalnız I",
+     "dogruSolda": false,
+     "tabela": "Beceriler Çerçevesinin",
+     "aciklama": "III yanlıştır: Özetleme bütünleşik bir beceridir (KB2.3).",
+     "yanlisNeden": "II de doğrudur."
+    },
+    {
+     "id": "q17",
+     "olay": "Bir öğretmen öğrencilerinden farklı kaynaklardan elde ettikleri bilgileri birleştirerek özgün bir ürün ortaya koymalarını istemiştir.",
+     "soru": "Öğretmenin hedeflediği \"sentezleme\" becerisi, Türkiye Yüzyılı Maarif Modeli'nde aşağıdaki boyutlardan hangisinde yer alır?",
+     "dogru": "Bütünleşik beceriler",
+     "yanlis": "Alan becerileri",
+     "dogruSolda": true,
+     "tabela": "Bütünleşik beceriler",
+     "aciklama": "Sentezleme (KB2.20) bütünleşik becerilerdendir.",
+     "yanlisNeden": "Alan becerileri derse özgüdür."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Beceriler Çerçevesinin Yapısı (3)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q48",
+     "olay": "Bir öğretmen, muhakeme becerisinin \"eleştirel düşünme\" gibi üst düzey bir düşünme becerisi olduğunu düşünmektedir.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre muhakeme, kavramsal beceriler içinde aşağıdaki gruplardan hangisinde yer alır?",
+     "dogru": "Bütünleşik beceriler (KB2)",
+     "yanlis": "Alan becerileri",
+     "dogruSolda": false,
+     "tabela": "Bütünleşik beceriler (KB2)",
+     "aciklama": "Muhakeme karmaşık göründüğü için KB3 sanılır; bütünleşik becerilerdendir (KB2) ve ayrıca entelektüel eğilimdir.",
+     "yanlisNeden": "Bileşen karıştırıldı: Alan becerileri derse özgüdür."
+    },
+    {
+     "id": "q50",
+     "olay": "Bir okul müdürü, Türkiye Yüzyılı Maarif Modeli'ndeki kavramsal becerileri tanıtmak için bütünleşik becerilerin (KB2) listesini öğretmenlere dağıtmıştır.",
+     "soru": "Bu listede yer alan bütünleşik beceri sayısı hangisidir?",
+     "dogru": "20",
+     "yanlis": "10",
+     "dogruSolda": true,
+     "tabela": "20",
+     "aciklama": "3 KB3'ün, 21 eğilimlerin sayısıdır; bütünleşik beceriler 20 tanedir.",
+     "yanlisNeden": "Başka sayı: 10 beden eğitimi alan becerisi sayısıdır."
+    },
+    {
+     "id": "q69",
+     "olay": "Ortak Metin'de muhakemenin tümevarımsal, tümdengelimsel ve analojik türlerinin yer aldığı grup hangisidir?",
+     "soru": "",
+     "dogru": "Bütünleşik beceriler (KB2)",
+     "yanlis": "Temel beceriler (KB1)",
+     "dogruSolda": true,
+     "tabela": "Bütünleşik beceriler (KB2)",
+     "aciklama": "Muhakeme hem KB2'de beceri hem E3'te eğilim olarak geçer, ama üç türüyle birlikte sayıldığı yer bütünleşik becerilerdir (KB2)."
+    },
+    {
+     "id": "q79",
+     "olay": "Maarif Modeli'nde KB2 bütünleşik becerileri arasında yer alan muhakemenin türleri hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "Tümevarımsal, tümdengelimsel, analojik",
+     "yanlis": "Tümevarımsal, sezgisel, yaratıcı",
+     "dogruSolda": false,
+     "tabela": "Beceriler Çerçevesinin",
+     "aciklama": "KB2'deki muhakeme tümevarımsal, tümdengelimsel ve analojik türleri kapsar."
+    },
+    {
+     "id": "q84",
+     "olay": "Maarif Modeli'ndeki kavramsal becerilerde muhakemenin türleri (tümevarımsal, tümdengelimsel, analojik) hangi grupta yer alır?",
+     "soru": "",
+     "dogru": "KB2 Bütünleşik beceriler",
+     "yanlis": "Fiziksel beceriler",
+     "dogruSolda": true,
+     "tabela": "KB2 Bütünleşik beceriler",
+     "aciklama": "Muhakeme ve türleri KB2 bütünleşik beceriler altındadır."
+    },
+    {
+     "id": "q01",
+     "olay": "Seviye: evet\nTürkiye Yüzyılı Maarif Modeli'nde kavramsal beceriler temel beceriler (KB1), bütünleşik beceriler (KB2) ve üst düzey düşünme becerileri (KB3) olmak üzere üç boyutta ele alınmaktadır.",
+     "soru": "Hangisi üst düzey düşünme becerilerinden (KB3) biridir?",
+     "dogru": "Problem çözme",
+     "yanlis": "Karşılaştırma",
+     "dogruSolda": false,
+     "tabela": "Problem çözme",
+     "aciklama": "Üst düzey düşünme becerileri karar verme, problem çözme ve eleştirel düşünmedir.",
+     "yanlisNeden": "Karşılaştırma KB2'dir.",
+     "anlat": [
+      "**Beceriler Çerçevesinin Yapısı**\n\n• **KB3 Üst düzey düşünme becerileri (3)**: Beceriler: **Karar verme, problem çözme, eleştirel düşünme**; Not: En çok sorulan üçlü; **yaratıcı düşünme yoktur**\n**Neden \"yaratıcı düşünme\" KB3'te yok?** Modelde **yaratıcılık**, becerilerin işe koşulmasını tetikleyen bir **entelektüel eğilim** (E3.3) olarak ele alınır. Bu yüzden \"üst düzey düşünme becerileri\" sorusunda \"yaratıcı düşünme\" çeldiricidir."
+     ]
+    },
+    {
+     "id": "q10",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde kavramsal beceriler, karmaşıklık düzeylerine göre farklı boyutlarda ele alınmaktadır.",
+     "soru": "Kavramsal becerilerin ele alındığı boyut sayısı hangisidir?",
+     "dogru": "3",
+     "yanlis": "2",
+     "dogruSolda": false,
+     "tabela": "3",
+     "aciklama": "Kavramsal beceriler temel, bütünleşik ve üst düzey düşünme becerileri olmak üzere üç boyuttadır.",
+     "yanlisNeden": "İki değil."
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Beceriler Çerçevesinin Yapısı (4)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q11",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde bütünleşik beceriler (KB2), süreç modellemesi yapılabilen becerilerdir.",
+     "soru": "Aşağıdaki becerilerden hangisi bütünleşik beceriler arasında yer almaz?",
+     "dogru": "Karar verme",
+     "yanlis": "Gözlemleme",
+     "dogruSolda": true,
+     "tabela": "Karar verme",
+     "aciklama": "Karar verme üst düzey düşünme becerisidir (KB3.1).",
+     "yanlisNeden": "Gözlemleme KB2'dir."
+    },
+    {
+     "id": "q14",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde kavramsal becerilerin en karmaşık boyutu üst düzey düşünme becerileridir (KB3).",
+     "soru": "Modelde tanımlanan üst düzey düşünme becerisi sayısı hangisidir?",
+     "dogru": "3",
+     "yanlis": "4",
+     "dogruSolda": false,
+     "tabela": "3",
+     "aciklama": "Üst düzey düşünme becerileri üçtür: karar verme, problem çözme ve eleştirel düşünme.",
+     "yanlisNeden": "Dört değil; yaratıcı düşünme bu listede yoktur."
+    },
+    {
+     "id": "q15",
+     "olay": "Bir öğretmen, öğrencilerden sosyal medyada karşılaştıkları bir haberin kaynağını, kanıtlarını ve olası önyargılarını sorgulayarak haberin güvenilirliği hakkında gerekçeli bir yargıya varmalarını istemiştir.",
+     "soru": "Öğretmenin geliştirmeyi hedeflediği beceri, Türkiye Yüzyılı Maarif Modeli'nde üst düzey düşünme becerilerinden (KB3) hangisidir?",
+     "dogru": "Eleştirel düşünme",
+     "yanlis": "Karşılaştırma",
+     "dogruSolda": false,
+     "tabela": "Eleştirel düşünme",
+     "aciklama": "Eleştirel düşünme KB3'tedir. Sınıflandırma, karşılaştırma ve özetleme bütünleşik becerilerdir (KB2).",
+     "yanlisNeden": "Karşılaştırma KB2'dir."
+    },
+    {
+     "id": "q22",
+     "olay": "Bir öğretmen, okul kantininde artan plastik atık sorununun nedenlerini öğrencilerle birlikte belirlemiş; öğrencilerden çözüm önerileri geliştirmelerini, en uygununu seçip uygulamalarını ve sonucunu değerlendirmelerini istemiştir.",
+     "soru": "Öğretmenin hedeflediği \"problem çözme\" becerisi, Türkiye Yüzyılı Maarif Modeli'nde aşağıdaki boyutlardan hangisinde yer alır?",
+     "dogru": "KB3 Üst düzey düşünme becerileri",
+     "yanlis": "Sosyal-duygusal beceriler",
+     "dogruSolda": true,
+     "tabela": "Beceriler Çerçevesinin",
+     "aciklama": "Problem çözme (KB3.2) üst düzey düşünme becerilerindendir.",
+     "yanlisNeden": "Sosyal-duygusal beceri değildir."
+    },
+    {
+     "id": "q47",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde kavramsal becerilerin en karmaşık boyutu üst düzey düşünme becerileridir (KB3).",
+     "soru": "Bu boyutta yer alan beceriler hangisinde birlikte verilmiştir?",
+     "dogru": "Karar verme, problem çözme, eleştirel düşünme",
+     "yanlis": "Yaratıcı düşünme, eleştirel düşünme, problem çözme",
+     "dogruSolda": true,
+     "tabela": "Beceriler Çerçevesinin",
+     "aciklama": "Yaratıcılık beceri değil eğilimdir; KB3 karar verme, problem çözme ve eleştirel düşünmedir.",
+     "yanlisNeden": "Tek öğe değiştirildi: Yaratıcılık eğilimdir; \"karar verme\" yerine konmuş."
+    },
+    {
+     "id": "q66",
+     "olay": "Bir öğretmen, öğrencilerden okul bahçesindeki su birikintisi sorununun nedenlerini bulmalarını, çözüm önerileri geliştirmelerini ve en uygununu uygulamalarını istemiştir.",
+     "soru": "Bu etkinlikte geliştirilen üst düzey düşünme becerisi (KB3) hangisidir?",
+     "dogru": "Problem çözme",
+     "yanlis": "Yaratıcı düşünme",
+     "dogruSolda": true,
+     "tabela": "Problem çözme",
+     "aciklama": "Yaratıcı düşünme üst düzey beceri sanılır; modelde KB3'te yer almaz. Bir sorunun nedenini bulup çözüm üretme ve uygulama problem çözmedir.",
+     "yanlisNeden": "Yerleşim tuzağı: Yaratıcılık bir entelektüel eğilimdir, KB3'te yoktur."
+    }
+   ]
+  },
+  {
+   "id": "y5",
+   "ad": "5. Beceriler Çerçevesinin Yapısı (5)",
+   "alt": "Alan Becerileri, Fiziksel Beceriler",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q67",
+     "olay": "Bir öğretmen, fen dersinde öğrencilerinden bir enerji tasarrufu sorununa alışılmışın dışında çözümler üretmelerini istiyor. Öğrencilerin farklı fikirler üretmeye istekli olmasını da ayrıca gözlemleyip not alıyor.",
+     "soru": "Öğretmenin gözlemlediği bu istekliliğin Türkiye Yüzyılı Maarif Modeli'ndeki karşılığı hangisidir?",
+     "dogru": "Yaratıcılık",
+     "yanlis": "Karar verme",
+     "dogruSolda": false,
+     "tabela": "Yaratıcılık",
+     "aciklama": "Karar verme, problem çözme ve eleştirel düşünme üst düzey düşünme becerileridir (KB3). Yaratıcılık ise beceri değil, entelektüel eğilimdir (E3.3)."
+    },
+    {
+     "id": "q68",
+     "olay": "I. Karar verme\nII. Yaratıcı düşünme\nIII. Eleştirel düşünme\nIV. Problem çözme",
+     "soru": "Yukarıdakilerden hangileri üst düzey düşünme becerileri (KB3) arasında yer alır?",
+     "dogru": "I, III ve IV",
+     "yanlis": "I, II ve III",
+     "dogruSolda": false,
+     "tabela": "Beceriler Çerçevesinin",
+     "aciklama": "KB3'te üç beceri vardır: karar verme, problem çözme, eleştirel düşünme. Yaratıcı düşünme yoktur; yaratıcılık bir eğilimdir."
+    },
+    {
+     "id": "q83",
+     "olay": "Maarif Modeli'nde KB3 üst düzey düşünme becerileri arasında hangisi yer almaz?",
+     "soru": "",
+     "dogru": "Yaratıcı düşünme",
+     "yanlis": "Eleştirel düşünme",
+     "dogruSolda": false,
+     "tabela": "Yaratıcı düşünme",
+     "aciklama": "KB3'te karar verme, problem çözme ve eleştirel düşünme vardır; yaratıcılık entelektüel eğilimdir."
+    },
+    {
+     "id": "q34",
+     "olay": "Bir öğretmen, fiziksel becerilerin yalnızca beden eğitimi dersinin konusu olduğunu düşünmektedir.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'nde fiziksel becerilerin programdaki yeriyle ilgili hangisi doğrudur?",
+     "dogru": "Diğer becerilerle etkileşim içinde ele alınır ve bütün programlara nüfuz eder.",
+     "yanlis": "Yalnız beden eğitimi programında yer alır",
+     "dogruSolda": true,
+     "tabela": "Alan Becerileri",
+     "aciklama": "Fiziksel beceriler diğer beceri setlerinden bağımsız ele alınmaz; kavramsal ve alan becerileri, değerler ve eğilimlerle etkileşim içinde bütün programlara nüfuz eder.",
+     "yanlisNeden": "Yalnız beden eğitimine ait değildir.",
+     "anlat": [
+      "**Alan Becerileri**\n\nHer dersin kendine özgü becerileridir ve ilgili ders programında ayrıntılanır. Örneğin matematikte matematiksel muhakeme ve problem çözme, fen bilimlerinde bilimsel sorgulama, sosyal bilgilerde zamanı algılama ve kronolojik düşünme gibi beceriler alan becerisidir. Tam liste aşağıda; sınav, bir becerinin hangi alana ait olduğunu sorabilir."
+     ]
+    },
+    {
+     "id": "q38",
+     "olay": "Bir öğretmen, öğrencilerinden bir bitkinin büyümesini iki hafta boyunca belirli aralıklarla inceleyerek ayrıntılı kayıt tutmalarını istemiştir.",
+     "soru": "Öğretmenin hedeflediği \"bilimsel gözlem\" becerisi aşağıdaki alanlardan hangisine aittir?",
+     "dogru": "Fen Bilimleri",
+     "yanlis": "Sosyal Bilimler",
+     "dogruSolda": true,
+     "tabela": "Fen Bilimleri",
+     "aciklama": "Bilimsel gözlem Fen Bilimleri alan becerilerinin ilkidir.",
+     "yanlisNeden": "Sosyal Bilimler'de \"coğrafi gözlem\" vardır, \"bilimsel gözlem\" yoktur."
+    },
+    {
+     "id": "q33",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde fiziksel beceriler, öğrenme çıktıları çerçevesinin bileşenlerinden biridir.",
+     "soru": "Modelde fiziksel beceriler hangisi olarak tanımlanır?",
+     "dogru": "Kas gruplarının doğru ve tutarlı hareketleri",
+     "yanlis": "Yalnız müzik aleti çalabilme",
+     "dogruSolda": true,
+     "tabela": "Fiziksel Beceriler",
+     "aciklama": "Fiziksel beceriler kol, bacak, gövde ve kas gruplarının doğru ve tutarlı hareketlerini ifade eder.",
+     "yanlisNeden": "Yalnız müzik aletiyle sınırlı değildir.",
+     "anlat": [
+      "**Fiziksel Beceriler**\n\nKol, bacak, gövde ve kas gruplarının doğru ve tutarlı hareketleriyle ilgili becerilerdir. Beden eğitimi başta olmak üzere uygulamalı derslerde öne çıkar."
+     ]
+    },
+    {
+     "id": "q25",
+     "olay": "Bir tarih öğretmeni, öğrencilerinden geçmişte yaşamış insanların koşullarını, kendi dönemlerinin değerleriyle anlamaya çalışarak onların bakış açısından düşünmelerini istemiştir.",
+     "soru": "Öğretmenin hedeflediği beceri, aşağıdaki Sosyal Bilimler alan becerilerinden hangisidir?",
+     "dogru": "Tarihsel empati",
+     "yanlis": "Hipotez oluşturma",
+     "dogruSolda": false,
+     "tabela": "Tarihsel empati",
+     "aciklama": "Tarihsel empati Sosyal Bilimler alan becerisidir. Hipotez oluşturma Fen Bilimleri'ne, bilgi işlemsel düşünme Bilişim Teknolojileri ve Yazılım'a, tilavet Din Eğitimi'ne aittir.",
+     "yanlisNeden": "Hipotez oluşturma Fen Bilimleri becerisidir.",
+     "anlat": [
+      "**Alan Becerileri Listesi**\n\n• **Matematik (MAB)**: 5\n• **Fen Bilimleri (FBAB)**: 13\n• **Sosyal Bilimler (SBAB)**: **17**\n• **Sanat (SAB)**: 14\n• **Beden Eğitimi, Oyun ve Spor (BEOSAB)**: 10\n• **Bilişim Teknolojileri ve Yazılım (BTYAB)**: 6\n• **Tasarım (TSRMAB)**: 4\n• **Din Eğitimi ve Öğretimi (DAB)**: 8\n• **Türkçe (TAB)**: Anlama ve anlatma becerileri"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y6",
+   "ad": "6. Alan Becerileri Listesi",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q44",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde her ders alanı için ayrı alan becerileri tanımlanmıştır.",
+     "soru": "\"Tilavet\" becerisi aşağıdaki alanlardan hangisine aittir?",
+     "dogru": "Din Eğitimi ve Öğretimi",
+     "yanlis": "Sosyal Bilimler",
+     "dogruSolda": true,
+     "tabela": "Din Eğitimi ve Öğretimi",
+     "aciklama": "Tilavet Din Eğitimi ve Öğretimi alan becerilerindendir.",
+     "yanlisNeden": "Sosyal Bilimler değil."
+    },
+    {
+     "id": "q52",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde her ders alanı için ayrı alan becerileri tanımlanmıştır.",
+     "soru": "Modelde yer alan sosyal bilimler alan becerisi sayısı hangisidir?",
+     "dogru": "17",
+     "yanlis": "13",
+     "dogruSolda": false,
+     "tabela": "17",
+     "aciklama": "13 fen bilimleri, 10 beden eğitimi, 5 matematik alan becerisi sayısıdır; sosyal bilimler alan becerisi 17'dir.",
+     "yanlisNeden": "Alan karıştırıldı: 13 fen bilimleri sayısıdır."
+    },
+    {
+     "id": "q72",
+     "olay": "Ortak Metin'de alan becerisi sayısı en fazla olan alan hangisidir?",
+     "soru": "",
+     "dogru": "Sosyal Bilimler",
+     "yanlis": "Fen Bilimleri",
+     "dogruSolda": true,
+     "tabela": "Sosyal Bilimler",
+     "aciklama": "Sosyal Bilimler 17 alan becerisiyle en kalabalık alandır; Sanat 14, Fen 13, Beden Eğitimi 10 beceri içerir."
+    },
+    {
+     "id": "q85",
+     "olay": "Maarif Modeli'nde alan becerileri sayısı en fazla olan alan hangisidir?",
+     "soru": "",
+     "dogru": "Sosyal Bilimler",
+     "yanlis": "Fen Bilimleri",
+     "dogruSolda": true,
+     "tabela": "Sosyal Bilimler",
+     "aciklama": "Sosyal bilimlerde 17 alan becerisi vardır; fen 13, sanat 14, matematik 5, tasarım 4."
+    },
+    {
+     "id": "q39",
+     "olay": "Bir öğretmen, öğrencilerinden bir bölgenin yer şekillerini ve yerleşim alanlarını gösteren bir çizim hazırlamalarını ve bu çizimi yorumlamalarını istemiştir.",
+     "soru": "\"Harita\" becerisi aşağıdaki alanlardan hangisinin becerileri arasındadır?",
+     "dogru": "Sosyal Bilimler",
+     "yanlis": "Fen Bilimleri",
+     "dogruSolda": false,
+     "tabela": "Sosyal Bilimler",
+     "aciklama": "Harita; mekânsal düşünme, coğrafi sorgulama ve coğrafi gözlemle birlikte Sosyal Bilimler alan becerilerindendir.",
+     "yanlisNeden": "Fen Bilimleri değil.",
+     "anlat": [
+      "**Alan Becerileri Listesi**\n\n**17 Sosyal Bilimler Alan Becerisi:** zamanı algılama ve kronolojik düşünme, kanıta dayalı sorgulama ve araştırma, tarihsel empati, değişim ve sürekliliği algılama, **sosyal katılım**, girişimcilik, **mekânsal düşünme**, coğrafi sorgulama, coğrafi gözlem ve saha çalışması, harita, **tablo, grafik, şekil ve/veya diyagram**, **mantıksal muhakeme**, felsefi sorgulama, felsefi muhakeme, felsefi düşünce ortaya koyma, eleştirel sosyolojik düşünme, tarihsel sorun analizi ve karar verme."
+     ]
+    },
+    {
+     "id": "q65",
+     "olay": "Bir sosyal bilgiler öğretmeni, öğrencilerden kendilerini 19. yüzyılda yaşamış bir köylünün yerine koyarak o dönemin koşullarına göre bir mektup yazmalarını istemiştir.",
+     "soru": "Bu etkinlikte öne çıkan sosyal bilimler alan becerisi hangisidir?",
+     "dogru": "Tarihsel empati",
+     "yanlis": "Mekânsal düşünme",
+     "dogruSolda": false,
+     "tabela": "Tarihsel empati",
+     "aciklama": "\"Kendini başkasının yerine koyma\" eğilimlerdeki empatiyi çağrıştırır. Geçmişteki insanların koşullarını onların gözünden anlamak sosyal bilimlerin tarihsel empati becerisidir.",
+     "yanlisNeden": "Beceri karıştırıldı: Mekânsal düşünme yer ve konumla ilgilidir."
+    },
+    {
+     "id": "q08",
+     "olay": "Bir öğretmen öğrencilerinden iki farklı dönemin yaşam koşullarını benzerlik ve farklılıklarına göre ortaya koymalarını istemiştir.",
+     "soru": "Öğretmenin öncelikle geliştirmeye çalıştığı bütünleşik beceri hangisidir?",
+     "dogru": "Karşılaştırma",
+     "yanlis": "Sentezleme",
+     "dogruSolda": false,
+     "tabela": "Karşılaştırma",
+     "aciklama": "Benzerlik ve farklılıkları ortaya koymak karşılaştırma becerisidir (KB2.7).",
+     "yanlisNeden": "Sentezleme parçaları birleştirip yeni ürün oluşturmaktır.",
+     "anlat": [
+      "**Alan Becerileri Listesi**\n\nSakın düşme: \"**Görsel mesajı okuma**\" sosyal bilimler alan becerisi değildir; **sanat alan becerisidir**. Okuryazarlık becerilerindeki karşılığı ise **görsel okuryazarlıktır** (OB4). Yani isim benzer, yer farklı."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y7",
+   "ad": "7. Alan Becerileri Listesi (2)",
+   "alt": "Bütün Alanların Tam Listesi (Ortak Metin 1.4.1.4)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q51",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde her ders alanı için ayrı alan becerileri tanımlanmıştır.",
+     "soru": "\"Görsel mesajı okuma\" becerisi aşağıdaki alanlardan hangisinin becerileri arasında yer alır?",
+     "dogru": "Sanat alan becerileri",
+     "yanlis": "Türkçe alan becerileri",
+     "dogruSolda": true,
+     "tabela": "Sanat alan becerileri",
+     "aciklama": "Görsel mesajı okuma, sanatsal algılama ve sanat eserini inceleme ile birlikte 14 sanat alan becerisinden biridir. Okuryazarlık becerilerindeki benzeri görsel okuryazarlıktır.",
+     "yanlisNeden": "\"Okuma\" tuzağı: Türkçe çağrışımı yapar."
+    },
+    {
+     "id": "q70",
+     "olay": "Bir görsel sanatlar öğretmeni, öğrencilerinden bir afişteki renk, biçim ve sembolleri çözümleyip afişin ne anlatmak istediğini ortaya koymalarını istemektedir.",
+     "soru": "Ortak Metin'e göre \"görsel mesajı okuma\" aşağıdaki alanlardan hangisinin becerisidir?",
+     "dogru": "Sanat",
+     "yanlis": "Türkçe",
+     "dogruSolda": true,
+     "tabela": "Sanat",
+     "aciklama": "Görsel mesajı okuma sanat alan becerisidir. Okuryazarlık becerilerindeki benzer adlı karşılığı ise görsel okuryazarlıktır (OB4); isim benzer, yer farklı."
+    },
+    {
+     "id": "q20",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde kavramsal becerilerin bir boyutu, \"süreç modellemesi yapılabilen eylemler\" olarak tanımlanmaktadır.",
+     "soru": "Bu tanım kavramsal becerilerin aşağıdaki boyutlarından hangisine aittir?",
+     "dogru": "Bütünleşik beceriler",
+     "yanlis": "Fiziksel beceriler",
+     "dogruSolda": true,
+     "tabela": "Bütünleşik beceriler",
+     "aciklama": "Bütünleşik beceriler, süreç modellemesi yapılabilen eylemlerdir.",
+     "yanlisNeden": "Fiziksel beceriler bedensel hareketlerdir.",
+     "anlat": [
+      "**Bütün Alanların Tam Listesi (Ortak Metin 1.4.1.4)**\n\nAlan becerileri, kavramsal becerileri ve/veya **alana özgü bütünleşik becerileri** kapsar ve bunların **süreç bileşenlerini** de içerir. Sınav \"hangisi şu alanın becerisi değildir\" diye sorar; çeldirici çoğu zaman başka bir alandan gelir.\n• **Türkçe (TAB)**: Anlama: dinleme/izleme, okuma. Anlatma: konuşma, yazma"
+     ]
+    },
+    {
+     "id": "q29",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde Türkçe alan becerileri; dinleme, okuma, konuşma ve yazma becerilerini kapsayan iki ana grupta toplanmaktadır.",
+     "soru": "Bu iki ana grup hangisidir?",
+     "dogru": "Anlama ve anlatma",
+     "yanlis": "Dinleme ve yazma",
+     "dogruSolda": false,
+     "tabela": "Anlama ve anlatma",
+     "aciklama": "Türkçe alan becerileri anlama (dinleme/izleme, okuma) ve anlatma (konuşma, yazma) olarak iki gruptur.",
+     "yanlisNeden": "Dinleme ve yazma grup adı değil, becerilerin kendisidir."
+    },
+    {
+     "id": "q37",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde Türkçe alan becerileri anlama ve anlatma olmak üzere iki ana grupta toplanmaktadır.",
+     "soru": "Bu becerilerden \"anlama\" grubunda yer alanlar hangisidir?",
+     "dogru": "Dinleme/izleme ve okuma",
+     "yanlis": "Dinleme ve konuşma",
+     "dogruSolda": true,
+     "tabela": "Dinleme/izleme ve okuma",
+     "aciklama": "Türkçede anlama becerileri dinleme/izleme ve okuma; anlatma becerileri konuşma ve yazmadır.",
+     "yanlisNeden": "Konuşma anlatma becerisidir."
+    },
+    {
+     "id": "q27",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde her ders alanı için ayrı alan becerileri tanımlanmıştır.",
+     "soru": "Hangisi Matematik alan becerilerinden biri değildir?",
+     "dogru": "Mekânsal düşünme",
+     "yanlis": "Matematiksel temsil",
+     "dogruSolda": true,
+     "tabela": "Mekânsal düşünme",
+     "aciklama": "Mekânsal düşünme Sosyal Bilimler alan becerisidir. Matematik alan becerileri muhakeme, problem çözme, temsil, veri ile çalışma ve veriye dayalı karar verme, araç ve teknoloji ile çalışmadır.",
+     "yanlisNeden": "Matematiksel temsil matematik becerisidir.",
+     "anlat": [
+      "**Bütün Alanların Tam Listesi (Ortak Metin 1.4.1.4)**\n\n• **Matematik (MAB), 5**: Matematiksel muhakeme; matematiksel problem çözme; matematiksel temsil; veri ile çalışma ve veriye dayalı karar verme; matematiksel araç ve teknoloji ile çalışma"
+     ]
+    },
+    {
+     "id": "q58",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde her ders alanı için ayrı alan becerileri tanımlanmıştır.",
+     "soru": "Hangisi Matematik alan becerilerinden biridir?",
+     "dogru": "Veri ile çalışma ve veriye dayalı karar verme",
+     "yanlis": "Bilimsel veriye dayalı tahmin",
+     "dogruSolda": true,
+     "tabela": "Bütün Alanların Tam Listesi",
+     "aciklama": "Mantıksal muhakeme sosyal bilimler, veri yönetimi bilişim, bilimsel veriye dayalı tahmin ve tümdengelimsel akıl yürütme fen bilimleri becerisidir. Matematikte veri ile çalışma ve veriye dayalı karar verme vardır.",
+     "yanlisNeden": "Ortak kelime tuzağı: \"Veri\" ortak; bu fen becerisidir."
+    }
+   ]
+  },
+  {
+   "id": "y8",
+   "ad": "8. Bütün Alanların Tam Listesi (Ortak Metin 1.4.1.4)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q87",
+     "olay": "Bir matematik öğretmeni, öğrencilerinden bir problemi tablo, grafik ve sembollerle farklı biçimlerde ifade etmelerini istemiştir.",
+     "soru": "Hangisi Türkiye Yüzyılı Maarif Modeli'nde matematik alan becerilerinden biridir?",
+     "dogru": "Matematiksel temsil",
+     "yanlis": "Kendini düzenleme",
+     "dogruSolda": true,
+     "tabela": "Matematiksel temsil",
+     "aciklama": "Matematiksel temsil bir matematik alan becerisidir. Sentezleme kavramsal, empati eğilim, kendini düzenleme SDB'dir.",
+     "yanlisNeden": "Kendini düzenleme sosyal-duygusal öğrenme becerisidir."
+    },
+    {
+     "id": "q26",
+     "olay": "Bir öğretmen, öğrencilerinin bir değişkenin etkisini kontrollü bir düzenekle sınamalarını ve gözlemledikleri olayı açıklayan bir model geliştirmelerini istemiştir.",
+     "soru": "\"Deney yapma\" ve \"bilimsel model oluşturma\" becerileri aşağıdaki alanlardan hangisine aittir?",
+     "dogru": "Fen Bilimleri",
+     "yanlis": "Sosyal Bilimler",
+     "dogruSolda": true,
+     "tabela": "Fen Bilimleri",
+     "aciklama": "Deney yapma ve bilimsel model oluşturma Fen Bilimleri alan becerileri arasındadır.",
+     "yanlisNeden": "Sosyal Bilimler becerileri tarihsel empati, harita gibi becerilerdir.",
+     "anlat": [
+      "**Bütün Alanların Tam Listesi (Ortak Metin 1.4.1.4)**\n\n• **Fen Bilimleri (FBAB), 13**: Bilimsel gözlem; sınıflandırma; bilimsel gözleme dayalı tahmin; bilimsel veriye dayalı tahmin; **operasyonel tanımlama**; **hipotez oluşturma**; deney yapma; bilimsel çıkarım yapma; bilimsel model oluşturma; tümevarımsal akıl yürütme; tümdengelimsel akıl yürütme; kanıt kullanma; bilimsel sorgulama"
+     ]
+    },
+    {
+     "id": "q53",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde her ders alanı için ayrı alan becerileri tanımlanmıştır.",
+     "soru": "Hangisi Fen Bilimleri alan becerilerinden biri değildir?",
+     "dogru": "Mekânsal düşünme",
+     "yanlis": "Hipotez oluşturma",
+     "dogruSolda": false,
+     "tabela": "Mekânsal düşünme",
+     "aciklama": "Mekânsal düşünme sosyal bilimler alan becerisidir. Operasyonel tanımlama, hipotez oluşturma, bilimsel model oluşturma ve kanıt kullanma 13 fen bilimleri alan becerisi arasındadır.",
+     "yanlisNeden": "Doğru bilgi: Fen becerisidir."
+    },
+    {
+     "id": "q64",
+     "olay": "Bir fen bilimleri öğretmeni, öğrencilerden \"çözünme hızı\" kavramını deneyde ölçülebilecek biçimde tanımlamalarını istemiştir.",
+     "soru": "Bu etkinlikte öne çıkan alan becerisi hangisidir?",
+     "dogru": "Operasyonel tanımlama",
+     "yanlis": "Bilgi işlemsel düşünme",
+     "dogruSolda": true,
+     "tabela": "Operasyonel tanımlama",
+     "aciklama": "Ölçme işi matematik becerilerini çağrıştırır. Bir kavramı ölçülebilir biçimde tanımlamak fen bilimlerinin operasyonel tanımlama becerisidir.",
+     "yanlisNeden": "Alan karıştırıldı: Bilişim teknolojileri becerisidir."
+    },
+    {
+     "id": "q76",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'ne göre \"hipotez oluşturma\" ve \"operasyonel tanımlama\" becerileri aşağıdaki alanlardan hangisine aittir?",
+     "soru": "",
+     "dogru": "Fen Bilimleri",
+     "yanlis": "Sosyal Bilimler",
+     "dogruSolda": true,
+     "tabela": "Fen Bilimleri",
+     "aciklama": "Fen Bilimleri 13 alan becerisinden ikisidir."
+    },
+    {
+     "id": "q40",
+     "olay": "Bir okulda düzenlenen etkinlikte öğrenciler hem bir enstrüman eşliğinde türkü seslendirmiş hem de koro hâlinde şarkı söylemiştir.",
+     "soru": "\"Müziksel çalma\" ve \"müziksel söyleme\" becerileri aşağıdaki alanlardan hangisine aittir?",
+     "dogru": "Sanat",
+     "yanlis": "Beden Eğitimi, Oyun ve Spor",
+     "dogruSolda": false,
+     "tabela": "Sanat",
+     "aciklama": "Müziksel işitme, okuma, yazma, dinleme, söyleme, çalma, yaratıcılık ve hareket Sanat alan becerileridir.",
+     "yanlisNeden": "Beden Eğitimi değil; müziksel hareket Sanat'tadır.",
+     "anlat": [
+      "**Bütün Alanların Tam Listesi (Ortak Metin 1.4.1.4)**\n\n• **Sanat (SAB), 14**: Sanatsal algılama; **görsel mesajı okuma**; sanat eserini inceleme; sanatsal üretim yapma; sanatsal tasarım yapma; müziksel işitme, okuma, yazma, dinleme, söyleme, çalma, yaratıcılık, hareket; **sahneleme**"
+     ]
+    },
+    {
+     "id": "q54",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde her ders alanı için ayrı alan becerileri tanımlanmıştır.",
+     "soru": "Hangisi Sanat alan becerilerinden biri değildir?",
+     "dogru": "Benzetişim/benzetim",
+     "yanlis": "Görsel mesajı okuma",
+     "dogruSolda": true,
+     "tabela": "Benzetişim/benzetim",
+     "aciklama": "Benzetişim/benzetim tasarım alan becerisidir. Sanatsal algılama, görsel mesajı okuma, müziksel yaratıcılık ve sahneleme 14 sanat alan becerisi arasındadır.",
+     "yanlisNeden": "Doğru bilgi: Sanat becerisidir."
+    }
+   ]
+  },
+  {
+   "id": "y9",
+   "ad": "9. Bütün Alanların Tam Listesi (Ortak Metin 1.4.1.4) (2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q77",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'ne göre \"sahneleme\" becerisi aşağıdaki alanlardan hangisinin becerisidir?",
+     "soru": "",
+     "dogru": "Sanat",
+     "yanlis": "Türkçe",
+     "dogruSolda": false,
+     "tabela": "Sanat",
+     "aciklama": "Sahneleme sanat alan becerisidir."
+    },
+    {
+     "id": "q31",
+     "olay": "Bir öğretmen, okul turnuvasında öğrencilerin kurallara uymalarını, rakiplerine saygı göstermelerini ve sonucu ne olursa olsun centilmence davranmalarını hedeflemektedir.",
+     "soru": "\"Adil oyun anlayışına uygun davranma\" becerisi aşağıdaki alanlardan hangisine aittir?",
+     "dogru": "Beden Eğitimi, Oyun ve Spor",
+     "yanlis": "Din Eğitimi ve Öğretimi",
+     "dogruSolda": false,
+     "tabela": "Beden Eğitimi, Oyun ve Spor",
+     "aciklama": "Adil oyun anlayışına uygun davranma, Beden Eğitimi, Oyun ve Spor alan becerileri arasındadır.",
+     "yanlisNeden": "Din Eğitimi değil.",
+     "anlat": [
+      "**Bütün Alanların Tam Listesi (Ortak Metin 1.4.1.4)**\n\n• **Beden Eğitimi, Oyun ve Spor (BEOSAB), 10**: Hareketi sergileme; hareket kavramlarını uygulama; taktik ve strateji geliştirme; fiziksel aktiviteye katılma; ritmik hareket etme; fiziksel uygunluk sağlama; eşle/grupla hareket etme; **adil oyun anlayışına uygun davranma**; takım/grup liderliği sergileme; güvenli ortam oluşturma"
+     ]
+    },
+    {
+     "id": "q46",
+     "olay": "Bir beden eğitimi öğretmeni, fiziksel becerileri yalnızca öğrencilerin spor müsabakalarındaki başarısıyla değerlendirmektedir.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre fiziksel becerilerin geliştirilmesi hangisini kapsar?",
+     "dogru": "Hayat boyu fiziksel aktivite isteği ve yeterliğini",
+     "yanlis": "Yalnız spor müsabakalarında başarıyı",
+     "dogruSolda": false,
+     "tabela": "Bütün Alanların Tam Listesi",
+     "aciklama": "Fiziksel becerilerin geliştirilmesi, fiziksel aktiviteleri imkân ve yeteneklere uygun olarak hayat boyu sürdürmeye duyulan istek, güven, fiziksel yeterlik, bilgi ve anlayışı kapsar.",
+     "yanlisNeden": "Yalnız sportif başarı değildir."
+    },
+    {
+     "id": "q55",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde her ders alanı için ayrı alan becerileri tanımlanmıştır.",
+     "soru": "Hangisi Beden Eğitimi, Oyun ve Spor alan becerilerinden biri değildir?",
+     "dogru": "Sosyal katılım",
+     "yanlis": "Ritmik hareket etme",
+     "dogruSolda": false,
+     "tabela": "Sosyal katılım",
+     "aciklama": "Sosyal katılım sosyal bilimler alan becerisidir. Ritmik hareket etme, taktik ve strateji geliştirme, güvenli ortam oluşturma ve takım/grup liderliği sergileme 10 beden eğitimi, oyun ve spor becerisi arasındadır.",
+     "yanlisNeden": "Doğru bilgi: Beden eğitimi becerisidir."
+    },
+    {
+     "id": "q75",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'ne göre \"adil oyun anlayışına uygun davranma\" becerisi aşağıdaki alanlardan hangisinin becerisidir?",
+     "soru": "",
+     "dogru": "Beden Eğitimi, Oyun ve Spor",
+     "yanlis": "Din Eğitimi ve Öğretimi",
+     "dogruSolda": true,
+     "tabela": "Beden Eğitimi, Oyun ve Spor",
+     "aciklama": "Bu beceri BEOSAB'dadır; değerlerle karıştırma."
+    },
+    {
+     "id": "q28",
+     "olay": "Bir öğretmen, öğrencilerinden bir problemi küçük parçalara ayırmalarını, örüntüleri belirlemelerini ve çözüm için adım adım bir algoritma tasarlamalarını istemiştir.",
+     "soru": "\"Bilgi işlemsel düşünme\" becerisi aşağıdaki alanlardan hangisine aittir?",
+     "dogru": "Bilişim Teknolojileri",
+     "yanlis": "Fen Bilimleri",
+     "dogruSolda": true,
+     "tabela": "Bilişim Teknolojileri",
+     "aciklama": "Bilgi işlemsel düşünme Bilişim Teknolojileri ve Yazılım alan becerileri arasındadır.",
+     "yanlisNeden": "Fen Bilimleri değil.",
+     "anlat": [
+      "**Bütün Alanların Tam Listesi (Ortak Metin 1.4.1.4)**\n\n• **Bilişim Teknolojileri ve Yazılım (BTYAB), 6**: Bilişim teknolojilerini kullanma; **bilgi işlemsel düşünme**; yazılım geliştirme; dijital ürün geliştirme; veri yönetimi; dijital güvenlik önlemleri alma\n• **Tasarım (TSRMAB), 4**: Tasarım ürünü oluşturma; **benzetişim/benzetim**; çoklu ortam sunum; doğa ve canlıları tasarımla ilişkilendirebilme/esinlenme"
+     ]
+    },
+    {
+     "id": "q42",
+     "olay": "Bir öğretmen, öğrencilerine güçlü şifre oluşturmayı, şüpheli bağlantılara tıklamamayı ve kişisel verilerini korumayı öğretmektedir.",
+     "soru": "\"Dijital güvenlik önlemleri alma\" becerisi aşağıdaki alanlardan hangisine aittir?",
+     "dogru": "Bilişim Teknolojileri",
+     "yanlis": "Sosyal Bilimler",
+     "dogruSolda": false,
+     "tabela": "Bilişim Teknolojileri",
+     "aciklama": "Dijital güvenlik önlemleri alma Bilişim Teknolojileri ve Yazılım alan becerilerindendir.",
+     "yanlisNeden": "Sosyal Bilimler değil."
+    }
+   ]
+  },
+  {
+   "id": "y10",
+   "ad": "10. Bütün Alanların Tam Listesi (Ortak Metin 1.4.1.4) (3)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q43",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde her ders alanı için ayrı alan becerileri tanımlanmıştır.",
+     "soru": "\"Benzetişim/benzetim\" ve \"çoklu ortam sunum\" becerileri aşağıdaki alanlardan hangisine aittir?",
+     "dogru": "Tasarım",
+     "yanlis": "Türkçe",
+     "dogruSolda": true,
+     "tabela": "Tasarım",
+     "aciklama": "Tasarım ürünü oluşturma, benzetişim/benzetim, çoklu ortam sunum ve doğa ile canlılardan esinlenme Tasarım alan becerileridir.",
+     "yanlisNeden": "Türkçe değil."
+    },
+    {
+     "id": "q56",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde her ders alanı için ayrı alan becerileri tanımlanmıştır.",
+     "soru": "Hangisi Bilişim Teknolojileri ve Yazılım alan becerilerinden biri değildir?",
+     "dogru": "Çoklu ortam sunum",
+     "yanlis": "Veri yönetimi",
+     "dogruSolda": true,
+     "tabela": "Çoklu ortam sunum",
+     "aciklama": "Çoklu ortam sunum tasarım alan becerisidir. Bilişim teknolojileri ve yazılım alan becerileri altıdır: bilişim teknolojilerini kullanma, bilgi işlemsel düşünme, yazılım geliştirme, dijital ürün geliştirme, veri yönetimi, dijital güvenlik önlemleri alma.",
+     "yanlisNeden": "Doğru bilgi: Bilişim becerisidir."
+    },
+    {
+     "id": "q59",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde her ders alanı için ayrı alan becerileri tanımlanmıştır.",
+     "soru": "Hangisi Tasarım alan becerilerinden biridir?",
+     "dogru": "Doğa ve canlıları tasarımla ilişkilendirebilme/esinlenme",
+     "yanlis": "Sanatsal tasarım yapma",
+     "dogruSolda": true,
+     "tabela": "Bütün Alanların Tam Listesi",
+     "aciklama": "Tasarım alan becerileri tasarım ürünü oluşturma, benzetişim/benzetim, çoklu ortam sunum ve doğa ve canlıları tasarımla ilişkilendirebilme/esinlenmedir. Sanatsal tasarım yapma sanat, dijital ürün geliştirme bilişim becerisidir.",
+     "yanlisNeden": "Ortak kelime tuzağı: \"Tasarım\" kelimesi geçer ama sanat becerisidir."
+    },
+    {
+     "id": "q74",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'ne göre \"bilgi işlemsel düşünme\" becerisi aşağıdaki alanlardan hangisinin becerisidir?",
+     "soru": "",
+     "dogru": "Bilişim Teknolojileri",
+     "yanlis": "Sosyal Bilimler",
+     "dogruSolda": false,
+     "tabela": "Bilişim Teknolojileri",
+     "aciklama": "Bilgi işlemsel düşünme bilişim alanının becerisidir."
+    },
+    {
+     "id": "q80",
+     "olay": "Bir teknoloji ve tasarım öğretmeni, öğrencilerinden bir ürünün çalışmasını gerçek ortama geçmeden önce benzetim yoluyla denemelerini istemektedir.",
+     "soru": "\"Benzetişim/benzetim\" becerisi Maarif Modeli'nde aşağıdaki alanlardan hangisinin becerisidir?",
+     "dogru": "Tasarım",
+     "yanlis": "Matematik",
+     "dogruSolda": false,
+     "tabela": "Tasarım",
+     "aciklama": "Tasarım alanının 4 becerisinden biri benzetişim/benzetimdir; diğerleri tasarım ürünü oluşturma, çoklu ortam sunum ve doğa ve canlılardan esinlenmedir."
+    },
+    {
+     "id": "q30",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde yabancı dil becerileri farklı gruplar altında ele alınmaktadır.",
+     "soru": "Bu becerilerden \"dil bilgisi seçme-kullanma\" aşağıdaki gruplardan hangisine girer?",
+     "dogru": "Destek becerileri",
+     "yanlis": "Üretici beceriler",
+     "dogruSolda": true,
+     "tabela": "Destek becerileri",
+     "aciklama": "Dil bilgisi, sözcük ve sesletim seçme-kullanma yabancı dil destek becerileridir. Dinleme ve okuma alımlayıcı, konuşma ve yazma üretici becerilerdir.",
+     "yanlisNeden": "Üretici konuşma ve yazmadır.",
+     "anlat": [
+      "**Bütün Alanların Tam Listesi (Ortak Metin 1.4.1.4)**\n\n• **Din Eğitimi ve Öğretimi (DAB), 8**: Temel kaynakları kullanma; dinî kaynakları tetkik; tahkik; tefekkür; dinî delillere başvurma; tatbik; tilavet; hitabet ve mesleki uygulama\n• **Yabancı Dil (YDAB, YDDB)**: Alımlayıcı: dinleme/izleme-anlamlandırma, okuma-anlamlandırma. Üretici: konuşma-anlatma, yazma-anlatma. Destek: dil bilgisi, sözcük, sesletim seçme-kullanma"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y11",
+   "ad": "11. Bütün Alanların Tam Listesi (Ortak Metin 1.4.1.4) (4)",
+   "alt": "Alanlara Özgü Ayrıntılar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q32",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde her ders alanı için ayrı alan becerileri tanımlanmıştır.",
+     "soru": "Hangisi Din Eğitimi ve Öğretimi alan becerilerinden biridir?",
+     "dogru": "Tefekkür",
+     "yanlis": "Sahneleme",
+     "dogruSolda": false,
+     "tabela": "Tefekkür",
+     "aciklama": "Tefekkür, tahkik, tetkik, tatbik ve tilavet Din Eğitimi ve Öğretimi alan becerileridir. Sahneleme Sanat'a, benzetişim Tasarım'a, coğrafi sorgulama Sosyal Bilimler'e aittir.",
+     "yanlisNeden": "Sahneleme Sanat becerisidir."
+    },
+    {
+     "id": "q45",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde yabancı dil becerileri alımlayıcı, üretici ve destek becerileri olarak gruplandırılmıştır.",
+     "soru": "Bu gruplardan \"üretici beceriler\" hangisidir?",
+     "dogru": "Konuşma-anlatma ve yazma-anlatma",
+     "yanlis": "Dil bilgisi ve sözcük seçme-kullanma",
+     "dogruSolda": true,
+     "tabela": "Bütün Alanların Tam Listesi",
+     "aciklama": "Yabancı dilde konuşma-anlatma ve yazma-anlatma üretici; dinleme ve okuma alımlayıcı becerilerdir.",
+     "yanlisNeden": "Dil bilgisi ve sözcük destek becerisidir."
+    },
+    {
+     "id": "q57",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde her ders alanı için ayrı alan becerileri tanımlanmıştır.",
+     "soru": "Hangisi Din Eğitimi ve Öğretimi alan becerilerinden biri değildir?",
+     "dogru": "Felsefi sorgulama",
+     "yanlis": "Tefekkür",
+     "dogruSolda": false,
+     "tabela": "Felsefi sorgulama",
+     "aciklama": "Felsefi sorgulama sosyal bilimler alan becerisidir. Din eğitimi ve öğretimi alan becerileri sekizdir: temel kaynakları kullanma, dinî kaynakları tetkik, tahkik, tefekkür, dinî delillere başvurma, tatbik, tilavet, hitabet ve mesleki uygulama.",
+     "yanlisNeden": "Doğru bilgi: Din eğitimi becerisidir."
+    },
+    {
+     "id": "q81",
+     "olay": "Tefekkür, tilavet ve tahkik becerileri Maarif Modeli'nde aşağıdaki alanlardan hangisine aittir?",
+     "soru": "",
+     "dogru": "Din Eğitimi ve Öğretimi",
+     "yanlis": "Sosyal Bilimler",
+     "dogruSolda": true,
+     "tabela": "Din Eğitimi ve Öğretimi",
+     "aciklama": "Din Eğitimi ve Öğretimi alanının 8 becerisi arasında tetkik, tahkik, tefekkür, tatbik ve tilavet yer alır."
+    },
+    {
+     "id": "q19",
+     "olay": "Bir öğretmen, öğrencilerinden verilen öncüllerden mantıklı sonuçlar çıkarmalarını ve bu sonuçları gerekçelendirmelerini istemiştir.",
+     "soru": "Öğretmenin hedeflediği \"muhakeme (akıl yürütme)\" becerisinin Türkiye Yüzyılı Maarif Modeli'nde yer aldığı grup hangisidir?",
+     "dogru": "Bütünleşik beceri",
+     "yanlis": "Sosyal-duygusal beceri",
+     "dogruSolda": false,
+     "tabela": "Bütünleşik beceri",
+     "aciklama": "Muhakeme (akıl yürütme) KB2.16 kodlu bütünleşik beceridir.",
+     "yanlisNeden": "Sosyal-duygusal beceri değildir.",
+     "anlat": [
+      "**Bütün Alanların Tam Listesi (Ortak Metin 1.4.1.4)**\n\nBak hocam: Benzer isimler farklı alanlardadır. **Mantıksal muhakeme** sosyal bilimler, **matematiksel muhakeme** matematik, **tümevarımsal akıl yürütme** fen bilimleri becerisidir. **Veri yönetimi** bilişim, **veri ile çalışma** matematik becerisidir. **Görsel mesajı okuma** sanat becerisidir."
+     ]
+    },
+    {
+     "id": "q71",
+     "olay": "I. Mantıksal muhakeme sosyal bilimler alan becerisidir.\nII. Veri yönetimi matematik alan becerisidir.\nIII. Hipotez oluşturma fen bilimleri alan becerisidir.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'ndeki alan becerileriyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "dogru": "I ve III",
+     "yanlis": "II ve III",
+     "dogruSolda": false,
+     "tabela": "Bütün Alanların Tam Listesi",
+     "aciklama": "Veri yönetimi bilişim teknolojileri becerisidir; matematikteki benzer beceri \"veri ile çalışma ve veriye dayalı karar verme\"dir."
+    },
+    {
+     "id": "q02",
+     "olay": "Bir öğretmen, \"Öğrenciler ekosistemdeki madde döngülerini karşılaştırabilecektir.\" ifadesinin \"madde döngüleri\" bölümünün içeriği, \"karşılaştırabilecektir\" bölümünün ise beceriyi gösterdiğini öğrencilerine açıklamıştır.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre öğrenme çıktısının oluşumu hangisinde doğru olarak verilmiştir?",
+     "dogru": "İçerik bilgisi ile bir becerinin birleşmesiyle",
+     "yanlis": "Yalnız konu başlıklarının sıralanmasıyla",
+     "dogruSolda": false,
+     "tabela": "Alanlara Özgü Ayrıntılar",
+     "aciklama": "Öğrenme çıktısı içerik bilgisi ile kavramsal ya da alan becerisinin birleşmesiyle oluşur.",
+     "yanlisNeden": "Konu başlığı tek başına öğrenme çıktısı değildir.",
+     "anlat": [
+      "**Alanlara Özgü Ayrıntılar**\n\n• **Türkçe:** Türkçe alan becerileri **tüm beceri alanlarının, eğilimlerin ve değerlerin temel bileşenidir**. Süreç işlemleri: dilsel iletişim etkinliğini yönetme, anlam ve içerik oluşturma, üretilen anlamı çözümleme, **kural uygulama** (yazım, noktalama, söz varlığı). Son işlem **kendine uyarlamadır (öz yansıtma)**: benlik becerilerinden alınmıştır; amaç öğrencinin kendi **dinleyici, okuyucu, konuşmacı ve yazar kimliğini** oluşturmasıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y12",
+   "ad": "12. Alanlara Özgü Ayrıntılar",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q05",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğretim programlarında yer alan öğrenme çıktıları, çeşitli bileşenleri içeren bir çerçeve üzerinden yapılandırılmıştır.",
+     "soru": "Hangisi öğrenme çıktıları çerçevesinin bileşenlerinden biri değildir?",
+     "dogru": "Kök değerler",
+     "yanlis": "Alan becerileri",
+     "dogruSolda": true,
+     "tabela": "Kök değerler",
+     "aciklama": "Çerçevenin bileşenleri kavramsal beceriler, fiziksel beceriler, eğilimler ve alan becerileridir. Kök değerler programlar arası bileşen olan Erdem-Değer-Eylem çerçevesindedir.",
+     "yanlisNeden": "Alan becerileri bileşendir."
+    },
+    {
+     "id": "q35",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde bir ders alanının becerileri, bütün beceri alanlarının, eğilimlerin ve değerlerin temel bileşeni olarak ele alınmaktadır.",
+     "soru": "Bu alan becerileri hangisidir?",
+     "dogru": "Türkçe alan becerileri",
+     "yanlis": "Bilişim alan becerileri",
+     "dogruSolda": true,
+     "tabela": "Türkçe alan becerileri",
+     "aciklama": "Ortak Metin'e göre Türkçe alan becerileri tüm beceri alanlarının, eğilimlerin ve değerlerin temel bileşeni olarak ele alınmıştır.",
+     "yanlisNeden": "Bilişim alan becerileri bu konumda değildir."
+    },
+    {
+     "id": "q61",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'ne göre Türkçe alan becerilerinin son işlemi olan bir beceri, benlik becerileri arasından alınarak alana özgü beceri olarak sunulmuştur.",
+     "soru": "Bu beceri hangisidir?",
+     "dogru": "Kendine uyarlama (öz yansıtma)",
+     "yanlis": "Anlam ve içerik oluşturma",
+     "dogruSolda": false,
+     "tabela": "Alanlara Özgü Ayrıntılar",
+     "aciklama": "Türkçe alanına özgü son işlem olan kendine uyarlama (öz yansıtma) benlik becerileri arasından alınmıştır; öğrencinin kendi dinleyici, okuyucu, konuşmacı ve yazar kimliğini oluşturması amaçlanır.",
+     "yanlisNeden": "Türkçe sürecinin başka adımı: Anlam oluşturma önceki işlemlerdendir."
+    },
+    {
+     "id": "q24",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde her dersin kendine özgü becerileri alan becerileri olarak tanımlanmaktadır.",
+     "soru": "Alan becerileriyle ilgili hangisi doğrudur?",
+     "dogru": "Derse özgüdür ve alana özgü bütünleşik becerileri kapsar",
+     "yanlis": "Sosyal-duygusal öğrenme becerilerinin diğer adıdır",
+     "dogruSolda": false,
+     "tabela": "Alanlara Özgü Ayrıntılar",
+     "aciklama": "Alan becerileri kavramsal becerileri ve/veya alana özgü bütünleşik becerileri kapsar ve derse özgüdür. Bütün derslerde ortak olanlar kavramsal becerilerdir.",
+     "yanlisNeden": "Sosyal-duygusal beceriler ayrı bir bileşendir.",
+     "anlat": [
+      "**Alanlara Özgü Ayrıntılar**\n\n• **Matematik:** Matematiksel muhakemenin ilk üç bileşeni kavramsal becerilerden gelir: **çözümleme, yorumlama, çıkarım yapma**. Dördüncü bileşen alana özgüdür: **matematiksel doğrulama veya ispat yapma**. Matematiksel temsil ile veri ile çalışma ve veriye dayalı karar verme **tamamen alana özgü** bütünleşik becerilerle kurulmuştur."
+     ]
+    },
+    {
+     "id": "q60",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde matematiksel muhakeme becerisi, bazı bileşenler üzerinden tanımlanmaktadır.",
+     "soru": "Bu becerinin dördüncü bileşeni olarak tanımlanan alana özgü bütünleşik beceri hangisidir?",
+     "dogru": "Doğrulama veya ispat yapma",
+     "yanlis": "Çıkarım yapma",
+     "dogruSolda": false,
+     "tabela": "Doğrulama veya ispat yapma",
+     "aciklama": "Çözümleme, yorumlama ve çıkarım yapma matematiksel muhakemenin kavramsal becerilerden alınan ilk üç bileşenidir. Bunlar yetmediği için dördüncü bileşen olarak alana özgü \"matematiksel doğrulama veya ispat yapma\" tanımlanmıştır.",
+     "yanlisNeden": "Doğru ama sorulan değil: Çıkarım yapma ilk üç bileşendendir."
+    },
+    {
+     "id": "q73",
+     "olay": "Matematiksel muhakemenin ilk üç bileşeni kavramsal becerilerden gelir.",
+     "soru": "Alana özgü olan dördüncü bileşen hangisidir?",
+     "dogru": "Doğrulama veya ispat yapma",
+     "yanlis": "Çıkarım yapma",
+     "dogruSolda": false,
+     "tabela": "Doğrulama veya ispat yapma",
+     "aciklama": "Çözümleme, yorumlama ve çıkarım yapma kavramsal becerilerden gelir. Alana özgü dördüncü bileşen matematiksel doğrulama veya ispat yapmadır."
+    },
+    {
+     "id": "q63",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'ne göre din eğitimi ve öğretimi alan becerilerinin temel hedeflerinden biri, öğrencilerin belirli bir olgunluğa ulaşmasına imkân veren ortamların desteklenmesidir.",
+     "soru": "Bu olgunluk hangisidir?",
+     "dogru": "Aksiyolojik olgunluk",
+     "yanlis": "Epistemolojik olgunluk",
+     "dogruSolda": false,
+     "tabela": "Aksiyolojik olgunluk",
+     "aciklama": "Ortak Metin aksiyolojik (değerlerle ilgili) olgunluğa erişmeyi yetkin ve erdemli insanın önemli bir özelliği sayar; din eğitimi ve öğretimi alan becerileri buna imkân veren ortamları destekler.",
+     "yanlisNeden": "Felsefe terimi tuzağı: Epistemoloji bilgiyle ilgilidir.",
+     "anlat": [
+      "**Alanlara Özgü Ayrıntılar**\n\n• **Din eğitimi:** Öğrencinin **aksiyolojik olgunluğa** erişmesini destekler. Din Kültürü ve Ahlak Bilgisi dersinde **din öğretimi**, seçmeli dersler ve imam hatip meslek derslerinde **din eğitimi** kapsamında kullanılır."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y13",
+   "ad": "13. Alanlara Özgü Ayrıntılar (2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q36",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde yabancı dil becerilerinin yapılandırılmasında, dil yapılarının öğretiminde farklı yaklaşımlar benimsenmiştir.",
+     "soru": "Bu üç yaklaşım hangisinde birlikte verilmiştir?",
+     "dogru": "Bütüncül, yarı bütüncül/yarı tümevarımsal, tümevarımsal",
+     "yanlis": "Tümdengelimsel, yarı tümdengelimsel, karma",
+     "dogruSolda": true,
+     "tabela": "Alanlara Özgü Ayrıntılar",
+     "aciklama": "Yabancı dil alan becerileri ve destek becerileri öğrencilerin öğrenme özelliklerine göre bütüncül, yarı bütüncül/yarı tümevarımsal ve tümevarımsal yaklaşımlarla yapılandırılmıştır.",
+     "yanlisNeden": "Tümdengelimsel yaklaşım bu üçlüde yer almaz.",
+     "anlat": [
+      "**Alanlara Özgü Ayrıntılar**\n\n• **Yabancı dil, üç yaklaşım:** **Bütüncül** yaklaşım görsel, işitsel, bedensel destekli, dilin doğal akışında ve anlam odaklı sunulduğu durumlarda; **yarı bütüncül/yarı tümevarımsal** yaklaşım hem bağlamdan genel anlamı hem de yapıların işlevini fark ettirmede; **tümevarımsal** yaklaşım öğrencinin yapıları **örneklerden hareketle keşfettiği**, üst düzey zihinsel süreçlerin öne çıktığı durumlarda tercih edilir."
+     ]
+    },
+    {
+     "id": "q62",
+     "olay": "Bir yabancı dil öğretmeni öğrencilerine birkaç örnek cümle vermiş; öğrencilerin bu örneklerden hareketle dil yapısını keşfetmelerini ve yapılar arasındaki ilişkiyi çözümlemelerini istemiştir.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'ne göre öğretmenin tercih ettiği yaklaşım hangisidir?",
+     "dogru": "Tümevarımsal yaklaşım",
+     "yanlis": "Yarı bütüncül/yarı tümevarımsal yaklaşım",
+     "dogruSolda": true,
+     "tabela": "Tümevarımsal yaklaşım",
+     "aciklama": "Tümevarımsal yaklaşım, öğrencinin dil yapılarını örneklerden hareketle keşfettiği ve üst düzey zihinsel süreçlerin öne çıktığı durumlarda tercih edilir. Bütüncül yaklaşım anlam odaklı, doğal akışlı ve görsel-işitsel-bedensel destekli sunumdur.",
+     "yanlisNeden": "Ara yaklaşım: İkisinin karışımıdır; senaryoda keşif tamamen öğrencide."
+    },
+    {
+     "id": "q82",
+     "olay": "Bir İngilizce öğretmeni, öğrencilerine dil yapısını doğrudan anlatmak yerine örnek cümleler vermekte ve öğrencilerin kuralı bu örneklerden kendilerinin keşfetmesini sağlamaktadır.",
+     "soru": "Maarif Modeli'ne göre öğretmenin kullandığı yaklaşım hangisidir?",
+     "dogru": "Tümevarımsal yaklaşım",
+     "yanlis": "Tümdengelimsel yaklaşım",
+     "dogruSolda": false,
+     "tabela": "Tümevarımsal yaklaşım",
+     "aciklama": "Öğrencinin yapıları örneklerden hareketle keşfettiği yaklaşım tümevarımsal yaklaşımdır."
+    },
+    {
+     "id": "q09",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde her beceri, öğretmene öğretim sürecinde rehberlik edecek şekilde adım adım tanımlanmıştır. Örneğin \"karşılaştırma\" becerisi, benzerlikleri belirleme ve farklılıkları belirleme gibi adımlara ayrılmaktadır.",
+     "soru": "Becerilerin bu şekilde adım adım tanımlandığı yapılar hangisiyle adlandırılır?",
+     "dogru": "Süreç bileşenleri",
+     "yanlis": "Öğrenme kanıtları",
+     "dogruSolda": false,
+     "tabela": "Süreç bileşenleri",
+     "aciklama": "Her beceri süreç bileşenleriyle (SB) adım adım tanımlanır.",
+     "yanlisNeden": "Öğrenme kanıtları değerlendirme ürünleridir.",
+     "anlat": [
+      "**Alanlara Özgü Ayrıntılar**\n\n• Her alanın süreç bileşeni tabloları Ortak Metin'in **eklerinde** (Ek-1 Türkçe … Ek-10 Yabancı Dil) yer alır.\n**On ders alanı:** Alan becerileri on ders alanına göre gruplanır: **Türkçe, Matematik, Fen Bilimleri, Sosyal Bilimler, Sanat, Beden Eğitimi-Oyun-Spor, Bilişim Teknolojileri, Tasarım, Din Eğitimi ve Yabancı Dil.**"
+     ]
+    },
+    {
+     "id": "q41",
+     "olay": "Bir öğretmen, oyun etkinliğine başlamadan önce öğrencilerle birlikte oyun alanındaki tehlikeli nesneleri kaldırmış ve güvenlik kurallarını belirlemiştir.",
+     "soru": "\"Güvenli ortam oluşturma\" becerisi aşağıdaki alanlardan hangisine aittir?",
+     "dogru": "Beden Eğitimi, Oyun ve Spor",
+     "yanlis": "Bilişim Teknolojileri ve Yazılım",
+     "dogruSolda": false,
+     "tabela": "Beden Eğitimi, Oyun ve Spor",
+     "aciklama": "Güvenli ortam oluşturma Beden Eğitimi, Oyun ve Spor alan becerilerindendir.",
+     "yanlisNeden": "Bilişim'de \"dijital güvenlik önlemleri alma\" vardır; bu farklıdır."
+    },
+    {
+     "id": "q49",
+     "olay": "Bir öğretmen, öğrencilerinden bir okul gezisi planlarken seçeneklerin kendileri ve başkaları üzerindeki etkilerini, güvenliği ve etik ilkeleri gözeterek karar vermelerini istemiştir.",
+     "soru": "\"Sorumlu karar verme\" becerisi, Türkiye Yüzyılı Maarif Modeli'nde aşağıdaki bileşenlerden hangisinde yer alır?",
+     "dogru": "Sosyal-duygusal öğrenme becerileri",
+     "yanlis": "Okuryazarlık becerileri",
+     "dogruSolda": true,
+     "tabela": "Alanlara Özgü Ayrıntılar",
+     "aciklama": "Yalın \"karar verme\" KB3'tedir; \"sorumlu\" sıfatı gelince sosyal-duygusal öğrenme becerisidir (SDB3).",
+     "yanlisNeden": "Bileşen karıştırıldı: Okuryazarlıklar ayrı bileşendir."
+    },
+    {
+     "id": "q89",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde alan becerileri, belirli ders alanlarına göre gruplandırılmıştır.",
+     "soru": "Modelde alan becerileri için sayılan ders alanı sayısı hangisidir?",
+     "dogru": "10",
+     "yanlis": "14",
+     "dogruSolda": false,
+     "tabela": "10",
+     "aciklama": "Türkçe, Matematik, Fen, Sosyal Bilimler, Sanat, Beden Eğitimi-Oyun-Spor, Bilişim, Tasarım, Din ve Yabancı Dil olmak üzere 10 alan vardır.",
+     "yanlisNeden": "14 Sanat alanındaki beceri sayısıdır."
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

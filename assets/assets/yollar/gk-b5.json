@@ -1,0 +1,394 @@
+{
+ "konu": "gk-b5",
+ "ad": "İslamiyet Öncesi Türk Tarihi ve Kültürü",
+ "alt": "10 anlatım, 31 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. İlk Türk Devletleri",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q01",
+     "olay": "Orduyu onar, yüzer, biner ve on biner kişilik birliklere ayıran onlu sistem, günümüzde de birçok ordunun teşkilatlanmasına örnek olmuştur.",
+     "soru": "Orduda onlu sistemi kuran Türk hükümdarı hangisidir?",
+     "dogru": "Mete Han",
+     "yanlis": "Satuk Buğra Han",
+     "dogruSolda": true,
+     "tabela": "Mete Han",
+     "aciklama": "Onlu sistemi Asya Hun hükümdarı Mete Han kurdu.",
+     "yanlisNeden": "Satuk Buğra Han Karahanlı hükümdarıdır.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Hunlardan Uygurlara ilk Türk devletleri kut, töre ve kurultayla yönetildi; Türk adı ilk kez Kök Türklerde resmî ad oldu.",
+      "**İlk Türk Devletleri**\n\n• **Asya Hun Devleti** (MÖ 3. yy): Bilinen **ilk Türk devleti**. **Mete Han** (Teoman'ın oğlu) döneminde en parlak çağ; **onlu sistem** (ordunun 10'luk birliklere ayrılması, **ilk düzenli Türk ordusu**). Çin'le mücadele; Çin Seddi'nin yapılmasında Hun akınlarının etkisi\n• **Avrupa Hun Devleti**: **Balamir** döneminde Avrupa'ya geçiş; **Kavimler Göçü** (375). **Attila** en ünlü hükümdar; Roma'ya karşı başarılar"
+     ]
+    },
+    {
+     "id": "q14",
+     "olay": "Hangisi bilinen ilk Türk devletidir?",
+     "soru": "",
+     "dogru": "Asya Hun Devleti",
+     "yanlis": "Avrupa Hun Devleti",
+     "dogruSolda": false,
+     "tabela": "Asya Hun Devleti",
+     "aciklama": "\"Türk\" adını resmî olarak ilk kullanan Kök Türklerdir; bilinen ilk Türk devleti Asya Hun Devleti'dir.",
+     "yanlisNeden": "Ad benzerliği: Avrupa Hunları daha sonradır."
+    },
+    {
+     "id": "q19",
+     "olay": "375 yılında Kavimler Göçü'nü başlatarak Avrupa'nın siyasi ve etnik yapısını değiştiren Avrupa Hun hükümdarı hangisidir?",
+     "soru": "",
+     "dogru": "Balamir",
+     "yanlis": "Attila",
+     "dogruSolda": true,
+     "tabela": "Balamir",
+     "aciklama": "Attila Avrupa Hunlarının en ünlü hükümdarı olduğu için seçilir. Avrupa'ya geçiş ve Kavimler Göçü Balamir dönemindedir.",
+     "yanlisNeden": "Ün tuzağı: Attila en ünlüsüdür ama göç ondan öncedir."
+    },
+    {
+     "id": "q24",
+     "olay": "Ordunun onluk birliklere ayrıldığı ve ilk düzenli Türk ordusunun kurulduğu dönem hangisidir?",
+     "soru": "",
+     "dogru": "Mete Han dönemi",
+     "yanlis": "Attila dönemi",
+     "dogruSolda": true,
+     "tabela": "Mete Han dönemi",
+     "aciklama": "Onlu sistem Asya Hun Devleti'nde Mete Han dönemindedir."
+    },
+    {
+     "id": "q29",
+     "olay": "Kavimler Göçü'nü başlatan Avrupa Hun hükümdarı hangisidir?",
+     "soru": "",
+     "dogru": "Balamir",
+     "yanlis": "Mete Han",
+     "dogruSolda": true,
+     "tabela": "Balamir",
+     "aciklama": "Avrupa'ya geçişi Balamir başlattı; en ünlü hükümdar Attila'dır."
+    },
+    {
+     "id": "q03",
+     "olay": "Türk adının geçtiği ilk Türkçe yazılı belgeler hangisidir?",
+     "soru": "",
+     "dogru": "Orhun Yazıtları",
+     "yanlis": "Kutadgu Bilig",
+     "dogruSolda": false,
+     "tabela": "Orhun Yazıtları",
+     "aciklama": "Göktürklerden kalan 8. yüzyıl Orhun Yazıtları Türk adının geçtiği ilk Türkçe yazılı belgelerdir.",
+     "yanlisNeden": "Kutadgu Bilig 11. yüzyıl Karahanlı eseridir.",
+     "anlat": [
+      "**İlk Türk Devletleri**\n\n• **I. Kök Türk (Göktürk) Devleti** (552): **Bumin Kağan** kurdu. **\"Türk\" adını resmî devlet adı olarak kullanan ilk devlet**. **İpek Yolu** hâkimiyeti; Sasanilerle birlikte Akhunları yıktılar\n• **II. Kök Türk (Kutluk) Devleti** (682): **Kutluk (İlteriş) Kağan**. **Orhun (Göktürk) Yazıtları** (Kül Tigin, Bilge Kağan, Tonyukuk): **Türk adının geçtiği ilk Türk yazılı belgeleri**; ilk Türk tarihi; devlet yönetimi ve öğütler"
+     ]
+    },
+    {
+     "id": "q18",
+     "olay": "\"Türk\" adını resmî devlet adı olarak kullanan ilk Türk devleti hangisidir?",
+     "soru": "",
+     "dogru": "I. Kök Türk Devleti",
+     "yanlis": "Uygur Devleti",
+     "dogruSolda": true,
+     "tabela": "I. Kök Türk Devleti",
+     "aciklama": "\"İlk\" kelimesi ilk Türk devletini (Asya Hun) çağırır. Türk adını resmî devlet adı olarak ilk kullanan, 552'de Bumin Kağan'ın kurduğu I. Kök Türk Devleti'dir.",
+     "yanlisNeden": "\"İlk\" tuzağı: Yerleşik hayata geçen ilk devlettir."
+    },
+    {
+     "id": "q22",
+     "olay": "I. Kök Türk (Göktürk) Devleti'nin kurucusu hangisidir?",
+     "soru": "",
+     "dogru": "Bumin Kağan",
+     "yanlis": "Bilge Kağan",
+     "dogruSolda": false,
+     "tabela": "Bumin Kağan",
+     "aciklama": "I. Kök Türk Devleti'ni (552) Bumin Kağan kurdu. II. Kök Türk (Kutluk) Devleti'nin kurucusu Kutluk (İlteriş) Kağan'dır."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. İlk Türk Devletleri (2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q26",
+     "olay": "Orhun Yazıtları ile ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Türk adının geçtiği ilk Türk yazılı belgeleridir",
+     "yanlis": "I. Kök Türk Devleti'nde dikilmiştir",
+     "dogruSolda": true,
+     "tabela": "İlk Türk Devletleri",
+     "aciklama": "Orhun Yazıtları II. Kök Türk (Kutluk) döneminden kalır; Kül Tigin, Bilge Kağan ve Tonyukuk adına dikilmiştir."
+    },
+    {
+     "id": "q30",
+     "olay": "Sasanilerle birlikte Akhunları (Eftalitleri) yıkan ve İpek Yolu'na hâkim olan Türk devleti hangisidir?",
+     "soru": "",
+     "dogru": "I. Kök Türk Devleti",
+     "yanlis": "Uygur Devleti",
+     "dogruSolda": false,
+     "tabela": "I. Kök Türk Devleti",
+     "aciklama": "Akhunları Sasanilerle birlikte yıkan I. Kök Türk Devleti'dir; İpek Yolu hâkimiyeti de bu devletle anılır."
+    },
+    {
+     "id": "q32",
+     "olay": "Türk adının geçtiği ilk Türk devleti hangisidir?",
+     "soru": "",
+     "dogru": "I. Göktürk Devleti",
+     "yanlis": "Karahanlı Devleti",
+     "dogruSolda": true,
+     "tabela": "I. Göktürk Devleti",
+     "aciklama": "Türk adı resmî devlet adı olarak ilk kez Göktürklerde kullanıldı."
+    },
+    {
+     "id": "q33",
+     "olay": "Türk tarihinin bilinen ilk yazılı belgeleri sayılan ve Türkçenin ilk yazılı metinleri olan eserler hangisidir?",
+     "soru": "",
+     "dogru": "Orhun Yazıtları",
+     "yanlis": "Kutadgu Bilig",
+     "dogruSolda": true,
+     "tabela": "Orhun Yazıtları",
+     "aciklama": "Göktürklere ait Orhun Yazıtları Türk adının geçtiği ve Türkçenin bilinen ilk yazılı metinleridir."
+    },
+    {
+     "id": "q35",
+     "olay": "Aşağıdaki Türk devletleri kuruluş tarihlerine göre eskiden yeniye doğru sıralandığında doğru sıra hangisidir?",
+     "soru": "",
+     "dogru": "Asya Hun – I. Kök Türk – II. Kök Türk – Uygur",
+     "yanlis": "Asya Hun – II. Kök Türk – I. Kök Türk – Uygur",
+     "dogruSolda": false,
+     "tabela": "İlk Türk Devletleri",
+     "aciklama": "Asya Hun MÖ 3. yüzyıl, I. Kök Türk 552, II. Kök Türk 682, Uygur 745.",
+     "yanlisNeden": "I. Kök Türk, II. Kök Türk'ten öncedir."
+    },
+    {
+     "id": "q04",
+     "olay": "Yerleşik hayata geçen ve matbaayı kullanan ilk Türk topluluğu hangisidir?",
+     "soru": "",
+     "dogru": "Uygurlar",
+     "yanlis": "Hazarlar",
+     "dogruSolda": true,
+     "tabela": "Uygurlar",
+     "aciklama": "Uygurlar yerleşik hayata geçti, kendi alfabelerini kullandı ve matbaayı bildi.",
+     "yanlisNeden": "Hazarlar ticaretle öne çıktı ama matbaayla anılmaz.",
+     "anlat": [
+      "**İlk Türk Devletleri**\n\n• **Uygur Devleti** (745): **Yerleşik hayata geçen ilk Türk devleti**; **Maniheizm**'i benimsediler; kâğıt ve matbaa kullandılar; **Uygur alfabesi**; kütüphane, tapınak gibi kalıcı mimari eserler\n• **Diğer Türk toplulukları**: Avarlar, Hazarlar (**Musevilik**), Bulgarlar, Peçenekler, Kıpçaklar, Kırgızlar"
+     ]
+    },
+    {
+     "id": "q15",
+     "olay": "Aşağıdaki Türk devletlerinden hangisi yerleşik hayata geçen ilk Türk devletidir?",
+     "soru": "",
+     "dogru": "Uygurlar",
+     "yanlis": "Hazarlar",
+     "dogruSolda": true,
+     "tabela": "Uygurlar",
+     "aciklama": "Kök Türkler göçebedir; yerleşik hayata geçen ilk Türk devleti Uygurlardır.",
+     "yanlisNeden": "Ticaret çağrışımı: Hazarlar ticaretle anılır ama \"ilk yerleşik\" değildir."
+    },
+    {
+     "id": "q16",
+     "olay": "Hazar Denizi'nin kuzeyinde kurulan ve farklı dinlere hoşgörüyle yaklaşan bir Türk devleti, Musevi dinini benimsemiştir.",
+     "soru": "Museviliği benimseyen bu Türk devleti hangisidir?",
+     "dogru": "Hazarlar",
+     "yanlis": "Uygurlar",
+     "dogruSolda": false,
+     "tabela": "Hazarlar",
+     "aciklama": "Uygurlar Maniheizmi benimsedi; Museviliği benimseyen Türk devleti Hazarlardır.",
+     "yanlisNeden": "Din karıştırıldı: Uygurlar Maniheizmi benimsedi."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. İlk Türk Devletleri (3)",
+   "alt": "Türk Kültür ve Medeniyeti",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q27",
+     "olay": "Museviliği benimseyen Türk topluluğu hangisidir?",
+     "soru": "",
+     "dogru": "Hazarlar",
+     "yanlis": "Uygurlar",
+     "dogruSolda": true,
+     "tabela": "Hazarlar",
+     "aciklama": "Uygurlar Maniheizmi, Hazarlar Museviliği benimsedi."
+    },
+    {
+     "id": "q36",
+     "olay": "Uygur Devleti ile ilgili hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Museviliği benimseyen Türk devletidir",
+     "yanlis": "Yerleşik hayata geçen ilk Türk devletidir",
+     "dogruSolda": false,
+     "tabela": "İlk Türk Devletleri",
+     "aciklama": "Museviliği benimseyen Türk topluluğu Hazarlardır; Uygurlar Maniheizmi benimsedi.",
+     "yanlisNeden": "Doğrudur; Uygurlar yerleşik hayata geçen ilk Türk devletidir."
+    },
+    {
+     "id": "q02",
+     "olay": "İslamiyet öncesi Türk devletlerinde hükümdarın ölümünden sonra sık sık taht kavgaları yaşanmış, bu durum devletlerin kısa ömürlü olmasına yol açmıştır.",
+     "soru": "Bu taht kavgalarının temel nedeni hangisidir?",
+     "dogru": "Kut anlayışı gereği ülkenin hanedanın ortak malı sayılması",
+     "yanlis": "Hükümdarın halk tarafından seçilmesi",
+     "dogruSolda": true,
+     "tabela": "Türk Kültür ve Medeniyeti",
+     "aciklama": "Kut bütün hanedan üyelerine geçtiğine inanıldığı için her hanedan üyesi tahtta hak iddia edebilirdi.",
+     "yanlisNeden": "Hükümdar halk tarafından seçilmezdi.",
+     "anlat": [
+      "**Türk Kültür ve Medeniyeti**\n\n• **Devlet yönetimi:** **Kut** anlayışı (yönetme yetkisinin Tanrı tarafından verildiği inancı); **ülke hanedanın ortak malı** sayılır, bu yüzden taht kavgaları yaşanır. **İkili teşkilat** (doğu-batı).\n• **Kurultay (toy, kengeş):** Devlet işlerinin görüşüldüğü meclis; kağanın yetkilerini kısıtlamaz ama danışma işlevi görür.\n• **Töre:** Yazısız hukuk kuralları; **kağan da töreye uymak zorundadır**."
+     ]
+    },
+    {
+     "id": "q11",
+     "olay": "İslamiyet öncesi Türk devletlerinde devlet işlerinin görüşüldüğü meclis hangisidir?",
+     "soru": "",
+     "dogru": "Kurultay (toy)",
+     "yanlis": "Meclis-i Mebusan",
+     "dogruSolda": false,
+     "tabela": "Kurultay (toy)",
+     "aciklama": "Devlet işleri kurultayda (toy) görüşülürdü; son söz hükümdarındı.",
+     "yanlisNeden": "Meclis-i Mebusan Osmanlı'nın 1877 sonrası meclisidir."
+    },
+    {
+     "id": "q17",
+     "olay": "İslamiyet öncesi Türk devletlerinde hükümdarın yetkilerini sınırlayan unsur hangisidir?",
+     "soru": "",
+     "dogru": "Töre",
+     "yanlis": "Tigin",
+     "dogruSolda": true,
+     "tabela": "Töre",
+     "aciklama": "Kurultay danışma meclisidir; hükümdar dahil herkesi bağlayan ve yetkiyi sınırlayan kural töredir.",
+     "yanlisNeden": "Kavram karıştırıldı: Tigin hükümdar oğullarının unvanıdır."
+    },
+    {
+     "id": "q25",
+     "olay": "I. Kağan töreye uymak zorundadır.\nII. Kurultay kağanın yetkilerini sınırlayan bir meclistir.\nIII. Ülke hanedanın ortak malı sayılır.",
+     "soru": "İslamiyet öncesi Türk devlet yönetimiyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "dogru": "I ve III",
+     "yanlis": "II ve III",
+     "dogruSolda": false,
+     "tabela": "Türk Kültür ve Medeniyeti",
+     "aciklama": "Kurultay danışma işlevi görür ama kağanın yetkilerini kısıtlamaz."
+    },
+    {
+     "id": "q34",
+     "olay": "İlk Türk devletlerinde ülkenin doğu ve batı olarak ikiye ayrılarak yönetilmesi hangisiyle ifade edilir?",
+     "soru": "",
+     "dogru": "İkili teşkilat",
+     "yanlis": "Kut anlayışı",
+     "dogruSolda": false,
+     "tabela": "İkili teşkilat",
+     "aciklama": "Doğu-batı ayrımına dayanan yönetim ikili teşkilattır. Onlu sistem ordunun onluk birliklere ayrılmasıdır."
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Türk Kültür ve Medeniyeti",
+   "alt": "Toplum Yapısı, Unvanlar ve Destanlar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q20",
+     "olay": "İslamiyet öncesi Türklerde mezarın başına, ölen kişinin hayattayken öldürdüğü düşman sayısınca taşlar dikilirdi.",
+     "soru": "Bu taşlar hangisiyle adlandırılır?",
+     "dogru": "Balbal",
+     "yanlis": "Kurgan",
+     "dogruSolda": false,
+     "tabela": "Balbal",
+     "aciklama": "Kurgan da mezarla ilgili olduğu için karıştırılır. Kurgan mezarın kendisidir; balbal düşman sayısınca dikilen taştır.",
+     "yanlisNeden": "İkiz kavram: Kurgan mezarın kendisidir.",
+     "anlat": [
+      "**Türk Kültür ve Medeniyeti**\n\n• **Din:** Gök Tanrı inancı; ölümden sonra hayata inanç (**kurgan** mezarlar, **balbal** taşları).\n• **Sanat:** Hayvan üslubu, maden işlemeciliği, **halıcılık** (bilinen en eski halı **Pazırık** halısı).\n• **Ekonomi:** Hayvancılık (konar-göçer hayat), İpek Yolu ticareti."
+     ]
+    },
+    {
+     "id": "q21",
+     "olay": "Altay Dağları'ndaki bir kurganda bulunan ve bilinen en eski halı olarak kabul edilen eser hangisidir?",
+     "soru": "",
+     "dogru": "Pazırık halısı",
+     "yanlis": "Hereke halısı",
+     "dogruSolda": false,
+     "tabela": "Pazırık halısı",
+     "aciklama": "Anadolu'nun ünlü halıları daha tanıdık olduğu için seçilir. Bilinen en eski halı Pazırık halısıdır.",
+     "yanlisNeden": "Dönem kaydırıldı: Osmanlı dönemi halısıdır."
+    },
+    {
+     "id": "q23",
+     "olay": "İslamiyet öncesi Türklerde ölen savaşçının mezarı çevresine, sağlığında öldürdüğü düşmanları temsilen dikilen taşlar hangisidir?",
+     "soru": "",
+     "dogru": "Balbal",
+     "yanlis": "Kurgan",
+     "dogruSolda": false,
+     "tabela": "Balbal",
+     "aciklama": "Kurgan mezarın kendisi, yuğ cenaze töreni, sagu ağıttır. Mezar çevresindeki taş balbaldır."
+    },
+    {
+     "id": "q28",
+     "olay": "Bilinen en eski halı hangisidir?",
+     "soru": "",
+     "dogru": "Pazırık halısı",
+     "yanlis": "Kayseri halısı",
+     "dogruSolda": true,
+     "tabela": "Pazırık halısı",
+     "aciklama": "Bilinen en eski halı Pazırık kurganında bulunan halıdır."
+    },
+    {
+     "id": "q31",
+     "olay": "İslamiyet öncesi Türklerde ölünün gömüldüğü, üzeri toprak yığılarak yapılan mezarlara verilen ad hangisidir?",
+     "soru": "",
+     "dogru": "Kurgan",
+     "yanlis": "Balbal",
+     "dogruSolda": false,
+     "tabela": "Kurgan",
+     "aciklama": "Kurgan mezardır; balbal ise mezarın başına dikilen, ölenin öldürdüğü düşmanı temsil eden taştır."
+    },
+    {
+     "id": "q37",
+     "olay": "İslamiyet öncesi Türk toplumunda sosyal yapının küçükten büyüğe sıralanışı hangisinde doğru verilmiştir?",
+     "soru": "",
+     "dogru": "Oguş - Urug - Boy - Budun - İl",
+     "yanlis": "Urug - Oguş - Boy - Budun - İl",
+     "dogruSolda": true,
+     "tabela": "Toplum Yapısı, Unvanlar",
+     "aciklama": "Sıra aile (oguş), sülale (urug), boy, budun (millet) ve il (devlet) şeklindedir.",
+     "yanlisNeden": "Urug sülaledir; aileden (oguş) sonra gelir.",
+     "anlat": [
+      "**Toplum Yapısı, Unvanlar ve Destanlar**\n\n**Toplumun basamakları (küçükten büyüğe):** **Oguş** (aile) → **Urug** (sülale, soy) → **Boy** → **Budun** (millet) → **İl / El** (devlet). En küçük birim ailedir; boylar birleşince budun, budun teşkilatlanınca il (devlet) olur.\n• **Tanhu (Şanyü)**: **Asya Hun** hükümdarı; Çin kaynaklarındaki adıyla \"göğün oğlu, geniş ve sonsuz\" anlamında\n• **Kağan / Han**: Göktürk ve sonraki devletlerde hükümdar"
+     ]
+    },
+    {
+     "id": "q38",
+     "olay": "Aşağıdaki destan - topluluk eşleştirmelerinden hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Oğuz Kağan - Karahanlılar",
+     "yanlis": "Ergenekon - Göktürkler",
+     "dogruSolda": false,
+     "tabela": "Oğuz Kağan - Karahanlılar",
+     "aciklama": "Oğuz Kağan Destanı Asya Hunlarına aittir; Karahanlıların destanı Satuk Buğra Han Destanı'dır.",
+     "yanlisNeden": "Ergenekon ve Bozkurt Göktürk destanlarıdır; eşleştirme doğrudur.",
+     "anlat": [
+      "**Toplum Yapısı, Unvanlar ve Destanlar**\n\n• **Yabgu**: Batı kanadını yöneten, hanedandan gelen yönetici\n• **Tigin**: Hükümdarın oğulları (şehzade)\nSakın düşme: Oguş ve urug toplumun parçasıdır, unvan değildir. Şanyü bir hükümdar unvanıdır; \"toplum basamağı\" diye sorulursa dışarıda kalır.\n• **Alp Er Tunga**: Sakalar (İskitler)\n• **Oğuz Kağan**: Asya Hunları\n• **Bozkurt** ve **Ergenekon**: Göktürkler\n• **Türeyiş** ve **Göç**: Uygurlar",
+      "**Toplum Yapısı, Unvanlar ve Destanlar**\n\n• **Manas**: Kırgızlar; dünyanın en uzun destanlarından biri\n• **Satuk Buğra Han**: Karahanlılar (İslamiyet sonrası)\n• **Battal Gazi** ve **Danişmend Gazi** (Danişmendname): Anadolu'nun fethi; Danişmendliler dönemi\n• **Saltukname**: Rumeli ve Anadolu'da İslam'ı yayan alp-eren **Sarı Saltuk**'un menkıbeleri; Cem Sultan'ın isteğiyle Ebu'l-Hayr-ı Rumi derledi (15. yüzyıl)"
+     ]
+    },
+    {
+     "id": "q39",
+     "olay": "Anadolu ve Rumeli'de İslam'ın yayılması için savaşan bir alp-erenin menkıbelerini toplayan, 15. yüzyılda Cem Sultan'ın isteğiyle derlenen eser hangisidir?",
+     "soru": "",
+     "dogru": "Saltukname",
+     "yanlis": "Battalname",
+     "dogruSolda": false,
+     "tabela": "Saltukname",
+     "aciklama": "Saltukname, Sarı Saltuk'un menkıbelerini toplar; Cem Sultan'ın isteğiyle Ebu'l-Hayr-ı Rumi derlemiştir.",
+     "yanlisNeden": "Battalname, Battal Gazi'yi anlatır.",
+     "anlat": [
+      "**Toplum Yapısı, Unvanlar ve Destanlar**\n\nBak hocam: **Ergenekon** Göktürk, **Manas** Kırgız, **Türeyiş-Göç** Uygur. Battal Gazi, Danişmend Gazi ve Saltukname İslamiyet sonrası Anadolu destanlarıdır."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

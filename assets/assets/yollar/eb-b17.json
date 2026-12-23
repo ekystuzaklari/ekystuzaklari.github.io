@@ -1,0 +1,274 @@
+{
+ "konu": "eb-b17",
+ "ad": "Program Geliştirme",
+ "alt": "11 anlatım, 20 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Temel Kavramlar",
+   "alt": "Programın Dört Öğesi, Program Geliştirme Modelleri ve Yaklaşımları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q01",
+     "olay": "Bir okulda öğretim programlarında yer almamasına karşın öğrenciler, öğretmenlerin birbirine ve öğrencilere davranış biçimlerini gözlemleyerek saygı, sabır ve dayanışma gibi değer ve tutumlar kazanmaktadır.",
+     "soru": "Planlanmadığı hâlde okul ortamında öğrenilen bu değer ve tutumlar aşağıdaki kavramlardan hangisiyle ifade edilir?",
+     "dogru": "Örtük program",
+     "yanlis": "Boş (sıfır) program",
+     "dogruSolda": true,
+     "tabela": "Örtük program",
+     "aciklama": "Boş program, programda olması gerektiği hâlde yer verilmeyenlerdir. Planlanmadan öğrenilenler örtük programdır.",
+     "yanlisNeden": "Yakın kavram: Boş program, olması gerektiği hâlde yer verilmeyenlerdir; en çok düşülen şık budur.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Program; niçin, ne, nasıl ve ne kadar sorularına cevap veren hedef, içerik, süreç ve değerlendirme öğelerinden oluşur.",
+      "**Temel Kavramlar**\n\n• **Eğitim programı:** Öğrenene okulda ve okul dışında planlanmış etkinlikler yoluyla sağlanan öğrenme yaşantıları düzeneği.\n• **Öğretim programı:** Bir dersin ya da ders grubunun öğretimine ilişkin plan.\n• **Ders programı:** Bir dersin hedef, içerik, öğrenme yaşantıları ve değerlendirme boyutlarını kapsayan plan.",
+      "**Temel Kavramlar**\n\n• **Örtük program:** Planlanmadığı hâlde okul ortamında öğrenilen değer, tutum ve davranışlar. **Boş (sıfır) program:** Programda yer alması gerektiği hâlde yer verilmeyenler."
+     ]
+    },
+    {
+     "id": "q07",
+     "olay": "Bir araştırmacı, öğrencilerin günlük yaşamda sıkça karşılaştığı finansal okuryazarlık konusunun öğretim programlarında hiç yer almadığını belirlemiştir.",
+     "soru": "Programda yer alması gerektiği hâlde yer verilmeyen içerik aşağıdaki kavramlardan hangisiyle ifade edilir?",
+     "dogru": "Boş (sıfır) program",
+     "yanlis": "Örtük program",
+     "dogruSolda": true,
+     "tabela": "Boş (sıfır) program",
+     "aciklama": "Örtük program planlanmadan öğrenilenlerdir; programda eksik bırakılanlar boş programdır.",
+     "yanlisNeden": "Yakın kavram: Örtük program planlanmadan öğrenilenlerdir; en çok düşülen şık budur."
+    },
+    {
+     "id": "q14",
+     "olay": "Planlanmadığı hâlde okul ortamında öğrencilerin kazandığı değer, tutum ve davranışlar hangisidir?",
+     "soru": "",
+     "dogru": "Örtük program",
+     "yanlis": "Ders programı",
+     "dogruSolda": false,
+     "tabela": "Örtük program",
+     "aciklama": "Planlanmadan öğrenilen örtük programdır. Programda olması gerektiği hâlde yer verilmeyen ise boş (sıfır) programdır."
+    },
+    {
+     "id": "q02",
+     "olay": "Bir öğretim programı hazırlanırken \"Niçin öğretilecek?\", \"Ne öğretilecek?\", \"Nasıl öğretilecek?\" ve \"Ne kadar öğretildi?\" sorularına yanıt aranır.",
+     "soru": "Programın \"Nasıl öğretilecek?\" sorusuna yanıt veren öğesi hangisidir?",
+     "dogru": "Öğrenme-öğretme süreci (eğitim durumları)",
+     "yanlis": "Değerlendirme (sınama durumları)",
+     "dogruSolda": true,
+     "tabela": "Programın Dört Öğesi",
+     "aciklama": "Niçin = hedef, Ne = içerik, Nasıl = öğrenme-öğretme süreci, Ne kadar = değerlendirme.",
+     "yanlisNeden": "Soru karıştırıldı: Değerlendirme \"Ne kadar?\" sorusunun öğesidir.",
+     "anlat": [
+      "**Programın Dört Öğesi**\n\n• **Hedef**: **Niçin?** Ne kazandırılacak?\n• **İçerik**: **Ne?** Neler öğretilecek?\n• **Öğrenme-öğretme süreci (eğitim durumları)**: **Nasıl?** Nasıl öğretilecek?\n• **Değerlendirme (sınama durumları)**: **Ne kadar?** Hedeflere ne ölçüde ulaşıldı?"
+     ]
+    },
+    {
+     "id": "q06",
+     "olay": "Bir öğretim programı hazırlanırken \"Niçin öğretilecek?\", \"Ne öğretilecek?\", \"Nasıl öğretilecek?\" ve \"Ne kadar öğretildi?\" sorularına yanıt aranır.",
+     "soru": "Programın \"Niçin öğretilecek?\" sorusuna yanıt veren öğesi hangisidir?",
+     "dogru": "Hedef",
+     "yanlis": "İçerik",
+     "dogruSolda": true,
+     "tabela": "Hedef",
+     "aciklama": "Ne kazandırılacağı sorusu hedefin sorusudur; içerik \"ne öğretilecek\" sorusunu yanıtlar.",
+     "yanlisNeden": "Soru karıştırıldı: İçerik \"Ne?\" sorusudur."
+    },
+    {
+     "id": "q05",
+     "olay": "Bir okulda yeni bir seçmeli ders programı geliştirilirken süreç, uzmanlar tarafından yukarıdan aşağıya doğru değil, dersi okutacak öğretmenlerin hazırladığı öğretim birimleriyle tabandan başlatılmıştır.",
+     "soru": "Program geliştirmede öğretmenlerin tabandan katılımını esas alan model hangisidir?",
+     "dogru": "Taba modeli",
+     "yanlis": "CIPP modeli",
+     "dogruSolda": false,
+     "tabela": "Taba modeli",
+     "aciklama": "Tyler modeli hedef merkezlidir. Öğretmenin tabandan katılımı ve tümevarımsal yol Taba modelidir.",
+     "yanlisNeden": "Değerlendirme modeli: CIPP bir değerlendirme modelidir.",
+     "anlat": [
+      "**Program Geliştirme Modelleri ve Yaklaşımları**\n\n• **Tyler modeli (Tyler'in mantığı):** Dört temel soru: hangi amaçlar, hangi yaşantılar, nasıl örgütlenecek, nasıl değerlendirilecek. **Hedef merkezlidir.**\n• **Taba modeli:** Öğretmenin programın geliştirilmesine **tabandan katılımı**; tümevarımsal."
+     ]
+    },
+    {
+     "id": "q10",
+     "olay": "Bir program geliştirme modelinde süreç; okulun ulaşmaya çalışacağı amaçların belirlenmesi, bu amaçlara ulaştıracak yaşantıların seçilmesi, bu yaşantıların örgütlenmesi ve amaçlara ulaşılıp ulaşılmadığının değerlendirilmesi sorularına dayanmaktadır.",
+     "soru": "Bu hedef merkezli model hangisidir?",
+     "dogru": "Tyler modeli",
+     "yanlis": "Stake modeli",
+     "dogruSolda": false,
+     "tabela": "Tyler modeli",
+     "aciklama": "Taba modeli de program geliştirme modeli olduğu için seçilir. Dört temel soruya dayanan hedef merkezli model Tyler'ındır; Taba tabandan katılımdır.",
+     "yanlisNeden": "İşlev karıştırıldı: Stake bir değerlendirme modelidir."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Program Geliştirme Modelleri ve Yaklaşımları",
+   "alt": "Program Değerlendirme",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q15",
+     "olay": "Bir program geliştirme çalışmasında öğretmenler programın geliştirilmesine tabandan katılmakta ve süreç tümevarımsal olarak ilerlemektedir.",
+     "soru": "Bu çalışma aşağıdaki modellerden hangisine uygundur?",
+     "dogru": "Taba modeli",
+     "yanlis": "Stake modeli",
+     "dogruSolda": true,
+     "tabela": "Taba modeli",
+     "aciklama": "Öğretmenin tabandan katılımı Taba'dır. Tyler hedef merkezlidir."
+    },
+    {
+     "id": "q18",
+     "olay": "Program geliştirmeye \"hangi amaçlar, hangi yaşantılar, nasıl örgütlenecek, nasıl değerlendirilecek\" sorularıyla başlayan hedef merkezli model hangisidir?",
+     "soru": "",
+     "dogru": "Tyler modeli",
+     "yanlis": "Taba modeli",
+     "dogruSolda": true,
+     "tabela": "Tyler modeli",
+     "aciklama": "Dört temel soruya dayanan hedef merkezli model Tyler modelidir. Taba tabandan katılımlı ve tümevarımsaldır."
+    },
+    {
+     "id": "q03",
+     "olay": "Bir fen bilimleri programında \"madde ve özellikleri\" konusu üçüncü sınıfta temel düzeyde ele alınmış; sonraki sınıf düzeylerinde aynı konuya yeniden dönülerek konu giderek derinleştirilmiştir.",
+     "soru": "Bu programda kullanılan içerik düzenleme yaklaşımı hangisidir?",
+     "dogru": "Sarmal düzenleme",
+     "yanlis": "Modüler düzenleme",
+     "dogruSolda": false,
+     "tabela": "Sarmal düzenleme",
+     "aciklama": "Doğrusal düzenlemede bir konu bitince diğerine geçilir. Derinleşerek geri dönüş Bruner'in sarmal düzenlemesidir.",
+     "yanlisNeden": "Benzer yaklaşım: Modüler düzenleme bağımsız birimlerdir.",
+     "anlat": [
+      "**Program Geliştirme Modelleri ve Yaklaşımları**\n\n• **Program tasarım yaklaşımları:** **Konu merkezli** (disiplin, geniş alan, süreç), **öğrenci merkezli** (çocuk, yaşantı, romantik, insancıl), **problem merkezli** (yaşam durumları, yeniden yapılandırmacı).\n• **İçeriği düzenleme yaklaşımları:** **Doğrusal** (bir konu bitince diğeri), **sarmal** (konuların derinleşerek tekrar ele alınması; **Bruner**), **modüler**, **piramit**."
+     ]
+    },
+    {
+     "id": "q09",
+     "olay": "Bir müzik öğretmeni, ritim kavramını birinci sınıfta basit tekrarlarla tanıtmış; ikinci ve üçüncü sınıflarda aynı kavrama geri dönerek her yıl daha karmaşık ritim kalıplarıyla genişletmiştir.",
+     "soru": "Bu öğretmenin kullandığı içerik düzenleme yaklaşımı hangisidir?",
+     "dogru": "Sarmal",
+     "yanlis": "Modüler",
+     "dogruSolda": false,
+     "tabela": "Sarmal",
+     "aciklama": "Doğrusalda bir konu bitince geri dönülmez; konunun tekrar ve derinleşerek ele alınması sarmal düzenlemedir.",
+     "yanlisNeden": "Benzer yaklaşım: Modüler bağımsız birimlerdir."
+    },
+    {
+     "id": "q04",
+     "olay": "Bir ilçe millî eğitim müdürlüğü yürüttüğü okuma programını değerlendirirken programın uygulandığı ortamı, programa ayrılan kaynakları, uygulama sürecini ve elde edilen sonuçları ayrı ayrı incelemiştir.",
+     "soru": "Bağlam, girdi, süreç ve ürün boyutlarından oluşan bu program değerlendirme modeli hangisidir?",
+     "dogru": "Stufflebeam'in CIPP modeli",
+     "yanlis": "Kirkpatrick modeli",
+     "dogruSolda": false,
+     "tabela": "Stufflebeam'in CIPP modeli",
+     "aciklama": "Kirkpatrick dört düzeylidir (tepki, öğrenme, davranış, sonuç). CIPP = Context, Input, Process, Product.",
+     "yanlisNeden": "Dört öğe tuzağı: Kirkpatrick de dört düzeylidir ama tepki-öğrenme-davranış-sonuçtur.",
+     "anlat": [
+      "**Program Değerlendirme**\n\n• Programın etkililiğinin belirlenmesi. Modeller: **Stake** (uygunluk ve olasılık), **Stufflebeam CIPP** (**Bağlam – Girdi – Süreç – Ürün**), **Kirkpatrick** (tepki, öğrenme, davranış, sonuç).\n**Maarif Modeli bağlantısı** Türkiye Yüzyılı Maarif Modeli'nde \"hedef/kazanım\" yerine **öğrenme çıktısı**, \"değerlendirme\" bölümü yerine **öğrenme kanıtları** kavramı kullanılır. Programın öğeleri mantıksal olarak aynıdır."
+     ]
+    },
+    {
+     "id": "q08",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğretim programlarının bazı bölümleri yeni kavramlarla adlandırılmıştır. Örneğin öğrencinin öğrenip öğrenmediğinin hangi ürün ve performanslarla gösterileceği ayrı bir bölümde ele alınmaktadır.",
+     "soru": "Bu modelde programın \"değerlendirme\" bölümü yerine kullanılan kavram hangisidir?",
+     "dogru": "Öğrenme kanıtları",
+     "yanlis": "Öğrenme çıktıları",
+     "dogruSolda": false,
+     "tabela": "Öğrenme kanıtları",
+     "aciklama": "Programın öğeleri aynı mantıktadır ama Maarif Modeli değerlendirme için \"öğrenme kanıtları\", hedef için \"öğrenme çıktısı\" kavramını kullanır.",
+     "yanlisNeden": "Komşu kavram: Öğrenme çıktısı hedefin karşılığıdır, değerlendirmenin değil."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Program Değerlendirme",
+   "alt": "Eğitim Felsefesi Akımları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q11",
+     "olay": "Bir il millî eğitim müdürlüğü, öğretmenlere verdiği hizmet içi eğitimi değerlendirirken katılımcıların eğitimden memnuniyetini, edindikleri bilgileri, bu bilgileri sınıfta kullanıp kullanmadıklarını ve öğrenci başarısına etkisini ayrı ayrı incelemiştir.",
+     "soru": "Tepki, öğrenme, davranış ve sonuç düzeylerinden oluşan bu program değerlendirme modeli hangisidir?",
+     "dogru": "Kirkpatrick",
+     "yanlis": "Stufflebeam CIPP",
+     "dogruSolda": true,
+     "tabela": "Kirkpatrick",
+     "aciklama": "Değerlendirme modellerinin basamakları karıştırılır. Tepki-öğrenme-davranış-sonuç Kirkpatrick'in; bağlam-girdi-süreç-ürün Stufflebeam'in (CIPP) modelidir.",
+     "yanlisNeden": "İkiz model: CIPP bağlam-girdi-süreç-üründür."
+    },
+    {
+     "id": "q12",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğretim programlarında, içerik bilgisi ile bir becerinin birleşmesiyle oluşan ve öğrencinin süreç sonunda neyi yapabileceğini gösteren ifadeler yer almaktadır.",
+     "soru": "Bu modelde \"hedef/kazanım\" yerine kullanılan kavram hangisidir?",
+     "dogru": "Öğrenme çıktısı",
+     "yanlis": "Öğrenme kanıtı",
+     "dogruSolda": false,
+     "tabela": "Öğrenme çıktısı",
+     "aciklama": "İki yeni kavram birbirine karıştırılır. Maarif Modeli'nde kazanım yerine \"öğrenme çıktısı\", değerlendirme yerine \"öğrenme kanıtları\" kullanılır.",
+     "yanlisNeden": "İkiz kavram: Öğrenme kanıtı değerlendirmenin karşılığıdır."
+    },
+    {
+     "id": "q17",
+     "olay": "I. Bağlam\nII. Girdi\nIII. Süreç\nIV. Tepki",
+     "soru": "Yukarıdakilerden hangileri Stufflebeam'in CIPP program değerlendirme modelinin aşamalarındandır?",
+     "dogru": "I, II ve III",
+     "yanlis": "I, III ve IV",
+     "dogruSolda": false,
+     "tabela": "Program Değerlendirme",
+     "aciklama": "CIPP bağlam, girdi, süreç ve üründür. Tepki Kirkpatrick modelindedir."
+    },
+    {
+     "id": "q13",
+     "olay": "Bir okulda program hazırlanırken bütün öğrencilerin mutlaka öğrenmesi gereken ortak içerik programın merkezine yerleştirilmiş; öğrencilerin ilgilerine göre seçebileceği konular ise bu merkezin çevresinde düzenlenmiştir.",
+     "soru": "Bu içerik düzenleme yaklaşımı hangisidir?",
+     "dogru": "Çekirdek",
+     "yanlis": "Doğrusal",
+     "dogruSolda": true,
+     "tabela": "Çekirdek",
+     "aciklama": "Sarmal düzenleme \"her yıl tekrar\" anlamıyla merkezî sanılır. Ortak içeriği merkeze alan çekirdek düzenlemedir.",
+     "yanlisNeden": "Yaklaşım karıştırıldı: Doğrusalda bir konu bitince diğerine geçilir.",
+     "anlat": [
+      "**Program Değerlendirme**\n\n**Diğer içerik düzenleme yaklaşımları:** **Çekirdek** düzenlemede bütün öğrencilerin öğrenmesi gereken ortak içerik merkeze alınır. **Konu ağı (proje merkezli)** düzenlemede bir tema etrafında farklı derslerin konuları ağ gibi bağlanır. Sarmalı ayırt etmenin yolu: konu **tekrar ele alınıyor ve her seferinde derinleşiyorsa** sarmaldır."
+     ]
+    },
+    {
+     "id": "q16",
+     "olay": "Bir konunun farklı sınıf düzeylerinde tekrar ele alınıp her seferinde derinleştirildiği içerik düzenleme yaklaşımı hangisidir?",
+     "soru": "",
+     "dogru": "Sarmal",
+     "yanlis": "Piramit",
+     "dogruSolda": false,
+     "tabela": "Sarmal",
+     "aciklama": "Konu tekrar ele alınıyor ve her seferinde derinleşiyorsa sarmaldır (Bruner)."
+    },
+    {
+     "id": "q20",
+     "olay": "Bir okul, temel derslere ağırlık vermekte, kültürel mirasın öğretmen eliyle ve disiplin içinde aktarılmasını savunmaktadır.",
+     "soru": "Bu okulun benimsediği eğitim akımı hangisidir?",
+     "dogru": "Esasicilik",
+     "yanlis": "Daimicilik",
+     "dogruSolda": true,
+     "tabela": "Esasicilik",
+     "aciklama": "Geleneksel göründüğü için daimicilik seçilir. Daimicilik değişmez evrensel doğrulara, esasicilik temel bilgiye ve kültür mirasının aktarımına vurgu yapar.",
+     "yanlisNeden": "Yakın akım: Anahtarı \"değişmez, evrensel doğrular\"dır.",
+     "anlat": [
+      "**Eğitim Felsefesi Akımları**\n\nProgramın \"niçin\" sorusuna cevabı felsefe verir.\n• **Daimicilik**: Dayandığı felsefe: İdealizm, realizm; Özü: Değişmeyen evrensel doğrular öğretilir; klasik eserler; Anahtar kelime: **Değişmez, akıl, büyük kitaplar**\n• **Esasicilik**: Dayandığı felsefe: İdealizm, realizm; Özü: Temel bilgi ve kültür mirası aktarılır; **öğretmen merkezli**, disiplin; Anahtar kelime: **Öz bilgi, kültür aktarımı**"
+     ]
+    },
+    {
+     "id": "q19",
+     "olay": "\"Eğitim, yaşama hazırlık değil, yaşamın kendisidir.\"",
+     "soru": "Bu görüşü savunan eğitim akımı ve dayandığı felsefe hangisinde doğru verilmiştir?",
+     "dogru": "İlerlemecilik – pragmatizm",
+     "yanlis": "Daimicilik – pragmatizm",
+     "dogruSolda": false,
+     "tabela": "İlerlemecilik – pragmatizm",
+     "aciklama": "Söz John Dewey'e aittir. İlerlemecilik pragmatizme dayanır ve öğrenci merkezlidir.",
+     "yanlisNeden": "Akım ile felsefe uyuşmuyor.",
+     "anlat": [
+      "**Eğitim Felsefesi Akımları**\n\n• **İlerlemecilik**: Dayandığı felsefe: **Pragmatizm** (Dewey); Özü: Eğitim hayatın kendisidir; **öğrenci merkezli**, yaparak yaşayarak; Anahtar kelime: **Yaşantı, problem çözme, değişim**\n• **Yeniden kurmacılık**: Dayandığı felsefe: Pragmatizm; Özü: Eğitim **toplumu değiştirmelidir**; Anahtar kelime: **Toplumsal reform**\n• **Varoluşçuluk:** Bireyin kendi seçimi ve özgürlüğü öne çıkar; her öğrenci kendini gerçekleştirir.",
+      "**Eğitim Felsefesi Akımları**\n\nBak hocam: Daimicilik \"değişmez\", esasicilik \"öz bilgi\" der; ikisi de konu ve öğretmen merkezlidir. İlerlemecilik **bireyi**, yeniden kurmacılık **toplumu** merkeze alır."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

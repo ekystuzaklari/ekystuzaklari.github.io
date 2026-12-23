@@ -1,0 +1,358 @@
+{
+ "konu": "ink-b6",
+ "ad": "Atatürk İlkeleri",
+ "alt": "11 anlatım, 27 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Atatürk İlkelerinin Ortaya Çıkışı",
+   "alt": "Temel İlkeler",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q02",
+     "olay": "Atatürk ilkeleri aşağıdaki yıllardan hangisinde Anayasa'ya girmiştir?",
+     "soru": "",
+     "dogru": "1937",
+     "yanlis": "1928",
+     "dogruSolda": false,
+     "tabela": "1937",
+     "aciklama": "1931 seçilir; o Altı Ok'un parti programına girdiği yıldır. Altı ilke 5 Şubat 1937'de Anayasaya eklendi.",
+     "yanlisNeden": "Laiklik çağrışımı: \"Devletin dini\" maddesinin çıkarıldığı yıldır.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Altı ilke inkılapların dayandığı düşüncelerdir; 1937'de anayasaya girdi.",
+      "**Atatürk İlkelerinin Ortaya Çıkışı**\n\nAtatürk ilkeleri, inkılapların **dayandığı temel düşünceler**dir. **1927**'de Cumhuriyet Halk Fırkası tüzüğünde ilk kez yer aldı; **1931** CHF programında **altı ilke** (Altı Ok) olarak belirlendi; **5 Şubat 1937**'de **anayasaya** girdi."
+     ]
+    },
+    {
+     "id": "q15",
+     "olay": "Atatürk ilkeleri aşağıdaki partilerden hangisinin programına \"Altı Ok\" olarak girmiştir?",
+     "soru": "",
+     "dogru": "Cumhuriyet Halk Fırkası",
+     "yanlis": "Ahali Cumhuriyet Fırkası",
+     "dogruSolda": false,
+     "tabela": "Cumhuriyet Halk Fırkası",
+     "aciklama": "Terakkiperver seçilir; Altı Ok 1931'de CHF programına girdi ve 1937'de Anayasaya eklendi.",
+     "yanlisNeden": "Ad tuzağı: Küçük bir muhalefet partisidir."
+    },
+    {
+     "id": "q25",
+     "olay": "Aşağıdaki yıllardan hangisinde Atatürk ilkeleri Anayasa'ya girmiştir?",
+     "soru": "",
+     "dogru": "1937",
+     "yanlis": "1928",
+     "dogruSolda": false,
+     "tabela": "1937",
+     "aciklama": "1931 parti programına giriş yılıdır. Altı ilke Anayasaya 1937'de girdi.",
+     "yanlisNeden": "Laiklik çağrışımı: \"Devletin dini\" maddesinin çıkarılmasıdır."
+    },
+    {
+     "id": "q27",
+     "olay": "Atatürk ilkelerinin Cumhuriyet Halk Fırkası programında \"altı ilke\" (Altı Ok) olarak belirlendiği yıl hangisidir?",
+     "soru": "",
+     "dogru": "1931",
+     "yanlis": "1924",
+     "dogruSolda": false,
+     "tabela": "1931",
+     "aciklama": "Sıra 1927 tüzük (ilk kez), 1931 programda altı ilke, 1937 Anayasa'ya giriş şeklindedir."
+    },
+    {
+     "id": "q36",
+     "olay": "Atatürk ilkeleri Anayasa'ya hangi yıl girmiştir?",
+     "soru": "",
+     "dogru": "1937",
+     "yanlis": "1924",
+     "dogruSolda": true,
+     "tabela": "1937",
+     "aciklama": "Altı ilke 1937'de 1924 Anayasası'na girdi."
+    },
+    {
+     "id": "q07",
+     "olay": "Saltanatın kaldırılması Atatürk ilkelerinden en çok hangisiyle ilgilidir?",
+     "soru": "",
+     "dogru": "Cumhuriyetçilik",
+     "yanlis": "Halkçılık",
+     "dogruSolda": true,
+     "tabela": "Cumhuriyetçilik",
+     "aciklama": "Laiklik seçilir; saltanatın kaldırılması egemenlikle ilgilidir, cumhuriyetçiliktir.",
+     "yanlisNeden": "Yakın ilke: Halk egemenliği çağrışır ama doğrudan ilke cumhuriyetçiliktir.",
+     "anlat": [
+      "**Temel İlkeler**\n\n• **Cumhuriyetçilik**: Anlamı: Millî egemenliğe dayanan, halkın yönetime katıldığı yönetim biçimi; İlgili inkılaplar: Saltanatın kaldırılması, **Cumhuriyetin ilanı**, 1924 Anayasası, çok partili hayat denemeleri, kadınlara siyasi haklar"
+     ]
+    },
+    {
+     "id": "q09",
+     "olay": "Türk Tarih Kurumu ve Türk Dil Kurumu'nun kurulması Atatürk ilkelerinden en çok hangisiyle ilgilidir?",
+     "soru": "",
+     "dogru": "Milliyetçilik",
+     "yanlis": "Devletçilik",
+     "dogruSolda": false,
+     "tabela": "Milliyetçilik",
+     "aciklama": "Laiklik seçilir; tarih ve dil çalışmaları millî kültürü güçlendirdiği için milliyetçiliktir.",
+     "yanlisNeden": "Devlet kurumu tuzağı: Devlet kurduğu için devletçilik sanılır.",
+     "anlat": [
+      "**Temel İlkeler**\n\n• **Milliyetçilik**: Anlamı: Ortak tarih, dil, kültür ve ülkü etrafında birleşen **birleştirici, bütünleştirici** Türk milliyetçiliği; ırkçı değildir; İlgili inkılaplar: Türk Tarih ve Türk Dil Kurumları, **Kabotaj Kanunu**, İzmir İktisat Kongresi, kapitülasyonların kaldırılması, Türkçe ezan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Temel İlkeler",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q13",
+     "olay": "I. Kadınlara siyasi haklar verilmesi - Halkçılık\nII. Sümerbank'ın kurulması - Devletçilik\nIII. Şer'iye mahkemelerinin kaldırılması - Milliyetçilik",
+     "soru": "Yukarıdaki inkılap - ilke eşleştirmelerinden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "II ve III",
+     "dogruSolda": false,
+     "tabela": "Temel İlkeler",
+     "aciklama": "III'ü milliyetçiliğe vermek hatadır; şer'iye mahkemelerinin kaldırılması laikliktir.",
+     "yanlisNeden": "Öğe karıştırıldı: III yanlış, I eksik."
+    },
+    {
+     "id": "q22",
+     "olay": "Atatürk'ün milliyetçilik anlayışıyla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Dil, tarih ve kültür birliğine dayanır, birleştiricidir",
+     "yanlis": "Din birliğine dayanır",
+     "dogruSolda": false,
+     "tabela": "Temel İlkeler",
+     "aciklama": "\"Din birliğine dayanır\" seçilir; Atatürk milliyetçiliği ortak tarih, dil ve kültüre dayanır; ırkçılığa karşı ve birleştiricidir.",
+     "yanlisNeden": "Akım karıştırıldı: Din birliği İslamcılığın temelidir."
+    },
+    {
+     "id": "q03",
+     "olay": "Köylünün üzerindeki ağır yükü kaldırmak amacıyla 1925 yılında aşar vergisinin kaldırılması, Atatürk ilkelerinden en çok hangisiyle ilgilidir?",
+     "soru": "",
+     "dogru": "Halkçılık",
+     "yanlis": "Devletçilik",
+     "dogruSolda": false,
+     "tabela": "Halkçılık",
+     "aciklama": "Devletçilik seçilir; vergi ekonomiyle ilgili olsa da köylüyü rahatlatması halkçılıktır.",
+     "yanlisNeden": "Konu tuzağı: Vergi ekonomi konusu olduğu için devletçilik sanılır.",
+     "anlat": [
+      "**Temel İlkeler**\n\n• **Halkçılık**: Anlamı: Sınıf ayrımı gözetmeyen, kanun önünde eşitlik; \"halk için, halk tarafından\"; İlgili inkılaplar: **Lakap ve unvanların kaldırılması**, Soyadı Kanunu, Aşar'ın kaldırılması, Halkevleri, Medeni Kanun'daki eşitlik, kadın hakları"
+     ]
+    },
+    {
+     "id": "q21",
+     "olay": "Soyadı Kanunu'nun kabulü ile lakap ve unvanların kaldırılması, toplumda ayrıcalıkları ortadan kaldırmayı amaçlamıştır.",
+     "soru": "Bu gelişmeler Atatürk ilkelerinden en çok hangisiyle ilgilidir?",
+     "dogru": "Halkçılık",
+     "yanlis": "Laiklik",
+     "dogruSolda": false,
+     "tabela": "Halkçılık",
+     "aciklama": "Soyadı Kanunu bir inkılap olduğu için inkılapçılık seçilir. Ayrıcalık bildiren lakap ve unvanları kaldırıp herkesi eşit kıldığı için en çok halkçılıkla ilgilidir.",
+     "yanlisNeden": "Din çağrışımı: \"Hacı, hafız\" gibi unvanlar laiklik çağrıştırır."
+    },
+    {
+     "id": "q34",
+     "olay": "Sınıf ayrımı gözetmeyen, kanun önünde eşitliği esas alan ve \"halk için, halk tarafından\" anlayışına dayanan ilke ile ilişkili uygulamalar hangisinde birlikte verilmiştir?",
+     "soru": "",
+     "dogru": "Aşar'ın kaldırılması – Halkevleri",
+     "yanlis": "Halifeliğin kaldırılması – Tevhid-i Tedrisat",
+     "dogruSolda": true,
+     "tabela": "Temel İlkeler",
+     "aciklama": "Tanım halkçılığa aittir; Aşar'ın kaldırılması ve Halkevleri halkçılıkla ilişkilidir. B milliyetçilik, C devletçilik, D laiklik, E cumhuriyetçiliktir."
+    },
+    {
+     "id": "q35",
+     "olay": "\"Halk için, halka rağmen\" anlayışını reddeden ve toplumda sınıf ayrıcalıklarını kabul etmeyen Atatürk ilkesi hangisidir?",
+     "soru": "",
+     "dogru": "Halkçılık",
+     "yanlis": "Laiklik",
+     "dogruSolda": true,
+     "tabela": "Halkçılık",
+     "aciklama": "Halkçılık, sınıf ayrıcalıklarını reddeder ve egemenliğin halka ait olduğunu esas alır."
+    },
+    {
+     "id": "q08",
+     "olay": "Hangisi laiklik ilkesiyle doğrudan ilgili değildir?",
+     "soru": "",
+     "dogru": "I. Beş Yıllık Sanayi Planı",
+     "yanlis": "Medeni Kanun'un kabulü",
+     "dogruSolda": true,
+     "tabela": "I. Beş Yıllık Sanayi Planı",
+     "aciklama": "Medeni Kanun dinle doğrudan ilgili görünmediği için şüphelenilir; o da laikliktir. İlgisiz olan devletçiliğe ait Beş Yıllık Plan'dır.",
+     "yanlisNeden": "Doğru bilgi: Laikliktir; hukukun dinden ayrılmasıdır.",
+     "anlat": [
+      "**Temel İlkeler**\n\n• **Devletçilik**: Anlamı: Özel girişimin yetersiz kaldığı alanlarda **devletin ekonomiye girmesi**; İlgili inkılaplar: **Beş yıllık planlar**, Sümerbank, Etibank, demiryollarının millîleştirilmesi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Temel İlkeler (2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q10",
+     "olay": "Devletçilik ilkesiyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Devlet, özel sermayenin yetersiz kaldığı alanlarda ekonomiye girer.",
+     "yanlis": "Bütün ekonomik faaliyetleri devlet yürütür",
+     "dogruSolda": true,
+     "tabela": "Temel İlkeler",
+     "aciklama": "\"Özel teşebbüsü yasaklar\" seçilir; Türk devletçiliği özel teşebbüsü yok saymaz. Devlet, özel sermayenin yetersiz kaldığı alanlarda yatırım yapar.",
+     "yanlisNeden": "Abartı: \"Bütün\" kelimesi özel girişimi yok sayar."
+    },
+    {
+     "id": "q29",
+     "olay": "Beş yıllık sanayi planlarının hazırlanması ile Sümerbank ve Etibank'ın kurulması Atatürk ilkelerinden en çok hangisiyle ilişkilidir?",
+     "soru": "",
+     "dogru": "Devletçilik",
+     "yanlis": "İnkılapçılık",
+     "dogruSolda": false,
+     "tabela": "Devletçilik",
+     "aciklama": "Özel girişimin yetersiz kaldığı alanda devletin ekonomiye girmesi devletçiliktir."
+    },
+    {
+     "id": "q19",
+     "olay": "Tekke ve zaviyelerin kapatılması Atatürk ilkelerinden en çok hangisiyle ilgilidir?",
+     "soru": "",
+     "dogru": "Laiklik",
+     "yanlis": "Halkçılık",
+     "dogruSolda": true,
+     "tabela": "Laiklik",
+     "aciklama": "Toplumsal düzenleme olduğu için halkçılık çağrışır. Tekke ve zaviyelerin kapatılması dinî kurumları devlet işlerinden ayırdığı için laiklikle ilgilidir.",
+     "yanlisNeden": "Toplum tuzağı: Toplumsal hayatı etkilediği için halkçılık sanılır.",
+     "anlat": [
+      "**Temel İlkeler**\n\n• **Laiklik**: Anlamı: Din ve devlet işlerinin ayrılması; **din ve vicdan özgürlüğü**; İlgili inkılaplar: **Halifeliğin kaldırılması**, Tevhid-i Tedrisat, Medeni Kanun, **tekke ve zaviyelerin kapatılması**, \"devletin dini İslam'dır\" maddesinin çıkarılması (1928)"
+     ]
+    },
+    {
+     "id": "q30",
+     "olay": "I. Halifeliğin kaldırılması\nII. Tekke ve zaviyelerin kapatılması\nIII. Kabotaj Kanunu'nun çıkarılması\nIV. \"Devletin dini İslam'dır\" ifadesinin Anayasa'dan çıkarılması",
+     "soru": "Yukarıdaki gelişmelerden hangileri laiklik ilkesiyle doğrudan ilgilidir?",
+     "dogru": "I, II ve IV",
+     "yanlis": "I, III ve IV",
+     "dogruSolda": false,
+     "tabela": "Temel İlkeler",
+     "aciklama": "Kabotaj Kanunu milliyetçilik ilkesiyle ilgilidir."
+    },
+    {
+     "id": "q20",
+     "olay": "\"İnkılapları korumak ve çağın gereklerine göre geliştirmek\" Atatürk ilkelerinden hangisinin özüdür?",
+     "soru": "",
+     "dogru": "İnkılapçılık",
+     "yanlis": "Cumhuriyetçilik",
+     "dogruSolda": false,
+     "tabela": "İnkılapçılık",
+     "aciklama": "Cumhuriyetçilik seçilir; korumak ve geliştirmek inkılapçılığın özüdür; eskiye dönüşü önlemeyi de ifade eder.",
+     "yanlisNeden": "Koruma tuzağı: Cumhuriyeti korumak akla gelir.",
+     "anlat": [
+      "**Temel İlkeler**\n\n• **İnkılapçılık**: Anlamı: Yapılan inkılapları **korumak** ve çağın gereklerine göre **geliştirmek**; İlgili inkılaplar: Bütün inkılaplar; **diğer ilkelerin koruyucusu ve güvencesi**dir"
+     ]
+    },
+    {
+     "id": "q26",
+     "olay": "Atatürk ilkelerinden biri, diğer ilkelerin koruyucusu ve güvencesi olarak kabul edilmektedir.",
+     "soru": "Bu ilke hangisidir?",
+     "dogru": "İnkılapçılık",
+     "yanlis": "Milliyetçilik",
+     "dogruSolda": false,
+     "tabela": "İnkılapçılık",
+     "aciklama": "Cumhuriyetçilik rejimin temelidir; yapılan inkılapları koruyan ve diğer ilkelerin güvencesi olan inkılapçılıktır.",
+     "yanlisNeden": "Birleştiricilik tuzağı: Milliyetçilik birleştiricidir ama güvence değildir."
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Temel İlkeler (3)",
+   "alt": "Bütünleyici İlkeler",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q28",
+     "olay": "Diğer ilkelerin koruyucusu ve güvencesi olduğu için \"dinamik ilke\" olarak bilinen Atatürk ilkesi hangisidir?",
+     "soru": "",
+     "dogru": "İnkılapçılık",
+     "yanlis": "Milliyetçilik",
+     "dogruSolda": true,
+     "tabela": "İnkılapçılık",
+     "aciklama": "İnkılapları koruyup geliştiren ilke inkılapçılıktır."
+    },
+    {
+     "id": "q01",
+     "olay": "Atatürk ilkeleri, Türkiye Cumhuriyeti'nin temel niteliklerini belirleyen altı temel ilke ile bunları tamamlayan bütünleyici ilkelerden oluşur.",
+     "soru": "Hangisi Atatürk'ün altı temel ilkesinden biri değildir?",
+     "dogru": "Millî egemenlik",
+     "yanlis": "İnkılapçılık",
+     "dogruSolda": false,
+     "tabela": "Millî egemenlik",
+     "aciklama": "Millî egemenlik çok bilinen bir ilke olduğu için altı temel ilkeden sanılır; bütünleyici ilkedir.",
+     "yanlisNeden": "Doğru bilgi: Temel ilkedir.",
+     "anlat": [
+      "**Temel İlkeler**\n\n**İlkelerin özellikleri** Akılcı ve bilimseldir; **dogmatik değildir**. Birbirini tamamlayan bir bütündür. **İnkılapçılık**, diğer ilkelerin **koruyucusu ve geliştiricisi**dir; bu yüzden \"dinamik\" ilke olarak bilinir. **Cumhuriyetçilik** ile **laiklik** birbirini tamamlar: millî egemenliğin, dinî kurallara değil millet iradesine dayandığını gösterir."
+     ]
+    },
+    {
+     "id": "q16",
+     "olay": "Hangisi Atatürk'ün altı temel ilkesinden biridir?",
+     "soru": "",
+     "dogru": "İnkılapçılık",
+     "yanlis": "Millî egemenlik",
+     "dogruSolda": false,
+     "tabela": "İnkılapçılık",
+     "aciklama": "Millî egemenlik ya da millî bağımsızlık seçilir; bunlar bütünleyici ilkedir. Altı temel ilke: cumhuriyetçilik, milliyetçilik, halkçılık, devletçilik, laiklik, inkılapçılık.",
+     "yanlisNeden": "Bütünleyici ilke: En çok düşülen tuzaktır."
+    },
+    {
+     "id": "q32",
+     "olay": "Atatürk ilkelerinin ortaya çıkışıyla ilgili hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "İlkeler birbirinden bağımsızdır; biri diğerini tamamlamaz",
+     "yanlis": "1927'de Cumhuriyet Halk Fırkası tüzüğünde ilk kez yer almıştır.",
+     "dogruSolda": true,
+     "tabela": "Temel İlkeler",
+     "aciklama": "Atatürk ilkeleri birbirini tamamlayan bir bütündür; örneğin cumhuriyetçilik ile laiklik birbirini tamamlar."
+    },
+    {
+     "id": "q12",
+     "olay": "Hangisi Atatürk'ün bütünleyici ilkelerinden biridir?",
+     "soru": "",
+     "dogru": "Yurtta barış, dünyada barış",
+     "yanlis": "İnkılapçılık",
+     "dogruSolda": false,
+     "tabela": "Yurtta barış, dünyada barış",
+     "aciklama": "İnkılapçılık seçilir; o altı temel ilkedendir. Yurtta barış dünyada barış bütünleyici ilkelerdendir.",
+     "yanlisNeden": "Temel ilke: Diğerlerinin koruyucusu olduğu için bütünleyici sanılır.",
+     "anlat": [
+      "**Bütünleyici İlkeler**\n\n• **Millî egemenlik:** Egemenliğin kayıtsız şartsız millete ait olması.\n• **Millî bağımsızlık:** Siyasi, ekonomik, askerî, kültürel her alanda tam bağımsızlık.\n• **Millî birlik ve beraberlik:** Ortak değerler etrafında bütünleşme.\n• **Yurtta sulh, cihanda sulh:** Barışçı dış politika.\n• **Çağdaşlaşma:** Muasır medeniyet seviyesinin üstüne çıkmak.\n• **Bilimsellik ve akılcılık:** \"Hayatta en hakiki mürşit ilimdir.\""
+     ]
+    },
+    {
+     "id": "q31",
+     "olay": "\"Muasır medeniyet seviyesinin üstüne çıkmak\" hedefi Atatürk'ün bütünleyici ilkelerinden hangisiyle ilgilidir?",
+     "soru": "",
+     "dogru": "Çağdaşlaşma",
+     "yanlis": "Millî egemenlik",
+     "dogruSolda": false,
+     "tabela": "Çağdaşlaşma",
+     "aciklama": "Çağdaşlaşma, muasır medeniyet seviyesinin üstüne çıkmayı hedefler."
+    },
+    {
+     "id": "q33",
+     "olay": "Hangisi Atatürk'ün bütünleyici ilkelerinden biri değildir?",
+     "soru": "",
+     "dogru": "Devletçilik",
+     "yanlis": "Çağdaşlaşma",
+     "dogruSolda": false,
+     "tabela": "Devletçilik",
+     "aciklama": "Devletçilik temel (Altı Ok) ilkelerdendir. Diğerleri temel ilkeleri tamamlayan bütünleyici ilkelerdir.",
+     "anlat": [
+      "**Bütünleyici İlkeler**\n\n• **İnsan ve insanlık sevgisi.**\nBütünleyici ilkeler, temel ilkeleri **tamamlayan** ve onların uygulanmasına yön veren düşüncelerdir."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

@@ -1,0 +1,461 @@
+{
+ "konu": "mev-b37",
+ "ad": "Süreler, Sayılar ve Makamlar: Karışanlar Yan Yana",
+ "alt": "17 anlatım, 16 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Nasıl çalışılır?",
+   "alt": "Başvuruya cevap süreleri, Soruşturma izni (4483)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q01",
+     "olay": "Eğitim mevzuatında farklı işlemler için farklı süreler öngörülmüştür.",
+     "soru": "Aşağıdaki işlem - süre eşleştirmelerinden hangisi yanlıştır?",
+     "dogru": "Bilgi edinme başvurusuna cevap - 30 gün",
+     "yanlis": "Dilekçeye cevap - 30 gün",
+     "dogruSolda": false,
+     "tabela": "Başvuruya cevap süreleri",
+     "aciklama": "Bilgi edinme başvurusuna cevap süresi 15 iş günüdür; ancak bilgi başka kurumdan sağlanacaksa veya birden fazla birimin görüşü gerekiyorsa 30 iş gününe uzatılabilir. 30 gün dilekçeye cevap süresidir.",
+     "yanlisNeden": "Doğru bilgi: Dilekçeye cevap 30 gündür.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Mevzuat sorularının çoğu bir sayıyı başka bir kanunun sayısıyla değiştirir; benzer sayıları yan yana öğren.",
+      "**Nasıl çalışılır?**\n\nTablolar kısa tutuldu. Her tablonun altındaki **Kendimi sına** düğmesine bas, sağ sütun gizlensin; satıra dokunmadan önce cevabı söyle. Yanlış bildiğin satırı ilgili bölümde tekrar oku.",
+      "**Başvuruya cevap süreleri**\n\n• **Dilekçeye cevap (3071)**: **30 gün**\n• **Bilgi edinme başvurusuna cevap (4982)**: **15 iş günü**\n• **Bilgi edinmede uzatılmış süre**: **30 iş günü**\n• **Bilgi edinmede ret kararına Kurula itiraz**: **15 gün**\n• **Sendikaya üyelik başvurusu reddedilmezse kabul sayılır (4688)**: **30 gün**"
+     ]
+    },
+    {
+     "id": "q05",
+     "olay": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre soruşturma izni süreçleriyle ilgili aşağıdaki sürelerden hangisi doğrudur?",
+     "soru": "",
+     "dogru": "İtiraz, bildirimden itibaren 10 gün içinde yapılır",
+     "yanlis": "İtiraz, karar tarihinden itibaren 10 gün içinde yapılır",
+     "dogruSolda": true,
+     "tabela": "Soruşturma izni (4483)",
+     "aciklama": "İzin kararı suçun öğrenilmesinden itibaren 30 gün içinde verilir, zorunlu hâllerde 15 gün uzatılabilir. İtiraz bildirimden itibaren 10 gün içinde yapılır; itiraz en geç 3 ay içinde karara bağlanır ve karar kesindir.",
+     "yanlisNeden": "Başlangıç anı kaydırıldı: Süre karar tarihinden değil bildirimden başlar.",
+     "anlat": [
+      "**Soruşturma izni (4483)**\n\n• **İzin kararı**: Suçun öğrenilmesinden itibaren **30 gün**\n• **Zorunlu hâlde uzatma**: **15 gün**\n• **İzin kararına itiraz**: Bildirimden itibaren **10 gün**\n• **İtirazın karara bağlanması**: En geç **3 ay**; karar **kesin**\n• **İlçedeki öğretmen için izin veren**: **Kaymakam**\n• **İl merkezindeki öğretmen ve kaymakam için izin veren**: **Vali**\n• **Kaymakam ve vali kararına itiraz mercii**: **Bölge idare mahkemesi**"
+     ]
+    },
+    {
+     "id": "q14",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre disiplin cezasına itiraz süresi hangisidir?",
+     "soru": "",
+     "dogru": "Tebliğden itibaren 7 gün",
+     "yanlis": "Tebliğden itibaren 10 gün",
+     "dogruSolda": false,
+     "tabela": "Tebliğden itibaren 7 gün",
+     "aciklama": "Disiplin cezasına tebliğden itibaren 7 gün içinde itiraz edilir; itiraz mercii 30 gün içinde karar verir.",
+     "anlat": [
+      "**Disiplin süreleri (657)**\n\n• **Savunma için verilen süre**: En az **7 gün**\n• **Disiplin cezasına itiraz**: Tebliğden itibaren **7 gün**\n• **İtiraz merciinin kararı**: **30 gün**\n• **Disiplin amirinin cezayı vermesi**: Soruşturma bitince **15 gün**\n• **Dosyanın disiplin kuruluna gitmesi / kurulun kararı**: **15 gün** / **30 gün**\n• **Yüksek disiplin kurulunun kararı**: En çok **6 ay**"
+     ]
+    },
+    {
+     "id": "q03",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre disiplin süreleriyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Memurluktan çıkarmayı gerektiren fiilde, öğrenme tarihinden itibaren 6 ay içinde soruşturmaya başlanmalıdır.",
+     "yanlis": "Uyarma cezasını gerektiren fiilde soruşturmaya 6 ay içinde başlanmalıdır.",
+     "dogruSolda": true,
+     "tabela": "Disiplin zamanaşımı",
+     "aciklama": "Uyarma, kınama, aylıktan kesme ve kademe durdurmada soruşturmaya 1 ay, çıkarmada 6 ay içinde başlanır. Ceza verme yetkisi fiilden itibaren 2 yılda düşer. Savunma süresi en az 7 gün, itiraz süresi 7 gündür.",
+     "yanlisNeden": "Süreler karıştırıldı: 6 ay çıkarma içindir; uyarmada süre 1 aydır.",
+     "anlat": [
+      "**Disiplin zamanaşımı ve silinme**\n\n• **Soruşturmaya başlama (öğrenmeden itibaren)**: **1 ay**\n• **Memurluktan çıkarmada soruşturmaya başlama**: **6 ay**\n• **Ceza verme yetkisinin düşmesi (işlenmeden itibaren)**: **2 yıl**\n• **Uyarma ve kınamanın silinmesi**: **5 yıl**\n• **Diğer cezaların silinmesi**: **10 yıl**\n• **Aylıktan kesme alanın üst kadrolara atanamaması**: **5 yıl**\n• **Kademe durdurma alanın üst kadrolara atanamaması**: **10 yıl**"
+     ]
+    },
+    {
+     "id": "q08",
+     "olay": "Bir öğretmen, birkaç yıl önce aldığı uyarma cezasının özlük dosyasından silinmesini talep etmiştir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre uyarma ve kınama cezalarının silinmesi için cezanın uygulanmasından itibaren geçmesi gereken süre hangisidir?",
+     "dogru": "5 yıl",
+     "yanlis": "2 yıl",
+     "dogruSolda": false,
+     "tabela": "5 yıl",
+     "aciklama": "Uyarma ve kınama 5 yıl, diğer cezalar 10 yıl sonra memurun başvurusuyla silinebilir; memurluktan çıkarma silinmez.",
+     "yanlisNeden": "Başka hükümden sayı alındı: 2 yıl ceza verme zamanaşımıdır."
+    },
+    {
+     "id": "q02",
+     "olay": "Bir öğretmen, izinsiz ve kabul edilebilir bir mazereti olmaksızın kesintisiz 10 gün göreve gelmemiştir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu öğretmen hakkında hangisi uygulanır?",
+     "dogru": "Çekilmiş sayılır",
+     "yanlis": "Çekilmiş sayılır ve ayrıca kademe durdurma cezası verilir",
+     "dogruSolda": false,
+     "tabela": "Çekilmiş sayılır",
+     "aciklama": "Kesintisiz 10 gün görevi terk eden memur çekilme isteğinde bulunmuş sayılır (md. 94); bu bir disiplin cezası değildir. Bir yılda toplam 20 gün özürsüz gelmeme memurluktan çıkarmayı gerektirir.",
+     "yanlisNeden": "Doğruya ceza eklendi: Çekilmiş sayılmaya ek ceza öngörülmez.",
+     "anlat": [
+      "**Göreve gelmeme merdiveni**\n\n• **Göreve geç gelme**: **Uyarma**\n• **Özürsüz 1-2 gün gelmeme**: **Aylıktan kesme**\n• **Özürsüz kesintisiz 3-9 gün**: **Kademe durdurma**\n• **İzinsiz kesintisiz 10 gün**: **Çekilmiş sayılır** (ceza değil)\n• **Bir yılda toplam 20 gün**: **Memurluktan çıkarma**"
+     ]
+    },
+    {
+     "id": "q16",
+     "olay": "Bir memur, bir yıl içinde özürsüz olarak farklı tarihlerde toplam 20 gün göreve gelmemiştir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu memurla ilgili uygulanacak işlem hangisidir?",
+     "dogru": "Devlet memurluğundan çıkarma cezası",
+     "yanlis": "Kademe ilerlemesinin durdurulması cezası",
+     "dogruSolda": false,
+     "tabela": "Göreve gelmeme merdiveni",
+     "aciklama": "Çekilmiş sayılma kesintisiz 10 gün içindir. Yılda toplam 20 gün gelmemek memurluktan çıkarmayı gerektirir."
+    },
+    {
+     "id": "q04",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre disiplin amirince verilen uyarma, kınama ve aylıktan kesme cezalarına karşı itiraz mercii hangisidir?",
+     "soru": "",
+     "dogru": "Disiplin kurulu",
+     "yanlis": "Yüksek disiplin kurulu",
+     "dogruSolda": true,
+     "tabela": "Disiplin kurulu",
+     "aciklama": "657 md. 135'e göre uyarma, kınama ve aylıktan kesmeye karşı disiplin kuruluna, kademe ilerlemesinin durdurulmasına karşı yüksek disiplin kuruluna itiraz edilir.",
+     "yanlisNeden": "Makam yukarı kaydırıldı: Yüksek disiplin kurulu kademe durdurmaya itirazlara bakar.",
+     "anlat": [
+      "**Kim verir, kime itiraz edilir?**\n\n• **Uyarma, kınama, aylıktan kesme**: **Disiplin amiri**\n• **Kademe durdurma**: Disiplin kurulu kararıyla **atamaya yetkili amir**\n• **Memurluktan çıkarma**: **Yüksek disiplin kurulu**\n• **Uyarma, kınama, aylıktan kesmeye itiraz**: **Disiplin kurulu**\n• **Kademe durdurmaya itiraz**: **Yüksek disiplin kurulu**\n• **Vali veya kaymakamın aldığı uzaklaştırma tedbirinin bildirimi**: Memurun kurumuna **derhal**"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Kim verir, kime itiraz edilir?",
+   "alt": "Görevden uzaklaştırma, İzinler (657)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q15",
+     "olay": "Kademe ilerlemesinin durdurulması cezasına itiraz edilecek merci hangisidir?",
+     "soru": "",
+     "dogru": "Yüksek disiplin kurulu",
+     "yanlis": "Disiplin kurulu",
+     "dogruSolda": true,
+     "tabela": "Yüksek disiplin kurulu",
+     "aciklama": "Uyarma, kınama ve aylıktan kesmeye itiraz disiplin kuruluna, kademe ilerlemesinin durdurulmasına itiraz yüksek disiplin kuruluna yapılır."
+    },
+    {
+     "id": "q13",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre görevden uzaklaştırılan bir memurla ilgili hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Aylığının yarısı ödenir",
+     "yanlis": "Disiplin soruşturmasında tedbir en çok 3 ay sürer",
+     "dogruSolda": false,
+     "tabela": "Aylığının yarısı ödenir",
+     "aciklama": "Görevden uzaklaştırılan memura aylığının 2/3'ü ödenir; aklanırsa kesilen kısım iade edilir. Tedbir disiplin cezası değildir.",
+     "yanlisNeden": "Doğru bilgi: Disiplin soruşturmasında üst sınır 3 aydır.",
+     "anlat": [
+      "**Görevden uzaklaştırma**\n\n• **Uzaklaştırmadan sonra soruşturmaya başlama**: **10 iş günü**\n• **Disiplin soruşturmasında en uzun süre**: **3 ay**\n• **Uzaklaştırılan memura ödenen**: Aylığın **2/3**'ü"
+     ]
+    },
+    {
+     "id": "q06",
+     "olay": "657 sayılı Devlet Memurları Kanunu'nda 2026 yılında yapılan düzenlemeye göre doğum yapan memurun tekil gebelikte kullanabileceği toplam analık izni süresi hangisidir?",
+     "soru": "",
+     "dogru": "24",
+     "yanlis": "16",
+     "dogruSolda": true,
+     "tabela": "24",
+     "aciklama": "2026 düzenlemesiyle tekil gebelikte doğum öncesi 8, doğum sonrası 16 olmak üzere toplam 24 hafta analık izni verilir. Çoğul gebelikte doğum öncesi 10 haftadır, toplam 26 hafta olur.",
+     "yanlisNeden": "Eski mevzuat ve parça-bütün karışması: 16 hem eski toplamdır hem yeni doğum sonrası süredir.",
+     "anlat": [
+      "**İzinler (657)**\n\n• **Yıllık izin: 1-10 yıl hizmet**: **20 gün**\n• **Yıllık izin: 10 yıldan fazla**: **30 gün**\n• **Evlenme / ölüm izni**: **7 gün**\n• **Babalık izni**: **10 gün**\n• **Amirin takdiriyle mazeret izni**: **10 gün** (+ zaruret hâlinde 10 gün, yıllık izinden düşer)\n• **Hastalık izni / uzun süreli hastalık**: **12 ay** / **18 ay**\n• **Refakat izni**: **3 ay**, bir katına kadar uzar (**6 ay**)",
+      "**Doğum ve çocuk (2026 düzenlemesi)**\n\n• **Analık izni, tekil gebelik**: **24 hafta** (8 + 16)\n• **Analık izni, çoğul gebelik**: **26 hafta** (10 + 16)\n• **Süt izni, ilk 6 ay**: Günde **3 saat**\n• **Süt izni, ikinci 6 ay**: Günde **1,5 saat**\n• **Doğum sonrası aylıksız izin**: **24 aya kadar**\n• **Aylıksız izin bitince göreve dönmezse çekilmiş sayılma**: **10 gün**"
+     ]
+    },
+    {
+     "id": "q07",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre aşağıdaki eşleştirmelerden hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Çekilen memur - 6 ay geçmeden yeniden atanamaz",
+     "yanlis": "Çekilmiş sayılan memur - 6 ay geçmeden yeniden atanamaz",
+     "dogruSolda": true,
+     "tabela": "Memuriyete giriş ve ayrılış",
+     "aciklama": "Kurallara uygun çekilen 6 ay, çekilmiş sayılan 1 yıl geçmeden atanamaz; adaylıkta ilişiği kesilen (sağlık nedeni hariç) 3 yıl alınmaz.",
+     "yanlisNeden": "Sayılar yer değiştirdi: 6 ay çekilenin, çekilmiş sayılanın değil.",
+     "anlat": [
+      "**Memuriyete giriş ve ayrılış**\n\n• **Adaylık**: En az **1**, en çok **2 yıl**\n• **Adaylıkta ilişiği kesilen yeniden alınamaz**: **3 yıl**\n• **Kademe ilerlemesi için bekleme**: **1 yıl**\n• **Disiplin cezası almayana ek 1 kademe**: Son **8 yıl** cezasız\n• **İstifa edenin görevde kalma süresi**: En fazla **1 ay**\n• **Çekilen / çekilmiş sayılan tekrar atanamaz**: **6 ay** / **1 yıl**"
+     ]
+    },
+    {
+     "id": "q09",
+     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre başöğretmen olabilmek için aranan hizmet süresi şartı hangisidir?",
+     "soru": "",
+     "dogru": "Uzman öğretmenlikte en az 10 yıl",
+     "yanlis": "Uzman öğretmenlikte en az 5 yıl",
+     "dogruSolda": true,
+     "tabela": "Öğretmenlik kariyeri (7528)",
+     "aciklama": "Uzman öğretmenlik için öğretmenlikte 10 yıl; başöğretmenlik için uzman öğretmenlikte 10 yıl gerekir. Kademe ilerlemesinin durdurulması cezası almamış olmak ve Akademinin eğitimini tamamlamak da şarttır.",
+     "yanlisNeden": "Sayı değiştirildi: 5 yıl yanlış.",
+     "anlat": [
+      "**Öğretmenlik kariyeri (7528)**\n\n• **Sözleşmeliden kadroya geçiş**: **3 yıl** çalışma\n• **Kadroya geçen yer değiştiremez**: **1 yıl**\n• **Uzman öğretmenlik**: Öğretmenlikte **10 yıl**\n• **Başöğretmenlik**: **Uzman öğretmenlikte** **10 yıl**\n• **Yöneticinin görev süresi**: **4 ders yılı**\n• **Aynı okulda aynı unvanla üst sınır**: **8 ders yılı**"
+     ]
+    },
+    {
+     "id": "q11",
+     "olay": "1982 Anayasası'nda Türkiye Büyük Millet Meclisi ve Anayasa Mahkemesiyle ilgili çeşitli sayılar yer almaktadır.",
+     "soru": "Aşağıdaki eşleştirmelerden hangisinde verilen sayı yanlıştır?",
+     "dogru": "Anayasa değişikliği teklifi - en az 400 milletvekili",
+     "yanlis": "Anayasa Mahkemesi üye sayısı - 15",
+     "dogruSolda": true,
+     "tabela": "Anayasa sayıları",
+     "aciklama": "Anayasa değişikliği üye tamsayısının en az üçte biri yani 200 milletvekili tarafından teklif edilir. 400 oy, değişikliğin Cumhurbaşkanınca doğrudan yayımlanabildiği eşiktir.",
+     "yanlisNeden": "Doğru bilgi: Anayasa Mahkemesi 15 üyelidir.",
+     "anlat": [
+      "**Anayasa sayıları**\n\n• **TBMM toplantı yeter sayısı**: Üçte bir: **200**\n• **Karar yeter sayısının alt sınırı**: Dörtte bir + 1: **151**\n• **Seçimlerin yenilenmesi kararı**: Beşte üç: **360**\n• **Anayasa değişikliği teklifi**: **200**\n• **Anayasa değişikliği kabulü / doğrudan yayımlanabilme**: **360** / **400**\n• **Kanunu yayımlama ya da geri gönderme**: **15 gün**\n• **Yazılı soruya cevap**: **15 gün**"
+     ]
+    },
+    {
+     "id": "q10",
+     "olay": "1982 Anayasası'na göre Cumhurbaşkanının bütçe kanunu teklifini TBMM'ye sunması gereken süre hangisidir?",
+     "soru": "",
+     "dogru": "75",
+     "yanlis": "45",
+     "dogruSolda": true,
+     "tabela": "75",
+     "aciklama": "Bütçe teklifi mali yıl başından en az 75 gün önce sunulur. Sayıştay'ın genel uygunluk bildirimi de kesin hesap teklifinin sunulmasından itibaren 75 gün içindedir; biri önce, biri sonradır.",
+     "yanlisNeden": "Sayı değiştirildi: 45 yanlış.",
+     "anlat": [
+      "**Anayasa sayıları**\n\n• **Cumhurbaşkanının görev süresi**: **5 yıl**, en fazla iki dönem\n• **Anayasa Mahkemesi**: **15 üye**, **12 yıl**",
+      "**Mali ve sendika sayıları**\n\n• **Bütçe teklifinin TBMM'ye sunulması**: Mali yıl başından **75 gün önce**\n• **Sayıştay genel uygunluk bildirimi**: Kesin hesaptan sonra **75 gün**\n• **Avansın kapatılması / kredinin kapatılması**: **1 ay** / **3 ay**\n• **Yükleniciye verilebilecek avans**: Tutarın **%30**'una kadar\n• **200 kamu görevlisine kadar işyeri temsilcisi**: **1**\n• **İşyeri temsilcisinin izinli sayıldığı süre**: Haftada **4 saat**"
+     ]
+    },
+    {
+     "id": "q12",
+     "olay": "150 kamu görevlisinin çalıştığı bir okulda en fazla üyeye sahip sendika işyeri sendika temsilcisi belirleyecektir.",
+     "soru": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre bu sendikanın belirleyebileceği en fazla işyeri sendika temsilcisi sayısı hangisidir?",
+     "dogru": "1",
+     "yanlis": "2",
+     "dogruSolda": false,
+     "tabela": "1",
+     "aciklama": "Md. 23'e göre 200'e kadar kamu görevlisi bulunan işyerinde bir temsilci belirlenir; 201-600 arası en çok iki, 601-1000 arası en çok üçtür. Temsilci haftada dört saat izinli sayılır.",
+     "yanlisNeden": "Aralık kaydırıldı: 2 temsilci 201-600 arası içindir.",
+     "anlat": [
+      "**Mali ve sendika sayıları**\n\n• **Toplu sözleşme**: **2 yılda bir**\n• **Kurum idari kurulu toplantısı**: Yılda en az **2 kez**\nSakın düşme: Aynı sayı farklı yerlerde farklı anlama gelir. **7 gün** hem savunma süresinin alt sınırı hem disipline itiraz süresi; **10 gün** hem 4483 itirazı hem çekilmiş sayılma hem babalık izni; **15 gün** hem Kurula itiraz, hem kanun yayımlama, hem yazılı soru; **75 gün** biri önce (bütçe), biri sonra (Sayıştay)."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": [
+  {
+   "id": "e-1af4zo6",
+   "olay": "Disiplin soruşturmasında savunma süresi için hangisi doğrudur?",
+   "soru": "",
+   "dogru": "En az 7 gün verilir",
+   "yanlis": "En çok 7 gün verilir",
+   "dogruSolda": true,
+   "tabela": "En az 7 gün verilir",
+   "aciklama": "657 md. 130. Üst sınır değil, alt sınırdır.",
+   "kart": "1af4zo6"
+  },
+  {
+   "id": "e-122h3vi",
+   "olay": "Disiplin cezasına itiraz süresi kaç gündür?",
+   "soru": "",
+   "dogru": "Tebliğden itibaren 7 gün",
+   "yanlis": "Kararın alındığı günden 7 gün",
+   "dogruSolda": true,
+   "tabela": "Tebliğden itibaren 7 gün",
+   "aciklama": "İtiraz mercii 30 günde karar verir. 4483 itirazı 10 gündür.",
+   "kart": "122h3vi"
+  },
+  {
+   "id": "e-1y3l8st",
+   "olay": "Evlenme ve ölüm mazeret izni kaç gündür?",
+   "soru": "",
+   "dogru": "7 gün",
+   "yanlis": "5 gün",
+   "dogruSolda": true,
+   "tabela": "7 gün",
+   "aciklama": "657 md. 104. Babalık 10 gündür.",
+   "kart": "1y3l8st"
+  },
+  {
+   "id": "e-1lwkr28",
+   "olay": "4483'e göre izin kararına itiraz süresi kaç gündür?",
+   "soru": "",
+   "dogru": "Bildirimden 10 gün, bölge idare mahkemesine",
+   "yanlis": "10 gün, idare mahkemesine",
+   "dogruSolda": false,
+   "tabela": "Süreler, Sayılar",
+   "aciklama": "4483. Disiplin itirazı 7 gündür.",
+   "kart": "1lwkr28"
+  },
+  {
+   "id": "e-1j45396",
+   "olay": "Kesintisiz kaç gün izinsiz gelmeyen memur çekilmiş sayılır?",
+   "soru": "",
+   "dogru": "10 gün; aylıksız izin bitince de 10 gün",
+   "yanlis": "15 gün",
+   "dogruSolda": false,
+   "tabela": "Süreler, Sayılar",
+   "aciklama": "Ceza değildir. Yılda toplam 20 gün çıkarmadır.",
+   "kart": "1j45396"
+  },
+  {
+   "id": "e-2js135",
+   "olay": "Babalık izni kaç gündür?",
+   "soru": "",
+   "dogru": "10 gün",
+   "yanlis": "7 gün",
+   "dogruSolda": false,
+   "tabela": "10 gün",
+   "aciklama": "Mazeret iznidir. 7 gün değildir.",
+   "kart": "2js135"
+  },
+  {
+   "id": "e-202jdb",
+   "olay": "Görevden uzaklaştırmadan sonra soruşturmaya ne zaman başlanır?",
+   "soru": "",
+   "dogru": "10 iş günü içinde",
+   "yanlis": "10 takvim günü içinde",
+   "dogruSolda": false,
+   "tabela": "10 iş günü içinde",
+   "aciklama": "Tedbir disiplinde en çok 3 ay sürer. Takvim günü değildir.",
+   "kart": "202jdb"
+  },
+  {
+   "id": "e-1fx3q6e",
+   "olay": "Cumhurbaşkanının kanunu yayımlama süresi ve yazılı soruya cevap süresi kaç gündür?",
+   "soru": "",
+   "dogru": "15 gün",
+   "yanlis": "10 gün",
+   "dogruSolda": true,
+   "tabela": "15 gün",
+   "aciklama": "İkisi de Anayasa'dadır. 15 iş günü bilgi edinmedir.",
+   "kart": "1fx3q6e"
+  },
+  {
+   "id": "e-14wd6t7",
+   "olay": "Bilgi edinme başvurusunun reddine itiraz süresi nedir?",
+   "soru": "",
+   "dogru": "15 gün",
+   "yanlis": "30 gün",
+   "dogruSolda": false,
+   "tabela": "15 gün",
+   "aciklama": "Bilgi Edinme Değerlendirme Kuruluna. Cevap süresi 15 iş günüdür.",
+   "kart": "14wd6t7"
+  },
+  {
+   "id": "e-rumb3n",
+   "olay": "Disiplin amiri soruşturma bitince kaç gün içinde ceza verir?",
+   "soru": "",
+   "dogru": "15 gün",
+   "yanlis": "30 gün",
+   "dogruSolda": true,
+   "tabela": "15 gün",
+   "aciklama": "Dosya kurula da 15 günde gider. Kurul 30 günde karar verir.",
+   "kart": "rumb3n"
+  },
+  {
+   "id": "e-1qj34kc",
+   "olay": "4483'te izin kararı süresi zorunlu hâlde ne kadar uzatılır?",
+   "soru": "",
+   "dogru": "15 gün",
+   "yanlis": "10 gün",
+   "dogruSolda": true,
+   "tabela": "15 gün",
+   "aciklama": "İzin kararı 30 gün + 15 gün. 10 gün değildir.",
+   "kart": "1qj34kc"
+  },
+  {
+   "id": "e-uo7bth",
+   "olay": "Hangisinin süresi 30 gün değildir?",
+   "soru": "",
+   "dogru": "Bilgi edinme başvurusuna cevap",
+   "yanlis": "Dilekçeye cevap",
+   "dogruSolda": true,
+   "tabela": "Süreler, Sayılar",
+   "aciklama": "Dilekçe cevabı, 4483 izin kararı, sendika üyelik kabulü, disiplin kurulu ve itiraz kararı 30 gündür. Bilgi edinme 15 iş günüdür.",
+   "kart": "uo7bth"
+  },
+  {
+   "id": "e-kuvi3x",
+   "olay": "Sayıştay genel uygunluk bildirimini kesin hesaptan sonra kaç günde verir?",
+   "soru": "",
+   "dogru": "75 gün",
+   "yanlis": "30 gün",
+   "dogruSolda": true,
+   "tabela": "75 gün",
+   "aciklama": "Bütçe de yılbaşından 75 gün önce sunulur; biri önce, biri sonra. Bütçe Komisyonu 55 gündür.",
+   "kart": "kuvi3x"
+  },
+  {
+   "id": "e-dxk5az",
+   "olay": "Yüksek disiplin kurulu en çok kaç ayda karar verir?",
+   "soru": "",
+   "dogru": "6 ay",
+   "yanlis": "3 ay",
+   "dogruSolda": false,
+   "tabela": "6 ay",
+   "aciklama": "1 ay soruşturmaya başlama; 3 ay 4483 itirazı ve uzaklaştırma; 6 ay yüksek disiplin kurulu ve çıkarmada başlama. 3 ay ile 6 ayı karıştırma.",
+   "kart": "dxk5az"
+  },
+  {
+   "id": "e-ough4o",
+   "olay": "Hangisi 2 yıl değildir?",
+   "soru": "",
+   "dogru": "Adaylığın alt sınırı",
+   "yanlis": "Toplu sözleşme sıklığı",
+   "dogruSolda": false,
+   "tabela": "Adaylığın alt sınırı",
+   "aciklama": "Ceza verme zamanaşımı, toplu sözleşme ve adaylığın üst sınırı 2 yıldır. Adaylık en az 1 yıldır.",
+   "kart": "ough4o"
+  },
+  {
+   "id": "e-9to8qs",
+   "olay": "Hangisi 5 yıldır?",
+   "soru": "",
+   "dogru": "Kınama cezasının silinme süresi",
+   "yanlis": "Kademe durdurmanın silinme süresi",
+   "dogruSolda": false,
+   "tabela": "Süreler, Sayılar",
+   "aciklama": "Uyarma-kınama silinmesi, aylıktan kesmede üst kadro yasağı, Cumhurbaşkanı görev süresi. Diğer cezalar 10 yıldır.",
+   "kart": "9to8qs"
+  },
+  {
+   "id": "e-1ajwryb",
+   "olay": "Hangisi 8 yıldır?",
+   "soru": "",
+   "dogru": "Aynı okulda aynı unvanla yöneticiliğin üst sınırı",
+   "yanlis": "Yöneticilik görev süresi",
+   "dogruSolda": false,
+   "tabela": "Süreler, Sayılar",
+   "aciklama": "Ödül kademesi için cezasız süre de 8 yıldır. Görev süresi 4 ders yılıdır.",
+   "kart": "1ajwryb"
+  },
+  {
+   "id": "e-7wcgsp",
+   "olay": "Hangisi 10 yıl değildir?",
+   "soru": "",
+   "dogru": "Uyarma cezasının silinme süresi",
+   "yanlis": "Kademe durdurmanın silinmesi",
+   "dogruSolda": true,
+   "tabela": "Süreler, Sayılar",
+   "aciklama": "Kademe durdurmada üst kadro yasağı da 10 yıldır. Başöğretmende 10 yıl uzmanlıktır.",
+   "kart": "7wcgsp"
+  },
+  {
+   "id": "e-7nt3",
+   "olay": "Anayasa değişikliğinde Cumhurbaşkanının doğrudan yayımlayabilmesi için kaç oy gerekir?",
+   "soru": "",
+   "dogru": "400",
+   "yanlis": "360",
+   "dogruSolda": true,
+   "tabela": "400",
+   "aciklama": "200 toplantı ve değişiklik teklifi, 151 karar alt sınırı, 360 yenileme ve değişiklik kabulü. 200'ü 151 ile karıştırma.",
+   "kart": "7nt3"
+  },
+  {
+   "id": "e-w7v4fy",
+   "olay": "Kesintisiz 10 gün özürsüz gelmeyen memur ne olur?",
+   "soru": "",
+   "dogru": "Çekilmiş sayılır",
+   "yanlis": "Kademe durdurma alır",
+   "dogruSolda": false,
+   "tabela": "Çekilmiş sayılır",
+   "aciklama": "Geç gelme uyarma, 1-2 gün aylıktan kesme, 3-9 gün kademe, 10 gün çekilmiş, yılda toplam 20 gün çıkarma. 10 gün ceza değildir.",
+   "kart": "w7v4fy"
+  }
+ ]
+}

@@ -1,0 +1,462 @@
+{
+ "konu": "mev-b31",
+ "ad": "İlköğretim Kurumlarının Yapımı, Donatımı ve Giderleri",
+ "alt": "9 anlatım, 22 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Okulların Açılması ve Yapımı",
+   "alt": "Taşımalı Eğitim ve Yatılılık",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q12",
+     "olay": "İlgili mevzuata göre nüfus yoğunluğu ve ulaşım durumu nedeniyle her yerleşim yerinde okul açılamaması hâlinde uygulanan seçenekler hangisinde birlikte verilmiştir?",
+     "soru": "",
+     "dogru": "Taşımalı eğitim ve yatılı bölge okulları",
+     "yanlis": "Okul öncesi eğitim ve halk eğitim",
+     "dogruSolda": true,
+     "tabela": "Okulların Açılması ve Yapımı",
+     "aciklama": "Evde eğitim de okula gelemeyen öğrenci içindir ama sebebi sağlıktır. Yerleşim ve ulaşım sorununda taşımalı eğitim ve yatılı bölge okulları uygulanır.",
+     "yanlisNeden": "Tür karıştırıldı: Okul öncesi isteğe bağlıdır.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** İlköğretim kurumlarının yapımı, donatımı ve giderlerinin nasıl karşılanacağı.",
+      "**Okulların Açılması ve Yapımı**\n\n• İlköğretim kurumlarının açılması, kapatılması ve birleştirilmesi Bakanlıkça belirlenen esaslara göre yapılır; nüfus yoğunluğu ve ulaşım durumuna göre **taşımalı eğitim** ve **yatılı bölge okulları** gibi seçenekler uygulanır.\n• Okul binalarının yapımı, **Bakanlık bütçesi**, valilikler ve il özel idareleri, belediyeler ile **hayırseverlerin** katkılarıyla gerçekleştirilir."
+     ]
+    },
+    {
+     "id": "q13",
+     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre ilköğretim kurumlarının açılması, kapatılması ve birleştirilmesi hangisine göre yapılır?",
+     "soru": "",
+     "dogru": "Bakanlıkça belirlenen esaslara göre",
+     "yanlis": "Belediye meclisinin kararıyla",
+     "dogruSolda": true,
+     "tabela": "Okulların Açılması ve Yapımı",
+     "aciklama": "Yerel aktörler yetkili sanılır. Okulların açılması, kapatılması ve birleştirilmesi Bakanlıkça belirlenen esaslara göre yapılır.",
+     "yanlisNeden": "Kurum karıştırıldı: Belediye okul açma kararı vermez."
+    },
+    {
+     "id": "q07",
+     "olay": "Bir hayırsever, kendi ilçesinde bir ortaokul binası yaptırmak istemektedir.",
+     "soru": "İlgili mevzuata göre okul yaptıran hayırseverlere tanınan kolaylıklardan biri hangisidir?",
+     "dogru": "Okula adının verilmesi",
+     "yanlis": "Okula yönetici görevlendirilirken görüşünün alınması",
+     "dogruSolda": false,
+     "tabela": "Okula adının verilmesi",
+     "aciklama": "Hayırseverlik okul yönetimine ya da gelire hak vermez; okula adının verilmesi gibi kolaylıklar tanınır.",
+     "yanlisNeden": "Yönetim hakkı uyduruldu: Yönetici görevlendirmesinde hayırseverin görüşü alınmaz.",
+     "anlat": [
+      "**Okulların Açılması ve Yapımı**\n\n• **Hayırsever katkısı**: Okul yaptıran hayırseverlere, okula adının verilmesi gibi kolaylıklar tanınır; bağışlar ilgili mevzuata göre değerlendirilir."
+     ]
+    },
+    {
+     "id": "q03",
+     "olay": "İlgili mevzuata göre taşımalı eğitimle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Taşıma ücretsizdir ve taşınan öğrencilere öğle yemeği verilir.",
+     "yanlis": "Taşıma ücretini veli öder; öğle yemeği ücretsiz verilir",
+     "dogruSolda": true,
+     "tabela": "Taşımalı Eğitim ve Yatılılık",
+     "aciklama": "Taşıma ve öğle yemeği devlet tarafından karşılanır; veliden ücret alınmaz.",
+     "yanlisNeden": "İlk yarı tersine çevrildi: Taşıma ücreti veliden alınmaz.",
+     "anlat": [
+      "**Taşımalı Eğitim ve Yatılılık**\n\n• **Taşımalı eğitim:** Nüfusu az ve dağınık yerleşim yerlerindeki öğrencilerin, eğitim imkânı daha iyi olan merkez okullara **ücretsiz** taşınmasıdır; öğrencilere **öğle yemeği** de verilir.\n• **Yatılı bölge okulları ve pansiyonlar:** Okul bulunmayan veya taşıma imkânı olmayan yerlerdeki öğrenciler için; **parasız yatılılık** fırsat eşitliği ilkesinin gereğidir."
+     ]
+    },
+    {
+     "id": "q04",
+     "olay": "Maddi imkânlardan yoksun başarılı öğrencilerin parasız yatılı olarak okutulması, 1739 sayılı Millî Eğitim Temel Kanunu'ndaki temel ilkelerden hangisinin uygulamasıdır?",
+     "soru": "",
+     "dogru": "Fırsat ve imkân eşitliği",
+     "yanlis": "Genellik ve eşitlik",
+     "dogruSolda": false,
+     "tabela": "Fırsat ve imkân eşitliği",
+     "aciklama": "Ayrım yapmamak genellik ve eşitliktir. İmkânı olmayan öğrenciye destek fırsat ve imkân eşitliğidir.",
+     "yanlisNeden": "Ortak kelime tuzağı: \"Eşitlik\" kelimesi ortak; genellik ve eşitlik ayrım gözetmemeyi anlatır."
+    },
+    {
+     "id": "q05",
+     "olay": "Bir köyde okul bulunmamakta, coğrafi koşullar nedeniyle taşıma da yapılamamaktadır.",
+     "soru": "İlgili mevzuata göre bu tür yerlerdeki öğrenciler için uygulanan çözüm hangisidir?",
+     "dogru": "Yatılı bölge okulları ve pansiyonlar",
+     "yanlis": "Birleştirilmiş sınıf uygulaması",
+     "dogruSolda": true,
+     "tabela": "Taşımalı Eğitim ve Yatılılık",
+     "aciklama": "Taşımalı eğitim taşıma imkânı olan yerler içindir; okul ve taşıma imkânı yoksa yatılı bölge okulu ve pansiyon uygulanır.",
+     "yanlisNeden": "Benzer çözüm: Birleştirilmiş sınıf, okulu olan ama öğrencisi az yerler içindir."
+    },
+    {
+     "id": "q09",
+     "olay": "İlgili mevzuata göre taşımalı eğitim aşağıdaki durumların hangisinde uygulanır?",
+     "soru": "",
+     "dogru": "Nüfusu az ve dağınık yerleşim yerlerindeki öğrenciler için",
+     "yanlis": "Yalnız özel eğitime ihtiyacı olan öğrenciler için",
+     "dogruSolda": true,
+     "tabela": "Taşımalı Eğitim ve Yatılılık",
+     "aciklama": "Taşıma veli talebine bağlı ve ücretli sanılır. Taşımalı eğitim nüfusu az ve dağınık yerleşimlerdeki öğrencilerin merkez okullara ücretsiz taşınmasıdır.",
+     "yanlisNeden": "Daraltma: Özel eğitim öğrencileri de taşınabilir ama tanım bu değildir."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Taşımalı Eğitim ve Yatılılık",
+   "alt": "Giderler ve Ders Araçları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q10",
+     "olay": "Bir köy ortaokulunun öğrencileri taşımalı eğitim kapsamında ilçe merkezindeki okula taşınmaktadır.",
+     "soru": "İlgili mevzuata göre bu öğrencilere taşımanın yanı sıra hangisi sağlanır?",
+     "dogru": "Ücretsiz öğle yemeği",
+     "yanlis": "Pansiyon",
+     "dogruSolda": true,
+     "tabela": "Ücretsiz öğle yemeği",
+     "aciklama": "Pansiyon yatılılıkla karıştırılır. Taşımalı eğitimde öğrencilere öğle yemeği de verilir.",
+     "yanlisNeden": "Uygulama karıştırıldı: Pansiyon yatılılıktır."
+    },
+    {
+     "id": "q15",
+     "olay": "Taşımalı eğitimle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Öğrenciler ücretsiz taşınır ve öğrencilere öğle yemeği verilir.",
+     "yanlis": "Öğrenciler taşındıkları okulda yatılı kalmak zorundadır",
+     "dogruSolda": true,
+     "tabela": "Taşımalı Eğitim ve Yatılılık",
+     "aciklama": "Taşımalı eğitimde nüfusu az ve dağınık yerlerdeki öğrenciler merkez okullara ücretsiz taşınır ve öğle yemeği verilir."
+    },
+    {
+     "id": "q17",
+     "olay": "Okul bulunmayan veya taşıma imkânı olmayan yerlerdeki öğrenciler için parasız yatılılık uygulaması aşağıdaki ilkelerden hangisinin gereğidir?",
+     "soru": "",
+     "dogru": "Fırsat ve imkân eşitliği",
+     "yanlis": "Demokrasi eğitimi",
+     "dogruSolda": true,
+     "tabela": "Fırsat ve imkân eşitliği",
+     "aciklama": "Parasız yatılılık, burs ve kredi 1739 sayılı Kanun'daki fırsat ve imkân eşitliği ilkesinin gereğidir."
+    },
+    {
+     "id": "q06",
+     "olay": "İlgili mevzuata göre ilköğretim ve ortaöğretim öğrencilerine ders kitaplarının sağlanma biçimi hangisidir?",
+     "soru": "",
+     "dogru": "Devlet tarafından bütün öğrencilere ücretsiz dağıtılır",
+     "yanlis": "Devlet tarafından yalnız ihtiyaç sahibi öğrencilere ücretsiz dağıtılır.",
+     "dogruSolda": true,
+     "tabela": "Giderler ve Ders Araçları",
+     "aciklama": "\"İhtiyaç sahibi\" sınırlaması yanıltır; ders kitapları bütün öğrencilere Devletçe ücretsiz dağıtılır.",
+     "yanlisNeden": "Kapsam daraltıldı: \"Yalnız ihtiyaç sahibi\" yanlış.",
+     "anlat": [
+      "**Giderler ve Ders Araçları**\n\n• Ders kitapları ilköğretim ve ortaöğretim öğrencilerine Devlet tarafından **ücretsiz** dağıtılır.\n• Okulların temizlik, ısınma, aydınlatma gibi giderleri ilgili mevzuata göre **genel bütçe**, il özel idaresi ve belediye kaynaklarıyla karşılanır; okul-aile birliği gelirleri de okulun ihtiyaçları için kullanılabilir (bağış zorunlu tutulamaz)."
+     ]
+    },
+    {
+     "id": "q11",
+     "olay": "İlgili mevzuata göre okulların temizlik, ısınma ve aydınlatma giderleriyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Genel bütçe, il özel idaresi ve belediye kaynaklarıyla karşılanır; okul-aile birliği gelirleri de kullanılabilir.",
+     "yanlis": "Okul-aile birliği bu giderler için velilere zorunlu katkı payı koyar.",
+     "dogruSolda": true,
+     "tabela": "Giderler ve Ders Araçları",
+     "aciklama": "Okul-aile birliğinin zorunlu katkı koyabileceği sanılır. Giderler kamu kaynaklarıyla karşılanır; birlik gelirleri de kullanılabilir ama bağış zorunlu tutulamaz.",
+     "yanlisNeden": "Zorunluluk tuzağı: Bağış ve katkı zorunlu tutulamaz."
+    },
+    {
+     "id": "q18",
+     "olay": "İlköğretim kurumlarının yapımı, donatımı ve giderleriyle ilgili aşağıdaki ifadeler veriliyor:\nI. Taşımalı eğitimde öğrencilere öğle yemeği verilir.\nII. Ders kitapları yalnız ilköğretim öğrencilerine ücretsiz dağıtılır.\nIII. Okul yaptıran hayırseverin adı okula verilebilir.\nIV. Okulların ısınma giderleri yalnız okul-aile birliği gelirleriyle karşılanır.",
+     "soru": "Bu ifadelerden hangileri doğrudur?",
+     "dogru": "I ve III",
+     "yanlis": "III ve IV",
+     "dogruSolda": true,
+     "tabela": "Giderler ve Ders Araçları",
+     "aciklama": "Ders kitapları ortaöğretim öğrencilerine de ücretsizdir; ısınma giderleri genel bütçe, il özel idaresi ve belediye kaynaklarıyla karşılanır. I ve III doğrudur.",
+     "yanlisNeden": "IV yanlıştır."
+    },
+    {
+     "id": "q01",
+     "olay": "Bir okulun yakınında elektronik oyun merkezi açılmak istendiği okul müdürünün dikkatini çekmiştir.",
+     "soru": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre kahvehane, bar, elektronik oyun merkezi gibi umuma açık yerlerin okul binalarına uzaklığıyla ilgili hangisi doğrudur?",
+     "dogru": "Kapıdan kapıya en az 100 metre olmalıdır",
+     "yanlis": "Kuş uçuşu en az 100 metre olmalıdır",
+     "dogruSolda": true,
+     "tabela": "Giderler ve Ders Araçları",
+     "aciklama": "Bu yerlerin okul binalarından kapıdan kapıya en az 100 metre uzaklıkta olması zorunludur. Turizm yörelerinde okulların tatil dönemlerinde bu şart aranmaz.",
+     "yanlisNeden": "Ölçü kuş uçuşu değil, kapıdan kapıyadır.",
+     "anlat": [
+      "**Giderler ve Ders Araçları**\n\n**Okul yöneticisi için kritik kural** Kayıt sırasında veya eğitim-öğretim sürecinde velilerden **zorunlu bağış istenemez**; bağış ancak **gönüllülük** esasına göre alınır. Devlet okullarında ilköğretim **parasızdır**.\nUmuma açık yerler (içkili yerler vb.) okul binalarından **kapıdan kapıya en az 100 metre** uzakta olmalıdır; turizm yörelerinde okulların tatil dönemlerinde bu şart aranmaz."
+     ]
+    },
+    {
+     "id": "q02",
+     "olay": "İlgili mevzuata göre okula kayıt sırasında velilerden bağış alınmasıyla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Bağış gönüllülük esasına dayanır; kayıt şartı yapılamaz",
+     "yanlis": "Bağış gönüllüdür; ancak kayıt sırasında asgari tutarı okul müdürlüğü belirler.",
+     "dogruSolda": false,
+     "tabela": "Giderler ve Ders Araçları",
+     "aciklama": "Okul-aile birliği kararı bağışı zorunlu yapmaz; kayıt hiçbir bağış şartına bağlanamaz.",
+     "yanlisNeden": "Gönüllülük boşaltıldı: Asgari tutar belirlemek, bağışı fiilen zorunlu kılar."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Giderler ve Ders Araçları",
+   "alt": "Arazi, Gelir Kaynakları ve Lojman",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q08",
+     "olay": "İlgili mevzuata göre hangisi okul binalarının yapımında kullanılan kaynaklar arasında sayılmaz?",
+     "soru": "",
+     "dogru": "Velilerden kayıt sırasında alınan zorunlu bağışlar",
+     "yanlis": "Hayırseverlerin katkıları",
+     "dogruSolda": false,
+     "tabela": "Giderler ve Ders Araçları",
+     "aciklama": "Bağış da bir kaynak olduğu için zorunlu bağış meşru sanılır. Velilerden zorunlu bağış istenemez; bağış ancak gönüllülük esasına göre alınır.",
+     "yanlisNeden": "Doğru bilgi: Hayırsever katkısı gönüllüdür."
+    },
+    {
+     "id": "q14",
+     "olay": "Bir okul-aile birliği, yeni dönemde kayıt yaptıracak velilerden belirli bir miktar bağış alınmasını ve bağış yapmayanların kaydının bekletilmesini kararlaştırmıştır.",
+     "soru": "İlgili mevzuata göre okul müdürünün tutumu hangisi olmalıdır?",
+     "dogru": "Kararı uygulamaz; bağış gönüllüdür, kayıt şartı yapılamaz",
+     "yanlis": "Kararı uygular; yalnız bağış miktarını düşürür",
+     "dogruSolda": true,
+     "tabela": "Giderler ve Ders Araçları",
+     "aciklama": "Okul-aile birliği kararının bağlayıcı olduğu sanılır. Bağış gönüllülük esasına dayanır ve hiçbir şekilde kayıt şartı yapılamaz.",
+     "yanlisNeden": "Yarım çözüm: Miktar değil zorunluluk sorundur."
+    },
+    {
+     "id": "q16",
+     "olay": "Bir okul müdürü, kayıt sırasında velilerden okulun ihtiyaçları için belirli bir tutarda bağış yapmalarını şart koşmuştur.",
+     "soru": "Bu uygulama ile ilgili hangisi doğrudur?",
+     "dogru": "Kayıt sırasında zorunlu bağış istenemez; bağış ancak gönüllülük esasına göre alınır.",
+     "yanlis": "Bağış tutarı il millî eğitim müdürünce belirlenirse alınabilir.",
+     "dogruSolda": true,
+     "tabela": "Giderler ve Ders Araçları",
+     "aciklama": "Velilerden kayıtta veya eğitim sürecinde zorunlu bağış istenemez; devlet okullarında ilköğretim parasızdır."
+    },
+    {
+     "id": "q19",
+     "olay": "Bir köy okulunun bitişiğine uygulama bahçesi yapılması planlanmaktadır.",
+     "soru": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre bu bahçenin alanı için hangisi doğrudur?",
+     "dogru": "En az 2, en çok 10 dekar olur",
+     "yanlis": "En çok 50 dekar olur",
+     "dogruSolda": true,
+     "tabela": "Arazi, Gelir Kaynakları",
+     "aciklama": "Her köy okulunun bitişiğinde veya yakınında 2 dekardan az, 10 dekardan çok olmamak üzere bir uygulama bahçesi bulunur.",
+     "yanlisNeden": "50 dekar, gelir sağlayan toprağın üst sınırıdır.",
+     "anlat": [
+      "**Arazi, Gelir Kaynakları ve Lojman**\n\n• **Uygulama bahçesi**: Her köy okulunun bitişiğinde veya yakınında **en az 2, en çok 10 dekar**\n• **Okula gelir sağlayan toprak**: **En çok 50 dekar**\n• **Satın alma ve kamulaştırma**: Köy okulu için **köy tüzel kişiliği**, şehir ve kasaba okulu için **il özel idaresi**\n• **Öğretmen ve müdür konutunun kira bedeli**: Şehir ve kasabada **il daimî komisyonu** kararlaştırır\n**İlköğretimin gelir kaynakları**"
+     ]
+    },
+    {
+     "id": "q22",
+     "olay": "Bir ilçe merkezindeki ilkokul için yeni arsa alınacak, köydeki ilkokulun bahçesi de kamulaştırmayla genişletilecektir.",
+     "soru": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre bu işleri sırasıyla kim yapar?",
+     "dogru": "İl özel idaresi - köy tüzel kişiliği",
+     "yanlis": "Köy tüzel kişiliği - belediye",
+     "dogruSolda": true,
+     "tabela": "Arazi, Gelir Kaynakları",
+     "aciklama": "Satın alma veya kamulaştırma, şehir ve kasaba okulları için il özel idaresine, köy okulları için köy tüzel kişiliğine aittir.",
+     "yanlisNeden": "Sıra ters ve belediye yanlış."
+    },
+    {
+     "id": "q20",
+     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu'nda sayılan ilköğretim gelir kaynaklarıyla ilgili hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Köy bütçesine genel gelirlerinin en az yüzde 20'si oranında ödenek konur.",
+     "yanlis": "İl özel idaresi bütçesine yıllık gelirlerinin en az yüzde 20'si oranında ödenek konur.",
+     "dogruSolda": true,
+     "tabela": "Arazi, Gelir Kaynakları",
+     "aciklama": "Köy bütçesinin payı genel gelirlerinin en az yüzde 10'udur; yüzde 20 il özel idaresinin payıdır.",
+     "yanlisNeden": "Doğru; il özel idaresinin payı yüzde 20.",
+     "anlat": [
+      "**Arazi, Gelir Kaynakları ve Lojman**\n\n• **Devlet bütçesi**: Devlet gelirlerinin **en az yüzde 3'ü**\n• **İl özel idaresi bütçesi**: Yıllık gelirlerinin **en az yüzde 20'si**\n• **Köy bütçesi**: Genel gelirlerinin **en az yüzde 10'u** (uygulama bahçesi ve okul arazisi gelirleri hariç)\n• **Mazbut vakıflar**: Sıbyan, mahalle okulları ve medreselere ayrılmış vakıf gelirlerinden Vakıflar Genel Müdürlüğünün belirlediği pay"
+     ]
+    },
+    {
+     "id": "q21",
+     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre Devlet bütçesinden ilköğretime ayrılan ödeneğin yüzde 70'i hangisine harcanır?",
+     "soru": "",
+     "dogru": "Köy, kasaba ve şehir ilköğretim kurumlarıyla öğretmen lojmanlarının yapımına",
+     "yanlis": "Yoksul öğrencilere parasız okul kitabı ve levazım alımına",
+     "dogruSolda": true,
+     "tabela": "Arazi, Gelir Kaynakları",
+     "aciklama": "Ödeneğin yüzde 70'i ilköğretim kurumlarının ve öğretmen lojmanlarının yapımına harcanır.",
+     "yanlisNeden": "Yüzde 30'luk payın içindedir.",
+     "anlat": [
+      "**Arazi, Gelir Kaynakları ve Lojman**\n\n• **Para cezaları**: Bu Kanuna göre verilen para cezaları\n**Devlet ödeneği nasıl harcanır?**\n• **Yüzde 70:** Köy, kasaba ve şehir ilköğretim kurumlarının ve **öğretmen lojmanlarının yapımı**.\n• **Yüzde 30:** Küçük onarımlar, okulların genel giderleri, yoksul öğrencilere parasız okul kitabı ve levazım.\nSakın düşme: köy bütçesinin payı yüzde 20 değil, **yüzde 10**; yüzde 20 il özel idaresinin payı."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": [
+  {
+   "id": "e-1o5bh07",
+   "olay": "İlköğretim kurumlarının açılıp kapanması neye göre yapılır?",
+   "soru": "",
+   "dogru": "Bakanlığın esaslarına göre",
+   "yanlis": "Muhtarlığın talebine göre",
+   "dogruSolda": true,
+   "tabela": "Bakanlığın esaslarına göre",
+   "aciklama": "Nüfus ve ulaşıma göre taşımalı eğitim ve yatılı bölge okulu düzenlenir. Valilik tek başına karar vermez.",
+   "kart": "1o5bh07"
+  },
+  {
+   "id": "e-q0zihm",
+   "olay": "Hangisinden okul binası yapımı için zorunlu katkı alınamaz?",
+   "soru": "",
+   "dogru": "Veli",
+   "yanlis": "Hayırsever",
+   "dogruSolda": true,
+   "tabela": "Veli",
+   "aciklama": "Bakanlık bütçesi, valilik ve il özel idaresi, belediye, hayırsever; hayırsevere okula adının verilmesi gibi kolaylık. Veliden zorunlu katkı alınmaz.",
+   "kart": "q0zihm"
+  },
+  {
+   "id": "e-j70tsc",
+   "olay": "Taşımalı eğitimde öğrenci ücret öder mi?",
+   "soru": "",
+   "dogru": "Ödemez; taşıma ücretsizdir ve öğle yemeği verilir",
+   "yanlis": "Taşıma ücretini veli öder",
+   "dogruSolda": true,
+   "tabela": "İlköğretim Kurumlarının",
+   "aciklama": "Dağınık yerleşimden merkez okula taşınır. Ücretli değildir.",
+   "kart": "j70tsc"
+  },
+  {
+   "id": "e-z3hoen",
+   "olay": "Okul ya da taşıma imkânı olmayan çocuklara parasız yatılılık hangi ilkenin gereğidir?",
+   "soru": "",
+   "dogru": "Fırsat ve imkân eşitliği",
+   "yanlis": "Genellik ve eşitlik",
+   "dogruSolda": false,
+   "tabela": "Fırsat ve imkân eşitliği",
+   "aciklama": "Yatılı bölge okulu bu çocuklar içindir. Genellik ilkesi değildir.",
+   "kart": "z3hoen"
+  },
+  {
+   "id": "e-v9qai2",
+   "olay": "Ders kitapları öğrencilere nasıl verilir?",
+   "soru": "",
+   "dogru": "Devlet ücretsiz dağıtır",
+   "yanlis": "Okul-aile birliği satın alır",
+   "dogruSolda": false,
+   "tabela": "Devlet ücretsiz dağıtır",
+   "aciklama": "İlk ve ortaöğretimde. Okul-aile birliği almaz.",
+   "kart": "v9qai2"
+  },
+  {
+   "id": "e-1so2p1a",
+   "olay": "Okulun ısınma ve temizlik giderleri nereden karşılanabilir?",
+   "soru": "",
+   "dogru": "Genel bütçe, il özel idaresi, belediye ve okul-aile birliği gelirleri",
+   "yanlis": "Veliden alınan zorunlu bağış",
+   "dogruSolda": true,
+   "tabela": "İlköğretim Kurumlarının",
+   "aciklama": "Temizlik, ısınma, aydınlatma. Bağış zorunlu tutulamaz.",
+   "kart": "1so2p1a"
+  },
+  {
+   "id": "e-lnj5dz",
+   "olay": "Okul kayıt sırasında veliden katkı payı isteyebilir mi?",
+   "soru": "",
+   "dogru": "İsteyemez; bağış yalnız gönüllüdür",
+   "yanlis": "Yalnız ilkokulda isteyebilir",
+   "dogruSolda": false,
+   "tabela": "İlköğretim Kurumlarının",
+   "aciklama": "Kayıtta zorunlu bağış istenemez. \"Kayıt için katkı payı\" yasaktır.",
+   "kart": "lnj5dz"
+  },
+  {
+   "id": "e-hmy5xy",
+   "olay": "222'ye göre içkili yer okula en az ne kadar uzakta olmalıdır?",
+   "soru": "",
+   "dogru": "Kapıdan kapıya 100 metre",
+   "yanlis": "200 metre",
+   "dogruSolda": false,
+   "tabela": "Kapıdan kapıya 100 metre",
+   "aciklama": "Turizm yörelerinde okul tatilinde aranmaz. 200 metre değildir.",
+   "kart": "hmy5xy"
+  },
+  {
+   "id": "e-o0llkx",
+   "olay": "Köy okulunun uygulama bahçesi ne büyüklükte olur?",
+   "soru": "",
+   "dogru": "En az 2, en çok 10 dekar",
+   "yanlis": "En az 10 dekar",
+   "dogruSolda": true,
+   "tabela": "En az 2, en çok 10 dekar",
+   "aciklama": "Okulun bitişiğinde ya da yakınında. 50 dekar gelir sağlayan toprağın sınırıdır.",
+   "kart": "o0llkx"
+  },
+  {
+   "id": "e-1e66ebx",
+   "olay": "Okula gelir sağlayan toprak en çok ne kadar olabilir?",
+   "soru": "",
+   "dogru": "50 dekar",
+   "yanlis": "10 dekar",
+   "dogruSolda": false,
+   "tabela": "50 dekar",
+   "aciklama": "Uygulama bahçesinden ayrıdır. 10 dekar uygulama bahçesinin üst sınırıdır.",
+   "kart": "1e66ebx"
+  },
+  {
+   "id": "e-4dy72t",
+   "olay": "Şehirdeki okul için arazi satın alma ve kamulaştırmayı kim yapar?",
+   "soru": "",
+   "dogru": "İl özel idaresi",
+   "yanlis": "Muhtarlık",
+   "dogruSolda": true,
+   "tabela": "İl özel idaresi",
+   "aciklama": "Köyde köy tüzel kişiliği yapar. Muhtar ya da belediye değildir.",
+   "kart": "4dy72t"
+  },
+  {
+   "id": "e-1a6u116",
+   "olay": "Devlet gelirlerinin en az yüzde kaçı ilköğretime ayrılır?",
+   "soru": "",
+   "dogru": "Yüzde 3",
+   "yanlis": "Yüzde 10",
+   "dogruSolda": false,
+   "tabela": "Yüzde 3",
+   "aciklama": "222. Yüzde 10 köyün payıdır.",
+   "kart": "1a6u116"
+  },
+  {
+   "id": "e-1po9a5g",
+   "olay": "İl özel idaresi yıllık gelirinin en az yüzde kaçını ilköğretime ayırır?",
+   "soru": "",
+   "dogru": "Yüzde 20",
+   "yanlis": "Yüzde 10",
+   "dogruSolda": true,
+   "tabela": "Yüzde 20",
+   "aciklama": "222. Köy yüzde 20 değil, yüzde 10'dur.",
+   "kart": "1po9a5g"
+  },
+  {
+   "id": "e-uu6k2i",
+   "olay": "Köy genel gelirlerinin en az yüzde kaçını ilköğretime ayırır?",
+   "soru": "",
+   "dogru": "Yüzde 10",
+   "yanlis": "Yüzde 20",
+   "dogruSolda": true,
+   "tabela": "Yüzde 10",
+   "aciklama": "Uygulama bahçesi gelirleri hariçtir. Yüzde 20 il özel idaresinindir.",
+   "kart": "uu6k2i"
+  },
+  {
+   "id": "e-4ce40f",
+   "olay": "222'ye göre ilköğretime Devlet ödeneğinin yüzde 70'i nereye harcanır?",
+   "soru": "",
+   "dogru": "Okul ve öğretmen lojmanı yapımına",
+   "yanlis": "Onarım ve genel giderlere",
+   "dogruSolda": false,
+   "tabela": "İlköğretim Kurumlarının",
+   "aciklama": "Yüzde 30 onarım, genel gider ve yoksul öğrenciye kitap içindir. Büyük pay yapıma gider, onarıma değil.",
+   "kart": "4ce40f"
+  }
+ ]
+}

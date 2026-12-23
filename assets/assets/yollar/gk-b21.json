@@ -1,0 +1,501 @@
+{
+ "konu": "gk-b21",
+ "ad": "Önemli Mimari ve Tarihi Yapılar",
+ "alt": "30 anlatım, 35 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Önce yapı türleri",
+   "alt": "Anadolu'nun eski uygarlıkları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q16",
+     "olay": "Selçuklu döneminde anıt mezar olarak yapılan ve genellikle külahlı çatısıyla dikkat çeken yapılar hangisiyle adlandırılır?",
+     "soru": "",
+     "dogru": "Kümbet",
+     "yanlis": "İmaret",
+     "dogruSolda": false,
+     "tabela": "Kümbet",
+     "aciklama": "Kümbet Selçuklu anıt mezarıdır (Kayseri Döner Kümbet, Erzincan Mama Hatun). İmaret aşevi, bedesten kapalı çarşı, kervansaray konaklama yeridir.",
+     "yanlisNeden": "Yapı türü karıştırıldı: İmaret aşevidir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Sınav bir yapıyı verip uygarlığını, dönemini, yaptıranını ya da şehrini sorar; yapıları en eskiden bugüne dönem dönem ve \"kim-nerede\" diye çalış.",
+      "**Önce yapı türleri**\n\n• **Külliye**: Cami çevresinde medrese, imaret, darüşşifa, hamam gibi yapıların oluşturduğu bütün\n• **Medrese**: Yükseköğretim kurumu\n• **Darüşşifa (şifahane)**: Hastane; bazıları tıp eğitimi de verir\n• **Kervansaray / han**: Ticaret yolunda konaklama; şehir dışında kervansaray, şehir içinde han\n• **Kümbet / türbe**: Anıt mezar; kümbet Selçuklu'da yaygın, külahlı çatılı\n• **İmaret**: Yoksullara ve öğrencilere yemek veren aşevi"
+     ]
+    },
+    {
+     "id": "q33",
+     "olay": "Osmanlı ve Selçuklu külliyelerinde yoksullara ve öğrencilere yemek veren aşevi hangisidir?",
+     "soru": "",
+     "dogru": "İmaret",
+     "yanlis": "Medrese",
+     "dogruSolda": false,
+     "tabela": "İmaret",
+     "aciklama": "İmaret yoksullara ve öğrencilere yemek veren aşevidir. Bedesten değerli malların satıldığı kapalı çarşı yapısıdır.",
+     "anlat": [
+      "**Önce yapı türleri**\n\n• **Bedesten**: Değerli malların satıldığı kapalı çarşı yapısı\n• **Tümülüs**: Toprak yığılarak yapılmış yapay tepe mezar"
+     ]
+    },
+    {
+     "id": "q17",
+     "olay": "Asurlu tüccarların bıraktığı tabletler sayesinde Anadolu'da yazının ilk kez kullanıldığı ve tarih çağlarının başladığı yer hangisidir?",
+     "soru": "",
+     "dogru": "Kültepe (Kayseri)",
+     "yanlis": "Çatalhöyük (Konya)",
+     "dogruSolda": false,
+     "tabela": "Kültepe (Kayseri)",
+     "aciklama": "Asur Ticaret Kolonileri döneminde Kültepe'de (Kaniş-Karum) çivi yazılı tabletler kullanıldı; Anadolu'da tarih çağları burada başladı.",
+     "yanlisNeden": "Eskilik tuzağı: Çatalhöyük daha eskidir ama yazı yoktur.",
+     "anlat": [
+      "**Anadolu'nun eski uygarlıkları**\n\n• **Göbeklitepe**: Neolitik öncesi tapınak alanı; **Şanlıurfa**, yaklaşık 12 bin yıl önce\n• **Çatalhöyük**: **Neolitik** köy-kent; **Konya**\n• **Çayönü**: **Neolitik** yerleşim; **Diyarbakır, Ergani**\n• **Kültepe (Kaniş-Karum)**: **Asur Ticaret Kolonileri**; **Kayseri**; çivi yazılı tabletlerle Anadolu'da **yazının kullanıldığı ilk yer**, tarih çağlarının başlangıcı"
+     ]
+    },
+    {
+     "id": "q31",
+     "olay": "Parayı ilk basan uygarlığın başkenti olan ve Kral Yolu'nun başlangıcı kabul edilen antik kent hangisidir?",
+     "soru": "",
+     "dogru": "Sardes",
+     "yanlis": "Gordion",
+     "dogruSolda": false,
+     "tabela": "Sardes",
+     "aciklama": "Sardes (Manisa) parayı ilk basan Lidyalıların başkentidir.",
+     "anlat": [
+      "**Anadolu'nun eski uygarlıkları**\n\n• **Alacahöyük**: **Hatti ve Hitit**; **Çorum**; güneş kursları, Sfenksli Kapı\n• **Hattuşa ve Yazılıkaya**: **Hititler**; **Çorum, Boğazkale**; başkent ve açık hava tapınağı\n• **Gordion ve Midas Anıtı**: **Frigler**; Gordion **Ankara Polatlı**, Midas Anıtı (Yazılıkaya) **Eskişehir**\n• **Sardes**: **Lidyalılar**; **Manisa**; parayı ilk basan uygarlık, Kral Yolu'nun başlangıcı"
+     ]
+    },
+    {
+     "id": "q18",
+     "olay": "Aşağıdaki eser - uygarlık eşleştirmelerinden hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Van Kalesi - Frigler",
+     "yanlis": "Sardes - Lidyalılar",
+     "dogruSolda": true,
+     "tabela": "Van Kalesi - Frigler",
+     "aciklama": "Van Kalesi (Tuşpa) Urartuların başkentidir. Friglerin başkenti Gordion'dur.",
+     "yanlisNeden": "Doğru bilgi: Sardes Lidyalılarındır.",
+     "anlat": [
+      "**Anadolu'nun eski uygarlıkları**\n\n• **Van Kalesi (Tuşpa) ve Çavuştepe**: **Urartular**; **Van**; kale ve su kanallarıyla ünlü\n• **Xanthos ve kaya mezarları**: **Likyalılar**; Xanthos **Antalya, Kaş** yakını; kaya mezarları Muğla ve Antalya kıyılarında (Fethiye, Dalyan, Myra)\n• **Efes, Milet**: **İyonlar**; Efes **İzmir, Selçuk**; Milet **Aydın, Didim**; Milet'te Thales gibi ilk filozoflar"
+     ]
+    },
+    {
+     "id": "q27",
+     "olay": "Antik dünyanın yedi harikasından biri olan Halikarnas Mozolesi bugün aşağıdaki illerimizden hangisinin sınırları içindedir?",
+     "soru": "",
+     "dogru": "Muğla (Bodrum)",
+     "yanlis": "İzmir (Selçuk)",
+     "dogruSolda": true,
+     "tabela": "Muğla (Bodrum)",
+     "aciklama": "Halikarnas Mozolesi Karya uygarlığına aittir ve Bodrum'dadır. Yedi harikadan bir diğeri olan Artemis Tapınağı Efes'tedir (İzmir, Selçuk).",
+     "yanlisNeden": "\"Yedi harika\" tuzağı: Selçuk'taki Artemis Tapınağı da yedi harikadandır.",
+     "anlat": [
+      "**Anadolu'nun eski uygarlıkları**\n\n• **Halikarnas Mozolesi**: **Karya**; **Muğla, Bodrum**; antik dünyanın yedi harikasından\n• **Nemrut Dağı**: **Kommagene Krallığı**; **Adıyaman**\nSakın düşme: Anadolu'da yazı ilk kez **Asur Ticaret Kolonileri** döneminde, **Kültepe**'de (Kayseri) kullanıldı; tarih çağları Anadolu'da burada başlar. Hititler yazıyı sonradan kullanmıştır."
+     ]
+    },
+    {
+     "id": "q30",
+     "olay": "Anadolu'da yazının ilk kez kullanıldığı ve tarih çağlarının başladığı yer hangisidir?",
+     "soru": "",
+     "dogru": "Kültepe",
+     "yanlis": "Hattuşa",
+     "dogruSolda": true,
+     "tabela": "Kültepe",
+     "aciklama": "Hititler yazıyı sonradan kullandı. Anadolu'da yazı ilk kez Asur Ticaret Kolonileri döneminde Kültepe'de (Kayseri) kullanıldı."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. İslamiyet öncesi Türk eserleri",
+   "alt": "İlk Türk-İslam devletleri ve Büyük Selçuklu, Yurt dışındaki Türk eserleri: hangi ülkede?",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q19",
+     "olay": "Orhun Vadisi'nde Kül Tigin, Bilge Kağan ve Tonyukuk adına dikilen yazıtlar aşağıdaki Türk devletlerinden hangisine aittir?",
+     "soru": "",
+     "dogru": "II. Kök Türk Devleti",
+     "yanlis": "I. Kök Türk Devleti",
+     "dogruSolda": false,
+     "tabela": "II. Kök Türk Devleti",
+     "aciklama": "Orhun Yazıtları II. Kök Türk (Kutluk) Devleti'nden kalmıştır. Yenisey yazıtları ise Kırgızlara aittir.",
+     "yanlisNeden": "Numara değiştirildi: I. Kök Türk yazıt bırakmadı.",
+     "anlat": [
+      "**İslamiyet öncesi Türk eserleri**\n\n• **Orhun Yazıtları (Kül Tigin, Bilge Kağan, Tonyukuk)**: **II. Kök Türk**; **Moğolistan**, Orhun vadisi; Türk adının geçtiği ilk Türkçe belge\n• **Yenisey Yazıtları**: Kök Türk alfabesiyle yazılmış mezar taşları; **Kırgızlar**; **Rusya**, Sibirya'da Yenisey vadisi\n• **Pazırık Halısı**: **Rusya**, Altay Dağları'ndaki Pazırık kurganı (bugün St. Petersburg Ermitaj Müzesi'nde); bilinen **en eski düğümlü halı**"
+     ]
+    },
+    {
+     "id": "q20",
+     "olay": "Bilinen en eski düğümlü halı olan Pazırık Halısı hangisinde bulunmuştur?",
+     "soru": "",
+     "dogru": "Altaylarda bir kurganda",
+     "yanlis": "Buhara'da bir medresede",
+     "dogruSolda": false,
+     "tabela": "Altaylarda bir kurganda",
+     "aciklama": "Pazırık Halısı Altay Dağları'ndaki Pazırık kurganından çıkarılmıştır ve bilinen en eski düğümlü halıdır.",
+     "yanlisNeden": "Yer karıştırıldı: Buhara Karahanlı eserleriyle anılır."
+    },
+    {
+     "id": "q21",
+     "olay": "Buhara'da bulunan Arslan Han (Kalan) Minaresi aşağıdaki Türk-İslam devletlerinden hangisinin eseridir?",
+     "soru": "",
+     "dogru": "Karahanlılar",
+     "yanlis": "Harzemşahlar",
+     "dogruSolda": false,
+     "tabela": "Karahanlılar",
+     "aciklama": "Arslan Han Minaresi Karahanlı eseridir. Gaznelilerin eseri Leşker-i Bazar Sarayı, Büyük Selçukluların eseri Merv'deki Sultan Sencer Türbesi'dir.",
+     "yanlisNeden": "Bölge çağrışımı: Harzemşahlar da Orta Asya'dadır.",
+     "anlat": [
+      "**İslamiyet öncesi Türk eserleri**\n\n• **Esik (Issık) Kurganı, \"Altın Elbiseli Adam\"**: **Sakalar**; **Kazakistan**, Almatı yakını\n• **Bezeklik mağara tapınakları**: **Uygurlar**; **Çin**, Doğu Türkistan'da Turfan; duvar resimleri (fresk)\n• **Kurgan ve balbal**: Kurgan: mezar; balbal: mezarın başına dikilen, ölenin öldürdüğü düşmanı temsil eden taş",
+      "**İlk Türk-İslam devletleri ve Büyük Selçuklu**\n\n• **Arslan Han (Kalan) Minaresi**: **Karahanlılar**; **Özbekistan, Buhara**\n• **Ribat-ı Melik Kervansarayı**: **Karahanlılar**; **Özbekistan**, Semerkant-Buhara yolu\n• **Ayşe Bibi Türbesi**: **Karahanlılar**; **Kazakistan, Taraz**\n• **Leşker-i Bazar Sarayı**: **Gazneliler**; **Afganistan**, Leşkergâh (Bust)\n• **Gazne minareleri**: **Gazneliler**; **Afganistan, Gazne**"
+     ]
+    },
+    {
+     "id": "q22",
+     "olay": "Merv'de bulunan Sultan Sencer Türbesi aşağıdaki devletlerden hangisinin eseridir?",
+     "soru": "",
+     "dogru": "Büyük Selçuklu",
+     "yanlis": "Anadolu Selçuklu",
+     "dogruSolda": false,
+     "tabela": "Büyük Selçuklu",
+     "aciklama": "Sultan Sencer Büyük Selçuklu sultanıdır; türbesi Merv'dedir. Büyük Selçuklu onun ölümüyle (1157) dağıldı.",
+     "yanlisNeden": "\"Selçuklu\" tuzağı: Anadolu Selçuklu ayrı devlettir.",
+     "anlat": [
+      "**İlk Türk-İslam devletleri ve Büyük Selçuklu**\n\n• **Sultan Sencer Türbesi**: **Büyük Selçuklu**; **Türkmenistan, Merv**\n• **İsfahan Ulu Camii (Mescid-i Cuma)**: **Büyük Selçuklu**, Melikşah dönemi kubbeleri; **İran, İsfahan**\n• **Nizamiye Medreseleri**: **Büyük Selçuklu**, vezir **Nizamülmülk**; en ünlüsü **Irak, Bağdat**'ta; Nişabur ve başka şehirlerde de"
+     ]
+    },
+    {
+     "id": "q32",
+     "olay": "Büyük Selçuklu Devleti'ne ait Sultan Sencer Türbesi'nin bulunduğu ülke ve şehir hangisinde birlikte verilmiştir?",
+     "soru": "",
+     "dogru": "Türkmenistan – Merv",
+     "yanlis": "Özbekistan – Buhara",
+     "dogruSolda": true,
+     "tabela": "Türkmenistan – Merv",
+     "aciklama": "Sultan Sencer Türbesi Türkmenistan'da, Merv'dedir. İsfahan Ulu Camii İran'da, Arslan Han Minaresi Buhara'dadır."
+    },
+    {
+     "id": "q28",
+     "olay": "Büyük Selçuklu Sultanı Sencer'in türbesi bugün aşağıdaki ülkelerden hangisinin sınırları içindedir?",
+     "soru": "",
+     "dogru": "Türkmenistan",
+     "yanlis": "Özbekistan",
+     "dogruSolda": false,
+     "tabela": "Türkmenistan",
+     "aciklama": "Sultan Sencer Türbesi Merv'dedir; Merv bugün Türkmenistan sınırları içindedir. Buhara (Arslan Han Minaresi) Özbekistan'da, İsfahan İran'da, Gazne Afganistan'dadır.",
+     "yanlisNeden": "Eser karıştırıldı: Buhara (Arslan Han Minaresi) Özbekistan'dadır.",
+     "anlat": [
+      "**Yurt dışındaki Türk eserleri: hangi ülkede?**\n\n• **Orhun Yazıtları**: **Moğolistan**\n• **Yenisey Yazıtları, Pazırık Halısı**: **Rusya** (Sibirya, Altaylar)\n• **Altın Elbiseli Adam, Ayşe Bibi Türbesi**: **Kazakistan**\n• **Bezeklik freskleri (Uygur)**: **Çin** (Doğu Türkistan)\n• **Arslan Han Minaresi, Ribat-ı Melik**: **Özbekistan** (Buhara, Semerkant)\n• **Leşker-i Bazar, Gazne minareleri**: **Afganistan**\n• **Sultan Sencer Türbesi**: **Türkmenistan** (Merv)"
+     ]
+    },
+    {
+     "id": "q29",
+     "olay": "Aşağıdaki eser - bugün bulunduğu ülke eşleştirmelerinden hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Orhun Yazıtları - Kazakistan",
+     "yanlis": "Arslan Han Minaresi - Özbekistan",
+     "dogruSolda": false,
+     "tabela": "Orhun Yazıtları - Kazakistan",
+     "aciklama": "Orhun Yazıtları Moğolistan'dadır. Kazakistan'da Sakalara ait Altın Elbiseli Adam ve Karahanlı Ayşe Bibi Türbesi bulunur.",
+     "yanlisNeden": "Doğru bilgi: Arslan Han Minaresi Özbekistan'dadır."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Yurt dışındaki Türk eserleri: hangi ülkede?",
+   "alt": "Anadolu Selçuklu: en bilinen eserler, Anadolu Selçuklu: diğer önemli eserler",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q06",
+     "olay": "Konya'da bulunan, çinileriyle ünlü olan ve bugün Çini Eserler Müzesi olarak kullanılan Selçuklu medresesi hangisidir?",
+     "soru": "",
+     "dogru": "Karatay Medresesi",
+     "yanlis": "Sırçalı Medrese",
+     "dogruSolda": false,
+     "tabela": "Karatay Medresesi",
+     "aciklama": "Celaleddin Karatay'ın 1251'de yaptırdığı Karatay Medresesi çinileriyle bilinir. İnce Minareli Medrese taş taç kapısıyla ünlüdür.",
+     "yanlisNeden": "Ad tuzağı: \"Sırça\" cam-çini çağrışımı yapar; Sırçalı da Konya'dadır ama müze adı Karatay'dır.",
+     "anlat": [
+      "**Yurt dışındaki Türk eserleri: hangi ülkede?**\n\n• **İsfahan Ulu Camii / Nizamiye (Bağdat)**: **İran** / **Irak**",
+      "**Anadolu Selçuklu: en bilinen eserler**\n\n• **Alaeddin Camii**: **Konya**; Anadolu Selçuklu, I. Alaeddin Keykubat döneminde tamamlandı\n• **Karatay Medresesi**: **Konya**, 1251; **Celaleddin Karatay**; çinileriyle ünlü, bugün Çini Eserler Müzesi\n• **İnce Minareli Medrese**: **Konya**; vezir **Sahip Ata**; taş taç kapısıyla ünlü\n• **Sultan Hanı**: **Aksaray**, 1229; **I. Alaeddin Keykubat**; en büyük Selçuklu kervansaraylarından"
+     ]
+    },
+    {
+     "id": "q07",
+     "olay": "I. Alaeddin Keykubat'ın 1229 yılında Aksaray'da yaptırdığı ve en büyük Selçuklu kervansaraylarından biri olan yapı hangisidir?",
+     "soru": "",
+     "dogru": "Sultan Hanı",
+     "yanlis": "Karatay Hanı",
+     "dogruSolda": true,
+     "tabela": "Sultan Hanı",
+     "aciklama": "Aksaray'daki Sultan Hanı I. Alaeddin Keykubat döneminin en ünlü kervansarayıdır.",
+     "yanlisNeden": "Kervansaray tuzağı: Karatay Hanı Kayseri'dedir."
+    },
+    {
+     "id": "q35",
+     "olay": "Konya'da vezir Sahip Ata tarafından yaptırılan ve taş taç kapısıyla ünlü Selçuklu yapısı hangisidir?",
+     "soru": "",
+     "dogru": "İnce Minareli Medrese",
+     "yanlis": "Çifte Minareli Medrese",
+     "dogruSolda": true,
+     "tabela": "İnce Minareli Medrese",
+     "aciklama": "İnce Minareli Medrese Konya'dadır ve vezir Sahip Ata yaptırmıştır. Çifte Minareli Medrese Erzurum'da, Gevher Nesibe Kayseri'de, Şifaiye Sivas'tadır."
+    },
+    {
+     "id": "q05",
+     "olay": "Aşağıdaki Selçuklu yapısı - şehir eşleştirmelerinden hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Gevher Nesibe Şifahanesi - Konya",
+     "yanlis": "Karatay Medresesi - Konya",
+     "dogruSolda": false,
+     "tabela": "Anadolu Selçuklu: en bilinen",
+     "aciklama": "Gevher Nesibe Şifahanesi 1206'da Kayseri'de yapılmış bir darüşşifa ve tıp medresesidir.",
+     "yanlisNeden": "Doğru bilgi: Karatay Medresesi Konya'dadır.",
+     "anlat": [
+      "**Anadolu Selçuklu: en bilinen eserler**\n\n• **Gevher Nesibe Şifahanesi**: **Kayseri**, 1206; darüşşifa ve tıp medresesi\n• **Sivas Gök Medrese**: **Sivas**, 1271; **Sahip Ata**\n• **Erzurum Çifte Minareli Medrese**: **Erzurum**; iki minareli taç kapı\n• **Döner Kümbet**: **Kayseri**; Selçuklu kümbeti\n• **Ahlat mezar taşları**: **Bitlis, Ahlat**; Selçuklu ve beylikler dönemi\n• **Mevlânâ Türbesi (Yeşil Kubbe)**: **Konya**"
+     ]
+    },
+    {
+     "id": "q23",
+     "olay": "Hangisi I. Alaeddin Keykubat döneminde yapılan eserlerden biri değildir?",
+     "soru": "",
+     "dogru": "Gevher Nesibe Şifahanesi",
+     "yanlis": "Aksaray Sultan Hanı",
+     "dogruSolda": false,
+     "tabela": "Gevher Nesibe Şifahanesi",
+     "aciklama": "Gevher Nesibe Şifahanesi 1206'da, I. Alaeddin Keykubat'tan (1220-1237) önce yapılmıştır. Kubadabad, Kızıl Kule ve iki Sultan Hanı onun dönemine aittir.",
+     "yanlisNeden": "Doğru bilgi: Aksaray Sultan Hanı onun dönemindedir."
+    },
+    {
+     "id": "q26",
+     "olay": "I. Alaeddin Keykubat'ın eşi Mahperi Hatun'un Kayseri'de yaptırdığı külliye hangisidir?",
+     "soru": "",
+     "dogru": "Huand Hatun Külliyesi",
+     "yanlis": "Gevher Nesibe Şifahanesi",
+     "dogruSolda": false,
+     "tabela": "Huand Hatun Külliyesi",
+     "aciklama": "Huand Hatun Külliyesi Mahperi Hatun tarafından Kayseri'de yaptırıldı. Gevher Nesibe Şifahanesi de Kayseri'dedir ama 1206'da yapılmıştır.",
+     "yanlisNeden": "Şehir ve kadın adı tuzağı: Gevher Nesibe de Kayseri'dedir ve bir kadın adı taşır.",
+     "anlat": [
+      "**Anadolu Selçuklu: diğer önemli eserler**\n\n• **Sivas Şifaiye (Darüşşifa)**: **Sivas**, 1217; **I. İzzeddin Keykavus**\n• **Huand Hatun Külliyesi**: **Kayseri**; I. Alaeddin Keykubat'ın eşi **Mahperi Hatun**\n• **Sırçalı Medrese**: **Konya**; çini süslemeli\n• **Kubadabad Sarayı**: **Konya, Beyşehir Gölü** kıyısı; **I. Alaeddin Keykubat**\n• **Kızıl Kule ve Tersane**: **Antalya, Alanya**; **I. Alaeddin Keykubat**"
+     ]
+    },
+    {
+     "id": "q24",
+     "olay": "Diyarbakır'ın Silvan ilçesinde bulunan ve tek kemerli yapısıyla dikkat çeken Malabadi Köprüsü aşağıdaki Türk beyliklerinden hangisinin eseridir?",
+     "soru": "",
+     "dogru": "Artuklular",
+     "yanlis": "Saltuklular",
+     "dogruSolda": false,
+     "tabela": "Artuklular",
+     "aciklama": "Malabadi Köprüsü 1147'de Artuklular tarafından yapıldı. Divriği Mengüceklilerin, Mama Hatun Kümbeti Saltukluların, Niksar Ulu Camii Danişmendlilerin eseridir.",
+     "yanlisNeden": "Beylik karıştırıldı: Saltuklular Mama Hatun'u yaptı.",
+     "anlat": [
+      "**Anadolu Selçuklu: diğer önemli eserler**\n\n• **Kayseri Sultanhanı**: **Kayseri**; I. Alaeddin Keykubat; Kayseri-Sivas yolu\n• **Ağzıkara Han**: **Aksaray**; Selçuklu kervansarayı\n• **Yakutiye Medresesi**: **Erzurum**, 1310; **İlhanlı** dönemi\nBak hocam: İki tane **Sultan Hanı** var: **Aksaray** (1229) ve **Kayseri** (1230'lar). İkisi de I. Alaeddin Keykubat dönemindendir.",
+      "**Anadolu'nun ilk Türk beylikleri ve beylikler dönemi**\n\n• **Niksar Ulu Camii**: **Danişmendliler**; **Tokat, Niksar**\n• **Erzurum Ulu Camii**: **Saltuklular**; **Erzurum**\n• **Mama Hatun Kümbeti**: **Saltuklular**; **Erzincan, Tercan**\n• **Divriği Ulu Camii ve Darüşşifası**: **Mengücekliler**; **Sivas**\n• **Malabadi Köprüsü**: **Artuklular**, 1147; **Diyarbakır, Silvan**"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Anadolu'nun ilk Türk beylikleri ve beylikler dönemi",
+   "alt": "Osmanlı: kuruluş ve erken dönem, Osmanlı: klasik dönem ve Mimar Sinan",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q25",
+     "olay": "Aşağıdaki eser - beylik eşleştirmelerinden hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Mama Hatun Kümbeti - Danişmendliler",
+     "yanlis": "Niksar Ulu Camii - Danişmendliler",
+     "dogruSolda": false,
+     "tabela": "Anadolu'nun ilk Türk",
+     "aciklama": "Erzincan Tercan'daki Mama Hatun Kümbeti Saltukluların eseridir.",
+     "yanlisNeden": "Doğru bilgi: Niksar Ulu Camii Danişmendlilerindir."
+    },
+    {
+     "id": "q04",
+     "olay": "Niğbolu Zaferi'nin ardından yaptırılan ve çok kubbeli yapısıyla dikkat çeken Bursa Ulu Camii'ni yaptıran Osmanlı padişahı hangisidir?",
+     "soru": "",
+     "dogru": "Yıldırım Bayezid",
+     "yanlis": "Çelebi Mehmet",
+     "dogruSolda": true,
+     "tabela": "Yıldırım Bayezid",
+     "aciklama": "Bursa Ulu Camii Yıldırım Bayezid'in Niğbolu zaferinin anısına yaptırdığı 20 kubbeli camidir. Bursa'daki Yeşil Camii Çelebi Mehmet'indir.",
+     "yanlisNeden": "Bursa çağrışımı: Çelebi Mehmet Yeşil Camii'yi yaptırdı.",
+     "anlat": [
+      "**Anadolu'nun ilk Türk beylikleri ve beylikler dönemi**\n\n• **Hasankeyf Köprüsü, Silvan ve Mardin Ulu camileri**: **Artuklular**; Hasankeyf **Batman**, Silvan **Diyarbakır**, Ulu Camii **Mardin**\n• **Birgi Ulu Camii, Selçuk İsa Bey Camii**: **Aydınoğulları**; **İzmir** (Birgi Ödemiş'te, İsa Bey Selçuk'ta)\n• **Beyşehir Eşrefoğlu Camii**: **Eşrefoğulları**; **Konya, Beyşehir**\n• **Milas Firuz Bey Camii**: **Menteşeoğulları**; **Muğla, Milas**",
+      "**Anadolu'nun ilk Türk beylikleri ve beylikler dönemi**\n\n• **Karaman İbrahim Bey İmareti**: **Karamanoğulları**; **Karaman**",
+      "**Osmanlı: kuruluş ve erken dönem**\n\n• **Bursa Ulu Camii**: **Bursa**; **Yıldırım Bayezid**; Niğbolu zaferinin anısına, **20 kubbeli**\n• **Yeşil Camii ve Yeşil Türbe**: **Bursa**; **Çelebi Mehmet**; çinileriyle ünlü\n• **Anadolu Hisarı**: **İstanbul**; **Yıldırım Bayezid**\n• **Edirne Üç Şerefeli Camii**: **Edirne**; **II. Murat**; klasik Osmanlı camisine geçişin öncüsü\n• **Rumeli Hisarı**: **İstanbul**, **1452**; **Fatih**; İstanbul'un fethine hazırlık"
+     ]
+    },
+    {
+     "id": "q12",
+     "olay": "Kubbeleri ve duvarları yeşil çinilerle kaplı olan Bursa'daki Yeşil Camii'yi yaptıran padişah hangisidir?",
+     "soru": "",
+     "dogru": "Çelebi Mehmet",
+     "yanlis": "Yıldırım Bayezid",
+     "dogruSolda": false,
+     "tabela": "Çelebi Mehmet",
+     "aciklama": "Bursa'daki Yeşil Camii ve Yeşil Türbe Çelebi Mehmet'e aittir. Bursa Ulu Camii Yıldırım Bayezid'indir.",
+     "yanlisNeden": "Bursa çağrışımı: Yıldırım Ulu Camii'yi yaptırdı."
+    },
+    {
+     "id": "q13",
+     "olay": "II. Murat döneminde yapılan ve klasik Osmanlı cami mimarisine geçişin öncüsü sayılan cami hangisidir?",
+     "soru": "",
+     "dogru": "Edirne Üç Şerefeli Camii",
+     "yanlis": "Selimiye Camii",
+     "dogruSolda": false,
+     "tabela": "Edirne Üç Şerefeli Camii",
+     "aciklama": "II. Murat'ın Edirne'de yaptırdığı Üç Şerefeli Camii klasik döneme geçişin öncüsüdür. Selimiye de Edirne'dedir ama Sinan'ın ustalık eseridir.",
+     "yanlisNeden": "Şehir tuzağı: Selimiye de Edirne'dedir ama klasik dönemin zirvesidir."
+    },
+    {
+     "id": "q02",
+     "olay": "Mimar Sinan'ın \"kalfalık eserim\" dediği yapı hangisidir?",
+     "soru": "",
+     "dogru": "Süleymaniye Camii",
+     "yanlis": "Sultanahmet Camii",
+     "dogruSolda": true,
+     "tabela": "Süleymaniye Camii",
+     "aciklama": "Sinan Şehzade'ye çıraklık, Süleymaniye'ye kalfalık, Selimiye'ye ustalık eserim demiştir.",
+     "yanlisNeden": "Mimar karıştırıldı: Sultanahmet Sinan'ın değildir.",
+     "anlat": [
+      "**Osmanlı: kuruluş ve erken dönem**\n\n• **Topkapı Sarayı**: **İstanbul**; **Fatih** döneminde yapıldı; yaklaşık 400 yıl padişahların sarayı\n• **Fatih Camii ve Külliyesi**: **İstanbul**; **Fatih**; mimarı **Atik Sinan**",
+      "**Osmanlı: klasik dönem ve Mimar Sinan**\n\n• **Şehzade Camii**: **İstanbul**; Sinan'ın **çıraklık** eseri; Kanuni, oğlu Şehzade Mehmet için\n• **Süleymaniye Camii ve Külliyesi**: **İstanbul**; Sinan'ın **kalfalık** eseri; **Kanuni**\n• **Selimiye Camii ve Külliyesi**: **Edirne**; Sinan'ın **ustalık** eseri; **II. Selim**, 1575\n• **Mihrimah Sultan camileri**: **İstanbul** (Üsküdar ve Edirnekapı); Sinan; Kanuni'nin kızı Mihrimah için"
+     ]
+    },
+    {
+     "id": "q34",
+     "olay": "\"Ustalık eserim\" olarak nitelendirilen Selimiye Camii hangi ilde bulunmaktadır?",
+     "soru": "",
+     "dogru": "Edirne",
+     "yanlis": "Manisa",
+     "dogruSolda": false,
+     "tabela": "Edirne",
+     "aciklama": "Mimar Sinan'ın ustalık eseri Selimiye Camii Edirne'dedir."
+    },
+    {
+     "id": "q01",
+     "olay": "I. Ahmet döneminde yaptırılan ve iç mekânındaki mavi çinileri nedeniyle \"Mavi Cami\" olarak da bilinen Sultanahmet Camii'nin mimarı hangisidir?",
+     "soru": "",
+     "dogru": "Sedefkâr Mehmed Ağa",
+     "yanlis": "Davut Ağa",
+     "dogruSolda": false,
+     "tabela": "Sedefkâr Mehmed Ağa",
+     "aciklama": "Altı minareli Sultanahmet Camii I. Ahmet döneminde Sinan'ın öğrencisi Sedefkâr Mehmed Ağa tarafından yapıldı.",
+     "yanlisNeden": "Usta-çırak tuzağı: Davut Ağa da Sinan'ın öğrencisidir.",
+     "anlat": [
+      "**Osmanlı: klasik dönem ve Mimar Sinan**\n\n• **Sultanahmet Camii**: **İstanbul**; **I. Ahmet**; mimarı **Sedefkâr Mehmed Ağa** (Sinan'ın öğrencisi); **altı minareli**"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y5",
+   "ad": "5. Osmanlı: klasik dönem ve Mimar Sinan",
+   "alt": "Osmanlı: Lale Devri sonrası ve geç dönem, Osmanlı öncesi İstanbul ve Anadolu",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q11",
+     "olay": "Ayasofya ile ilgili hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Mimar Sinan tarafından yapılmıştır",
+     "yanlis": "Bizans İmparatoru Justinianus döneminde yapılmıştır",
+     "dogruSolda": false,
+     "tabela": "Osmanlı: klasik dönem",
+     "aciklama": "Ayasofya 537'de Justinianus döneminde Anthemios ve İsidoros tarafından yapıldı. Mimar Sinan Ayasofya'ya destek duvarları ekleyerek onarım yapmıştır ama yapının mimarı değildir.",
+     "yanlisNeden": "Doğru bilgi: Justinianus döneminde yapıldı."
+    },
+    {
+     "id": "q08",
+     "olay": "Balyan ailesi tarafından inşa edilen ve Atatürk'ün vefat ettiği saray hangisidir?",
+     "soru": "",
+     "dogru": "Dolmabahçe Sarayı",
+     "yanlis": "Beylerbeyi Sarayı",
+     "dogruSolda": true,
+     "tabela": "Dolmabahçe Sarayı",
+     "aciklama": "Abdülmecit'in yaptırdığı Dolmabahçe Sarayı'nda Atatürk 10 Kasım 1938'de vefat etti. Topkapı Fatih dönemine, Beylerbeyi ve Çırağan Abdülaziz dönemine aittir.",
+     "yanlisNeden": "Balyan tuzağı: Beylerbeyi de Balyanlarındır.",
+     "anlat": [
+      "**Osmanlı: Lale Devri sonrası ve geç dönem**\n\n• **Nuruosmaniye Camii**: **İstanbul**; Osmanlı **barok** üslubunun önemli örneği\n• **İshak Paşa Sarayı**: **Ağrı, Doğubayazıt**; 18. yüzyıl; saray, cami ve harem bir arada\n• **Dolmabahçe Sarayı**: **İstanbul**; **Abdülmecit**; **Balyan** ailesi; Atatürk burada vefat etti\n• **Beylerbeyi Sarayı**: **İstanbul**; **Abdülaziz**; Balyan ailesi\n• **Çırağan Sarayı**: **İstanbul**; **Abdülaziz**"
+     ]
+    },
+    {
+     "id": "q14",
+     "olay": "Ağrı'nın Doğubayazıt ilçesinde bulunan, 18. yüzyılda yapılan ve saray, cami ve harem bölümlerini bir arada barındıran yapı hangisidir?",
+     "soru": "",
+     "dogru": "İshak Paşa Sarayı",
+     "yanlis": "Topkapı Sarayı",
+     "dogruSolda": true,
+     "tabela": "İshak Paşa Sarayı",
+     "aciklama": "İshak Paşa Sarayı Doğubayazıt'tadır; UNESCO'nun geçici listesindedir, asıl listede değildir.",
+     "yanlisNeden": "Saray tuzağı: Topkapı İstanbul'dadır."
+    },
+    {
+     "id": "q09",
+     "olay": "20. yüzyılın başlarında Osmanlı ve Selçuklu mimari öğelerini yeniden yorumlayan I. Ulusal Mimarlık Akımı'nın öncü mimarları hangisinde birlikte verilmiştir?",
+     "soru": "",
+     "dogru": "Mimar Kemaleddin ve Vedat Tek",
+     "yanlis": "Sedefkâr Mehmed Ağa ve Atik Sinan",
+     "dogruSolda": true,
+     "tabela": "Cumhuriyet dönemi",
+     "aciklama": "I. Ulusal Mimarlık Akımı'nın öncüleri Mimar Kemaleddin ve Vedat Tek'tir. Emin Onat ve Orhan Arda Anıtkabir'in mimarlarıdır.",
+     "yanlisNeden": "Dönem karıştırıldı: Klasik Osmanlı mimarlarıdır.",
+     "anlat": [
+      "**Osmanlı öncesi İstanbul ve Anadolu**\n\n• **Ayasofya**: **İstanbul**; Bizans İmparatoru **Justinianus**, 537; mimarları Anthemios ve İsidoros; 1453'te cami, 1934'te müze, 2020'de yeniden cami\n• **Yerebatan Sarnıcı**: **İstanbul**; Bizans, **Justinianus** dönemi\n• **Galata Kulesi**: **İstanbul**; **Cenevizliler** yaptı\n• **Sümela Manastırı**: **Trabzon, Maçka**; kayalığa oyulmuş manastır\n• **Celsus Kütüphanesi**: **İzmir, Efes**; Roma dönemi",
+      "**Cumhuriyet dönemi**\n\n• **I. Ulusal Mimarlık Akımı**: Önde gelenleri **Mimar Kemaleddin** ve **Vedat Tek**; Osmanlı-Selçuklu süslemesini yeni yapılarda kullanır\n• **II. TBMM binası**: **Ankara**; mimarı **Vedat Tek**; bugün Cumhuriyet Müzesi\n• **Gazi Eğitim Enstitüsü binası**: **Ankara**; **Mimar Kemaleddin**\n• **Ankara Palas**: **Ankara**; **Vedat Tek** başladı, **Mimar Kemaleddin** tamamladı"
+     ]
+    },
+    {
+     "id": "q10",
+     "olay": "Atatürk'ün ebedî istirahatgâhı olan Anıtkabir'in mimarları hangisidir?",
+     "soru": "",
+     "dogru": "Emin Onat ve Orhan Arda",
+     "yanlis": "Clemens Holzmeister",
+     "dogruSolda": false,
+     "tabela": "Emin Onat ve Orhan Arda",
+     "aciklama": "Anıtkabir'i Emin Onat ve Orhan Arda tasarladı; Atatürk'ün naaşı 1953'te buraya taşındı. Bugünkü TBMM binasının mimarı Clemens Holzmeister'dir.",
+     "yanlisNeden": "Ankara yapısı tuzağı: Holzmeister TBMM binasının mimarıdır.",
+     "anlat": [
+      "**Cumhuriyet dönemi**\n\n• **I. TBMM binası**: **Ankara**; 23 Nisan 1920'de Meclis burada açıldı; bugün Kurtuluş Savaşı Müzesi\n• **Anıtkabir**: **Ankara**; mimarları **Emin Onat ve Orhan Arda**; 1953'te tamamlandı\n• **Bugünkü TBMM binası**: **Ankara**; mimarı **Clemens Holzmeister**"
+     ]
+    },
+    {
+     "id": "q03",
+     "olay": "Fatih Sultan Mehmet'in İstanbul'un fethine hazırlık amacıyla, Boğaz'ı denetim altına almak için 1452'de yaptırdığı yapı hangisidir?",
+     "soru": "",
+     "dogru": "Rumeli Hisarı",
+     "yanlis": "Anadolu Hisarı",
+     "dogruSolda": true,
+     "tabela": "Rumeli Hisarı",
+     "aciklama": "Fatih, Boğaz'ı denetim altına almak için 1452'de Rumeli Hisarı'nı yaptırdı. Anadolu Hisarı Yıldırım Bayezid dönemine aittir; Galata Kulesi'ni Cenevizliler yaptı.",
+     "yanlisNeden": "Karşı yaka tuzağı: Anadolu Hisarı Yıldırım dönemindedir.",
+     "anlat": [
+      "**Cumhuriyet dönemi**\n\nSakın düşme: **Sultanahmet Camii Mimar Sinan'ın değildir**; Sinan'ın öğrencisi **Sedefkâr Mehmed Ağa**'nındır. **Dolmabahçe**'yi Balyan ailesi yaptı. **Anadolu Hisarı Yıldırım'ın**, **Rumeli Hisarı Fatih'in**dir."
+     ]
+    },
+    {
+     "id": "q15",
+     "olay": "Aşağıdaki yapı - mimar eşleştirmelerinden hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Fatih Camii - Mimar Sinan",
+     "yanlis": "Selimiye Camii - Mimar Sinan",
+     "dogruSolda": true,
+     "tabela": "Fatih Camii - Mimar Sinan",
+     "aciklama": "Fatih Camii'nin mimarı Atik Sinan'dır; Mimar Sinan değildir.",
+     "yanlisNeden": "Doğru bilgi: Selimiye Mimar Sinan'ındır.",
+     "anlat": [
+      "**Kim-ne: kısa tekrar**\n\n• **Mimar Sinan**: Şehzade, Süleymaniye, Selimiye, Mihrimah Sultan camileri\n• **Sedefkâr Mehmed Ağa**: Sultanahmet Camii\n• **Atik Sinan**: Fatih Camii\n• **Balyan ailesi**: Dolmabahçe, Beylerbeyi sarayları\n• **Celaleddin Karatay**: Karatay Medresesi\n• **Sahip Ata**: İnce Minareli Medrese, Sivas Gök Medrese\n• **I. Alaeddin Keykubat**: Sultan Hanı\n• **Emin Onat ve Orhan Arda**: Anıtkabir"
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

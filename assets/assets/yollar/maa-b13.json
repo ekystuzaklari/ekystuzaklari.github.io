@@ -1,0 +1,563 @@
+{
+ "konu": "maa-b13",
+ "ad": "Ölçme ve Değerlendirme (öğrenme Kanıtları)",
+ "alt": "19 anlatım, 43 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Ölçme ve Değerlendirme Anlayışı",
+   "alt": "Öğrenme Kanıtları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q02",
+     "olay": "Bir öğretmen, öğrencilerinin öğrenme sürecini yalnızca sınav sonuçlarıyla değil, süreç boyunca topladığı farklı kanıtlarla izlemekte ve bu kanıtları öğrenmeyi geliştirmek için kullanmaktadır.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'nin ölçme-değerlendirme yaklaşımı hangisidir?",
+     "dogru": "Süreç ve durum temelli, geliştirici",
+     "yanlis": "Yalnız merkezî sınava dayalı",
+     "dogruSolda": false,
+     "tabela": "Ölçme ve Değerlendirme",
+     "aciklama": "Yaklaşım süreç ve durum temellidir; geliştirici (biçimlendirici) değerlendirme esastır.",
+     "yanlisNeden": "Merkezî sınava dayalı değildir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Ölçme süreci besleyen, geliştirici bir anlayıştır; öğretmen birden fazla öğrenme kanıtı toplar.",
+      "**Ölçme ve Değerlendirme Anlayışı**\n\nModelde ölçme ve değerlendirme, öğrenmeyi yalnızca sonunda ölçen değil, **öğrenme sürecini besleyen** bir anlayışla ele alınır.\n• **Geliştirici (biçimlendirici) değerlendirme esastır.** Amaç öğrenciye ve öğretmene zamanında geri bildirim vermektir.\n• Değerlendirme **süreç, durum ve sonuç temelli** ve **çok boyutlu**dur: bilgi, beceri, eğilim ve değerler birlikte gözetilir."
+     ]
+    },
+    {
+     "id": "q04",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde ölçme ve değerlendirmeyle ilgili\nI. Değerlendirme ölçütleri öğrenciye açık olmalıdır.\nII. Değerlendirme yalnızca dönem sonunda yapılır.\nIII. Öz, akran ve grup değerlendirmesi öğrenme kanıtları arasındadır.",
+     "soru": "ifadelerinden hangileri doğrudur?",
+     "dogru": "I ve III",
+     "yanlis": "II ve III",
+     "dogruSolda": true,
+     "tabela": "Ölçme ve Değerlendirme",
+     "aciklama": "II yanlıştır: Değerlendirme süreç temellidir ve geliştiricidir; yalnız dönem sonunda yapılmaz.",
+     "yanlisNeden": "II yanlıştır."
+    },
+    {
+     "id": "q41",
+     "olay": "Maarif Modeli'nde esas alınan değerlendirme anlayışı hangisidir?",
+     "soru": "",
+     "dogru": "Geliştirici (biçimlendirici) değerlendirme",
+     "yanlis": "Yalnız sonuç odaklı değerlendirme",
+     "dogruSolda": false,
+     "tabela": "Ölçme ve Değerlendirme",
+     "aciklama": "Modelde öğrenme sürecini besleyen geliştirici (biçimlendirici) değerlendirme esastır."
+    },
+    {
+     "id": "q09",
+     "olay": "Bir öğretmen, yeni öğretim programlarında eski programlardaki \"ölçme ve değerlendirme\" bölümünün farklı bir adla yer aldığını fark etmiştir.",
+     "soru": "Yeni öğretim programlarında ölçme-değerlendirme bölümünün adı hangisidir?",
+     "dogru": "Öğrenme kanıtları",
+     "yanlis": "Öğrenme çıktıları",
+     "dogruSolda": true,
+     "tabela": "Öğrenme kanıtları",
+     "aciklama": "\"Sınama durumları\" eski program öğesinin adıdır; Maarif Modeli programlarında bu bölüm \"öğrenme kanıtları\"dır.",
+     "yanlisNeden": "Komşu kavram: Öğrenme çıktısı hedefin karşılığıdır.",
+     "anlat": [
+      "**Ölçme ve Değerlendirme Anlayışı**\n\n• Öğretim programlarında bu bölümün adı **\"Öğrenme kanıtları\"**dır."
+     ]
+    },
+    {
+     "id": "q39",
+     "olay": "Maarif Modeli'nde öğretim programlarındaki ölçme ve değerlendirme bölümünün adı hangisidir?",
+     "soru": "",
+     "dogru": "Öğrenme kanıtları",
+     "yanlis": "Sınama durumları",
+     "dogruSolda": false,
+     "tabela": "Öğrenme kanıtları",
+     "aciklama": "Öğretim programlarında bu bölümün adı \"Öğrenme kanıtları\"dır."
+    },
+    {
+     "id": "q29",
+     "olay": "Öğrencinin gelişimini gösteren çalışmaların zaman içinde toplandığı öğrenme kanıtı hangisidir?",
+     "soru": "",
+     "dogru": "Portfolyo (ürün dosyası)",
+     "yanlis": "Tanılayıcı dallanmış ağaç",
+     "dogruSolda": true,
+     "tabela": "Portfolyo (ürün dosyası)",
+     "aciklama": "Zaman içinde toplanan çalışmalar portfolyodur.",
+     "anlat": [
+      "**Öğrenme Kanıtları**\n\n• **Performans görevi**: Öğrencinin bilgi ve becerisini gerçek ya da gerçeğe yakın bir görevde gösterdiği çalışma. **Her ünite/tema/öğrenme alanında en az bir performans görevi** verilir\n• **Proje**: Uzun süreli, araştırmaya dayalı ürün ortaya koyan çalışma\n• **Portfolyo (ürün dosyası)**: Öğrencinin gelişimini gösteren çalışmaların zaman içinde toplanması"
+     ]
+    },
+    {
+     "id": "q06",
+     "olay": "Bir öğretmen, öğrencilerinden kendi çalışmalarını değerlendirmelerini, arkadaşlarının çalışmalarına geri bildirim vermelerini ve öğrenme süreçlerine ilişkin yansıtma yazısı yazmalarını istemiştir.",
+     "soru": "Öz değerlendirme, akran değerlendirme ve yansıtma yazısı Türkiye Yüzyılı Maarif Modeli'nde hangisinin örnekleridir?",
+     "dogru": "Öğrenme kanıtlarının",
+     "yanlis": "Fiziksel becerilerin",
+     "dogruSolda": false,
+     "tabela": "Öğrenme kanıtlarının",
+     "aciklama": "Öz, akran ve grup değerlendirme ile yansıtma yazısı modelde sayılan öğrenme kanıtlarındandır.",
+     "yanlisNeden": "Fiziksel beceriler bedensel becerilerdir.",
+     "anlat": [
+      "**Öğrenme Kanıtları**\n\n• **Gözlem**: Öğretmenin süreçteki davranışları kayda geçirmesi; eğilimlerin izlenmesinde temel araç\n• **Öz değerlendirme ve akran değerlendirmesi**: Öğrencinin kendi ve arkadaşlarının çalışmasını ölçütlere göre değerlendirmesi\n• **Yansıtma yazısı / günlük**: Öğrencinin ne öğrendiğini ve nasıl öğrendiğini düşünerek yazması"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Öğrenme Kanıtları",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q10",
+     "olay": "Bir öğretmen, öğrencilerinin merak ve azim gibi eğilimlerini dönem boyunca izlemek istemektedir.",
+     "soru": "Öğrencilerin eğilimleri en uygun şekilde aşağıdaki araçlardan hangisiyle izlenir?",
+     "dogru": "Gözlem ve gelişim dosyası notları",
+     "yanlis": "Tanılayıcı dallanmış ağaç",
+     "dogruSolda": true,
+     "tabela": "Öğrenme Kanıtları",
+     "aciklama": "Eğilim test edilmez, gözlenir; en uygun araç gözlem ve gelişim dosyasıdır.",
+     "yanlisNeden": "Kavram yanılgısı aracı: Dallanmış ağaç kavram yanılgısını ortaya çıkarır."
+    },
+    {
+     "id": "q30",
+     "olay": "Eğilimlerin izlenmesinde temel öğrenme kanıtı hangisidir?",
+     "soru": "",
+     "dogru": "Gözlem",
+     "yanlis": "Yazılı sınav",
+     "dogruSolda": false,
+     "tabela": "Gözlem",
+     "aciklama": "Gözlem eğilimlerin izlenmesinde temel araçtır."
+    },
+    {
+     "id": "q31",
+     "olay": "Öğrencinin kendi ve arkadaşlarının çalışmasını ölçütlere göre değerlendirdiği uygulama hangisidir?",
+     "soru": "",
+     "dogru": "Öz değerlendirme ve akran değerlendirmesi",
+     "yanlis": "Tanılayıcı dallanmış ağaç",
+     "dogruSolda": true,
+     "tabela": "Öğrenme Kanıtları",
+     "aciklama": "Öğretmen yansıtması öğretmenin kendi uygulamasını değerlendirmesidir."
+    },
+    {
+     "id": "q32",
+     "olay": "Öğrencinin ne öğrendiğini ve nasıl öğrendiğini düşünerek yazdığı öğrenme kanıtı hangisidir?",
+     "soru": "",
+     "dogru": "Yansıtma yazısı / günlük",
+     "yanlis": "Öğretmen yansıtması",
+     "dogruSolda": true,
+     "tabela": "Yansıtma yazısı / günlük",
+     "aciklama": "Yansıtma yazısı öğrencinindir; öğretmen yansıtması öğretmenin kendi uygulamasını değerlendirmesidir."
+    },
+    {
+     "id": "q01",
+     "olay": "Seviye: evet\nBir okul müdürü, öğretmenlerin her ünite, tema ya da öğrenme alanında hangi değerlendirme uygulamasını mutlaka yapmaları gerektiğini hatırlatmaktadır.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre her ünite, tema ya da öğrenme alanında esas olan değerlendirme uygulaması hangisidir?",
+     "dogru": "En az bir performans görevi",
+     "yanlis": "En az bir çoktan seçmeli sınav",
+     "dogruSolda": true,
+     "tabela": "En az bir performans görevi",
+     "aciklama": "Her ünite, tema ya da öğrenme alanında en az bir performans görevi verilmesi esastır.",
+     "yanlisNeden": "Çoktan seçmeli sınav zorunlu tutulmaz.",
+     "anlat": [
+      "**Öğrenme Kanıtları**\n\n• **Sunum, kontrol listesi, dereceli puanlama anahtarı (rubrik)**: Performansı ölçütlere göre değerlendiren araçlar\n**En sık sorulan kural** **Her ünite/tema/öğrenme alanında en az bir performans görevi** verilir. Performans görevi **isteğe bağlı değildir**."
+     ]
+    },
+    {
+     "id": "q03",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğrencilerin öğrenmelerini gösteren çeşitli öğrenme kanıtları kullanılmaktadır.",
+     "soru": "Hangisi modelde sayılan öğrenme kanıtlarından biri değildir?",
+     "dogru": "Devamsızlık çizelgesi",
+     "yanlis": "Performans görevi",
+     "dogruSolda": true,
+     "tabela": "Devamsızlık çizelgesi",
+     "aciklama": "Devamsızlık çizelgesi bir öğrenme kanıtı değildir. Portfolyo, performans görevi ve yansıtma yazısı öğrenme kanıtlarıdır.",
+     "yanlisNeden": "Performans görevi öğrenme kanıtıdır."
+    },
+    {
+     "id": "q07",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde performans görevlerine ilişkin esaslar belirlenmiştir.",
+     "soru": "Performans görevleriyle ilgili hangisi doğrudur?",
+     "dogru": "Her ünite, tema ya da öğrenme alanında en az bir performans görevi verilir.",
+     "yanlis": "Her ünite, tema ya da öğrenme alanında en fazla bir performans görevi verilir.",
+     "dogruSolda": true,
+     "tabela": "Öğrenme Kanıtları",
+     "aciklama": "İsteğe bağlı sanılır; \"en az bir\" ifadesi performans görevini zorunlu kılar.",
+     "yanlisNeden": "\"En az\" yerine \"en fazla\": Tek kelime değişikliği anlamı tersine çevirir."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Öğrenme Kanıtları (2)",
+   "alt": "Değerlendirmede Yöneticinin Sorumluluğu, Diğer Ölçme Araçları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q20",
+     "olay": "Bir öğretmen, zaman darlığı nedeniyle bir ünitede hiç performans görevi vermeyip yalnızca yazılı sınav yapmayı planlamaktadır.",
+     "soru": "Okul müdürünün bu plana ilişkin değerlendirmesi hangisi olmalıdır?",
+     "dogru": "Uygun değildir; her ünite/tema/öğrenme alanında en az bir performans görevi verilmelidir.",
+     "yanlis": "Uygundur; yazılı sınav performans görevinin yerine geçer",
+     "dogruSolda": true,
+     "tabela": "Öğrenme Kanıtları",
+     "aciklama": "Performans görevi ek bir etkinlik gibi algılanıp isteğe bağlı sanılır. Her ünite, tema veya öğrenme alanında en az bir performans görevi verilmesi esastır.",
+     "yanlisNeden": "Araç karıştırıldı: Yazılı sınav ayrı bir kanıttır."
+    },
+    {
+     "id": "q23",
+     "olay": "Bir okul müdürü, zümre planlarını incelerken her ünitede ölçme-değerlendirme açısından zorunlu bir unsurun yer alıp almadığına bakıyor.",
+     "soru": "Müdürün araması gereken unsur hangisidir?",
+     "dogru": "En az bir performans görevi",
+     "yanlis": "Her hafta bir kısa sınav",
+     "dogruSolda": true,
+     "tabela": "En az bir performans görevi",
+     "aciklama": "Her ünite, tema ya da öğrenme alanında en az bir performans görevi verilir; isteğe bağlı değildir."
+    },
+    {
+     "id": "q38",
+     "olay": "Maarif Modeli'ne göre her ünite/tema/öğrenme alanında en az kaç performans görevi verilir?",
+     "soru": "",
+     "dogru": "En az bir",
+     "yanlis": "En az iki",
+     "dogruSolda": false,
+     "tabela": "En az bir",
+     "aciklama": "Her ünite/tema/öğrenme alanında en az bir performans görevi verilir; isteğe bağlı değildir."
+    },
+    {
+     "id": "q22",
+     "olay": "Bir öğretmen, performans görevinin dereceli puanlama anahtarını görev teslim edildikten sonra öğrencilere açıklamaktadır.",
+     "soru": "Okul yöneticisinin bu konudaki doğru yönlendirmesi hangisidir?",
+     "dogru": "Dereceli puanlama anahtarı öğrencilere görevden önce duyurulmalıdır.",
+     "yanlis": "Dereceli puanlama anahtarı yerine yalnız kontrol listesi kullanılmalıdır.",
+     "dogruSolda": true,
+     "tabela": "Değerlendirmede Yöneticinin",
+     "aciklama": "Ölçütleri sonradan açıklamak tarafsızlık gibi görünür. Dereceli puanlama anahtarları öğrencilere önceden duyurulur; sonuçlar geri bildirim için kullanılır.",
+     "yanlisNeden": "Araç değiştirildi: Araç seçimi değil zamanlama sorunu vardır.",
+     "anlat": [
+      "**Değerlendirmede Yöneticinin Sorumluluğu**\n\n• Ölçme araçlarının öğrenme çıktılarıyla uyumunun zümrelerde kontrolü.\n• Dereceli puanlama anahtarlarının öğrencilere **önceden** duyurulması.\n• Sonuçların öğrenci, veli ve öğretmen için **geri bildirim** olarak kullanılması; tek başına sıralama aracı yapılmaması."
+     ]
+    },
+    {
+     "id": "q27",
+     "olay": "I. Geliştirici (biçimlendirici) değerlendirme esastır.\nII. Programlarda bu bölümün adı \"öğrenme kanıtları\"dır.\nIII. Sonuçlar öncelikle öğrencileri sıralamak için kullanılır.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'nde ölçme ve değerlendirmeyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "Yalnız I",
+     "dogruSolda": true,
+     "tabela": "Değerlendirmede Yöneticinin",
+     "aciklama": "Sonuçlar geri bildirim için kullanılır; tek başına sıralama aracı yapılmaz."
+    },
+    {
+     "id": "q28",
+     "olay": "Bir okul müdürü, öğretmenlerin performans görevlerinde kullandığı dereceli puanlama anahtarlarının (rubriklerin) öğrencilere duyurulma zamanını belirlemek istemektedir.",
+     "soru": "Okul yöneticisinin ölçme-değerlendirmedeki sorumluluklarına göre rubriklerin öğrencilere duyurulması gereken zaman hangisidir?",
+     "dogru": "Çalışmaya başlamadan önce",
+     "yanlis": "Dönem sonunda toplu olarak",
+     "dogruSolda": true,
+     "tabela": "Çalışmaya başlamadan önce",
+     "aciklama": "Rubrikler öğrencilere önceden duyurulur; öğrenci neyle değerlendirileceğini baştan bilir."
+    },
+    {
+     "id": "q11",
+     "olay": "Bir öğretmen, öğrencilere verdiği ifadeleri 3×3, 3×4 veya 4×4'lük kutulara kategorilerine göre yerleştirmelerini istemiş ve bu yolla öğrencilerin kavramlar arasındaki ilişkileri ne ölçüde kurabildiğini belirlemiştir.",
+     "soru": "Öğretmenin kullandığı ölçme aracı hangisidir?",
+     "dogru": "Yapılandırılmış grid",
+     "yanlis": "Tanılayıcı dallanmış ağaç",
+     "dogruSolda": false,
+     "tabela": "Yapılandırılmış grid",
+     "aciklama": "Dallanmış ağaç doğru-yanlış yollarıyla kavram yanılgısını, kelime ilişkilendirme bilişsel yapıyı ölçer; kutulara yerleştirme yapılandırılmış griddir.",
+     "yanlisNeden": "Benzer araç: Dallanmış ağaç doğru-yanlış yollarıyla ilerler.",
+     "anlat": [
+      "**Diğer Ölçme Araçları**\n\n• **Yapılandırılmış grid**: Öğrenciye bir dizi veri, ifade ya da soru verilir; öğrenci bunları **kutulara (3×3, 3×4, 4×4)** kategorilere göre **sınıflandırır veya yerleştirir**. Bilgiyi düzenleme, ilişkilendirme ve analiz etmeyi ölçer\n• **Tanılayıcı dallanmış ağaç**: Birbirine bağlı **doğru-yanlış** maddelerinden oluşur; öğrencinin izlediği yol **kavram yanılgılarını** gösterir"
+     ]
+    },
+    {
+     "id": "q21",
+     "olay": "Bir öğretmen, birbirine bağlı doğru-yanlış maddelerinden oluşan bir araç uygulamaktadır. Öğrencinin yanıtlarına göre izlediği yol, hangi kavram yanılgısına sahip olduğunu göstermektedir.",
+     "soru": "Bu ölçme aracı hangisidir?",
+     "dogru": "Tanılayıcı dallanmış ağaç",
+     "yanlis": "Dereceli puanlama anahtarı",
+     "dogruSolda": true,
+     "tabela": "Tanılayıcı dallanmış ağaç",
+     "aciklama": "Grid de sınıflandırmaya dayalı bir yeni nesil araç olduğu için karıştırılır. Dallanan doğru-yanlış yolu ve kavram yanılgısı tanılayıcı dallanmış ağaçtır.",
+     "yanlisNeden": "Araç karıştırıldı: Performansı düzeylerle puanlar."
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Diğer Ölçme Araçları",
+   "alt": "Ortak Metin'de Sayılan Öğrenme Kanıtları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q25",
+     "olay": "Öğrencilere bir dizi kavram ve ifade veriliyor; öğrenciler bunları 3×3'lük kutulara belirlenen kategorilere göre yerleştiriyor.",
+     "soru": "Bu ölçme aracı hangisidir?",
+     "dogru": "Yapılandırılmış grid",
+     "yanlis": "Tanılayıcı dallanmış ağaç",
+     "dogruSolda": true,
+     "tabela": "Yapılandırılmış grid",
+     "aciklama": "Kutulara sınıflandırma ve yerleştirme yapılandırılmış gridin ayırt edici özelliğidir."
+    },
+    {
+     "id": "q40",
+     "olay": "Öğrencinin birbirine bağlı doğru-yanlış maddelerinden geçerek ilerlediği ve izlediği yolun kavram yanılgılarını gösterdiği ölçme aracı hangisidir?",
+     "soru": "",
+     "dogru": "Tanılayıcı dallanmış ağaç",
+     "yanlis": "Dereceli puanlama anahtarı",
+     "dogruSolda": false,
+     "tabela": "Tanılayıcı dallanmış ağaç",
+     "aciklama": "Tanılayıcı dallanmış ağaç doğru-yanlış maddeleri ve izlenen yol üzerinden kavram yanılgılarını gösterir."
+    },
+    {
+     "id": "q26",
+     "olay": "Bir öğretmen öğrencilerden \"enerji\" kavramıyla ilgili akıllarına gelen kelimeleri yazmalarını istiyor ve bu kelimelerden öğrencilerin kavramlar arasında kurduğu bağları çıkarıyor.",
+     "soru": "Öğretmenin kullandığı araç hangisidir?",
+     "dogru": "Kelime ilişkilendirme testi",
+     "yanlis": "Tanılayıcı dallanmış ağaç",
+     "dogruSolda": true,
+     "tabela": "Kelime ilişkilendirme testi",
+     "aciklama": "Anahtar kavramdan çağrışım yazdırıp bilişsel yapıyı ortaya çıkaran araç kelime ilişkilendirme testidir.",
+     "anlat": [
+      "**Diğer Ölçme Araçları**\n\n• **Kelime ilişkilendirme testi**: Öğrenci bir **anahtar kavramla** ilgili aklına gelen kelimeleri yazar; **bilişsel yapıyı** ve kavramlar arası bağları gösterir\n• **Kontrol listesi**: Davranışın **olup olmadığını** (var-yok) işaretler\n• **Dereceli puanlama anahtarı**: Performansı ölçütlere göre **düzeylerle** puanlar"
+     ]
+    },
+    {
+     "id": "q33",
+     "olay": "Bir öğretmen, öğrencilerin deney sırasında güvenlik gözlüğü takıp takmadığını yalnızca \"var\" ya da \"yok\" olarak işaretlemektedir.",
+     "soru": "Öğretmenin kullandığı ölçme aracı hangisidir?",
+     "dogru": "Kontrol listesi",
+     "yanlis": "Yapılandırılmış grid",
+     "dogruSolda": true,
+     "tabela": "Kontrol listesi",
+     "aciklama": "Davranışın olup olmadığını (var-yok) işaretleyen araç kontrol listesidir; dereceli puanlama anahtarı performansı düzeylerle puanlar."
+    },
+    {
+     "id": "q12",
+     "olay": "Bir öğretmen, birbirine bağlı doğru-yanlış maddelerinden oluşan bir ölçme aracıyla öğrencilerinin kavram yanılgılarını ortaya çıkarmayı amaçlamaktadır.",
+     "soru": "Öğretmenin kullandığı ölçme aracı hangisidir?",
+     "dogru": "Tanılayıcı dallanmış ağaç",
+     "yanlis": "Dereceli puanlama anahtarı",
+     "dogruSolda": true,
+     "tabela": "Tanılayıcı dallanmış ağaç",
+     "aciklama": "Dereceli puanlama anahtarı performansı düzeylerle puanlar; dallanan doğru-yanlış yolu tanılayıcı dallanmış ağaçtır.",
+     "yanlisNeden": "Benzer araç: Dereceli puanlama anahtarı performans puanlar.",
+     "anlat": [
+      "**Diğer Ölçme Araçları**\n\nBak hocam: Kutulara yerleştirme ve 3×3, 3×4, 4×4 geçiyorsa cevap **yapılandırılmış grid**; dallanan doğru-yanlış yolu varsa **tanılayıcı dallanmış ağaçtır**."
+     ]
+    },
+    {
+     "id": "q18",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde çeşitli öğrenme kanıtları sayılmaktadır.",
+     "soru": "Hangisi bu öğrenme kanıtları arasında yer almaz?",
+     "dogru": "Okul gelişim planı",
+     "yanlis": "Mezun anketleri",
+     "dogruSolda": true,
+     "tabela": "Okul gelişim planı",
+     "aciklama": "Ortak Metin portfolyo, ödev, proje, performans görevi, sunum, kontrol listesi, sınav, gözlem ve görüşme formları, öğrenci anketleri, rol yapma, grup çalışması, ölçekler, mezun anketleri, sınıf içi tartışmalar, öz/akran/grup değerlendirmeleri ve yansıtma yazılarını sayar. Okul gelişim planı bir öğrenme kanıtı değildir.",
+     "yanlisNeden": "Doğru bilgi: Mezun anketleri kanıttır; şaşırtıcı göründüğü için seçilir.",
+     "anlat": [
+      "**Ortak Metin'de Sayılan Öğrenme Kanıtları**\n\nOrtak Metin, öğretmenin öğrenci performansını belirlemek için **birden fazla kanıta** ihtiyaç duyduğunu söyler ve şunları sayar: **öğrenci portfolyoları, ödevler, projeler, performans görevleri, sunumlar, kontrol listeleri, sınavlar, gözlem ve görüşme formları, öğrenci anketleri, rol yapma, grup çalışması, ölçekler, mezun anketleri, sınıf içi tartışmalar, öz/akran/grup değerlendirmeleri, yansıtma yazıları.**"
+     ]
+    },
+    {
+     "id": "q16",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde öğrenme kanıtlarının öğretim sürecinin farklı aşamalarında kullanıldığı belirtilmektedir.",
+     "soru": "Bu aşamalar hangisinde doğru olarak verilmiştir?",
+     "dogru": "Öğretimin planlanması, tasarımı ve uygulanması",
+     "yanlis": "Planlama ve raporlama",
+     "dogruSolda": true,
+     "tabela": "Ortak Metin'de Sayılan",
+     "aciklama": "Öğrenme kanıtları planlama (araç seçme, ölçüt belirleme), tasarım (araç tasarlama) ve uygulama (veri toplama, analiz, geri bildirim, iyileştirme) aşamalarında kullanılabilir.",
+     "yanlisNeden": "Öğe değiştirildi: Tasarım ve uygulama yerine raporlama yazılmış.",
+     "anlat": [
+      "**Ortak Metin'de Sayılan Öğrenme Kanıtları**\n\nÖğrenme kanıtları üç aşamada kullanılır:\n• **Planlama**: Ölçme aracını seçme, performans ölçütlerini belirleme\n• **Tasarım**: Ölçme ve değerlendirme araçlarını tasarlama\n• **Uygulama**: Veri toplama, analiz, geri bildirim, tasarımı güncelleme, sürekli iyileştirme"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y5",
+   "ad": "5. Ortak Metin'de Sayılan Öğrenme Kanıtları",
+   "alt": "Performans Görevi ve Dikkat Edilecek Hususlar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q36",
+     "olay": "Öğrenme kanıtlarının kullanıldığı aşamalardan birinde veri toplama, analiz, geri bildirim, tasarımı güncelleme ve sürekli iyileştirme yapılır.",
+     "soru": "Bu aşama hangisidir?",
+     "dogru": "Uygulama",
+     "yanlis": "Planlama",
+     "dogruSolda": true,
+     "tabela": "Uygulama",
+     "aciklama": "Öğrenme kanıtları planlama, tasarım ve uygulama aşamalarında kullanılır; veri toplama ve geri bildirim uygulama aşamasıdır."
+    },
+    {
+     "id": "q05",
+     "olay": "Bir öğretmen, ünite planını hazırlarken vermesi gereken performans görevi sayısını belirlemektedir.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre her ünite, tema ya da öğrenme alanında verilmesi esas olan en az performans görevi sayısı hangisidir?",
+     "dogru": "Bir",
+     "yanlis": "Hiç gerekmez",
+     "dogruSolda": true,
+     "tabela": "Bir",
+     "aciklama": "Her ünite, tema ya da öğrenme alanında en az bir performans görevi verilmesi esastır.",
+     "yanlisNeden": "Performans görevi esastır, gerekmez denemez.",
+     "anlat": [
+      "**Performans Görevi ve Dikkat Edilecek Hususlar**\n\n• **Her ünite/tema/öğrenme alanında en az bir performans görevi** verilmesi ve uygulanması esastır.\n• Performans görevleri **mümkün olduğunca sınıf ortamında** yapılacak şekilde yapılandırılmıştır.\n• Performans görevi **gerçek hayatla ilişkili**, **bilginin transferine** imkân veren, öğrenci için **anlamlı ve ilgi çekici**, bireysel ilgi ve ihtiyaca göre **farklılaşabilen** olmalıdır."
+     ]
+    },
+    {
+     "id": "q13",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde performans görevlerinin nasıl yapılandırılacağı açıklanmaktadır.",
+     "soru": "Ortak Metin'e göre performans görevleri mümkün olduğunca hangisinde yapılacak şekilde yapılandırılmıştır?",
+     "dogru": "Sınıf ortamında",
+     "yanlis": "Evde, aile gözetiminde",
+     "dogruSolda": true,
+     "tabela": "Sınıf ortamında",
+     "aciklama": "Ortak Metin süreç değerlendirmelerinin ve özellikle performans görevlerinin mümkün olduğunca sınıf ortamında yapılacak şekilde yapılandırıldığını belirtir.",
+     "yanlisNeden": "Ödev çağrışımı: Ev ödevi gibi düşünülür."
+    },
+    {
+     "id": "q14",
+     "olay": "Bir öğretmen, hazırladığı performans görevinin Ortak Metin'deki ölçütleri karşılayıp karşılamadığını incelemektedir.",
+     "soru": "Hangisi Ortak Metin'de performans görevlerinin taşıması gereken özellikler arasında sayılmaz?",
+     "dogru": "Yalnızca bilgi düzeyindeki hatırlamayı ölçmesi",
+     "yanlis": "Öğrenci için anlamlı ve ilgi çekici olması",
+     "dogruSolda": true,
+     "tabela": "Performans Görevi ve Dikkat",
+     "aciklama": "Performans görevleri gerçek hayatla ilişkili, transfere imkân veren, anlamlı ve ilgi çekici, farklılaşabilen görevlerdir. Yalnız hatırlamayı ölçmek performans görevinin amacına aykırıdır.",
+     "yanlisNeden": "Doğru bilgi: Anlamlı ve ilgi çekicidir."
+    },
+    {
+     "id": "q24",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre hangisi bir performans görevinde aranan özelliklerden biri değildir?",
+     "soru": "",
+     "dogru": "Bütün öğrenciler için tek tip ve değişmez olması",
+     "yanlis": "Öğrenci için anlamlı ve ilgi çekici olması",
+     "dogruSolda": true,
+     "tabela": "Performans Görevi ve Dikkat",
+     "aciklama": "Performans görevi bireysel ilgi ve ihtiyaca göre farklılaşabilmelidir; tek tip olması beklenmez."
+    },
+    {
+     "id": "q34",
+     "olay": "Ortak Metin'e göre performans görevleriyle ilgili hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Mümkün olduğunca sınıf dışında, ev ödevi olarak yapılacak şekilde yapılandırılmıştır.",
+     "yanlis": "Gerçek hayatla ilişkili ve bilginin transferine imkân veren nitelikte olmalıdır.",
+     "dogruSolda": true,
+     "tabela": "Performans Görevi ve Dikkat",
+     "aciklama": "Performans görevleri mümkün olduğunca sınıf ortamında yapılacak şekilde yapılandırılmıştır."
+    },
+    {
+     "id": "q17",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde performansa dayalı ölçme ve değerlendirme faaliyetlerinde dijital teknolojilerden yararlanılabileceği belirtilmektedir.",
+     "soru": "Ortak Metin'de bu amaçla kullanılabileceği belirtilen dijital teknolojiler hangisinde verilmiştir?",
+     "dogru": "Simülasyon, senaryo oluşturma, eğitsel oyun",
+     "yanlis": "Sesli kitap, alt yazılı video, ekran okuyucu",
+     "dogruSolda": false,
+     "tabela": "Performans Görevi ve Dikkat",
+     "aciklama": "Ortak Metin dijital teknolojilerin ölçmede kullanılmasını bir gereklilik olarak görür; performansa dayalı ölçmede simülasyon, senaryo oluşturma ve eğitsel oyun örneklerini verir. Sesli kitap ve ekran okuyucu destekleme örnekleridir.",
+     "yanlisNeden": "Bölüm karıştırıldı: Destekleme örnekleridir.",
+     "anlat": [
+      "**Performans Görevi ve Dikkat Edilecek Hususlar**\n\n• Ölçme araçları öğrenme çıktılarının **süreç bileşenlerini yoklayacak** şekilde **aşamalı** olmalıdır.\n• Değerlendirme ölçütleri açıkça tanımlanır; araçlar **adil** uygulanır; öğrencinin sürece **aktif katılımı** sağlanır.",
+      "**Performans Görevi ve Dikkat Edilecek Hususlar**\n\n• **Öz değerlendirme** için öğretmen, öğrencinin çıktının amacını ve ölçütlerini anlamasına, ölçütleri **öğretmenle birlikte belirlemesine** yardım eder. Paydaşlar **öz düzenlemeyi** desteklemek için yansıtıcı uygulamalara katılır.\n• Dijital teknolojiler bir **gerekliliktir**; performansa dayalı ölçmede **simülasyon, senaryo oluşturma, eğitsel oyun** kullanılabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y6",
+   "ad": "6. Performans Görevi ve Dikkat Edilecek Hususlar",
+   "alt": "Raporlama",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q37",
+     "olay": "Bir öğretmen, öğretim programında verilen ölçme örneklerini kullanmak yerine kendi sınıfına uygun ölçme araçları hazırlamıştır.",
+     "soru": "Ortak Metin'e göre bu uygulama ile ilgili hangisi doğrudur?",
+     "dogru": "Örnekler bağlayıcı değildir; öğretmenin kendi uygulaması teşvik edilir.",
+     "yanlis": "Programdaki ölçme örnekleri bağlayıcıdır; değiştirilemez",
+     "dogruSolda": false,
+     "tabela": "Performans Görevi ve Dikkat",
+     "aciklama": "Programdaki ölçme örnekleri bağlayıcı değildir; öğretmenin kendi belirlediği uygulamaları kullanması teşvik edilir.",
+     "anlat": [
+      "**Performans Görevi ve Dikkat Edilecek Hususlar**\n\n• Programdaki ölçme örnekleri bağlayıcı değildir; öğretmenin **kendi belirlediği uygulamaları** kullanması teşvik edilir."
+     ]
+    },
+    {
+     "id": "q19",
+     "olay": "Bir okul müdürü, öğretmenlerin velilere gönderdiği ölçme ve değerlendirme raporlarını incelemektedir.",
+     "soru": "Ortak Metin'e göre ölçme ve değerlendirme raporlarıyla ilgili hangisi yanlıştır?",
+     "dogru": "Raporlar yalnızca öğrencinin aldığı puanı içermelidir",
+     "yanlis": "Raporlar öğrencinin güçlü ve zayıf yönlerini yansıtmalıdır",
+     "dogruSolda": true,
+     "tabela": "Raporlama",
+     "aciklama": "Ortak Metin yalnızca sonuç odaklı rapor yerine güçlü-zayıf yönleri, gelişim alanlarını, potansiyeli ve gelişim önerilerini içeren anlaşılır raporlar önerir.",
+     "yanlisNeden": "Doğru bilgi: Güçlü ve zayıf yönleri yansıtır.",
+     "anlat": [
+      "**Raporlama**\n\n• Raporlama **adil, açık, anlaşılır ve bilgilendirici** olmalı; öğrencinin **güçlü ve zayıf yönlerini**, gelişim alanlarını ve **potansiyelini** yansıtmalıdır.\n• Yalnızca sonuç değil, öğrencinin **nasıl gelişebileceğine dair öneriler** içeren raporlar hazırlanabilir; raporlar **ünite/tema/öğrenme alanı bazında** paylaşılabilir.\n• Raporlar karmaşık terimlerden kaçınır; paydaşlar başarı ölçütlerine erişebilmelidir."
+     ]
+    },
+    {
+     "id": "q15",
+     "olay": "Bir veli, çocuğunun hem ülke genelindeki diğer öğrencilere göre durumunu hem de yıllar içindeki kişisel gelişimini nesnel olarak görmek istemektedir.",
+     "soru": "Ortak Metin'e göre bu ihtiyacı karşılayacak raporlama sistemi hangisidir?",
+     "dogru": "Norm referanslı raporlama sistemi",
+     "yanlis": "Ölçüt referanslı raporlama",
+     "dogruSolda": true,
+     "tabela": "Raporlama",
+     "aciklama": "Ortak Metin norm referanslı raporlama sisteminin öğrencinin ülke çapında diğer öğrencilere göre durumunu ve yıllara göre kişisel gelişimini gösterecek objektif bilgi sağlayacağını belirtir.",
+     "yanlisNeden": "Zıt yaklaşım: Ölçüt referanslı, başkalarına göre değil ölçüte göredir.",
+     "anlat": [
+      "**Raporlama**\n\n• **Norm referanslı raporlama sistemi:** hem öğrencinin **ülke çapında diğer öğrencilere göre** durumunu hem de **yıllara göre kişisel gelişimini** gösterecek objektif bilgi sağlar.\nSakın düşme: Ülke geneliyle karşılaştırma ve yıllara göre gelişim birlikte geçiyorsa cevap **norm referanslı raporlamadır**."
+     ]
+    },
+    {
+     "id": "q35",
+     "olay": "Hem öğrencinin ülke çapında diğer öğrencilere göre durumunu hem de yıllara göre kişisel gelişimini gösteren raporlama sistemi hangisidir?",
+     "soru": "",
+     "dogru": "Norm referanslı raporlama sistemi",
+     "yanlis": "Ölçüt referanslı raporlama",
+     "dogruSolda": false,
+     "tabela": "Raporlama",
+     "aciklama": "Norm referanslı raporlama sistemi ülke çapındaki konumu ve yıllara göre kişisel gelişimi birlikte gösterir."
+    },
+    {
+     "id": "q08",
+     "olay": "Bir öğretmen, ölçme sonuçlarını öğrencileri sıralamak için değil; öğrenme eksiklerini belirleyip gidermek ve öğretimi iyileştirmek için kullanmaktadır.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'nde esas alınan değerlendirme yaklaşımı hangisidir?",
+     "dogru": "Geliştirici (biçimlendirici) değerlendirme",
+     "yanlis": "Düzey belirleyici (özetleyici) değerlendirme",
+     "dogruSolda": true,
+     "tabela": "Raporlama",
+     "aciklama": "Dönem sonu sınavları akla gelir; model süreç içinde geri bildirime dayanan geliştirici değerlendirmeyi esas alır.",
+     "yanlisNeden": "Zıt yaklaşım: Özetleyici değerlendirme dönem sonudur.",
+     "anlat": [
+      "**Raporlama**\n\n**Geri bildirimin niteliği:** Geri bildirim **yargılayıcı olmayan ve motive edici** olmalıdır; \"Bu çok kötü olmuş\" yerine eksik yön ve nasıl geliştirileceği söylenir. Öğrencinin **öz değerlendirme** yapması teşvik edilir. Ölçme-değerlendirme **sürekli ve geliştirici (biçimlendirici)** olup yalnız dönem sonu sınavına dayanmaz."
+     ]
+    },
+    {
+     "id": "q42",
+     "olay": "Bir okul müdürü, öğretmenlerin değerlendirmeyi yalnızca dönem sonu sınavlarıyla yapmalarının öğrenmeyi iyileştirmediğini düşünmektedir.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli öğretim programlarında öğrenmeleri iyileştirmek için benimsenen ölçme-değerlendirme anlayışı hangisidir?",
+     "dogru": "Sürekli ve geliştirici (biçimlendirici) değerlendirme",
+     "yanlis": "Yalnız akran değerlendirmesine dayalı değerlendirme",
+     "dogruSolda": true,
+     "tabela": "Raporlama",
+     "aciklama": "Programlarda öğrenmeleri iyileştirmek için sürekli, geliştirici (biçimlendirici) ölçme ve değerlendirme kullanılmıştır.",
+     "yanlisNeden": "Yalnız akran değerlendirmesi değildir."
+    },
+    {
+     "id": "q43",
+     "olay": "Bir öğretmen, öğrencisinin ödevini değerlendirirken \"Bu çok kötü olmuş\" demek yerine eksik yönleri ve nasıl geliştirebileceğini açıklamıştır.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'nde ölçme-değerlendirmede verilen geri bildirim hangisi gibi olmalıdır?",
+     "dogru": "Yargılayıcı olmayan ve motive edici",
+     "yanlis": "Yargılayıcı ve not odaklı",
+     "dogruSolda": true,
+     "tabela": "Raporlama",
+     "aciklama": "Geri bildirimler yargılayıcı tutumdan uzak ve motive edici olmalı; öğrencilerin öz değerlendirme yapması teşvik edilmelidir.",
+     "yanlisNeden": "Yargılayıcı ve not odaklı olmamalıdır."
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

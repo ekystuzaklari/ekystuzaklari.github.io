@@ -1,0 +1,291 @@
+{
+ "konu": "eb-b1",
+ "ad": "Klasik Yönetim Kuramları",
+ "alt": "10 anlatım, 22 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Klasik Kuramın Genel Özellikleri",
+   "alt": "Bilimsel Yönetim: Frederick W. Taylor",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q17",
+     "olay": "Klasik yönetim kuramları, Hawthorne araştırmalarından sonra özellikle neoklasik kuramcılar tarafından eleştirilmiştir.",
+     "soru": "Bu kuramlara yöneltilen temel eleştiri hangisidir?",
+     "dogru": "İnsan faktörünü ve informal yapıyı ihmal etmeleri",
+     "yanlis": "İnsan faktörünü abartıp yapıyı ihmal etmeleri",
+     "dogruSolda": false,
+     "tabela": "Klasik Kuramın Genel",
+     "aciklama": "Klasik kuramlar verimliliğe odaklanır; eleştiri insanı ve informal yapıyı ihmal etmeleri, örgütü kapalı sistem görmeleridir.",
+     "yanlisNeden": "Tersine çevrildi: Bu, neoklasik kurama yöneltilen eleştiridir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Klasik kuramlar insanı ekonomik varlık sayar; verimlilik ve biçimsel yapı için Taylor iş düzeyine, Fayol üst yönetime, Weber bürokrasiye bakar.",
+      "**Klasik Kuramın Genel Özellikleri**\n\nKlasik yönetim kuramları 19. yüzyıl sonu ile 20. yüzyıl başında, sanayileşmenin etkisiyle ortaya çıktı. Ortak noktaları: örgütü **kapalı bir sistem** olarak görmeleri, **verimlilik** ve **biçimsel yapıya** odaklanmaları, insanı **ekonomik varlık** (\"rasyonel-ekonomik insan\") kabul etmeleridir. **İnsan faktörünü ihmal ettikleri** için eleştirilir."
+     ]
+    },
+    {
+     "id": "q01",
+     "olay": "Seviye: evet\nBir fabrikada yöneticiler işçilerin her hareketini kronometreyle ölçmüş, gereksiz hareketleri ayıklayarak işin standart bir yapılış biçimini belirlemiş ve verimi artıran işçilere parça başı ücret ödemeye başlamıştır.",
+     "soru": "Bu uygulamalar aşağıdaki yönetim yaklaşımlarından hangisine dayanmaktadır?",
+     "dogru": "Bilimsel yönetim",
+     "yanlis": "Bürokrasi kuramı",
+     "dogruSolda": true,
+     "tabela": "Bilimsel yönetim",
+     "aciklama": "Zaman ve hareket etüdü Taylor'ın bilimsel yönetim yaklaşımının temel aracıdır.",
+     "yanlisNeden": "Bürokrasi Weber'in hiyerarşi ve yazılı kurallara dayalı modelidir.",
+     "anlat": [
+      "**Bilimsel Yönetim: Frederick W. Taylor**\n\n• Amaç **iş düzeyinde verimliliği** artırmaktır; \"her işin en iyi tek bir yolu vardır.\"\n• **Zaman ve hareket etüdü**, işin standartlaştırılması, işçinin bilimsel seçimi ve eğitimi, **parça başı ücret**.\n• Planlama ile uygulamanın ayrılması: düşünen yönetim, uygulayan işçi.\n• Katkıda bulunanlar: Gilbreth'ler (hareket etüdü), Gantt (Gantt şeması)."
+     ]
+    },
+    {
+     "id": "q09",
+     "olay": "Bir okul müdürü, sınav evraklarının hazırlanmasında her öğretmenin aynı adımları aynı sırayla izlemesini istemekte ve bunun işi yapmanın tek ve en iyi yolu olduğunu savunmaktadır.",
+     "soru": "Bu müdürün anlayışı aşağıdaki yaklaşımlardan hangisiyle örtüşmektedir?",
+     "dogru": "Bilimsel yönetim",
+     "yanlis": "Sistem yaklaşımı",
+     "dogruSolda": false,
+     "tabela": "Bilimsel yönetim",
+     "aciklama": "Tek en iyi yol arayışı Taylor'ın bilimsel yönetimine aittir. Durumsallık yaklaşımı tek en iyi yol olmadığını savunur.",
+     "yanlisNeden": "Sistem yaklaşımı örgütü açık sistem olarak görür."
+    },
+    {
+     "id": "q14",
+     "olay": "Bir okul müdürü, kayıt işlemlerinde her aşamanın ne kadar sürdüğünü ölçtürmüş, gereksiz adımları çıkararak işlemi herkesin aynı biçimde uyguladığı standart bir sürece dönüştürmüştür.",
+     "soru": "Bu müdürün uygulaması hangisinin anlayışını yansıtmaktadır?",
+     "dogru": "Taylor'ın bilimsel yönetimi",
+     "yanlis": "Fayol'un yönetim süreci",
+     "dogruSolda": true,
+     "tabela": "Taylor'ın bilimsel yönetimi",
+     "aciklama": "Fayol yönetimin süreçlerini anlatır; zaman ve hareket etüdü, işin en iyi yolu Taylor'ın bilimsel yönetimidir.",
+     "yanlisNeden": "Aynı dönemden kuramcı: Fayol yönetimin süreçlerini ve ilkelerini anlatır; iş düzeyine inmez."
+    },
+    {
+     "id": "q18",
+     "olay": "Bir okul müdürü, öğretmenlerin ders hazırlık sürelerini dakika dakika ölçüp her ders için \"en iyi tek yöntemi\" belirlemeye ve herkesin bu yöntemi uygulamasına karar vermiştir.",
+     "soru": "Müdürün bu yaklaşımı aşağıdaki kuramcılardan hangisinin görüşlerini en çok yansıtır?",
+     "dogru": "Frederick Taylor",
+     "yanlis": "Chester Barnard",
+     "dogruSolda": true,
+     "tabela": "Frederick Taylor",
+     "aciklama": "Zaman-hareket etüdü ve \"her işin en iyi tek yolu\" Taylor'ın bilimsel yönetimidir. Fayol yönetime üst kademe gözüyle, Weber örgüt yapısına bakar."
+    },
+    {
+     "id": "q23",
+     "olay": "\"Her işin en iyi tek bir yolu vardır.\" görüşüyle tanınan kuramcı hangisidir?",
+     "soru": "",
+     "dogru": "Taylor",
+     "yanlis": "Gulick",
+     "dogruSolda": true,
+     "tabela": "Taylor",
+     "aciklama": "Bilimsel yönetim kuramının kurucusu Taylor, her işin en iyi tek bir yolu olduğunu savundu."
+    },
+    {
+     "id": "q25",
+     "olay": "Taylor'ın bilimsel yönetim anlayışında, işin nasıl yapılacağına ilişkin kararlar ile işin fiilen yapılması birbirinden ayrılmıştır.",
+     "soru": "Taylor'a göre iş ve sorumluluk hangisinde belirtildiği gibi bölüşülür?",
+     "dogru": "Planlama yönetime, uygulama işçiye aittir",
+     "yanlis": "Planlama ve uygulama işçiye aittir",
+     "dogruSolda": true,
+     "tabela": "Bilimsel Yönetim: Frederick",
+     "aciklama": "Taylor'a göre yönetim işi planlar, işçi uygular; sorumluluk ikisi arasında bölüşülür.",
+     "yanlisNeden": "İkisi de işçiye ait değildir."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Yönetim Süreci: Henri Fayol",
+   "alt": "Bürokrasi: Max Weber",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q03",
+     "olay": "Bir okulda bir öğretmen, aynı konuda hem müdür yardımcısından hem de zümre başkanından birbiriyle çelişen talimatlar almakta ve hangisini uygulayacağını bilememektedir.",
+     "soru": "Bu durum Fayol'un aşağıdaki yönetim ilkelerinden hangisine aykırıdır?",
+     "dogru": "Emir-komuta birliği",
+     "yanlis": "Yönetim birliği",
+     "dogruSolda": false,
+     "tabela": "Emir-komuta birliği",
+     "aciklama": "Emir-komuta birliği, bir çalışanın yalnız bir amirden emir almasıdır.",
+     "yanlisNeden": "Yönetim birliği aynı amaçlı faaliyetlerin tek plan ve tek yönetici altında toplanmasıdır.",
+     "anlat": [
+      "**Yönetim Süreci: Henri Fayol**\n\nYönetime **üst kademe yöneticisi** gözüyle bakar; yönetimi evrensel bir süreç olarak tanımlar. **14 yönetim ilkesi** geliştirmiştir:\n• İş bölümü, yetki ve sorumluluk, disiplin, **emir birliği**, **yönetim birliği**, kişisel çıkarların genel çıkara bağlılığı, personelin ücretlendirilmesi, merkezîleşme, **hiyerarşi (basamaklar zinciri)**, düzen, eşitlik, personelin görevde kalıcılığı, girişimcilik (inisiyatif), **birlik ruhu**.",
+      "**Yönetim Süreci: Henri Fayol**\n\n**İki \"birlik\" ilkesi** **Emir birliği:** Her çalışan yalnızca **bir amirden** emir alır. **Yönetim birliği:** Aynı amaca yönelik faaliyetler **tek bir plan ve tek bir yönetici** altında toplanır."
+     ]
+    },
+    {
+     "id": "q04",
+     "olay": "Bir ilçede okulların yaz okulu, telafi ve yetiştirme kursu gibi aynı amaca yönelik bütün çalışmaları tek bir eylem planında birleştirilmiş ve tek bir koordinatörün yönetimine verilmiştir.",
+     "soru": "Bu uygulama Fayol'un aşağıdaki ilkelerinden hangisiyle açıklanabilir?",
+     "dogru": "Yönetim birliği",
+     "yanlis": "Emir-komuta birliği",
+     "dogruSolda": true,
+     "tabela": "Yönetim birliği",
+     "aciklama": "Bu tanım yönetim birliğidir. Emir-komuta birliği ise kişiyle ilgilidir: bir çalışan, bir amir.",
+     "yanlisNeden": "Emir-komuta birliği çalışan-amir ilişkisidir."
+    },
+    {
+     "id": "q15",
+     "olay": "Bir okulda her öğretmenin yalnızca bağlı olduğu müdür yardımcısından talimat alması, diğer yöneticilerin öğretmenlere doğrudan görev vermemesi kuralı getirilmiştir.",
+     "soru": "Bu kural aşağıdaki yönetim ilkelerinden hangisinin gereğidir?",
+     "dogru": "Emir birliği",
+     "yanlis": "Yönetim birliği",
+     "dogruSolda": false,
+     "tabela": "Emir birliği",
+     "aciklama": "Yönetim birliği aynı amaca yönelik işlerin tek plan ve tek yönetici altında toplanmasıdır; tek amirden emir almak emir birliğidir.",
+     "yanlisNeden": "Ortak kelime tuzağı: \"Birlik\" kelimesi ortak; yönetim birliği aynı amaçlı işlerin tek plan altında toplanmasıdır."
+    },
+    {
+     "id": "q19",
+     "olay": "Bir okulda bir öğretmene aynı gün hem müdür yardımcısı hem de zümre başkanı birbiriyle çelişen iki ayrı talimat vermiş, öğretmen ne yapacağını bilememiştir.",
+     "soru": "Bu durum Fayol'un aşağıdaki yönetim ilkelerinden hangisinin ihlalidir?",
+     "dogru": "Emir birliği",
+     "yanlis": "Yönetim birliği",
+     "dogruSolda": true,
+     "tabela": "Emir birliği",
+     "aciklama": "Emir birliği \"her çalışan tek amirden emir alır\" demektir. Yönetim birliği ise aynı amaçlı işlerin tek plan ve tek yönetici altında toplanmasıdır."
+    },
+    {
+     "id": "q08",
+     "olay": "Max Weber'in ideal bürokrasi modeline göre hangisi bürokratik örgütün özelliklerinden biri değildir?",
+     "soru": "",
+     "dogru": "Kişisel ve duygusal ilişkiler",
+     "yanlis": "Liyakate dayalı kariyer",
+     "dogruSolda": false,
+     "tabela": "Bürokrasi: Max Weber",
+     "aciklama": "Bürokraside ilişkiler kişisel değildir, nesneldir; kurallar herkese aynı uygulanır.",
+     "yanlisNeden": "Liyakat bürokratik özelliktir.",
+     "anlat": [
+      "**Bürokrasi: Max Weber**\n\nWeber, ideal örgüt modeli olarak **bürokrasiyi** tanımladı. Bürokrasinin özellikleri:\n• **Hiyerarşi** (yetki basamakları), **iş bölümü ve uzmanlaşma**, **yazılı kurallar**, **kişisel olmayan (gayrişahsi) ilişkiler**, **liyakate** dayalı atama ve yükselme, kayıtların yazılı tutulması, örgüt ile kişisel mülkiyetin ayrılması."
+     ]
+    },
+    {
+     "id": "q07",
+     "olay": "Weber'e göre bürokratik bir örgütte yöneticinin emirlerine uyulmasının temel dayanağı onun kişisel özellikleri ya da gelenekler değil, yasalarla belirlenmiş makamıdır.",
+     "soru": "Bu açıklama Weber'in aşağıdaki otorite türlerinden hangisini tanımlamaktadır?",
+     "dogru": "Yasal-ussal otorite",
+     "yanlis": "Geleneksel otorite",
+     "dogruSolda": true,
+     "tabela": "Yasal-ussal otorite",
+     "aciklama": "Bürokrasi kurallara ve yasalara dayanan yasal-ussal otoritenin örgütlenme biçimidir.",
+     "yanlisNeden": "Geleneksel otorite gelenek ve göreneklere dayanır.",
+     "anlat": [
+      "**Bürokrasi: Max Weber**\n\n• Weber'e göre **otorite** üç türlüdür: **geleneksel**, **karizmatik**, **yasal-ussal (rasyonel)**. Bürokrasi yasal-ussal otoriteye dayanır.\n• Bürokrasinin olumsuz sonuçları (**bürokratik aksaklıklar**): kırtasiyecilik, katılık, araçların amaç hâline gelmesi (Merton)."
+     ]
+    },
+    {
+     "id": "q10",
+     "olay": "Bir okulda öğretmenler, müdürün makamından ya da okulun geleneklerinden çok onun olağanüstü kişisel özelliklerine, vizyonuna ve etkileyiciliğine bağlılık duymaktadır.",
+     "soru": "Weber'e göre bu müdürün dayandığı otorite türü hangisidir?",
+     "dogru": "Karizmatik otorite",
+     "yanlis": "Geleneksel otorite",
+     "dogruSolda": false,
+     "tabela": "Karizmatik otorite",
+     "aciklama": "Weber'e göre karizmatik otorite liderin olağanüstü kişisel niteliklerine duyulan bağlılığa dayanır.",
+     "yanlisNeden": "Geleneksel otorite geleneklere dayanır."
+    },
+    {
+     "id": "q13",
+     "olay": "I. Fayol - Yönetim süreci ve 14 ilke\nII. Weber - Bürokrasi ve otorite türleri\nIII. Taylor - Hawthorne araştırmaları",
+     "soru": "Yukarıdaki eşleştirmelerden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "Yalnız I",
+     "dogruSolda": true,
+     "tabela": "Bürokrasi: Max Weber",
+     "aciklama": "III yanlıştır: Hawthorne araştırmaları Elton Mayo ve arkadaşlarına aittir ve neoklasik kuramın başlangıcıdır.",
+     "yanlisNeden": "II de doğrudur."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Bürokrasi: Max Weber",
+   "alt": "Gulick ve Urwick, Sık sorulan iki ayrıntı",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q16",
+     "olay": "Bir okulda öğretmenlerin müdürün kararlarına uymasının nedeni, bu kararların mevzuata dayanması ve müdürün yasal yollarla göreve atanmış olmasıdır.",
+     "soru": "Weber'e göre bu durum aşağıdaki otorite türlerinden hangisine örnektir?",
+     "dogru": "Yasal-ussal (rasyonel) otorite",
+     "yanlis": "Geleneksel ve yasal otoritenin bileşimi",
+     "dogruSolda": true,
+     "tabela": "Bürokrasi: Max Weber",
+     "aciklama": "Karizmatik otorite liderin kişisel çekiciliğine dayanır; bürokrasi kurallara dayanan yasal-ussal otoriteye dayanır.",
+     "yanlisNeden": "İki tür birleştirildi: Weber bürokrasiyi saf yasal-ussal otoriteye bağlar."
+    },
+    {
+     "id": "q20",
+     "olay": "I. Yazılı kurallar\nII. Kişisel olmayan (gayrişahsi) ilişkiler\nIII. Liyakate dayalı atama ve yükselme\nIV. Karizmatik otoriteye dayanma",
+     "soru": "Yukarıdakilerden hangileri Weber'in bürokrasi modelinin özelliklerindendir?",
+     "dogru": "I, II ve III",
+     "yanlis": "I, III ve IV",
+     "dogruSolda": true,
+     "tabela": "Bürokrasi: Max Weber",
+     "aciklama": "Bürokrasi yasal-ussal (rasyonel) otoriteye dayanır, karizmatik otoriteye değil."
+    },
+    {
+     "id": "q21",
+     "olay": "Bir vatandaş, okuldan basit bir belge almak için yedi ayrı masaya imza için gönderiliyor; görevliler kurala uymayı işin amacından daha önemli görüyor.",
+     "soru": "Bürokraside araçların amaç hâline gelmesini vurgulayan düşünür hangisidir?",
+     "dogru": "Merton",
+     "yanlis": "Taylor",
+     "dogruSolda": false,
+     "tabela": "Merton",
+     "aciklama": "Bürokrasiyi tanımlayan Weber'dir; bürokratik aksaklıkları, özellikle araçların amaçlaşmasını vurgulayan Merton'dur."
+    },
+    {
+     "id": "q22",
+     "olay": "Weber'e göre bürokratik örgütün dayandığı otorite türü hangisidir?",
+     "soru": "",
+     "dogru": "Yasal-ussal (rasyonel) otorite",
+     "yanlis": "Ödüllendirici otorite",
+     "dogruSolda": true,
+     "tabela": "Bürokrasi: Max Weber",
+     "aciklama": "Weber otoriteyi geleneksel, karizmatik ve yasal-ussal olarak üçe ayırır; bürokrasi yasal-ussal otoriteye dayanır."
+    },
+    {
+     "id": "q24",
+     "olay": "Weber'e göre bürokrasi hangi otorite türüne dayanır?",
+     "soru": "",
+     "dogru": "Yasal-ussal otorite",
+     "yanlis": "Geleneksel otorite",
+     "dogruSolda": false,
+     "tabela": "Yasal-ussal otorite",
+     "aciklama": "Bürokrasi yazılı kurallara dayanan yasal-ussal otoriteye dayanır."
+    },
+    {
+     "id": "q12",
+     "olay": "Klasik yönetim kuramları örgütü; parçaları önceden belirlenmiş görevleri yerine getiren, insanı bir dişli gibi gören ve verimliliği esas alan bir yapı olarak ele alır.",
+     "soru": "Bu bakış açısı aşağıdaki benzetmelerden hangisiyle en iyi şekilde ifade edilir?",
+     "dogru": "Bir makine",
+     "yanlis": "Bir pazar",
+     "dogruSolda": false,
+     "tabela": "Bir makine",
+     "aciklama": "Klasik kuram örgütü verimlilik, iş bölümü ve kurallarla işleyen bir makine gibi görür.",
+     "yanlisNeden": "Pazar benzetmesi klasik kurama ait değildir.",
+     "anlat": [
+      "**Gulick ve Urwick**\n\n• **POSDCORB** ile yönetim süreçlerini açıkladılar.\n• **Denetim alanı (kontrol genişliği):** Bir yöneticinin etkili biçimde yönetebileceği astların sınırlı olduğunu vurguladılar.",
+      "**Sık sorulan iki ayrıntı**\n\n• **Makine benzetmesi:** Klasik kuram örgütü bir **makine** gibi görür; insan bu makinenin bir **dişlisi**dir. Verimlilik, iş bölümü ve kurallar esastır. (Sistem yaklaşımı ise örgütü **canlı bir organizmaya** benzetir.)"
+     ]
+    },
+    {
+     "id": "q05",
+     "olay": "Bir okulda deprem tatbikatı sırasında aynı düzeydeki iki müdür yardımcısı, hiyerarşik yolu izlemeden doğrudan birbiriyle iletişim kurarak sorunu hızla çözmüştür.",
+     "soru": "Fayol'a göre aynı düzeydeki birimler arasında kurulan bu doğrudan iletişim hangisiyle adlandırılır?",
+     "dogru": "Fayol köprüsü",
+     "yanlis": "Emir birliği",
+     "dogruSolda": true,
+     "tabela": "Fayol köprüsü",
+     "aciklama": "Fayol, basamaklar zinciri ilkesine istisna olarak yatay iletişimi önerir; buna Fayol köprüsü denir.",
+     "yanlisNeden": "Emir birliği bir çalışan-bir amir ilkesidir.",
+     "anlat": [
+      "**Sık sorulan iki ayrıntı**\n\n• **Fayol köprüsü:** Fayol, basamaklar zinciri (hiyerarşi) ilkesine bir istisna tanır: aynı düzeydeki iki birimin sorumluları, amirlerinin bilgisi dahilinde **doğrudan yatay iletişim** kurabilir. İşler hızlanır, hiyerarşi bozulmaz."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

@@ -1,0 +1,604 @@
+{
+ "konu": "maa-b6",
+ "ad": "Öğrenme-Öğretme Yaşantıları",
+ "alt": "19 anlatım, 46 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Yaşantının Dört Aşaması",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q03",
+     "olay": "Bir öğretmen, yeni konuya geçmeden önce konuyu öğrencilerin ön bilgileri, günlük yaşamları ve diğer derslerde öğrendikleriyle ilişkilendirmektedir.",
+     "soru": "Öğretmenin uyguladığı bu aşama, öğrenme-öğretme yaşantılarının aşağıdaki bileşenlerinden hangisidir?",
+     "dogru": "Köprü kurma",
+     "yanlis": "Temel kabuller",
+     "dogruSolda": true,
+     "tabela": "Köprü kurma",
+     "aciklama": "Köprü kurma aşamasında yeni öğrenme ön bilgi ve gerçek yaşamla ilişkilendirilir.",
+     "yanlisNeden": "Temel kabuller ünite için gereken ön öğrenmelerdir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Her ünite dört adımla işlenir: temel kabuller, ön değerlendirme, köprü kurma, öğrenme-öğretme uygulamaları.",
+      "**Yaşantının Dört Aşaması**\n\nOrtak metinde her tema/ünite için öğrenme-öğretme yaşantıları belli bir sırayla planlanır:\n• **1. Temel kabuller**: Öğrencinin konuya gelirken sahip olduğu varsayılan bilgi ve beceriler\n• **2. Ön değerlendirme süreci**: Öğrencinin hazır bulunuşluğunu, ön bilgilerini ve kavram yanılgılarını belirleme\n• **3. Köprü kurma**: Yeni konuyu öğrencinin ön bilgileri, günlük hayatı ve diğer derslerle ilişkilendirme"
+     ]
+    },
+    {
+     "id": "q14",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğrenme-öğretme yaşantıları birbirini izleyen aşamalardan oluşmaktadır.",
+     "soru": "Bu modelde öğrenme-öğretme süreci aşağıdaki aşamalardan hangisiyle başlar?",
+     "dogru": "Temel kabuller",
+     "yanlis": "Ön değerlendirme",
+     "dogruSolda": true,
+     "tabela": "Temel kabuller",
+     "aciklama": "Süreç dört aşamada kurgulanır: temel kabuller, ön değerlendirme, köprü kurma ve öğrenme-öğretme uygulamaları.",
+     "yanlisNeden": "Ön değerlendirme ikinci adımdır."
+    },
+    {
+     "id": "q19",
+     "olay": "Bir öğretmen yeni üniteye başlamadan önce öğrencilerine kısa bir etkinlik uygulamış, ancak bu etkinliğe not vermemiştir.",
+     "soru": "Öğrenme-öğretme yaşantılarında ön değerlendirme sürecinin temel amacı hangisidir?",
+     "dogru": "Hazır bulunuşluğu, ön bilgileri ve kavram yanılgılarını belirlemek",
+     "yanlis": "Öğrencilerin hazır bulunuşluğunu not vererek belgelemek",
+     "dogruSolda": false,
+     "tabela": "Yaşantının Dört Aşaması",
+     "aciklama": "Ön değerlendirme not için değil, plan içindir; hazır bulunuşluğu ve kavram yanılgılarını ortaya koyar.",
+     "yanlisNeden": "Amaç kaydırıldı: Not vermek ön değerlendirmenin amacı değildir."
+    },
+    {
+     "id": "q20",
+     "olay": "Bir öğretmen, \"yoğunluk\" konusunu öğrencilerin denizde neden daha kolay yüzdüklerine ilişkin deneyimleriyle ve matematik dersinde öğrendikleri oran kavramıyla ilişkilendirerek başlatmıştır.",
+     "soru": "Yeni konuyu öğrencinin günlük hayatı ve diğer derslerle ilişkilendirmek, öğrenme-öğretme yaşantılarının aşağıdaki bileşenlerinden hangisidir?",
+     "dogru": "Köprü kurma",
+     "yanlis": "Uygulamalar",
+     "dogruSolda": true,
+     "tabela": "Köprü kurma",
+     "aciklama": "İlişkilendirme temel kabul sanılır; günlük hayat ve diğer derslerle bağ kurmak köprü kurmadır.",
+     "yanlisNeden": "Komşu aşama: Uygulamalar öğrenme etkinlikleridir."
+    },
+    {
+     "id": "q33",
+     "olay": "Bir öğretmen, yeni üniteye başlamadan önce kısa bir tanılayıcı etkinlikle öğrencilerin hazır bulunuşluğunu ve kavram yanılgılarını belirlemiştir.",
+     "soru": "Öğretmenin uyguladığı bileşen, öğrenme-öğretme yaşantılarının aşağıdaki bileşenlerinden hangisidir?",
+     "dogru": "Ön değerlendirme süreci",
+     "yanlis": "Öğrenme-öğretme uygulamaları",
+     "dogruSolda": true,
+     "tabela": "Ön değerlendirme süreci",
+     "aciklama": "Temel kabuller de ön öğrenmeleri anlatır. Temel kabuller gerekli ön öğrenmelerin ne olduğudur; bunların var olup olmadığını belirlemek ön değerlendirme sürecidir.",
+     "yanlisNeden": "Sıra kaydırıldı: Uygulamalar son bileşendir."
+    },
+    {
+     "id": "q35",
+     "olay": "Bir matematik öğretmeni kesirlere geçmeden önce konuyu öğrencilerin evde yemeği paylaştırma deneyimleriyle ve önceki yıl öğrendikleri bölme bilgisiyle ilişkilendirmiştir.",
+     "soru": "Öğretmenin uyguladığı bileşen hangisidir?",
+     "dogru": "Köprü kurma",
+     "yanlis": "Temel kabuller",
+     "dogruSolda": true,
+     "tabela": "Köprü kurma",
+     "aciklama": "Önceki yılın bilgisi geçtiği için temel kabuller seçilir. Yeni konuyu ön bilgilerle, günlük hayatla ve diğer derslerle ilişkilendirmek köprü kurmadır.",
+     "yanlisNeden": "Kelime tuzağı: Temel kabuller gereken ön öğrenmenin tanımıdır, ilişkilendirme değildir."
+    },
+    {
+     "id": "q46",
+     "olay": "Bir ünite planında \"Öğrencilerin kesirleri sayı doğrusunda gösterebildikleri varsayılır.\" ifadesi yer almaktadır.",
+     "soru": "Bu ifade öğrenme-öğretme yaşantılarının aşağıdaki bileşenlerinden hangisine aittir?",
+     "dogru": "Temel kabuller",
+     "yanlis": "Farklılaştırma",
+     "dogruSolda": false,
+     "tabela": "Temel kabuller",
+     "aciklama": "Temel kabuller, ünite için gereken ve öğrencinin sahip olduğu varsayılan ön öğrenmelerdir."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Yaşantının Dört Aşaması (2)",
+   "alt": "Öğrenme-Öğretme Yaklaşımları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q51",
+     "olay": "Maarif Modeli'nde öğrenme-öğretme yaşantılarının aşamaları hangisinde doğru sırayla verilmiştir?",
+     "soru": "",
+     "dogru": "Temel kabuller – ön değerlendirme süreci – köprü kurma – öğrenme-öğretme uygulamaları",
+     "yanlis": "Köprü kurma – ön değerlendirme – temel kabuller – uygulamalar",
+     "dogruSolda": true,
+     "tabela": "Yaşantının Dört Aşaması",
+     "aciklama": "Sıra temel kabuller, ön değerlendirme süreci, köprü kurma ve öğrenme-öğretme uygulamalarıdır."
+    },
+    {
+     "id": "q52",
+     "olay": "Öğretmen yeni konuyu öğrencilerin günlük hayatı ve diğer derslerle ilişkilendirmektedir.",
+     "soru": "Bu durum öğrenme-öğretme yaşantılarının hangi aşamasıdır?",
+     "dogru": "Köprü kurma",
+     "yanlis": "Temel kabuller",
+     "dogruSolda": true,
+     "tabela": "Köprü kurma",
+     "aciklama": "Yeni konuyu ön bilgiler, günlük hayat ve diğer derslerle ilişkilendirmek köprü kurmadır."
+    },
+    {
+     "id": "q18",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğrenme-öğretme yaşantıları; temel kabuller, ön değerlendirme, köprü kurma ve öğrenme-öğretme uygulamaları bileşenlerinden oluşmaktadır.",
+     "soru": "Bu bileşenlerin doğru sırası hangisinde verilmiştir?",
+     "dogru": "Temel kabuller → ön değerlendirme → köprü kurma → uygulamalar",
+     "yanlis": "Temel kabuller → köprü kurma → ön değerlendirme → uygulamalar",
+     "dogruSolda": true,
+     "tabela": "Yaşantının Dört Aşaması",
+     "aciklama": "Köprü kurma ön değerlendirmeden önce sanılır; önce ölçülür, sonra köprü kurulur.",
+     "yanlisNeden": "Orta ikisi yer değiştirdi: Köprü kurma ön değerlendirmeden önceye alınmış.",
+     "anlat": [
+      "**Yaşantının Dört Aşaması**\n\n• **4. Öğrenme-öğretme uygulamaları**: Öğrenme çıktılarına ulaştıran etkinlik ve yöntemler\n**Sıralama tuzağı** **Ön değerlendirme, köprü kurmadan önce gelir.** Önce öğrencinin nerede olduğunu bilmeden, yeni bilgiyle köprü kurulamaz."
+     ]
+    },
+    {
+     "id": "q36",
+     "olay": "Sosyal bilgiler öğretmeni yeni üniteye başlarken önce kısa bir etkinlikle öğrencilerinin kavram yanılgılarını belirliyor. Ardından konuyu öğrencilerin mahallelerinde yaşadıkları bir olayla ilişkilendiriyor.",
+     "soru": "Öğretmenin uyguladığı bu iki aşama sırasıyla hangisinde verilmiştir?",
+     "dogru": "Ön değerlendirme süreci – Köprü kurma",
+     "yanlis": "Köprü kurma – Ön değerlendirme süreci",
+     "dogruSolda": true,
+     "tabela": "Yaşantının Dört Aşaması",
+     "aciklama": "Ters sıralı şık çeldiricidir. Önce ön değerlendirme ile öğrencinin nerede olduğu belirlenir, sonra köprü kurulur."
+    },
+    {
+     "id": "q08",
+     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğrenme-öğretme süreci, öğrenciyi etkin kılan çeşitli öğrenme yaklaşımlarına dayanmaktadır.",
+     "soru": "Hangisi modelde temel alınan öğrenme yaklaşımlarından biri değildir?",
+     "dogru": "Ezbere dayalı öğrenme",
+     "yanlis": "Sorgulamaya dayalı öğrenme",
+     "dogruSolda": true,
+     "tabela": "Ezbere dayalı öğrenme",
+     "aciklama": "Temel alınan yaklaşımlar yaşantı, bağlam, proje temelli, sorgulamaya dayalı ve iş birlikli öğrenmedir.",
+     "yanlisNeden": "Sorgulamaya dayalı öğrenme temel yaklaşımdır.",
+     "anlat": [
+      "**Öğrenme-Öğretme Yaklaşımları**\n\n• **Öğrenci merkezli** ve **aktif öğrenme** esastır.\n• **Bağlam temelli** ve **yaşantı temelli** öğrenme: konular gerçek hayat durumlarıyla ilişkilendirilir.\n• **Proje temelli**, **sorgulamaya dayalı** ve **iş birlikli** öğrenme yaklaşımları desteklenir.\n• **Disiplinler arası** bağlantılar kurulur; programlar arası bileşenler (değerler, SDB, okuryazarlıklar) etkinliklere kaynaştırılır."
+     ]
+    },
+    {
+     "id": "q22",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde öğrenme-öğretme sürecinde temel alınan yaklaşımlar belirtilmiştir.",
+     "soru": "Hangisi bu yaklaşımlar arasında yer almaz?",
+     "dogru": "Tam öğrenme",
+     "yanlis": "İş birlikli öğrenme",
+     "dogruSolda": false,
+     "tabela": "Tam öğrenme",
+     "aciklama": "Ortak Metin'de temel alınan yaklaşımlar yaşantı temelli, proje temelli, bağlam temelli, sorgulamaya dayalı ve iş birlikli öğrenmedir. Tam öğrenme sayılmaz.",
+     "yanlisNeden": "Doğru bilgi: İş birlikli öğrenme temel alınır."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Öğrenme-Öğretme Yaklaşımları",
+   "alt": "Okul Yöneticisinin Rolü, Öğrenme Sürecinin Beş Temel İlkesi (Ortak Metin 1.4.8)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q34",
+     "olay": "Bir öğretmen dersi \"Şehrimizde trafik neden sabah saatlerinde sıkışıyor?\" sorusuyla açmış; bilgi sunmadan öğrencilerin araştırıp kendi açıklamalarını oluşturmalarını sağlamıştır.",
+     "soru": "Bu ders öncelikle aşağıdaki öğrenme yaklaşımlarından hangisine dayanmaktadır?",
+     "dogru": "Sorgulamaya dayalı öğrenme",
+     "yanlis": "İş birlikli öğrenme",
+     "dogruSolda": false,
+     "tabela": "Sorgulamaya dayalı öğrenme",
+     "aciklama": "Gerçek hayattan bir durum geçtiği için bağlam temelli seçilir. Bir soruyla başlaması ve bilginin sunulmadan sorgulama içinde oluşması sorgulamaya dayalı öğrenmenin ayırt edici özelliğidir.",
+     "yanlisNeden": "Ayırıcı yok: Küçük takım ve rol dağılımı belirtilmemiş."
+    },
+    {
+     "id": "q21",
+     "olay": "Bir öğretmen, öğrencilerin keşfederek öğrenebilecekleri etkinlikler hazırlamakta ve süreç boyunca onlara yol göstermektedir.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'nde öğretmenin rolü hangisiyle tanımlanır?",
+     "dogru": "Öğrenme ortamını tasarlayan ve rehberlik eden kişi",
+     "yanlis": "Öğrenme ortamını tasarlayan ama rehberliği rehber öğretmene bırakan kişi",
+     "dogruSolda": false,
+     "tabela": "Öğrenme-Öğretme Yaklaşımları",
+     "aciklama": "Geleneksel bakışta öğretmen bilgiyi aktarır; modelde öğrenme ortamını tasarlar ve rehberlik eder.",
+     "yanlisNeden": "Yarısı bozuk: Rehberlik öğretmenin kendi rolüdür.",
+     "anlat": [
+      "**Öğrenme-Öğretme Yaklaşımları**\n\n• Öğretmen bilgi aktaran değil, **öğrenme ortamını tasarlayan ve rehberlik eden** kişidir."
+     ]
+    },
+    {
+     "id": "q40",
+     "olay": "I. Öğrencinin aktif katılımını sağlayan öğrenci merkezli etkinlikler temel alınır.\nII. Derin öğrenme için anlamlı öğrenme bağlamları kullanılır.\nIII. Araştırma ve sorgulama merkeze alınır.\nIV. Öğretmenin bilgi aktarımı merkeze alınır.",
+     "soru": "Yukarıdakilerden hangileri Ortak Metin'de öğrenme sürecinin temel ilkeleri arasında yer alır?",
+     "dogru": "I, II ve III",
+     "yanlis": "I, III ve IV",
+     "dogruSolda": false,
+     "tabela": "Öğrenme-Öğretme Yaklaşımları",
+     "aciklama": "Modelde öğretmen bilgi aktaran değil, öğrenme ortamını tasarlayan ve rehberlik eden kişidir."
+    },
+    {
+     "id": "q53",
+     "olay": "Maarif Modeli'ne göre öğrenme sürecinin temel ilkelerinden biri değildir?",
+     "soru": "",
+     "dogru": "Öğretmenin bilgiyi doğrudan aktarmasının esas alınması",
+     "yanlis": "Araştırma ve sorgulamanın merkeze alınması",
+     "dogruSolda": false,
+     "tabela": "Öğrenme-Öğretme Yaklaşımları",
+     "aciklama": "Modelde öğretmen bilgi aktaran değil, öğrenme ortamını tasarlayan ve rehberlik eden kişidir."
+    },
+    {
+     "id": "q11",
+     "olay": "Bir okulda ders kapsamında yapılacak araştırma, gözlem, proje ve yerel çalışmalar için ayrılacak sürenin planlanması gerekmektedir.",
+     "soru": "Okul temelli planlamada bu süreyi planlayan kurul hangisidir?",
+     "dogru": "Zümre öğretmenler kurulu",
+     "yanlis": "İl millî eğitim müdürlüğü",
+     "dogruSolda": true,
+     "tabela": "Zümre öğretmenler kurulu",
+     "aciklama": "Okul temelli planlama zümre öğretmenler kurulu tarafından yapılır.",
+     "yanlisNeden": "İl müdürlüğü okul içi planlamayı yapmaz.",
+     "anlat": [
+      "**Okul Yöneticisinin Rolü**\n\n• Aktif öğrenmeye uygun **mekân ve materyal** düzenlemesi (sınıf düzeni, atölyeler, kütüphane, laboratuvar).\n• Zümre toplantılarında ünite planlarının bu dört aşamaya göre hazırlanmasının takibi.\n• Öğretmenlerin iyi uygulamalarını paylaşabileceği **mesleki öğrenme toplulukları** kurulması."
+     ]
+    },
+    {
+     "id": "q17",
+     "olay": "Bir okul müdürü, sınıf ziyaretlerinde öğrencilerin derse nasıl katıldığını gözlemlemektedir.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'nde öğrencinin rolü hangisiyle tanımlanır?",
+     "dogru": "Aktif ve yansıtıcı katılımcı",
+     "yanlis": "Yalnız not almakla yükümlü kişi",
+     "dogruSolda": false,
+     "tabela": "Aktif ve yansıtıcı katılımcı",
+     "aciklama": "Modelde öğrenci, farklı ön bilgilerle ve farklı hızlarda öğrenen aktif ve yansıtıcı bir katılımcıdır.",
+     "yanlisNeden": "Yalnız not almak değildir.",
+     "anlat": [
+      "**Öğrenme Sürecinin Beş Temel İlkesi (Ortak Metin 1.4.8)**\n\n1. Öğrencinin **aktif katılımını** sağlayan **öğrenci merkezli** etkinlikler temel alınır.\n2. Farklı ihtiyaçlara uygun **esnek ve zenginleştirilmiş** öğrenme yaşantılarına dayanır.\n3. **Derin öğrenme** için **anlamlı öğrenme bağlamları** içinde gerçekleşir.\n4. Bilgi ve beceriyi yapılandırmak için **araştırma ve sorgulamayı** merkeze alır.\n5. Bilgi, beceri, eğilim ve değerleri birlikte kullanarak **bütüncül gelişime** odaklanır."
+     ]
+    },
+    {
+     "id": "q23",
+     "olay": "Bir öğretmen dersi, öğrencilerin ilgisini çeken gerçekçi bir senaryoyla başlatmış; öğrenciler bu senaryo içinde düşünmüş, tartışmış ve sonuç çıkarmıştır. Senaryo, bilginin yapılandırılmasında bir arayüz işlevi görmüştür.",
+     "soru": "Öğretmenin uyguladığı yaklaşım hangisidir?",
+     "dogru": "Bağlam temelli öğrenme",
+     "yanlis": "Yaşantı temelli öğrenme",
+     "dogruSolda": true,
+     "tabela": "Bağlam temelli öğrenme",
+     "aciklama": "Ortak Metin'e göre bağlam temelli öğrenmede öğrencinin ilgi ve deneyimleriyle ilişkili senaryo ya da örnek olay, bilgiyi yapılandırmak için bir arayüz olarak kullanılır.",
+     "yanlisNeden": "Yakın yaklaşım: Yaşantı temelli öğrenme deneyim döngüsüne dayanır.",
+     "anlat": [
+      "**Temel Alınan Beş Öğrenme Yaklaşımı**\n\n• **Yaşantı temelli**: Öğrenme deneyimle şekillenir; **döngüsel** süreçte deneyim kavramsallaştırılır; öğrenci döngünün **kendine uygun aşamasından** başlayabilir\n• **Bağlam temelli**: Bir **senaryo ya da örnek olay**, bilgiyi yapılandırmak için **arayüz** olur; gerçek yaşam durumları\n• **Proje temelli**: Farklı disiplinlerdeki ön bilgiler sentezlenir; **bilimsel araştırma basamaklarıyla bir ürün** oluşturulur"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Temel Alınan Beş Öğrenme Yaklaşımı",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q25",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde bir yaklaşım, öğrenmeyi döngüsel bir süreç içinde deneyimlerin kavramsallaştırılması ve dönüştürülmesiyle açıklamakta; öğrencinin bu döngünün kendine uygun aşamasından başlayabileceğini belirtmektedir.",
+     "soru": "Bu yaklaşım hangisidir?",
+     "dogru": "Yaşantı temelli öğrenme",
+     "yanlis": "Bağlam temelli öğrenme",
+     "dogruSolda": true,
+     "tabela": "Yaşantı temelli öğrenme",
+     "aciklama": "Yaşantı temelli öğrenme öğrenmeyi deneyimlerle şekillenen döngüsel bir süreç olarak görür. Senaryonun arayüz olduğu yaklaşım ise bağlam temelli öğrenmedir.",
+     "yanlisNeden": "Yakın yaklaşım: Bağlam temelli öğrenme senaryoya dayanır."
+    },
+    {
+     "id": "q44",
+     "olay": "Öğrencilerin farklı disiplinlerdeki ön bilgilerini sentezleyip bilimsel araştırma basamaklarıyla bir ürün oluşturduğu yaklaşım hangisidir?",
+     "soru": "",
+     "dogru": "Proje temelli öğrenme",
+     "yanlis": "Bağlam temelli öğrenme",
+     "dogruSolda": false,
+     "tabela": "Proje temelli öğrenme",
+     "aciklama": "Disiplinler arası sentez ve ürün proje temelli öğrenmedir."
+    },
+    {
+     "id": "q47",
+     "olay": "Bir öğretmen, öğrenmenin deneyimle şekillendiği döngüsel bir süreç tasarlamış ve her öğrencinin bu döngüye kendine uygun aşamadan başlayabileceğini belirtmiştir.",
+     "soru": "Öğretmenin temel aldığı öğrenme yaklaşımı hangisidir?",
+     "dogru": "Yaşantı temelli öğrenme",
+     "yanlis": "Bağlam temelli öğrenme",
+     "dogruSolda": false,
+     "tabela": "Yaşantı temelli öğrenme",
+     "aciklama": "Döngüsel süreçte deneyimin kavramsallaştırıldığı ve öğrencinin uygun aşamadan başlayabildiği yaklaşım yaşantı temelli öğrenmedir."
+    },
+    {
+     "id": "q48",
+     "olay": "Bir öğretmen dersine, bir köyde yaşanan su sıkıntısını anlatan bir örnek olayla başlamış ve öğrencilerin bilgiyi bu senaryo üzerinden yapılandırmasını sağlamıştır.",
+     "soru": "Öğretmenin kullandığı öğrenme yaklaşımı hangisidir?",
+     "dogru": "Bağlam temelli öğrenme",
+     "yanlis": "Proje temelli öğrenme",
+     "dogruSolda": false,
+     "tabela": "Bağlam temelli öğrenme",
+     "aciklama": "Senaryo ya da örnek olayın bilgiyi yapılandırmak için arayüz olduğu yaklaşım bağlam temelli öğrenmedir."
+    },
+    {
+     "id": "q54",
+     "olay": "Bir senaryo ya da örnek olayın bilgiyi yapılandırmak için arayüz olarak kullanıldığı öğrenme yaklaşımı hangisidir?",
+     "soru": "",
+     "dogru": "Bağlam temelli öğrenme",
+     "yanlis": "Yaşantı temelli öğrenme",
+     "dogruSolda": false,
+     "tabela": "Bağlam temelli öğrenme",
+     "aciklama": "Bağlam temelli öğrenmede senaryo ya da örnek olay bilgiyi yapılandırmak için arayüz olur."
+    },
+    {
+     "id": "q24",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde bir öğrenme yaklaşımı için \"Bu yaklaşımın uygulandığı sınıflar, yaşayan sınıflardır.\" ifadesi kullanılmıştır.",
+     "soru": "Bu ifade aşağıdaki yaklaşımlardan hangisi için kullanılmıştır?",
+     "dogru": "Sorgulamaya dayalı öğrenme",
+     "yanlis": "İş birlikli öğrenme",
+     "dogruSolda": true,
+     "tabela": "Sorgulamaya dayalı öğrenme",
+     "aciklama": "Sorgulamaya dayalı öğrenmede süreç bir soruyla başlar; öğrenciler sınıfta dolaşır, tartışır, araştırır ve sunum yapar. Ortak Metin bu sınıfları \"yaşayan sınıflar\" olarak niteler.",
+     "yanlisNeden": "Yakın yaklaşım: İş birlikli öğrenme grup çalışmasına dayanır.",
+     "anlat": [
+      "**Temel Alınan Beş Öğrenme Yaklaşımı**\n\n• **Sorgulamaya dayalı**: Bilgi sunulmaz, sorgulama içinde oluşturulur; **bir soruyla başlar**; bu sınıflar **\"yaşayan sınıflardır\"**\n• **İş birlikli**: **Küçük takımlar** halinde birbirinin öğrenmesini en üst düzeye çıkarma; farklı roller\nBu yaklaşımların ortak noktası: **öğrenci özerkliği**, öğretmenin **rehber** rolü, öğrenci merkezli bakış. Dersin niteliğine göre başka yaklaşımlar da kullanılabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y5",
+   "ad": "5. Temel Alınan Beş Öğrenme Yaklaşımı (2)",
+   "alt": "Dört Bileşenin Ayrıntısı",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q39",
+     "olay": "Bir öğretmen derse \"Şehrimizin havası kışın neden daha kirli?\" sorusuyla başlamaktadır. Öğretmen bilgiyi kendisi sunmamakta, öğrenciler bu soru etrafında araştırarak bilgiyi oluşturmaktadır.",
+     "soru": "Bu uygulama aşağıdaki öğrenme yaklaşımlarından hangisine örnektir?",
+     "dogru": "Sorgulamaya dayalı öğrenme",
+     "yanlis": "İş birlikli öğrenme",
+     "dogruSolda": false,
+     "tabela": "Sorgulamaya dayalı öğrenme",
+     "aciklama": "Bir soruyla başlayan ve bilgiyi sunmak yerine sorgulamayla oluşturan yaklaşım sorgulamaya dayalıdır; bu sınıflar \"yaşayan sınıflar\"dır. Bağlam temelli öğrenmede arayüz bir senaryo ya da örnek olaydır."
+    },
+    {
+     "id": "q43",
+     "olay": "Bir öğretmen öğrencileri küçük takımlara ayırmaktadır. Her öğrenci farklı bir rol üstlenmekte ve takım üyeleri birbirinin öğrenmesini en üst düzeye çıkarmaya çalışmaktadır.",
+     "soru": "Bu uygulama aşağıdaki yaklaşımlardan hangisine örnektir?",
+     "dogru": "İş birlikli öğrenme",
+     "yanlis": "Proje temelli öğrenme",
+     "dogruSolda": false,
+     "tabela": "İş birlikli öğrenme",
+     "aciklama": "Küçük takım, farklı roller ve birbirinin öğrenmesi iş birlikli öğrenmedir."
+    },
+    {
+     "id": "q29",
+     "olay": "Bir öğretmen, öğrencilerin yeni bilgiyi zihinlerinde düzenlemelerine yardımcı olmak için konu öncesinde ve süresince çeşitli görsel düzenleyiciler kullanmaktadır.",
+     "soru": "Ortak Metin'de önerilen örgütsel düzenleyiciler hangisinde birlikte verilmiştir?",
+     "dogru": "Kavram haritaları, akış diyagramları, sınıflandırma tabloları",
+     "yanlis": "Portfolyo, performans görevi, proje",
+     "dogruSolda": true,
+     "tabela": "Temel Alınan Beş Öğrenme",
+     "aciklama": "Ortak Metin anlamlı öğrenmeyi destekleyen örgütsel düzenleyiciler olarak kavram haritaları, akış diyagramları ve sınıflandırma tablolarını sayar. Video ve animasyon çoklu kanal materyali, dijital öyküleme ve karma öğretim teknoloji temelli yaklaşımdır.",
+     "yanlisNeden": "Ölçme karıştırıldı: Ölçme araçlarıdır.",
+     "anlat": [
+      "**Temel Alınan Beş Öğrenme Yaklaşımı**\n\n**Önerilen yöntem, düzenleyici ve materyaller:**\n• Yöntem ve teknikler: tartışma, soru-cevap, örnek olay, benzetim, deney, eğitsel oyun, gezi-gözlem, **altı şapkalı düşünme**, drama.\n• **Örgütsel düzenleyiciler:** **kavram haritaları, akış diyagramları, sınıflandırma tabloları**.\n• Çoklu kanal materyalleri: video, animasyon, ses kayıtları. Teknoloji temelli yaklaşımlar: **dijital öyküleme, karma öğretim**."
+     ]
+    },
+    {
+     "id": "q41",
+     "olay": "Ortak Metin'de \"örgütsel düzenleyici\" olarak önerilen araçlardan biri hangisidir?",
+     "soru": "",
+     "dogru": "Kavram haritası",
+     "yanlis": "Dijital öyküleme",
+     "dogruSolda": false,
+     "tabela": "Kavram haritası",
+     "aciklama": "Örgütsel düzenleyiciler kavram haritaları, akış diyagramları ve sınıflandırma tablolarıdır. Altı şapka ve drama yöntem-teknik, dijital öyküleme teknoloji temelli yaklaşımdır."
+    },
+    {
+     "id": "q28",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde temel kabuller, öğrenme-öğretme yaşantılarının ilk bileşeni olarak tanımlanmaktadır.",
+     "soru": "Temel kabullerle ilgili hangisi doğrudur?",
+     "dogru": "Öğretime hazırlık sürecinin gözlenebilir ve ölçülebilir bir aşamasıdır.",
+     "yanlis": "Öğrencinin ünite sonunda ulaşacağı öğrenme çıktılarıdır",
+     "dogruSolda": false,
+     "tabela": "Dört Bileşenin Ayrıntısı",
+     "aciklama": "Temel kabuller ünite için gereken ön öğrenmelerdir; kavram, ilke, genelleme, teorem gibi olabilir, disipline özgüdür ve hazırlık sürecinin gözlenebilir-ölçülebilir aşamasını oluşturur.",
+     "yanlisNeden": "Kavram karıştırıldı: Ünite sonunda ulaşılan şey öğrenme çıktısıdır.",
+     "anlat": [
+      "**Dört Bileşenin Ayrıntısı**\n\n**Temel kabuller:** Ünite için gereken **ön öğrenmelerdir**; kavram, ilke, genelleme, teorem gibi olabilir ve **disipline özgü** ele alınır. Öğretime hazırlığın **gözlenebilir ve ölçülebilir** aşamasıdır. Beceri boyutunda, kazandırılacak ya da önceki becerinin **süreç bileşenleri** temel kabullere yansır."
+     ]
+    },
+    {
+     "id": "q04",
+     "olay": "Bir öğretmen ders öncesinde sınıfın oturma düzenini etkinliğe göre ayarlamış, öğrencilerin derse duygusal olarak hazır olmalarını sağlamış ve konuya ilişkin zihinlerinde merak uyandırmıştır.",
+     "soru": "Ortam düzenleme, sosyal-duygusal hazırlık ve zihinsel hazırlık, öğrenme-öğretme yaşantılarının aşağıdaki aşamalarından hangisinin içinde yer alır?",
+     "dogru": "Ön değerlendirme",
+     "yanlis": "Değerlendirme",
+     "dogruSolda": true,
+     "tabela": "Ön değerlendirme",
+     "aciklama": "Ön değerlendirme aşaması ortam düzenleme, sosyal-duygusal hazırlık, zihinsel hazırlık, derse hazırlık ve hedef karşılaştırmayı kapsar.",
+     "yanlisNeden": "\"Değerlendirme\" yaşantıların bir aşaması değildir.",
+     "anlat": [
+      "**Dört Bileşenin Ayrıntısı**\n\n**Ön değerlendirme süreci:** Temel kabullere sahip olunup olunmadığının **nasıl değerlendirileceğini** anlatır. Üç amacı: **mevcut bilgi ve beceri düzeyini belirlemek**, öğrencinin **öğrenme çıktılarından beklentilerini anlamak**, programın **içeriğini özelleştirmek**. Önerilen sıra:\n1. Öğrenme ortamını fiziksel olarak düzenlemek\n2. Sosyal-duygusal becerilerle **duygusal ve motivasyonel hazırlık**\n3. **Zihinsel hazırlık**"
+     ]
+    },
+    {
+     "id": "q26",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde ön değerlendirme sürecinin amaçları sıralanmıştır.",
+     "soru": "Hangisi bu amaçlar arasında sayılmaz?",
+     "dogru": "Öğrencileri başarılarına göre sıralamak",
+     "yanlis": "Öğrencilerin öğrenme çıktılarından beklentilerini anlamak",
+     "dogruSolda": false,
+     "tabela": "Dört Bileşenin Ayrıntısı",
+     "aciklama": "Ön değerlendirmenin amaçları mevcut düzeyi belirlemek, öğrenme çıktılarından beklentileri anlamak ve içeriği özelleştirmektir. Sıralama yapmak amaç değildir.",
+     "yanlisNeden": "Doğru bilgi: Beklentileri anlamak amaçtır."
+    }
+   ]
+  },
+  {
+   "id": "y6",
+   "ad": "6. Dört Bileşenin Ayrıntısı",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q27",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'ne göre ön değerlendirme süreci birbirini izleyen adımlardan oluşmaktadır.",
+     "soru": "Bu sürecin ilk adımı hangisidir?",
+     "dogru": "Öğrenme ortamının programı fiziksel olarak uygulamaya imkân verecek şekilde düzenlenmesi",
+     "yanlis": "Öğrencilerin kendi hedefleriyle öğrenme çıktılarını karşılaştırması",
+     "dogruSolda": true,
+     "tabela": "Dört Bileşenin Ayrıntısı",
+     "aciklama": "Ortak Metin'e göre ön değerlendirmeye öğrenme ortamının fiziksel olarak düzenlenmesiyle başlanır; ardından duygusal-motivasyonel hazırlık, zihinsel hazırlık ve derse hazırlık gelir; son aşamada öğrenci kendi hedefini öğrenme çıktılarıyla karşılaştırır.",
+     "yanlisNeden": "Son adım ilk yapıldı: Hedef karşılaştırma son aşamadır."
+    },
+    {
+     "id": "q38",
+     "olay": "I. Öğrencinin mevcut bilgi ve beceri düzeyini belirlemek\nII. Öğrencinin öğrenme çıktılarından beklentilerini anlamak\nIII. Öğrenciye dönem notu vermek",
+     "soru": "Yukarıdakilerden hangileri ön değerlendirme sürecinin amaçlarındandır?",
+     "dogru": "I ve II",
+     "yanlis": "Yalnız I",
+     "dogruSolda": true,
+     "tabela": "Dört Bileşenin Ayrıntısı",
+     "aciklama": "Ön değerlendirmenin üç amacı mevcut düzeyi belirlemek, beklentileri anlamak ve içeriği özelleştirmektir. Not vermek amaç değildir."
+    },
+    {
+     "id": "q42",
+     "olay": "Ön değerlendirme sürecinde önerilen sıraya göre ilk adım hangisidir?",
+     "soru": "",
+     "dogru": "Öğrenme ortamını fiziksel olarak düzenlemek",
+     "yanlis": "Öğrencinin kendi hedefleriyle öğrenme çıktılarını karşılaştırması",
+     "dogruSolda": true,
+     "tabela": "Dört Bileşenin Ayrıntısı",
+     "aciklama": "Sıra: fiziksel düzen, duygusal-motivasyonel hazırlık, zihinsel hazırlık, derse hazırlık, hedef karşılaştırma."
+    },
+    {
+     "id": "q49",
+     "olay": "Ortak Metin'e göre hangisi ön değerlendirme sürecinin amaçlarından biri değildir?",
+     "soru": "",
+     "dogru": "Öğrencileri not ortalamasına göre şubelere ayırmak",
+     "yanlis": "Öğrencinin mevcut bilgi ve beceri düzeyini belirlemek",
+     "dogruSolda": true,
+     "tabela": "Dört Bileşenin Ayrıntısı",
+     "aciklama": "Ön değerlendirmenin amaçları mevcut düzeyi belirlemek, beklentileri anlamak ve içeriği özelleştirmektir; öğrencileri sıralamak ya da ayırmak değildir."
+    },
+    {
+     "id": "q15",
+     "olay": "Bir öğretmen, üniteye başlarken öğrencilerden kendi öğrenme hedeflerini belirlemelerini ve bu hedefleri ünitenin öğrenme çıktılarıyla karşılaştırmalarını istemiştir.",
+     "soru": "\"Hedef karşılaştırma\" öğrenme-öğretme sürecinin aşağıdaki aşamalarından hangisinde yer alır?",
+     "dogru": "Ön değerlendirme",
+     "yanlis": "Temel kabuller",
+     "dogruSolda": true,
+     "tabela": "Ön değerlendirme",
+     "aciklama": "Ön değerlendirme; ortam düzenleme, sosyal-duygusal hazırlık, zihinsel hazırlık, derse hazırlık ve hedef karşılaştırmayı kapsar.",
+     "yanlisNeden": "Temel kabuller ön öğrenmelerdir.",
+     "anlat": [
+      "**Dört Bileşenin Ayrıntısı**\n\n4. **Derse hazırlık**: materyale erişim ve ön bilgi düzeyi\n5. Öğrencinin **kendi hedefleriyle öğrenme çıktılarını karşılaştırması**"
+     ]
+    },
+    {
+     "id": "q37",
+     "olay": "Fen bilimleri öğretmeni hücreyi, hammaddenin işlendiği ve ürünün dağıtıldığı bir fabrikaya benzeterek anlatıyor ve öğrencilerin düşünme sürecini bu benzetmeyle başlatıyor.",
+     "soru": "Öğretmenin yaptığı hangisidir?",
+     "dogru": "Köprü kurma",
+     "yanlis": "Temel kabuller",
+     "dogruSolda": false,
+     "tabela": "Köprü kurma",
+     "aciklama": "Metafor, benzetme ve günlük hayatla ilişkilendirme gördüğün an cevap köprü kurmadır; köprü kurma düşünme sürecini başlatıcıdır.",
+     "anlat": [
+      "**Dört Bileşenin Ayrıntısı**\n\n**Köprü kurma:** Mevcut bilgi-beceri ile yenisi arasında bağlantı kurmak ve öğrenileni **günlük hayatla** ilişkilendirmektir. Öğretmen **benzerlik ve metaforlardan**, somut örneklerden, akran iş birliğinden yararlanır. Köprü kurma **düşünme sürecini başlatıcı** rol üstlenir. Gerekirse öğrenme-öğretme uygulamaları içinde de yer alabilir.",
+      "**Dört Bileşenin Ayrıntısı**\n\nBak hocam: Soruda \"haberi tartıştırdı, düşünme sürecini başlattı\", \"günlük hayatla ilişkilendirdi\", \"metafor kullandı\" varsa cevap **köprü kurmadır**."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y7",
+   "ad": "7. Dört Bileşenin Ayrıntısı (2)",
+   "alt": "Öğrenme Ortamları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q02",
+     "olay": "Bir okul müdürü, sınıf gözlemlerinde öğretmenlerin bilgiyi doğrudan aktarmak yerine öğrencilerin öğrenmesine yol gösterdiğini ve öğrenme sürecini önceden tasarladığını görmek istemektedir.",
+     "soru": "Türkiye Yüzyılı Maarif Modeli'nde öğretmenin rolü hangisinde en iyi şekilde ifade edilmiştir?",
+     "dogru": "Rehber, kolaylaştırıcı ve öğrenme sürecinin tasarımcısı",
+     "yanlis": "Yalnız ödev kontrol eden kişi",
+     "dogruSolda": true,
+     "tabela": "Dört Bileşenin Ayrıntısı",
+     "aciklama": "Öğretmen rehber ve kolaylaştırıcıdır; öğrenme sürecini tasarlayan bir tasarım uzmanıdır.",
+     "yanlisNeden": "Yalnız ödev kontrolü bu rolü karşılamaz.",
+     "anlat": [
+      "**Dört Bileşenin Ayrıntısı**\n\n**Öğrenme-öğretme uygulamaları:** Öğretmen öğretici rolünün yanında **rehber ve kolaylaştırıcıdır**; Ortak Metin onu bir **tasarım uzmanı** olarak görür. Çelişki içeren durumlar, örnek olaylar ve **açık uçlu sorular** önerilir. Öğrenciler birbirinin **yakınsal gelişim bölgesini** oluşturacak etkinliklerle çalışabilir."
+     ]
+    },
+    {
+     "id": "q30",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde öğrenme-öğretme uygulamalarında öğretmenin üstlendiği rol tanımlanmaktadır.",
+     "soru": "Bu rol hangisidir?",
+     "dogru": "Öğrenme sürecini öğrenci merkezli tasarlayan bir tasarım uzmanı",
+     "yanlis": "Öğrenme sürecini öğretmen merkezli tasarlayan bir tasarım uzmanı",
+     "dogruSolda": true,
+     "tabela": "Dört Bileşenin Ayrıntısı",
+     "aciklama": "Ortak Metin öğretmeni öğretici rolünün yanında rehber ve kolaylaştırıcı; öğrenme sürecini öğrenci merkezli tasarlayan tasarım uzmanı olarak görür.",
+     "yanlisNeden": "Tek kelime değiştirildi: \"Öğrenci merkezli\" yerine \"öğretmen merkezli\"."
+    },
+    {
+     "id": "q45",
+     "olay": "Ortak Metin'e göre öğrenme-öğretme uygulamalarında öğretmenin rolü hangisidir?",
+     "soru": "",
+     "dogru": "Rehber, kolaylaştırıcı ve tasarım uzmanı",
+     "yanlis": "Sınıf disiplininden sorumlu yönetici",
+     "dogruSolda": true,
+     "tabela": "Dört Bileşenin Ayrıntısı",
+     "aciklama": "Öğretmen öğretici rolünün yanında rehber ve kolaylaştırıcıdır; Ortak Metin onu tasarım uzmanı olarak görür."
+    },
+    {
+     "id": "q31",
+     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde öğrenme ortamlarının seçiminde gözetilecek amaçlar sıralanmıştır.",
+     "soru": "Hangisi bu amaçlar arasında yer almaz?",
+     "dogru": "Öğrencileri başarı düzeyine göre ayrı sınıflara ayırmak",
+     "yanlis": "Çevre duyarlılığını ve ahlaki gelişimi desteklemek",
+     "dogruSolda": false,
+     "tabela": "Öğrenme Ortamları",
+     "aciklama": "Sekiz amaç: öğrenme deneyimlerini şekillendirme, katılım ve motivasyon, farklılaştırma, somutlaştırma, dayanışma, teknoloji, değerlendirme ve geri bildirim, çevre duyarlılığı ve ahlaki gelişim. Başarıya göre ayırmak yer almaz.",
+     "yanlisNeden": "Doğru bilgi: Çevre duyarlılığı ve ahlaki gelişim amaçtır.",
+     "anlat": [
+      "**Öğrenme Ortamları**\n\nOrtam seçiminin sekiz amacı: öğrenme deneyimini şekillendirme, katılım ve motivasyonu artırma, öğrenmeyi farklılaştırma, öğrenmeyi somutlaştırma, dayanışmayı teşvik etme, teknolojiyi kullanma, değerlendirme ve geri bildirim sağlama, **çevre duyarlılığını ve ahlaki gelişimi** destekleme.\nOrtamlar iki ana başlıktadır: **fiziksel** ve **sanal**. Ortak Metin'deki sınıflama:\n• **Geleneksel fiziksel**: Sınıf, laboratuvar, kütüphane, atölye"
+     ]
+    },
+    {
+     "id": "q32",
+     "olay": "Bir öğretmen, fen bilimleri dersini bir bilim merkezinde, görsel sanatlar dersini ise bir galeride işlemeyi planlamıştır.",
+     "soru": "Müze, bilim kuruluşu, spor eğitim merkezi ve galeri, Ortak Metin'deki aşağıdaki öğrenme ortamı türlerinden hangisine örnektir?",
+     "dogru": "Açık alan/sınıf dışı öğrenme ortamları",
+     "yanlis": "Geleneksel fiziksel öğrenme ortamları",
+     "dogruSolda": false,
+     "tabela": "Öğrenme Ortamları",
+     "aciklama": "Ortak Metin açık alan/sınıf dışı ortamları doğal çevreler ile sanatsal, bilimsel, kültürel ve sportif mekânlar (müze, bilim kuruluşu, spor merkezi, galeri) olarak verir. Laboratuvar ve kütüphane geleneksel fiziksel ortamdır.",
+     "yanlisNeden": "Fiziksel mekân tuzağı: Bina oldukları için geleneksel fiziksel ortam sanılır; laboratuvar ve kütüphane bu türdür.",
+     "anlat": [
+      "**Öğrenme Ortamları**\n\n• **Çevrim içi**: Sanal sınıf, eğitim portalı, eğitim uygulaması, web semineri\n• **Sosyal**: Topluluk tabanlı ortamlar, kulüp ve organizasyonlar\n• **Açık alan/sınıf dışı**: Doğal çevre; müze, bilim kuruluşu, spor merkezi, galeri\n• **Sanal ve artırılmış gerçeklik**: VR ve AR tabanlı ortamlar"
+     ]
+    },
+    {
+     "id": "q50",
+     "olay": "Bir öğretmen, sanat dersinin bir bölümünü şehirdeki bir galeride, fen dersinin bir bölümünü ise bilim merkezinde işlemiştir.",
+     "soru": "Ortak Metin'deki öğrenme ortamları sınıflamasına göre bu ortamlar hangisine girer?",
+     "dogru": "Açık alan/sınıf dışı ortam",
+     "yanlis": "Geleneksel fiziksel ortam",
+     "dogruSolda": false,
+     "tabela": "Açık alan/sınıf dışı ortam",
+     "aciklama": "Müze, bilim kuruluşu, spor merkezi ve galeri açık alan/sınıf dışı ortamlardır."
+    },
+    {
+     "id": "q55",
+     "olay": "Bir öğretmen, öğrencilerin tarihî bir yapıyı sanal ortamda gezmelerini ve gezegenlerin hareketlerini artırılmış gerçeklik uygulamasıyla incelemelerini sağlamıştır.",
+     "soru": "Hangisi Türkiye Yüzyılı Maarif Modeli'nde sayılan öğrenme ortamlarından biridir?",
+     "dogru": "Sanal ve artırılmış gerçeklik tabanlı ortamlar",
+     "yanlis": "Yalnız öğretmenler odası",
+     "dogruSolda": true,
+     "tabela": "Öğrenme Ortamları",
+     "aciklama": "Öğrenme ortamları; geleneksel fiziksel, çevrim içi, sosyal, açık alan ve sınıf dışı ile sanal ve artırılmış gerçeklik tabanlı ortamlardır.",
+     "yanlisNeden": "Öğretmenler odası öğrenme ortamı olarak sayılmaz.",
+     "anlat": [
+      "**Öğrenme Ortamları**\n\n**Öğrenme ortamları:** Model öğrenmeyi sınıfla sınırlamaz. Sayılan ortamlar: **geleneksel fiziksel** ortamlar, **çevrim içi** ortamlar, **sosyal** ortamlar, **açık alan ve sınıf dışı** ortamlar, **sanal ve artırılmış gerçeklik tabanlı** ortamlar."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

@@ -1,0 +1,236 @@
+{
+ "konu": "eb-b19",
+ "ad": "Kim Ne Dedi? Kuramcılar Rehberi",
+ "alt": "16 anlatım, 16 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Yönetim kuramcıları",
+   "alt": "Motivasyon kuramcıları, Liderlik ve denetim kuramcıları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q01",
+     "olay": "Bir kuramcı yönetime üst kademe yöneticisinin gözüyle bakmış, yönetimi her örgütte geçerli evrensel bir süreç olarak tanımlamış ve yöneticilere yol gösterecek 14 yönetim ilkesi geliştirmiştir.",
+     "soru": "Bu kuramcı hangisidir?",
+     "dogru": "Henri Fayol",
+     "yanlis": "Max Weber",
+     "dogruSolda": false,
+     "tabela": "Henri Fayol",
+     "aciklama": "Fayol yönetim süreci yaklaşımının kurucusudur ve 14 ilkeyi geliştirmiştir. Taylor iş düzeyinde verimliliğe odaklanır.",
+     "yanlisNeden": "Aynı dönem: Weber bürokrasinin özelliklerini sayar.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Her isme tek bir \"imza kavram\" bağla; sınav o imzayı çeldiriciyle karıştırır.",
+      "**Yönetim kuramcıları**\n\n**Klasik dönem**\n• **Taylor**: İmza kavramı: Bilimsel yönetim, **en iyi tek yol**, zaman-hareket etüdü, parça başı ücret; Bölüm: Klasik\n• **Fayol**: İmza kavramı: Yönetim süreci (**PÖKED**), **14 ilke**, emir birliği, yönetim birliği; Bölüm: Klasik\n• **Weber**: İmza kavramı: **Bürokrasi**, otoritenin üç türü (geleneksel, karizmatik, **yasal-ussal**); Bölüm: Klasik"
+     ]
+    },
+    {
+     "id": "q06",
+     "olay": "Bir kuramcı, \"Her işin en iyi tek bir yolu vardır\" görüşünden hareketle işçilerin hareketlerini zaman ve hareket etüdüyle incelemiş, verimi artırmak için parça başı ücret sistemini savunmuştur.",
+     "soru": "Bu kuramcı hangisidir?",
+     "dogru": "Taylor",
+     "yanlis": "Gulick",
+     "dogruSolda": true,
+     "tabela": "Taylor",
+     "aciklama": "Bilimsel yönetimin kurucusu Taylor'dır; iş düzeyinde verimliliği artırmayı amaçlar.",
+     "yanlisNeden": "Aynı dönem: Gulick yönetim sürecini (POSDCORB) anlatır."
+    },
+    {
+     "id": "q08",
+     "olay": "Bir kuramcı yönetimi temelde bir karar verme süreci olarak tanımlamış; bilgi, zaman ve bilişsel kapasite sınırlı olduğu için yöneticilerin en iyi seçeneği değil, tatmin edici olanı seçtiğini ileri sürmüştür.",
+     "soru": "Bu kuramcı hangisidir?",
+     "dogru": "Herbert Simon",
+     "yanlis": "Edwards Deming",
+     "dogruSolda": false,
+     "tabela": "Herbert Simon",
+     "aciklama": "Sınırlı rasyonellik ve tatmin edici karar Simon'a aittir. Barnard kabul alanı ve iş birliği sistemiyle anılır.",
+     "yanlisNeden": "Farklı dönem: Deming toplam kaliteyi anlatır.",
+     "anlat": [
+      "**Yönetim kuramcıları**\n\n• **Gulick ve Urwick**: İmza kavramı: **POSDCORB**, denetim alanı (kontrol genişliği); Bölüm: Klasik\n• **Merton**: İmza kavramı: Bürokratik aksaklık: **araçların amaç hâline gelmesi**; Bölüm: Klasik\n**Neoklasik dönem**\n• **Mayo**: İmza kavramı: **Hawthorne** araştırmaları, sosyal insan, informal gruplar; Bölüm: Neoklasik\n• **Follett**: İmza kavramı: Çatışmanın **bütünleştirme** yoluyla çözümü; Bölüm: Neoklasik",
+      "**Yönetim kuramcıları**\n\n• **Barnard**: İmza kavramı: Örgüt bir **iş birliği sistemidir**; **kabul (kayıtsızlık) alanı**; Bölüm: Neoklasik\n**Karar, kültür ve çağdaş yaklaşımlar**\n• **Simon**: İmza kavramı: Yönetim = karar verme; **sınırlı rasyonellik**, \"tatmin edici\" karar; Bölüm: Karar verme\n• **Cohen, March, Olsen**: İmza kavramı: **Çöp tenekesi** karar modeli; Bölüm: Karar verme"
+     ]
+    },
+    {
+     "id": "q09",
+     "olay": "Bir kuramcı örgütü bireylerin gönüllü katkılarına dayanan bir iş birliği sistemi olarak görmüş; astların bazı emirleri hiç sorgulamadan kabul ettiği \"kabul (kayıtsızlık) alanı\" kavramını ortaya koymuştur.",
+     "soru": "Bu kuramcı hangisidir?",
+     "dogru": "Chester Barnard",
+     "yanlis": "Herbert Simon",
+     "dogruSolda": true,
+     "tabela": "Chester Barnard",
+     "aciklama": "Kabul (kayıtsızlık) alanı Barnard'a aittir. Follett çatışmanın bütünleştirme yoluyla çözümünü savunur.",
+     "yanlisNeden": "Yakın kuramcı: Simon kavramı \"kabul bölgesi\" olarak geliştirdi; kökeni Barnard'dır."
+    },
+    {
+     "id": "q02",
+     "olay": "Bir okul müdürü, okulun kültürünü anlamak için önce bayrak töreni ve panolar gibi görünen öğeleri, sonra öğretmenlerin dile getirdiği değerleri, en son da kimsenin sorgulamadığı örtük inançları incelemiştir.",
+     "soru": "Örgüt kültürünü yapay ürünler, benimsenen değerler ve temel varsayımlar olmak üzere üç düzeyde açıklayan kuramcı hangisidir?",
+     "dogru": "Schein",
+     "yanlis": "Senge",
+     "dogruSolda": false,
+     "tabela": "Schein",
+     "aciklama": "Schein örgüt kültürünü üç düzeyde açıklar. Halpin ve Croft okul iklimini açıktan kapalıya uzanan tiplerle sınıflandırır.",
+     "yanlisNeden": "Benzer konu: Senge öğrenen örgütü anlatır.",
+     "anlat": [
+      "**Yönetim kuramcıları**\n\n• **Schein**: İmza kavramı: Örgüt kültürünün üç düzeyi: **yapay ürünler, benimsenen değerler, temel varsayımlar**; Bölüm: Kültür\n• **Halpin ve Croft**: İmza kavramı: Okul **iklimi**: açıktan kapalıya; Bölüm: İklim\n• **Senge**: İmza kavramı: **Öğrenen örgüt**, beş disiplin (beşincisi **sistem düşüncesi**); Bölüm: Çağdaş\n• **Deming**: İmza kavramı: **Toplam kalite**, **PUKÖ** döngüsü; Bölüm: Çağdaş"
+     ]
+    },
+    {
+     "id": "q14",
+     "olay": "Bir kuramcı, öğrenen örgütü kişisel ustalık, zihinsel modeller, ortak vizyon, takım hâlinde öğrenme ve sistem düşüncesi disiplinleriyle açıklamış; sistem düşüncesini bunları birleştiren beşinci disiplin olarak öne çıkarmıştır.",
+     "soru": "Bu kuramcı hangisidir?",
+     "dogru": "Peter Senge",
+     "yanlis": "Elton Mayo",
+     "dogruSolda": true,
+     "tabela": "Peter Senge",
+     "aciklama": "Öğrenen örgüt ve beş disiplin Senge'ye aittir. Deming toplam kalite yönetimi ve PUKÖ döngüsüyle anılır.",
+     "yanlisNeden": "Farklı dönem: Mayo neoklasiktir."
+    },
+    {
+     "id": "q07",
+     "olay": "Güdülenme kuramları, bireyi neyin güdülediğini açıklayan kapsam kuramları ve güdülenmenin nasıl gerçekleştiğini açıklayan süreç kuramları olarak ikiye ayrılır.",
+     "soru": "Hangisi süreç (bilişsel) güdülenme kuramcılarından biridir?",
+     "dogru": "Adams",
+     "yanlis": "Maslow",
+     "dogruSolda": true,
+     "tabela": "Adams",
+     "aciklama": "Vroom, Adams ve Locke süreç kuramcılarıdır; güdülenmenin nasıl gerçekleştiğini açıklarlar. Maslow, Herzberg, Alderfer ve McClelland kapsam kuramcılarıdır.",
+     "yanlisNeden": "Sınıf karıştırıldı: Maslow kapsam kuramcısıdır.",
+     "anlat": [
+      "**Motivasyon kuramcıları**\n\n• **Maslow**: İmza kavramı: **İhtiyaçlar hiyerarşisi**; en üstte kendini gerçekleştirme; Tür: Kapsam\n• **Herzberg**: İmza kavramı: **Çift faktör**: hijyen (ücret, koşullar) ve güdüleyiciler (başarı, tanınma); Tür: Kapsam\n• **Alderfer**: İmza kavramı: **ERG**: varolma, ilişki, gelişme; **engellenme-gerileme**; Tür: Kapsam\n• **McClelland**: İmza kavramı: **Başarma, güç, bağlılık** ihtiyaçları; Tür: Kapsam"
+     ]
+    },
+    {
+     "id": "q03",
+     "olay": "Bir okul müdürü, öğretmenlerin işe ilişkin yeterlik ve istekliliklerini dikkate alarak kimine anlatma, kimine satma, kimine katılma, kimine de devretme tarzıyla liderlik etmektedir.",
+     "soru": "Liderlik tarzının izleyenlerin olgunluk düzeyine göre değişmesi gerektiğini savunan kuramcılar hangisidir?",
+     "dogru": "Hersey ve Blanchard",
+     "yanlis": "House (yol-amaç)",
+     "dogruSolda": false,
+     "tabela": "Hersey ve Blanchard",
+     "aciklama": "İzleyenin olgunluğuna göre tarz değiştirme Hersey ve Blanchard'ın durumsal liderlik modelidir. Fiedler lider-üye ilişkisi, görev yapısı ve pozisyon gücünü esas alır.",
+     "yanlisNeden": "Aynı aile: House izleyenin amacına giden yolu açmayı anlatır.",
+     "anlat": [
+      "**Motivasyon kuramcıları**\n\n• **McGregor**: İmza kavramı: **X ve Y** kuramı; Tür: İnsan doğası varsayımı\n• **Vroom**: İmza kavramı: **Beklenti**: beklenti × araçsallık × valens; Tür: Süreç\n• **Adams**: İmza kavramı: **Eşitlik (hakkaniyet)**: başkasıyla karşılaştırma; Tür: Süreç\n• **Locke**: İmza kavramı: **Amaç belirleme**: belirgin, zor ama gerçekçi amaç; Tür: Süreç",
+      "**Liderlik ve denetim kuramcıları**\n\n**Liderlik**\n• **Ohio ve Michigan**: Görev (yapıyı kurma) ve insan (anlayış gösterme) boyutları; iş ve çalışan merkezli\n• **Blake ve Mouton**: **Yönetim ızgarası**\n• **Fiedler**: Durumsal liderlik: **lider-üye ilişkisi, görev yapısı, pozisyon gücü**\n• **Hersey ve Blanchard**: İzleyenin **olgunluğuna** göre anlatma, satma, katılma, devretme"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Liderlik ve denetim kuramcıları",
+   "alt": "Öğretim kuramcıları, Sınıf yönetimi ve etik",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q13",
+     "olay": "Sergiovanni liderliği çeşitli güç kaynaklarıyla, Bolman ve Deal ise örgütleri farklı çerçevelerle açıklamıştır.",
+     "soru": "Bu iki sınıflama karşılaştırıldığında her ikisinde de ortak olarak yer alan kavram hangisidir?",
+     "dogru": "Sembolik",
+     "yanlis": "Kültürel",
+     "dogruSolda": false,
+     "tabela": "Sembolik",
+     "aciklama": "Sergiovanni'nin beş gücü teknik, insancıl, eğitimsel, sembolik ve kültüreldir. Bolman ve Deal'in dört çerçevesi yapısal, insan kaynakları, politik ve semboliktir. Ortak kavram semboliktir.",
+     "yanlisNeden": "Yalnız birinde: Kültürel yalnız Sergiovanni'dedir.",
+     "anlat": [
+      "**Liderlik ve denetim kuramcıları**\n\n• **Burns ve Bass**: **Dönüşümcü liderlik**, \"4İ\": idealleştirilmiş etki, ilham, entelektüel uyarım, bireysel ilgi\n• **Greenleaf**: **Hizmetkâr liderlik**\n• **Sergiovanni**: Beş liderlik gücü: teknik, insancıl, eğitimsel, **sembolik, kültürel**\n• **Bolman ve Deal**: Dört çerçeve: yapısal, insan kaynakları, **politik**, sembolik\n**Denetim**\n• **Goldhammer, Cogan**: **Klinik denetim**: gözlem ve yüz yüze görüşme"
+     ]
+    },
+    {
+     "id": "q15",
+     "olay": "Aşağıdaki kuramcı - kavram eşleştirmelerinden hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Goldhammer ve Cogan – Farklılaştırılmış denetim",
+     "yanlis": "Cohen, March ve Olsen – Çöp tenekesi modeli",
+     "dogruSolda": true,
+     "tabela": "Liderlik ve denetim",
+     "aciklama": "Goldhammer ve Cogan klinik denetimin kuramcılarıdır. Farklılaştırılmış denetim Glatthorn'a aittir."
+    },
+    {
+     "id": "q04",
+     "olay": "Bir okul müdürü öğretmenlere yoğun geliştirme, meslektaşlarla iş birlikli gelişim ve kendini yönlendirerek gelişim gibi seçenekler sunmuş; her öğretmenin kendisine uygun seçeneği belirlemesine olanak tanımıştır.",
+     "soru": "Bu denetim modelini geliştiren kuramcı hangisidir?",
+     "dogru": "Glatthorn",
+     "yanlis": "Glickman",
+     "dogruSolda": true,
+     "tabela": "Glatthorn",
+     "aciklama": "Farklılaştırılmış denetim Glatthorn'a aittir. Glickman öğretmenin gelişim düzeyine göre yaklaşım seçen geliştirici denetimi, Goldhammer ve Cogan klinik denetimi, Eisner sanatsal denetimi geliştirmiştir.",
+     "yanlisNeden": "Benzer ad ve fikir: Glickman da öğretmen düzeyine bakar ama seçimi denetmen yapar.",
+     "anlat": [
+      "**Liderlik ve denetim kuramcıları**\n\n• **Glickman**: **Geliştirici denetim**: öğretmenin gelişim düzeyine göre yönlendirici, iş birlikçi, yönlendirici olmayan\n• **Glatthorn**: **Farklılaştırılmış denetim**: öğretmene seçenek\n• **Eisner**: **Sanatsal denetim**, eğitsel eleştiri\n**Çatışma, değişim ve kriz**\n• **Thomas ve Kilmann**: Beş çatışma stratejisi: kaçınma, uyma, rekabet, uzlaşma, **iş birliği**"
+     ]
+    },
+    {
+     "id": "q11",
+     "olay": "Değişim, çatışma ve kriz yönetimine ilişkin kavramlar belirli kuramcılarla birlikte anılmaktadır.",
+     "soru": "Aşağıdaki kuramcı - kavram eşleştirmelerinden hangisi doğrudur?",
+     "dogru": "Lewin - Çözülme, değişme, yeniden donma",
+     "yanlis": "Lewin - Aciliyet duygusu yaratma",
+     "dogruSolda": true,
+     "tabela": "Liderlik ve denetim",
+     "aciklama": "Lewin üç aşamalı değişim modelini ve güç alanı analizini geliştirmiştir. Kotter sekiz adımlı değişimi (ilk adım aciliyet duygusu), Mitroff kriz aşamalarını, Thomas ve Kilmann çatışma stratejilerini ortaya koymuştur.",
+     "yanlisNeden": "Kavramlar yer değiştirdi: Aciliyet duygusu Kotter'ın ilk adımıdır.",
+     "anlat": [
+      "**Liderlik ve denetim kuramcıları**\n\n• **Lewin**: Değişim: **çözülme → değişme → yeniden donma**; güç alanı analizi\n• **Kotter**: **Sekiz adımlı** değişim; ilk adım **aciliyet duygusu**\n• **Mitroff**: Kriz aşamaları: sinyal algılama, hazırlık, zararı sınırlama, iyileşme, öğrenme"
+     ]
+    },
+    {
+     "id": "q05",
+     "olay": "Eğitim bilimlerinde gelişim ve öğrenmeye ilişkin pek çok kavram belirli kuramcılarla birlikte anılmaktadır.",
+     "soru": "Aşağıdaki kuramcı - kavram eşleştirmelerinden hangisi yanlıştır?",
+     "dogru": "Ausubel - Buluş yoluyla öğretim",
+     "yanlis": "Vygotsky - Yakınsal gelişim alanı",
+     "dogruSolda": true,
+     "tabela": "Öğretim kuramcıları",
+     "aciklama": "Ausubel sunuş yoluyla öğretim ve ön örgütleyicilerle anılır. Buluş yoluyla öğretim Bruner'e aittir.",
+     "yanlisNeden": "Doğru bilgi: Yakınsal gelişim alanı Vygotsky'nindir.",
+     "anlat": [
+      "**Öğretim kuramcıları**\n\n• **Piaget**: Bilişsel gelişim dönemleri; **korunum** (somut işlemler)\n• **Vygotsky**: **Yakınsal gelişim alanı**, iskele\n• **Erikson**: Psikososyal gelişim; okul çağı **çalışkanlığa karşı aşağılık**, ergenlik **kimlik**\n• **Kohlberg**: Ahlak gelişimi: gelenek öncesi, geleneksel, gelenek sonrası; **ikilemler**\n• **Pavlov / Skinner**: Klasik koşullanma / **edimsel koşullanma**, pekiştirme\n• **Bandura**: **Model alma**, öz yeterlilik",
+      "**Öğretim kuramcıları**\n\n• **Ausubel**: **Sunuş yoluyla** öğretim, **ön örgütleyici**, genelden özele\n• **Bruner**: **Buluş yoluyla** öğretim, özelden genele; **sarmal** program\n• **Dewey**: **Araştırma-inceleme**, problem çözme\n• **Gardner**: **Çoklu zekâ**\n• **Tyler**: Program geliştirmede **hedef merkezli** dört soru\n• **Taba**: Öğretmenin **tabandan** katıldığı program geliştirme"
+     ]
+    },
+    {
+     "id": "q10",
+     "olay": "Bir öğretmen, sınıftaki sorunlarda öğrencileri suçlamak yerine kendi duygularını anlatmakta ve çatışmaları her iki tarafın da kazançlı çıkacağı biçimde çözmektedir.",
+     "soru": "Sınıf yönetiminde \"ben dili\" ve \"kaybedenin olmadığı yöntem\" kavramlarıyla anılan kuramcı hangisidir?",
+     "dogru": "Gordon",
+     "yanlis": "Ginott",
+     "dogruSolda": true,
+     "tabela": "Gordon",
+     "aciklama": "Ben dili, etkin dinleme ve kaybedenin olmadığı yöntem Gordon'un etkili öğretmenlik modeline aittir. Ginott kişiliğe değil davranışa yönelik konuşmayı vurgular.",
+     "yanlisNeden": "Yakın kuramcı: Ginott da iletişimi anlatır; en çok düşülen şık budur.",
+     "anlat": [
+      "**Sınıf yönetimi ve etik**\n\n• **Kounin**: **Ortamın farkında olma**, dalgalanma etkisi\n• **Canter**: **Atılgan disiplin**: kural ve sonuçlar önceden\n• **Glasser**: **Seçim (gerçeklik) kuramı**: davranış bir seçimdir\n• **Dreikurs**: **Yanlış amaçlar**: ilgi, güç, intikam, yetersizlik\n• **Gordon**: **Ben dili**, kaybedenin olmadığı yöntem\n• **Ginott**: **Kişiliğe değil davranışa** yönelik konuşma\n• **Jones**: **Beden dili** ve yakınlık"
+     ]
+    },
+    {
+     "id": "q16",
+     "olay": "Aşağıdaki kuramcı - kavram eşleştirmelerinden hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Gordon – Ben dili",
+     "yanlis": "Kounin – Seçim kuramı",
+     "dogruSolda": true,
+     "tabela": "Gordon – Ben dili",
+     "aciklama": "Gordon ben dili ve kaybedensiz yöntemle bilinir. Atılgan disiplin Canter'ın, yanlış amaçlar Dreikurs'un, seçim kuramı Glasser'ın, dalgalanma etkisi Kounin'indir."
+    },
+    {
+     "id": "q12",
+     "olay": "Bir okul müdürü, öğretmenlerin kararlarında sonuca değil, her durumda herkes için geçerli olabilecek evrensel ahlak ilkelerine ve ödeve uygunluğa bakmaları gerektiğini savunmaktadır.",
+     "soru": "Bu etik yaklaşımın temsilcisi hangisidir?",
+     "dogru": "Kant",
+     "yanlis": "Mill",
+     "dogruSolda": true,
+     "tabela": "Kant",
+     "aciklama": "Ödev (deontolojik) etiği Kant'a aittir. Bentham ve Mill faydacı etiğin, Aristoteles erdem etiğinin temsilcisidir.",
+     "yanlisNeden": "Zıt yaklaşım: Mill faydacıdır.",
+     "anlat": [
+      "**Sınıf yönetimi ve etik**\n\n• **Kant**: **Ödev (deontolojik) etiği**\n• **Bentham, Mill**: **Faydacı (sonuççu)** etik\n• **Aristoteles**: **Erdem etiği**",
+      "**Sınıf yönetimi ve etik**\n\nSakın düşme: En çok karışan çiftler: **Taylor-Fayol** (iş düzeyi - üst yönetim), **Maslow-Herzberg** (basamak - iki faktör), **Fiedler-Hersey/Blanchard** (durum - izleyenin olgunluğu), **Glickman-Glatthorn** (gelişim düzeyi - seçenek), **Ausubel-Bruner** (genelden özele - özelden genele), **Piaget-Vygotsky** (bireysel gelişim - sosyal etkileşim), **Lewin-Kotter** (üç aşama - sekiz adım), **Schein-Halpin/Croft** (kültür - iklim)."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

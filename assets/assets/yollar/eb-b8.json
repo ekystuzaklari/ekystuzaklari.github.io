@@ -1,0 +1,308 @@
+{
+ "konu": "eb-b8",
+ "ad": "İnsan Kaynakları Yönetimi ve Mesleki Gelişim",
+ "alt": "11 anlatım, 23 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. İnsan Kaynakları Yönetiminin İşlevleri",
+   "alt": "Performans Değerlendirme Hataları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q04",
+     "olay": "Bir okul müdürü, okula yeni atanan öğretmenlere ilk hafta okulun tarihçesini, kurallarını, fiziki olanaklarını ve personelini tanıtmış; onların okula ve görevlerine kısa sürede uyum sağlamalarına yardımcı olmuştur.",
+     "soru": "Bu eğitim etkinliği hangisidir?",
+     "dogru": "İşe alıştırma (oryantasyon)",
+     "yanlis": "Geliştirme eğitimi",
+     "dogruSolda": true,
+     "tabela": "İşe alıştırma (oryantasyon)",
+     "aciklama": "İşe alıştırma eğitimi, yeni personelin kurumu, işi ve çalışma arkadaşlarını tanıyarak uyum sağlamasına yöneliktir.",
+     "yanlisNeden": "Geliştirme eğitimi mevcut personelin gelişimidir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** İnsan kaynakları yönetimi, doğru öğretmeni bulup okula uyumunu, gelişimini ve adil değerlendirilmesini sağlar.",
+      "**İnsan Kaynakları Yönetiminin İşlevleri**\n\n• **İnsan kaynakları planlaması**: Norm kadro, ihtiyaç analizi, branş dağılımı\n• **Personel seçme ve yerleştirme**: Atama, görevlendirme, ders dağılımı\n• **Oryantasyon (işe alıştırma)**: Yeni atanan öğretmenin okula, çevreye, mevzuata uyumu; **aday öğretmen yetiştirme süreci**\n• **Eğitim ve geliştirme**: **Hizmet içi eğitim**, mesleki çalışmalar, mentorluk, mesleki öğrenme toplulukları"
+     ]
+    },
+    {
+     "id": "q16",
+     "olay": "Bir okul müdürü, okula yeni atanan bir öğretmene okulu, personeli, öğrenci profilini ve okulun bulunduğu çevreyi tanıtan bir program uygulamıştır. Amaç, öğretmenin okula ve çevreye kısa sürede uyum sağlamasıdır.",
+     "soru": "Bu çalışma hangisidir?",
+     "dogru": "Oryantasyon (işe alıştırma)",
+     "yanlis": "Aday öğretmen yetiştirme programı",
+     "dogruSolda": true,
+     "tabela": "Oryantasyon (işe alıştırma)",
+     "aciklama": "Hizmet içi eğitim görevdeki personelin gelişimi içindir; yeni gelenin okula ve çevreye uyumu oryantasyondur.",
+     "yanlisNeden": "Yakın kavram: Adaylık programı mesleki yetiştirmedir; okula uyum oryantasyondur."
+    },
+    {
+     "id": "q07",
+     "olay": "Bir okul müdürü, derslerine hiç geç kalmayan bir öğretmenin bu özelliğinden etkilenerek, öğretmeni sınıf yönetimi, iletişim ve öğretim yöntemleri gibi diğer bütün boyutlarda da yüksek puanla değerlendirmiştir.",
+     "soru": "Müdürün yaptığı değerlendirme hatası hangisidir?",
+     "dogru": "Hale (halo) etkisi",
+     "yanlis": "Son olay etkisi",
+     "dogruSolda": false,
+     "tabela": "Hale (halo) etkisi",
+     "aciklama": "Tek bir olumlu özelliğin bütün değerlendirmeyi etkilemesi hale etkisidir.",
+     "yanlisNeden": "Son olay etkisi yalnız yakın döneme bakmadır.",
+     "anlat": [
+      "**İnsan Kaynakları Yönetiminin İşlevleri**\n\n• **Performans değerlendirme**: Ders denetimi, gözlem, geri bildirim; nesnel ölçütler\n• **Ücret ve ödüllendirme**: Teşekkür, takdir, başarı belgesi; adil ve şeffaf ödül sistemi\n• **Kariyer yönetimi**: Mesleki gelişim basamakları, yöneticiliğe hazırlık\n• **Çalışma ilişkileri ve iş güvenliği**: Sendikal haklar, iş sağlığı ve güvenliği",
+      "**Performans Değerlendirme Hataları**\n\n• **Hale (halo) etkisi:** Bir olumlu ya da olumsuz özelliğin bütün değerlendirmeyi etkilemesi.\n• **Merkezî eğilim hatası:** Herkese ortalama puan verme.\n• **Hoşgörü (cömertlik) ve katılık hatası:** Herkese yüksek ya da düşük puan verme.\n• **Yakın zaman etkisi:** Yalnızca son dönemdeki davranışlara göre değerlendirme.\n• **Benzerlik (kendine benzeme) hatası:** Kendisine benzeyeni olumlu değerlendirme."
+     ]
+    },
+    {
+     "id": "q08",
+     "olay": "Bir müdür yardımcısı, öğretmenleri değerlendirirken olası itirazlardan ve risk almaktan kaçınmak için çok başarılı ya da başarısız olanlar da dâhil bütün öğretmenlere ortalama puan vermiştir.",
+     "soru": "Bu değerlendiricinin yaptığı hata hangisidir?",
+     "dogru": "Merkezî eğilim",
+     "yanlis": "Hale etkisi",
+     "dogruSolda": true,
+     "tabela": "Merkezî eğilim",
+     "aciklama": "Herkese ortalama puan verilmesi merkezî eğilim hatasıdır. Herkese yüksek puan vermek hoşgörü hatasıdır.",
+     "yanlisNeden": "Hale etkisi tek özelliğin genellenmesidir."
+    },
+    {
+     "id": "q09",
+     "olay": "Bir okul müdürü, yıl sonu performans değerlendirmesinde öğretmenlerin bütün yıl boyunca gösterdiği çalışmaları değil, yalnızca son ayda yaşanan olayları dikkate almıştır.",
+     "soru": "Müdürün yaptığı değerlendirme hatası hangisidir?",
+     "dogru": "Yakın zaman etkisi",
+     "yanlis": "Hale etkisi",
+     "dogruSolda": true,
+     "tabela": "Yakın zaman etkisi",
+     "aciklama": "Değerlendirmede bütün dönem yerine yalnız son dönemdeki davranışın dikkate alınması son olay etkisidir.",
+     "yanlisNeden": "Hale etkisi tek özelliğin genellenmesidir."
+    },
+    {
+     "id": "q14",
+     "olay": "Bir okul müdürü, güler yüzlü ve iletişimi güçlü bir öğretmeni değerlendirirken bu olumlu özelliğinden etkilenmiş ve öğretmene diğer bütün performans boyutlarında da yüksek puan vermiştir.",
+     "soru": "Tek bir olumlu özelliğin bütün değerlendirmeyi etkilemesiyle ortaya çıkan bu hata hangisidir?",
+     "dogru": "Hale (halo) etkisi",
+     "yanlis": "Benzerlik hatası",
+     "dogruSolda": false,
+     "tabela": "Hale (halo) etkisi",
+     "aciklama": "Merkezî eğilim herkese ortalama puan vermektir; tek bir özelliğin bütün değerlendirmeyi boyaması hale etkisidir.",
+     "yanlisNeden": "Benzer hata: Benzerlik hatası değerlendirenin kendine benzeyeni kayırmasıdır."
+    },
+    {
+     "id": "q15",
+     "olay": "Bir değerlendirici, öğretmenlerin performanslarındaki gerçek farklılıkları göz ardı ederek hepsine ortalamaya yakın puanlar vermiştir.",
+     "soru": "Bu değerlendiricinin yaptığı hata hangisidir?",
+     "dogru": "Merkezî eğilim hatası",
+     "yanlis": "Karşıtlık hatası",
+     "dogruSolda": false,
+     "tabela": "Merkezî eğilim hatası",
+     "aciklama": "Hoşgörü hatası herkese yüksek puan vermektir; herkesi ortada toplamak merkezî eğilim hatasıdır.",
+     "yanlisNeden": "Benzer hata: Karşıtlık bir kişiyi öncekiyle kıyaslayarak puanlamaktır."
+    },
+    {
+     "id": "q18",
+     "olay": "Bir müdür, bir öğretmenin bir kez yaptığı çok başarılı bir etkinlikten etkilenip onu bütün ölçütlerde en yüksek puanla değerlendiriyor.",
+     "soru": "Müdürün yaptığı değerlendirme hatası hangisidir?",
+     "dogru": "Hale etkisi",
+     "yanlis": "Yakın zaman etkisi",
+     "dogruSolda": true,
+     "tabela": "Hale etkisi",
+     "aciklama": "Tek bir özelliğin bütün değerlendirmeyi boyaması hale etkisidir. Yalnız son döneme bakmak yakın zaman etkisidir."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Performans Değerlendirme Hataları",
+   "alt": "Öğretmenin Mesleki Gelişimi",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q19",
+     "olay": "Bir müdür, öğretmenlerin yıl boyu performansını değerlendirirken yalnız son ay yaşanan olayları dikkate alıyor.",
+     "soru": "Bu hata hangisidir?",
+     "dogru": "Yakın zaman etkisi",
+     "yanlis": "Hale etkisi",
+     "dogruSolda": false,
+     "tabela": "Yakın zaman etkisi",
+     "aciklama": "Son döneme göre değerlendirme yakın zaman etkisidir."
+    },
+    {
+     "id": "q23",
+     "olay": "Performans değerlendirmede, değerlendiricinin çalışanın tek bir olumlu özelliğinden etkilenerek bütün özelliklerini yüksek puanlaması hangi hatadır?",
+     "soru": "",
+     "dogru": "Hale etkisi",
+     "yanlis": "Yakın zaman etkisi",
+     "dogruSolda": false,
+     "tabela": "Hale etkisi",
+     "aciklama": "Tek bir özellikten etkilenip genel değerlendirmeyi buna göre yapmak hale etkisidir."
+    },
+    {
+     "id": "q03",
+     "olay": "Bir okul müdürü, göreve yeni başlayan bir öğretmeni okulun deneyimli bir öğretmeniyle eşleştirmiştir. Deneyimli öğretmen, bir öğretim yılı boyunca yeni öğretmene ders planlamadan veli görüşmelerine kadar pek çok konuda rehberlik etmiştir.",
+     "soru": "Bu uygulama aşağıdaki eğitim yöntemlerinden hangisine örnektir?",
+     "dogru": "Mentorluk",
+     "yanlis": "Rotasyon",
+     "dogruSolda": true,
+     "tabela": "Mentorluk",
+     "aciklama": "Mentorlukta deneyimli bir kişi, yeni başlayan kişiye uzun süreli rehberlik eder.",
+     "yanlisNeden": "Rotasyon görev değiştirerek öğrenmedir.",
+     "anlat": [
+      "**Öğretmenin Mesleki Gelişimi**\n\n• **Mentorluk:** Deneyimli öğretmenin yeni öğretmene rehberlik etmesi.\n• **Mesleki öğrenme toplulukları:** Öğretmenlerin ortak sorunlar üzerine düzenli birlikte çalışması.\n• **Ders imecesi (lesson study):** Öğretmenlerin birlikte ders planlayıp gözlemleyip geliştirmesi.\n• **Eylem araştırması:** Öğretmenin kendi sınıfındaki bir sorunu sistematik olarak araştırıp çözmesi."
+     ]
+    },
+    {
+     "id": "q20",
+     "olay": "Öğretmenlerin birlikte ders planlayıp birbirinin dersini gözlemlediği ve planı birlikte geliştirdiği mesleki gelişim uygulaması hangisidir?",
+     "soru": "",
+     "dogru": "Ders imecesi",
+     "yanlis": "Oryantasyon",
+     "dogruSolda": true,
+     "tabela": "Ders imecesi",
+     "aciklama": "Birlikte planlama, gözlem ve geliştirme ders imecesidir (lesson study). Eylem araştırması öğretmenin kendi sınıfındaki sorunu sistematik araştırmasıdır."
+    },
+    {
+     "id": "q22",
+     "olay": "Bir okulda göreve yeni başlayan öğretmene, deneyimli bir öğretmen bir yıl boyunca rehberlik etmektedir.",
+     "soru": "Bu mesleki gelişim uygulaması hangisidir?",
+     "dogru": "Mentorluk",
+     "yanlis": "Rotasyon",
+     "dogruSolda": true,
+     "tabela": "Mentorluk",
+     "aciklama": "Deneyimli öğretmenin yeni öğretmene rehberlik etmesi mentorluktur."
+    },
+    {
+     "id": "q17",
+     "olay": "Bir okul müdürü, öğretmenlerde görülen tükenmişliği Maslach'ın modeline göre incelemek istemektedir.",
+     "soru": "Maslach'a göre hangisi tükenmişliğin boyutlarından biri değildir?",
+     "dogru": "Rol çatışması",
+     "yanlis": "Duyarsızlaşma",
+     "dogruSolda": true,
+     "tabela": "Rol çatışması",
+     "aciklama": "Rol çatışması bir stres kaynağıdır; Maslach'ın üç boyutu duygusal tükenme, duyarsızlaşma ve kişisel başarıda düşmedir.",
+     "yanlisNeden": "Doğru bilgi: Duyarsızlaşma bir boyuttur.",
+     "anlat": [
+      "**Öğretmenin Mesleki Gelişimi**\n\n• **Tükenmişlik (Maslach):** **Duygusal tükenme, duyarsızlaşma, kişisel başarıda düşme** boyutları; yönetici erken fark etmeli."
+     ]
+    },
+    {
+     "id": "q21",
+     "olay": "I. Duygusal tükenme\nII. Duyarsızlaşma\nIII. Kişisel başarıda düşme\nIV. Rol çatışması",
+     "soru": "Yukarıdakilerden hangileri Maslach'a göre tükenmişliğin boyutlarındandır?",
+     "dogru": "I, II ve III",
+     "yanlis": "I, III ve IV",
+     "dogruSolda": true,
+     "tabela": "Öğretmenin Mesleki Gelişimi",
+     "aciklama": "Rol çatışması bir stres kaynağıdır, tükenmişliğin boyutu değildir."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. İş analizi, personel bulma ve eğitim yöntemleri",
+   "alt": "Performans değerlendirme yöntemleri",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q01",
+     "olay": "Bir il millî eğitim müdürlüğü, okullardaki rehber öğretmen kadroları için iş analizi yapmıştır. Analiz sonucunda bu görevi yapacak kişide bulunması gereken eğitim düzeyi, deneyim ve beceriler ayrı bir belgede listelenmiştir.",
+     "soru": "İş analizi sonucunda hazırlanan bu belge hangisidir?",
+     "dogru": "İş gerekleri (iş şartnamesi)",
+     "yanlis": "Performans raporu",
+     "dogruSolda": false,
+     "tabela": "İş gerekleri (iş şartnamesi)",
+     "aciklama": "İş gerekleri, işi yapacak kişide aranan nitelikleri belirtir. İş tanımı ise işin görev ve sorumluluklarını anlatır.",
+     "yanlisNeden": "Performans raporu değerlendirme sonucudur.",
+     "anlat": [
+      "**İş analizi, personel bulma ve eğitim yöntemleri**\n\n• **İş analizi** iki belge üretir: **iş tanımı** (işin görev ve sorumlulukları; ör. \"nöbet çizelgesini hazırlamak\") ve **iş gerekleri / iş şartnamesi** (işi yapacak kişide aranan eğitim, deneyim, beceri; ör. \"lisans mezunu olmak\")."
+     ]
+    },
+    {
+     "id": "q24",
+     "olay": "İş tanımı, bir işin ne olduğunu ve o işte hangi görevlerin yapılacağını açıklar; işi yapacak kişide aranan nitelikler ise iş gereklerinde yer alır.",
+     "soru": "Buna göre bir müdür yardımcılığı görevi için hangisi bir iş tanımı ifadesidir?",
+     "dogru": "Öğretmen nöbet çizelgesini hazırlamak",
+     "yanlis": "En az üç yıl deneyim sahibi olmak",
+     "dogruSolda": true,
+     "tabela": "İş analizi, personel bulma",
+     "aciklama": "Nöbet çizelgesini hazırlamak işin bir görevidir, yani iş tanımına girer. Diğerleri kişide aranan niteliklerdir (iş gerekleri).",
+     "yanlisNeden": "Deneyim kişide aranan niteliktir."
+    },
+    {
+     "id": "q10",
+     "olay": "Bir okulda boşalan müdür yardımcılığı görevine, aynı okulda uzun süredir çalışan bir öğretmen getirilmiştir.",
+     "soru": "Bu görevin kurum içinden karşılanmasının en belirgin avantajı hangisidir?",
+     "dogru": "Personelin motivasyonunun artması ve uyumun kolay olması",
+     "yanlis": "Kurum dışından nitelikli personel bulma kolaylığı",
+     "dogruSolda": true,
+     "tabela": "İş analizi, personel bulma",
+     "aciklama": "İç kaynak kullanımı çalışanların yükselme beklentisini karşılayarak motivasyonu artırır; kişi kurumu tanıdığı için uyum kolaydır. Yeni fikir girişi ise dış kaynağın avantajıdır.",
+     "yanlisNeden": "Dışarıdan nitelikli personel bulmak dış kaynağa ilişkindir.",
+     "anlat": [
+      "**İş analizi, personel bulma ve eğitim yöntemleri**\n\n• **Personel kaynakları:** **İç kaynak** (kurum içinden yükseltme, görevlendirme) motivasyonu artırır, uyum kolaydır; ama yeni fikir girişi sınırlıdır. **Dış kaynak** daha geniş aday havuzu ve yeni fikir getirir.\n• **Eğitim yöntemleri:** **İş başında**: rotasyon (görev değiştirme), koçluk, staj, gözetim altında yetiştirme, mentorluk. **İş dışında**: seminer, konferans, örnek olay, rol oynama."
+     ]
+    },
+    {
+     "id": "q11",
+     "olay": "Bir ilçe millî eğitim müdürlüğü, öğretmenlerin mesleki gelişimi için çeşitli eğitim etkinlikleri planlamaktadır. Bu etkinliklerin bir kısmı iş başında, bir kısmı ise iş yeri dışında uygulanacaktır.",
+     "soru": "Hangisi iş dışında uygulanan bir eğitim yöntemidir?",
+     "dogru": "Seminer",
+     "yanlis": "Gözetim altında iş başında yetiştirme",
+     "dogruSolda": false,
+     "tabela": "Seminer",
+     "aciklama": "Seminer, konferans, örnek olay ve rol oynama iş dışında uygulanan yöntemlerdir. Rotasyon, koçluk ve staj iş başında eğitim yöntemleridir.",
+     "yanlisNeden": "Gözetim altında yetiştirme iş başındadır."
+    },
+    {
+     "id": "q12",
+     "olay": "Bir öğretmen, uzun yıllardır aynı okulda aynı görevi yapmakta ve kurumda yükselme olasılığının kalmadığını düşünmektedir. Bu durum öğretmende isteksizliğe yol açmaya başlamıştır.",
+     "soru": "Öğretmenin içinde bulunduğu bu durum aşağıdaki kavramlardan hangisiyle açıklanır?",
+     "dogru": "Kariyer platosu",
+     "yanlis": "Rol çatışması",
+     "dogruSolda": true,
+     "tabela": "Kariyer platosu",
+     "aciklama": "Kariyer platosu, çalışanın yükselme olasılığının durduğu ve yerinde saydığı dönemi ifade eder.",
+     "yanlisNeden": "Rol çatışması birbiriyle uyuşmayan beklentilerdir.",
+     "anlat": [
+      "**İş analizi, personel bulma ve eğitim yöntemleri**\n\n• **Kariyer platosu:** Çalışanın yükselme olasılığının durduğu, yerinde saydığı dönem; isteksizliğe yol açabilir."
+     ]
+    },
+    {
+     "id": "q05",
+     "olay": "Bir okul müdürü, yıl başında her öğretmenle ayrı ayrı görüşerek ulaşılacak hedefleri birlikte belirlemiş; yıl sonunda öğretmenlerin performansını bu hedeflere ulaşma derecelerine göre değerlendirmiştir.",
+     "soru": "Müdürün kullandığı performans değerlendirme yöntemi hangisidir?",
+     "dogru": "Amaçlara göre yönetim",
+     "yanlis": "360 derece değerlendirme",
+     "dogruSolda": true,
+     "tabela": "Amaçlara göre yönetim",
+     "aciklama": "Drucker'ın amaçlara göre yönetim yönteminde hedefler birlikte belirlenir ve sonuçlar bu hedeflere göre değerlendirilir.",
+     "yanlisNeden": "360 derece çevredeki herkesin değerlendirmesidir.",
+     "anlat": [
+      "**Performans değerlendirme yöntemleri**\n\n• **Amaçlara göre yönetim (Drucker)**: Hedefler yönetici ve çalışanca **birlikte** konur; sonuç bu hedeflere göre değerlendirilir\n• **360 derece değerlendirme**: Amir, meslektaş, ast, paydaş (veli) ve **kişinin kendisi** değerlendirir\n• **Zorunlu dağılım**: Çalışanlar önceden belirlenmiş **oranlara** yerleştirilir (ör. %10 çok iyi, %20 iyi, %40 orta)"
+     ]
+    },
+    {
+     "id": "q06",
+     "olay": "Bir okulda müdür yardımcılarının performansı; okul müdürü, diğer müdür yardımcıları, öğretmenler, veliler ve kendileri tarafından ayrı ayrı değerlendirilmektedir.",
+     "soru": "Bu performans değerlendirme yöntemi hangisidir?",
+     "dogru": "360 derece değerlendirme",
+     "yanlis": "Grafik dereceleme ölçeği",
+     "dogruSolda": false,
+     "tabela": "360 derece değerlendirme",
+     "aciklama": "360 derece değerlendirmede çalışan çevresindeki herkes tarafından ve kendisi tarafından değerlendirilir.",
+     "yanlisNeden": "Grafik dereceleme ölçeği özellikleri puanlar."
+    },
+    {
+     "id": "q13",
+     "olay": "Bir kurumda yöneticiler, çalışanları değerlendirirken önceden belirlenmiş oranlara uymak zorundadır. Örneğin çalışanların yüzde 10'u \"çok iyi\", yüzde 20'si \"iyi\", yüzde 40'ı \"orta\" grubuna yerleştirilmektedir.",
+     "soru": "Bu performans değerlendirme yöntemi hangisidir?",
+     "dogru": "Zorunlu dağılım",
+     "yanlis": "Kritik olay",
+     "dogruSolda": false,
+     "tabela": "Zorunlu dağılım",
+     "aciklama": "Zorunlu dağılım yönteminde çalışanlar önceden belirlenen oranlara göre gruplara dağıtılır.",
+     "yanlisNeden": "Kritik olay önemli olayları kaydeder.",
+     "anlat": [
+      "**Performans değerlendirme yöntemleri**\n\n• **Sıralama / ikili karşılaştırma**: Çalışanlar en iyiden en kötüye dizilir ya da ikişer ikişer kıyaslanır\n• **Kritik olay**: Dönem boyunca önemli olumlu ve olumsuz olaylar kaydedilir\n• **Grafik dereceleme ölçeği**: Belirli özellikler (ör. iş bilgisi, iş birliği) dereceli bir ölçek üzerinde puanlanır"
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

@@ -1,0 +1,243 @@
+{
+ "konu": "eb-b20",
+ "ad": "Anahtar Kelimeden Kurama: Senaryoyu Tanı",
+ "alt": "21 anlatım, 16 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Nasıl kullanılır?",
+   "alt": "Okulu yönetirken, İnsanları çalıştırırken",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q03",
+     "olay": "Bir okulda yapılan araştırmada öğretmenler, sınıflarının gözlendiğini öğrendikten sonra derslerine daha özenli hazırlanmaya başlamıştır.",
+     "soru": "Bu durum aşağıdaki kavramlardan hangisiyle açıklanır?",
+     "dogru": "Hawthorne etkisi",
+     "yanlis": "Pygmalion etkisi",
+     "dogruSolda": true,
+     "tabela": "Hawthorne etkisi",
+     "aciklama": "İnsanların gözlendiklerini ve önemsendiklerini bildiklerinde davranışlarını değiştirmesi Hawthorne etkisidir. Dalgalanma etkisi Kounin'in sınıf yönetimi kavramıdır.",
+     "yanlisNeden": "Benzer etki: Pygmalion, beklentinin performansı etkilemesidir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Senaryodaki ipucu kelimeyi yakala; kelime seni doğrudan kurama götürür.",
+      "**Nasıl kullanılır?**\n\nSınav sorusu genelde şöyle başlar: \"Bir okul müdürü...\" ya da \"Bir öğretmen...\". Uzun paragrafın içinde **bir ya da iki ipucu kelime** vardır. Paragrafı okurken o kelimenin altını çiz, sonra aşağıdaki tablodan kuramı bul. Tablolar okulda karşılaşacağın sırayla dizildi.",
+      "**Okulu yönetirken**\n\n**Klasik ve neoklasik kuramlar**\n• **\"Her iş için en iyi yöntem bulundu, süre ölçüldü, parça başı ödendi\"**: **Taylor, bilimsel yönetim**\n• **\"Her öğretmen yalnız bir amirden emir alır\"**: **Fayol, emir birliği**\n• **\"Yazılı kurallar, hiyerarşi, kişisel olmayan ilişkiler, liyakat\"**: **Weber, bürokrasi**\n• **\"Kurallara uymak amacın önüne geçti, kırtasiyecilik arttı\"**: **Bürokratik aksaklık** (Merton)",
+      "**Okulu yönetirken**\n\n• **\"Gözlendiklerini fark edince verimleri arttı\"**: **Hawthorne etkisi**\n• **\"Öğretmen müdürün isteğini sorgulamadan kabul etti\"**: **Kabul (kayıtsızlık) alanı** (Barnard)\n**Sistem ve durumsallık**\n• **\"İki okul farklı yollardan aynı başarıya ulaştı\"**: **Eş sonluluk** (sistem yaklaşımı)\n• **\"Okul çevreden kaynak alarak çözülmeyi önledi\"**: **Negatif entropi**"
+     ]
+    },
+    {
+     "id": "q04",
+     "olay": "Bir okulda kararlar çoğu zaman planlı bir süreçle değil; o an gündemde olan sorunların, elde bulunan hazır çözümlerin ve toplantıya kimin katıldığının rastlantısal birleşimiyle alınmaktadır.",
+     "soru": "Bu durum aşağıdaki karar modellerinden hangisiyle açıklanır?",
+     "dogru": "Çöp tenekesi modeli",
+     "yanlis": "Sınırlı rasyonellik",
+     "dogruSolda": false,
+     "tabela": "Çöp tenekesi modeli",
+     "aciklama": "Sorunların, çözümlerin ve katılımcıların rastlantısal biçimde bir araya geldiği belirsiz örgütlerdeki karar verme çöp tenekesi modelidir (Cohen, March, Olsen).",
+     "yanlisNeden": "Yakın model: Sınırlı rasyonellik tatmin edici seçimdir; rastlantı yoktur.",
+     "anlat": [
+      "**Okulu yönetirken**\n\n• **\"Bütün ekip, tek tek öğretmenlerin toplamından fazlasını başardı\"**: **Sinerji**\n• **\"Bu okulda işe yarayan yöntem öteki okulda işe yaramadı\"**: **Durumsallık yaklaşımı**\n**Karar verme, kültür ve iklim**\n• **\"Müdür bütün seçenekleri inceleyemedi, yeterince iyi olanı seçti\"**: **Sınırlı rasyonellik** (Simon)\n• **\"Sorunlar, çözümler ve katılımcılar rastgele bir araya geldi\"**: **Çöp tenekesi modeli**"
+     ]
+    },
+    {
+     "id": "q10",
+     "olay": "Bir okul müdürü, okulda yıllardır her mezuniyette tekrarlanan törenleri, okulun kurucu öğretmeninin hikâyesini ve okul armasını yeni öğretmenlere tanıtmaktadır.",
+     "soru": "Müdürün tanıttığı bu öğeler hangisinin göstergesidir?",
+     "dogru": "Örgüt kültürünün yapay ürünleri",
+     "yanlis": "Örgüt kültürünün temel varsayımları",
+     "dogruSolda": true,
+     "tabela": "Okulu yönetirken",
+     "aciklama": "Törenler, hikâyeler, semboller Schein'in örgüt kültürü düzeylerinden yapay ürünlerdir. İklim çalışanların algısı ve okulun havasıdır.",
+     "yanlisNeden": "Düzey kaydırıldı: Temel varsayımlar en derin, görünmeyen düzeydir.",
+     "anlat": [
+      "**Okulu yönetirken**\n\n• **\"Uzmanlar yüz yüze gelmeden yazılı turlarla uzlaştı\"**: **Delphi tekniği**\n• **\"Kimse itiraz etmedi, uyum baskısıyla yanlış karar çıktı\"**: **Grup düşüncesi**\n• **\"Okulun yıllardır süren törenleri, hikâyeleri, kahramanları\"**: **Örgüt kültürü** (yapay ürünler)\n• **\"Öğretmenler okulun havasını sıcak ve açık buluyor\"**: **Örgüt iklimi**\n**Çağdaş yaklaşımlar**"
+     ]
+    },
+    {
+     "id": "q16",
+     "olay": "Bir kurumda tüm birimler \"Planla, Uygula, Kontrol et, Önlem al\" döngüsünü kullanarak süreçlerini sürekli iyileştirmektedir.",
+     "soru": "Bu uygulama aşağıdaki kuramcılardan hangisiyle ilişkilidir?",
+     "dogru": "Deming",
+     "yanlis": "Taylor",
+     "dogruSolda": false,
+     "tabela": "Deming",
+     "aciklama": "PUKÖ döngüsü Deming'in toplam kalite yönetimi anlayışına aittir.",
+     "anlat": [
+      "**Okulu yönetirken**\n\n• **\"Planla, uygula, kontrol et, önlem al\"**: **Toplam kalite yönetimi** (Deming)\n• **\"Ortak vizyon, takım hâlinde öğrenme, zihni modeller\"**: **Öğrenen örgüt** (Senge)\n• **\"Güçlü-zayıf yönler, fırsatlar ve tehditler\"**: **Stratejik yönetim, GZFT**"
+     ]
+    },
+    {
+     "id": "q01",
+     "olay": "Bir ilçede öğretmenlere ek ödeme yapılmasının ardından öğretmenlerin ücretle ilgili şikâyetleri sona ermiştir. Ancak derslere daha fazla hazırlanan ya da projelere katılan öğretmen sayısı artmamıştır.",
+     "soru": "Bu durum aşağıdaki kuramlardan hangisiyle en iyi şekilde açıklanır?",
+     "dogru": "Herzberg'in çift faktör kuramı",
+     "yanlis": "Vroom'un beklenti kuramı",
+     "dogruSolda": true,
+     "tabela": "İnsanları çalıştırırken",
+     "aciklama": "Ücret Herzberg'e göre hijyen (koruyucu) faktördür; yokluğu doyumsuzluk yaratır ama varlığı güdülemez. Güdüleyiciler başarı, tanınma, işin kendisi ve sorumluluktur.",
+     "yanlisNeden": "Süreç kuramı: Vroom ödül beklentisine bakar.",
+     "anlat": [
+      "**İnsanları çalıştırırken**\n\n**Motivasyon**\n• **\"Maaş artınca şikâyet bitti ama kimse daha çok çalışmadı\"**: **Herzberg, hijyen faktörleri**\n• **\"Takdir edilince ve sorumluluk verilince şevkle çalıştı\"**: **Herzberg, güdüleyiciler**\n• **\"Terfi alamayınca arkadaşlık ilişkilerine yöneldi\"**: **Alderfer, engellenme-gerileme**\n• **\"Arkadaşı daha az çalışıp aynı ödülü alınca isteği düştü\"**: **Adams, eşitlik kuramı**"
+     ]
+    },
+    {
+     "id": "q02",
+     "olay": "Bir öğretmen, kendisiyle aynı görevleri yapan ancak daha az çaba gösteren bir meslektaşının da kendisiyle aynı teşekkür belgesini aldığını görünce çalışma isteği azalmıştır.",
+     "soru": "Bu durum aşağıdaki kuramlardan hangisiyle açıklanır?",
+     "dogru": "Adams'ın eşitlik kuramı",
+     "yanlis": "Alderfer'in ERG kuramı",
+     "dogruSolda": false,
+     "tabela": "Adams'ın eşitlik kuramı",
+     "aciklama": "Birey kendi girdi-çıktı oranını başkalarınınkiyle karşılaştırır; eşitsizlik algısı güdüyü düşürür. Bu Adams'ın eşitlik (hakkaniyet) kuramıdır.",
+     "yanlisNeden": "Kapsam kuramı: Alderfer ihtiyaç gerilemesini anlatır."
+    },
+    {
+     "id": "q05",
+     "olay": "Bir müdür, öğretmenin dersini gözlemlemeden önce onunla görüşüp gözlem odağını birlikte belirlemiş, gözlemden sonra verileri birlikte yorumlamış ve süreç boyunca öğretmenle meslektaş gibi çalışmıştır.",
+     "soru": "Müdürün uyguladığı denetim modeli hangisidir?",
+     "dogru": "Klinik denetim",
+     "yanlis": "Sanatsal denetim",
+     "dogruSolda": false,
+     "tabela": "Klinik denetim",
+     "aciklama": "Sınıf içi öğretimi gözlem ve yüz yüze görüşmelerle geliştiren, öğretmenle meslektaş ilişkisine dayanan model klinik denetimdir (Goldhammer, Cogan).",
+     "yanlisNeden": "Yakın model: Sanatsal denetim betimleyicidir.",
+     "anlat": [
+      "**İnsanları çalıştırırken**\n\n• **\"Çabamın ödüle dönüşeceğine ve ödülün değerli olduğuna inanırsam çalışırım\"**: **Vroom, beklenti kuramı**\n• **\"Belirgin, zor ama ulaşılabilir hedef koyunca başarı arttı\"**: **Locke, amaç belirleme**\n• **\"Öğretmenler sıkı denetlenmezse çalışmaz\"**: **McGregor, X kuramı**\n• **\"Öğretmenler sorumluluk alır, kendini yönetir\"**: **McGregor, Y kuramı**\n**Liderlik**",
+      "**İnsanları çalıştırırken**\n\n• **\"Ödül karşılığında beklenen performans\"**: **Etkileşimci liderlik**\n• **\"Vizyon, ilham, entelektüel uyarım, her öğretmene bireysel ilgi\"**: **Dönüşümcü liderlik**\n• **\"Müdür önce öğretmenlerine hizmet eder\"**: **Hizmetkâr liderlik**\n• **\"Törenler, sloganlar, okulun hikâyeleri, arma\"**: **Sembolik liderlik**\n• **\"Müdür yetkisini paylaştı, öğretmenlerin özerkliğini artırdı\"**: **Güçlendirici liderlik**",
+      "**İnsanları çalıştırırken**\n\n• **\"Müdürün odağı öğretim programı ve öğrenme iklimi\"**: **Öğretimsel liderlik**\n• **\"Liderlik okuldaki birçok kişiye yayılmış\"**: **Dağıtılmış liderlik**\n• **\"Yeni öğretmene ayrıntılı anlattı, deneyimliye işi devretti\"**: **Hersey-Blanchard**\n• **\"Lider-üye ilişkisi, görev yapısı, pozisyon gücü\"**: **Fiedler**\n**Denetim**\n• **\"Ön görüşme, sınıf gözlemi, son görüşme; müdür meslektaş gibi\"**: **Klinik denetim**"
+     ]
+    },
+    {
+     "id": "q15",
+     "olay": "Yeni atanan bir okul müdürü, deneyimsiz öğretmenlere ne yapacaklarını adım adım anlatıp yakından izlemekte; işinde uzmanlaşmış ve istekli öğretmenlere ise kararları ve sorumluluğu bırakmaktadır.",
+     "soru": "Müdürün davranışı aşağıdaki liderlik yaklaşımlarından hangisiyle en iyi açıklanır?",
+     "dogru": "Hersey ve Blanchard'ın durumsal liderlik modeli",
+     "yanlis": "Fiedler'in durumsallık modeli",
+     "dogruSolda": true,
+     "tabela": "İnsanları çalıştırırken",
+     "aciklama": "İzleyenin olgunluğuna göre anlatma, satma, katılma ve devretme tarzları Hersey ve Blanchard'ındır."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. İnsanları çalıştırırken",
+   "alt": "Öğretirken ve ölçerken",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q06",
+     "olay": "Bir okul müdürü, mesleğe yeni başlayan bir öğretmene derslerini denetlerken adım adım yol göstermekte; deneyimli ve kendini geliştirmiş bir öğretmene ise kararları büyük ölçüde kendisinin vermesi için alan bırakmaktadır.",
+     "soru": "Müdürün uyguladığı denetim modeli hangisidir?",
+     "dogru": "Geliştirici denetim (Glickman)",
+     "yanlis": "Klinik denetim (Goldhammer)",
+     "dogruSolda": false,
+     "tabela": "İnsanları çalıştırırken",
+     "aciklama": "Öğretmenin gelişim düzeyine göre yönlendirici, iş birlikçi ya da yönlendirici olmayan yaklaşım seçmek geliştirici denetimdir. Hersey-Blanchard bir liderlik modelidir; kök denetimi sorduğu için cevap Glickman'dır.",
+     "yanlisNeden": "Farklı model: Klinik denetim gözlem döngüsüdür.",
+     "anlat": [
+      "**İnsanları çalıştırırken**\n\n• **\"Müdür öğretmenin gelişim düzeyine göre yönlendirici ya da iş birlikçi davrandı\"**: **Geliştirici denetim** (Glickman)\n• **\"Öğretmen akran gözlemi, öz yönelimli gelişim ya da yoğun destekten birini seçti\"**: **Farklılaştırılmış denetim** (Glatthorn)\n• **\"Ders bir sanat eseri gibi eleştirildi\"**: **Sanatsal denetim** (Eisner)\n**Çatışma, değişim ve kriz**\n• **\"İki taraf da kazandı\"**: **İş birliği** (kazan-kazan)"
+     ]
+    },
+    {
+     "id": "q13",
+     "olay": "Bir okul müdürü, değişimi başlatmadan önce okulun mevcut başarı verilerini öğretmenlerle paylaşarak \"Bu yıl harekete geçmezsek geride kalacağız\" mesajını vermiş, ardından değişimi yönetecek güçlü bir ekip kurmuştur.",
+     "soru": "Müdürün izlediği yol aşağıdaki değişim modellerinden hangisinin ilk adımlarıyla örtüşür?",
+     "dogru": "Kotter'in sekiz adımlı modeli",
+     "yanlis": "Thomas-Kilmann çatışma modeli",
+     "dogruSolda": true,
+     "tabela": "İnsanları çalıştırırken",
+     "aciklama": "Kotter'in modeli aciliyet duygusu yaratma ve güçlü bir değişim koalisyonu kurma adımlarıyla başlar. Lewin'in modeli çözülme, değişme ve yeniden donma aşamalarından oluşur.",
+     "yanlisNeden": "Alan karıştırıldı: Thomas-Kilmann çatışma stratejileridir.",
+     "anlat": [
+      "**İnsanları çalıştırırken**\n\n• **\"Konu önemsizdi, müdür sorunu erteledi\"**: **Kaçınma**\n• **\"Acil karar gerekiyordu, müdür kendi çözümünü uyguladı\"**: **Rekabet (zorlama)**\n• **\"Herkes biraz ödün verdi\"**: **Uzlaşma**\n• **\"Önce alışkanlıklar çözüldü, sonra değişim, sonra yeni düzen kalıcı oldu\"**: **Lewin**\n• **\"Önce aciliyet duygusu, sonra değişim koalisyonu\"**: **Kotter**"
+     ]
+    },
+    {
+     "id": "q07",
+     "olay": "Bir öğretmen, öğrencilerine önce konunun genel çerçevesini gösteren bir şema sunmuş, ardından ayrıntılara inmiştir.",
+     "soru": "Öğretmenin kullandığı öğretim stratejisi hangisidir?",
+     "dogru": "Sunuş yoluyla öğretim",
+     "yanlis": "Buluş yoluyla öğretim",
+     "dogruSolda": true,
+     "tabela": "Sunuş yoluyla öğretim",
+     "aciklama": "Ön örgütleyici kullanarak genelden özele giden strateji Ausubel'in sunuş yoluyla öğretimidir. Örneklerden ilkeye ulaştıran strateji buluş yoluyla öğretimdir.",
+     "yanlisNeden": "Yön ters çevrildi: Buluşta örnekten ilkeye gidilir.",
+     "anlat": [
+      "**İnsanları çalıştırırken**\n\n• **\"Devamsızlık ve zorbalık şikâyetleri arttı, erken işaret fark edildi\"**: **Kriz yönetimi: sinyal algılama**\n**Etik dışı davranışlar**\n• **\"Akraba / eş-dost / siyasi yakın kayırıldı\"**: **Nepotizm / kronizm / patronaj**\n• **\"Bir öğretmene sistemli ve uzun süreli psikolojik baskı\"**: **Mobbing**",
+      "**Öğretirken ve ölçerken**\n\n**Gelişim, öğrenme ve öğretim**\n• **\"Su başka bardağa dökülünce miktarın değişmediğini anladı\"**: **Piaget, korunum** (somut işlemler)\n• **\"Tek başına yapamadı, öğretmenin ipucuyla başardı\"**: **Vygotsky, yakınsal gelişim alanı**\n• **\"Kardeşini izleyip aynı davranışı yaptı\"**: **Bandura, model alma**\n• **\"Konuya şema ve genel çerçeveyle başladı, sonra ayrıntıya indi\"**: **Sunuş yoluyla öğretim, ön örgütleyici** (Ausubel)"
+     ]
+    },
+    {
+     "id": "q08",
+     "olay": "Bir öğrenci, bir problemi tek başına çözemezken öğretmeninin verdiği küçük bir ipucuyla çözmeyi başarmıştır.",
+     "soru": "Bu durum aşağıdaki kavramlardan hangisiyle en iyi şekilde açıklanır?",
+     "dogru": "Yakınsal gelişim alanı",
+     "yanlis": "Edimsel koşullanma",
+     "dogruSolda": true,
+     "tabela": "Yakınsal gelişim alanı",
+     "aciklama": "Çocuğun tek başına yapabildiği ile yardımla yapabildiği arasındaki alan Vygotsky'nin yakınsal gelişim alanıdır; öğretmenin desteği iskele işlevi görür.",
+     "yanlisNeden": "Kuram karıştırıldı: Edimsel koşullanma pekiştirmedir."
+    },
+    {
+     "id": "q09",
+     "olay": "Bir okulda uygulanan ortak sınavda öğrencilerin büyük çoğunluğu yüksek puan almış, puanlar dağılımın yüksek ucunda toplanmıştır.",
+     "soru": "Bu puan dağılımı ve sınavla ilgili hangisi söylenebilir?",
+     "dogru": "Dağılım sola (negatif) çarpıktır; sınav kolaydır",
+     "yanlis": "Dağılım sağa (pozitif) çarpıktır; sınav kolaydır",
+     "dogruSolda": false,
+     "tabela": "Öğretirken ve ölçerken",
+     "aciklama": "Kolay sınavda puanlar yüksekte toplanır ve kuyruk sola uzar; dağılım sola (negatif) çarpıktır. Zor sınavda dağılım sağa (pozitif) çarpık olur.",
+     "yanlisNeden": "Yön ters çevrildi: Güçlük doğru, yön yanlış.",
+     "anlat": [
+      "**Öğretirken ve ölçerken**\n\n• **\"Örnekleri inceleyip kuralı kendileri buldu\"**: **Buluş yoluyla öğretim** (Bruner)\n**Program**\n• **\"Aynı konu her yıl daha derin işlendi\"**: **Sarmal program**\n• **\"Planlanmadığı hâlde okulda öğrenildi\"**: **Örtük program**\n• **\"Programda olması gerekirken yer verilmedi\"**: **Boş (sıfır) program**\n• **\"Öğretmenler programı tabandan geliştirdi\"**: **Taba modeli**\n**Ölçme ve değerlendirme**",
+      "**Öğretirken ve ölçerken**\n\n• **\"Test aynı gruba iki kez uygulandı, sonuçlar tutarlı\"**: **Güvenirlik** (test-tekrar test)\n• **\"Belirtke tablosu hazırlandı\"**: **Kapsam geçerliği**\n• **\"Öğrenci sınıfın geri kalanıyla karşılaştırıldı\"**: **Norm dayanaklı değerlendirme**\n• **\"Geçme notu önceden belirlendi\"**: **Ölçüt dayanaklı değerlendirme**\n• **\"Süreç içinde eksik belirlendi, not verilmedi\"**: **Biçimlendirici değerlendirme**",
+      "**Öğretirken ve ölçerken**\n\n• **\"Sınav kolaydı, puanlar yüksekte toplandı\"**: **Sola (negatif) çarpık dağılım**\n• **\"İki değişken birlikte arttı ama biri ötekinin nedeni denemez\"**: **Korelasyon**\n**Sınıf yönetimi**\n• **\"Herkesin baktığını gören öğretmen, bir öğrenciyi uyarınca sınıf toparlandı\"**: **Kounin, ortamın farkında olma ve dalgalanma etkisi**\n• **\"Kurallar ve sonuçları yıl başında ilan edildi\"**: **Canter, atılgan disiplin**"
+     ]
+    },
+    {
+     "id": "q14",
+     "olay": "Bir öğretmen sınıfın her köşesinde neler olduğunu fark etmekte; bir öğrenciyi uyardığında diğer öğrencilerin de davranışlarını düzelttiği görülmektedir.",
+     "soru": "Bu durum aşağıdaki kuramcılardan hangisinin kavramlarıyla açıklanır?",
+     "dogru": "Kounin",
+     "yanlis": "Canter",
+     "dogruSolda": true,
+     "tabela": "Kounin",
+     "aciklama": "Ortamın farkında olma ve bir öğrenciye yapılan uyarının diğerlerini de etkilemesi (dalgalanma etkisi) Kounin'in grup yönetimi kavramlarıdır.",
+     "yanlisNeden": "Benzer alan: Canter atılgan disiplini anlatır."
+    },
+    {
+     "id": "q11",
+     "olay": "Bir öğretmen, sınıfta sürekli konuşan bir öğrenciye \"Sen hep dersi bölüyorsun!\" demek yerine \"Ders bölününce anlattıklarımı yetiştiremiyorum ve bu beni üzüyor.\" demiştir.",
+     "soru": "Öğretmenin kullandığı iletişim biçimi aşağıdaki kuramcılardan hangisiyle ilişkilidir?",
+     "dogru": "Gordon",
+     "yanlis": "Canter",
+     "dogruSolda": true,
+     "tabela": "Gordon",
+     "aciklama": "Davranışı, etkisini ve öğretmenin duygusunu anlatan ifade ben dilidir ve Gordon'un etkili öğretmenlik modeline aittir.",
+     "yanlisNeden": "Benzer alan: Canter atılgan disiplini anlatır.",
+     "anlat": [
+      "**Öğretirken ve ölçerken**\n\n• **\"Öğrenci ilgi çekmek, güç göstermek ya da intikam için yaramazlık yaptı\"**: **Dreikurs, yanlış amaçlar**\n• **\"Davranışın senin seçimin\"**: **Glasser, seçim kuramı**\n• **\"Ders bölününce yetiştiremiyorum ve üzülüyorum\"**: **Gordon, ben dili**\n• **\"Öğrencinin kişiliğine değil davranışına\"**: **Ginott**\n**Değer eğitimi ve rehberlik**\n• **\"Öğrenci kendi değerlerinin farkına vardı, öğretmen yargılamadı\"**: **Değer açıklama**"
+     ]
+    },
+    {
+     "id": "q12",
+     "olay": "Bir değerler eğitimi etkinliğinde öğretmen, öğrencilerin kendi değerlerinin farkına varmalarını sağlamış; hiçbir değeri dayatmamış ve öğrencilerin tercihlerini yargılamamıştır.",
+     "soru": "Öğretmenin kullandığı yaklaşım hangisidir?",
+     "dogru": "Değer açıklama",
+     "yanlis": "Değer aşılama",
+     "dogruSolda": true,
+     "tabela": "Değer açıklama",
+     "aciklama": "Öğrencinin kendi değerlerinin farkına varmasını sağlayan, öğretmenin yargılamadığı yaklaşım değer açıklamadır. Değer analizinde kanıt toplanıp mantıksal düşünmeyle karar verilir.",
+     "yanlisNeden": "Zıt yaklaşım: Değer aşılama dayatmadır.",
+     "anlat": [
+      "**Öğretirken ve ölçerken**\n\n• **\"Değer sorunu için kanıt toplandı ve değerlendirildi\"**: **Değer analizi**\n• **\"Öğrenci RAM'a yönlendirildi\"**: **Sevk**\n• **\"Rehber öğretmen öğretmene ve veliye danışmanlık yaptı\"**: **Müşavirlik (konsültasyon)**\n**Etik**\n• **\"Sonuca bakmadan ilkeye ve ödeve uydu\"**: **Ödev (deontolojik) etiği, Kant**\n• **\"En çok kişiye en çok fayda\"**: **Faydacı (sonuççu) etik**",
+      "**Öğretirken ve ölçerken**\n\n• **\"Benzer olaylardan yola çıkarak karar verdi\"**: **Kazuistik etik**\nBak hocam: Senaryoda **iki ipucu** varsa ikisinin ortak cevabını ara. \"Öğretmenin gelişim düzeyi\" denetimde **Glickman**, liderlikte \"izleyenin olgunluğu\" **Hersey-Blanchard** olur. Önce soru kökünde \"denetim mi, liderlik mi\" yazdığına bak."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

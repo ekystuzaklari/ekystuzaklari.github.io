@@ -1,0 +1,663 @@
+{
+ "konu": "mev-b39",
+ "ad": "Anayasa: Sosyal ve Ekonomik Haklar",
+ "alt": "21 anlatım, 29 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Aile, eğitim ve kıyılar (md. 41-43)",
+   "alt": "Toprak, tarım ve kamulaştırma (md. 44-47)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q11",
+     "olay": "Anayasa'ya göre aile hangisine dayanır?",
+     "soru": "",
+     "dogru": "Eşler arasında eşitliğe",
+     "yanlis": "Devletin denetimine",
+     "dogruSolda": true,
+     "tabela": "Eşler arasında eşitliğe",
+     "aciklama": "md. 41: Aile, Türk toplumunun temelidir ve eşler arasında eşitliğe dayanır.",
+     "yanlisNeden": "Devletin denetimine dayanmaz.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Sosyal ve ekonomik haklar (md. 41-65) Devletten koruma ve hizmet istemeyi sağlar; Devlet bu görevleri **mali kaynaklarının yeterliliği ölçüsünde** yerine getirir (md. 65).",
+      "**Aile, eğitim ve kıyılar (md. 41-43)**\n\n• **md. 41 – Ailenin korunması ve çocuk hakları:** Aile Türk toplumunun temelidir ve **eşler arasında eşitliğe** dayanır. Devlet çocuğu her türlü istismar ve şiddete karşı korur.\n• **md. 42 – Eğitim ve öğrenim hakkı ve ödevi:** İlköğretim zorunlu, Devlet okullarında parasız (bkz. Temel Hak ve Ödevler bölümü)."
+     ]
+    },
+    {
+     "id": "q22",
+     "olay": "1982 Anayasası'nın 42. maddesine göre ilköğretimle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "İlköğretim zorunludur ve Devlet okullarında parasızdır",
+     "yanlis": "İlköğretim zorunludur ve bütün okullarda parasızdır",
+     "dogruSolda": false,
+     "tabela": "Aile, eğitim ve kıyılar (md.",
+     "aciklama": "Anayasa md. 42: İlköğretim kız ve erkek bütün vatandaşlar için zorunludur ve Devlet okullarında parasızdır.",
+     "yanlisNeden": "Yalnız Devlet okullarında parasızdır."
+    },
+    {
+     "id": "q29",
+     "olay": "1982 Anayasası'na göre ilköğretimle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Kız ve erkek bütün vatandaşlar için zorunludur ve Devlet okullarında parasızdır.",
+     "yanlis": "Kız ve erkek bütün vatandaşlar için zorunludur ve bütün okullarda parasızdır.",
+     "dogruSolda": true,
+     "tabela": "Aile, eğitim ve kıyılar (md.",
+     "aciklama": "\"Bütün okullarda\" ifadesi yanlıştır; ilköğretim zorunludur ve Devlet okullarında parasızdır.",
+     "yanlisNeden": "Kural genelleştirildi: \"Devlet okulları\" yerine \"bütün okullar\" yazılmış. Özel okullar ücretlidir."
+    },
+    {
+     "id": "q06",
+     "olay": "Anayasa'ya göre kıyılardan yararlanmada öncelikle hangisi gözetilir?",
+     "soru": "",
+     "dogru": "Kamu yararı",
+     "yanlis": "Turizm geliri",
+     "dogruSolda": true,
+     "tabela": "Kamu yararı",
+     "aciklama": "md. 43: Kıyılar Devletin hüküm ve tasarrufu altındadır; yararlanmada öncelikle kamu yararı gözetilir.",
+     "yanlisNeden": "Turizm geliri öncelik değildir.",
+     "anlat": [
+      "**Aile, eğitim ve kıyılar (md. 41-43)**\n\n• **md. 43 – Kıyılardan yararlanma:** Kıyılar **Devletin hüküm ve tasarrufu** altındadır. Deniz, göl ve akarsu kıyılarından yararlanmada öncelikle **kamu yararı** gözetilir. Sahil şeridinin derinliği ve kullanım şartları kanunla belirlenir."
+     ]
+    },
+    {
+     "id": "q24",
+     "olay": "1982 Anayasası'na göre eğitim ve öğretim, çağdaş bilim ve eğitim esaslarına göre belirli bir gözetim ve denetim altında yapılır.",
+     "soru": "Eğitim ve öğretim hangisinin gözetim ve denetimi altında yapılır?",
+     "dogru": "Devletin",
+     "yanlis": "Valiliklerin",
+     "dogruSolda": true,
+     "tabela": "Devletin",
+     "aciklama": "Eğitim ve öğretim Atatürk ilkeleri ve inkılapları doğrultusunda, çağdaş bilim ve eğitim esaslarına göre Devletin gözetim ve denetimi altında yapılır.",
+     "yanlisNeden": "Valilikler Devletin teşkilatıdır ama Anayasa \"Devlet\" der."
+    },
+    {
+     "id": "q25",
+     "olay": "1982 Anayasası'na göre eğitim ve öğretim kurumlarında aşağıdaki faaliyetlerden hangisi yürütülebilir?",
+     "soru": "",
+     "dogru": "Eğitim, öğretim, araştırma ve inceleme ile ilgili faaliyetler",
+     "yanlis": "Yalnızca eğitim ve öğretim faaliyetleri",
+     "dogruSolda": false,
+     "tabela": "Aile, eğitim ve kıyılar (md.",
+     "aciklama": "Eğitim ve öğretim kurumlarında sadece eğitim, öğretim, araştırma ve inceleme ile ilgili faaliyetler yürütülür.",
+     "yanlisNeden": "Araştırma ve inceleme de yapılabilir."
+    },
+    {
+     "id": "q02",
+     "olay": "Kamulaştırma bedelinin kanunla taksitle ödenmesi öngörülmüştür.",
+     "soru": "Anayasa'ya göre taksitlendirme süresi en çok kaç yıl olabilir?",
+     "dogru": "5",
+     "yanlis": "2",
+     "dogruSolda": false,
+     "tabela": "5",
+     "aciklama": "md. 46: Taksitlendirme süresi beş yılı aşamaz; küçük çiftçiye ait toprakların bedeli her hâlde peşin ödenir.",
+     "yanlisNeden": "2 yıl değil.",
+     "anlat": [
+      "**Toprak, tarım ve kamulaştırma (md. 44-47)**\n\n• **md. 44 – Toprak mülkiyeti:** Devlet toprağın verimli işletilmesini korur; **topraksız çiftçiye toprak** sağlar. Dağıtılan topraklar bölünemez, miras hükümleri dışında başkasına devredilemez.\n• **md. 45 – Tarım, hayvancılık:** Devlet tarım arazilerinin amaç dışı kullanılmasını önler; tarımla uğraşanların araç ve gereç edinmesini kolaylaştırır.",
+      "**Toprak, tarım ve kamulaştırma (md. 44-47)**\n\n• **md. 46 – Kamulaştırma:** Devlet ve kamu tüzel kişileri, **kamu yararının gerektirdiği** hâllerde, **gerçek karşılıklarını peşin ödemek** şartıyla özel mülkiyetteki taşınmazları kamulaştırabilir. Kanunla öngörülen hâllerde taksitle ödenebilir; **taksitlendirme süresi beş yılı aşamaz**. **Küçük çiftçiye ait topraklar** için bedel **her hâlde peşin** ödenir."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Toprak, tarım ve kamulaştırma (md. 44-47)",
+   "alt": "Çalışma hayatı (md. 48-55)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q15",
+     "olay": "Anayasa'ya göre kamulaştırma bedeliyle ilgili hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Taksit süresi on yılı aşamaz",
+     "yanlis": "Kanunla taksit öngörülebilir",
+     "dogruSolda": true,
+     "tabela": "Taksit süresi on yılı aşamaz",
+     "aciklama": "Taksitlendirme süresi beş yılı aşamaz; on yıl çeldiricidir.",
+     "yanlisNeden": "Doğru bilgi: Kanunla taksit öngörülebilir."
+    },
+    {
+     "id": "q10",
+     "olay": "Anayasa'ya göre çalışma için hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Herkesin hakkı ve ödevidir",
+     "yanlis": "Kamu görevlilerinin ödevidir",
+     "dogruSolda": true,
+     "tabela": "Herkesin hakkı ve ödevidir",
+     "aciklama": "md. 49: Çalışma herkesin hakkı ve ödevidir.",
+     "yanlisNeden": "Yalnız kamu görevlilerinin ödevi değildir.",
+     "anlat": [
+      "**Toprak, tarım ve kamulaştırma (md. 44-47)**\n\n• **md. 47 – Devletleştirme ve özelleştirme:** Kamu hizmeti niteliği taşıyan özel teşebbüsler, kamu yararının zorunlu kıldığı hâllerde gerçek karşılığı ödenerek devletleştirilebilir. Özelleştirmenin esasları kanunla belirlenir.",
+      "**Çalışma hayatı (md. 48-55)**\n\n• **md. 48 – Çalışma ve sözleşme hürriyeti**: Herkes dilediği alanda çalışma ve sözleşme hürriyetine sahiptir; **özel teşebbüs** kurmak serbesttir.\n• **md. 49 – Çalışma hakkı ve ödevi**: Çalışma **herkesin hakkı ve ödevidir**. Devlet çalışanları ve işsizleri korur."
+     ]
+    },
+    {
+     "id": "q07",
+     "olay": "Anayasa'nın 50. maddesine göre hangisi çalışma şartları bakımından özel olarak korunanlar arasında sayılmamıştır?",
+     "soru": "",
+     "dogru": "Yöneticiler",
+     "yanlis": "Ruhi yetersizliği olanlar",
+     "dogruSolda": false,
+     "tabela": "Yöneticiler",
+     "aciklama": "md. 50'ye göre küçükler, kadınlar ve bedeni ve ruhi yetersizliği olanlar özel olarak korunur.",
+     "yanlisNeden": "Ruhi yetersizliği olanlar korunur.",
+     "anlat": [
+      "**Çalışma hayatı (md. 48-55)**\n\n• **md. 50 – Çalışma şartları ve dinlenme hakkı**: Kimse **yaşına, cinsiyetine ve gücüne uymayan** işlerde çalıştırılamaz. **Küçükler, kadınlar ve bedeni ve ruhi yetersizliği olanlar** çalışma şartları bakımından özel olarak korunur. Dinlenmek çalışanların hakkıdır; ücretli hafta ve bayram tatili ile ücretli yıllık izin kanunla düzenlenir."
+     ]
+    },
+    {
+     "id": "q03",
+     "olay": "Kamu görevlilerinin toplu sözleşme görüşmelerinde uyuşmazlık çıkması hâlinde kim karar verir?",
+     "soru": "",
+     "dogru": "Kamu Görevlileri Hakem Kurulu",
+     "yanlis": "Yüksek Hakem Kurulu",
+     "dogruSolda": false,
+     "tabela": "Çalışma hayatı (md. 48-55)",
+     "aciklama": "md. 53: Toplu sözleşmede uyuşmazlık çıkması hâlinde Kamu Görevlileri Hakem Kuruluna başvurulur; kararları kesin ve toplu sözleşme hükmündedir.",
+     "yanlisNeden": "Yüksek Hakem Kurulu işçi toplu iş sözleşmeleri içindir.",
+     "anlat": [
+      "**Çalışma hayatı (md. 48-55)**\n\n• **md. 51 – Sendika kurma**: Çalışanlar ve işverenler önceden izin almaksızın sendika kurar (bkz. 4688).\n• **md. 53 – Toplu iş sözleşmesi ve toplu sözleşme**: İşçiler toplu iş sözleşmesi, **memurlar ve diğer kamu görevlileri toplu sözleşme** yapar. Toplu sözleşmede uyuşmazlık çıkarsa **Kamu Görevlileri Hakem Kurulu**na başvurulur; kararları **kesindir** ve toplu sözleşme hükmündedir."
+     ]
+    },
+    {
+     "id": "q18",
+     "olay": "Hangisi Anayasa'da sosyal ve ekonomik haklar arasında yer alır?",
+     "soru": "",
+     "dogru": "Sendika kurma hakkı",
+     "yanlis": "Mülkiyet hakkı",
+     "dogruSolda": true,
+     "tabela": "Sendika kurma hakkı",
+     "aciklama": "Konut dokunulmazlığı (md. 21), dernek (md. 33) ve mülkiyet (md. 35) kişinin haklarıdır; seçme-seçilme siyasidir.",
+     "yanlisNeden": "Ekonomik çağrışım: Mülkiyet ekonomik görünür ama kişinin haklarındadır."
+    },
+    {
+     "id": "q01",
+     "olay": "1982 Anayasası'na göre grev hakkı hangisine tanınmıştır?",
+     "soru": "",
+     "dogru": "İşçilere",
+     "yanlis": "Devlet memurlarına",
+     "dogruSolda": false,
+     "tabela": "İşçilere",
+     "aciklama": "md. 54'e göre grev hakkı işçilere tanınmıştır; memurların toplu sözleşme hakkı vardır, grev hakkı yoktur.",
+     "yanlisNeden": "Memurların grev hakkı yoktur.",
+     "anlat": [
+      "**Çalışma hayatı (md. 48-55)**\n\n• **md. 54 – Grev hakkı ve lokavt**: Grev hakkı **işçilere** tanınmıştır. Grev ve lokavt toplum zararına, millî serveti tahrip edecek şekilde kullanılamaz. Grevin yasaklandığı veya ertelendiği hâllerde uyuşmazlığı **Yüksek Hakem Kurulu** çözer."
+     ]
+    },
+    {
+     "id": "q20",
+     "olay": "Grevin yasaklandığı veya ertelendiği hâllerde işçi uyuşmazlığını Anayasa'ya göre hangi kurul çözer?",
+     "soru": "",
+     "dogru": "Yüksek Hakem Kurulu",
+     "yanlis": "Kamu Görevlileri Hakem Kurulu",
+     "dogruSolda": true,
+     "tabela": "Yüksek Hakem Kurulu",
+     "aciklama": "md. 54: Grevin yasaklandığı veya ertelendiği hâllerde uyuşmazlık Yüksek Hakem Kurulunca çözülür. Kamu Görevlileri Hakem Kurulu memur toplu sözleşmesine bakar."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Çalışma hayatı (md. 48-55)",
+   "alt": "Sağlık, konut, gençlik ve spor (md. 56-59)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q13",
+     "olay": "Anayasa'ya göre asgari ücretin tespitinde hangileri gözetilir?",
+     "soru": "",
+     "dogru": "Çalışanların geçim şartları ve ülkenin ekonomik durumu",
+     "yanlis": "Uluslararası ücret ortalaması",
+     "dogruSolda": true,
+     "tabela": "Çalışma hayatı (md. 48-55)",
+     "aciklama": "md. 55: Asgari ücretin tespitinde çalışanların geçim şartları ile ülkenin ekonomik durumu da göz önünde bulundurulur.",
+     "yanlisNeden": "Uluslararası ortalama ölçüt değildir.",
+     "anlat": [
+      "**Çalışma hayatı (md. 48-55)**\n\n• **md. 55 – Ücrette adalet**: Ücret emeğin karşılığıdır. Devlet adaletli bir ücret için tedbir alır; **asgari ücret** tespitinde çalışanların geçim şartları ve ülkenin ekonomik durumu gözetilir."
+     ]
+    },
+    {
+     "id": "q14",
+     "olay": "1982 Anayasası'na göre memurlarla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Toplu sözleşme hakkına sahiptirler, grev hakkına sahip değildirler.",
+     "yanlis": "Grev hakkına sahiptirler, toplu sözleşme hakkına sahip değildirler.",
+     "dogruSolda": false,
+     "tabela": "Çalışma hayatı (md. 48-55)",
+     "aciklama": "Memurların toplu sözleşme hakkı 2010'da Anayasaya girdi; grev hakkı ise yalnız işçilere tanınmıştır.",
+     "yanlisNeden": "Tersine çevrildi: Durum tam tersidir.",
+     "anlat": [
+      "**Çalışma hayatı (md. 48-55)**\n\nSakın düşme: Memurların **toplu sözleşme** hakkı vardır (2010), **grev hakkı yoktur**. 657'nin 26. maddesi de memurlara grev yasağı getirir. Toplu sözleşme uyuşmazlığını **Kamu Görevlileri Hakem Kurulu**, işçi grevinin yasaklandığı hâllerde uyuşmazlığı **Yüksek Hakem Kurulu** çözer."
+     ]
+    },
+    {
+     "id": "q08",
+     "olay": "Anayasa'ya göre çevreyi geliştirmek, çevre sağlığını korumak ve çevre kirlenmesini önlemek kimin ödevidir?",
+     "soru": "",
+     "dogru": "Devletin ve vatandaşların",
+     "yanlis": "Yalnız vatandaşların",
+     "dogruSolda": false,
+     "tabela": "Devletin ve vatandaşların",
+     "aciklama": "md. 56: Çevreyi geliştirmek, çevre sağlığını korumak ve çevre kirlenmesini önlemek Devletin ve vatandaşların ödevidir.",
+     "yanlisNeden": "Yalnız vatandaşların değil.",
+     "anlat": [
+      "**Sağlık, konut, gençlik ve spor (md. 56-59)**\n\n• **md. 56 – Sağlık hizmetleri ve çevrenin korunması:** Herkes **sağlıklı ve dengeli bir çevrede** yaşama hakkına sahiptir. Çevreyi korumak **Devletin ve vatandaşların ödevidir**. **Genel sağlık sigortası** kanunla kurulabilir.\n• **md. 57 – Konut hakkı:** Devlet, şehirlerin özelliklerini ve çevre şartlarını gözeten bir planlama çerçevesinde konut ihtiyacını karşılayacak tedbirleri alır, **toplu konut** teşebbüslerini destekler."
+     ]
+    },
+    {
+     "id": "q21",
+     "olay": "Anayasa'ya göre\nI. Genel sağlık sigortası kanunla kurulabilir.\nII. Devlet toplu konut teşebbüslerini destekler.\nIII. Dağıtılan topraklar miras hükümleri dışında başkasına devredilemez.",
+     "soru": "ifadelerinden hangileri doğrudur?",
+     "dogru": "I, II ve III",
+     "yanlis": "II ve III",
+     "dogruSolda": false,
+     "tabela": "Sağlık, konut, gençlik",
+     "aciklama": "I md. 56, II md. 57, III md. 44'te yer alır; üçü de doğrudur."
+    },
+    {
+     "id": "q05",
+     "olay": "Anayasa'ya göre spor federasyonlarının yönetim ve disiplin kararlarına karşı hangi yola başvurulur?",
+     "soru": "",
+     "dogru": "Zorunlu tahkim",
+     "yanlis": "Valiliğe itiraz",
+     "dogruSolda": true,
+     "tabela": "Zorunlu tahkim",
+     "aciklama": "md. 59: Bu kararlara karşı ancak zorunlu tahkim yoluna başvurulabilir; tahkim kurulu kararları kesindir.",
+     "yanlisNeden": "Valiliğe itiraz yolu yoktur.",
+     "anlat": [
+      "**Sağlık, konut, gençlik ve spor (md. 56-59)**\n\n• **md. 58 – Gençliğin korunması:** Alkol, uyuşturucu, kumar ve benzeri kötü alışkanlıklar.\n• **md. 59 – Sporun geliştirilmesi:** Devlet sporu teşvik eder, **başarılı sporcuyu korur**. Spor federasyonlarının spor faaliyetlerinin yönetimine ve disiplinine ilişkin kararlarına karşı ancak **zorunlu tahkim** yoluna başvurulabilir; **tahkim kurulu kararları kesindir, yargı mercilerine götürülemez**."
+     ]
+    },
+    {
+     "id": "q23",
+     "olay": "1982 Anayasası'na göre Devlet, bazı öğrencilerin öğrenimlerini sürdürebilmeleri için burs ve başka yollarla gerekli yardımları yapar.",
+     "soru": "Bu yardımlardan yararlanacak öğrencilerde aranan şartlar hangisinde birlikte verilmiştir?",
+     "dogru": "Maddi imkândan yoksun olmak ve başarılı olmak",
+     "yanlis": "Köyde oturmak ve maddi imkândan yoksun olmak",
+     "dogruSolda": false,
+     "tabela": "Sağlık, konut, gençlik",
+     "aciklama": "Devlet, maddi imkânlardan yoksun başarılı öğrencilere burslar ve başka yollarla yardım yapar.",
+     "yanlisNeden": "Köyde oturmak şart değildir."
+    },
+    {
+     "id": "q17",
+     "olay": "Aşağıdaki kararlardan hangisine karşı Anayasa'ya göre yargı yolu kapalıdır?",
+     "soru": "",
+     "dogru": "Spor federasyonu kararına karşı tahkim kurulunun kararı",
+     "yanlis": "Disiplin kurulunun memura verdiği kınama cezası",
+     "dogruSolda": true,
+     "tabela": "Sağlık, konut, gençlik",
+     "aciklama": "2010'dan beri bütün disiplin kararları yargı denetimine açıktır; spor tahkim kurulu kararları ise kesindir.",
+     "yanlisNeden": "Eski bilgi: Uyarma ve kınama dahil bütün disiplin kararları yargıya açıktır (md. 129).",
+     "anlat": [
+      "**Sağlık, konut, gençlik ve spor (md. 56-59)**\n\nBak hocam: Anayasada **kesin** olan, yargıya götürülemeyen kararlar sınavın sevdiği sorudur: spor federasyonu kararlarına karşı **tahkim kurulu** kararları (md. 59), toplu sözleşmede **Kamu Görevlileri Hakem Kurulu** kararları (md. 53) ve HSK'nın **meslekten çıkarma dışındaki** kararları (md. 159). Memura verilen **bütün disiplin cezaları** ise 2010'dan beri yargıya açıktır (md. 129)."
+     ]
+    },
+    {
+     "id": "q28",
+     "olay": "1982 Anayasası'na göre\nI. Eğitim ve öğretim hürriyeti, Anayasaya sadakat borcunu ortadan kaldırmaz.\nII. Disiplin kararları yargı denetimi dışında bırakılabilir.\nIII. Kimse eğitim ve öğrenim hakkından yoksun bırakılamaz.",
+     "soru": "ifadelerinden hangileri doğrudur?",
+     "dogru": "I ve III",
+     "yanlis": "II ve III",
+     "dogruSolda": false,
+     "tabela": "Sağlık, konut, gençlik",
+     "aciklama": "II yanlıştır: Anayasa md. 129'a göre disiplin kararları yargı denetimi dışında bırakılamaz.",
+     "yanlisNeden": "II yanlıştır."
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Sosyal güvenlik ve özel korunanlar (md. 60-62)",
+   "alt": "Kültür, sanat ve hakların sınırı (md. 63-65)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q09",
+     "olay": "Anayasa'nın 61. maddesine göre hangisi sosyal güvenlik bakımından özel olarak korunması gerekenlerden biri değildir?",
+     "soru": "",
+     "dogru": "Emekli memurlar",
+     "yanlis": "Korunmaya muhtaç çocuklar",
+     "dogruSolda": false,
+     "tabela": "Emekli memurlar",
+     "aciklama": "md. 61 şehit dul ve yetimlerini, malul ve gazileri, engellileri, yaşlıları ve korunmaya muhtaç çocukları sayar.",
+     "yanlisNeden": "Korunmaya muhtaç çocuklar korunur.",
+     "anlat": [
+      "**Sosyal güvenlik ve özel korunanlar (md. 60-62)**\n\n• **md. 60 – Sosyal güvenlik hakkı:** Herkes sosyal güvenlik hakkına sahiptir; Devlet bunu sağlayacak tedbirleri alır ve teşkilatı kurar.\n• **md. 61 – Sosyal güvenlik bakımından özel olarak korunması gerekenler:** **Harp ve vazife şehitlerinin dul ve yetimleri, malul ve gaziler**; **engelliler**; **yaşlılar**; **korunmaya muhtaç çocuklar**."
+     ]
+    },
+    {
+     "id": "q19",
+     "olay": "Anayasa'ya göre yurt dışında çalışan Türk vatandaşları için Devletin alacağı tedbirlerle ilgili hangisi sayılmamıştır?",
+     "soru": "",
+     "dogru": "Yabancı ülke vatandaşlığına geçişlerinin kolaylaştırılması",
+     "yanlis": "Yurda dönüşlerinde yardımcı olunması",
+     "dogruSolda": false,
+     "tabela": "Sosyal güvenlik ve özel",
+     "aciklama": "md. 62 aile birliği, çocukların eğitimi, kültürel ihtiyaçlar, sosyal güvenlik, anavatanla bağ ve yurda dönüşe yardımı sayar.",
+     "anlat": [
+      "**Sosyal güvenlik ve özel korunanlar (md. 60-62)**\n\n• **md. 62 – Yabancı ülkelerde çalışan Türk vatandaşları:** Devlet, yurt dışında çalışan vatandaşların aile birliğinin, çocuklarının eğitiminin, kültürel ihtiyaçlarının ve sosyal güvenliklerinin sağlanması, anavatanla bağlarının korunması ve yurda dönüşlerinde yardımcı olunması için tedbirler alır."
+     ]
+    },
+    {
+     "id": "q26",
+     "olay": "1982 Anayasası'nın 42. maddesinde yer alan \"Türkçeden başka hiçbir dil, eğitim ve öğretim kurumlarında Türk vatandaşlarına ......... okutulamaz ve öğretilemez.\" hükmünde boş bırakılan yere hangisi getirilmelidir?",
+     "soru": "",
+     "dogru": "ana dilleri olarak",
+     "yanlis": "yabancı dil olarak",
+     "dogruSolda": false,
+     "tabela": "ana dilleri olarak",
+     "aciklama": "Hüküm ana dil öğretimiyle ilgilidir. Yabancı dil öğretimi bu yasak kapsamında değildir.",
+     "yanlisNeden": "Yabancı dil olarak öğretim serbesttir."
+    },
+    {
+     "id": "q27",
+     "olay": "1982 Anayasası'na göre Devlet, durumları sebebiyle özel eğitime ihtiyacı olanlar için hangisini yapar?",
+     "soru": "",
+     "dogru": "Onları topluma yararlı kılacak tedbirleri alır",
+     "yanlis": "Onları yalnız özel okullara yönlendirir",
+     "dogruSolda": false,
+     "tabela": "Sosyal güvenlik ve özel",
+     "aciklama": "Devlet, durumları sebebiyle özel eğitime ihtiyacı olanları topluma yararlı kılacak tedbirleri alır.",
+     "yanlisNeden": "Yalnız özel okullara yönlendirilmez."
+    },
+    {
+     "id": "q04",
+     "olay": "\"Devlet, sosyal ve ekonomik alanlarda Anayasa ile belirlenen görevlerini, ekonomik istikrarın korunmasını gözeterek, mali kaynaklarının yeterliliği ölçüsünde yerine getirir.\" hükmü Anayasa'nın hangi maddesindedir?",
+     "soru": "",
+     "dogru": "65. madde",
+     "yanlis": "13. madde",
+     "dogruSolda": true,
+     "tabela": "65. madde",
+     "aciklama": "Bu hüküm sosyal ve ekonomik hakların sınırını belirleyen 65. maddededir.",
+     "yanlisNeden": "Md. 13 temel hakların sınırlanmasıdır.",
+     "anlat": [
+      "**Kültür, sanat ve hakların sınırı (md. 63-65)**\n\n• **md. 63 – Tarih, kültür ve tabiat varlıklarının korunması:** Devlet bu varlıkları korur. Özel mülkiyette bulunan bu varlıklara getirilecek sınırlamalar ve sahiplerine yapılacak yardımlar kanunla düzenlenir.\n• **md. 64 – Sanatın ve sanatçının korunması:** Devlet sanat faaliyetlerini ve **sanatçıyı korur**; sanat eserlerinin ve sanatçının korunması, değerlendirilmesi, desteklenmesi için tedbir alır.",
+      "**Kültür, sanat ve hakların sınırı (md. 63-65)**\n\n• **md. 65 – Sosyal ve ekonomik hakların sınırı:** Devlet, sosyal ve ekonomik alanlarda Anayasa ile belirlenen görevlerini, **ekonomik istikrarın korunmasını gözeterek, malî kaynaklarının yeterliliği ölçüsünde** yerine getirir."
+     ]
+    },
+    {
+     "id": "q16",
+     "olay": "Devletin sosyal ve ekonomik görevlerini mali kaynaklarının yeterliliği ölçüsünde yerine getireceğini düzenleyen madde hangisidir?",
+     "soru": "",
+     "dogru": "65. madde",
+     "yanlis": "13. madde",
+     "dogruSolda": true,
+     "tabela": "65. madde",
+     "aciklama": "13 hakların sınırlanması, 15 durdurulmasıdır; mali kaynak sınırı 65. maddededir.",
+     "yanlisNeden": "Konu benzerliği: 13. madde temel hakların kanunla sınırlanmasıdır."
+    },
+    {
+     "id": "q12",
+     "olay": "Anayasa'ya göre hangisi Devletin sosyal ve ekonomik alandaki görevlerinden biri değildir?",
+     "soru": "",
+     "dogru": "Basını önceden denetlemek",
+     "yanlis": "Başarılı sporcuyu korumak",
+     "dogruSolda": false,
+     "tabela": "Basını önceden denetlemek",
+     "aciklama": "Basın sansür edilemez (md. 28); diğerleri md. 63, 64, 57 ve 59'da Devletin görevleridir.",
+     "yanlisNeden": "Başarılı sporcuyu korumak görevidir (md. 59).",
+     "anlat": [
+      "**Kültür, sanat ve hakların sınırı (md. 63-65)**\n\nBurada çok kişi yanılıyor: md. 65 bir **sınırlama** maddesidir ama hakları \"kanunla sınırlama\"dan söz etmez; Devletin sosyal görevlerini **bütçe imkânına** bağlar. \"Mali kaynakların yeterliliği\" ifadesini gördüğünde 65 de.\nZihin kodu: **\"41-65 sosyal\":** Aile 41, eğitim 42, kıyı 43, kamulaştırma 46, sendika 51, toplu sözleşme 53, grev 54, çevre 56, spor 59, sınır 65.",
+      "**Kültür, sanat ve hakların sınırı (md. 63-65)**\n\n**\"Peşin, beş yıl, küçük çiftçi peşin\":** Kamulaştırma bedeli peşin; taksit en çok 5 yıl; küçük çiftçiye her hâlde peşin.\n**\"Memura sözleşme var, grev yok.\"**\n**Sosyal ve ekonomik alanda Devletin görevleri** (ör. md. 57 konut, md. 59 spor, md. 63 tarih-kültür varlıkları, md. 64 sanat) sayılırken **basını önceden denetlemek** bunlardan biri değildir; **basın sansür edilemez** (md. 28)."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": [
+  {
+   "id": "e-fexco",
+   "olay": "\"Aile eşler arasında eşitliğe dayanır\" hangi maddededir?",
+   "soru": "",
+   "dogru": "md. 41",
+   "yanlis": "md. 58",
+   "dogruSolda": true,
+   "tabela": "md. 41",
+   "aciklama": "Devlet çocuğu istismar ve şiddete karşı korur. Gençliğin korunması md. 58'dir.",
+   "kart": "fexco"
+  },
+  {
+   "id": "e-4cuitb",
+   "olay": "Anayasa'ya göre kıyılar kimin hüküm ve tasarrufu altındadır?",
+   "soru": "",
+   "dogru": "Devletin (md. 43)",
+   "yanlis": "Belediyelerin",
+   "dogruSolda": false,
+   "tabela": "Devletin (md. 43)",
+   "aciklama": "Öncelikle kamu yararı gözetilir; sahil şeridi kanunla belirlenir. Kıyılar özel mülkiyete konu değildir.",
+   "kart": "4cuitb"
+  },
+  {
+   "id": "e-m22jh8",
+   "olay": "Kamulaştırma bedeli nasıl ödenir?",
+   "soru": "",
+   "dogru": "Gerçek karşılığı, peşin (md. 46)",
+   "yanlis": "Vergi değeri üzerinden",
+   "dogruSolda": false,
+   "tabela": "Anayasa: Sosyal ve Ekonomik",
+   "aciklama": "Kanundaki hâllerde taksit olabilir; kamu yararı şarttır. Peşin esastır.",
+   "kart": "m22jh8"
+  },
+  {
+   "id": "e-1bpix37",
+   "olay": "Kamulaştırma bedeli taksitle ödenecekse en çok kaç yılda ödenir?",
+   "soru": "",
+   "dogru": "5 yıl",
+   "yanlis": "3 yıl",
+   "dogruSolda": true,
+   "tabela": "5 yıl",
+   "aciklama": "Kanunla öngörülen hâllerde. 10 yıl değildir.",
+   "kart": "1bpix37"
+  },
+  {
+   "id": "e-188xsgl",
+   "olay": "Küçük çiftçinin toprağı kamulaştırılırsa bedel nasıl ödenir?",
+   "soru": "",
+   "dogru": "Her hâlde peşin",
+   "yanlis": "5 yılda taksitle",
+   "dogruSolda": true,
+   "tabela": "Her hâlde peşin",
+   "aciklama": "Taksit uygulanamaz. Küçük çiftçiye taksit yoktur.",
+   "kart": "188xsgl"
+  },
+  {
+   "id": "e-cii9kj",
+   "olay": "Kamu hizmeti niteliğindeki özel teşebbüsün devlete alınması nedir?",
+   "soru": "",
+   "dogru": "Devletleştirme (md. 47)",
+   "yanlis": "Kamulaştırma (md. 46)",
+   "dogruSolda": true,
+   "tabela": "Devletleştirme (md. 47)",
+   "aciklama": "Gerçek karşılığı ödenir. Kamulaştırma taşınmaz içindir.",
+   "kart": "cii9kj"
+  },
+  {
+   "id": "e-ii4616",
+   "olay": "Topraksız çiftçiye dağıtılan toprak satılabilir mi?",
+   "soru": "",
+   "dogru": "Satılamaz ve bölünemez; mirasla geçer (md. 44)",
+   "yanlis": "5 yıl sonra satılabilir",
+   "dogruSolda": false,
+   "tabela": "Anayasa: Sosyal ve Ekonomik",
+   "aciklama": "Tarım arazisinin amaç dışı kullanımı önlenir (md. 45). Dağıtılan toprak satılamaz.",
+   "kart": "ii4616"
+  },
+  {
+   "id": "e-1em9kte",
+   "olay": "\"Herkes dilediği alanda çalışma ve sözleşme hürriyetine sahiptir\" hangi maddededir?",
+   "soru": "",
+   "dogru": "md. 48",
+   "yanlis": "md. 49",
+   "dogruSolda": false,
+   "tabela": "md. 48",
+   "aciklama": "Özel teşebbüs kurmak serbesttir. md. 49 çalışma hakkı ve ödevidir.",
+   "kart": "1em9kte"
+  },
+  {
+   "id": "e-g1c3wb",
+   "olay": "Anayasa md. 49'a göre çalışma nedir?",
+   "soru": "",
+   "dogru": "Herkesin hakkı ve ödevidir",
+   "yanlis": "Yalnız memurların ödevidir",
+   "dogruSolda": false,
+   "tabela": "Herkesin hakkı ve ödevidir",
+   "aciklama": "Devlet çalışanları ve işsizleri korur. Yalnız hak değil, ödevdir de.",
+   "kart": "g1c3wb"
+  },
+  {
+   "id": "e-1x87djp",
+   "olay": "\"Kimse yaşına, cinsiyetine ve gücüne uymayan işte çalıştırılamaz\" hangi maddededir?",
+   "soru": "",
+   "dogru": "md. 50",
+   "yanlis": "md. 61",
+   "dogruSolda": true,
+   "tabela": "md. 50",
+   "aciklama": "Küçükler, kadınlar ve yetersizler özel korunur; dinlenme hakkı. Ücretli izin kanunla düzenlenir.",
+   "kart": "1x87djp"
+  },
+  {
+   "id": "e-1vuj50c",
+   "olay": "Memurlara toplu sözleşme hakkı hangi maddededir?",
+   "soru": "",
+   "dogru": "md. 53",
+   "yanlis": "md. 51",
+   "dogruSolda": true,
+   "tabela": "md. 53",
+   "aciklama": "Uyuşmazlıkta Kamu Görevlileri Hakem Kurulu karar verir; kararı kesindir. Memura toplu sözleşme var, grev yok.",
+   "kart": "1vuj50c"
+  },
+  {
+   "id": "e-ly2gqa",
+   "olay": "Anayasa md. 54'e göre grev hakkı kime tanınır?",
+   "soru": "",
+   "dogru": "İşçilere",
+   "yanlis": "İşçilere ve memurlara",
+   "dogruSolda": true,
+   "tabela": "İşçilere",
+   "aciklama": "Grev yasak ya da ertelenirse Yüksek Hakem Kurulu karar verir. Memurun grev hakkı yoktur (657 md. 26).",
+   "kart": "ly2gqa"
+  },
+  {
+   "id": "e-1kvw1zk",
+   "olay": "Asgari ücret tespit edilirken neler gözetilir?",
+   "soru": "",
+   "dogru": "Geçim şartları ve ekonomik durum (md. 55)",
+   "yanlis": "Yalnız enflasyon",
+   "dogruSolda": false,
+   "tabela": "Anayasa: Sosyal ve Ekonomik",
+   "aciklama": "Ücrette adalet sağlanır. Kamu Görevlileri Hakem Kurulu ile karıştırma.",
+   "kart": "1kvw1zk"
+  },
+  {
+   "id": "e-ofalm8",
+   "olay": "Spor federasyonlarının yönetim ve disiplinle ilgili kararlarına karşı yargı yolu açık mıdır?",
+   "soru": "",
+   "dogru": "Kapalıdır; zorunlu tahkim kurulunun kararı kesindir (md. 59)",
+   "yanlis": "Yalnız Danıştay'a açıktır",
+   "dogruSolda": true,
+   "tabela": "Anayasa: Sosyal ve Ekonomik",
+   "aciklama": "Federasyon kararına karşı tahkime gidilir. Federasyon kararı değil, tahkim kurulu kararı kesindir.",
+   "kart": "ofalm8"
+  },
+  {
+   "id": "e-1b8b201",
+   "olay": "Memur toplu sözleşme uyuşmazlığında kararı kim verir?",
+   "soru": "",
+   "dogru": "Kamu Görevlileri Hakem Kurulu; kararı kesindir",
+   "yanlis": "Yüksek Hakem Kurulu",
+   "dogruSolda": true,
+   "tabela": "Anayasa: Sosyal ve Ekonomik",
+   "aciklama": "Karar toplu sözleşme hükmündedir (md. 53). Yüksek Hakem Kurulu işçiler içindir.",
+   "kart": "1b8b201"
+  },
+  {
+   "id": "e-hqe45p",
+   "olay": "HSK'nın hangi kararı yargıya açıktır?",
+   "soru": "",
+   "dogru": "Meslekten çıkarma",
+   "yanlis": "Disiplin cezası",
+   "dogruSolda": true,
+   "tabela": "Meslekten çıkarma",
+   "aciklama": "md. 159: meslekten çıkarma dışındaki kararları kesindir. Hepsi kesin değildir.",
+   "kart": "hqe45p"
+  },
+  {
+   "id": "e-gsl3lq",
+   "olay": "Uyarma ve kınama cezalarına karşı yargı yolu açık mıdır?",
+   "soru": "",
+   "dogru": "Açıktır (md. 129)",
+   "yanlis": "Yalnız kınamaya açıktır",
+   "dogruSolda": true,
+   "tabela": "Açıktır (md. 129)",
+   "aciklama": "2010'dan beri bütün disiplin cezaları yargıya açıktır. Uyarı ve kınama da yargıya götürülebilir.",
+   "kart": "gsl3lq"
+  },
+  {
+   "id": "e-3u8bpq",
+   "olay": "Anayasa'ya göre çevreyi korumak kimin ödevidir?",
+   "soru": "",
+   "dogru": "Devletin ve vatandaşların (md. 56)",
+   "yanlis": "Yalnız Devletin",
+   "dogruSolda": false,
+   "tabela": "Anayasa: Sosyal ve Ekonomik",
+   "aciklama": "Sağlıklı ve dengeli çevrede yaşama hakkı; genel sağlık sigortası kanunla kurulabilir. Yalnız Devletin ödevi değildir.",
+   "kart": "3u8bpq"
+  },
+  {
+   "id": "e-1eh90up",
+   "olay": "Gençleri alkol, uyuşturucu ve kötü alışkanlıklardan koruma hangi maddededir?",
+   "soru": "",
+   "dogru": "md. 58",
+   "yanlis": "md. 41",
+   "dogruSolda": false,
+   "tabela": "md. 58",
+   "aciklama": "md. 57 toplu konut, md. 59 başarılı sporcu. md. 41 ile 58'i karıştırma.",
+   "kart": "1eh90up"
+  },
+  {
+   "id": "e-1kjecob",
+   "olay": "Anayasa md. 61'de sosyal güvenlikte özel korunanlar arasında hangisi yoktur?",
+   "soru": "",
+   "dogru": "Öğrenciler",
+   "yanlis": "Gaziler",
+   "dogruSolda": false,
+   "tabela": "Öğrenciler",
+   "aciklama": "Şehit dul ve yetimleri, malul ve gaziler, engelliler, yaşlılar, korunmaya muhtaç çocuklar. Öğrenciler bu listede yoktur.",
+   "kart": "1kjecob"
+  },
+  {
+   "id": "e-1fxi081",
+   "olay": "Yurt dışındaki vatandaşların çocuklarının eğitimi hangi maddededir?",
+   "soru": "",
+   "dogru": "md. 62",
+   "yanlis": "md. 16",
+   "dogruSolda": true,
+   "tabela": "md. 62",
+   "aciklama": "Aile birliği, anavatanla bağ ve yurda dönüş de buradadır. md. 16 yabancılardır.",
+   "kart": "1fxi081"
+  },
+  {
+   "id": "e-9a8ji5",
+   "olay": "Hangisi Anayasa'daki Devletin sosyal görevlerinden değildir?",
+   "soru": "",
+   "dogru": "Basın yayınını önceden denetlemek",
+   "yanlis": "Tarih ve kültür varlıklarını korumak",
+   "dogruSolda": false,
+   "tabela": "Anayasa: Sosyal ve Ekonomik",
+   "aciklama": "md. 63 tarih-kültür-tabiat varlıkları, md. 64 sanatçı. Sansür yoktur.",
+   "kart": "9a8ji5"
+  },
+  {
+   "id": "e-1fddi48",
+   "olay": "Devlet sosyal ve ekonomik görevlerini hangi ölçüde yerine getirir?",
+   "soru": "",
+   "dogru": "Mali kaynaklarının yeterliliği ölçüsünde (md. 65)",
+   "yanlis": "Kanunla belirlenen oranda",
+   "dogruSolda": false,
+   "tabela": "Anayasa: Sosyal ve Ekonomik",
+   "aciklama": "Ekonomik istikrar gözetilir. \"Kanunla sınırlama\" değil, bütçe imkânına bağlamadır.",
+   "kart": "1fddi48"
+  }
+ ]
+}

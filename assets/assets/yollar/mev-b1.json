@@ -1,0 +1,1642 @@
+{
+ "konu": "mev-b1",
+ "ad": "657 disiplin",
+ "alt": "54 fiilin tamamı ve bütün kurallar.",
+ "yollar": [
+  {
+   "id": "kisa",
+   "ad": "Kısa yol: hafiften ağıra",
+   "alt": "Beş cezaya genel bakış.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "olay": "Öğretmen, belirlenen kılık kıyafet kurallarına uymadı.",
+     "soru": "Hangi ceza verilir?",
+     "dogru": "Uyarma",
+     "yanlis": "Kınama",
+     "dogruSolda": true,
+     "tabela": "Uyarma",
+     "aciklama": "Kılık kıyafete aykırılık en hafif duraktadır.",
+     "kart": "rc53qh",
+     "id": "k1"
+    },
+    {
+     "olay": "Memur, okulun aracını kendi özel işinde kullandı.",
+     "soru": "Hangi ceza verilir?",
+     "dogru": "Kınama",
+     "yanlis": "Aylıktan kesme",
+     "dogruSolda": false,
+     "tabela": "Kınama",
+     "aciklama": "Özel iş kınamadır. Özel menfaat sağlasaydı aylıktan kesme olurdu.",
+     "kart": "1g7suqj",
+     "id": "k2"
+    },
+    {
+     "olay": "Memur, özürsüz olarak 2 gün göreve gelmedi.",
+     "soru": "Hangi ceza verilir?",
+     "dogru": "Aylıktan kesme",
+     "yanlis": "Kınama",
+     "dogruSolda": true,
+     "tabela": "Aylıktan kesme",
+     "aciklama": "Özürsüz 1-2 gün aylıktan kesmedir.",
+     "kart": "vwmkdn",
+     "id": "k3"
+    },
+    {
+     "olay": "Memur, özürsüz ve kesintisiz 3 gün göreve gelmedi.",
+     "soru": "Hangi ceza verilir?",
+     "dogru": "Kademe ilerlemesinin durdurulması",
+     "yanlis": "Aylıktan kesme",
+     "dogruSolda": false,
+     "tabela": "Kademe durdurma",
+     "aciklama": "Sınır 3. gündür. Kesintisiz 3-9 gün bu duraktadır.",
+     "kart": "1343819",
+     "id": "k4"
+    },
+    {
+     "olay": "Memur, izinsiz ve kesintisiz 10 gün göreve gelmedi.",
+     "soru": "Ne olur?",
+     "dogru": "Çekilmiş sayılır",
+     "yanlis": "Memurluktan çıkarılır",
+     "dogruSolda": false,
+     "tabela": "Çekilmiş sayılır",
+     "aciklama": "Bu bir disiplin cezası değildir (657 md. 94). Çıkarma ile karıştırma.",
+     "id": "k5"
+    },
+    {
+     "olay": "Memur, bir yıl içinde aralıklı olarak özürsüz toplam 20 gün gelmedi.",
+     "soru": "Ne olur?",
+     "dogru": "Memurluktan çıkarılır",
+     "yanlis": "Çekilmiş sayılır",
+     "dogruSolda": true,
+     "tabela": "Çıkarma",
+     "aciklama": "Bir yılda toplam 20 gün çıkarmadır. Kesintisiz 10 gün ise çekilmiş sayılmadır.",
+     "kart": "1y9xx0b",
+     "id": "k6"
+    }
+   ]
+  },
+  {
+   "id": "c0",
+   "ad": "Uyarma yolu",
+   "alt": "8 fiilin tamamı.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "o-ua",
+     "olay": "Hangisi uyarma gerektirir?",
+     "dogru": "Kayıtsızlık ve düzensizlik",
+     "yanlis": "Görevde kusurlu davranma",
+     "dogruSolda": true,
+     "tabela": "Kayıtsızlık ve düzensizlik",
+     "aciklama": "Kayıtsızlık uyarma, kusur kınama, kasıt aylıktan kesmedir.",
+     "anlat": "**Uyarma nedir?** Memura, görevinde ve davranışlarında **daha dikkatli olması gerektiği** yazıyla bildirilir.\n\nUyarma gerektiren fiiller:\n• Görevde, belge ve araçların korunmasında **kayıtsızlık** göstermek, düzensiz davranmak.\n• Özürsüz ya da izinsiz **geç gelmek, erken ayrılmak**, görev yerini terk etmek.",
+     "soru": ""
+    },
+    {
+     "id": "o-ub",
+     "olay": "Hangisi uyarma gerektirir?",
+     "dogru": "Özürsüz geç gelme",
+     "yanlis": "Özürsüz 1-2 gün gelmeme",
+     "dogruSolda": true,
+     "tabela": "Özürsüz geç gelme",
+     "aciklama": "Geç gelmek uyarma, 1-2 gün hiç gelmemek aylıktan kesmedir.",
+     "soru": ""
+    },
+    {
+     "id": "o-uc",
+     "olay": "Hangisi uyarma gerektirir?",
+     "dogru": "Tasarruf tedbirine uymama",
+     "yanlis": "Aracı özel işinde kullanma",
+     "dogruSolda": false,
+     "tabela": "Tasarruf tedbirine uymama",
+     "aciklama": "Tasarruf uyarmadır. Aracı özel işinde kullanmak kınamadır.",
+     "anlat": "Uyarma gerektiren fiiller:\n• Kurumun **tasarruf tedbirlerine** uymamak.\n• **Usulsüz** müracaat veya şikâyette bulunmak.",
+     "soru": ""
+    },
+    {
+     "id": "o-ud",
+     "olay": "Hangisi uyarma gerektirir?",
+     "dogru": "Usulsüz şikâyet",
+     "yanlis": "Emre itiraz",
+     "dogruSolda": false,
+     "tabela": "Usulsüz şikâyet",
+     "aciklama": "Şikâyetin usulü bozuksa uyarma, emre itiraz varsa kınamadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-ue",
+     "olay": "Hangisi uyarma gerektirir?",
+     "dogru": "Vakara yakışmayan davranış",
+     "yanlis": "Hizmet dışında itibar sarsma",
+     "dogruSolda": false,
+     "tabela": "Vakara yakışmayan davranış",
+     "aciklama": "Vakar uyarma, hizmet dışında itibar ve güveni sarsmak kınamadır.",
+     "anlat": "Uyarma gerektiren fiiller:\n• Devlet memuru **vakarına** yakışmayan tutum ve davranışta bulunmak.\n• Göreve veya iş sahiplerine karşı **kayıtsızlık, ilgisizlik** göstermek.",
+     "soru": ""
+    },
+    {
+     "id": "o-uf",
+     "olay": "Hangisi uyarma gerektirir?",
+     "dogru": "İş sahibine ilgisizlik",
+     "yanlis": "Kötü muamele",
+     "dogruSolda": true,
+     "tabela": "İş sahibine ilgisizlik",
+     "aciklama": "İlgilenmemek uyarma, kötü davranmak kınamadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-ug",
+     "olay": "Hangisi uyarma gerektirir?",
+     "dogru": "Kılık kıyafete aykırılık",
+     "yanlis": "Edep dışı davranış, çizim",
+     "dogruSolda": true,
+     "tabela": "Kılık kıyafete aykırılık",
+     "aciklama": "Kıyafet uyarma, edep dışı davranış kınamadır.",
+     "anlat": "Uyarma gerektiren fiiller:\n• Belirlenen **kılık ve kıyafet** hükümlerine aykırı davranmak.\n• Görevin **iş birliği** içinde yapılması ilkesine aykırı davranmak.",
+     "soru": ""
+    },
+    {
+     "id": "o-uh",
+     "olay": "Hangisi uyarma gerektirir?",
+     "dogru": "İş birliğine aykırılık",
+     "yanlis": "Kurumun huzurunu bozma",
+     "dogruSolda": true,
+     "tabela": "İş birliğine aykırılık",
+     "aciklama": "İş birliğinden kaçınmak uyarma, kurumun huzurunu bozmak kınamadır.",
+     "soru": ""
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "ad": "Kınama yolu",
+   "alt": "13 fiilin tamamı.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "o-ba",
+     "olay": "Hangisi kınama gerektirir?",
+     "dogru": "Görevde kusurlu davranma",
+     "yanlis": "Kasıtla hor kullanma",
+     "dogruSolda": false,
+     "tabela": "Görevde kusurlu davranma",
+     "aciklama": "Kelimeye bak: kusur kınama, kasıt aylıktan kesmedir.",
+     "anlat": "**Kınama nedir?** Memura, görevinde ve davranışlarında **kusurlu olduğu** yazıyla bildirilir.\n\nKınama gerektiren fiiller:\n• Emirlerin yapılmasında, belge ve araçların korunmasında **kusurlu** davranmak.\n• Eşinin, reşit olmayan veya kısıtlı çocuğunun **kazanç getiren sürekli işini** süresinde bildirmemek.",
+     "soru": ""
+    },
+    {
+     "id": "o-bb",
+     "olay": "Hangisi kınama gerektirir?",
+     "dogru": "Eşinin işini bildirmeme",
+     "yanlis": "Mal bildirimi vermeme",
+     "dogruSolda": false,
+     "tabela": "Eşinin işini bildirmeme",
+     "aciklama": "Eşin işi kınama, mal bildirimi kademe durdurmadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-bc",
+     "olay": "Hangisi kınama gerektirir?",
+     "dogru": "Amire hareketle saygısızlık",
+     "yanlis": "Amire sözle saygısızlık",
+     "dogruSolda": false,
+     "tabela": "Amire hareketle saygısızlık",
+     "aciklama": "Hareket kınama, söz aylıktan kesmedir.",
+     "anlat": "Kınama gerektiren fiiller:\n• Görev sırasında amirine **hâl ve hareketi ile** saygısız davranmak.\n• **Hizmet dışında** memurun itibar ve güvenini sarsacak davranışta bulunmak.",
+     "soru": ""
+    },
+    {
+     "id": "o-bd",
+     "olay": "Hangisi kınama gerektirir?",
+     "dogru": "Hizmet dışında itibar sarsma",
+     "yanlis": "Hizmet içinde itibar sarsma",
+     "dogruSolda": true,
+     "tabela": "Hizmet dışında itibar sarsma",
+     "aciklama": "Dışında kınama, içinde aylıktan kesmedir.",
+     "soru": ""
+    },
+    {
+     "id": "o-be",
+     "olay": "Hangisi kınama gerektirir?",
+     "dogru": "Aracı özel işinde kullanma",
+     "yanlis": "Aracı özel menfaate kullanma",
+     "dogruSolda": true,
+     "tabela": "Aracı özel işinde kullanma",
+     "aciklama": "Özel iş kınama, özel menfaat aylıktan kesmedir.",
+     "anlat": "Kınama gerektiren fiiller:\n• Devlete ait resmî araç, gereç ve eşyayı **özel işinde** kullanmak.\n• Devlete ait resmî belge, araç, gereç ve eşyayı **kaybetmek**.",
+     "soru": ""
+    },
+    {
+     "id": "o-bf",
+     "olay": "Hangisi kınama gerektirir?",
+     "dogru": "Resmî belgeyi kaybetme",
+     "yanlis": "Kasıtla hor kullanma",
+     "dogruSolda": true,
+     "tabela": "Resmî belgeyi kaybetme",
+     "aciklama": "Kaybetmek kınama, kasıtla hor kullanmak aylıktan kesmedir.",
+     "soru": ""
+    },
+    {
+     "id": "o-bg",
+     "olay": "Hangisi kınama gerektirir?",
+     "dogru": "Kötü muamele",
+     "yanlis": "Fiilî tecavüz",
+     "dogruSolda": false,
+     "tabela": "Kötü muamele",
+     "aciklama": "Kötü muamele kınama, fiilî tecavüz çıkarmadır.",
+     "anlat": "Kınama gerektiren fiiller:\n• İş arkadaşlarına, maiyetindekilere ve iş sahiplerine **kötü muamelede** bulunmak.\n• İş arkadaşlarına ve iş sahiplerine söz veya hareketle **sataşmak**.",
+     "soru": ""
+    },
+    {
+     "id": "o-bh",
+     "olay": "Hangisi kınama gerektirir?",
+     "dogru": "Söz ya da hareketle sataşma",
+     "yanlis": "Hakaret veya tehdit",
+     "dogruSolda": false,
+     "tabela": "Söz ya da hareketle sataşma",
+     "aciklama": "Sataşmak kınama, hakaret ya da tehdit kademe durdurmadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-bı",
+     "olay": "Hangisi kınama gerektirir?",
+     "dogru": "Edep dışı davranış, çizim",
+     "yanlis": "Yüz kızartıcı davranış",
+     "dogruSolda": false,
+     "tabela": "Edep dışı davranış, çizim",
+     "aciklama": "Edep dışı davranış kınama, yüz kızartıcı davranış çıkarmadır.",
+     "anlat": "Kınama gerektiren fiiller:\n• Görev yerinde **genel ahlak ve edep** dışı davranmak, bu tür yazı, işaret, resim yapmak.\n• Verilen emirlere **itiraz** etmek.",
+     "soru": ""
+    },
+    {
+     "id": "o-bj",
+     "olay": "Hangisi kınama gerektirir?",
+     "dogru": "Emre itiraz",
+     "yanlis": "Görevi kasten yapmama",
+     "dogruSolda": true,
+     "tabela": "Emre itiraz",
+     "aciklama": "İtiraz kınama, görevi kasten yapmamak kademe durdurmadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-bk",
+     "olay": "Hangisi kınama gerektirir?",
+     "dogru": "Borcunu kasten ödememe",
+     "yanlis": "Yurt dışında ödenmeyen borç",
+     "dogruSolda": true,
+     "tabela": "Borcunu kasten ödememe",
+     "aciklama": "Yurt içindeki borç kınama, diplomatik statüyle yurt dışında borçlanmak kademe durdurmadır.",
+     "anlat": "Kınama gerektiren fiiller:\n• Borcunu **kasten ödemeyerek** hakkında yasal yollara başvurulmasına yol açmak.\n• Kurumun **huzur, sükûn ve çalışma düzenini** bozmak.",
+     "soru": ""
+    },
+    {
+     "id": "o-bl",
+     "olay": "Hangisi kınama gerektirir?",
+     "dogru": "Kurumun huzurunu bozma",
+     "yanlis": "İş birliğine aykırılık",
+     "dogruSolda": true,
+     "tabela": "Kurumun huzurunu bozma",
+     "aciklama": "Düzeni bozmak kınama, iş birliğine uymamak uyarmadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-bm",
+     "olay": "Hangisi kınama gerektirir?",
+     "dogru": "Yetkisiz basına demeç",
+     "yanlis": "Yasak bilgiyi açıklama",
+     "dogruSolda": false,
+     "tabela": "Yetkisiz basına demeç",
+     "aciklama": "Demeç kınama, açıklanması yasak bilgi kademe durdurmadır.",
+     "anlat": "Kınama gerektiren fiiller:\n• **Yetkili olmadığı hâlde** basına, ajanslara, radyo ve televizyona bilgi veya demeç vermek.",
+     "soru": ""
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "ad": "Aylıktan kesme yolu",
+   "alt": "7 fiilin tamamı.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "o-ca",
+     "olay": "Hangisi aylıktan kesme gerektirir?",
+     "dogru": "Kasıtla hor kullanma",
+     "yanlis": "Görevde kusurlu davranma",
+     "dogruSolda": false,
+     "tabela": "Kasıtla hor kullanma",
+     "aciklama": "Kasıt varsa kınama değil, aylıktan kesmedir.",
+     "anlat": "**Aylıktan kesme nedir?** Memurun **brüt** aylığından **1/30 ile 1/8** arasında kesinti yapılır.\n\nAylıktan kesme gerektiren fiiller:\n• **Kasıtlı olarak** görevi tam ve zamanında yapmamak, belge ve araçları korumamak, hor kullanmak.\n• **Özürsüz 1 veya 2 gün** göreve gelmemek.",
+     "soru": ""
+    },
+    {
+     "id": "o-cb",
+     "olay": "Hangisi aylıktan kesme gerektirir?",
+     "dogru": "Özürsüz 1-2 gün gelmeme",
+     "yanlis": "Kesintisiz 3-9 gün gelmeme",
+     "dogruSolda": false,
+     "tabela": "Özürsüz 1-2 gün gelmeme",
+     "aciklama": "1-2 gün aylıktan kesme, kesintisiz 3-9 gün kademe durdurmadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-cc",
+     "olay": "Hangisi aylıktan kesme gerektirir?",
+     "dogru": "Aracı özel menfaate kullanma",
+     "yanlis": "Aracı özel işinde kullanma",
+     "dogruSolda": true,
+     "tabela": "Aracı özel menfaate kullanma",
+     "aciklama": "Menfaat varsa kınama değil, aylıktan kesmedir.",
+     "anlat": "Aylıktan kesme gerektiren fiiller:\n• Resmî belge, araç ve gereçleri **özel menfaat** sağlamak için kullanmak.\n• Görevle ilgili konularda yükümlü olduğu kişilere **yalan ve yanlış beyanda** bulunmak.",
+     "soru": ""
+    },
+    {
+     "id": "o-cd",
+     "olay": "Hangisi aylıktan kesme gerektirir?",
+     "dogru": "Yalan ve yanlış beyan",
+     "yanlis": "Gerçeğe aykırı belge",
+     "dogruSolda": true,
+     "tabela": "Yalan ve yanlış beyan",
+     "aciklama": "Yalan beyan aylıktan kesme, gerçeğe aykırı belge kademe durdurmadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-ce",
+     "olay": "Hangisi aylıktan kesme gerektirir?",
+     "dogru": "Amire sözle saygısızlık",
+     "yanlis": "Amire hareketle saygısızlık",
+     "dogruSolda": true,
+     "tabela": "Amire sözle saygısızlık",
+     "aciklama": "Söz aylıktan kesme, hâl ve hareket kınamadır.",
+     "anlat": "Aylıktan kesme gerektiren fiiller:\n• Görev sırasında amirine **sözle** saygısızlık etmek.\n• Görev yerinin izinsiz toplantı, tören gibi amaçlarla kullanılmasına **yardımcı olmak**.",
+     "soru": ""
+    },
+    {
+     "id": "o-cf",
+     "olay": "Hangisi aylıktan kesme gerektirir?",
+     "dogru": "İzinsiz toplantıya yardım",
+     "yanlis": "İzinsiz toplantı yaptırma",
+     "dogruSolda": false,
+     "tabela": "İzinsiz toplantıya yardım",
+     "aciklama": "Yardımcı olmak aylıktan kesme, kullanmak ya da kullandırmak kademe durdurmadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-cı",
+     "olay": "Hangisi aylıktan kesme gerektirir?",
+     "dogru": "Hizmet içinde itibar sarsma",
+     "yanlis": "Hizmet dışında itibar sarsma",
+     "dogruSolda": false,
+     "tabela": "Hizmet içinde itibar sarsma",
+     "aciklama": "İçinde aylıktan kesme, dışında kınamadır.",
+     "anlat": "Aylıktan kesme gerektiren fiiller:\n• **Hizmet içinde** memurun itibar ve güvenini sarsacak davranışta bulunmak.",
+     "soru": ""
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "ad": "Kademe durdurma yolu",
+   "alt": "14 fiilin tamamı.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "o-da",
+     "olay": "Hangisi kademe ilerlemesinin durdurulması gerektirir?",
+     "dogru": "Göreve sarhoş gelme",
+     "yanlis": "Vakara yakışmayan davranış",
+     "dogruSolda": false,
+     "tabela": "Göreve sarhoş gelme",
+     "aciklama": "Vakara yakışmayan davranış deyip uyarmaya düşme, kanunda ayrıca yazılıdır.",
+     "anlat": "**Kademe durdurma nedir?** Memurun bulunduğu kademede ilerlemesi **1-3 yıl** durdurulur.\n\nKademe durdurma gerektiren fiiller:\n• Göreve **sarhoş gelmek**, görev yerinde **alkollü içki** içmek.\n• **Özürsüz ve kesintisiz 3-9 gün** göreve gelmemek.",
+     "soru": ""
+    },
+    {
+     "id": "o-db",
+     "olay": "Hangisi kademe ilerlemesinin durdurulması gerektirir?",
+     "dogru": "Kesintisiz 3-9 gün gelmeme",
+     "yanlis": "Yılda toplam 20 gün gelmeme",
+     "dogruSolda": true,
+     "tabela": "Kesintisiz 3-9 gün gelmeme",
+     "aciklama": "Kesintisiz 3-9 gün kademe durdurma, yılda toplam 20 gün çıkarmadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-dc",
+     "olay": "Hangisi kademe ilerlemesinin durdurulması gerektirir?",
+     "dogru": "Görevinden çıkar sağlama",
+     "yanlis": "Aracı özel menfaate kullanma",
+     "dogruSolda": true,
+     "tabela": "Görevinden çıkar sağlama",
+     "aciklama": "Görevinden çıkar sağlamak kademe durdurma, aracı menfaat için kullanmak aylıktan kesmedir.",
+     "anlat": "Kademe durdurma gerektiren fiiller:\n• Göreviyle ilgili olarak her ne şekilde olursa olsun **çıkar sağlamak**.\n• Amirine veya maiyetindekilere **küçük düşürücü, aşağılayıcı** davranmak.",
+     "soru": ""
+    },
+    {
+     "id": "o-dd",
+     "olay": "Hangisi kademe ilerlemesinin durdurulması gerektirir?",
+     "dogru": "Küçük düşürücü davranış",
+     "yanlis": "Kötü muamele",
+     "dogruSolda": true,
+     "tabela": "Küçük düşürücü davranış",
+     "aciklama": "Aşağılamak kademe durdurma, kötü muamele kınamadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-de",
+     "olay": "Hangisi kademe ilerlemesinin durdurulması gerektirir?",
+     "dogru": "İzinsiz toplantı yaptırma",
+     "yanlis": "İzinsiz toplantıya yardım",
+     "dogruSolda": false,
+     "tabela": "İzinsiz toplantı yaptırma",
+     "aciklama": "Kullandıran kademe durdurma, yardım eden aylıktan kesme alır.",
+     "anlat": "Kademe durdurma gerektiren fiiller:\n• Görev yerini izinsiz toplantı, tören gibi amaçlarla **kullanmak veya kullandırmak**.\n• **Gerçeğe aykırı rapor ve belge** düzenlemek.",
+     "soru": ""
+    },
+    {
+     "id": "o-df",
+     "olay": "Hangisi kademe ilerlemesinin durdurulması gerektirir?",
+     "dogru": "Gerçeğe aykırı belge",
+     "yanlis": "Yalan ve yanlış beyan",
+     "dogruSolda": false,
+     "tabela": "Gerçeğe aykırı belge",
+     "aciklama": "Yazılı belge kademe durdurma, sözlü yalan beyan aylıktan kesmedir.",
+     "soru": ""
+    },
+    {
+     "id": "o-dh",
+     "olay": "Hangisi kademe ilerlemesinin durdurulması gerektirir?",
+     "dogru": "Ticaret yapma",
+     "yanlis": "Eşinin işini bildirmeme",
+     "dogruSolda": false,
+     "tabela": "Ticaret yapma",
+     "aciklama": "Kendisi ticaret yaparsa kademe durdurma, eşinin işini bildirmezse kınamadır.",
+     "anlat": "Kademe durdurma gerektiren fiiller:\n• **Ticaret yapmak** veya memurlara yasaklanan kazanç getirici işlerde bulunmak.\n• Görevde **dil, ırk, cinsiyet, siyasi düşünce, felsefi inanç, din ve mezhep** ayrımı yapmak, kişilerin yarar veya zararını hedef tutmak.",
+     "soru": ""
+    },
+    {
+     "id": "o-dı",
+     "olay": "Hangisi kademe ilerlemesinin durdurulması gerektirir?",
+     "dogru": "Görevde ayrım yapma",
+     "yanlis": "İş sahibine ilgisizlik",
+     "dogruSolda": true,
+     "tabela": "Görevde ayrım yapma",
+     "aciklama": "Ayrım yapmak basit bir ilgisizlik değildir, kademe durdurma gerektirir.",
+     "soru": ""
+    },
+    {
+     "id": "o-dj",
+     "olay": "Hangisi kademe ilerlemesinin durdurulması gerektirir?",
+     "dogru": "Mal bildirimi vermeme",
+     "yanlis": "Eşinin işini bildirmeme",
+     "dogruSolda": true,
+     "tabela": "Mal bildirimi vermeme",
+     "aciklama": "Mal bildirimi kademe durdurma, eşin işini bildirmemek kınamadır.",
+     "anlat": "Kademe durdurma gerektiren fiiller:\n• Belirlenen durum ve sürelerde **mal bildiriminde** bulunmamak.\n• **Açıklanması yasaklanan** bilgileri açıklamak.",
+     "soru": ""
+    },
+    {
+     "id": "o-dk",
+     "olay": "Hangisi kademe ilerlemesinin durdurulması gerektirir?",
+     "dogru": "Yasak bilgiyi açıklama",
+     "yanlis": "Gizli bilgiyi açıklama",
+     "dogruSolda": true,
+     "tabela": "Yasak bilgiyi açıklama",
+     "aciklama": "Yasak bilgi kademe durdurma, gizli bilgi çıkarmadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-dl",
+     "olay": "Hangisi kademe ilerlemesinin durdurulması gerektirir?",
+     "dogru": "Hakaret veya tehdit",
+     "yanlis": "Fiilî tecavüz",
+     "dogruSolda": false,
+     "tabela": "Hakaret veya tehdit",
+     "aciklama": "Tehdit kademe durdurma, fiilî tecavüz çıkarmadır.",
+     "anlat": "Kademe durdurma gerektiren fiiller:\n• Amirine, maiyetindekilere, iş arkadaşlarına veya iş sahiplerine **hakaret etmek, tehdit etmek**.\n• **Diplomatik statüyle yurt dışında** gücünün üstünde borçlanıp Devletin itibarını zedelemek veya borcunu ödemeden yurda dönmek.",
+     "soru": ""
+    },
+    {
+     "id": "o-dm",
+     "olay": "Hangisi kademe ilerlemesinin durdurulması gerektirir?",
+     "dogru": "Yurt dışında ödenmeyen borç",
+     "yanlis": "Borcunu kasten ödememe",
+     "dogruSolda": false,
+     "tabela": "Yurt dışında ödenmeyen borç",
+     "aciklama": "Yurt dışı ve diplomatik statü varsa kademe durdurmadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-dn",
+     "olay": "Hangisi kademe ilerlemesinin durdurulması gerektirir?",
+     "dogru": "Görevi kasten yapmama",
+     "yanlis": "Emre itiraz",
+     "dogruSolda": false,
+     "tabela": "Görevi kasten yapmama",
+     "aciklama": "Hiç yapmamak kademe durdurmadır. Kasıtla eksik ya da geç yapmak aylıktan kesme, itiraz etmek kınamadır.",
+     "anlat": "Kademe durdurma gerektiren fiiller:\n• Verilen görev ve emirleri **kasten yapmamak**.\n• Bir siyasi partinin yararına veya zararına **fiilen faaliyette** bulunmak.",
+     "soru": ""
+    },
+    {
+     "id": "o-do",
+     "olay": "Hangisi kademe ilerlemesinin durdurulması gerektirir?",
+     "dogru": "Parti yararına faaliyet",
+     "yanlis": "Siyasi partiye girme",
+     "dogruSolda": true,
+     "tabela": "Parti yararına faaliyet",
+     "aciklama": "Faaliyet kademe durdurma, partiye girmek çıkarmadır.",
+     "soru": ""
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "ad": "Memurluktan çıkarma yolu",
+   "alt": "12 fiilin tamamı.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "o-ea",
+     "olay": "Hangisi memurluktan çıkarma gerektirir?",
+     "dogru": "Boykot, işgal, grev",
+     "yanlis": "Kurumun huzurunu bozma",
+     "dogruSolda": true,
+     "tabela": "Boykot, işgal, grev",
+     "aciklama": "Huzuru bozmak kınamadır. İdeolojik ya da siyasi amaç eklenirse çıkarma olur.",
+     "anlat": "**Memurluktan çıkarma nedir?** Memur, **bir daha** Devlet memurluğuna atanmamak üzere memurluktan çıkarılır.\n\nMemurluktan çıkarma gerektiren fiiller:\n• İdeolojik veya siyasi amaçla huzuru bozmak; **boykot, işgal, engelleme, işi yavaşlatma, grev** ya da bu amaçla topluca göreve gelmemek; bunları kışkırtmak.\n• **Yasaklanmış yayınları**, siyasi veya ideolojik bildiri, afiş ve benzerlerini basmak, dağıtmak, asmak.",
+     "soru": ""
+    },
+    {
+     "id": "o-eb",
+     "olay": "Hangisi memurluktan çıkarma gerektirir?",
+     "dogru": "Yasak yayın dağıtma",
+     "yanlis": "Parti yararına faaliyet",
+     "dogruSolda": true,
+     "tabela": "Yasak yayın dağıtma",
+     "aciklama": "Yayın ve bildiri dağıtmak çıkarma, parti yararına faaliyet kademe durdurmadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-ec",
+     "olay": "Hangisi memurluktan çıkarma gerektirir?",
+     "dogru": "Siyasi partiye girme",
+     "yanlis": "Parti yararına faaliyet",
+     "dogruSolda": false,
+     "tabela": "Siyasi partiye girme",
+     "aciklama": "Üyelik çıkarma, fiilen faaliyet kademe durdurmadır.",
+     "anlat": "Memurluktan çıkarma gerektiren fiiller:\n• **Siyasi partiye girmek**.\n• Özürsüz olarak **bir yılda toplam 20 gün** göreve gelmemek.",
+     "soru": ""
+    },
+    {
+     "id": "o-ed",
+     "olay": "Hangisi memurluktan çıkarma gerektirir?",
+     "dogru": "Yılda toplam 20 gün gelmeme",
+     "yanlis": "Kesintisiz 3-9 gün gelmeme",
+     "dogruSolda": false,
+     "tabela": "Yılda toplam 20 gün gelmeme",
+     "aciklama": "Toplam 20 gün çıkarma, kesintisiz 3-9 gün kademe durdurmadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-ee",
+     "olay": "Hangisi memurluktan çıkarma gerektirir?",
+     "dogru": "Afette emri yapmama",
+     "yanlis": "Görevi kasten yapmama",
+     "dogruSolda": false,
+     "tabela": "Afette emri yapmama",
+     "aciklama": "Olağan zamanda kasten yapmamak kademe durdurma, afette yapmamak çıkarmadır.",
+     "anlat": "Memurluktan çıkarma gerektiren fiiller:\n• **Savaş, olağanüstü hâl veya genel afetlerde** amirlerin verdiği görev ve emirleri yapmamak.\n• Amirine, maiyetindekilere ve iş sahiplerine **fiilî tecavüzde** bulunmak.",
+     "soru": ""
+    },
+    {
+     "id": "o-ef",
+     "olay": "Hangisi memurluktan çıkarma gerektirir?",
+     "dogru": "Fiilî tecavüz",
+     "yanlis": "Hakaret veya tehdit",
+     "dogruSolda": true,
+     "tabela": "Fiilî tecavüz",
+     "aciklama": "El kalkarsa çıkarma, sözde kalırsa kademe durdurmadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-eg",
+     "olay": "Hangisi memurluktan çıkarma gerektirir?",
+     "dogru": "Yüz kızartıcı davranış",
+     "yanlis": "Edep dışı davranış, çizim",
+     "dogruSolda": true,
+     "tabela": "Yüz kızartıcı davranış",
+     "aciklama": "Yüz kızartıcı çıkarma, edep dışı davranış kınamadır.",
+     "anlat": "Memurluktan çıkarma gerektiren fiiller:\n• Memurlukla bağdaşmayacak derecede **yüz kızartıcı ve utanç verici** davranmak.\n• **Yetki almadan gizli bilgileri** açıklamak.",
+     "soru": ""
+    },
+    {
+     "id": "o-eh",
+     "olay": "Hangisi memurluktan çıkarma gerektirir?",
+     "dogru": "Gizli bilgiyi açıklama",
+     "yanlis": "Yasak bilgiyi açıklama",
+     "dogruSolda": true,
+     "tabela": "Gizli bilgiyi açıklama",
+     "aciklama": "Gizli çıkarma, açıklanması yasak kademe durdurmadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-eı",
+     "olay": "Hangisi memurluktan çıkarma gerektirir?",
+     "dogru": "Aranan kişiyi gizleme",
+     "yanlis": "İzinsiz toplantı yaptırma",
+     "dogruSolda": false,
+     "tabela": "Aranan kişiyi gizleme",
+     "aciklama": "Yeri izinsiz toplantıya kullandırmak kademe durdurma, arananı gizlemek çıkarmadır.",
+     "anlat": "Memurluktan çıkarma gerektiren fiiller:\n• Siyasi ve ideolojik eylemlerden **arananları görev yerinde gizlemek**.\n• **Yurt dışında Devletin itibarını** düşürecek veya görev haysiyetini zedeleyecek davranışlarda bulunmak.",
+     "soru": ""
+    },
+    {
+     "id": "o-ej",
+     "olay": "Hangisi memurluktan çıkarma gerektirir?",
+     "dogru": "Yurt dışında itibar düşürme",
+     "yanlis": "Hizmet dışında itibar sarsma",
+     "dogruSolda": false,
+     "tabela": "Yurt dışında itibar düşürme",
+     "aciklama": "Memurun itibarı kınama ya da aylıktan kesme, yurt dışında Devletin itibarı çıkarmadır.",
+     "soru": ""
+    },
+    {
+     "id": "o-ek",
+     "olay": "Hangisi memurluktan çıkarma gerektirir?",
+     "dogru": "5816 sayılı Kanun'a aykırılık",
+     "yanlis": "Hakaret veya tehdit",
+     "dogruSolda": false,
+     "tabela": "5816 sayılı Kanun'a aykırılık",
+     "aciklama": "Bunu sıradan hakaret sanma, ayrı bentte çıkarma olarak yazılıdır.",
+     "anlat": "Memurluktan çıkarma gerektiren fiiller:\n• **5816 sayılı** Atatürk Aleyhine İşlenen Suçlar Hakkında Kanun'a aykırı fiil işlemek.\n• Terör örgütleriyle **eylem birliği** yapmak, yardım etmek, kamu imkânlarını kullandırmak, propagandasını yapmak.",
+     "soru": ""
+    },
+    {
+     "id": "o-el",
+     "olay": "Hangisi memurluktan çıkarma gerektirir?",
+     "dogru": "Terör örgütüne yardım",
+     "yanlis": "Aracı özel menfaate kullanma",
+     "dogruSolda": true,
+     "tabela": "Terör örgütüne yardım",
+     "aciklama": "Kamu aracını menfaat için kullanmak aylıktan kesme, terör örgütüne yardım çıkarmadır.",
+     "soru": ""
+    }
+   ]
+  },
+  {
+   "id": "agir",
+   "ad": "Ağırlaşma ve hafifleme yolu",
+   "alt": "Tekrar, ödül, son kademe, ceza davası.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "r55",
+     "olay": "Memur, cezası özlük dosyasından silinmeden aynı fiili yeniden işledi.",
+     "soru": "Ne olur?",
+     "dogru": "Bir derece ağır ceza verilir",
+     "yanlis": "Aynı ceza yeniden verilir",
+     "dogruSolda": true,
+     "tabela": "Aynı fiil: 2. kez",
+     "aciklama": "Aynı fiilde ikinci kez işlemek yeter.",
+     "anlat": "**Tekrar iki türlüdür.**\n• **Aynı fiil**, silinme süresi içinde tekrarlanırsa bir derece ağır ceza verilir.\n• **Ayrı fiiller** aynı derecede ceza gerektiriyorsa ağırlaştırma **üçüncü** uygulamada olur."
+    },
+    {
+     "id": "r56",
+     "olay": "Memur, her biri kınama gerektiren farklı fiiller işliyor.",
+     "soru": "Ceza kaçıncı uygulamada ağırlaşır?",
+     "dogru": "Üçüncüde",
+     "yanlis": "İkincide",
+     "dogruSolda": true,
+     "tabela": "Ayrı fiil: 3. kez",
+     "aciklama": "İkinci, aynı fiilin tekrarıdır. Ayrı fiilde üçüncüyü bekle."
+    },
+    {
+     "id": "r57",
+     "olay": "Memurun geçmiş çalışmaları olumlu ve başarı belgesi var.",
+     "soru": "Bir derece hafif ceza için hangisi doğru?",
+     "dogru": "Uygulanabilir",
+     "yanlis": "Uygulanmak zorundadır",
+     "dogruSolda": false,
+     "tabela": "Hafif ceza: takdir",
+     "aciklama": "Kanun \"uygulanabilir\" der. Zorunluluk değil, takdirdir.",
+     "anlat": "**Hafifletme:** Geçmiş çalışmaları olumlu olan ve ödül veya başarı belgesi alan memura bir derece hafif ceza **uygulanabilir**.\n\n**Benzer fiil:** Kanunda sayılanlara nitelik ve ağırlıkça **benzeyen** fiillere de **aynı tür** ceza verilir."
+    },
+    {
+     "id": "r58",
+     "olay": "Fiil kanunda aynen yazmıyor, ama sayılan bir fiile nitelik ve ağırlıkça benziyor.",
+     "soru": "Ne yapılır?",
+     "dogru": "Aynı tür ceza verilir",
+     "yanlis": "Ceza verilemez",
+     "dogruSolda": false,
+     "tabela": "Benzer fiil: aynı tür",
+     "aciklama": "Listede yok diye cezasız kalmaz."
+    },
+    {
+     "id": "r59",
+     "olay": "Öğrenim durumu nedeniyle yükselebileceği kadronun son kademesindeki memur, kademe durdurma gerektiren fiil işledi.",
+     "soru": "Ne uygulanır?",
+     "dogru": "Brüt aylığının 1/4 ile 1/2'si kesilir",
+     "yanlis": "Brüt aylığının 1/30 ile 1/8'i kesilir",
+     "dogruSolda": false,
+     "tabela": "Son kademe: 1/4-1/2",
+     "aciklama": "1/30-1/8 aylıktan kesme cezasının oranıdır.",
+     "anlat": "**Son kademede kademe durdurulamaz.**\n• Bunun yerine **brüt aylığın 1/4 ile 1/2'si** kesilir.\n• Tekrarında memurun **görevine son verilir**."
+    },
+    {
+     "id": "r60",
+     "olay": "Son kademedeki memur aynı durumu tekrarladı.",
+     "soru": "Ne olur?",
+     "dogru": "Görevine son verilir",
+     "yanlis": "Kesinti iki katına çıkar",
+     "dogruSolda": true,
+     "tabela": "Tekrarı: göreve son",
+     "aciklama": "Kanunda kesintiyi ikiye katlama yoktur."
+    },
+    {
+     "id": "r61",
+     "olay": "Memur hakkında aynı olaydan ceza davası sürüyor.",
+     "soru": "Disiplin soruşturması ne olur?",
+     "dogru": "Beklemeden yürür",
+     "yanlis": "Davanın sonucunu bekler",
+     "dogruSolda": true,
+     "tabela": "Dava geciktirmez",
+     "aciklama": "Ceza kovuşturması disiplin kovuşturmasını geciktirmez.",
+     "anlat": "**Disiplin ve ceza davası ayrı yürür (md. 131).**\n• Ceza davası disiplin işlemini geciktirmez.\n• Mahkûm olmak ya da olmamak disiplin cezasına engel değildir.\n• Disiplin cezası da ayrıca ceza kovuşturması açılmasını engellemez."
+    },
+    {
+     "id": "r62",
+     "olay": "Memur, ceza mahkemesinde mahkûm olmadı.",
+     "soru": "Disiplin cezası verilebilir mi?",
+     "dogru": "Verilebilir",
+     "yanlis": "Verilemez",
+     "dogruSolda": true,
+     "tabela": "İkisi bağımsız",
+     "aciklama": "Mahkemenin kararı disiplin cezasına tek başına engel değildir."
+    }
+   ]
+  },
+  {
+   "id": "kim",
+   "ad": "Kim verir, kaç günde yolu",
+   "alt": "Amir, kurul ve karar süreleri.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "r63",
+     "olay": "Öğretmene kınama cezası verilecek.",
+     "soru": "Kim verir?",
+     "dogru": "Disiplin amiri",
+     "yanlis": "Disiplin kurulu",
+     "dogruSolda": false,
+     "tabela": "Hafif üçlü: amir",
+     "aciklama": "İlk üç cezada kurul kararı aranmaz.",
+     "anlat": "**Uyarma, kınama ve aylıktan kesmeyi disiplin amiri verir.**\nSüre: soruşturmanın tamamlandığı günden itibaren **15 gün**."
+    },
+    {
+     "id": "r64",
+     "olay": "Soruşturma bitti, aylıktan kesme verilecek.",
+     "soru": "Amirin süresi ne kadar?",
+     "dogru": "15 gün",
+     "yanlis": "30 gün",
+     "dogruSolda": false,
+     "tabela": "Amir: 15 gün",
+     "aciklama": "30 gün, kademe durdurmada kurulun süresidir."
+    },
+    {
+     "id": "r65",
+     "olay": "Memura kademe ilerlemesinin durdurulması cezası verilecek.",
+     "soru": "Hangi karar alınır?",
+     "dogru": "Disiplin kurulu kararı",
+     "yanlis": "Yüksek disiplin kurulu kararı",
+     "dogruSolda": false,
+     "tabela": "Kademe: disiplin kurulu",
+     "aciklama": "Yüksek disiplin kurulu çıkarma içindir.",
+     "anlat": "**Kademe durdurma** iki adımlıdır.\n• **Disiplin kurulu** karar alır.\n• Cezayı **atamaya yetkili amir** verir. İl disiplin kurulu kararına dayananlarda **vali** verir.\n• Dosya **15 günde** kurula gider, kurul **30 günde** karar verir."
+    },
+    {
+     "id": "r66",
+     "olay": "Kademe durdurma dosyası disiplin kuruluna geldi.",
+     "soru": "Kurul kaç günde karar verir?",
+     "dogru": "30 gün",
+     "yanlis": "15 gün",
+     "dogruSolda": true,
+     "tabela": "Kurul: 30 gün",
+     "aciklama": "15 gün, dosyanın kurula gönderilme süresidir."
+    },
+    {
+     "id": "r67",
+     "olay": "Memurluktan çıkarma cezası istendi.",
+     "soru": "Kararı kim verir?",
+     "dogru": "Yüksek disiplin kurulu",
+     "yanlis": "Disiplin kurulu",
+     "dogruSolda": true,
+     "tabela": "Çıkarma: yüksek kurul",
+     "aciklama": "En ağır ceza en üst kuruldadır.",
+     "anlat": "**Memurluktan çıkarma**, amirin isteği üzerine **yüksek disiplin kurulu** kararıyla verilir.\nKurul, dosya kendisine geldikten sonra en geç **6 ay** içinde karar verir."
+    },
+    {
+     "id": "r68",
+     "olay": "Çıkarma dosyası yüksek disiplin kuruluna geldi.",
+     "soru": "Karar süresi en çok ne kadar?",
+     "dogru": "6 ay",
+     "yanlis": "30 gün",
+     "dogruSolda": true,
+     "tabela": "Yüksek kurul: 6 ay",
+     "aciklama": "30 gün, disiplin kurulunun kademe durdurma süresidir."
+    },
+    {
+     "id": "r69",
+     "olay": "Kurul, istenen cezayı ağır buldu.",
+     "soru": "Kendisi daha hafif bir ceza belirleyebilir mi?",
+     "dogru": "Belirleyemez",
+     "yanlis": "Belirleyebilir",
+     "dogruSolda": false,
+     "tabela": "Kurul: kabul ya da ret",
+     "aciklama": "Kurulun iki seçeneği vardır: kabul ya da ret.",
+     "anlat": "**Kurul başka bir ceza belirleyemez.** İsteği kabul eder ya da reddeder.\nReddederse atamaya yetkili amir **15 gün** içinde başka bir disiplin cezası verebilir."
+    },
+    {
+     "id": "r70",
+     "olay": "Kurul, ceza isteğini reddetti.",
+     "soru": "Atamaya yetkili amir ne yapabilir?",
+     "dogru": "15 gün içinde başka ceza verebilir",
+     "yanlis": "Hiçbir ceza veremez",
+     "dogruSolda": false,
+     "tabela": "Ret: amire 15 gün",
+     "aciklama": "Ret, dosyanın kapandığı anlamına gelmez."
+    },
+    {
+     "id": "r71",
+     "olay": "Hakkında memurluktan çıkarma istenen memur kendini savunmak istiyor.",
+     "soru": "Hangisi doğru?",
+     "dogru": "Sözlü savunma da yapabilir",
+     "yanlis": "Yalnız yazılı savunma yapabilir",
+     "dogruSolda": false,
+     "tabela": "Çıkarmada geniş hak",
+     "aciklama": "Çıkarmada memurun hakları daha geniştir.",
+     "anlat": "**Memurluktan çıkarma istenen memur (md. 129):**\n• Soruşturma evrakını inceleyebilir.\n• Tanık dinletebilir.\n• Sözlü ya da yazılı, kendisi veya vekili aracılığıyla savunma yapabilir.\n\n**Yüksek disiplin kurulu** da özlük dosyasını inceler, bilgi alır, tanık dinler, keşif yaptırır."
+    },
+    {
+     "id": "r72",
+     "olay": "Yüksek disiplin kurulunun yeri soruluyor.",
+     "soru": "Nerede bulunur?",
+     "dogru": "Kurum merkezinde",
+     "yanlis": "Her ilde",
+     "dogruSolda": true,
+     "tabela": "Yüksek kurul: merkez",
+     "aciklama": "İllerde disiplin kurulu bulunur.",
+     "anlat": "**Kurullar (md. 134):**\n• Kurum merkezinde **yüksek disiplin kurulu** ve **disiplin kurulu**\n• Her ilde ve il millî eğitim müdürlüklerinde **disiplin kurulu**"
+    }
+   ]
+  },
+  {
+   "id": "sure",
+   "ad": "Savunma, zamanaşımı, uygulama yolu",
+   "alt": "7 gün, 1 ay, 6 ay, 2 yıl.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "r73",
+     "olay": "Amir, olay çok açık diye savunma istemeden uyarma verdi.",
+     "soru": "Bu geçerli mi?",
+     "dogru": "Savunma alınmadan ceza verilemez",
+     "yanlis": "Uyarmada savunma gerekmez",
+     "dogruSolda": true,
+     "tabela": "Savunmasız ceza olmaz",
+     "aciklama": "En hafif ceza için de savunma şarttır.",
+     "anlat": "**Savunma (md. 130)**\n• Savunma alınmadan hiçbir disiplin cezası verilemez.\n• Verilen süre **7 günden az** olamaz.\n• Süresinde savunma yapmayan bu hakkından **vazgeçmiş** sayılır."
+    },
+    {
+     "id": "r74",
+     "olay": "Memurdan savunması isteniyor.",
+     "soru": "En az kaç gün verilir?",
+     "dogru": "7 gün",
+     "yanlis": "3 gün",
+     "dogruSolda": true,
+     "tabela": "Savunma: en az 7 gün",
+     "aciklama": "Amir süreyi 7 günün altına indiremez."
+    },
+    {
+     "id": "r75",
+     "olay": "Memur, verilen sürede savunma yapmadı.",
+     "soru": "Ne olur?",
+     "dogru": "Savunma hakkından vazgeçmiş sayılır",
+     "yanlis": "Süre kendiliğinden uzar",
+     "dogruSolda": false,
+     "tabela": "Susan vazgeçer",
+     "aciklama": "İşlem durmaz, ceza verilebilir."
+    },
+    {
+     "id": "r76",
+     "olay": "Kınama gerektiren fiil öğrenildi.",
+     "soru": "Soruşturmaya en geç ne zaman başlanır?",
+     "dogru": "1 ay içinde",
+     "yanlis": "6 ay içinde",
+     "dogruSolda": false,
+     "tabela": "Başlama: 1 ay",
+     "aciklama": "6 ay yalnız memurluktan çıkarma içindir.",
+     "anlat": "**Zamanaşımı (md. 127)**\n• Soruşturmaya başlama: öğrenmeden itibaren **1 ay**. **Çıkarmada 6 ay.**\n• Ceza verme: fiilin işlendiği tarihten itibaren **2 yıl**."
+    },
+    {
+     "id": "r77",
+     "olay": "Memurluktan çıkarma gerektiren fiil öğrenildi.",
+     "soru": "Kovuşturmaya en geç ne zaman başlanır?",
+     "dogru": "6 ay içinde",
+     "yanlis": "1 ay içinde",
+     "dogruSolda": false,
+     "tabela": "Çıkarmada: 6 ay",
+     "aciklama": "1 ay öteki dört ceza içindir."
+    },
+    {
+     "id": "r78",
+     "olay": "Ceza verme yetkisinin düşeceği 2 yıllık süre hesaplanıyor.",
+     "soru": "Süre ne zaman başlar?",
+     "dogru": "Fiil işlenince",
+     "yanlis": "Fiil öğrenilince",
+     "dogruSolda": true,
+     "tabela": "2 yıl: işlenince",
+     "aciklama": "1 ay ve 6 ay öğrenmeyle, 2 yıl işlenmeyle başlar."
+    },
+    {
+     "id": "r79",
+     "olay": "Mahkeme cezayı iptal etti, 2 yıllık süre de dolmuş.",
+     "soru": "Yeniden ceza verilebilir mi?",
+     "dogru": "En geç 6 ay içinde verilebilir",
+     "yanlis": "Verilemez",
+     "dogruSolda": true,
+     "tabela": "İptalde: 6 ay",
+     "aciklama": "2026 değişikliğidir, eski kitaplarda bulunmaz.",
+     "anlat": "**Mahkeme cezayı iptal ederse (2026 değişikliği)**\n• Süre dolmamışsa kalan süre içinde yeniden ceza verilebilir.\n• Süre dolmuşsa ya da 6 aydan az kalmışsa en geç **6 ay** içinde verilebilir."
+    },
+    {
+     "id": "r80",
+     "olay": "Memura kınama cezası verildi.",
+     "soru": "Ne zaman uygulanır?",
+     "dogru": "Derhal",
+     "yanlis": "İzleyen ay başında",
+     "dogruSolda": true,
+     "tabela": "Uygulama: derhal",
+     "aciklama": "İzleyen ay başı yalnız aylıktan kesmededir.",
+     "anlat": "**Uygulama (md. 132)**\n• Cezalar verildiği tarihte hüküm doğurur ve **derhal** uygulanır.\n• **Aylıktan kesme** ise **izleyen ay başında** uygulanır."
+    },
+    {
+     "id": "r81",
+     "olay": "Memura 10 Mart'ta aylıktan kesme cezası verildi.",
+     "soru": "Ne zaman uygulanır?",
+     "dogru": "Nisan başında",
+     "yanlis": "10 Mart'ta",
+     "dogruSolda": false,
+     "tabela": "Kesinti: ay başı",
+     "aciklama": "Kesinti izleyen ay başında yapılır."
+    },
+    {
+     "id": "r82",
+     "olay": "Memur kademe ilerlemesinin durdurulması cezası aldı.",
+     "soru": "Daire başkanlığı, valilik gibi görevlere kaç yıl atanamaz?",
+     "dogru": "10 yıl",
+     "yanlis": "5 yıl",
+     "dogruSolda": false,
+     "tabela": "Atanamaz: 5 ve 10 yıl",
+     "aciklama": "5 yıl aylıktan kesmede, 10 yıl kademe durdurmadadır.",
+     "anlat": "**Ceza, üst görevlere atanmayı da etkiler.**\n• Aylıktan kesme: **5 yıl**\n• Kademe durdurma: **10 yıl**\nBu sürede daire başkanı, il yöneticisi, vali, büyükelçi gibi kadrolara atanılamaz."
+    }
+   ]
+  },
+  {
+   "id": "itiraz",
+   "ad": "İtiraz ve silinme yolu",
+   "alt": "Nereye, kaç günde, ne zaman silinir.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "r83",
+     "olay": "Öğretmen, aldığı uyarma cezasına itiraz edecek.",
+     "soru": "Nereye itiraz eder?",
+     "dogru": "Disiplin kuruluna",
+     "yanlis": "Yüksek disiplin kuruluna",
+     "dogruSolda": false,
+     "tabela": "Hafif üçlü: kurul",
+     "aciklama": "İlk üç cezanın itiraz yeri disiplin kuruludur.",
+     "anlat": "**İtiraz yeri (md. 135)**\n• Uyarma, kınama, aylıktan kesme: **disiplin kurulu**\n• Kademe durdurma: **yüksek disiplin kurulu**"
+    },
+    {
+     "id": "r84",
+     "olay": "Memur, kademe durdurma cezasına itiraz edecek.",
+     "soru": "Nereye itiraz eder?",
+     "dogru": "Yüksek disiplin kuruluna",
+     "yanlis": "Disiplin kuruluna",
+     "dogruSolda": true,
+     "tabela": "Kademe: yüksek kurul",
+     "aciklama": "Kararı zaten disiplin kurulu aldı, itiraz bir üsttedir."
+    },
+    {
+     "id": "r85",
+     "olay": "Ceza memura tebliğ edildi.",
+     "soru": "İtiraz süresi kaç gün?",
+     "dogru": "7 gün",
+     "yanlis": "10 gün",
+     "dogruSolda": true,
+     "tabela": "İtiraz: 7 gün",
+     "aciklama": "10 gün, 4483'teki itiraz süresidir.",
+     "anlat": "**İtiraz süreleri**\n• Tebliğden itibaren **7 gün** içinde itiraz edilir. Edilmezse ceza **kesinleşir**.\n• İtiraz mercii **30 gün** içinde karar verir.\n• İtiraz kabul edilirse ceza hafifletilir ya da tamamen kaldırılır."
+    },
+    {
+     "id": "r86",
+     "olay": "İtiraz, disiplin kuruluna ulaştı.",
+     "soru": "Kaç günde karar verilir?",
+     "dogru": "30 gün",
+     "yanlis": "15 gün",
+     "dogruSolda": true,
+     "tabela": "Merci: 30 gün",
+     "aciklama": "15 gün amirin ceza verme süresidir."
+    },
+    {
+     "id": "r87",
+     "olay": "Memur, uyarma cezasına karşı dava açmak istiyor.",
+     "soru": "Açabilir mi?",
+     "dogru": "Açabilir",
+     "yanlis": "Açamaz",
+     "dogruSolda": false,
+     "tabela": "Hepsine dava açılır",
+     "aciklama": "Hafif cezalara yargı yolu kapalı değildir.",
+     "anlat": "**Bütün disiplin cezalarına** karşı idari yargıya başvurulabilir."
+    },
+    {
+     "id": "r88",
+     "olay": "Memur, kınama cezasını özlük dosyasından sildirmek istiyor.",
+     "soru": "Kaç yıl sonra başvurur?",
+     "dogru": "5 yıl",
+     "yanlis": "10 yıl",
+     "dogruSolda": false,
+     "tabela": "Silinme: 5 yıl",
+     "aciklama": "10 yıl, aylıktan kesme ve kademe durdurmadadır.",
+     "anlat": "**Silinme (md. 133)**\n• Uyarma ve kınama: **5 yıl** sonra\n• Aylıktan kesme ve kademe durdurma: **10 yıl** sonra\n• Kendiliğinden olmaz, memur **atamaya yetkili amire başvurur**.\n• Kademe durdurmada **disiplin kurulunun görüşü** alınır.\n• **Memurluktan çıkarma silinmez.**"
+    },
+    {
+     "id": "r89",
+     "olay": "Aradan 10 yıl geçti.",
+     "soru": "Hangi ceza hiçbir zaman silinmez?",
+     "dogru": "Memurluktan çıkarma",
+     "yanlis": "Kademe durdurma",
+     "dogruSolda": false,
+     "tabela": "Çıkarma silinmez",
+     "aciklama": "Kademe durdurma 10 yıl sonra başvuruyla silinebilir."
+    },
+    {
+     "id": "r90",
+     "olay": "Memur görevden uzaklaştırıldı.",
+     "soru": "Bu nedir?",
+     "dogru": "Geçici bir tedbirdir",
+     "yanlis": "Bir disiplin cezasıdır",
+     "dogruSolda": true,
+     "tabela": "Uzaklaştırma: tedbir",
+     "aciklama": "Beş disiplin cezası arasında sayılmaz.",
+     "anlat": "**Görevden uzaklaştırma ceza değildir.** Soruşturmanın sağlıklı yürümesi için alınan geçici bir **tedbirdir**."
+    }
+   ]
+  }
+ ],
+ "egzersiz": [
+  {
+   "id": "ua",
+   "olay": "Memur, resmî belgelerin korunmasında kayıtsız davrandı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Uyarma",
+   "yanlis": "Kınama",
+   "dogruSolda": false,
+   "tabela": "Uyarma",
+   "aciklama": "Kayıtsızlık uyarma, kusur kınama, kasıt aylıktan kesmedir."
+  },
+  {
+   "id": "ub",
+   "olay": "Öğretmen, özürsüz olarak göreve geç geldi.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Uyarma",
+   "yanlis": "Aylıktan kesme",
+   "dogruSolda": true,
+   "tabela": "Uyarma",
+   "aciklama": "Geç gelmek uyarma, 1-2 gün hiç gelmemek aylıktan kesmedir."
+  },
+  {
+   "id": "uc",
+   "olay": "Memur, kurumun belirlediği elektrik tasarrufu tedbirlerine uymadı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Uyarma",
+   "yanlis": "Kınama",
+   "dogruSolda": true,
+   "tabela": "Uyarma",
+   "aciklama": "Tasarruf uyarmadır. Aracı özel işinde kullanmak kınamadır."
+  },
+  {
+   "id": "ud",
+   "olay": "Memur, şikâyetini belirlenen usule uymadan yaptı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Uyarma",
+   "yanlis": "Kınama",
+   "dogruSolda": false,
+   "tabela": "Uyarma",
+   "aciklama": "Şikâyetin usulü bozuksa uyarma, emre itiraz varsa kınamadır."
+  },
+  {
+   "id": "ue",
+   "olay": "Memurun tutumu, memur vakarına yakışmayan davranış olarak değerlendirildi.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Uyarma",
+   "yanlis": "Kınama",
+   "dogruSolda": true,
+   "tabela": "Uyarma",
+   "aciklama": "Vakar uyarma, hizmet dışında itibar ve güveni sarsmak kınamadır."
+  },
+  {
+   "id": "uf",
+   "olay": "Memur, işi için gelen veliyle ilgilenmedi.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Uyarma",
+   "yanlis": "Kınama",
+   "dogruSolda": true,
+   "tabela": "Uyarma",
+   "aciklama": "İlgilenmemek uyarma, kötü davranmak kınamadır."
+  },
+  {
+   "id": "ug",
+   "olay": "Öğretmen, belirlenen kılık kıyafet kurallarına uymadı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Uyarma",
+   "yanlis": "Kınama",
+   "dogruSolda": false,
+   "tabela": "Uyarma",
+   "aciklama": "Kıyafet uyarma, edep dışı davranış kınamadır."
+  },
+  {
+   "id": "uh",
+   "olay": "Öğretmen, ortak yürütülmesi gereken işte iş birliğinden kaçındı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Uyarma",
+   "yanlis": "Kınama",
+   "dogruSolda": true,
+   "tabela": "Uyarma",
+   "aciklama": "İş birliğinden kaçınmak uyarma, kurumun huzurunu bozmak kınamadır."
+  },
+  {
+   "id": "ba",
+   "olay": "Memurun, resmî araçların bakımında kusurlu davrandığı belirlendi.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kınama",
+   "yanlis": "Aylıktan kesme",
+   "dogruSolda": true,
+   "tabela": "Kınama",
+   "aciklama": "Kelimeye bak: kusur kınama, kasıt aylıktan kesmedir."
+  },
+  {
+   "id": "bb",
+   "olay": "Memur, eşinin sürekli kazanç getiren işini süresinde bildirmedi.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kınama",
+   "yanlis": "Kademe durdurma",
+   "dogruSolda": false,
+   "tabela": "Kınama",
+   "aciklama": "Eşin işi kınama, mal bildirimi kademe durdurmadır."
+  },
+  {
+   "id": "bc",
+   "olay": "Memur, görev sırasında müdürüne saygısız bir el hareketi yaptı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kınama",
+   "yanlis": "Aylıktan kesme",
+   "dogruSolda": true,
+   "tabela": "Kınama",
+   "aciklama": "Hareket kınama, söz aylıktan kesmedir."
+  },
+  {
+   "id": "bd",
+   "olay": "Memur, hizmet dışında memurun itibarını sarsacak bir davranışta bulundu.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kınama",
+   "yanlis": "Aylıktan kesme",
+   "dogruSolda": true,
+   "tabela": "Kınama",
+   "aciklama": "Dışında kınama, içinde aylıktan kesmedir."
+  },
+  {
+   "id": "be",
+   "olay": "Memur, okulun aracıyla kendi eşyasını taşıdı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kınama",
+   "yanlis": "Aylıktan kesme",
+   "dogruSolda": false,
+   "tabela": "Kınama",
+   "aciklama": "Özel iş kınama, özel menfaat aylıktan kesmedir."
+  },
+  {
+   "id": "bf",
+   "olay": "Memur, kendisine teslim edilen resmî belgeyi kaybetti.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kınama",
+   "yanlis": "Aylıktan kesme",
+   "dogruSolda": true,
+   "tabela": "Kınama",
+   "aciklama": "Kaybetmek kınama, kasıtla hor kullanmak aylıktan kesmedir."
+  },
+  {
+   "id": "bg",
+   "olay": "Memur, iş sahibine kötü muamelede bulundu.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kınama",
+   "yanlis": "Memurluktan çıkarma",
+   "dogruSolda": true,
+   "tabela": "Kınama",
+   "aciklama": "Kötü muamele kınama, fiilî tecavüz çıkarmadır."
+  },
+  {
+   "id": "bh",
+   "olay": "Memur, iş arkadaşına sözle sataştı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kınama",
+   "yanlis": "Kademe durdurma",
+   "dogruSolda": false,
+   "tabela": "Kınama",
+   "aciklama": "Sataşmak kınama, hakaret ya da tehdit kademe durdurmadır."
+  },
+  {
+   "id": "bı",
+   "olay": "Memur, görev yerinde edep dışı bir çizim yaptı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kınama",
+   "yanlis": "Memurluktan çıkarma",
+   "dogruSolda": true,
+   "tabela": "Kınama",
+   "aciklama": "Edep dışı davranış kınama, yüz kızartıcı davranış çıkarmadır."
+  },
+  {
+   "id": "bj",
+   "olay": "Memur, amirinin verdiği emre itiraz etti.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kınama",
+   "yanlis": "Kademe durdurma",
+   "dogruSolda": true,
+   "tabela": "Kınama",
+   "aciklama": "İtiraz kınama, görevi kasten yapmamak kademe durdurmadır."
+  },
+  {
+   "id": "bk",
+   "olay": "Memur, borcunu kasten ödemedi ve hakkında yasal yola başvuruldu.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kınama",
+   "yanlis": "Kademe durdurma",
+   "dogruSolda": false,
+   "tabela": "Kınama",
+   "aciklama": "Yurt içindeki borç kınama, diplomatik statüyle yurt dışında borçlanmak kademe durdurmadır."
+  },
+  {
+   "id": "bl",
+   "olay": "Memur, kurumun huzurunu ve çalışma düzenini bozdu.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kınama",
+   "yanlis": "Uyarma",
+   "dogruSolda": true,
+   "tabela": "Kınama",
+   "aciklama": "Düzeni bozmak kınama, iş birliğine uymamak uyarmadır."
+  },
+  {
+   "id": "bm",
+   "olay": "Müdür yardımcısı, yetkisi olmadığı hâlde yerel gazeteye demeç verdi.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kınama",
+   "yanlis": "Kademe durdurma",
+   "dogruSolda": true,
+   "tabela": "Kınama",
+   "aciklama": "Demeç kınama, açıklanması yasak bilgi kademe durdurmadır."
+  },
+  {
+   "id": "ca",
+   "olay": "Memur, kurumun bilgisayarını kasıtlı olarak hor kullandı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Aylıktan kesme",
+   "yanlis": "Kınama",
+   "dogruSolda": false,
+   "tabela": "Aylıktan kesme",
+   "aciklama": "Kasıt varsa kınama değil, aylıktan kesmedir."
+  },
+  {
+   "id": "cb",
+   "olay": "Memur, özürsüz olarak 2 gün göreve gelmedi.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Aylıktan kesme",
+   "yanlis": "Kademe durdurma",
+   "dogruSolda": true,
+   "tabela": "Aylıktan kesme",
+   "aciklama": "1-2 gün aylıktan kesme, kesintisiz 3-9 gün kademe durdurmadır."
+  },
+  {
+   "id": "cc",
+   "olay": "Memur, okulun aracıyla para karşılığı eşya taşıdı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Aylıktan kesme",
+   "yanlis": "Kınama",
+   "dogruSolda": true,
+   "tabela": "Aylıktan kesme",
+   "aciklama": "Menfaat varsa kınama değil, aylıktan kesmedir."
+  },
+  {
+   "id": "cd",
+   "olay": "Memur, görevle ilgili bir konuda amirine yalan söyledi.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Aylıktan kesme",
+   "yanlis": "Kademe durdurma",
+   "dogruSolda": false,
+   "tabela": "Aylıktan kesme",
+   "aciklama": "Yalan beyan aylıktan kesme, gerçeğe aykırı belge kademe durdurmadır."
+  },
+  {
+   "id": "ce",
+   "olay": "Memur, görev sırasında müdürüne saygısız sözler söyledi.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Aylıktan kesme",
+   "yanlis": "Kınama",
+   "dogruSolda": true,
+   "tabela": "Aylıktan kesme",
+   "aciklama": "Söz aylıktan kesme, hâl ve hareket kınamadır."
+  },
+  {
+   "id": "cf",
+   "olay": "Memur, izinsiz toplantı için okul salonunun kullanılmasına yardımcı oldu.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Aylıktan kesme",
+   "yanlis": "Kademe durdurma",
+   "dogruSolda": true,
+   "tabela": "Aylıktan kesme",
+   "aciklama": "Yardımcı olmak aylıktan kesme, kullanmak ya da kullandırmak kademe durdurmadır."
+  },
+  {
+   "id": "cı",
+   "olay": "Memur, hizmet içinde memurun itibarını sarsacak bir davranışta bulundu.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Aylıktan kesme",
+   "yanlis": "Kınama",
+   "dogruSolda": false,
+   "tabela": "Aylıktan kesme",
+   "aciklama": "İçinde aylıktan kesme, dışında kınamadır."
+  },
+  {
+   "id": "da",
+   "olay": "Memur göreve sarhoş geldi.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kademe durdurma",
+   "yanlis": "Uyarma",
+   "dogruSolda": true,
+   "tabela": "Kademe durdurma",
+   "aciklama": "Vakara yakışmayan davranış deyip uyarmaya düşme, kanunda ayrıca yazılıdır."
+  },
+  {
+   "id": "db",
+   "olay": "Memur, özürsüz ve kesintisiz 5 gün göreve gelmedi.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kademe durdurma",
+   "yanlis": "Memurluktan çıkarma",
+   "dogruSolda": true,
+   "tabela": "Kademe durdurma",
+   "aciklama": "Kesintisiz 3-9 gün kademe durdurma, yılda toplam 20 gün çıkarmadır."
+  },
+  {
+   "id": "dc",
+   "olay": "Memur, yürüttüğü işlem nedeniyle ilgiliden çıkar sağladı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kademe durdurma",
+   "yanlis": "Aylıktan kesme",
+   "dogruSolda": false,
+   "tabela": "Kademe durdurma",
+   "aciklama": "Görevinden çıkar sağlamak kademe durdurma, aracı menfaat için kullanmak aylıktan kesmedir."
+  },
+  {
+   "id": "dd",
+   "olay": "Müdür, maiyetindeki memura herkesin önünde aşağılayıcı davrandı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kademe durdurma",
+   "yanlis": "Kınama",
+   "dogruSolda": true,
+   "tabela": "Kademe durdurma",
+   "aciklama": "Aşağılamak kademe durdurma, kötü muamele kınamadır."
+  },
+  {
+   "id": "de",
+   "olay": "Memur, okul salonunu izinsiz bir toplantı için kullandırdı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kademe durdurma",
+   "yanlis": "Aylıktan kesme",
+   "dogruSolda": true,
+   "tabela": "Kademe durdurma",
+   "aciklama": "Kullandıran kademe durdurma, yardım eden aylıktan kesme alır."
+  },
+  {
+   "id": "df",
+   "olay": "Memur, gerçeğe aykırı bir rapor düzenledi.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kademe durdurma",
+   "yanlis": "Aylıktan kesme",
+   "dogruSolda": false,
+   "tabela": "Kademe durdurma",
+   "aciklama": "Yazılı belge kademe durdurma, sözlü yalan beyan aylıktan kesmedir."
+  },
+  {
+   "id": "dh",
+   "olay": "Memur, kendi adına dükkân açıp işletti.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kademe durdurma",
+   "yanlis": "Kınama",
+   "dogruSolda": true,
+   "tabela": "Kademe durdurma",
+   "aciklama": "Kendisi ticaret yaparsa kademe durdurma, eşinin işini bildirmezse kınamadır."
+  },
+  {
+   "id": "dı",
+   "olay": "Memur, işlem yaparken kişiler arasında mezhep ayrımı yaptı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kademe durdurma",
+   "yanlis": "Uyarma",
+   "dogruSolda": true,
+   "tabela": "Kademe durdurma",
+   "aciklama": "Ayrım yapmak basit bir ilgisizlik değildir, kademe durdurma gerektirir."
+  },
+  {
+   "id": "dj",
+   "olay": "Memur, süresi içinde mal bildiriminde bulunmadı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kademe durdurma",
+   "yanlis": "Kınama",
+   "dogruSolda": false,
+   "tabela": "Kademe durdurma",
+   "aciklama": "Mal bildirimi kademe durdurma, eşin işini bildirmemek kınamadır."
+  },
+  {
+   "id": "dk",
+   "olay": "Memur, açıklanması yasaklanmış bir bilgiyi açıkladı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kademe durdurma",
+   "yanlis": "Memurluktan çıkarma",
+   "dogruSolda": true,
+   "tabela": "Kademe durdurma",
+   "aciklama": "Yasak bilgi kademe durdurma, gizli bilgi çıkarmadır."
+  },
+  {
+   "id": "dl",
+   "olay": "Memur, amirini tehdit etti.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kademe durdurma",
+   "yanlis": "Memurluktan çıkarma",
+   "dogruSolda": true,
+   "tabela": "Kademe durdurma",
+   "aciklama": "Tehdit kademe durdurma, fiilî tecavüz çıkarmadır."
+  },
+  {
+   "id": "dm",
+   "olay": "Memur, diplomatik statüsünden yararlanıp yurt dışında gücünün üstünde borçlandı ve ödemeden döndü.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kademe durdurma",
+   "yanlis": "Kınama",
+   "dogruSolda": false,
+   "tabela": "Kademe durdurma",
+   "aciklama": "Yurt dışı ve diplomatik statü varsa kademe durdurmadır."
+  },
+  {
+   "id": "dn",
+   "olay": "Memur, verilen görevi kasten hiç yapmadı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kademe durdurma",
+   "yanlis": "Kınama",
+   "dogruSolda": true,
+   "tabela": "Kademe durdurma",
+   "aciklama": "Hiç yapmamak kademe durdurmadır. Kasıtla eksik ya da geç yapmak aylıktan kesme, itiraz etmek kınamadır."
+  },
+  {
+   "id": "do",
+   "olay": "Memur, üye olmadan bir siyasi parti yararına fiilen faaliyette bulundu.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kademe durdurma",
+   "yanlis": "Memurluktan çıkarma",
+   "dogruSolda": true,
+   "tabela": "Kademe durdurma",
+   "aciklama": "Faaliyet kademe durdurma, partiye girmek çıkarmadır."
+  },
+  {
+   "id": "ea",
+   "olay": "Memur, ideolojik amaçla düzenlenen iş yavaşlatmaya katıldı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Memurluktan çıkarma",
+   "yanlis": "Kınama",
+   "dogruSolda": false,
+   "tabela": "Memurluktan çıkarma",
+   "aciklama": "Huzuru bozmak kınamadır. İdeolojik ya da siyasi amaç eklenirse çıkarma olur."
+  },
+  {
+   "id": "eb",
+   "olay": "Memur, kurumda yasaklanmış bir yayını dağıttı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Memurluktan çıkarma",
+   "yanlis": "Kademe durdurma",
+   "dogruSolda": true,
+   "tabela": "Memurluktan çıkarma",
+   "aciklama": "Yayın ve bildiri dağıtmak çıkarma, parti yararına faaliyet kademe durdurmadır."
+  },
+  {
+   "id": "ec",
+   "olay": "Memur bir siyasi partiye üye oldu.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Memurluktan çıkarma",
+   "yanlis": "Kademe durdurma",
+   "dogruSolda": true,
+   "tabela": "Memurluktan çıkarma",
+   "aciklama": "Üyelik çıkarma, fiilen faaliyet kademe durdurmadır."
+  },
+  {
+   "id": "ed",
+   "olay": "Memur, bir yıl içinde aralıklı olarak özürsüz toplam 20 gün gelmedi.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Memurluktan çıkarma",
+   "yanlis": "Kademe durdurma",
+   "dogruSolda": false,
+   "tabela": "Memurluktan çıkarma",
+   "aciklama": "Toplam 20 gün çıkarma, kesintisiz 3-9 gün kademe durdurmadır."
+  },
+  {
+   "id": "ee",
+   "olay": "Memur, genel afet sırasında amirinin verdiği görevi yapmadı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Memurluktan çıkarma",
+   "yanlis": "Kademe durdurma",
+   "dogruSolda": true,
+   "tabela": "Memurluktan çıkarma",
+   "aciklama": "Olağan zamanda kasten yapmamak kademe durdurma, afette yapmamak çıkarmadır."
+  },
+  {
+   "id": "ef",
+   "olay": "Memur, iş sahibine vurdu.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Memurluktan çıkarma",
+   "yanlis": "Kademe durdurma",
+   "dogruSolda": true,
+   "tabela": "Memurluktan çıkarma",
+   "aciklama": "El kalkarsa çıkarma, sözde kalırsa kademe durdurmadır."
+  },
+  {
+   "id": "eg",
+   "olay": "Memurun davranışı, memurlukla bağdaşmayacak derecede yüz kızartıcı bulundu.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Memurluktan çıkarma",
+   "yanlis": "Kınama",
+   "dogruSolda": false,
+   "tabela": "Memurluktan çıkarma",
+   "aciklama": "Yüz kızartıcı çıkarma, edep dışı davranış kınamadır."
+  },
+  {
+   "id": "eh",
+   "olay": "Memur, yetki almadan gizli bir bilgiyi açıkladı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Memurluktan çıkarma",
+   "yanlis": "Kademe durdurma",
+   "dogruSolda": true,
+   "tabela": "Memurluktan çıkarma",
+   "aciklama": "Gizli çıkarma, açıklanması yasak kademe durdurmadır."
+  },
+  {
+   "id": "eı",
+   "olay": "Memur, ideolojik bir eylem nedeniyle aranan kişiyi görev yerinde gizledi.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Memurluktan çıkarma",
+   "yanlis": "Kademe durdurma",
+   "dogruSolda": true,
+   "tabela": "Memurluktan çıkarma",
+   "aciklama": "Yeri izinsiz toplantıya kullandırmak kademe durdurma, arananı gizlemek çıkarmadır."
+  },
+  {
+   "id": "ej",
+   "olay": "Memur, yurt dışında Devletin itibarını düşürecek davranışta bulundu.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Memurluktan çıkarma",
+   "yanlis": "Kınama",
+   "dogruSolda": false,
+   "tabela": "Memurluktan çıkarma",
+   "aciklama": "Memurun itibarı kınama ya da aylıktan kesme, yurt dışında Devletin itibarı çıkarmadır."
+  },
+  {
+   "id": "ek",
+   "olay": "Memur, 5816 sayılı Kanun'a aykırı bir fiil işledi.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Memurluktan çıkarma",
+   "yanlis": "Kademe durdurma",
+   "dogruSolda": true,
+   "tabela": "Memurluktan çıkarma",
+   "aciklama": "Bunu sıradan hakaret sanma, ayrı bentte çıkarma olarak yazılıdır."
+  },
+  {
+   "id": "el",
+   "olay": "Memur, kamu imkânlarını terör örgütüne yardım için kullandı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Memurluktan çıkarma",
+   "yanlis": "Aylıktan kesme",
+   "dogruSolda": true,
+   "tabela": "Memurluktan çıkarma",
+   "aciklama": "Kamu aracını menfaat için kullanmak aylıktan kesme, terör örgütüne yardım çıkarmadır."
+  }
+ ]
+}

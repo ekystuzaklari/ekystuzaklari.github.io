@@ -1,0 +1,352 @@
+{
+ "konu": "mev-b29",
+ "ad": "Öğretmenlik Mesleği ve Okul-Çevre İlişkileri",
+ "alt": "11 anlatım, 19 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Öğretmenlik Mesleği (1739 md. 43 kaldırıldı; bugün 7528 md. 7)",
+   "alt": "Öğretmen Yetiştirme ve Kariyer",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q02",
+     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre öğretmenlik, belirli unsurlar bakımından hazırlığı gerektiren özel bir ihtisas mesleğidir.",
+     "soru": "Bu unsurlar hangisinde birlikte verilmiştir?",
+     "dogru": "Genel kültür, özel alan eğitimi, öğretmenlik meslek bilgisi",
+     "yanlis": "Genel kültür, mesleki deneyim, kariyer basamakları",
+     "dogruSolda": true,
+     "tabela": "Öğretmenlik Mesleği (1739",
+     "aciklama": "7528 md. 7: öğretmenlik; genel kültür, özel alan eğitimi ve öğretmenlik meslek bilgisi bakımından hazırlığı gerektiren özel bir ihtisas mesleğidir.",
+     "yanlisNeden": "Mesleki deneyim ve kariyer basamakları unsur değildir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Öğretmenlik ihtisas mesleğidir; okul ile çevre arasında iş birliği kurulur.",
+      "**Öğretmenlik Mesleği (1739 md. 43 kaldırıldı; bugün 7528 md. 7)**\n\n• **Öğretmenlik**, Devletin eğitim, öğretim ve bununla ilgili yönetim görevlerini üzerine alan **özel bir ihtisas mesleğidir**.\n• Öğretmenler bu görevlerini Türk millî eğitiminin amaçlarına ve temel ilkelerine uygun olarak ifa etmekle yükümlüdür.\n• Öğretmenlik mesleğine hazırlık **genel kültür, özel alan eğitimi ve öğretmenlik meslek bilgisi** ile sağlanır (7528 md. 7; kaldırılan 1739 md. 43'te \"pedagojik formasyon\" yazıyordu)."
+     ]
+    },
+    {
+     "id": "q03",
+     "olay": "İlgili mevzuata göre öğretmenliğin tanımı hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "Devletin eğitim, öğretim ve bunlarla ilgili yönetim görevlerini üzerine alan özel bir ihtisas mesleği",
+     "yanlis": "Devletin eğitim ve öğretim görevlerini üzerine alan, adaylıkla başlayan bir kariyer mesleği",
+     "dogruSolda": true,
+     "tabela": "Öğretmenlik Mesleği (1739",
+     "aciklama": "Öğretmenlik kamu görevidir ama tanımı \"özel bir ihtisas mesleği\"dir. Bu tanım bugün 7528 md. 7'de yer alır.",
+     "yanlisNeden": "Anahtar ifade değiştirildi: Kariyer basamakları tanıma karıştırılmış."
+    },
+    {
+     "id": "q04",
+     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre hangisi öğretmenlik mesleğine hazırlığın unsurlarından biri değildir?",
+     "soru": "",
+     "dogru": "Yönetim deneyimi",
+     "yanlis": "Özel alan eğitimi",
+     "dogruSolda": true,
+     "tabela": "Yönetim deneyimi",
+     "aciklama": "Unsurlar genel kültür, özel alan eğitimi ve öğretmenlik meslek bilgisidir; yönetim deneyimi unsur değildir.",
+     "yanlisNeden": "Doğru bilgi: Özel alan eğitimi unsurdur."
+    },
+    {
+     "id": "q14",
+     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre öğretmenlik mesleğine hazırlık hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "Genel kültür, özel alan eğitimi ve öğretmenlik meslek bilgisi",
+     "yanlis": "Özel alan eğitimi ve adaylık eğitimi",
+     "dogruSolda": false,
+     "tabela": "Öğretmenlik Mesleği (1739",
+     "aciklama": "7528 md. 7: hazırlık genel kültür, özel alan eğitimi ve öğretmenlik meslek bilgisiyle sağlanır. Kaldırılan 1739 md. 43'te \"pedagojik formasyon\" yazıyordu."
+    },
+    {
+     "id": "q18",
+     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'nun öğretmenlik mesleğini düzenleyen 43. maddesiyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Kaldırılmıştır; öğretmenliğin ihtisas mesleği olduğu hükmü bugün 7528 sayılı Kanun'un 7. maddesindedir.",
+     "yanlis": "2024'te değiştirilerek pedagojik formasyon şartı artırılmıştır.",
+     "dogruSolda": false,
+     "tabela": "Öğretmenlik Mesleği (1739",
+     "aciklama": "1739 md. 43 kaldırıldı; ilgili hüküm bugün 7528 sayılı Öğretmenlik Mesleği Kanunu'nun 7. maddesindedir.",
+     "yanlisNeden": "Pedagojik formasyon ifadesi kaldırılan maddedeydi."
+    },
+    {
+     "id": "q08",
+     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'na göre öğretmen adaylarının yetiştirilmesi ile öğretmenlerin hizmet içinde yetiştirilmesi sırasıyla hangisinin görevidir?",
+     "soru": "",
+     "dogru": "Yükseköğretim kurumları - Bakanlık",
+     "yanlis": "Bakanlık - Yükseköğretim kurumları",
+     "dogruSolda": true,
+     "tabela": "Öğretmen Yetiştirme",
+     "aciklama": "Sıra tersine çevrilir. Öğretmen adayları yükseköğretim kurumlarınca, görevdeki öğretmenler ise hizmet içinde Bakanlıkça yetiştirilir.",
+     "yanlisNeden": "Sıra ters çevrildi.",
+     "anlat": [
+      "**Öğretmen Yetiştirme ve Kariyer**\n\n• Öğretmen adaylarının yetiştirilmesi **yükseköğretim kurumlarınca** yapılır; öğretmenlerin hizmet içinde yetiştirilmesi Bakanlıkça sağlanır."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Öğretmen Yetiştirme ve Kariyer",
+   "alt": "Okul Bina ve Tesisleri, Ders Araç-Gereçleri",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q17",
+     "olay": "Öğretmenlik mesleğiyle ilgili aşağıdaki ifadeler veriliyor:\nI. Öğretmenlik özel bir ihtisas mesleğidir; bu hüküm bugün 7528 sayılı Kanun'un 7. maddesindedir.\nII. Mesleğe hazırlığın \"pedagojik formasyon\" ile sağlanacağı hükmü hâlen yürürlüktedir.\nIII. Kariyer basamakları öğretmen, uzman öğretmen ve başöğretmendir.\nIV. Öğretmenlerin hizmet içinde yetiştirilmesi yükseköğretim kurumlarınca yapılır.",
+     "soru": "Bu ifadelerden hangileri doğrudur?",
+     "dogru": "I ve III",
+     "yanlis": "I, III ve IV",
+     "dogruSolda": true,
+     "tabela": "Öğretmen Yetiştirme",
+     "aciklama": "Pedagojik formasyon ifadesi kaldırılan 1739 md. 43'teydi; hizmet içi eğitimi Bakanlık sağlar. I ve III doğrudur.",
+     "yanlisNeden": "IV yanlıştır."
+    },
+    {
+     "id": "q05",
+     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre aday öğretmenlik döneminden sonraki öğretmenlik kariyer basamakları hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "Öğretmen, uzman öğretmen, başöğretmen",
+     "yanlis": "Aday öğretmen, öğretmen, uzman öğretmen, başöğretmen",
+     "dogruSolda": true,
+     "tabela": "Öğretmen Yetiştirme",
+     "aciklama": "Adaylık bir kariyer basamağı değildir. 7528'e göre basamaklar öğretmen, uzman öğretmen ve başöğretmendir.",
+     "yanlisNeden": "Öğe eklendi: Adaylık basamak gibi gösterilmiş.",
+     "anlat": [
+      "**Öğretmen Yetiştirme ve Kariyer**\n\n• **7528 sayılı Öğretmenlik Meslek Kanunu (2024):** Öğretmenlik mesleğine giriş, adaylık süreci, mesleki gelişim ve **kariyer basamakları** (öğretmen, **uzman öğretmen**, **başöğretmen**) bu kanunla düzenlenmiştir. Öğretmen adaylarının **Millî Eğitim Akademisi** aracılığıyla hazırlık eğitimi alması öngörülmüştür."
+     ]
+    },
+    {
+     "id": "q09",
+     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre öğretmen adaylarına verilecek hazırlık eğitiminin aşağıdaki kurumlardan hangisi aracılığıyla verilmesi öngörülmüştür?",
+     "soru": "",
+     "dogru": "Millî Eğitim Akademisi",
+     "yanlis": "Öğretmen Akademileri Vakfı",
+     "dogruSolda": true,
+     "tabela": "Millî Eğitim Akademisi",
+     "aciklama": "Benzer adlı kurumlar karıştırılır. 7528 ile adayların Millî Eğitim Akademisi aracılığıyla hazırlık eğitimi alması öngörüldü.",
+     "yanlisNeden": "Ad benzerliği: \"Akademi\" kelimesi geçer ama sivil bir yapıdır."
+    },
+    {
+     "id": "q10",
+     "olay": "Öğretmenlik mesleği; adaylık, kariyer basamakları, haklar ve yükümlülükler yönünden 2024 yılından itibaren ayrı bir kanunla ayrıntılı olarak düzenlenmiştir.",
+     "soru": "Bu kanun hangisidir?",
+     "dogru": "7528 sayılı Öğretmenlik Meslek Kanunu",
+     "yanlis": "222 sayılı İlköğretim ve Eğitim Kanunu",
+     "dogruSolda": true,
+     "tabela": "Öğretmen Yetiştirme",
+     "aciklama": "Öğretmenlik eskiden 1739 md. 43'te tanımlandığı için o şık seçilir; madde 2022'de kaldırıldı. Bugün meslek 7528 sayılı Kanunla düzenlenir.",
+     "yanlisNeden": "Kademe kanunu: 222 ilköğretimin uygulamasıdır."
+    },
+    {
+     "id": "q01",
+     "olay": "Öğretmenlik mesleğinin tanımı daha önce 1739 sayılı Millî Eğitim Temel Kanunu'nda yer alırken bu konuda yeni bir düzenleme yapılmıştır.",
+     "soru": "Öğretmenlik mesleğinin tanımı bugün aşağıdaki kanunlardan hangisinde yer alır?",
+     "dogru": "7528 sayılı Öğretmenlik Mesleği Kanunu",
+     "yanlis": "657 sayılı Devlet Memurları Kanunu",
+     "dogruSolda": false,
+     "tabela": "Öğretmen Yetiştirme",
+     "aciklama": "1739'un 43. maddesi 2022'de yürürlükten kaldırıldı. Öğretmenlik bugün 7528 sayılı Öğretmenlik Mesleği Kanunu'nun 7. maddesinde tanımlanır.",
+     "yanlisNeden": "657 memurluğun genel kanunudur.",
+     "anlat": [
+      "**Öğretmen Yetiştirme ve Kariyer**\n\n• Öğretmenler, **adaylık** süresini başarıyla tamamladıktan sonra asıl öğretmenliğe atanır (adaylık ve yetiştirme süreci ayrıntılı olarak 657 ve 7528 ile ilgili yönetmeliklerde düzenlenir; bkz. M-2).",
+      "**Öğretmen Yetiştirme ve Kariyer**\n\n**Tuzak** Öğretmenlik bir **\"ihtisas (uzmanlık) mesleği\"**dir; bugün bunu 7528 md. 7 söyler (1739 md. 43 2022'de kaldırıldı). Kariyer basamaklarının güncel düzenlemesi **7528** sayılı Kanun ve ilgili yönetmeliktedir; 1739'daki eski kariyer hükümleri bu kanunla yeniden düzenlenmiştir. Güncel metin sınav öncesi kontrol edilmelidir."
+     ]
+    },
+    {
+     "id": "q15",
+     "olay": "Bir öğretmenin toplam 13 yıl hizmeti vardır ve bunun son 3 yılını uzman öğretmen olarak geçirmiştir.",
+     "soru": "7528 sayılı Kanun'daki süre şartına göre bu öğretmenin başöğretmenlik için uzman öğretmenlikte en az kaç yıl daha çalışması gerekir?",
+     "dogru": "7 yıl",
+     "yanlis": "5 yıl",
+     "dogruSolda": true,
+     "tabela": "7 yıl",
+     "aciklama": "10 yıl toplam hizmet değil, uzman öğretmenlikte geçen süredir: 10 - 3 = 7."
+    },
+    {
+     "id": "q06",
+     "olay": "Bir mahalle derneği, hafta sonu okulun spor salonunda halka yönelik bir kültürel etkinlik düzenlemek istemektedir.",
+     "soru": "1739 sayılı Millî Eğitim Temel Kanunu'na göre okul bina ve tesislerinin kullanımıyla ilgili hangisi doğrudur?",
+     "dogru": "Halkın eğitim ihtiyaçları ve çevrenin kültürel-sosyal faaliyetleri için de kullanılabilir.",
+     "yanlis": "Halkın eğitim ihtiyaçları için kullanılabilir; kültürel ve sosyal faaliyetlere açılamaz.",
+     "dogruSolda": true,
+     "tabela": "Okul Bina ve Tesisleri, Ders",
+     "aciklama": "Okul çevrenin eğitim merkezidir; tesisler halkın eğitim ve çevrenin kültürel-sosyal faaliyetleri için de kullanılabilir.",
+     "yanlisNeden": "Yarısı silindi: Kültürel-sosyal faaliyetler kapsam dışı bırakılmış.",
+     "anlat": [
+      "**Okul Bina ve Tesisleri, Ders Araç-Gereçleri**\n\n• Okul bina ve tesislerinin **çevre şartlarına, eğitim ihtiyaçlarına ve teknolojik gelişmelere** uygun olarak planlanması ve yapılması esastır.\n• Okul binaları ve tesisleri, eğitim-öğretim faaliyetlerinin yanında **halkın eğitim ihtiyaçları** ve **çevrenin kültürel ve sosyal faaliyetleri** için de kullanılabilir (**her yerde eğitim** ve **okul-çevre** ilişkisi)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Okul Bina ve Tesisleri, Ders Araç-Gereçleri",
+   "alt": "Okul ile Çevre, Gözetim, Denetim ve Okul Açma (md. 56-59)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q11",
+     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'na göre okul bina ve tesislerinin planlanmasında esas alınan ölçütler hangisinde birlikte verilmiştir?",
+     "soru": "",
+     "dogru": "Çevre şartları, eğitim ihtiyaçları ve teknolojik gelişmeler",
+     "yanlis": "Belediyenin imar planı tercihleri",
+     "dogruSolda": false,
+     "tabela": "Okul Bina ve Tesisleri, Ders",
+     "aciklama": "Tek ölçütlü şıklar gerçekçi göründüğü için seçilir. Bina ve tesislerin çevre şartlarına, eğitim ihtiyaçlarına ve teknolojik gelişmelere uygun planlanması esastır.",
+     "yanlisNeden": "Kurum karıştırıldı: İmar belediyenindir, planlama ölçütü değildir."
+    },
+    {
+     "id": "q13",
+     "olay": "Okul binalarının, öğrencilerin yanı sıra halkın eğitim ihtiyaçları ve çevrenin kültürel-sosyal faaliyetleri için de kullanılabilmesi aşağıdaki anlayışlardan hangisinin göstergesidir?",
+     "soru": "",
+     "dogru": "Her yerde eğitim ve okul-çevre iş birliği",
+     "yanlis": "Okulun ticari işletmeye dönüştürülmesi",
+     "dogruSolda": false,
+     "tabela": "Okul Bina ve Tesisleri, Ders",
+     "aciklama": "Binanın başka amaçla kullanılması ticari işletme gibi algılanır. Bu kullanım \"her yerde eğitim\" ilkesinin ve okul-çevre ilişkisinin göstergesidir.",
+     "yanlisNeden": "Amaç saptırıldı: Kullanım kâr amaçlı değildir."
+    },
+    {
+     "id": "q16",
+     "olay": "Bir okul müdürü, hafta sonları okulun spor salonunu ve kütüphanesini mahalle halkının kullanımına açmıştır.",
+     "soru": "Müdürün bu uygulaması 1739 sayılı Kanun'daki aşağıdaki ilkelerden hangisiyle en çok ilişkilidir?",
+     "dogru": "Her yerde eğitim",
+     "yanlis": "Karma eğitim",
+     "dogruSolda": true,
+     "tabela": "Her yerde eğitim",
+     "aciklama": "Okul binaları halkın eğitim ihtiyaçları ve çevrenin faaliyetleri için de kullanılabilir; bu, eğitimin yalnız okulda değil her yerde sürmesi ilkesidir."
+    },
+    {
+     "id": "q07",
+     "olay": "Okul ile aile arasındaki iş birliğini sağlamak, eğitim-öğretim hizmetlerini desteklemek amacıyla okullarda kurulan yapı hangisidir?",
+     "soru": "",
+     "dogru": "Okul-aile birliği",
+     "yanlis": "Okul gelişim yönetim ekibi",
+     "dogruSolda": false,
+     "tabela": "Okul-aile birliği",
+     "aciklama": "Öğrenci meclisi ve zümre okul içi yapılardır; okul ile ailenin iş birliğini okul-aile birliği sağlar.",
+     "yanlisNeden": "Yakın yapı: Okul gelişim ekibinde veli temsilcisi bulunur; bu yüzden seçilir ama amacı okul gelişimidir.",
+     "anlat": [
+      "**Okul Bina ve Tesisleri, Ders Araç-Gereçleri**\n\n• Okulların ders araç-gereçleri ve kütüphaneleri Bakanlıkça belirlenen esaslara göre sağlanır.",
+      "**Okul ile Çevre**\n\n• **Okul-aile birlikleri**, okul ile aile arasındaki iş birliğini sağlar; gelir ve giderleri ilgili yönetmeliğe göre denetlenir.\n• **Okul yöneticisi**, okulun çevresiyle bütünleşmesinden, okul tesislerinin halkın hizmetine açılmasından ve eğitimin her yerde sürmesinden sorumlu liderdir."
+     ]
+    },
+    {
+     "id": "q12",
+     "olay": "Okulun çevreyle bütünleşmesinden ve okul tesislerinin halkın hizmetine açılmasından birinci derecede sorumlu olan lider hangisidir?",
+     "soru": "",
+     "dogru": "Okul yöneticisi",
+     "yanlis": "Okul-aile birliği başkanı",
+     "dogruSolda": true,
+     "tabela": "Okul yöneticisi",
+     "aciklama": "Okul-aile birliği okul-aile iş birliğini sağladığı için seçilir. Çevreyle bütünleşmeden ve tesislerin halka açılmasından okul yöneticisi sorumludur.",
+     "yanlisNeden": "Görev daraltıldı: Birlik okul ile aile arasındaki iş birliğidir."
+    },
+    {
+     "id": "q19",
+     "olay": "1739 sayılı Kanun'a göre, askerî okullar dışında, başka bir bakanlığa bağlı olarak açılan bir okulun gözetim ve denetimi kime aittir?",
+     "soru": "",
+     "dogru": "Millî Eğitim Bakanlığına",
+     "yanlis": "Okulun bağlı olduğu bakanlığa",
+     "dogruSolda": false,
+     "tabela": "Millî Eğitim Bakanlığına",
+     "aciklama": "Okul hangi bakanlığa bağlıysa denetimin de onda olduğu sanılır. Md. 56 ve 58'e göre gözetim ve denetim MEB'indir.",
+     "yanlisNeden": "Bağlılık çeldiricisi: Bağlılık, denetimi değiştirmez.",
+     "anlat": [
+      "**Gözetim, Denetim ve Okul Açma (md. 56-59)**\n\n• **md. 56:** Eğitim ve öğretim hizmetinin yürütülmesinden, **gözetim ve denetiminden** Devlet adına **Millî Eğitim Bakanlığı** sorumludur.\n• **md. 57:** Kanuna aykırı hiçbir eğitim faaliyetinde bulunulamaz; askerî okullar ayrı tutulur.\n• **md. 58:** Türkiye'de ilköğretim okulu, lise ve dengi okullar **Bakanlığın izni olmadan** açılamaz. Başka bakanlıklara bağlı okullar da MEB'in gözetim ve denetimindedir.",
+      "**Gözetim, Denetim ve Okul Açma (md. 56-59)**\n\n• **md. 59:** Türk vatandaşlarının **yurt dışındaki** eğitim ve öğrenimiyle ilgili Devlet hizmetlerini de MEB düzenler; askerî öğrenciler bunun dışındadır."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": [
+  {
+   "id": "e-n0k4wc",
+   "olay": "Öğretmenliğin \"özel ihtisas mesleği\" olduğunu bugün hangi düzenleme söyler?",
+   "soru": "",
+   "dogru": "7528 md. 7",
+   "yanlis": "657 md. 36",
+   "dogruSolda": true,
+   "tabela": "7528 md. 7",
+   "aciklama": "Eğitim, öğretim ve ilgili yönetim görevlerini üstlenen özel ihtisas mesleği. 1739 md. 43 2022'de kaldırıldı.",
+   "kart": "n0k4wc"
+  },
+  {
+   "id": "e-1u4uixb",
+   "olay": "7528'e göre öğretmenlik mesleğine hazırlık hangi üç unsurdan oluşur?",
+   "soru": "",
+   "dogru": "Genel kültür, özel alan eğitimi, öğretmenlik meslek bilgisi",
+   "yanlis": "Genel kültür, pedagojik formasyon, staj",
+   "dogruSolda": true,
+   "tabela": "Öğretmenlik Mesleği",
+   "aciklama": "7528 md. 7. \"Pedagojik formasyon\" eski metnin ifadesidir.",
+   "kart": "1u4uixb"
+  },
+  {
+   "id": "e-fw8kpb",
+   "olay": "Öğretmen adaylarını kim yetiştirir?",
+   "soru": "",
+   "dogru": "Yükseköğretim kurumları",
+   "yanlis": "Millî Eğitim Akademisi",
+   "dogruSolda": true,
+   "tabela": "Yükseköğretim kurumları",
+   "aciklama": "Üniversiteler adayları yetiştirir. Bakanlık hizmet içi eğitimi yapar.",
+   "kart": "fw8kpb"
+  },
+  {
+   "id": "e-17078gl",
+   "olay": "Öğretmenlerin hizmet içi eğitimini kim yapar?",
+   "soru": "",
+   "dogru": "Bakanlık",
+   "yanlis": "Üniversiteler",
+   "dogruSolda": false,
+   "tabela": "Bakanlık",
+   "aciklama": "Öğretmenlerin hizmet içinde yetiştirilmesi. Üniversite değildir.",
+   "kart": "17078gl"
+  },
+  {
+   "id": "e-lmole9",
+   "olay": "Atamadan önceki hazırlık eğitimini kim verir?",
+   "soru": "",
+   "dogru": "Millî Eğitim Akademisi",
+   "yanlis": "İl millî eğitim müdürlüğü",
+   "dogruSolda": false,
+   "tabela": "Millî Eğitim Akademisi",
+   "aciklama": "7528 (2024). YÖK değildir.",
+   "kart": "lmole9"
+  },
+  {
+   "id": "e-zgv0js",
+   "olay": "Güncel öğretmenlik kariyer basamakları hangi kanunda düzenlenir?",
+   "soru": "",
+   "dogru": "7528: öğretmen, uzman öğretmen, başöğretmen",
+   "yanlis": "1739",
+   "dogruSolda": true,
+   "tabela": "Öğretmenlik Mesleği",
+   "aciklama": "Adaylık sonrası asıl öğretmenlik. Güncel kariyer 1739'da değil, 7528'dedir.",
+   "kart": "zgv0js"
+  },
+  {
+   "id": "e-1qqdn39",
+   "olay": "Okul binası halkın kültürel faaliyetleri için kullanılabilir mi?",
+   "soru": "",
+   "dogru": "Kullanılabilir",
+   "yanlis": "Hiçbir şekilde kullanılamaz",
+   "dogruSolda": false,
+   "tabela": "Kullanılabilir",
+   "aciklama": "Bina çevre şartlarına, eğitim ihtiyacına ve teknolojiye göre yapılır; halkın eğitimi için de kullanılır. Bina yalnız öğrenciye ait değildir.",
+   "kart": "1qqdn39"
+  },
+  {
+   "id": "e-i27z7h",
+   "olay": "Okulun çevreyle bütünleşmesinden kim sorumludur?",
+   "soru": "",
+   "dogru": "Okul müdürü",
+   "yanlis": "Okul-aile birliği başkanı",
+   "dogruSolda": true,
+   "tabela": "Okul müdürü",
+   "aciklama": "Okul-aile birliği iş birliği sağlar; gelir-gideri yönetmeliğe göre denetlenir. Birlik okulun yerine karar vermez.",
+   "kart": "i27z7h"
+  }
+ ]
+}

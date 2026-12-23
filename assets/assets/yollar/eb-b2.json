@@ -1,0 +1,355 @@
+{
+ "konu": "eb-b2",
+ "ad": "Neoklasik, Modern ve Çağdaş Kuramlar",
+ "alt": "13 anlatım, 26 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Neoklasik Kuram: İnsan İlişkileri Yaklaşımı",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q01",
+     "olay": "Seviye: evet\nElton Mayo ve arkadaşlarının bir elektrik fabrikasında çalışma koşullarının verime etkisini incelediği, ancak verimin asıl olarak sosyal ve psikolojik etkenlere bağlı olduğunu ortaya koyduğu araştırmalar neoklasik yönetim kuramının başlangıcı kabul edilir.",
+     "soru": "Bu araştırmalar hangisidir?",
+     "dogru": "Hawthorne araştırmaları",
+     "yanlis": "Michigan araştırmaları",
+     "dogruSolda": true,
+     "tabela": "Hawthorne araştırmaları",
+     "aciklama": "Elton Mayo ve arkadaşlarının Hawthorne araştırmaları neoklasik kuramın başlangıcıdır.",
+     "yanlisNeden": "Michigan araştırmaları da liderlik davranışlarıyla ilgilidir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Neoklasik kuram insanın sosyal yanını, modern kuram örgütün açık sistem olduğunu, çağdaş yaklaşımlar öğrenen ve sürekli iyileşen örgütü öne çıkarır.",
+      "**Neoklasik Kuram: İnsan İlişkileri Yaklaşımı**\n\nKlasik kuramın insanı ihmal etmesine tepki olarak doğdu. **Elton Mayo** öncülüğündeki **Hawthorne araştırmaları** (1924–1932), çalışanların verimliliğinin yalnızca fiziksel koşullara değil **sosyal ve psikolojik etmenlere** bağlı olduğunu gösterdi.\n• **Hawthorne etkisi:** İnsanların gözlendiklerini ve önemsendiklerini bildiklerinde davranışlarını değiştirmesi."
+     ]
+    },
+    {
+     "id": "q02",
+     "olay": "Hawthorne araştırmalarında aydınlatmanın azaltıldığı çalışma gruplarında bile verimin arttığı gözlenmiştir.",
+     "soru": "Bu araştırmaların ulaştığı en önemli sonuç hangisidir?",
+     "dogru": "Verimi sosyal ve psikolojik etkenler de belirler; informal gruplar önemlidir.",
+     "yanlis": "Verimi yalnız fiziksel çalışma koşulları belirler",
+     "dogruSolda": false,
+     "tabela": "Neoklasik Kuram: İnsan",
+     "aciklama": "Araştırmalar sosyal ilişkilerin, ilgi görmenin ve informal grupların verimi etkilediğini gösterdi.",
+     "yanlisNeden": "Yalnız fiziksel koşulların belirleyici olduğu varsayımı çürütüldü."
+    },
+    {
+     "id": "q03",
+     "olay": "Bir okulda yeni bir okuma programı uygulanmaya başlanmıştır. Programa katılan öğretmenler, kendilerine özel ilgi gösterildiğini düşündükleri için programın içeriğinden bağımsız olarak bir süre daha istekli ve başarılı çalışmışlardır.",
+     "soru": "Bu durum aşağıdaki kavramlardan hangisiyle açıklanır?",
+     "dogru": "Hawthorne etkisi",
+     "yanlis": "Kayıtsızlık alanı",
+     "dogruSolda": false,
+     "tabela": "Hawthorne etkisi",
+     "aciklama": "İlgi görmenin ve önemsenmenin davranışı değiştirmesine Hawthorne etkisi denir.",
+     "yanlisNeden": "Kayıtsızlık alanı astın sorgulamadan kabul ettiği emirlerdir."
+    },
+    {
+     "id": "q14",
+     "olay": "Bir fabrikada araştırmaya katılmak üzere seçilen işçiler, kendilerine özel ilgi gösterildiğini ve önemsendiklerini hissettikleri dönemde çalışma koşullarındaki değişikliklerden bağımsız olarak daha verimli çalışmışlardır.",
+     "soru": "Bu bulguyu ortaya koyan araştırma hangisidir?",
+     "dogru": "Hawthorne araştırmaları",
+     "yanlis": "Ohio State liderlik araştırmaları",
+     "dogruSolda": true,
+     "tabela": "Hawthorne araştırmaları",
+     "aciklama": "Taylor'ın etüdü işin yöntemine bakar; insanın önemsenmesinin verimi artırdığını Elton Mayo'nun Hawthorne araştırmaları gösterdi.",
+     "yanlisNeden": "Konu benzerliği: Ohio State araştırmaları liderlik boyutlarını (yapıyı başlatma, anlayış) inceler."
+    },
+    {
+     "id": "q18",
+     "olay": "Bir okulda araştırma için bazı öğretmenler gözleme alınıyor. Öğretmenler gözlendiklerini ve önemsendiklerini bildikleri için çalışmalarına daha fazla özen göstermeye başlıyor.",
+     "soru": "Bu durum hangisiyle açıklanır?",
+     "dogru": "Hawthorne etkisi",
+     "yanlis": "Dalgalanma etkisi",
+     "dogruSolda": false,
+     "tabela": "Hawthorne etkisi",
+     "aciklama": "Gözlendiğini bilince davranışın değişmesi Hawthorne etkisidir (Mayo). Dalgalanma etkisi Kounin'in sınıf yönetimi kavramıdır."
+    },
+    {
+     "id": "q23",
+     "olay": "İnsan ilişkileri yaklaşımının doğmasına yol açan araştırmalar hangisidir?",
+     "soru": "",
+     "dogru": "Hawthorne araştırmaları",
+     "yanlis": "Michigan araştırmaları",
+     "dogruSolda": false,
+     "tabela": "Hawthorne araştırmaları",
+     "aciklama": "Elton Mayo'nun Hawthorne araştırmaları insan ilişkileri yaklaşımının temelini oluşturdu."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Neoklasik Kuram: İnsan İlişkileri Yaklaşımı (2)",
+   "alt": "Modern Kuram: Sistem Yaklaşımı",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q04",
+     "olay": "Bir okul müdürünün verdiği talimat öğretmenler tarafından benimsenmediği için uygulanmamış; müdür de bir emrin gücünün, onu uygulayacak kişilerin kabulüne bağlı olduğunu fark etmiştir.",
+     "soru": "Yetkinin kabul edilmeye dayandığını savunan bu görüş aşağıdaki kuramcılardan hangisine aittir?",
+     "dogru": "Barnard",
+     "yanlis": "Weber",
+     "dogruSolda": true,
+     "tabela": "Barnard",
+     "aciklama": "Bu, Chester Barnard'ın yetkinin kabulü kuramıdır.",
+     "yanlisNeden": "Weber yetkiyi makama ve yasaya bağlar.",
+     "anlat": [
+      "**Neoklasik Kuram: İnsan İlişkileri Yaklaşımı**\n\n• **İnformal (biçimsel olmayan) grupların** ve grup normlarının önemi keşfedildi.\n• Katılım, moral, iletişim ve **sosyal insan** anlayışı öne çıktı.\n• Diğer temsilciler: **Mary Parker Follett** (çatışmanın bütünleştirme yoluyla çözümü, yetkinin durumdan doğması), **Chester Barnard** (örgütü bir **iş birliği sistemi** olarak görme; **kayıtsızlık alanı / kabul alanı**)."
+     ]
+    },
+    {
+     "id": "q12",
+     "olay": "Çatışmayı yok edilmesi gereken bir sorun olarak değil, iyi yönetildiğinde yapıcı olabilecek bir süreç olarak gören; emirlerin kişiden değil durumun gereklerinden kaynaklanması gerektiğini ileri süren kuramcı hangisidir?",
+     "soru": "",
+     "dogru": "Mary Parker Follett",
+     "yanlis": "Frederick Taylor",
+     "dogruSolda": false,
+     "tabela": "Mary Parker Follett",
+     "aciklama": "Follett, emrin kişiden değil durumun gereğinden doğması gerektiğini (durum yasası) ve çatışmanın yapıcı olabileceğini savundu.",
+     "yanlisNeden": "Taylor bilimsel yönetimle bilinir."
+    },
+    {
+     "id": "q22",
+     "olay": "Bir okul müdürü, öğretmenlerin bazı talimatları hiç sorgulamadan yerine getirdiğini, bazılarını ise ancak ikna edildikten sonra kabul ettiğini gözlemlemiştir.",
+     "soru": "Astların sorgulamadan kabul ettiği emirlerin alanını ifade eden \"kayıtsızlık (kabul) alanı\" kavramı aşağıdaki düşünürlerden hangisine aittir?",
+     "dogru": "Chester Barnard",
+     "yanlis": "Mary Parker Follett",
+     "dogruSolda": true,
+     "tabela": "Chester Barnard",
+     "aciklama": "Barnard örgütü bir iş birliği sistemi olarak görür ve kayıtsızlık/kabul alanı kavramını ortaya koyar. Follett çatışmada bütünleştirmeyi savunur."
+    },
+    {
+     "id": "q24",
+     "olay": "Bir okulda öğretmenler, nöbet çizelgesine ilişkin talimatlar gibi bazı emirleri hiç sorgulamadan kabul edip uygulamaktadır.",
+     "soru": "Barnard'a göre astların herhangi bir sorgulama yapmadan kabul ettiği emirlerin bulunduğu bu alan hangisiyle adlandırılır?",
+     "dogru": "Kayıtsızlık alanı",
+     "yanlis": "Sorumluluk alanı",
+     "dogruSolda": true,
+     "tabela": "Kayıtsızlık alanı",
+     "aciklama": "Barnard bu alana kayıtsızlık alanı (zone of indifference) adını verdi.",
+     "yanlisNeden": "Sorumluluk alanı Barnard'ın bu kavramı değildir."
+    },
+    {
+     "id": "q07",
+     "olay": "Sistem yaklaşımına göre bir okulda öğrenciler, öğretmenler ve bütçe girdi; mezunlar ise çıktı olarak ele alınır.",
+     "soru": "Buna göre okulda yürütülen öğretim etkinlikleri sistemin aşağıdaki öğelerinden hangisidir?",
+     "dogru": "Süreç",
+     "yanlis": "Girdi",
+     "dogruSolda": true,
+     "tabela": "Süreç",
+     "aciklama": "Öğretim, girdilerin (öğrenci, öğretmen, kaynak) dönüştürüldüğü süreçtir.",
+     "yanlisNeden": "Girdi öğrenci, öğretmen ve kaynaklardır.",
+     "anlat": [
+      "**Modern Kuram: Sistem Yaklaşımı**\n\nÖrgütü çevresiyle etkileşen **açık bir sistem** olarak görür.\n• **Girdi – süreç – çıktı – geri bildirim**: Okulda girdi: öğrenci, öğretmen, kaynak; süreç: öğretim; çıktı: mezun; geri bildirim: sonuçların değerlendirilmesi\n• **Entropi**: Sistemin düzensizliğe ve çözülmeye doğru gitmesi\n• **Negatif entropi**: Sistemin çevreden enerji alarak varlığını sürdürmesi"
+     ]
+    },
+    {
+     "id": "q08",
+     "olay": "Velileriyle, çevresiyle ve üst yönetimiyle ilişkisini kesen, dışarıdan kaynak ve bilgi almayan bir okulun zamanla işlevlerini yerine getiremez hâle gelerek dağılmaya başladığı görülmüştür.",
+     "soru": "Sistem yaklaşımına göre bu durum aşağıdaki kavramlardan hangisiyle açıklanır?",
+     "dogru": "Entropi",
+     "yanlis": "Negatif entropi",
+     "dogruSolda": true,
+     "tabela": "Entropi",
+     "aciklama": "Entropi, sistemin enerji kaybederek düzensizliğe ve yok olmaya gitmesidir. Açık sistemler çevreden enerji alarak buna direnir.",
+     "yanlisNeden": "Negatif entropi dağılmaya direnmektir."
+    },
+    {
+     "id": "q16",
+     "olay": "Bir okul müdürü velilerden, yerel yönetimden ve sivil toplum kuruluşlarından sürekli kaynak ve destek sağlayarak okulun işleyişini canlı tutmakta ve dağılmasını önlemektedir.",
+     "soru": "Sistem yaklaşımına göre bu durum aşağıdaki kavramlardan hangisiyle açıklanır?",
+     "dogru": "Negatif entropi",
+     "yanlis": "Entropi",
+     "dogruSolda": true,
+     "tabela": "Negatif entropi",
+     "aciklama": "Entropi sistemin dağılıp yok olmaya gitmesidir; çevreden enerji alıp varlığını sürdürmek negatif entropidir.",
+     "yanlisNeden": "Tek kelime silindi: \"Negatif\" atılınca anlam tersine döner; entropi dağılmadır."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Modern Kuram: Sistem Yaklaşımı",
+   "alt": "Durumsallık (Koşul Bağımlılık) Yaklaşımı, Çağdaş Yaklaşımlar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q09",
+     "olay": "Aynı ilçedeki iki okuldan biri okuma kulüpleriyle, diğeri birebir mentorluk uygulamasıyla öğrencilerin okuma başarısını aynı düzeye çıkarmıştır.",
+     "soru": "Bu durum sistem yaklaşımının aşağıdaki kavramlarından hangisiyle açıklanır?",
+     "dogru": "Eş sonluluk",
+     "yanlis": "Sinerji",
+     "dogruSolda": true,
+     "tabela": "Eş sonluluk",
+     "aciklama": "Aynı sonuca farklı yollardan ulaşılabilmesine eş sonluluk denir.",
+     "yanlisNeden": "Sinerji parçaların toplamından fazlasıdır.",
+     "anlat": [
+      "**Modern Kuram: Sistem Yaklaşımı**\n\n• **Eş sonluluk (eşsonluluk)**: Aynı sonuca **farklı yollardan** ulaşılabilmesi\n• **Alt sistem – üst sistem**: Okul, ilçe millî eğitimin alt sistemi; sınıflar okulun alt sistemi\n• **Sinerji**: Bütünün parçaların toplamından fazla olması\n• **Dinamik denge (homeostasis)**: Sistemin değişen koşullara uyum sağlayarak dengesini koruması"
+     ]
+    },
+    {
+     "id": "q15",
+     "olay": "Bir ilçe millî eğitim müdürü, devamsızlığı azaltmak için okullara tek bir yöntem dayatmamış; her okulun kendi koşullarına göre farklı yollarla aynı hedefe ulaşabileceğini belirtmiştir.",
+     "soru": "Bu görüş sistem kuramının aşağıdaki kavramlarından hangisine dayanmaktadır?",
+     "dogru": "Eş sonluluk",
+     "yanlis": "Geri bildirim",
+     "dogruSolda": true,
+     "tabela": "Eş sonluluk",
+     "aciklama": "Sinerji bütünün parçaların toplamından büyük olmasıdır; aynı sonuca farklı yollardan varmak eş sonluluktur.",
+     "yanlisNeden": "Kavram yer değiştirdi: Geri bildirim çıktıdan girdiye bilgi akışıdır."
+    },
+    {
+     "id": "q19",
+     "olay": "İki farklı okul, birbirinden çok farklı yöntemler izleyerek aynı yüksek başarı düzeyine ulaşmıştır.",
+     "soru": "Sistem yaklaşımında bu durum aşağıdaki kavramlardan hangisiyle açıklanır?",
+     "dogru": "Eş sonluluk",
+     "yanlis": "Alt sistem",
+     "dogruSolda": true,
+     "tabela": "Eş sonluluk",
+     "aciklama": "Aynı sonuca farklı yollardan ulaşılabilmesi eş sonluluktur. Sinerji bütünün parçaların toplamından fazla olmasıdır."
+    },
+    {
+     "id": "q10",
+     "olay": "Bir okul müdürü, deneyimsiz öğretmenlerin çoğunlukta olduğu bir okulda yakından yönlendiren, deneyimli bir kadronun bulunduğu okulda ise yetki devreden bir yönetim biçimi benimsemiştir. Müdüre göre her durumda geçerli tek bir en iyi yönetim biçimi yoktur.",
+     "soru": "Bu müdürün anlayışı aşağıdaki yaklaşımlardan hangisine dayanmaktadır?",
+     "dogru": "Durumsallık yaklaşımı",
+     "yanlis": "Sistem yaklaşımı",
+     "dogruSolda": false,
+     "tabela": "Durumsallık yaklaşımı",
+     "aciklama": "Durumsallık yaklaşımı en uygun yönetimin duruma göre değiştiğini savunur.",
+     "yanlisNeden": "Sistem yaklaşımı örgütü açık sistem olarak görür.",
+     "anlat": [
+      "**Durumsallık (Koşul Bağımlılık) Yaklaşımı**\n\n\"**Her durumda geçerli tek bir en iyi yönetim yolu yoktur**\"; en uygun yönetim biçimi **duruma göre** değişir. Taylor'ın \"en iyi tek yol\" anlayışının tam karşıtıdır."
+     ]
+    },
+    {
+     "id": "q21",
+     "olay": "Bir okul müdürü, her okul ve her durum için geçerli tek bir en iyi yönetim biçimi olmadığını, uygun yönetimin koşullara göre değiştiğini savunmaktadır.",
+     "soru": "Müdürün bu görüşü aşağıdaki yaklaşımlardan hangisine uygundur?",
+     "dogru": "Durumsallık yaklaşımı",
+     "yanlis": "Yönetim süreci yaklaşımı",
+     "dogruSolda": true,
+     "tabela": "Durumsallık yaklaşımı",
+     "aciklama": "\"Tek bir en iyi yol yoktur\" durumsallıktır; Taylor'ın \"en iyi tek yol\" anlayışının tam karşıtıdır."
+    },
+    {
+     "id": "q17",
+     "olay": "Peter Senge'ye göre öğrenen örgütün disiplinlerinden biri, diğer dördünü birleştiren ve olayları parçalar yerine bütün ve ilişkiler içinde görmeyi sağlayan beşinci disiplindir.",
+     "soru": "Bu disiplin hangisidir?",
+     "dogru": "Sistem düşüncesi",
+     "yanlis": "Zihinsel modeller",
+     "dogruSolda": true,
+     "tabela": "Sistem düşüncesi",
+     "aciklama": "Ortak vizyon da Senge'nin disiplinlerinden biridir; diğerlerini birleştiren beşinci disiplin sistem düşüncesidir.",
+     "yanlisNeden": "Doğru ama sorulan değil: Zihinsel modeller dört disiplinden biridir.",
+     "anlat": [
+      "**Çağdaş Yaklaşımlar**\n\n• **Öğrenen örgüt (Peter Senge):** Beş disiplin: **kişisel ustalık, zihni modeller, ortak vizyon, takım hâlinde öğrenme, sistem düşüncesi** (beşinci disiplin).\n• **Toplam Kalite Yönetimi (Deming):** Sürekli iyileştirme, müşteri (paydaş) odaklılık, herkesin katılımı. **PUKÖ** döngüsü: Planla – Uygula – Kontrol et – Önlem al.\n• **Stratejik yönetim:** Misyon, vizyon, **GZFT (SWOT)** analizi, stratejik plan."
+     ]
+    },
+    {
+     "id": "q20",
+     "olay": "I. Kişisel ustalık\nII. Zihni modeller\nIII. Sürekli denetim\nIV. Sistem düşüncesi",
+     "soru": "Yukarıdakilerden hangileri Peter Senge'nin öğrenen örgütün beş disiplini arasında yer alır?",
+     "dogru": "I, II ve IV",
+     "yanlis": "I, III ve IV",
+     "dogruSolda": false,
+     "tabela": "Çağdaş Yaklaşımlar",
+     "aciklama": "Beş disiplin kişisel ustalık, zihni modeller, ortak vizyon, takım hâlinde öğrenme ve sistem düşüncesidir. \"Sürekli denetim\" yoktur."
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Çağdaş Yaklaşımlar",
+   "alt": "Simon ve yapının çevreye uyumu, Kalite yönetimi araçları ve sibernetik",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q06",
+     "olay": "Bir okul müdürü, servis firması seçiminde bütün seçenekleri inceleyecek zamanı ve bilgisi olmadığı için belirlediği ölçütleri karşılayan ilk uygun firmayı seçmiştir.",
+     "soru": "Yöneticilerin en iyi karar yerine tatmin edici kararla yetindiğini savunarak bu davranışı açıklayan kuramcı hangisidir?",
+     "dogru": "Herbert Simon",
+     "yanlis": "Henri Fayol",
+     "dogruSolda": true,
+     "tabela": "Herbert Simon",
+     "aciklama": "Herbert Simon'ın sınırlı rasyonellik görüşüne göre yöneticiler tatmin edici kararı seçer.",
+     "yanlisNeden": "Fayol yönetim süreci ve 14 ilkeyle bilinir.",
+     "anlat": [
+      "**Çağdaş Yaklaşımlar**\n\n• **Kaos kuramı:** Küçük değişikliklerin büyük sonuçlar doğurabileceği (kelebek etkisi), doğrusal olmayan sistemler.\n• **Yönetişim, okul temelli yönetim, katılımcı yönetim, değişim yönetimi.**",
+      "**Simon ve yapının çevreye uyumu**\n\n• **Herbert Simon** yönetimi bir **karar verme süreci** olarak görür. **Sınırlı rasyonellik:** Yönetici bütün seçenekleri ve sonuçlarını bilemez; **en iyi** kararı değil, **tatmin edici** kararı seçer. Klasik kuramın \"rasyonel-ekonomik insan\" varsayımına karşı çıkar."
+     ]
+    },
+    {
+     "id": "q13",
+     "olay": "I. Örgüt, çevresiyle etkileşen açık bir sistemdir.\nII. Yönetici her zaman en iyi kararı verebilir.\nIII. Çalışanlar arasında informal gruplar vardır ve davranışı etkiler.",
+     "soru": "Yukarıdakilerden hangileri neoklasik ve modern kuramların görüşleriyle uyumludur?",
+     "dogru": "I ve III",
+     "yanlis": "II ve III",
+     "dogruSolda": false,
+     "tabela": "Simon ve yapının çevreye",
+     "aciklama": "II yanlıştır: Simon'a göre yönetici sınırlı rasyonellik içinde en iyiyi değil tatmin edici olanı seçer.",
+     "yanlisNeden": "II uyumsuzdur."
+    },
+    {
+     "id": "q11",
+     "olay": "Burns ve Stalker örgüt yapılarını mekanik ve organik olarak ikiye ayırmıştır.",
+     "soru": "Bu ayrıma göre teknolojinin ve beklentilerin hızla değiştiği bir çevrede faaliyet gösteren bir okulda aşağıdaki yapılardan hangisinin daha başarılı olması beklenir?",
+     "dogru": "Organik yapı",
+     "yanlis": "Mekanik yapı",
+     "dogruSolda": false,
+     "tabela": "Organik yapı",
+     "aciklama": "Değişken çevrede esnek ve uyumlu organik yapı, durağan çevrede ise mekanik yapı daha başarılıdır.",
+     "yanlisNeden": "Mekanik yapı durağan çevrede başarılıdır.",
+     "anlat": [
+      "**Simon ve yapının çevreye uyumu**\n\n• **Mekanik ve organik yapı (Burns ve Stalker):** Durumsallık çalışmalarına göre **durağan çevrede** kurallı, hiyerarşik **mekanik yapı**; **hızla değişen çevrede** esnek, katılımcı **organik yapı** daha başarılıdır."
+     ]
+    },
+    {
+     "id": "q27",
+     "olay": "Bir okul müdürü, okulda yaşanan sorunlara geçici çözümler yerine kalıcı çözümler üretmek için küçük ama sürekli iyileştirmeler yapmayı ve bu sürece bütün çalışanları katmayı hedeflemektedir.",
+     "soru": "Müdürün yaklaşımı aşağıdaki kavramlardan hangisiyle en iyi açıklanır?",
+     "dogru": "Kaizen",
+     "yanlis": "Kıyaslama",
+     "dogruSolda": true,
+     "tabela": "Kaizen",
+     "aciklama": "Küçük, sürekli ve herkesin katıldığı iyileştirme Kaizen felsefesidir.",
+     "yanlisNeden": "Kıyaslama, başka kurumların iyi uygulamalarıyla karşılaştırmadır.",
+     "anlat": [
+      "**Kalite yönetimi araçları ve sibernetik**\n\n• **Kaizen**: Japonca \"iyiye doğru değişim\"; **küçük ve sürekli iyileştirme**; sorunun üstünü örtmek yerine kalıcı çözüm; **tüm çalışanların katılımı**\n• **Deming döngüsü (PUKÖ)**: **Planla - Uygula - Kontrol et - Önlem al**; sürekli tekrarlanan iyileştirme döngüsü"
+     ]
+    },
+    {
+     "id": "q25",
+     "olay": "Bir okul müdürü devamsızlık sorununu incelemiş ve devamsızlıkların yaklaşık %80'inin servis gecikmesi ile ilk dersin saati gibi birkaç nedenden kaynaklandığını görmüştür. Bu nedenle çalışmalarını önce bu birkaç nedene yoğunlaştırmıştır.",
+     "soru": "Müdürün kullandığı kalite aracı hangisidir?",
+     "dogru": "Pareto analizi",
+     "yanlis": "Kalite çemberi",
+     "dogruSolda": false,
+     "tabela": "Pareto analizi",
+     "aciklama": "Sorunların büyük kısmının az sayıdaki nedenden kaynaklandığını gösterip önceliklendirmek Pareto (80/20) analizidir.",
+     "yanlisNeden": "Kalite çemberleri gönüllü küçük grupların düzenli sorun çözme toplantılarıdır.",
+     "anlat": [
+      "**Kalite yönetimi araçları ve sibernetik**\n\n• **Juran**: Kalite üçlemesi: **planlama, kontrol, iyileştirme**. **Pareto analizi (80/20):** sorunların büyük kısmı nedenlerin küçük bir kısmından doğar; önce o az sayıdaki önemli neden çözülür\n• **Ishikawa**: **Kalite çemberleri** (aynı işi yapan gönüllü küçük grupların düzenli toplanıp kendi iş alanlarındaki sorunları çözmesi) ve **balık kılçığı** (neden-sonuç) diyagramı"
+     ]
+    },
+    {
+     "id": "q26",
+     "olay": "Bir okul müdürü, öğrenci giriş-çıkış ve yoklama işlemleri için dışarıdan müdahaleye gerek kalmadan kendiliğinden işleyen, ortaya çıkan aksaklıkları geri bildirimlerle fark edip kendi kendini düzelten bir düzen kurmak istemektedir.",
+     "soru": "Müdürün kurmak istediği düzen en çok hangi kuramla açıklanır?",
+     "dogru": "Sibernetik kuram",
+     "yanlis": "Bürokrasi kuramı",
+     "dogruSolda": true,
+     "tabela": "Sibernetik kuram",
+     "aciklama": "Geri bildirimle kendi kendini düzenleyen sistem sibernetik kuramın konusudur.",
+     "yanlisNeden": "Bürokrasi kuramı yazılı kurallar ve hiyerarşiye dayanır.",
+     "anlat": [
+      "**Kalite yönetimi araçları ve sibernetik**\n\n• **Sibernetik (Norbert Wiener)**: Sistemin **geri bildirim** yoluyla **kendi kendini düzenlemesi**; dışarıdan müdahaleye gerek kalmadan sapmaları düzeltir (termostat gibi)\nBak hocam: \"Sorunların çoğu birkaç nedenden kaynaklanıyor, önce onları ele alalım\" → **Pareto**. \"Küçük ama hiç durmayan iyileştirme\" → **Kaizen**. \"Kendiliğinden işleyen, geri bildirimle hatayı düzelten sistem\" → **sibernetik**."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

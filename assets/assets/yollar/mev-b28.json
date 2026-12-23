@@ -1,0 +1,397 @@
+{
+ "konu": "mev-b28",
+ "ad": "Türk Millî Eğitim Sisteminin Yapısı",
+ "alt": "11 anlatım, 21 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Sistemin Genel Yapısı",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q01",
+     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'na göre Türk millî eğitim sistemi aşağıdaki ana bölümlerden hangilerinden oluşur?",
+     "soru": "",
+     "dogru": "Örgün ve yaygın eğitim",
+     "yanlis": "Genel ve mesleki eğitim",
+     "dogruSolda": true,
+     "tabela": "Örgün ve yaygın eğitim",
+     "aciklama": "Sistem örgün eğitim ve yaygın eğitim olarak iki ana bölümden oluşur.",
+     "yanlisNeden": "Genel-mesleki ayrımı ortaöğretim içindedir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Türk millî eğitim sistemi örgün ve yaygın eğitimden oluşur; örgün eğitim kademeleri bu bölümdedir.",
+      "**Sistemin Genel Yapısı**\n\nTürk millî eğitim sistemi **örgün eğitim** ve **yaygın eğitim** olmak üzere iki ana bölümden oluşur.\n• **Örgün eğitim:** Belirli yaş grubundaki ve aynı seviyedeki bireylere, amaca göre hazırlanmış programlarla **okul çatısı altında** düzenli olarak yapılan eğitimdir. Kademeleri: **okul öncesi, ilköğretim, ortaöğretim, yükseköğretim**."
+     ]
+    },
+    {
+     "id": "q05",
+     "olay": "Bir ilçede halk eğitim merkezi tarafından yetişkinlere yönelik bilgisayar ve el sanatları kursları açılmıştır.",
+     "soru": "1739 sayılı Millî Eğitim Temel Kanunu'na göre bu kurslar aşağıdaki eğitim türlerinden hangisine girer?",
+     "dogru": "Yaygın eğitim",
+     "yanlis": "Örgün eğitim",
+     "dogruSolda": true,
+     "tabela": "Yaygın eğitim",
+     "aciklama": "Okul çatısı altında yaş grubuna göre düzenlenen eğitim örgündür; örgün eğitimin yanında ya da dışındaki kurslar yaygın eğitimdir.",
+     "yanlisNeden": "Kavram yer değiştirdi: Kurs bir binada yapıldığı için örgün sanılır."
+    },
+    {
+     "id": "q02",
+     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'na göre örgün eğitim belirli kademelerden oluşmaktadır.",
+     "soru": "Hangisi örgün eğitimin kademelerinden biri değildir?",
+     "dogru": "Hayat boyu öğrenme kursları",
+     "yanlis": "Okul öncesi eğitim",
+     "dogruSolda": false,
+     "tabela": "Hayat boyu öğrenme kursları",
+     "aciklama": "Yükseköğretim yaygın eğitim sanılıp elenir. Örgün eğitim okul öncesi, ilköğretim, ortaöğretim ve yükseköğretimdir; hayat boyu öğrenme kursları yaygın eğitimdir.",
+     "yanlisNeden": "Doğru bilgi: Okul öncesi isteğe bağlı olsa da örgün eğitim kademesidir.",
+     "anlat": [
+      "**Sistemin Genel Yapısı**\n\n• **Yaygın eğitim:** Örgün eğitim sistemine hiç girmemiş, herhangi bir kademesinde bulunan veya bu kademeden ayrılmış bireylere, örgün eğitimin yanında veya dışında düzenlenen eğitimdir (halk eğitim merkezleri, hayat boyu öğrenme)."
+     ]
+    },
+    {
+     "id": "q07",
+     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'na göre hangisi örgün eğitimin kademelerinden biri değildir?",
+     "soru": "",
+     "dogru": "Halk eğitimi",
+     "yanlis": "Okul öncesi eğitim",
+     "dogruSolda": true,
+     "tabela": "Halk eğitimi",
+     "aciklama": "Yükseköğretim de örgün eğitim kademesidir; halk eğitimi yaygın eğitimdir.",
+     "yanlisNeden": "Doğru bilgi: Okul öncesi örgün eğitimin ilk kademesidir."
+    },
+    {
+     "id": "q11",
+     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'na göre yaygın eğitim hangisine yöneliktir?",
+     "soru": "",
+     "dogru": "Örgün eğitime girmemiş, devam eden veya ayrılmış bireylere",
+     "yanlis": "Yalnız zorunlu eğitim çağındaki öğrencilere",
+     "dogruSolda": true,
+     "tabela": "Sistemin Genel Yapısı",
+     "aciklama": "Yaygın eğitim yalnız okuma yazma kursu sanılır. Yaygın eğitim örgün eğitime hiç girmemiş, içinde bulunan ya da ayrılmış herkese, örgün eğitimin yanında veya dışında verilir.",
+     "yanlisNeden": "Daraltma: Zorunlu çağ örgün eğitimin hedefidir."
+    },
+    {
+     "id": "q15",
+     "olay": "Örgün eğitim sistemine hiç girmemiş ya da bir kademesinden ayrılmış bireylere örgün eğitimin yanında veya dışında düzenlenen eğitim hangisidir?",
+     "soru": "",
+     "dogru": "Yaygın eğitim",
+     "yanlis": "Örgün eğitim",
+     "dogruSolda": false,
+     "tabela": "Yaygın eğitim",
+     "aciklama": "Halk eğitim merkezleri ve hayat boyu öğrenme yaygın eğitimdir."
+    },
+    {
+     "id": "q19",
+     "olay": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Halk eğitim merkezi kursları – Örgün eğitim",
+     "yanlis": "İlköğretim – 4 yıl ilkokul ve 4 yıl ortaokul",
+     "dogruSolda": false,
+     "tabela": "Sistemin Genel Yapısı",
+     "aciklama": "Halk eğitim merkezlerinin kursları yaygın eğitimdir.",
+     "yanlisNeden": "Doğrudur; 6287 sayılı Kanunla 4+4 oldu."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Kademeler",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q03",
+     "olay": "Bir ilkokula bağlı olarak ana sınıfı açılması planlanmaktadır.",
+     "soru": "1739 sayılı Millî Eğitim Temel Kanunu'na göre okul öncesi eğitimle ilgili hangisi doğrudur?",
+     "dogru": "İsteğe bağlıdır; örgün eğitimin ilk kademesidir",
+     "yanlis": "İsteğe bağlıdır; ilköğretimin ilk kademesidir",
+     "dogruSolda": true,
+     "tabela": "Kademeler",
+     "aciklama": "Zorunlu eğitim ilkokul, ortaokul ve lisedir; okul öncesi eğitim isteğe bağlıdır ve örgün eğitimin ilk kademesidir.",
+     "yanlisNeden": "İkinci öğe değiştirildi: İlköğretim ilkokul ve ortaokuldur.",
+     "anlat": [
+      "**Kademeler**\n\n• **Okul öncesi eğitim**: Mecburi ilköğretim çağına gelmemiş çocukların eğitimini kapsar; **isteğe bağlıdır**. Bağımsız anaokulları veya ilköğretim/ortaöğretim kurumlarına bağlı ana sınıfları olarak açılabilir\n• **İlköğretim**: **Zorunlu**; devlet okullarında **parasız**. **4 yıllık ilkokul** ve **4 yıllık ortaokul**dan oluşur; ortaokullar farklı programlara ayrılabilir (ör. imam hatip ortaokulu)"
+     ]
+    },
+    {
+     "id": "q12",
+     "olay": "1739 sayılı Millî Eğitim Temel Kanunu ve ilgili mevzuata göre ilköğretimle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Zorunludur; Devlet okullarında parasızdır, 4 yıl ilkokul ve 4 yıl ortaokuldan oluşur.",
+     "yanlis": "Zorunludur; 4 yıl ilkokul ve 4 yıl lise olarak düzenlenir",
+     "dogruSolda": true,
+     "tabela": "Kademeler",
+     "aciklama": "\"Bütün okullarda parasız\" ve \"8 yıl kesintisiz\" eski ya da abartılı bilgilerdir. İlköğretim zorunludur, Devlet okullarında parasızdır ve 4+4'tür.",
+     "yanlisNeden": "Kademe karıştırıldı: İkinci dört yıl ortaokuldur, lise ortaöğretimdir."
+    },
+    {
+     "id": "q13",
+     "olay": "Bir ilçede okul öncesi eğitime erişimi artırmak amacıyla yeni kurumlar açılması planlanmaktadır.",
+     "soru": "1739 sayılı Millî Eğitim Temel Kanunu'na göre okul öncesi eğitim kurumlarının açılış biçimiyle ilgili hangisi doğrudur?",
+     "dogru": "Bağımsız anaokulu olarak veya ilköğretim/ortaöğretim kurumlarına bağlı ana sınıfı olarak açılabilir.",
+     "yanlis": "Yalnız ilkokullara bağlı ana sınıfı olarak açılabilir",
+     "dogruSolda": false,
+     "tabela": "Kademeler",
+     "aciklama": "\"Yalnız\" kelimesi seçenekleri daraltır. Okul öncesi eğitim bağımsız anaokulu ya da okullara bağlı ana sınıfı biçiminde verilebilir.",
+     "yanlisNeden": "Daraltma: Bağımsız anaokulu atılmış."
+    },
+    {
+     "id": "q14",
+     "olay": "Türk millî eğitim sisteminde isteğe bağlı olan kademe hangisidir?",
+     "soru": "",
+     "dogru": "Okul öncesi eğitim",
+     "yanlis": "Ortaöğretim",
+     "dogruSolda": false,
+     "tabela": "Okul öncesi eğitim",
+     "aciklama": "İlköğretim ve ortaöğretim zorunludur; okul öncesi isteğe bağlıdır."
+    },
+    {
+     "id": "q08",
+     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'na göre yükseköğretim, kendi özel kanunu hükümlerine göre düzenlenir.",
+     "soru": "Yükseköğretimi düzenleyen kanun hangisidir?",
+     "dogru": "2547 sayılı Yükseköğretim Kanunu",
+     "yanlis": "7528 sayılı Öğretmenlik Meslek Kanunu",
+     "dogruSolda": true,
+     "tabela": "Kademeler",
+     "aciklama": "1739 yükseköğretimi örgün eğitimin kademesi olarak saydığı için ayrıntısı da onda sanılır. Yükseköğretim 2547 sayılı Kanuna göre düzenlenir.",
+     "yanlisNeden": "Konu karıştırıldı: 7528 öğretmenlik mesleğidir.",
+     "anlat": [
+      "**Kademeler**\n\n• **Ortaöğretim**: İlköğretime dayalı, **4 yıllık**, **zorunlu**; genel, mesleki ve teknik öğretim programları uygulayan liseler. Örgün ortaöğretimin yanında **açık öğretim** de vardır\n• **Yükseköğretim**: Ortaöğretime dayalı; **2547 sayılı Yükseköğretim Kanunu**'na göre düzenlenir"
+     ]
+    },
+    {
+     "id": "q17",
+     "olay": "Türk millî eğitim sisteminde yükseköğretimi düzenleyen kanun hangisidir?",
+     "soru": "",
+     "dogru": "2547 sayılı Yükseköğretim Kanunu",
+     "yanlis": "222 sayılı İlköğretim ve Eğitim Kanunu",
+     "dogruSolda": true,
+     "tabela": "Kademeler",
+     "aciklama": "Yükseköğretim ortaöğretime dayalıdır ve 2547 sayılı Yükseköğretim Kanunu'na göre düzenlenir."
+    },
+    {
+     "id": "q04",
+     "olay": "Türk eğitim sisteminde 12 yıllık kesintili zorunlu eğitim (4+4+4) uygulaması aşağıdaki kanunlardan hangisiyle getirilmiştir?",
+     "soru": "",
+     "dogru": "6287 sayılı Kanun (2012)",
+     "yanlis": "6287 sayılı Kanun (2010)",
+     "dogruSolda": false,
+     "tabela": "6287 sayılı Kanun (2012)",
+     "aciklama": "1739 ve 222 eğitim sisteminin temel kanunlarıdır; 4+4+4 düzenlemesi 2012'de 6287 sayılı Kanunla geldi.",
+     "yanlisNeden": "Yıl değiştirildi: Kanun numarası doğru, yıl yanlış.",
+     "anlat": [
+      "**Kademeler**\n\n**12 yıllık zorunlu eğitim (4+4+4)** **6287 sayılı Kanun (2012)** ile zorunlu eğitim **12 yıl** ve **kademeli** hâle geldi: 4 yıl ilkokul + 4 yıl ortaokul + 4 yıl lise. İlköğretim (ilkokul + ortaokul) ve ortaöğretim zorunludur; ortaöğretimde zorunluluk **örgün veya yaygın (açık öğretim)** yoluyla yerine getirilebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Kademeler (2)",
+   "alt": "Eğitim Sisteminin Yönetimi ve Diğer Hükümler, Kademelerin Amaç ve Görevleri",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q06",
+     "olay": "Zorunlu eğitim çağındaki bir öğrenci, ailevi nedenlerle örgün liseye devam edemeyeceğini bildirmiştir.",
+     "soru": "İlgili mevzuata göre ortaöğretimdeki zorunluluk hangisiyle yerine getirilebilir?",
+     "dogru": "Örgün veya açık öğretim yoluyla",
+     "yanlis": "Örgün liselerde veya yaygın eğitim kurslarıyla",
+     "dogruSolda": false,
+     "tabela": "Kademeler",
+     "aciklama": "Açık öğretim lisesi de ortaöğretim zorunluluğunu karşılar; zorunluluk yalnız örgün liseye bağlı değildir.",
+     "yanlisNeden": "Kavram yer değiştirdi: Açık öğretim yerine yaygın eğitim kursları konmuş."
+    },
+    {
+     "id": "q16",
+     "olay": "Zorunlu eğitimi 12 yıl ve kademeli (4+4+4) hâle getiren düzenleme hangisidir?",
+     "soru": "",
+     "dogru": "6287 sayılı Kanun (2012)",
+     "yanlis": "1739 sayılı Kanun (1973)",
+     "dogruSolda": true,
+     "tabela": "6287 sayılı Kanun (2012)",
+     "aciklama": "6287 sayılı Kanun (2012) zorunlu eğitimi 12 yıl ve kademeli hâle getirdi."
+    },
+    {
+     "id": "q09",
+     "olay": "Millî Eğitim Bakanlığında ders programlarını ve öğretim materyallerini belirleyen birim hangisidir?",
+     "soru": "",
+     "dogru": "Talim ve Terbiye Kurulu",
+     "yanlis": "Yükseköğretim Kurulu",
+     "dogruSolda": true,
+     "tabela": "Talim ve Terbiye Kurulu",
+     "aciklama": "Millî Eğitim Şûrası en yüksek danışma organı olduğu için seçilir. Ders programlarını Bakanlık adına Talim ve Terbiye Kurulu belirler; ders kitaplarını Bakanlık onaylar.",
+     "yanlisNeden": "Kademe karıştırıldı: YÖK yükseköğretimdir.",
+     "anlat": [
+      "**Eğitim Sisteminin Yönetimi ve Diğer Hükümler**\n\n• **Eğitim dili Türkçedir.** Yabancı dil öğretimi ve yabancı dille öğretim esasları Cumhurbaşkanı kararıyla (kanunla belirlenen esaslara göre) düzenlenir.\n• **Ders programları** ve öğretim materyalleri Bakanlıkça (Talim ve Terbiye Kurulu) belirlenir; **ders kitapları** Bakanlıkça onaylanır."
+     ]
+    },
+    {
+     "id": "q10",
+     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'na göre eğitim dili ve yabancı dil öğretimiyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Eğitim dili Türkçedir; yabancı dil öğretimi ve yabancı dille öğretim esasları kanundaki esaslara göre Cumhurbaşkanı kararıyla düzenlenir.",
+     "yanlis": "Eğitim dili Türkçedir; yabancı dil öğretimi esasları Talim ve Terbiye Kurulu kararıyla düzenlenir.",
+     "dogruSolda": true,
+     "tabela": "Eğitim Sisteminin Yönetimi",
+     "aciklama": "İlk yarısı doğru, ikinci yarısı yanlış şıklar konur. Eğitim dili Türkçedir; yabancı dil öğretimi ve yabancı dille öğretim esasları Cumhurbaşkanı kararıyla düzenlenir.",
+     "yanlisNeden": "İkinci öğe değiştirildi: Programı belirleyen kurulla karıştırıldı."
+    },
+    {
+     "id": "q18",
+     "olay": "Türk millî eğitim sistemiyle ilgili aşağıdaki ifadeler veriliyor:\nI. Okul öncesi eğitim zorunludur.\nII. Ortaöğretimdeki zorunluluk örgün veya açık öğretim yoluyla yerine getirilebilir.\nIII. Yükseköğretim 2547 sayılı Kanun'a göre düzenlenir.\nIV. Ders kitapları valiliklerce onaylanır.",
+     "soru": "Bu ifadelerden hangileri doğrudur?",
+     "dogru": "II ve III",
+     "yanlis": "I ve III",
+     "dogruSolda": true,
+     "tabela": "Eğitim Sisteminin Yönetimi",
+     "aciklama": "Okul öncesi isteğe bağlıdır; ders kitaplarını Bakanlık onaylar. II ve III doğrudur.",
+     "yanlisNeden": "I yanlıştır."
+    },
+    {
+     "id": "q20",
+     "olay": "\"Çocukların Türkçeyi doğru ve güzel konuşmalarını sağlamak\"",
+     "soru": "1739 sayılı Millî Eğitim Temel Kanunu'na göre bu ifade hangisinin amaç ve görevlerinden biridir?",
+     "dogru": "Okul öncesi eğitimin",
+     "yanlis": "Yaygın eğitimin",
+     "dogruSolda": true,
+     "tabela": "Okul öncesi eğitimin",
+     "aciklama": "Türkçe dersi çağrışımıyla ilköğretim seçilir. Md. 20'de bu ifade okul öncesi eğitimin amaçları arasındadır.",
+     "yanlisNeden": "Tür karıştırıldı: Yaygın eğitimde okuma yazma öğretimi vardır.",
+     "anlat": [
+      "**Eğitim Sisteminin Yönetimi ve Diğer Hükümler**\n\n• **Özel eğitim**: Özel eğitime ihtiyacı olan bireyler için özel eğitim ve rehberlik hizmetleri (ayrıntısı 573 sayılı KHK ve Özel Eğitim Hizmetleri Yönetmeliği).\n• **Eğitim ve öğretim yılı**, okulların açılış-kapanış tarihleri ve tatiller Bakanlıkça belirlenir.",
+      "**Kademelerin Amaç ve Görevleri**\n\n• **Okul öncesi (md. 20)**: Beden, zihin ve duygu gelişimi, iyi alışkanlıklar; **ilköğretime hazırlama**; şartları elverişsiz çocuklara ortak yetişme ortamı; **Türkçeyi doğru ve güzel konuşma**\n• **İlköğretim (md. 23)**: **İyi vatandaş** için temel bilgi ve beceri, millî ahlak; **hayata ve üst öğrenime** hazırlama"
+     ]
+    },
+    {
+     "id": "q21",
+     "olay": "1739 sayılı Kanun'a göre ortaöğretimin amaç ve görevlerinden biri hangisidir?",
+     "soru": "",
+     "dogru": "Bütün öğrencilere asgari ortak bir genel kültür vermek",
+     "yanlis": "Yurdu ilgilendiren konularda bilimsel araştırma yapmak",
+     "dogruSolda": true,
+     "tabela": "Kademelerin Amaç",
+     "aciklama": "Her şık bir kademenin gerçek amacıdır; yer değiştirilmiştir. Ortak genel kültür md. 28'de ortaöğretimindir.",
+     "yanlisNeden": "Yükseköğretimin amacıdır.",
+     "anlat": [
+      "**Kademelerin Amaç ve Görevleri**\n\n• **Ortaöğretim (md. 28)**: Asgari **ortak genel kültür**; **yükseköğretime, hem mesleğe hem yükseköğretime ya da iş alanlarına** hazırlama\n• **Yükseköğretim (md. 35)**: Yüksek düzeyde insan gücü, **bilimsel araştırma**, bilimi yayma\n• **Yaygın eğitim (md. 40)**: **Okuma yazma** öğretme, çağa uyum, meslek kazandırma, boş zamanları değerlendirme",
+      "**Kademelerin Amaç ve Görevleri**\n\n• **İmam hatip liseleri (md. 32):** **Hem mesleğe hem yükseköğretime** hazırlayan ortaöğretim kurumudur.\n• **Güzel sanatlar (md. 33):** Özel yetenekli çocuklar için ilköğretimden başlayarak ayrı okul açılabilir ya da yetiştirme tedbiri alınabilir.\n• Sınavda amaç cümlesi verilir, kademe sorulur. **Türkçeyi doğru konuşma** okul öncesi, **ortak genel kültür** ortaöğretimdir."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": [
+  {
+   "id": "e-1kqrylb",
+   "olay": "Aynı yaş ve seviyedeki öğrencilere okul çatısı altında programlı eğitim hangi bölümdür?",
+   "soru": "",
+   "dogru": "Örgün eğitim",
+   "yanlis": "Yaygın eğitim",
+   "dogruSolda": false,
+   "tabela": "Örgün eğitim",
+   "aciklama": "Okul öncesi, ilköğretim, ortaöğretim ve yükseköğretimi kapsar. Halk eğitim örgün değildir.",
+   "kart": "1kqrylb"
+  },
+  {
+   "id": "e-6kpg62",
+   "olay": "Halk eğitim merkezindeki kurs hangi eğitim bölümündedir?",
+   "soru": "",
+   "dogru": "Yaygın eğitim",
+   "yanlis": "Örgün eğitim",
+   "dogruSolda": true,
+   "tabela": "Yaygın eğitim",
+   "aciklama": "Örgün eğitimin dışında ya da yanında yapılır; hayat boyu öğrenme. Açık öğretim ortaöğretim zorunluluğunu da karşılar.",
+   "kart": "6kpg62"
+  },
+  {
+   "id": "e-3720zt",
+   "olay": "1739'a göre okul öncesi eğitim nasıldır?",
+   "soru": "",
+   "dogru": "İsteğe bağlı",
+   "yanlis": "Zorunlu",
+   "dogruSolda": true,
+   "tabela": "İsteğe bağlı",
+   "aciklama": "Bağımsız anaokulu ya da ana sınıfında verilir. Zorunlu değildir.",
+   "kart": "3720zt"
+  },
+  {
+   "id": "e-1au0e1n",
+   "olay": "1739'a göre ilköğretimin yapısı nasıldır?",
+   "soru": "",
+   "dogru": "4 yıl ilkokul + 4 yıl ortaokul; zorunlu ve Devlet okullarında parasız",
+   "yanlis": "5 yıl ilkokul + 3 yıl ortaokul",
+   "dogruSolda": false,
+   "tabela": "Türk Millî Eğitim Sisteminin",
+   "aciklama": "Ortaokul farklı programlara ayrılabilir. İlköğretim 8 yıl tek kademe değildir.",
+   "kart": "1au0e1n"
+  },
+  {
+   "id": "e-dazoa1",
+   "olay": "Ortaöğretim zorunluluğu nasıl yerine getirilebilir?",
+   "soru": "",
+   "dogru": "Örgün ya da açık öğretim gibi yaygın yolla",
+   "yanlis": "Yalnız örgün liselerde",
+   "dogruSolda": true,
+   "tabela": "Türk Millî Eğitim Sisteminin",
+   "aciklama": "4 yıllık genel, mesleki ve teknik liseler. Zorunluluk yaygın yolla da yerine getirilebilir.",
+   "kart": "dazoa1"
+  },
+  {
+   "id": "e-b5vpeq",
+   "olay": "Üniversite teşkilatı hangi kanunla düzenlenir?",
+   "soru": "",
+   "dogru": "2547",
+   "yanlis": "1739",
+   "dogruSolda": true,
+   "tabela": "2547",
+   "aciklama": "Yükseköğretim ortaöğretime dayalıdır. 1739 üniversite teşkilatını düzenlemez.",
+   "kart": "b5vpeq"
+  },
+  {
+   "id": "e-1vyril0",
+   "olay": "12 yıllık kademeli zorunlu eğitim hangi kanunla geldi?",
+   "soru": "",
+   "dogru": "6287 (2012)",
+   "yanlis": "1739 (1973)",
+   "dogruSolda": true,
+   "tabela": "6287 (2012)",
+   "aciklama": "4+4+4 sistemi. 222 değil, 6287 ile geldi.",
+   "kart": "1vyril0"
+  },
+  {
+   "id": "e-ziq1db",
+   "olay": "Okullarda yabancı dil öğretiminin esasları neyle belirlenir?",
+   "soru": "",
+   "dogru": "Cumhurbaşkanı kararıyla",
+   "yanlis": "Okul müdürünün kararıyla",
+   "dogruSolda": false,
+   "tabela": "Cumhurbaşkanı kararıyla",
+   "aciklama": "Eğitim dili Türkçedir. Bakan kararıyla değildir.",
+   "kart": "ziq1db"
+  },
+  {
+   "id": "e-a7jwgz",
+   "olay": "Ders programlarını ve kitaplarını kim belirler?",
+   "soru": "",
+   "dogru": "Bakanlık (Talim ve Terbiye Kurulu)",
+   "yanlis": "Okul öğretmenler kurulu",
+   "dogruSolda": true,
+   "tabela": "Türk Millî Eğitim Sisteminin",
+   "aciklama": "Ders kitapları Bakanlıkça onaylanır. Okul belirlemez.",
+   "kart": "a7jwgz"
+  },
+  {
+   "id": "e-dv3xmc",
+   "olay": "Eğitim yılının açılış-kapanış tarihlerini kim belirler?",
+   "soru": "",
+   "dogru": "Bakanlık",
+   "yanlis": "Valilik",
+   "dogruSolda": true,
+   "tabela": "Bakanlık",
+   "aciklama": "Tatiller de Bakanlıkça belirlenir. Valilik belirlemez.",
+   "kart": "dv3xmc"
+  }
+ ]
+}

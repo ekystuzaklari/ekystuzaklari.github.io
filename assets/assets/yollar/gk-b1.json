@@ -1,0 +1,365 @@
+{
+ "konu": "gk-b1",
+ "ad": "Türkiye'nin Coğrafi Konumu",
+ "alt": "11 anlatım, 28 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Matematik (Mutlak) Konum",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q01",
+     "olay": "Seviye: evet\nTürkiye, yaklaşık 26° ile 45° doğu meridyenleri arasında yer almaktadır.",
+     "soru": "Buna göre Türkiye'nin en doğusu ile en batısı arasındaki yerel saat farkı kaç dakikadır?",
+     "dogru": "76",
+     "yanlis": "19",
+     "dogruSolda": false,
+     "tabela": "76",
+     "aciklama": "19 boylam farkı vardır; her boylam 4 dakika olduğundan fark 76 dakikadır.",
+     "yanlisNeden": "19 boylam sayısıdır, dakika değildir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Türkiye orta kuşakta, üç kıtanın birleştiği yerde, üç tarafı denizlerle çevrili bir köprü ülkedir.",
+      "**Matematik (Mutlak) Konum**\n\n• Türkiye **36°–42° kuzey enlemleri** ile **26°–45° doğu boylamları** arasında yer alır.\n• **Kuzey yarım kürede** ve **orta kuşakta**dır; dört mevsim belirgin yaşanır. Güneşin öğle vakti hiçbir zaman tam dik açıyla gelmez (dönenceler dışında).\n• Doğu ile batı uçları arasında **19 boylam** fark vardır; bu da **76 dakikalık yerel saat farkı** demektir (her boylam 4 dakika). Doğuda Güneş batıdan **76 dakika önce** doğar."
+     ]
+    },
+    {
+     "id": "q02",
+     "olay": "Türkiye'de genel olarak kuzeyden güneye gidildikçe sıcaklık ortalamalarının arttığı görülür.",
+     "soru": "Bu durum aşağıdaki konum özelliklerinden hangisiyle ilgilidir?",
+     "dogru": "Enlem farkıyla",
+     "yanlis": "Boylam farkıyla",
+     "dogruSolda": false,
+     "tabela": "Enlem farkıyla",
+     "aciklama": "Güneye inildikçe güneş ışınlarının geliş açısı büyür; bu enlem etkisidir. Boylam farkı yerel saatle ilgilidir.",
+     "yanlisNeden": "Boylam yerel saat farkıyla ilgilidir."
+    },
+    {
+     "id": "q14",
+     "olay": "Türkiye'nin doğu ve batı uçları arasındaki boylam farkı 19°dir.",
+     "soru": "Buna göre bu iki uç arasındaki yerel saat farkı kaç dakikadır?",
+     "dogru": "76",
+     "yanlis": "60",
+     "dogruSolda": false,
+     "tabela": "76",
+     "aciklama": "Türkiye 26-45 doğu boylamları arasındadır; 19 boylam × 4 dakika = 76 dakika.",
+     "yanlisNeden": "Yuvarlak sayı tuzağı: \"Bir saat\" akla ilk gelen farktır."
+    },
+    {
+     "id": "q23",
+     "olay": "K noktası, L noktasının 4 boylam batısındadır ve L noktasında yerel saat 12.00'dir.",
+     "soru": "Buna göre K noktasında yerel saat hangisidir?",
+     "dogru": "11.44",
+     "yanlis": "11.56",
+     "dogruSolda": false,
+     "tabela": "11.44",
+     "aciklama": "4 boylam 4 dakika değil, 4 × 4 = 16 dakikadır. Batıda yerel saat geridir: 11.44."
+    },
+    {
+     "id": "q26",
+     "olay": "I. 36°-42° kuzey enlemleri arasındadır.\nII. 26°-45° doğu boylamları arasındadır.\nIII. Güneş öğle vakti yılın bir gününde tam dik açıyla gelir.",
+     "soru": "Türkiye'nin matematik konumuyla ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "Yalnız I",
+     "dogruSolda": false,
+     "tabela": "Matematik (Mutlak) Konum",
+     "aciklama": "Türkiye dönenceler dışında, orta kuşaktadır; Güneş öğle vakti hiçbir zaman tam dik gelmez."
+    },
+    {
+     "id": "q34",
+     "olay": "Türkiye'nin matematik (mutlak) konumuyla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "36°-42° kuzey enlemleri arasındadır",
+     "yanlis": "Kutup dairesi yakınındadır",
+     "dogruSolda": true,
+     "tabela": "Matematik (Mutlak) Konum",
+     "aciklama": "Türkiye 36°-42° kuzey enlemleri ile 26°-45° doğu boylamları arasındadır."
+    },
+    {
+     "id": "q36",
+     "olay": "Türkiye'nin coğrafi konumuyla ilgili aşağıdaki ifadeler veriliyor:\nI. En batı noktası Gökçeada'daki Avlaka Burnu'dur.\nII. En kısa kara sınırı Ermenistan iledir.\nIII. Iğdır; Nahçıvan, Ermenistan ve İran ile sınırı olan bir ildir.\nIV. Türkiye ortak saat olarak UTC+2 kullanır.",
+     "soru": "Bu ifadelerden hangileri doğrudur?",
+     "dogru": "I ve III",
+     "yanlis": "III ve IV",
+     "dogruSolda": false,
+     "tabela": "Matematik (Mutlak) Konum",
+     "aciklama": "En kısa sınır Nahçıvan iledir; Türkiye UTC+3 kullanır. I ve III doğrudur.",
+     "yanlisNeden": "IV yanlıştır; Türkiye UTC+3 kullanır.",
+     "anlat": [
+      "**Matematik (Mutlak) Konum**\n\n• Türkiye ortak saat olarak **UTC+3** (Türkiye saati) kullanır."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Özel (Göreceli) Konum",
+   "alt": "Sınırlar ve Kıyılar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q16",
+     "olay": "Türkiye'de yükseltinin genel değişimiyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Doğudan batıya azalır",
+     "yanlis": "Batıdan doğuya azalır",
+     "dogruSolda": false,
+     "tabela": "Doğudan batıya azalır",
+     "aciklama": "Türkiye'de yükselti batıdan doğuya artar, yani doğudan batıya azalır.",
+     "yanlisNeden": "Yön ters çevrildi: Batıdan doğuya artar, azalmaz.",
+     "anlat": [
+      "**Özel (Göreceli) Konum**\n\n• Asya, Avrupa ve Afrika kıtalarının birbirine en çok yaklaştığı yerdedir; **üç tarafı denizlerle** çevrili bir yarımada ülkesidir.\n• **Boğazlar** (İstanbul ve Çanakkale) Karadeniz'i Akdeniz'e bağlar; stratejik önem.\n• Ortalama yükselti yaklaşık **1132 metre**dir; **doğudan batıya** doğru yükselti azalır.\n• Enerji kaynakları bakımından zengin Orta Doğu ve Kafkasya ile Avrupa arasında **enerji koridoru**dur."
+     ]
+    },
+    {
+     "id": "q29",
+     "olay": "Türkiye'nin ortalama yükseltisi ve yükseltinin genel olarak azaldığı yön hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "1132 metre; doğudan batıya",
+     "yanlis": "1500 metre; doğudan batıya",
+     "dogruSolda": false,
+     "tabela": "1132 metre; doğudan batıya",
+     "aciklama": "Ortalama yükselti 1132 m'dir ve doğudan batıya azalır."
+    },
+    {
+     "id": "q15",
+     "olay": "Türkiye'nin kara sınırı komşu olduğu ülkelere göre farklı uzunluklardadır.",
+     "soru": "Türkiye'nin en uzun kara sınırı aşağıdaki ülkelerden hangisiyledir?",
+     "dogru": "Suriye",
+     "yanlis": "İran",
+     "dogruSolda": false,
+     "tabela": "Suriye",
+     "aciklama": "Doğu sınırları uzun görünür ama en uzun kara sınırımız Suriye iledir.",
+     "yanlisNeden": "Sıra kaydırıldı: İran ikinci uzun sınırdır.",
+     "anlat": [
+      "**Sınırlar ve Kıyılar**\n\n• **Gürcistan, Ermenistan, Azerbaycan (Nahçıvan), İran**: Doğu sınırı; **en kısa sınır Nahçıvan** ile; **en uzun kara sınırı Suriye** ile\n• **Irak, Suriye**: Güney sınırı\n• **Yunanistan, Bulgaristan**: Batı sınırı; Yunanistan ile **Meriç** nehri sınırı"
+     ]
+    },
+    {
+     "id": "q24",
+     "olay": "Türkiye'nin en uzun kara sınırına sahip olduğu komşusu hangisidir?",
+     "soru": "",
+     "dogru": "Suriye",
+     "yanlis": "İran",
+     "dogruSolda": true,
+     "tabela": "Suriye",
+     "aciklama": "En uzun kara sınırı Suriye, en kısa sınır Nahçıvan iledir."
+    },
+    {
+     "id": "q31",
+     "olay": "Türkiye'nin kara sınırı komşuları arasında sınır uzunluğu en kısa olan hangisidir?",
+     "soru": "",
+     "dogru": "Nahçıvan (Azerbaycan)",
+     "yanlis": "Bulgaristan",
+     "dogruSolda": false,
+     "tabela": "Nahçıvan (Azerbaycan)",
+     "aciklama": "En uzun kara sınırı Suriye ile, en kısa kara sınırı Nahçıvan ile."
+    },
+    {
+     "id": "q03",
+     "olay": "Hangisi Türkiye'nin en yüksek noktasıdır?",
+     "soru": "",
+     "dogru": "Ağrı Dağı",
+     "yanlis": "Süphan Dağı",
+     "dogruSolda": true,
+     "tabela": "Ağrı Dağı",
+     "aciklama": "Türkiye'nin en yüksek noktası 5.137 metre ile Ağrı Dağı'dır.",
+     "yanlisNeden": "Süphan ikinci en yüksektir.",
+     "anlat": [
+      "**Sınırlar ve Kıyılar**\n\n• Türkiye'nin en uzun kıyıları **Ege Denizi** kıyılarıdır (girintili-çıkıntılı). **En kuzey nokta**: Sinop İnceburun; **en güney**: Hatay Beysun köyü; **en doğu**: Iğdır Dilucu; **en batı**: Çanakkale Avlaka (Gökçeada)."
+     ]
+    },
+    {
+     "id": "q17",
+     "olay": "Türkiye üç tarafı denizlerle çevrili bir yarımada ülkesidir.",
+     "soru": "Türkiye'de kıyı uzunluğu en fazla olan deniz hangisidir?",
+     "dogru": "Ege Denizi",
+     "yanlis": "Marmara Denizi",
+     "dogruSolda": true,
+     "tabela": "Ege Denizi",
+     "aciklama": "Karadeniz kıyısı düz ve uzun göründüğü için seçilir; girintili çıkıntılı yapısıyla en uzun kıyı Ege'dedir.",
+     "yanlisNeden": "İç deniz: Marmara'nın kıyısı daha kısadır."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Sınırlar ve Kıyılar",
+   "alt": "Sınır Kapıları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q27",
+     "olay": "Türkiye'nin en kuzey noktası hangisidir?",
+     "soru": "",
+     "dogru": "Sinop İnceburun",
+     "yanlis": "Kastamonu Cide",
+     "dogruSolda": true,
+     "tabela": "Sinop İnceburun",
+     "aciklama": "En kuzey Sinop İnceburun, en güney Hatay Beysun, en doğu Iğdır Dilucu."
+    },
+    {
+     "id": "q30",
+     "olay": "Türkiye'nin en uzun kıyılarının bulunduğu deniz hangisidir?",
+     "soru": "",
+     "dogru": "Ege Denizi",
+     "yanlis": "Marmara Denizi",
+     "dogruSolda": true,
+     "tabela": "Ege Denizi",
+     "aciklama": "Girintili-çıkıntılı olduğu için en uzun kıyılar Ege'dedir."
+    },
+    {
+     "id": "q32",
+     "olay": "Türkiye'nin en güney ucu hangisidir?",
+     "soru": "",
+     "dogru": "Hatay – Beysun",
+     "yanlis": "Muğla – Datça",
+     "dogruSolda": true,
+     "tabela": "Hatay – Beysun",
+     "aciklama": "En kuzey nokta Sinop İnceburun, en güney nokta Hatay Beysun'dur."
+    },
+    {
+     "id": "q25",
+     "olay": "Edirne'de bulunan Kapıkule sınır kapısı, Türkiye'yi aşağıdaki ülkelerden hangisine bağlar?",
+     "soru": "",
+     "dogru": "Bulgaristan",
+     "yanlis": "Yunanistan",
+     "dogruSolda": false,
+     "tabela": "Bulgaristan",
+     "aciklama": "Kapıkule Edirne'de, Bulgaristan'a açılan en işlek kapıdır. Yunanistan kapıları İpsala ve Pazarkule'dir.",
+     "anlat": [
+      "**Sınır Kapıları**\n\n• **Bulgaristan**: **Kapıkule** (Edirne; en işlek kapı), Hamzabeyli (Edirne), Dereköy (Kırklareli)\n• **Yunanistan**: **İpsala** (Edirne), **Pazarkule** (Edirne), Uzunköprü (Edirne; demiryolu)\n• **Gürcistan**: **Sarp** (Artvin), Türkgözü (Ardahan), Aktaş (Ardahan)"
+     ]
+    },
+    {
+     "id": "q22",
+     "olay": "Aşağıdaki illerden hangisi en çok kara sınır kapısına sahip ildir?",
+     "soru": "",
+     "dogru": "Edirne",
+     "yanlis": "Hatay",
+     "dogruSolda": false,
+     "tabela": "Edirne",
+     "aciklama": "Şanlıurfa ve Hatay'da birden çok Suriye kapısı vardır, ama en çok kapı Edirne'dedir: Kapıkule, Hamzabeyli, İpsala, Pazarkule, Uzunköprü.",
+     "yanlisNeden": "Uzun sınır tuzağı: Hatay'da birden çok Suriye kapısı vardır.",
+     "anlat": [
+      "**Sınır Kapıları**\n\n• **Ermenistan**: **Alican** (Iğdır), **Doğu Kapı** (Kars). **1993'ten beri olağan geçişlere kapalıdır**; yalnız insani yardım için geçici açıldı, açılış hazırlıkları sürüyor\n• **Azerbaycan (Nahçıvan)**: **Dilucu** (Iğdır)\n• **İran**: **Gürbulak** (Ağrı), **Kapıköy** (Van), **Esendere** (Hakkari)\n• **Irak**: **Habur** (Şırnak)",
+      "**Sınır Kapıları**\n\n• **Suriye**: **Cilvegözü** ve Yayladağı (Hatay), **Öncüpınar** (Kilis), **Karkamış** (Gaziantep), **Akçakale**, Ceylanpınar ve Mürşitpınar (Şanlıurfa), **Nusaybin** (Mardin)\n• En çok sınır kapısı olan il **Edirne**'dir (Kapıkule, Hamzabeyli, İpsala, Pazarkule, Uzunköprü).\n• Iğdır üç ülkeye kapı açar: **Dilucu** Nahçıvan'a, **Alican** Ermenistan'a; ayrıca İran'a sınırı vardır."
+     ]
+    },
+    {
+     "id": "q18",
+     "olay": "Türkiye'nin güneydoğu sınırında yer alan ve dış ticarette önemli bir yere sahip olan Habur Sınır Kapısı, Türkiye'yi aşağıdaki ülkelerden hangisine bağlar?",
+     "soru": "",
+     "dogru": "Irak",
+     "yanlis": "İran",
+     "dogruSolda": false,
+     "tabela": "Irak",
+     "aciklama": "Habur Şırnak'tadır ve Irak'a açılır; İran'a açılan başlıca kapı Gürbulak, Suriye'ye açılan Cilvegözü'dür.",
+     "yanlisNeden": "Komşu kapı: İran'ın başlıca kapısı Gürbulak'tır.",
+     "anlat": [
+      "**Sınır Kapıları**\n\nSakın düşme: **Habur** Irak'a, **Gürbulak** İran'a, **Dilucu** Nahçıvan'a, **Sarp** Gürcistan'a açılır. **Cilvegözü** Suriye, **İpsala** Yunanistan, **Kapıkule** Bulgaristan kapısıdır."
+     ]
+    },
+    {
+     "id": "q19",
+     "olay": "Gürbulak Sınır Kapısı'nın bulunduğu il ve açıldığı ülke hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "Ağrı - İran",
+     "yanlis": "Van - İran",
+     "dogruSolda": false,
+     "tabela": "Ağrı - İran",
+     "aciklama": "Van'daki İran kapısı Kapıköy'dür; Gürbulak Ağrı'dadır ve İran'a açılır.",
+     "yanlisNeden": "İl değiştirildi: Ülke doğru, il yanlış; Van'daki İran kapısı Kapıköy'dür."
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Sınır Kapıları",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q20",
+     "olay": "Aşağıdaki sınır kapısı - ülke eşleştirmelerinden hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "İpsala - Bulgaristan",
+     "yanlis": "Kapıkule - Bulgaristan",
+     "dogruSolda": false,
+     "tabela": "İpsala - Bulgaristan",
+     "aciklama": "İpsala Yunanistan'a açılır; Bulgaristan'ın kapısı Kapıkule'dir.",
+     "yanlisNeden": "Doğru bilgi: Kapıkule Bulgaristan'a açılır."
+    },
+    {
+     "id": "q21",
+     "olay": "Türkiye'nin Nahçıvan Özerk Cumhuriyeti ile olan sınır kapısı hangisidir?",
+     "soru": "",
+     "dogru": "Dilucu",
+     "yanlis": "Alican",
+     "dogruSolda": false,
+     "tabela": "Dilucu",
+     "aciklama": "Alican ve Doğu Kapı Ermenistan'a, Esendere İran'a açılır; Nahçıvan kapısı Iğdır'daki Dilucu'dur.",
+     "yanlisNeden": "Komşu kapı: Alican (Iğdır) Ermenistan'a açılır; il ortak olduğu için karışır."
+    },
+    {
+     "id": "q28",
+     "olay": "Türkiye ile Irak arasındaki başlıca kara sınır kapısı hangisidir?",
+     "soru": "",
+     "dogru": "Habur",
+     "yanlis": "Sarp",
+     "dogruSolda": true,
+     "tabela": "Habur",
+     "aciklama": "Habur Şırnak'ta Irak'a, Gürbulak Ağrı'da İran'a, Sarp Artvin'de Gürcistan'a açılır."
+    },
+    {
+     "id": "q33",
+     "olay": "Aşağıdaki sınır kapısı - komşu ülke eşleştirmelerinden hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Sarp - Ermenistan",
+     "yanlis": "Dilucu - Nahçıvan",
+     "dogruSolda": false,
+     "tabela": "Sarp - Ermenistan",
+     "aciklama": "Sarp Sınır Kapısı Artvin'dedir ve Gürcistan'a açılır."
+    },
+    {
+     "id": "q35",
+     "olay": "Edirne'den yola çıkan bir tır şoförü önce Bulgaristan'a mal götürüp dönecek, ardından Gürcistan'a, en son da Irak'a geçecektir.",
+     "soru": "Şoförün sırasıyla kullanacağı sınır kapıları hangisinde doğru verilmiştir?",
+     "dogru": "Kapıkule – Sarp – Habur",
+     "yanlis": "Pazarkule – Sarp – Habur",
+     "dogruSolda": false,
+     "tabela": "Kapıkule – Sarp – Habur",
+     "aciklama": "Bulgaristan'a Kapıkule, Gürcistan'a Sarp, Irak'a Habur kapısı açılır.",
+     "yanlisNeden": "Pazarkule Yunanistan'a açılır."
+    },
+    {
+     "id": "q10",
+     "olay": "Türkiye'de ortalama yükselti genel olarak batıdan doğuya doğru artmaktadır.",
+     "soru": "Hangisi bu durumun bir sonucudur?",
+     "dogru": "Doğu Anadolu'da kışların daha uzun ve sert geçmesi",
+     "yanlis": "Akdeniz'de maki bitki örtüsünün yaygın olması",
+     "dogruSolda": false,
+     "tabela": "Sınır Kapıları",
+     "aciklama": "Yükselti arttıkça sıcaklık düşer; yüksek Doğu Anadolu'da kışlar uzun ve serttir.",
+     "yanlisNeden": "Maki Akdeniz iklimiyle ilgilidir.",
+     "anlat": [
+      "**Sınır Kapıları**\n\n**Konumun sonuçlarından iki örnek:** Yükselti batıdan doğuya arttığı için sıcaklık düşer; **Doğu Anadolu'da kışlar uzun ve sert** geçer. Türkiye **Alp-Himalaya kuşağında** yer aldığı için depremler sıktır; başlıca deprem kuşakları **Kuzey Anadolu Fay Hattı, Doğu Anadolu Fay Hattı ve Batı Anadolu fay sistemi**dir."
+     ]
+    },
+    {
+     "id": "q12",
+     "olay": "Türkiye, aktif fay hatları üzerinde bulunduğu için deprem riski yüksek bir ülkedir.",
+     "soru": "Aşağıdaki fay hatlarından hangisi Türkiye'nin başlıca deprem kuşaklarından biridir?",
+     "dogru": "Kuzey Anadolu Fay Hattı",
+     "yanlis": "Doğu Afrika Rift Vadisi",
+     "dogruSolda": true,
+     "tabela": "Kuzey Anadolu Fay Hattı",
+     "aciklama": "Kuzey Anadolu Fay Hattı, Doğu Anadolu Fay Hattı ve Batı Anadolu fay sistemi Türkiye'nin başlıca deprem kuşaklarıdır.",
+     "yanlisNeden": "Doğu Afrika Rift Vadisi Afrika'dadır."
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

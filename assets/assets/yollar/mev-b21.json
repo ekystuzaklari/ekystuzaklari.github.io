@@ -1,0 +1,633 @@
+{
+ "konu": "mev-b21",
+ "ad": "5018: İç Kontrol, Ön Mali Kontrol ve Taşınırlar",
+ "alt": "19 anlatım, 27 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. İç Kontrol",
+   "alt": "İç Denetim ve Dış Denetim, Taşınır Mallar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q17",
+     "olay": "Bir il millî eğitim müdürlüğü, iç kontrol sistemini kurmak için çalışma başlatmıştır.",
+     "soru": "Hangisi iç kontrolün bileşenlerinden biri değildir?",
+     "dogru": "Dış denetim",
+     "yanlis": "Kontrol ortamı",
+     "dogruSolda": true,
+     "tabela": "Dış denetim",
+     "aciklama": "Dış denetimi Sayıştay yapar ve iç kontrolün bileşeni değildir; bileşenler kontrol ortamı, risk değerlendirmesi, kontrol faaliyetleri, bilgi-iletişim ve izlemedir.",
+     "yanlisNeden": "Doğru bilgi: Kontrol ortamı iç kontrol bileşenidir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** İç kontrol ve ön mali kontrol kamu zararını önler; kamu zararı yasal faiziyle ödenir.",
+      "**İç Kontrol**\n\n• **İç kontrol**, idarenin amaçlarına, belirlenmiş politikalara ve mevzuata uygun olarak faaliyetlerin **etkili, ekonomik ve verimli** yürütülmesini, varlık ve kaynakların korunmasını, muhasebe kayıtlarının doğru ve tam tutulmasını, mali bilgi ve yönetim bilgisinin **zamanında ve güvenilir** üretilmesini sağlamak üzere idare tarafından oluşturulan organizasyon, yöntem ve süreçlerdir.",
+      "**İç Kontrol**\n\n• İç kontrolün beş bileşeni: **kontrol ortamı, risk değerlendirmesi, kontrol faaliyetleri, bilgi ve iletişim, izleme**.\n• **Ön mali kontrol**, iç kontrolün bir parçasıdır; **harcama birimleri** ve **mali hizmetler birimi** tarafından yapılır. Ön mali kontrol, **mali karar ve işlemlerin** idarenin bütçesine, bütçe tertibine, kullanılabilir ödenek tutarına ve mevzuata **uygunluğunu** kontrol eder."
+     ]
+    },
+    {
+     "id": "q23",
+     "olay": "I. Kontrol ortamı\nII. Risk değerlendirmesi\nIII. Bilgi ve iletişim\nIV. Dış denetim",
+     "soru": "Yukarıdakilerden hangileri iç kontrolün bileşenlerindendir?",
+     "dogru": "I, II ve III",
+     "yanlis": "I, III ve IV",
+     "dogruSolda": false,
+     "tabela": "İç Kontrol",
+     "aciklama": "Beş bileşen kontrol ortamı, risk değerlendirmesi, kontrol faaliyetleri, bilgi ve iletişim, izlemedir. Dış denetim iç kontrolün parçası değildir."
+    },
+    {
+     "id": "q14",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'nda \"kamu idaresinin çalışmalarına değer katmak ve geliştirmek için kaynakların ekonomiklik, etkililik ve verimlilik esaslarına göre yönetilip yönetilmediğini değerlendirmek ve yönlendirmek amacıyla yapılan bağımsız, nesnel güvence sağlama ve danışmanlık faaliyeti\" olarak tanımlanan kavram hangisidir?",
+     "soru": "",
+     "dogru": "İç denetim",
+     "yanlis": "Dış denetim",
+     "dogruSolda": true,
+     "tabela": "İç denetim",
+     "aciklama": "Bu tanım 5018 sayılı Kanun'un 63. maddesindeki iç denetim tanımıdır.",
+     "yanlisNeden": "Dış denetimi Sayıştay yapar, danışmanlık vermez.",
+     "anlat": [
+      "**İç Denetim ve Dış Denetim**\n\n• **İç denetim**: İdarenin kendi bünyesindeki **iç denetçiler** tarafından yapılan, kaynakların etkili, ekonomik ve verimli kullanılıp kullanılmadığını değerlendiren, **danışmanlık** niteliği de taşıyan bağımsız ve nesnel güvence faaliyeti; iç denetçiler **üst yöneticiye bağlı** çalışır\n• **Dış denetim**: **Sayıştay** tarafından **TBMM adına** yapılan denetim: düzenlilik denetimi ve performans denetimi"
+     ]
+    },
+    {
+     "id": "q15",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre kamu idarelerinde harcama sonrası dış denetimi aşağıdaki kurumlardan hangisi yapar?",
+     "soru": "",
+     "dogru": "Sayıştay",
+     "yanlis": "Danıştay",
+     "dogruSolda": true,
+     "tabela": "Sayıştay",
+     "aciklama": "Harcama sonrası dış denetim Sayıştay tarafından yapılır ve sonuçlar Türkiye Büyük Millet Meclisine raporlanır.",
+     "yanlisNeden": "Danıştay idari yargı mercidir."
+    },
+    {
+     "id": "q18",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre dış denetimi yapan kurum ve bu denetimin kimin adına yapıldığı hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "Sayıştay, TBMM adına",
+     "yanlis": "İç denetçiler, TBMM adına",
+     "dogruSolda": false,
+     "tabela": "Sayıştay, TBMM adına",
+     "aciklama": "İç denetçiler kurum içindedir; dış denetimi Sayıştay TBMM adına yapar.",
+     "yanlisNeden": "Birinci öğe değiştirildi: İç denetçiler iç denetim yapar."
+    },
+    {
+     "id": "q22",
+     "olay": "İdarenin kendi bünyesindeki denetçilerce yapılan, danışmanlık niteliği de taşıyan ve üst yöneticiye bağlı yürütülen denetim hangisidir?",
+     "soru": "",
+     "dogru": "İç denetim",
+     "yanlis": "Dış denetim",
+     "dogruSolda": false,
+     "tabela": "İç denetim",
+     "aciklama": "İç denetçiler üst yöneticiye bağlıdır; dış denetimi Sayıştay TBMM adına yapar."
+    },
+    {
+     "id": "q20",
+     "olay": "Bir okulda, satın alınan sıra, bilgisayar ve laboratuvar malzemelerinin giriş-çıkış kayıtları tutulmaktadır.",
+     "soru": "Taşınır Mal Yönetmeliği'ne göre taşınırların giriş-çıkış kayıtlarını tutan görevli hangisidir?",
+     "dogru": "Taşınır kayıt yetkilisi",
+     "yanlis": "Taşınır kontrol yetkilisi",
+     "dogruSolda": false,
+     "tabela": "Taşınır kayıt yetkilisi",
+     "aciklama": "Taşınır kontrol yetkilisi kayıtları kontrol eder; kayıtları tutan taşınır kayıt yetkilisidir.",
+     "yanlisNeden": "Tek kelime değiştirildi: \"Kayıt\" yerine \"kontrol\" yazılmış.",
+     "anlat": [
+      "**Taşınır Mallar**\n\n• Okuldaki demirbaşlar (masa, bilgisayar, projeksiyon vb.) **taşınır mal**dır; kayıt ve kontrolleri **Taşınır Mal Yönetmeliği**'ne göre yapılır.\n• **Taşınır kayıt yetkilisi**: Taşınırların giriş-çıkış kayıtlarını tutar; **taşınır kontrol yetkilisi**: kayıtları kontrol eder ve onaylar. **Harcama yetkilisi**, taşınırların yönetiminden sorumludur."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Taşınır Mallar",
+   "alt": "Gelir, Avans, Bağış ve Taşınmaz",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q19",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre kamu zararına neden olanların bu zararı ödeme biçimi hangisidir?",
+     "soru": "",
+     "dogru": "Zararı, zararın oluştuğu tarihten itibaren yasal faiziyle birlikte öder.",
+     "yanlis": "Zararı, tebliğ tarihinden itibaren faizsiz öder",
+     "dogruSolda": false,
+     "tabela": "Taşınır Mallar",
+     "aciklama": "\"Yalnızca anapara\" çeldiricidir; kamu zararı yasal faiziyle birlikte tahsil edilir.",
+     "yanlisNeden": "Başlangıç anı ve faiz değiştirildi: Faizsiz ödeme yoktur.",
+     "anlat": [
+      "**Taşınır Mallar**\n\n• Taşınırlar **Taşınır İşlem Fişi** ile kayıt altına alınır; yıl sonunda **sayım** yapılır ve **taşınır yönetim hesabı** hazırlanır.\n• Kullanılmaz hâle gelen taşınırlar komisyon kararıyla **kayıttan düşülür**; ihtiyaç fazlası taşınırlar başka idarelere **devredilebilir**.",
+      "**Taşınır Mallar**\n\n**Okul müdürünün mali sorumluluğu** Kamu zararına yol açan işlem ve eylemlerden sorumlu olanlar, kamu zararını **yasal faiziyle birlikte** ödemekle yükümlüdür (5018 md. 71). Kamu zararı: mevzuata aykırı karar, işlem veya eylem sonucunda **kamu kaynağında artışa engel** veya **eksilmeye** neden olunması."
+     ]
+    },
+    {
+     "id": "q01",
+     "olay": "Bir okulda, acil küçük alımlar için bir öğretmen mutemet olarak görevlendirilmiş ve kendisine avans verilmiştir.",
+     "soru": "İlgili mevzuata göre avans alan mutemedin, harcadığı tutarın belgelerini muhasebe yetkilisine vermesi gereken en geç süre hangisidir?",
+     "dogru": "1 ay",
+     "yanlis": "3 ay",
+     "dogruSolda": true,
+     "tabela": "1 ay",
+     "aciklama": "İlgili kanunlarda farklı bir süre yoksa mutemet belgeleri avanslarda bir ay, kredilerde üç ay içinde verir ve artan tutarı iade eder.",
+     "yanlisNeden": "Üç ay kredi için geçerlidir.",
+     "anlat": [
+      "**Gelir, Avans, Bağış ve Taşınmaz**\n\n• **Hazine birliği (md. 6)**: Genel bütçeli idarelerin gelirleri Hazine veznelerine girer, giderleri oradan ödenir; **özel vezne açılamaz**\n• **Stratejik plan (md. 9)**: **Katılımcı yöntemlerle** hazırlanır\n• **Avans ve kredi (md. 35)**: Mutemet belgeleri **avansta 1 ay**, **kredide 3 ay** içinde verir. Yükleniciye sözleşmede yazılı ve teminat karşılığı, tutarın **yüzde otuzuna** kadar avans verilebilir"
+     ]
+    },
+    {
+     "id": "q06",
+     "olay": "\"Genel bütçeli idarelerin tüm gelirleri Hazine veznelerine girer, giderleri bu veznelerden ödenir; bu idareler özel vezne açamaz.\"",
+     "soru": "Bu hüküm aşağıdaki ilkelerden hangisini ifade eder?",
+     "dogru": "Hazine birliği",
+     "yanlis": "Mali saydamlık",
+     "dogruSolda": false,
+     "tabela": "Hazine birliği",
+     "aciklama": "5018 sayılı Kanun'un 6. maddesine göre merkezî yönetim idarelerinin gelir, gider ve tahsilatları Hazine birliğini sağlayacak şekilde yürütülür; genel bütçeli idareler özel vezne açamaz.",
+     "yanlisNeden": "Mali saydamlık bilgilerin kamuoyuna açık olmasıdır."
+    },
+    {
+     "id": "q09",
+     "olay": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre sözleşmesinde belirtilmek ve teminat alınmak şartıyla yükleniciye ödenebilecek avansın yüklenme tutarına oranla üst sınırı hangisidir?",
+     "soru": "",
+     "dogru": "30",
+     "yanlis": "20",
+     "dogruSolda": true,
+     "tabela": "30",
+     "aciklama": "Sözleşmede belirtilmek ve yüklenme tutarının yüzde otuzunu geçmemek üzere yüklenicilere teminat karşılığında avans ödenebilir.",
+     "yanlisNeden": "Yüzde 20 kurum içi ödenek aktarma sınırıdır."
+    },
+    {
+     "id": "q16",
+     "olay": "Bir il millî eğitim müdürlüğü, beş yıllık stratejik planını hazırlamaya başlamıştır.",
+     "soru": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre kamu idareleri stratejik planlarını aşağıdaki yöntemlerden hangisiyle hazırlar?",
+     "dogru": "Katılımcı yöntemlerle",
+     "yanlis": "Sayıştayın hazırladığı şablonla",
+     "dogruSolda": true,
+     "tabela": "Katılımcı yöntemlerle",
+     "aciklama": "Kamu idareleri misyon ve vizyonlarını oluşturmak, stratejik amaçlar ve ölçülebilir hedefler saptamak için katılımcı yöntemlerle stratejik plan hazırlar.",
+     "yanlisNeden": "Sayıştay şablon hazırlamaz."
+    },
+    {
+     "id": "q07",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre vergi, resim ve harç gibi mali yükümlülükler hangisiyle konulur?",
+     "soru": "",
+     "dogru": "Kanunla",
+     "yanlis": "Bakanlık genelgesiyle",
+     "dogruSolda": true,
+     "tabela": "Kanunla",
+     "aciklama": "Vergi, resim, harç ve benzeri mali yükümlülükler kanunla konulur, değiştirilir veya kaldırılır.",
+     "yanlisNeden": "Genelgeyle vergi konulamaz.",
+     "anlat": [
+      "**Gelir, Avans, Bağış ve Taşınmaz**\n\n• **Gelir ilkeleri (md. 36)**: Gelir politikaları her mali yıl başında kamuoyuna duyurulur\n• **Vergi, resim, harç (md. 37)**: **Kanunla** konulur, değiştirilir, kaldırılır\n• **Özel ödenek (md. 39)**: Yıl içinde kullanılabilecek özel ödenek, **tahsil edilen özel geliri geçemez**"
+     ]
+    },
+    {
+     "id": "q08",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre özel gelirler karşılığında idarelere tahsis edilen özel ödenekle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Mali yıl içinde kullanılabilecek özel ödenek, tahsil edilen özel gelir tutarını geçemez.",
+     "yanlis": "Tahsilat ödeneği aşarsa fark kadar ödenek kendiliğinden eklenir.",
+     "dogruSolda": false,
+     "tabela": "Gelir, Avans, Bağış",
+     "aciklama": "Mali yıl içinde kullanılabilecek özel ödenek miktarı tahsil edilen özel gelir tutarını geçemez; tahsilat ödeneği aşarsa ödenek eklenemez.",
+     "yanlisNeden": "Fark kendiliğinden ödenek olarak eklenmez."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Gelir, Avans, Bağış ve Taşınmaz",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q13",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre gelirlerin toplanmasında uyulacak ilkelerle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Gelir politikaları ve uygulamaları her mali yıl başında kamuoyuna duyurulur.",
+     "yanlis": "Gelir politikaları gizli tutulur",
+     "dogruSolda": false,
+     "tabela": "Gelir, Avans, Bağış",
+     "aciklama": "Gelir politikaları ve uygulamalarına ilişkin ilkeler, amaçlar, stratejiler ve taahhütler her mali yıl başında kamuoyuna duyurulur; vergiye uyum teşvik edilir.",
+     "yanlisNeden": "Gizlilik saydamlığa aykırıdır."
+    },
+    {
+     "id": "q03",
+     "olay": "Bir hayırsever, okulun kütüphanesinin yenilenmesi şartıyla okula bağışta bulunmuştur. Bağışın bir kısmı yıl sonuna kadar harcanamamıştır.",
+     "soru": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre harcanmayan bu tutarla ilgili hangisi doğrudur?",
+     "dogru": "Bağışın amacı gerçekleşinceye kadar ertesi yıl bütçesine devredilir.",
+     "yanlis": "Okul-aile birliğine devredilir",
+     "dogruSolda": true,
+     "tabela": "Gelir, Avans, Bağış",
+     "aciklama": "Şartlı bağış ödeneklerinden mali yıl sonuna kadar harcanmayan tutarlar, bağışın amacı gerçekleşinceye kadar ertesi yıl bütçesine devredilerek ödenek kaydedilir.",
+     "yanlisNeden": "Okul-aile birliğine aktarılamaz.",
+     "anlat": [
+      "**Gelir, Avans, Bağış ve Taşınmaz**\n\n• **Bağış (md. 40)**: Kamu hizmetinin **karşılığı olarak bağış toplanamaz**. Şartlı bağıştan harcanmayan tutar, amaç gerçekleşinceye kadar **ertesi yıla devreder**\n• **Taşınmaz (md. 45)**: Genel bütçeli idarenin edindiği taşınmaz **Hazine adına** tescil edilir"
+     ]
+    },
+    {
+     "id": "q10",
+     "olay": "Millî Eğitim Bakanlığı, okul yapmak üzere bir taşınmaz edinmiştir.",
+     "soru": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre genel bütçe kapsamındaki bir kamu idaresinin edindiği bu taşınmazın tapuya tescil edileceği ad hangisidir?",
+     "dogru": "Hazine",
+     "yanlis": "Valilik",
+     "dogruSolda": false,
+     "tabela": "Hazine",
+     "aciklama": "Genel bütçe kapsamındaki kamu idarelerinin edindiği taşınmazlar Hazine adına, diğer kamu idarelerine ait taşınmazlar ise kendi tüzel kişilikleri adına tescil edilir.",
+     "yanlisNeden": "Valilik adına tescil yapılmaz."
+    },
+    {
+     "id": "q11",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre Millî Eğitim Bakanlığında mali hizmetler birimi görevini aşağıdaki birimlerden hangisi yürütür?",
+     "soru": "",
+     "dogru": "Strateji Geliştirme Başkanlığı",
+     "yanlis": "Teftiş Kurulu Başkanlığı",
+     "dogruSolda": true,
+     "tabela": "Gelir, Avans, Bağış",
+     "aciklama": "MEB'de 5018 sayılı Kanun'la strateji geliştirme ve mali hizmetler birimlerine verilen görevleri Strateji Geliştirme Başkanlığı yapar.",
+     "yanlisNeden": "Teftiş Kurulu denetim birimidir.",
+     "anlat": [
+      "**Gelir, Avans, Bağış ve Taşınmaz**\n\n• **Mali hizmetler birimi (md. 60):** Bütçe hazırlama, ödenek gönderme, kesin hesap, idare faaliyet raporu ve **ön mali kontrol** görevlerini yürütür. MEB'de bu görevi **Strateji Geliştirme Başkanlığı** yapar. Harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez (md. 60)."
+     ]
+    },
+    {
+     "id": "q12",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre hangisi mali hizmetler biriminin görevlerinden biridir?",
+     "soru": "",
+     "dogru": "Ön mali kontrol faaliyetini yürütmek",
+     "yanlis": "Öğretmen ataması yapmak",
+     "dogruSolda": false,
+     "tabela": "Gelir, Avans, Bağış",
+     "aciklama": "Mali hizmetler birimi; bütçe hazırlama, ödenek gönderme, kesin hesap, idare faaliyet raporu ve ön mali kontrol gibi görevleri yürütür.",
+     "yanlisNeden": "Öğretmen ataması personel işidir."
+    },
+    {
+     "id": "q04",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre tespit edilen kamu zararının sorumlulardan tahsil edilme biçimi hangisidir?",
+     "soru": "",
+     "dogru": "Zararın oluştuğu tarihten itibaren faiziyle birlikte",
+     "yanlis": "Zararın tespit edildiği tarihten itibaren faiziyle",
+     "dogruSolda": true,
+     "tabela": "Gelir, Avans, Bağış",
+     "aciklama": "Kamu zararı, zararın oluştuğu tarihten itibaren ilgili mevzuatına göre hesaplanacak faiziyle birlikte ilgililerden tahsil edilir.",
+     "yanlisNeden": "Faiz tespit tarihinden değil, oluştuğu tarihten işler.",
+     "anlat": [
+      "**Gelir, Avans, Bağış ve Taşınmaz**\n\n• **Kamu zararı (md. 71):** Fazla ödeme, mal veya hizmet alınmadan ödeme, rayiç bedelden yüksek fiyatla alım ve mevzuatta öngörülmeyen ödeme kamu zararıdır. Zarar, **oluştuğu tarihten itibaren faiziyle** tahsil edilir. Yapılmamış işi yapılmış gibi gösteren belgeyi bilerek imzalayana TCK'nın yanında **bir aylık net ödemesinin iki katına kadar** para cezası verilir."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Gelir, Avans, Bağış ve Taşınmaz (2)",
+   "alt": "Muhasebe Yetkilisi, İç Denetim Kurulu ve Yaptırımlar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q21",
+     "olay": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre kamu zararına yol açanların bu zararı ödeme biçimi hangisidir?",
+     "soru": "",
+     "dogru": "Zararın oluştuğu tarihten itibaren yasal faiziyle birlikte",
+     "yanlis": "Zararın tespit edildiği tarihten itibaren faizsiz",
+     "dogruSolda": false,
+     "tabela": "Gelir, Avans, Bağış",
+     "aciklama": "Kamu zararı oluştuğu tarihten itibaren faiziyle tahsil edilir."
+    },
+    {
+     "id": "q05",
+     "olay": "Bir okulda, yapılmamış bir onarım yapılmış gibi gösterilerek düzenlenen gerçeğe aykırı belgeyi bir görevli bilerek imzalamıştır.",
+     "soru": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre bu görevliye Türk Ceza Kanunu dışında öngörülen yaptırım hangisidir?",
+     "dogru": "Aylık net ödemenin iki katına kadar para cezası",
+     "yanlis": "Bir yıllık maaşı kadar tazminat",
+     "dogruSolda": false,
+     "tabela": "Muhasebe Yetkilisi, İç",
+     "aciklama": "Bu fiilleri işleyenler hakkında TCK uygulanır; ayrıca her türlü aylık, ödenek, zam ve tazminat dahil bir aylık net ödemelerinin iki katı tutarına kadar para cezası verilir.",
+     "yanlisNeden": "Bir yıllık maaş kadar tazminat yoktur.",
+     "anlat": [
+      "**Muhasebe Yetkilisi, İç Denetim Kurulu ve Yaptırımlar**\n\n• **Muhasebe yetkilisi olma şartları (md. 62):** 657'deki genel şartlara ek olarak en az **dört yıllık** yükseköğrenim; kamu muhasebe hizmetlerinde en az **dört yıl** çalışmış olup muhasebe yetkilisi yardımcısı ya da eşiti görevde bulunmak; **muhasebe yetkilisi sertifikası**; son **üç yıl** içinde olumsuz sicil almamış olmak; **aylıktan kesme** ve **kademe ilerlemesinin durdurulması** cezası almamış olmak.",
+      "**Muhasebe Yetkilisi, İç Denetim Kurulu ve Yaptırımlar**\n\n• **İç Denetim Koordinasyon Kurulu (md. 66-67):** **Hazine ve Maliye Bakanlığına** bağlıdır, **yedi üyeden** oluşur. İç denetim standartlarını belirler, iç denetçilerin eğitimini düzenler, iç denetçi ile üst yönetici arasındaki görüş ayrılığının giderilmesine yardım eder.",
+      "**Muhasebe Yetkilisi, İç Denetim Kurulu ve Yaptırımlar**\n\n• **Ödenek üstü harcama (md. 70)**: Kamu zararı oluşmasa bile bütçeye, ayrıntılı harcama programına ya da gönderilen ödeneğe aykırı **harcama talimatı veren harcama yetkilisine**, bir aylık net ödemesinin **iki katına kadar** para cezası"
+     ]
+    },
+    {
+     "id": "q26",
+     "olay": "Kamu zararı oluşturmamakla birlikte ödenek gönderme belgesindeki ödenek miktarını aşan harcama talimatı veren harcama yetkilisi hakkında 5018 sayılı Kanun'a göre uygulanacak yaptırım hangisidir?",
+     "soru": "",
+     "dogru": "Bir aylık net ödemesinin iki katı tutarına kadar para cezası verilir.",
+     "yanlis": "Harcama tutarı kadar para cezası verilir",
+     "dogruSolda": true,
+     "tabela": "Muhasebe Yetkilisi, İç",
+     "aciklama": "Ödenek üstü harcama talimatı veren harcama yetkilisine bir aylık net ödemesinin iki katına kadar para cezası verilir (md. 70).",
+     "yanlisNeden": "Ceza, harcama tutarına göre değil aylık net ödemeye göre belirlenir."
+    },
+    {
+     "id": "q02",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre kamu idarelerine yapılan bağış ve yardımlarla ilgili hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Kamu hizmetinin karşılığı olarak bağış toplanabilir",
+     "yanlis": "Kamu idarelerine yapılan bağışlar gelir kaydedilir",
+     "dogruSolda": true,
+     "tabela": "Muhasebe Yetkilisi, İç",
+     "aciklama": "Herhangi bir gerçek veya tüzel kişi tarafından kamu hizmetinin karşılığı olarak veya kamu hizmetleriyle ilişkilendirilerek bağış veya yardım toplanamaz.",
+     "yanlisNeden": "Bağışların gelir kaydedilmesi doğrudur.",
+     "anlat": [
+      "**Muhasebe Yetkilisi, İç Denetim Kurulu ve Yaptırımlar**\n\n• **Yetkisiz tahsil ve ödeme (md. 72)**: Kanun ya da Cumhurbaşkanlığı kararnamesiyle yetkili kılınmamış kimse kamu adına tahsilat veya ödeme yapamaz. Kamu hizmeti karşılığında **bağış toplanırsa** tutar alınır, bütçeye gelir ya da iade için **emanete** kaydedilir; ayrıca adli ve idari işlem yapılır"
+     ]
+    },
+    {
+     "id": "q27",
+     "olay": "Bir okulda kamu hizmeti karşılığında velilerden \"kayıt parası\" adıyla para toplandığı tespit edilmiştir. 5018 sayılı Kanun'a göre bu tutarlarla ilgili yapılacak işlem hangisidir?",
+     "soru": "",
+     "dogru": "Toplayanlardan alınıp bütçeye veya emanete kaydedilir",
+     "yanlis": "Okulun ihtiyaçlarına harcanmasına izin verilir",
+     "dogruSolda": true,
+     "tabela": "Muhasebe Yetkilisi, İç",
+     "aciklama": "Yetkisiz tahsilat tutarları alınarak bütçeye gelir veya iade için emanete kaydedilir (md. 72).",
+     "yanlisNeden": "Harcanmasına izin verilmez; para geri alınır."
+    },
+    {
+     "id": "q24",
+     "olay": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre kamu zararları ile para cezalarında zamanaşımı süresi, fiilin işlendiği yılı izleyen mali yılın başından başlamak üzere kaçıncı yılın sonunda dolar?",
+     "soru": "",
+     "dogru": "Onuncu",
+     "yanlis": "İkinci",
+     "dogruSolda": true,
+     "tabela": "Onuncu",
+     "aciklama": "Kamu zararı ve para cezaları onuncu yılın sonuna kadar tespit ve tahsil edilmezse zamanaşımına uğrar (md. 74).",
+     "yanlisNeden": "2 yıl, 657'de disiplin cezası verme süresidir.",
+     "anlat": [
+      "**Muhasebe Yetkilisi, İç Denetim Kurulu ve Yaptırımlar**\n\n• **Para cezasını kim verir? (md. 73)**: İdarenin **üst yöneticisi**. Ceza, kararı izleyen ay başından itibaren aylık net ödemenin **dörtte biri** oranında kesilerek tahsil edilir\n• **Zamanaşımı (md. 74)**: Kamu zararı ve para cezası, fiilin işlendiği yılı izleyen mali yıl başından başlayarak **onuncu yılın sonuna** kadar tespit ve tahsil edilmezse zamanaşımına uğrar"
+     ]
+    },
+    {
+     "id": "q25",
+     "olay": "5018 sayılı Kanun'da belirtilen para cezalarını vermeye yetkili makam hangisidir?",
+     "soru": "",
+     "dogru": "İlgili kamu idaresinin üst yöneticisi",
+     "yanlis": "İç Denetim Koordinasyon Kurulu",
+     "dogruSolda": false,
+     "tabela": "Muhasebe Yetkilisi, İç",
+     "aciklama": "Para cezaları ilgili kamu idaresinin üst yöneticisi tarafından verilir (md. 73).",
+     "yanlisNeden": "Kurul iç denetim standartlarıyla ilgilenir.",
+     "anlat": [
+      "**Muhasebe Yetkilisi, İç Denetim Kurulu ve Yaptırımlar**\n\n• **Alacakların silinmesi (md. 79)**: Zorunlu ya da mücbir sebeple tahsil imkânı kalmayan veya takip gideri alacaktan fazla olan alacakları, bütçe kanunundaki tutara kadar kayıtlardan çıkarmaya **üst yönetici** yetkilidir\n**Sakın düşme:** 5018'de kamu zararı ve para cezası için zamanaşımı **10 yıl**dır. 657'deki disiplin cezası verme süresi ise **2 yıl**dır. Sınavda iki süre yan yana gelir.",
+      "**Muhasebe Yetkilisi, İç Denetim Kurulu ve Yaptırımlar**\n\n**Bak hocam:** Ödenek üstü harcama talimatında ceza **harcama yetkilisine** verilir, ama cezayı veren **üst yöneticidir**. Kayıt parası adı altında toplanan para da yetkisiz tahsilattır; geri alınır."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": [
+  {
+   "id": "e-9qdd6o",
+   "olay": "Hangisi iç kontrolün beş bileşeninden biri değildir?",
+   "soru": "",
+   "dogru": "Dış denetim",
+   "yanlis": "Kontrol ortamı",
+   "dogruSolda": false,
+   "tabela": "Dış denetim",
+   "aciklama": "Kontrol ortamı, risk değerlendirmesi, kontrol faaliyetleri, bilgi ve iletişim, izleme; idarenin kendi süreçleridir. İç denetim ile karıştırma.",
+   "kart": "9qdd6o"
+  },
+  {
+   "id": "e-1f72fje",
+   "olay": "Ön mali kontrolü kim yapar?",
+   "soru": "",
+   "dogru": "Harcama birimleri ve mali hizmetler birimi",
+   "yanlis": "İç denetçiler",
+   "dogruSolda": true,
+   "tabela": "5018: İç Kontrol, Ön Mali",
+   "aciklama": "İç kontrolün parçasıdır; bütçe, tertip, ödenek ve mevzuata uygunluk. Sayıştay yapmaz.",
+   "kart": "1f72fje"
+  },
+  {
+   "id": "e-clnt96",
+   "olay": "İç denetçiler kime bağlıdır?",
+   "soru": "",
+   "dogru": "Üst yöneticiye",
+   "yanlis": "Sayıştay'a",
+   "dogruSolda": false,
+   "tabela": "Üst yöneticiye",
+   "aciklama": "Danışmanlık niteliği de vardır; programı üst yönetici onaylar. İç kontrol değil, güvence faaliyetidir.",
+   "kart": "clnt96"
+  },
+  {
+   "id": "e-9e5an3",
+   "olay": "Dış denetimi kim yapar?",
+   "soru": "",
+   "dogru": "Sayıştay, TBMM adına",
+   "yanlis": "İç denetçiler",
+   "dogruSolda": false,
+   "tabela": "Sayıştay, TBMM adına",
+   "aciklama": "Düzenlilik ve performans denetimi. İç denetçi dış denetim yapmaz.",
+   "kart": "9e5an3"
+  },
+  {
+   "id": "e-1j6wx3p",
+   "olay": "Okuldaki sıralar ve bilgisayarlar hangi mevzuata göre kayıt altına alınır?",
+   "soru": "",
+   "dogru": "Taşınır Mal Yönetmeliği; Taşınır İşlem Fişi",
+   "yanlis": "Okul-aile birliği defteri",
+   "dogruSolda": true,
+   "tabela": "5018: İç Kontrol, Ön Mali",
+   "aciklama": "Demirbaşlar taşınır maldır. Taşınmaz değildir.",
+   "kart": "1j6wx3p"
+  },
+  {
+   "id": "e-14bo1gu",
+   "olay": "Taşınırların giriş-çıkış kaydını kim tutar?",
+   "soru": "",
+   "dogru": "Taşınır kayıt yetkilisi",
+   "yanlis": "Taşınır kontrol yetkilisi",
+   "dogruSolda": false,
+   "tabela": "Taşınır kayıt yetkilisi",
+   "aciklama": "Kayıtları tutar. Kontrol yetkilisi onaylar.",
+   "kart": "14bo1gu"
+  },
+  {
+   "id": "e-6lbbu1",
+   "olay": "Taşınırların yönetiminden kim sorumludur?",
+   "soru": "",
+   "dogru": "Harcama yetkilisi",
+   "yanlis": "Muhasebe yetkilisi",
+   "dogruSolda": true,
+   "tabela": "Harcama yetkilisi",
+   "aciklama": "Yıl sonu sayım ve taşınır yönetim hesabı. Kayıt yetkilisi değildir.",
+   "kart": "6lbbu1"
+  },
+  {
+   "id": "e-g2ss7n",
+   "olay": "Kullanılmaz hâle gelen bir demirbaş nasıl kayıttan düşülür?",
+   "soru": "",
+   "dogru": "Komisyon kararıyla",
+   "yanlis": "Kayıt yetkilisi düşer",
+   "dogruSolda": true,
+   "tabela": "Komisyon kararıyla",
+   "aciklama": "Fazlası başka idareye devredilebilir. Müdür tek başına düşemez.",
+   "kart": "g2ss7n"
+  },
+  {
+   "id": "e-37zxlo",
+   "olay": "Hangisi kamu zararı değildir?",
+   "soru": "",
+   "dogru": "Kullanılmayan ödeneğin yıl sonunda iptali",
+   "yanlis": "Rayiçten yüksek alım",
+   "dogruSolda": true,
+   "tabela": "5018: İç Kontrol, Ön Mali",
+   "aciklama": "Mevzuata aykırı işlemle kamu kaynağında eksilme ya da artışa engel olmaktır. Ödenek iptali kamu zararı değildir.",
+   "kart": "37zxlo"
+  },
+  {
+   "id": "e-1fl2j5k",
+   "olay": "Kamu zararı nasıl tahsil edilir?",
+   "soru": "",
+   "dogru": "Oluştuğu tarihten itibaren yasal faiziyle",
+   "yanlis": "Tespit tarihinden itibaren faizsiz",
+   "dogruSolda": false,
+   "tabela": "5018: İç Kontrol, Ön Mali",
+   "aciklama": "md. 71. Faizsiz tahsil edilmez.",
+   "kart": "1fl2j5k"
+  },
+  {
+   "id": "e-1rwrej3",
+   "olay": "Yapılmamış işi bilerek yapılmış gibi gösteren belgeyi imzalayana ne olur?",
+   "soru": "",
+   "dogru": "TCK'ya ek olarak net aylığın iki katına kadar para cezası",
+   "yanlis": "Hiçbir yaptırım yok",
+   "dogruSolda": false,
+   "tabela": "5018: İç Kontrol, Ön Mali",
+   "aciklama": "Bilerek imzalayan sorumludur. Yalnız idari uyarı değildir.",
+   "kart": "1rwrej3"
+  },
+  {
+   "id": "e-qu1igp",
+   "olay": "Okul kendi adına ayrı bir vezne (kasa) açabilir mi?",
+   "soru": "",
+   "dogru": "Açamaz; hazine birliği",
+   "yanlis": "Müdür izniyle açabilir",
+   "dogruSolda": false,
+   "tabela": "Açamaz; hazine birliği",
+   "aciklama": "Gelir Hazineye girer. Okul kendi kasasını açamaz.",
+   "kart": "qu1igp"
+  },
+  {
+   "id": "e-15hxpqw",
+   "olay": "Mutemet aldığı avansın belgesini kaç ay içinde verir?",
+   "soru": "",
+   "dogru": "1 ay",
+   "yanlis": "3 ay",
+   "dogruSolda": false,
+   "tabela": "1 ay",
+   "aciklama": "Kredide 3 ay; yükleniciye teminatla yüzde 30'a kadar avans verilebilir. İkisini karıştırma.",
+   "kart": "15hxpqw"
+  },
+  {
+   "id": "e-1pho9sr",
+   "olay": "Okul kayıt karşılığında bağış toplayabilir mi?",
+   "soru": "",
+   "dogru": "Toplayamaz; kamu hizmeti karşılığı bağış toplanamaz",
+   "yanlis": "Makbuz keserse toplayabilir",
+   "dogruSolda": false,
+   "tabela": "5018: İç Kontrol, Ön Mali",
+   "aciklama": "Şartlı bağıştan kalan ertesi yıla devreder. Kayıt karşılığı bağış yasaktır.",
+   "kart": "1pho9sr"
+  },
+  {
+   "id": "e-ax4lor",
+   "olay": "MEB'in edindiği bir taşınmaz kimin adına tescil edilir?",
+   "soru": "",
+   "dogru": "Hazine adına",
+   "yanlis": "Okul adına",
+   "dogruSolda": true,
+   "tabela": "Hazine adına",
+   "aciklama": "Genel bütçeli idarelerin taşınmazları Hazine adına tescil edilir. MEB adına tescil edilmez.",
+   "kart": "ax4lor"
+  },
+  {
+   "id": "e-3oj3bl",
+   "olay": "MEB'de mali hizmetler birimi hangisidir?",
+   "soru": "",
+   "dogru": "Strateji Geliştirme Başkanlığı",
+   "yanlis": "Teftiş Kurulu Başkanlığı",
+   "dogruSolda": true,
+   "tabela": "5018: İç Kontrol, Ön Mali",
+   "aciklama": "Bütçe, kesin hesap, faaliyet raporu ve ön mali kontrol. Destek Hizmetleri değildir.",
+   "kart": "3oj3bl"
+  },
+  {
+   "id": "e-b6nyxz",
+   "olay": "Ödenek üstü harcama talimatı verene ne yaptırım uygulanır?",
+   "soru": "",
+   "dogru": "Harcama yetkilisine aylık net ödemenin 2 katına kadar ceza",
+   "yanlis": "Muhasebe yetkilisine ceza",
+   "dogruSolda": false,
+   "tabela": "5018: İç Kontrol, Ön Mali",
+   "aciklama": "md. 70; kamu zararı olmasa bile. Muhasebe yetkilisi cezalandırılmaz.",
+   "kart": "b6nyxz"
+  },
+  {
+   "id": "e-191hrzp",
+   "olay": "Okulun kayıt parası alması 5018'e göre nedir?",
+   "soru": "",
+   "dogru": "Yetkisiz tahsilat",
+   "yanlis": "Okul-aile birliği geliri",
+   "dogruSolda": true,
+   "tabela": "Yetkisiz tahsilat",
+   "aciklama": "md. 72: para alınır, bütçeye gelir ya da emanete kaydedilir. Makbuz kesmek yasal yapmaz.",
+   "kart": "191hrzp"
+  },
+  {
+   "id": "e-1j2ld3d",
+   "olay": "5018'deki para cezasını kim verir?",
+   "soru": "",
+   "dogru": "Üst yönetici",
+   "yanlis": "İç denetçi",
+   "dogruSolda": true,
+   "tabela": "Üst yönetici",
+   "aciklama": "md. 73: aylık net ödemenin dörtte biri kesilir. Sayıştay vermez.",
+   "kart": "1j2ld3d"
+  },
+  {
+   "id": "e-q7pats",
+   "olay": "5018'de kamu zararında zamanaşımı kaç yıldır?",
+   "soru": "",
+   "dogru": "10 yıl",
+   "yanlis": "5 yıl",
+   "dogruSolda": false,
+   "tabela": "10 yıl",
+   "aciklama": "md. 74; izleyen mali yıl başından sayılır. 657'de disiplin cezası verme süresi 2 yıldır.",
+   "kart": "q7pats"
+  },
+  {
+   "id": "e-snav1z",
+   "olay": "Küçük tutarlı kamu alacağını kim silebilir?",
+   "soru": "",
+   "dogru": "Üst yönetici",
+   "yanlis": "Harcama yetkilisi",
+   "dogruSolda": true,
+   "tabela": "Üst yönetici",
+   "aciklama": "md. 79: bütçe kanunundaki tutara kadar. Muhasebe yetkilisi silemez.",
+   "kart": "snav1z"
+  },
+  {
+   "id": "e-zore57",
+   "olay": "İç Denetim Koordinasyon Kurulu nereye bağlıdır?",
+   "soru": "",
+   "dogru": "Hazine ve Maliye Bakanlığına; 7 üye",
+   "yanlis": "Sayıştay'a",
+   "dogruSolda": true,
+   "tabela": "5018: İç Kontrol, Ön Mali",
+   "aciklama": "Standartları belirler, iç denetçi eğitimini düzenler. Sayıştay'a bağlı değildir.",
+   "kart": "zore57"
+  },
+  {
+   "id": "e-1s64mdi",
+   "olay": "Hangisi muhasebe yetkilisi olmaya engel değildir?",
+   "soru": "",
+   "dogru": "Son 3 yılda kınama cezası almış olmak",
+   "yanlis": "Son 3 yılda aylıktan kesme almış olmak",
+   "dogruSolda": false,
+   "tabela": "5018: İç Kontrol, Ön Mali",
+   "aciklama": "4 yıllık lisans, 4 yıl deneyim, sertifika; son 3 yılda olumsuz sicil yok. Kınama engel sayılmaz.",
+   "kart": "1s64mdi"
+  }
+ ]
+}

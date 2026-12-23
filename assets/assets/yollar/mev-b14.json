@@ -1,0 +1,881 @@
+{
+ "konu": "mev-b14",
+ "ad": "5018: Temel İlkeler ve Mali Yönetim Aktörleri",
+ "alt": "24 anlatım, 41 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Amaç ve Temel İlkeler",
+   "alt": "Mali Yönetim Aktörleri",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q22",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre hesap verme sorumluluğu hangisini kapsar?",
+     "soru": "",
+     "dogru": "Kamu kaynağında görevli ve yetkili herkesi",
+     "yanlis": "Yalnız gerçekleştirme görevlilerini",
+     "dogruSolda": true,
+     "tabela": "Amaç ve Temel İlkeler",
+     "aciklama": "Her türlü kamu kaynağının elde edilmesi ve kullanılmasında görevli ve yetkili olanlar, kaynakların etkili, ekonomik, verimli ve hukuka uygun kullanılmasından sorumludur ve hesap vermek zorundadır.",
+     "yanlisNeden": "Sadece gerçekleştirme görevlisi değil.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Kamu parası etkili, ekonomik ve verimli kullanılır; harcama yetkilisi, gerçekleştirme görevlisi ve muhasebe yetkilisi ayrıdır.",
+      "**Amaç ve Temel İlkeler**\n\n• **5018 sayılı Kanun (2003)**, kamu kaynaklarının **etkili, ekonomik ve verimli** şekilde elde edilmesini ve kullanılmasını, **hesap verebilirliği** ve **mali saydamlığı** sağlamak üzere kamu mali yönetiminin yapısını ve işleyişini düzenler.\n• **Mali saydamlık:** Kamu kaynaklarının elde edilmesi ve kullanılmasında kamuoyunun zamanında bilgilendirilmesi; bütçe ve faaliyet raporlarının yayımlanması.",
+      "**Amaç ve Temel İlkeler**\n\n• **Hesap verebilirlik:** Kamu kaynaklarının elde edilmesi ve kullanılmasında görevli ve yetkili olanlar, kaynakların hukuka uygun olarak elde edilmesinden ve kullanılmasından **sorumludur** ve yetkili mercilere hesap vermek zorundadır.\n• **Stratejik planlama ve performans esaslı bütçeleme:** Kamu idareleri stratejik plan hazırlar; bütçeler performans programına göre yapılır; yıl sonunda **faaliyet raporu** hazırlanır."
+     ]
+    },
+    {
+     "id": "q01",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre harcama yetkilisi hangisidir?",
+     "soru": "",
+     "dogru": "Harcama biriminin en üst yöneticisi",
+     "yanlis": "Muhasebe biriminin yöneticisi",
+     "dogruSolda": false,
+     "tabela": "Mali Yönetim Aktörleri",
+     "aciklama": "Bütçeyle ödenek tahsis edilen her bir harcama biriminin en üst yöneticisi harcama yetkilisidir.",
+     "yanlisNeden": "Muhasebe yetkilisi ödemeyi yapar, harcama talimatı vermez.",
+     "anlat": [
+      "**Mali Yönetim Aktörleri**\n\n• **Üst yönetici**: İdarenin en üst amiri; kaynakların etkili, ekonomik, verimli kullanılmasından **Cumhurbaşkanına/Bakana karşı** sorumlu\n• **Harcama yetkilisi**: **Bütçeden ödenek tahsis edilen her birimin en üst yöneticisi**; harcama talimatı verir; ödeneklerin kullanılmasından sorumlu"
+     ]
+    },
+    {
+     "id": "q04",
+     "olay": "Bir okul müdürlüğü, bütçeden tahsis edilen ödenekle temizlik malzemesi satın alacaktır.",
+     "soru": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre bütçeden harcama yapılabilmesi için atılması gereken ilk adım hangisidir?",
+     "dogru": "Harcama yetkilisinin harcama talimatı vermesi",
+     "yanlis": "Gerçekleştirme görevlisinin faturayı onaylaması",
+     "dogruSolda": false,
+     "tabela": "Mali Yönetim Aktörleri",
+     "aciklama": "Bütçelerden harcama yapılabilmesi, harcama yetkilisinin harcama talimatı vermesiyle mümkündür.",
+     "yanlisNeden": "Faturayı onaylamak gerçekleştirme aşamasıdır, sonra gelir."
+    },
+    {
+     "id": "q27",
+     "olay": "Bir okul müdürü, okuluna tahsis edilen ödeneğin harcanmasında hangi sıfatla sorumlu olduğunu öğrenmek istemektedir.",
+     "soru": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre harcama yetkilisi hangisidir?",
+     "dogru": "Bütçeden ödenek tahsis edilen her birimin en üst yöneticisi",
+     "yanlis": "Ödenek tahsis edilen birimde işlemleri yürüten gerçekleştirme görevlisi",
+     "dogruSolda": false,
+     "tabela": "Mali Yönetim Aktörleri",
+     "aciklama": "Muhasebe birimi yöneticisi muhasebe yetkilisidir; ödenek tahsis edilen birimin en üst yöneticisi harcama yetkilisidir.",
+     "yanlisNeden": "Rol karıştırıldı: Gerçekleştirme görevlisi işlemleri yürütür, harcama talimatı vermez."
+    },
+    {
+     "id": "q40",
+     "olay": "5018 sayılı Kanun'a göre bir belediyede üst yönetici olan belediye başkanı, bu Kanun'daki sorumluluğu bakımından hangisine karşı sorumludur?",
+     "soru": "",
+     "dogru": "Belediye meclisine",
+     "yanlis": "Belediye encümenine",
+     "dogruSolda": false,
+     "tabela": "Belediye meclisine",
+     "aciklama": "Üst yöneticiler bakanlıklarda Bakana, mahallî idarelerde ise meclislerine karşı sorumludur."
+    },
+    {
+     "id": "q05",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre harcama talimatı üzerine işin yaptırılması, malın alınması, teslim alınması ve ödeme belgelerinin hazırlanması hangisinin görevidir?",
+     "soru": "",
+     "dogru": "Gerçekleştirme görevlisi",
+     "yanlis": "Muhasebe yetkilisi",
+     "dogruSolda": true,
+     "tabela": "Gerçekleştirme görevlisi",
+     "aciklama": "Gerçekleştirme görevlileri harcama talimatı üzerine işin yaptırılması, mal veya hizmetin alınması, teslim alma işlemleri ve ödeme için gerekli belgelerin hazırlanması görevlerini yürütür.",
+     "yanlisNeden": "Muhasebe yetkilisi belgeyi kontrol edip öder.",
+     "anlat": [
+      "**Mali Yönetim Aktörleri**\n\n• **Gerçekleştirme görevlisi**: Harcama yetkilisinin talimatı üzerine işin yaptırılması, mal ve hizmetin alınması, belgelerin hazırlanması gibi işlemleri yürüten görevli\n• **Muhasebe yetkilisi**: Ödemeleri yapan, hesapları tutan; ödeme öncesi **belgelerin tam olup olmadığını** ve yetkililerin imzasını kontrol eden görevli"
+     ]
+    },
+    {
+     "id": "q35",
+     "olay": "Bir okulda harcama yetkilisinin talimatı üzerine işin yaptırılması, malın alınması ve belgelerin hazırlanması işlerini yürüten görevli hangisidir?",
+     "soru": "",
+     "dogru": "Gerçekleştirme görevlisi",
+     "yanlis": "Taşınır kontrol yetkilisi",
+     "dogruSolda": true,
+     "tabela": "Gerçekleştirme görevlisi",
+     "aciklama": "Okul müdürleri genellikle gerçekleştirme görevlisidir; ödeme emri belgesini o hazırlar, harcama yetkilisi imzalar."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Mali Yönetim Aktörleri",
+   "alt": "Okul Düzeyinde Uygulama, Üst Yönetici ve Bütçe Türleri",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q02",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'nda mali işlemlerde iç kontrolün sağlanması amacıyla bazı görevlerin aynı kişide birleşmesi yasaklanmıştır.",
+     "soru": "Aşağıdaki görevlerden hangi ikisi aynı kişide birleşemez?",
+     "dogru": "Harcama yetkilisi ve muhasebe yetkilisi",
+     "yanlis": "Harcama yetkilisi ve stratejik plan ekibi üyesi",
+     "dogruSolda": true,
+     "tabela": "Mali Yönetim Aktörleri",
+     "aciklama": "Harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez.",
+     "yanlisNeden": "Stratejik plan ekibinde görev almak harcama yetkisiyle çatışmaz.",
+     "anlat": [
+      "**Mali Yönetim Aktörleri**\n\n• **Mali hizmetler birimi**: Bütçe, muhasebe, ön mali kontrol ve stratejik planlama hizmetlerini yürüten birim (strateji geliştirme birimleri)\n**Görevler ayrılığı ilkesi** **Harcama yetkilisi** ile **muhasebe yetkilisi** görevleri **aynı kişide birleşemez**. Harcama sürecindeki görevler, hata ve usulsüzlüğü önleyecek biçimde farklı kişilere dağıtılır."
+     ]
+    },
+    {
+     "id": "q28",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre aşağıdaki görevlerden hangi ikisi aynı kişide birleşemez?",
+     "soru": "",
+     "dogru": "Harcama yetkilisi ile muhasebe yetkilisi",
+     "yanlis": "Harcama yetkilisi ile gerçekleştirme görevlisi",
+     "dogruSolda": false,
+     "tabela": "Mali Yönetim Aktörleri",
+     "aciklama": "Görevler ayrılığı ilkesinde ayrılması zorunlu olan, harcama talimatını veren ile ödemeyi yapan, yani harcama yetkilisi ile muhasebe yetkilisidir.",
+     "yanlisNeden": "Yakın roller: Görevler ayrılığı yasağı bu ikili için değil, talimat veren ile ödeyen arasındadır."
+    },
+    {
+     "id": "q39",
+     "olay": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre görevleri aynı kişide birleşemeyecek olanlar hangisinde birlikte verilmiştir?",
+     "soru": "",
+     "dogru": "Harcama yetkilisi – Muhasebe yetkilisi",
+     "yanlis": "Üst yönetici – Harcama yetkilisi",
+     "dogruSolda": false,
+     "tabela": "Mali Yönetim Aktörleri",
+     "aciklama": "Görevler ayrılığı ilkesine göre harcama yetkilisi ile muhasebe yetkilisi görevleri aynı kişide birleşemez."
+    },
+    {
+     "id": "q17",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre merkezî yönetim bütçesi farklı bölümlerden oluşur.",
+     "soru": "Millî Eğitim Bakanlığı bu bütçenin aşağıdaki bölümlerinden hangisinde yer alır?",
+     "dogru": "Genel bütçe",
+     "yanlis": "Özel bütçe",
+     "dogruSolda": true,
+     "tabela": "Genel bütçe",
+     "aciklama": "Bakanlıklar, Devlet tüzel kişiliğine dahil idareler olarak genel bütçe kapsamındadır ((I) sayılı cetvel).",
+     "yanlisNeden": "Özel bütçe üniversiteler gibi tüzel kişiliği olan idarelerdir.",
+     "anlat": [
+      "**Okul Düzeyinde Uygulama**\n\n• Okullarda harcama yetkisinin kimde olduğu, **ödeneğin hangi birime tahsis edildiğine** göre belirlenir. Okul müdürleri genellikle **gerçekleştirme görevlisi** olarak görev yapar; okula doğrudan ödenek gönderilen hâllerde mevzuat ve Bakanlık düzenlemeleri çerçevesinde harcama süreçlerinde farklı roller üstlenebilir.",
+      "**Okul Düzeyinde Uygulama**\n\n• Okul-aile birliği gelirleri **5018 kapsamında genel bütçe ödeneği değildir**; Okul-Aile Birliği Yönetmeliği'ne göre yönetilir ve denetlenir."
+     ]
+    },
+    {
+     "id": "q34",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre hangisi genel yönetim kapsamında değildir?",
+     "soru": "",
+     "dogru": "Okul-aile birliği",
+     "yanlis": "Mahalli idareler",
+     "dogruSolda": true,
+     "tabela": "Okul-aile birliği",
+     "aciklama": "Genel yönetim merkezî yönetim, sosyal güvenlik kurumları ve mahalli idarelerden oluşur. Okul-aile birliği kendi yönetmeliğiyle yönetilir.",
+     "yanlisNeden": "Doğru bilgi: Mahalli idareler genel yönetimin parçasıdır."
+    },
+    {
+     "id": "q03",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre il özel idarelerinde üst yönetici hangisidir?",
+     "soru": "",
+     "dogru": "Vali",
+     "yanlis": "Defterdar",
+     "dogruSolda": false,
+     "tabela": "Vali",
+     "aciklama": "Bakanlıklarda ve diğer kamu idarelerinde en üst yönetici, il özel idarelerinde vali ve belediyelerde belediye başkanı üst yöneticidir.",
+     "yanlisNeden": "Defterdar maliye teşkilatının il yöneticisidir.",
+     "anlat": [
+      "**Üst Yönetici ve Bütçe Türleri**\n\n• **Üst yönetici (md. 11):** İl özel idarelerinde **vali**, belediyelerde **belediye başkanı**, diğer idarelerde en üst yöneticidir. İdare faaliyet raporunu üst yönetici hazırlar ve kamuoyuna açıklar; birim faaliyet raporlarını **harcama yetkilileri** hazırlar (md. 41). Yıllık iç denetim programını **üst yönetici onaylar** (md. 64)."
+     ]
+    },
+    {
+     "id": "q08",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre idare faaliyet raporunu hazırlayan ve kamuoyuna açıklayan hangisidir?",
+     "soru": "",
+     "dogru": "Üst yönetici",
+     "yanlis": "İç denetçi",
+     "dogruSolda": true,
+     "tabela": "Üst yönetici",
+     "aciklama": "Üst yönetici, harcama yetkililerinin hazırladığı birim faaliyet raporlarını esas alarak idare faaliyet raporunu düzenler ve kamuoyuna açıklar.",
+     "yanlisNeden": "İç denetçi rapor değil denetim raporu yazar."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Üst Yönetici ve Bütçe Türleri",
+   "alt": "Ödenek Kuralları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q11",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre kamu idarelerinin yıllık iç denetim programını onaylayan hangisidir?",
+     "soru": "",
+     "dogru": "Üst yönetici",
+     "yanlis": "Sayıştay Başkanı",
+     "dogruSolda": false,
+     "tabela": "Üst yönetici",
+     "aciklama": "Yıllık iç denetim programı üst yöneticinin önerileri de dikkate alınarak iç denetçiler tarafından hazırlanır ve üst yönetici tarafından onaylanır.",
+     "yanlisNeden": "Sayıştay dış denetim yapar, iç denetim programını onaylamaz."
+    },
+    {
+     "id": "q15",
+     "olay": "Kamu bütçesinde \"belirli gelirlerin belirli giderlere tahsis edilmemesi\" esası benimsenmiştir.",
+     "soru": "Bu esas aşağıdaki bütçe ilkelerinden hangisidir?",
+     "dogru": "Ademitahsis",
+     "yanlis": "Önceden izin",
+     "dogruSolda": true,
+     "tabela": "Ademitahsis",
+     "aciklama": "Belirli gelirlerin belirli giderlere tahsis edilmemesi ademitahsis ilkesidir.",
+     "yanlisNeden": "Önceden izin bütçenin yıl başlamadan kabulüdür.",
+     "anlat": [
+      "**Üst Yönetici ve Bütçe Türleri**\n\n• **Merkezî yönetim bütçesi (md. 12)** üç parçadır: **genel bütçe** ((I) sayılı cetvel), **özel bütçe** ((II) sayılı cetvel), **düzenleyici ve denetleyici kurum bütçesi** ((III) sayılı cetvel). **MEB genel bütçelidir.**\n• **Ademitahsis**: Belirli gelirler belirli giderlere ayrılmaz\n• **Gayri safilik**: Gelir ve giderler birbirinden düşülmeden, brüt gösterilir"
+     ]
+    },
+    {
+     "id": "q16",
+     "olay": "Kamu bütçesinde tüm gelir ve giderlerin birbirinden mahsup edilmeden brüt olarak gösterilmesi aşağıdaki bütçe ilkelerinden hangisini ifade eder?",
+     "soru": "",
+     "dogru": "Gayri safilik",
+     "yanlis": "Önceden izin",
+     "dogruSolda": true,
+     "tabela": "Gayri safilik",
+     "aciklama": "Gayri safilik ilkesine göre tüm gelir ve giderler bütçede gayri safi (brüt) olarak gösterilir.",
+     "yanlisNeden": "Önceden izin yıl başlamadan kabuldür."
+    },
+    {
+     "id": "q25",
+     "olay": "\"Bütçeler, ait olduğu yıl başlamadan önce Türkiye Büyük Millet Meclisi veya yetkili organlarca kabul edilmedikçe uygulanamaz.\"",
+     "soru": "Bu hüküm aşağıdaki bütçe ilkelerinden hangisini ifade eder?",
+     "dogru": "Önceden izin",
+     "yanlis": "Ademitahsis",
+     "dogruSolda": true,
+     "tabela": "Önceden izin",
+     "aciklama": "Bütçenin uygulanabilmesi için ait olduğu yıl başlamadan önce yetkili organlarca kabul edilmesi gerekir; bu önceden izin ilkesidir.",
+     "yanlisNeden": "Ademitahsis gelirin belli gidere bağlanmamasıdır.",
+     "anlat": [
+      "**Üst Yönetici ve Bütçe Türleri**\n\n• **Önceden izin**: Bütçe, ait olduğu yıl başlamadan TBMM veya yetkili organca kabul edilmeden uygulanamaz\n• **Birlik ve genellik**: Bütün gelir ve giderler bütçede yer alır"
+     ]
+    },
+    {
+     "id": "q07",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre ödeme emri belgesini imzalayan hangisidir?",
+     "soru": "",
+     "dogru": "Harcama yetkilisi",
+     "yanlis": "Muhasebe yetkilisi",
+     "dogruSolda": true,
+     "tabela": "Harcama yetkilisi",
+     "aciklama": "Giderlerin gerçekleştirilmesi, görevli tarafından düzenlenen ödeme emri belgesinin harcama yetkilisince imzalanması ve tutarın hak sahibine ödenmesiyle tamamlanır.",
+     "yanlisNeden": "Muhasebe yetkilisi ödemeyi yapar, emri imzalamaz.",
+     "anlat": [
+      "**Ödenek Kuralları**\n\n• **Harcama talimatı (md. 32)**: Harcama, harcama yetkilisinin talimatıyla başlar\n• **Ödeme emri belgesi (md. 33)**: Gerçekleştirme görevlisi hazırlar, **harcama yetkilisi imzalar**\n• **Kullanılmayan ödenek (md. 20)**: Yıl sonunda **iptal edilir** (kamu zararı sayılmaz)\n• **Ödenek aktarma (md. 21)**: Kendi bütçesi içinde, aktarılan tertip ödeneğinin **yüzde yirmisine** kadar; **personel giderlerinden** aktarma yapılamaz"
+     ]
+    },
+    {
+     "id": "q12",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'nda kamu zararının belirlenmesinde esas alınacak durumlar sayılmıştır.",
+     "soru": "Hangisi bu durumlardan biri değildir?",
+     "dogru": "Ödeneğin yıl sonunda kullanılmadan kalması",
+     "yanlis": "Mevzuatında öngörülmediği hâlde ödeme yapılması",
+     "dogruSolda": true,
+     "tabela": "Ödenek Kuralları",
+     "aciklama": "Fazla ödeme, mal alınmadan ödeme, rayiç bedelden yüksek fiyatla alım ve mevzuatta öngörülmeyen ödeme kamu zararı sayılır. Ödeneğin kullanılmadan kalması kamu zararı değildir.",
+     "yanlisNeden": "Mevzuatta olmayan ödeme kamu zararıdır."
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Ödenek Kuralları",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q14",
+     "olay": "Bir ilçe millî eğitim müdürlüğünün bütçesinde, yıl sonunda kullanılmamış ödenek kalmıştır.",
+     "soru": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre cari yılda kullanılmayan bütçe ödenekleri ile ilgili hangisi doğrudur?",
+     "dogru": "Yıl sonunda iptal edilir",
+     "yanlis": "İki yıl süreyle saklanır",
+     "dogruSolda": false,
+     "tabela": "Yıl sonunda iptal edilir",
+     "aciklama": "Cari yılda kullanılmayan ödenekler yıl sonunda iptal edilir.",
+     "yanlisNeden": "Saklama diye bir uygulama yoktur."
+    },
+    {
+     "id": "q18",
+     "olay": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre merkezî yönetim kapsamındaki bir kamu idaresinin, kendi bütçesi içinde aktarma yapılacak tertipteki ödeneğe yapabileceği ödenek aktarmasının üst sınırı hangisidir?",
+     "soru": "",
+     "dogru": "20",
+     "yanlis": "10",
+     "dogruSolda": false,
+     "tabela": "20",
+     "aciklama": "Kamu idareleri aktarma yapılacak tertipteki ödeneğin yüzde yirmisine kadar kendi bütçeleri içinde ödenek aktarması yapabilir.",
+     "yanlisNeden": "Yüzde 10 değil."
+    },
+    {
+     "id": "q19",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre aşağıdaki tertiplerden hangisinden diğer tertiplere ödenek aktarılamaz?",
+     "soru": "",
+     "dogru": "Personel giderleri",
+     "yanlis": "Sermaye giderleri",
+     "dogruSolda": false,
+     "tabela": "Personel giderleri",
+     "aciklama": "Personel giderleri tertiplerinden, aktarma yapılmış tertiplerden ve yedek ödenekten aktarma yapılmış tertiplerden diğer tertiplere ödenek aktarılamaz.",
+     "yanlisNeden": "Sermaye giderlerinden aktarma mümkündür."
+    },
+    {
+     "id": "q38",
+     "olay": "I. Harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez.\nII. Personel giderlerinden ödenek aktarılabilir.\nIII. Millî Eğitim Bakanlığı genel bütçeli bir idaredir.",
+     "soru": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre yukarıdaki ifadelerden hangileri doğrudur?",
+     "dogru": "I ve III",
+     "yanlis": "II ve III",
+     "dogruSolda": false,
+     "tabela": "Ödenek Kuralları",
+     "aciklama": "Ödenek aktarma %20'ye kadar yapılabilir ama personel giderlerinden aktarma yapılamaz."
+    },
+    {
+     "id": "q20",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre yüklenmeye ilişkin hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Yüklenme süresi mali yılla sınırlıdır",
+     "yanlis": "Yüklenmeye yalnız muhasebe yetkilisi girebilir",
+     "dogruSolda": false,
+     "tabela": "Ödenek Kuralları",
+     "aciklama": "Bütçede yeterli ödeneği olmayan işler için yüklenmeye girişilemez; yüklenme süresi mali yılla sınırlıdır; yüklenilen tutarın ödeneği saklı tutulur.",
+     "yanlisNeden": "Yüklenmeye harcama yetkilisi girer.",
+     "anlat": [
+      "**Ödenek Kuralları**\n\n• **Ödenek gönderme (md. 22)**: Merkez, il ve ilçeye **ödenek gönderme belgesi** ile gönderir\n• **Yedek ödenek (md. 23)**: Genel bütçe ödeneklerinin **yüzde ikisine** kadar; aktarma yetkisi Cumhurbaşkanında\n• **Örtülü ödenek (md. 24)**: Cumhurbaşkanı ve ailesinin kişisel harcamalarında, siyasi parti ihtiyaçlarında **kullanılamaz**\n• **Yüklenme (md. 26)**: Ödeneği olmayan işe girişilemez; süre **mali yılla sınırlı**"
+     ]
+    },
+    {
+     "id": "q23",
+     "olay": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre bütçede öngörülmeyen hizmetler için genel bütçe ödeneklerine konulabilecek yedek ödeneğin üst sınırı hangisidir?",
+     "soru": "",
+     "dogru": "Yüzde iki",
+     "yanlis": "Yüzde yirmi",
+     "dogruSolda": true,
+     "tabela": "Yüzde iki",
+     "aciklama": "Genel bütçe ödeneklerinin yüzde ikisine kadar yedek ödenek konulabilir; bu ödenekten aktarma yapmaya Cumhurbaşkanı yetkilidir.",
+     "yanlisNeden": "Yüzde yirmi kurum içi aktarma sınırıdır."
+    },
+    {
+     "id": "q24",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre örtülü ödenekle ilgili hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Cumhurbaşkanının ve ailesinin kişisel harcamalarında kullanılabilir.",
+     "yanlis": "Siyasi partilerin idare ve propaganda ihtiyaçlarında kullanılamaz.",
+     "dogruSolda": false,
+     "tabela": "Ödenek Kuralları",
+     "aciklama": "Örtülü ödenek; Cumhurbaşkanının ve ailesinin kişisel harcamaları ile siyasi partilerin idare, propaganda ve seçim ihtiyaçlarında kullanılamaz.",
+     "yanlisNeden": "İdare ve propaganda ihtiyacında kullanılamaması doğrudur."
+    }
+   ]
+  },
+  {
+   "id": "y5",
+   "ad": "5. Ödenek Kuralları (2)",
+   "alt": "Kapsam ve Bütçenin Yolculuğu",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q26",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre merkez teşkilatındaki harcama yetkilileri, il ve ilçe gibi merkez dışı birimlere ödeneği aşağıdaki belgelerden hangisiyle gönderir?",
+     "soru": "",
+     "dogru": "Ödenek gönderme belgesi",
+     "yanlis": "Ödeme emri belgesi",
+     "dogruSolda": false,
+     "tabela": "Ödenek gönderme belgesi",
+     "aciklama": "Merkez teşkilatı harcama yetkilileri, merkez dışı birimlere ödenek gönderme belgesi düzenleyerek ödenek gönderir.",
+     "yanlisNeden": "Ödeme emri belgesi ödeme içindir."
+    },
+    {
+     "id": "q21",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre ertesi yıla geçen yüklenmelerde \"ödeneklerin yüzde ellisi\" sınırı, bazı işler için Millî Eğitim Bakanlığında aranmaz.",
+     "soru": "Bu işler hangisinde doğru olarak verilmiştir?",
+     "dogru": "Taşıma ve temizlik hizmetleri",
+     "yanlis": "Bilgisayar alımları",
+     "dogruSolda": true,
+     "tabela": "Ödenek Kuralları",
+     "aciklama": "Süreli yayın alımı, taşıma, koruma ve güvenlik, temizlik ve yemek hizmetleri için yüzde elli sınırı Millî Eğitim Bakanlığı için aranmaz.",
+     "yanlisNeden": "Bilgisayar alımı istisna değildir.",
+     "anlat": [
+      "**Ödenek Kuralları**\n\n• **Ertesi yıla geçen yüklenme (md. 27)**: Yüzde elli sınırı **MEB için** taşıma, temizlik, güvenlik, yemek ve süreli yayın alımında aranmaz\n**Sakın düşme:** Yıl sonunda harcanmadan kalan ödenek **iptal edilir**, ertesi yıla devretmez. Ertesi yıla devreden, **şartlı bağıştan** kalan tutardır."
+     ]
+    },
+    {
+     "id": "q36",
+     "olay": "Yıl sonunda harcanmadan kalan ödenek için 5018 sayılı Kanun'a göre hangisi doğrudur?",
+     "soru": "",
+     "dogru": "İptal edilir",
+     "yanlis": "Ertesi yıla devreder",
+     "dogruSolda": true,
+     "tabela": "İptal edilir",
+     "aciklama": "Kullanılmayan ödenek iptal edilir; ertesi yıla devreden şartlı bağıştan kalan tutardır."
+    },
+    {
+     "id": "q31",
+     "olay": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre merkezî yönetim bütçe kanunu teklifinin TBMM'ye sunulması gereken zaman hangisidir?",
+     "soru": "",
+     "dogru": "Mali yıl başından en az 75 gün önce",
+     "yanlis": "Mali yıl başından en az 45 gün önce",
+     "dogruSolda": true,
+     "tabela": "Kapsam ve Bütçenin Yolculuğu",
+     "aciklama": "Eylülün ilk haftası orta vadeli programın tarihidir; altı ay kesin hesabın süresidir. Bütçe teklifi yıl başından en az 75 gün önce sunulur.",
+     "yanlisNeden": "Sayı değiştirildi: 75 yerine 45 yazılmış.",
+     "anlat": [
+      "**Kapsam ve Bütçenin Yolculuğu**\n\n• **Kapsam (md. 2):** Kanun **genel yönetim** kapsamındaki kamu idarelerini kapsar. Genel yönetim üç parçadır: **merkezî yönetim** idareleri, **sosyal güvenlik kurumları** ve **mahalli idareler**.\n• **Orta vadeli program (md. 16)**: En geç **eylülün ilk haftası** sonuna kadar Cumhurbaşkanınca onaylanıp yayımlanır; bütçe süreci bununla başlar",
+      "**Kapsam ve Bütçenin Yolculuğu**\n\n• **Orta vadeli mali plan (md. 16)**: En geç **15 eylüle** kadar yayımlanır; gelecek üç yılın gelir-gider tahmini ve idarelerin **ödenek teklif tavanları** buradadır\n• **Bütçe kanunu teklifi (md. 18)**: Cumhurbaşkanı, mali yıl başından en az **75 gün önce** TBMM'ye sunar\n• **Kesin hesap kanunu teklifi**: Mali yıl bittikten sonra en geç **altı ay** içinde Cumhurbaşkanınca TBMM'ye sunulur"
+     ]
+    },
+    {
+     "id": "q32",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre kamu idarelerinin ödenek teklif tavanları aşağıdaki belgelerden hangisinde yer alır?",
+     "soru": "",
+     "dogru": "Orta vadeli mali plan",
+     "yanlis": "Orta vadeli program",
+     "dogruSolda": false,
+     "tabela": "Orta vadeli mali plan",
+     "aciklama": "Orta vadeli program makro hedefleri verir; idarelerin ödenek teklif tavanları orta vadeli mali planda yer alır.",
+     "yanlisNeden": "Tek kelime eksiltildi: \"Mali\" kelimesi atılınca makro hedefleri veren başka bir belge oluyor."
+    },
+    {
+     "id": "q33",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre genel uygunluk bildirimini Türkiye Büyük Millet Meclisine sunan hangisidir?",
+     "soru": "",
+     "dogru": "Sayıştay",
+     "yanlis": "Cumhurbaşkanı",
+     "dogruSolda": true,
+     "tabela": "Sayıştay",
+     "aciklama": "Kesin hesap teklifini Cumhurbaşkanı sunar; genel uygunluk bildirimini ise dış denetimi yapan Sayıştay, teklif sunulduktan sonra 75 gün içinde TBMM'ye verir.",
+     "yanlisNeden": "Rol karıştırıldı: Cumhurbaşkanı kesin hesap teklifini sunar; bildirimi vermez.",
+     "anlat": [
+      "**Kapsam ve Bütçenin Yolculuğu**\n\n• **Genel uygunluk bildirimi**: **Sayıştay**, kesin hesap teklifi sunulduktan sonra **75 gün** içinde TBMM'ye verir\n**Sakın düşme:** İki tane 75 gün var. Bütçe teklifi yıl başından **75 gün önce**, Sayıştay'ın genel uygunluk bildirimi kesin hesaptan **75 gün sonra**."
+     ]
+    },
+    {
+     "id": "q37",
+     "olay": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre bütçe kanunu teklifinin Cumhurbaşkanınca TBMM'ye mali yılbaşından en az ne kadar önce sunulması gerektiği hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "75 gün",
+     "yanlis": "90 gün",
+     "dogruSolda": true,
+     "tabela": "75 gün",
+     "aciklama": "İki tane 75 gün var: bütçe teklifi yıl başından 75 gün önce, Sayıştay bildirimi kesin hesaptan 75 gün sonra."
+    }
+   ]
+  },
+  {
+   "id": "y6",
+   "ad": "6. Kapsam ve Bütçenin Yolculuğu",
+   "alt": "Bakanlar, Geçici Bütçe ve Hesap Dönemi",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q06",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre muhasebe yetkilisi, ödeme aşamasında belirli hususları kontrol etmekle yükümlüdür.",
+     "soru": "Hangisi bu hususlardan biri değildir?",
+     "dogru": "Alınan malın piyasa fiyatına uygunluğu",
+     "yanlis": "Hak sahibinin kimliğine ilişkin bilgiler",
+     "dogruSolda": true,
+     "tabela": "Kapsam ve Bütçenin Yolculuğu",
+     "aciklama": "Muhasebe yetkilisi; yetkililerin imzasını, mevzuatta sayılan belgelerin tamlığını, maddi hatayı ve hak sahibinin kimliğini kontrol eder. Malın fiyatının uygunluğu onun kontrol alanında değildir.",
+     "yanlisNeden": "Hak sahibinin kimliğine bakar.",
+     "anlat": [
+      "**Kapsam ve Bütçenin Yolculuğu**\n\n• **Muhasebe yetkilisinin kontrolü:** Yetkililerin imzası, belgelerin tamlığı, maddi hata ve hak sahibinin kimliği. Alınan malın **piyasa fiyatına uygunluğu** onun kontrol alanında **değildir**.\n• 5018'de esas olan **saydamlık**tır; \"gizlilik\" bir ilke değildir."
+     ]
+    },
+    {
+     "id": "q29",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre muhasebe yetkilisinin ödeme öncesinde kontrol etmekle yükümlü olduğu hususlar hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "Ödeme belgelerinin tamlığını, imzaları ve maddi hata olup olmadığını",
+     "yanlis": "Ödeme belgelerinin tamlığını ve harcamanın yerindeliğini",
+     "dogruSolda": false,
+     "tabela": "Kapsam ve Bütçenin Yolculuğu",
+     "aciklama": "Harcamanın yerindeliği harcama yetkilisinin işidir; muhasebe yetkilisi belgelerin tamlığına, imzaya ve maddi hataya bakar.",
+     "yanlisNeden": "Doğru ile yanlış birleştirildi: Belge tamlığı doğru, yerindelik yanlış."
+    },
+    {
+     "id": "q30",
+     "olay": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu, kamu kaynaklarının yönetiminde belirli temel ilkeleri esas almaktadır.",
+     "soru": "Hangisi bu Kanun'un temel ilkelerinden biri değildir?",
+     "dogru": "Gizlilik",
+     "yanlis": "Ekonomiklik",
+     "dogruSolda": false,
+     "tabela": "Gizlilik",
+     "aciklama": "Gizlilik bir ilke değildir; kamu malî yönetiminde esas olan saydamlıktır.",
+     "yanlisNeden": "Doğru bilgi: Ekonomiklik temel ilkedir."
+    },
+    {
+     "id": "q41",
+     "olay": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre Yükseköğretim Kurulu, Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı ve üniversiteler için bakan sorumluluğu hangisine aittir?",
+     "soru": "",
+     "dogru": "Millî Eğitim Bakanı",
+     "yanlis": "Hazine ve Maliye Bakanı",
+     "dogruSolda": true,
+     "tabela": "Millî Eğitim Bakanı",
+     "aciklama": "5018 md. 10'a göre bu kurumlar için sorumluluk Millî Eğitim Bakanına aittir.",
+     "yanlisNeden": "Hazine ve Maliye Bakanı bütçeyi hazırlar; bu kurumların sorumlu bakanı değildir.",
+     "anlat": [
+      "**Bakanlar, Geçici Bütçe ve Hesap Dönemi**\n\n• **Bakanların sorumluluğu (md. 10)**: Bakanlar, kaynakların etkili, ekonomik ve verimli kullanılmasından, hukuki ve mali konulardan **Cumhurbaşkanına karşı** sorumludur. **YÖK, ÖSYM, üniversiteler** ve yüksek teknoloji enstitüleri için bu sorumluluk **Millî Eğitim Bakanına**, mahallî idareler için **Çevre ve Şehircilik Bakanına** aittir"
+     ]
+    },
+    {
+     "id": "q42",
+     "olay": "5018 sayılı Kanun'a göre merkezî yönetim bütçe kanununun süresinde yürürlüğe konulamaması hâlinde yapılacak işlem hangisidir?",
+     "soru": "",
+     "dogru": "Geçici bütçe kanunu çıkarılır",
+     "yanlis": "Kesin hesap kanunu uygulanır",
+     "dogruSolda": false,
+     "tabela": "Bakanlar, Geçici Bütçe",
+     "aciklama": "Bütçe süresinde yürürlüğe konamazsa geçici bütçe kanunu çıkarılır (md. 19).",
+     "yanlisNeden": "Kesin hesap, yılın uygulama sonuçlarını onaylar; bütçe yerine geçmez.",
+     "anlat": [
+      "**Bakanlar, Geçici Bütçe ve Hesap Dönemi**\n\n• **Bütçenin görüşülmesi (md. 19)**: TBMM bütçeyi görüşür ve oylar; bütçe kanunu **mali yıl başından önce** Resmî Gazete'de yayımlanır. Kamu yatırım programı bütçe kanunu yürürlüğe girdikten sonra **15 gün** içinde Cumhurbaşkanı kararıyla yayımlanır",
+      "**Bakanlar, Geçici Bütçe ve Hesap Dönemi**\n\n• **Geçici bütçe (md. 19)**: Bütçe kanunu süresinde yürürlüğe konamazsa **geçici bütçe kanunu** çıkarılır; ödenekler bir önceki yılın başlangıç ödeneklerinin belirli bir oranı esas alınarak belirlenir\n• **Gelecek yıllara yaygın yüklenme (md. 28)**: Bir mali yıl içinde tamamlanamayan **yatırım projeleri** için birkaç yıla yayılan yüklenmeye girişilebilir"
+     ]
+    },
+    {
+     "id": "q43",
+     "olay": "5018 sayılı Kanun'a göre ödeme emri belgesine bağlandığı hâlde ödenemeyen ve emanet hesaplarına alınan tutarlar, malın alındığı veya hizmetin yapıldığı mali yılı izleyen hangi sürenin sonuna kadar talep edilmezse bütçeye gelir kaydedilir?",
+     "soru": "",
+     "dogru": "Beşinci yıl",
+     "yanlis": "Birinci yıl",
+     "dogruSolda": false,
+     "tabela": "Beşinci yıl",
+     "aciklama": "Beşinci yılın sonuna kadar talep edilmeyen emanet tutarları bütçeye gelir kaydedilir (md. 34).",
+     "yanlisNeden": "ve C) Kanunda böyle bir süre yoktur.",
+     "anlat": [
+      "**Bakanlar, Geçici Bütçe ve Hesap Dönemi**\n\n• **Ödenemeyen giderler (md. 34)**: Ödeme emrine bağlanıp ödenemeyen tutar bütçeye gider yazılır, **emanet hesabına** alınır. Malın alındığı ya da hizmetin yapıldığı yılı izleyen **beşinci yılın sonuna** kadar istenmezse bütçeye **gelir** kaydedilir; bundan sonra ancak **mahkeme kararıyla** ödenir"
+     ]
+    },
+    {
+     "id": "q44",
+     "olay": "5018 sayılı Kanun'a göre mali yılın bitimine kadar fiilen yapılmış olan ödemelerden mahsup edilemeyenlerin mahsup işlemleri, mali yılın bitimini izleyen hangi süre içinde yapılabilir?",
+     "soru": "",
+     "dogru": "Bir ay",
+     "yanlis": "İki ay",
+     "dogruSolda": true,
+     "tabela": "Bir ay",
+     "aciklama": "Mahsup işlemleri mali yılın bitimini izleyen bir ay içinde yapılabilir (md. 51).",
+     "yanlisNeden": "İki ay, diğer işlemler için yapılabilecek uzatmanın üst sınırıdır.",
+     "anlat": [
+      "**Bakanlar, Geçici Bütçe ve Hesap Dönemi**\n\n• **Mahsup dönemi (md. 51)**: Hesaplar **mali yıl** esasına göre tutulur. Yıl bitmeden yapılıp mahsup edilemeyen ödemeler, yılı izleyen **1 ay** içinde mahsup edilir. Zorunlu hâlde Hazine ve Maliye Bakanlığı bu süreyi bütçe giderleri için **1 ay**, diğer işlemler için **2 ay** uzatabilir",
+      "**Bakanlar, Geçici Bütçe ve Hesap Dönemi**\n\n**Sakın düşme:** Bakanlar Cumhurbaşkanına karşı sorumludur, TBMM'ye değil. Üniversitelerin, YÖK'ün ve ÖSYM'nin mali sorumluluğu ise Millî Eğitim Bakanındadır; \"Hazine ve Maliye Bakanı\" şıkkına kanma.\n**Bak hocam:** Emanetteki para **5 yıl** bekler, sonra bütçeye gelir yazılır. Mahsup için tanınan süre ise yılı izleyen **1 ay**dır. İkisini karıştırma."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": [
+  {
+   "id": "e-1owtjwo",
+   "olay": "Bütçenin ve faaliyet raporunun yayımlanması 5018'in hangi ilkesidir?",
+   "soru": "",
+   "dogru": "Mali saydamlık",
+   "yanlis": "Hesap verebilirlik",
+   "dogruSolda": true,
+   "tabela": "Mali saydamlık",
+   "aciklama": "Kamuoyu zamanında bilgilendirilir. \"Gizlilik\" 5018'de ilke değildir.",
+   "kart": "1owtjwo"
+  },
+  {
+   "id": "e-k3z66",
+   "olay": "Kaynağı kullanan yetkilinin hukuka uygun kullanımdan sorumlu olması hangi ilkedir?",
+   "soru": "",
+   "dogru": "Hesap verebilirlik",
+   "yanlis": "Mali saydamlık",
+   "dogruSolda": true,
+   "tabela": "Hesap verebilirlik",
+   "aciklama": "Yetkili hesap verir. Saydamlık ile karıştırma.",
+   "kart": "k3z66"
+  },
+  {
+   "id": "e-1kvh7k7",
+   "olay": "Stratejik plan ve performans esaslı bütçe hangi ilkenin aracıdır?",
+   "soru": "",
+   "dogru": "Planlama",
+   "yanlis": "Mali saydamlık",
+   "dogruSolda": false,
+   "tabela": "Planlama",
+   "aciklama": "Yıl sonunda faaliyet raporu hazırlanır. Stratejik plan katılımcı yöntemle hazırlanır.",
+   "kart": "1kvh7k7"
+  },
+  {
+   "id": "e-1p1pf8p",
+   "olay": "İl özel idaresinde üst yönetici kimdir?",
+   "soru": "",
+   "dogru": "Vali",
+   "yanlis": "Belediye başkanı",
+   "dogruSolda": false,
+   "tabela": "Vali",
+   "aciklama": "Belediyede belediye başkanı; Bakan ya da Cumhurbaşkanına karşı sorumludur. İdare faaliyet raporunu üst yönetici hazırlar.",
+   "kart": "1p1pf8p"
+  },
+  {
+   "id": "e-vq9cwg",
+   "olay": "Harcama talimatı veren ve ödeme emrini imzalayan kimdir?",
+   "soru": "",
+   "dogru": "Harcama yetkilisi",
+   "yanlis": "Muhasebe yetkilisi",
+   "dogruSolda": false,
+   "tabela": "Harcama yetkilisi",
+   "aciklama": "Ödenek tahsis edilen birimin en üst yöneticisidir; birim faaliyet raporunu hazırlar. Okul müdürü genellikle gerçekleştirme görevlisidir.",
+   "kart": "vq9cwg"
+  },
+  {
+   "id": "e-1hse24f",
+   "olay": "Ödeme emri belgesini hazırlayan kimdir?",
+   "soru": "",
+   "dogru": "Gerçekleştirme görevlisi",
+   "yanlis": "Muhasebe yetkilisi",
+   "dogruSolda": false,
+   "tabela": "Gerçekleştirme görevlisi",
+   "aciklama": "Talimatla işi yaptırır, belgeyi hazırlar. İmzalayan harcama yetkilisidir.",
+   "kart": "1hse24f"
+  },
+  {
+   "id": "e-17zxow9",
+   "olay": "Hangisi muhasebe yetkilisinin kontrolünde değildir?",
+   "soru": "",
+   "dogru": "Alınan malın piyasa fiyatına uygunluğu",
+   "yanlis": "Hak sahibinin kimliği",
+   "dogruSolda": false,
+   "tabela": "5018: Temel İlkeler ve Mali",
+   "aciklama": "İmza, belge tamlığı, maddi hata ve hak sahibi kimliğini kontrol eder, ödemeyi yapar. Piyasa fiyatına uygunluk onun kontrolünde değildir.",
+   "kart": "17zxow9"
+  },
+  {
+   "id": "e-190hpdy",
+   "olay": "Harcama yetkilisi aynı zamanda muhasebe yetkilisi olabilir mi?",
+   "soru": "",
+   "dogru": "Olamaz; görevler ayrılığı",
+   "yanlis": "Küçük birimlerde olabilir",
+   "dogruSolda": true,
+   "tabela": "Olamaz; görevler ayrılığı",
+   "aciklama": "Hata ve usulsüzlüğü önlemek içindir. Aynı kişi hem talimat verip hem ödeyemez.",
+   "kart": "190hpdy"
+  },
+  {
+   "id": "e-1pp1ts5",
+   "olay": "Okul-aile birliği gelirleri hangi kurala göre yönetilir?",
+   "soru": "",
+   "dogru": "OAB Yönetmeliğine göre; 5018'deki genel bütçe ödeneği değildir",
+   "yanlis": "5018'e göre, harcama yetkilisi müdürdür",
+   "dogruSolda": false,
+   "tabela": "5018: Temel İlkeler ve Mali",
+   "aciklama": "Okul-aile birliği geliri ayrıdır. Harcama yetkilisi kuralı uygulanmaz.",
+   "kart": "1pp1ts5"
+  },
+  {
+   "id": "e-126xppq",
+   "olay": "Millî Eğitim Bakanlığı hangi tür bütçeye sahiptir?",
+   "soru": "",
+   "dogru": "Genel bütçe (I sayılı cetvel)",
+   "yanlis": "Özel bütçe (II)",
+   "dogruSolda": true,
+   "tabela": "5018: Temel İlkeler ve Mali",
+   "aciklama": "Üç tür vardır. Özel bütçeli değildir.",
+   "kart": "126xppq"
+  },
+  {
+   "id": "e-xnaahe",
+   "olay": "Belirli bir gelirin belirli bir gidere ayrılmaması hangi bütçe ilkesidir?",
+   "soru": "",
+   "dogru": "Ademitahsis",
+   "yanlis": "Önceden izin",
+   "dogruSolda": true,
+   "tabela": "Ademitahsis",
+   "aciklama": "Bütçe ilkesidir. Gayri safilik brüt göstermektir.",
+   "kart": "xnaahe"
+  },
+  {
+   "id": "e-kq19hk",
+   "olay": "Gelir ve giderlerin birbirinden düşülmeden brüt gösterilmesi hangi ilkedir?",
+   "soru": "",
+   "dogru": "Gayri safilik",
+   "yanlis": "Ademitahsis",
+   "dogruSolda": true,
+   "tabela": "Gayri safilik",
+   "aciklama": "Brüt gösterilir. Ademitahsis ile karıştırma.",
+   "kart": "kq19hk"
+  },
+  {
+   "id": "e-1y4b7t0",
+   "olay": "Bütçenin yıl başlamadan TBMM'ce kabul edilmesi hangi ilkedir?",
+   "soru": "",
+   "dogru": "Önceden izin",
+   "yanlis": "Genellik",
+   "dogruSolda": true,
+   "tabela": "Önceden izin",
+   "aciklama": "Kabul edilmeden uygulanmaz. Birlik ve genellik hepsinin bütçede olmasıdır.",
+   "kart": "1y4b7t0"
+  },
+  {
+   "id": "e-hdalrc",
+   "olay": "Yıl sonunda kullanılmayan ödenek ne olur?",
+   "soru": "",
+   "dogru": "İptal edilir",
+   "yanlis": "Kamu zararı sayılır",
+   "dogruSolda": false,
+   "tabela": "İptal edilir",
+   "aciklama": "Kamu zararı sayılmaz. Devreden yalnız şartlı bağıştır.",
+   "kart": "hdalrc"
+  },
+  {
+   "id": "e-1a62kbf",
+   "olay": "Bir tertipten diğerine ödenek aktarma sınırı nedir?",
+   "soru": "",
+   "dogru": "Tertip ödeneğinin yüzde 20'si",
+   "yanlis": "Yüzde 50",
+   "dogruSolda": false,
+   "tabela": "5018: Temel İlkeler ve Mali",
+   "aciklama": "Personel giderinden aktarma yapılmaz. Yüzde 2 yedek ödenektir.",
+   "kart": "1a62kbf"
+  },
+  {
+   "id": "e-1bbmn80",
+   "olay": "Yedek ödenek genel bütçenin yüzde kaçıdır?",
+   "soru": "",
+   "dogru": "Yüzde 2",
+   "yanlis": "Yüzde 5",
+   "dogruSolda": true,
+   "tabela": "Yüzde 2",
+   "aciklama": "Aktarma yetkisi Cumhurbaşkanındadır. Yüzde 20 aktarma sınırıdır.",
+   "kart": "1bbmn80"
+  },
+  {
+   "id": "e-12eo0xa",
+   "olay": "Örtülü ödenek hangisi için kullanılamaz?",
+   "soru": "",
+   "dogru": "Siyasi partinin ihtiyacı",
+   "yanlis": "Devletin gizli hizmetleri",
+   "dogruSolda": true,
+   "tabela": "Siyasi partinin ihtiyacı",
+   "aciklama": "md. 24: Cumhurbaşkanı ve ailesinin kişisel harcamasında da kullanılamaz. Tamamen serbest değildir.",
+   "kart": "12eo0xa"
+  },
+  {
+   "id": "e-1twxv85",
+   "olay": "Ödeneği olmayan bir işe girişilebilir mi?",
+   "soru": "",
+   "dogru": "Girişilemez; yüklenme mali yılla sınırlıdır",
+   "yanlis": "Girişilir, ertesi yıl ödenir",
+   "dogruSolda": true,
+   "tabela": "5018: Temel İlkeler ve Mali",
+   "aciklama": "MEB taşıma, temizlik, güvenlik ve yemekte yüzde 50 sınırı aranmaz. Ertesi yıla serbest yüklenme olmaz.",
+   "kart": "1twxv85"
+  },
+  {
+   "id": "e-1imrte",
+   "olay": "Orta vadeli program ne zamana kadar yayımlanır?",
+   "soru": "",
+   "dogru": "Eylülün ilk haftası sonuna kadar",
+   "yanlis": "Yılbaşından 75 gün önce",
+   "dogruSolda": false,
+   "tabela": "5018: Temel İlkeler ve Mali",
+   "aciklama": "Cumhurbaşkanı onaylar. Mali plan 15 Eylül'dür.",
+   "kart": "1imrte"
+  },
+  {
+   "id": "e-13pz04i",
+   "olay": "Orta vadeli mali plan ne zaman yayımlanır?",
+   "soru": "",
+   "dogru": "15 Eylül",
+   "yanlis": "1 Ekim",
+   "dogruSolda": false,
+   "tabela": "15 Eylül",
+   "aciklama": "Ödenek teklif tavanlarını içerir. Program ile karıştırma.",
+   "kart": "13pz04i"
+  },
+  {
+   "id": "e-3od569",
+   "olay": "Bütçe teklifi TBMM'ye ne zaman sunulur?",
+   "soru": "",
+   "dogru": "Yılbaşından en az 75 gün önce",
+   "yanlis": "60 gün önce",
+   "dogruSolda": true,
+   "tabela": "5018: Temel İlkeler ve Mali",
+   "aciklama": "Cumhurbaşkanı sunar. İkinci 75 gün Sayıştay'ındır.",
+   "kart": "3od569"
+  },
+  {
+   "id": "e-1sktjwu",
+   "olay": "Kesin hesap kanun teklifi en geç ne zaman sunulur?",
+   "soru": "",
+   "dogru": "Yıl bittikten sonra en geç 6 ay",
+   "yanlis": "1 yıl",
+   "dogruSolda": false,
+   "tabela": "5018: Temel İlkeler ve Mali",
+   "aciklama": "Sayıştay genel uygunluk bildirimini 75 gün içinde verir. Bütçenin 75 günü öncedir, Sayıştay'ınki sonradır.",
+   "kart": "1sktjwu"
+  },
+  {
+   "id": "e-1np9dhy",
+   "olay": "5018'e göre bakanlar hukuki ve mali konularda kime karşı sorumludur?",
+   "soru": "",
+   "dogru": "Cumhurbaşkanına",
+   "yanlis": "Sayıştay'a",
+   "dogruSolda": false,
+   "tabela": "Cumhurbaşkanına",
+   "aciklama": "md. 10. TBMM'ye karşı değil.",
+   "kart": "1np9dhy"
+  },
+  {
+   "id": "e-1igu8j",
+   "olay": "Üniversiteler, YÖK ve ÖSYM için 5018'e göre hangi bakan sorumludur?",
+   "soru": "",
+   "dogru": "Millî Eğitim Bakanı",
+   "yanlis": "Hazine ve Maliye Bakanı",
+   "dogruSolda": true,
+   "tabela": "Millî Eğitim Bakanı",
+   "aciklama": "Mahallî idarelerde Çevre ve Şehircilik Bakanıdır. Hazine ve Maliye Bakanı değildir.",
+   "kart": "1igu8j"
+  },
+  {
+   "id": "e-ndeuc7",
+   "olay": "Bütçe yılbaşına yetişmezse ne olur?",
+   "soru": "",
+   "dogru": "Geçici bütçe kanunu çıkarılır",
+   "yanlis": "Eski bütçe kendiliğinden uygulanır",
+   "dogruSolda": true,
+   "tabela": "5018: Temel İlkeler ve Mali",
+   "aciklama": "Ödenekler bir önceki yılın başlangıç ödeneklerinin bir oranıdır. Eski bütçe kendiliğinden uygulanmaz.",
+   "kart": "ndeuc7"
+  },
+  {
+   "id": "e-pxh0z",
+   "olay": "Kamu yatırım programı ne zaman yayımlanır?",
+   "soru": "",
+   "dogru": "Bütçe kanunundan sonra 15 gün içinde",
+   "yanlis": "Yılbaşından 75 gün önce",
+   "dogruSolda": false,
+   "tabela": "5018: Temel İlkeler ve Mali",
+   "aciklama": "Cumhurbaşkanı kararıyla yayımlanır. 75 gün bütçe teklifinin süresidir.",
+   "kart": "pxh0z"
+  },
+  {
+   "id": "e-1szcoy4",
+   "olay": "Birkaç yıl süren yatırım için hangi usul uygulanır?",
+   "soru": "",
+   "dogru": "Gelecek yıllara yaygın yüklenme (md. 28)",
+   "yanlis": "Ertesi yıla serbest yüklenme",
+   "dogruSolda": false,
+   "tabela": "5018: Temel İlkeler ve Mali",
+   "aciklama": "Birden fazla yıl süren işler için. Ertesi yıla geçen yüklenme yüzde 50 ile sınırlıdır.",
+   "kart": "1szcoy4"
+  },
+  {
+   "id": "e-9emv69",
+   "olay": "Hak sahibine ödenemeyen tutar emanette ne kadar bekler?",
+   "soru": "",
+   "dogru": "5. yıl sonuna kadar",
+   "yanlis": "10 yıl",
+   "dogruSolda": true,
+   "tabela": "5. yıl sonuna kadar",
+   "aciklama": "Sonra bütçeye gelir kaydedilir; ancak mahkeme kararıyla ödenir. 1 ay mahsup süresidir.",
+   "kart": "9emv69"
+  },
+  {
+   "id": "e-35tesk",
+   "olay": "Mahsup dönemi ne kadardır?",
+   "soru": "",
+   "dogru": "Yılı izleyen 1 ay",
+   "yanlis": "5 yıl",
+   "dogruSolda": true,
+   "tabela": "Yılı izleyen 1 ay",
+   "aciklama": "Uzatma bütçe giderlerinde 1 ay, diğerlerinde 2 aydır. Emanetin 5 yılıyla karıştırma.",
+   "kart": "35tesk"
+  }
+ ]
+}

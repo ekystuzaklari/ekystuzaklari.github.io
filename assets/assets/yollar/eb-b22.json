@@ -1,0 +1,276 @@
+{
+ "konu": "eb-b22",
+ "ad": "Örgütsel Davranış: Adalet, Vatandaşlık, Bağlılık, Sessizlik, Z Kuramı",
+ "alt": "16 anlatım, 19 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Örgütsel adalet",
+   "alt": "Örgütsel vatandaşlık davranışı",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q10",
+     "olay": "Örgütsel adalet algısının kuramsal temelini oluşturan motivasyon kuramı hangisidir?",
+     "soru": "",
+     "dogru": "Adams'ın eşitlik kuramı",
+     "yanlis": "Vroom'un beklenti kuramı",
+     "dogruSolda": false,
+     "tabela": "Adams'ın eşitlik kuramı",
+     "aciklama": "Çalışanların girdi-çıktı oranlarını karşılaştırdığı Adams'ın eşitlik kuramı örgütsel adaletin temelidir.",
+     "yanlisNeden": "Vroom beklenti-araçsallık-değer zinciridir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Okul yöneticisinin öğretmen davranışını anlamak için kullandığı kavramlar: örgütsel adalet, örgütsel vatandaşlık, örgütsel bağlılık, örgütsel sessizlik, iş doyumu, yetki devri ve Ouchi'nin Z kuramı.",
+      "**Örgütsel adalet**\n\nÇalışanların örgütte kendilerine **adil davranılıp davranılmadığına ilişkin algısıdır**. Temeli Adams'ın **eşitlik kuramı**na dayanır.\n• **Dağıtım adaleti**: Ne sorar?: **Sonuçlar** adil mi? (ödül, ders, nöbet dağılımı); Okul örneği: Ek dersler hakça mı paylaştırıldı?"
+     ]
+    },
+    {
+     "id": "q18",
+     "olay": "Ek ders dağılımının sonucunu hakça bulmayan öğretmenler, örgütsel adaletin hangi boyutunu sorgulamaktadır?",
+     "soru": "",
+     "dogru": "Dağıtım adaleti",
+     "yanlis": "Bilgisel adalet",
+     "dogruSolda": false,
+     "tabela": "Dağıtım adaleti",
+     "aciklama": "Ödül, görev ve kaynakların dağılımının sonucuna ilişkin algı dağıtım adaletidir."
+    },
+    {
+     "id": "q01",
+     "olay": "Bir okul müdürü ek ders dağılımını yaparken uyguladığı ölçütleri önceden duyurmuş ve herkese aynı kuralı uygulamıştır.",
+     "soru": "Müdür örgütsel adaletin daha çok hangi boyutunu gözetmiştir?",
+     "dogru": "İşlem adaleti",
+     "yanlis": "Dağıtım adaleti",
+     "dogruSolda": true,
+     "tabela": "İşlem adaleti",
+     "aciklama": "Karar sürecinin açık, tutarlı ve tarafsız kurallara dayanması işlem (prosedür) adaletidir.",
+     "yanlisNeden": "Dağıtım adaleti sonucun kendisine bakar.",
+     "anlat": [
+      "**Örgütsel adalet**\n\n• **İşlem (prosedür) adaleti**: Ne sorar?: Karar **süreci** adil mi? (tutarlılık, tarafsızlık, itiraz hakkı); Okul örneği: Nöbet listesi açık bir kurala göre mi yapıldı?\n• **Etkileşim adaleti**: Ne sorar?: Kişiye **nasıl davranıldı**? (saygı, nezaket, açıklama yapma); Okul örneği: Karar öğretmene kibarca ve gerekçesiyle mi anlatıldı?"
+     ]
+    },
+    {
+     "id": "q14",
+     "olay": "Müdür, öğretmenin izin talebini reddetmiş; ancak kararın gerekçesini kibarca, saygılı bir dille açıklamıştır.",
+     "soru": "Müdür örgütsel adaletin hangi boyutunu gözetmiştir?",
+     "dogru": "Etkileşim adaleti",
+     "yanlis": "Dağıtım adaleti",
+     "dogruSolda": true,
+     "tabela": "Etkileşim adaleti",
+     "aciklama": "Sonuç olumsuz olduğu için dağıtım, karar verildiği için işlem sanılır; saygılı açıklama etkileşim adaletidir.",
+     "yanlisNeden": "Odak kaydırıldı: Dağıtım adaleti sonucun hakçalığıdır.",
+     "anlat": [
+      "**Örgütsel adalet**\n\nSakın düşme: \"Sonuç\" = **dağıtım**, \"süreç ve kural\" = **işlem**, \"saygı ve iletişim\" = **etkileşim** adaleti. Soru kökünde \"kibar\", \"gerekçesini açıkladı\" görürsen etkileşim."
+     ]
+    },
+    {
+     "id": "q13",
+     "olay": "Örgütsel vatandaşlık davranışı kavramını tanımlayan kuramcı hangisidir?",
+     "soru": "",
+     "dogru": "Organ",
+     "yanlis": "Senge",
+     "dogruSolda": false,
+     "tabela": "Organ",
+     "aciklama": "Örgütsel vatandaşlık davranışı Organ (1988) tarafından tanımlanmıştır.",
+     "yanlisNeden": "Senge öğrenen örgütle bilinir.",
+     "anlat": [
+      "**Örgütsel vatandaşlık davranışı**\n\n**Organ (1988)** tarafından tanımlanmıştır: Çalışanın **görev tanımında yer almayan**, **gönüllü** yaptığı, örgütün **ödül sisteminde doğrudan karşılığı olmayan** ama örgütün etkililiğini artıran davranışlarıdır.\n• **Özgecilik (yardımseverlik)**: Yeni öğretmene ders planında gönüllü yardım etmek\n• **Nezaket**: Kararlardan etkilenecek arkadaşlarını önceden bilgilendirmek"
+     ]
+    },
+    {
+     "id": "q19",
+     "olay": "Bir öğretmenin, kararlardan etkilenecek arkadaşlarını önceden bilgilendirip onlara danışması örgütsel vatandaşlığın hangi boyutudur?",
+     "soru": "",
+     "dogru": "Nezaket",
+     "yanlis": "Özgecilik",
+     "dogruSolda": false,
+     "tabela": "Nezaket",
+     "aciklama": "Başkalarını etkileyebilecek konularda önceden haber vermek ve sorun çıkmasını önlemek nezaket boyutudur."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Örgütsel vatandaşlık davranışı",
+   "alt": "Örgütsel bağlılık",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q09",
+     "olay": "Okulun toplantılarına ve etkinliklerine gönüllü katılan, okulun gelişimini yakından izleyen öğretmen, örgütsel vatandaşlığın hangi boyutunu sergilemektedir?",
+     "soru": "",
+     "dogru": "Sivil erdem",
+     "yanlis": "Vicdanlılık",
+     "dogruSolda": true,
+     "tabela": "Sivil erdem",
+     "aciklama": "Örgütün yönetimine ve yaşamına sorumlu ve gönüllü katılım sivil erdemdir.",
+     "yanlisNeden": "Vicdanlılık kuralların beklenenin üstünde uygulanmasıdır.",
+     "anlat": [
+      "**Örgütsel vatandaşlık davranışı**\n\n• **Centilmenlik (sportmenlik)**: Küçük aksaklıklardan şikâyet etmeden işi sürdürmek\n• **Vicdanlılık (bireysel inisiyatif)**: Mesaiden önce gelip sınıfı hazırlamak, kurallara beklenenin üstünde uymak\n• **Sivil erdem**: Okulun toplantılarına ve etkinliklerine gönüllü katılmak, okulun gelişimini takip etmek"
+     ]
+    },
+    {
+     "id": "q02",
+     "olay": "Hangisi örgütsel vatandaşlık davranışına örnektir?",
+     "soru": "",
+     "dogru": "Öğretmenin görev tanımında olmadığı hâlde yeni gelen öğretmene gönüllü yardım etmesi",
+     "yanlis": "Öğretmenin ek ders ücreti karşılığında kursa girmesi",
+     "dogruSolda": true,
+     "tabela": "Örgütsel vatandaşlık",
+     "aciklama": "Örgütsel vatandaşlık gönüllü, görev tanımı dışı ve ödülsüz davranıştır; diğerleri görev ya da ücretli iştir.",
+     "yanlisNeden": "Ücret karşılığı yapılan iş ödüllüdür.",
+     "anlat": [
+      "**Örgütsel vatandaşlık davranışı**\n\nBak hocam: Örgütsel vatandaşlığın üç anahtar kelimesi: **gönüllü, görev tanımı dışı, ödülsüz.** Ek ders ücreti alarak yapılan iş örgütsel vatandaşlık değildir."
+     ]
+    },
+    {
+     "id": "q11",
+     "olay": "Hangisi düşük iş doyumunun olası sonuçlarından biri değildir?",
+     "soru": "",
+     "dogru": "Örgütsel vatandaşlık davranışının artması",
+     "yanlis": "İşten ayrılma niyetinin artması",
+     "dogruSolda": true,
+     "tabela": "Örgütsel vatandaşlık",
+     "aciklama": "Düşük iş doyumu genellikle gönüllü vatandaşlık davranışlarını azaltır, artırmaz.",
+     "yanlisNeden": "Ayrılma niyetinin artması olası sonuçtur."
+    },
+    {
+     "id": "q15",
+     "olay": "Hangisi örgütsel vatandaşlık davranışının ölçütlerinden biri değildir?",
+     "soru": "",
+     "dogru": "Ücret karşılığında yapılması",
+     "yanlis": "Görev tanımında yer almaması",
+     "dogruSolda": false,
+     "tabela": "Ücret karşılığında yapılması",
+     "aciklama": "Ücret karşılığı yapılan fazladan iş vatandaşlık davranışı sayılmaz.",
+     "yanlisNeden": "Doğru ölçüt: Görev tanımı dışıdır."
+    },
+    {
+     "id": "q03",
+     "olay": "\"Bu okuldan ayrılırsam kıdemimi ve kazanımlarımı kaybederim, o yüzden kalıyorum.\" diyen öğretmen hangi bağlılık türünü yaşamaktadır?",
+     "soru": "",
+     "dogru": "Devam bağlılığı",
+     "yanlis": "Mesleki bağlılık",
+     "dogruSolda": true,
+     "tabela": "Devam bağlılığı",
+     "aciklama": "Ayrılmanın maliyeti nedeniyle örgütte kalma, Allen ve Meyer'in devam bağlılığıdır.",
+     "yanlisNeden": "Mesleki bağlılık modelin üç boyutundan biri değildir.",
+     "anlat": [
+      "**Örgütsel bağlılık**\n\n**Allen ve Meyer'in** üç boyutlu modeli:\n• **Duygusal bağlılık:** Kişi örgütte **istediği için** kalır; örgütü benimser (\"Bu okulu seviyorum\").\n• **Devam bağlılığı:** Kişi örgütte **ihtiyacı olduğu için** kalır; ayrılmanın maliyeti yüksektir (\"Ayrılırsam kıdemimi kaybederim\").\n• **Normatif bağlılık:** Kişi örgütte **kalması gerektiğine inandığı için** kalır; ahlaki yükümlülük duyar (\"Bu okul bana çok emek verdi, bırakamam\")."
+     ]
+    },
+    {
+     "id": "q08",
+     "olay": "\"Bu okul bana çok şey kattı, ayrılmam vefasızlık olur.\" diyen öğretmenin bağlılık türü hangisidir?",
+     "soru": "",
+     "dogru": "Normatif bağlılık",
+     "yanlis": "Duygusal bağlılık",
+     "dogruSolda": false,
+     "tabela": "Normatif bağlılık",
+     "aciklama": "Kalmanın ahlaki bir yükümlülük olduğuna inanmak normatif bağlılıktır.",
+     "yanlisNeden": "Duygusal bağlılık sevgiye dayanır."
+    },
+    {
+     "id": "q17",
+     "olay": "Allen ve Meyer'e göre çalışanın örgütü benimsediği ve \"istediği için\" örgütte kaldığı bağlılık türü hangisidir?",
+     "soru": "",
+     "dogru": "Duygusal bağlılık",
+     "yanlis": "Normatif bağlılık",
+     "dogruSolda": true,
+     "tabela": "Duygusal bağlılık",
+     "aciklama": "Örgüte duygusal yakınlık ve benimseme duygusal bağlılıktır."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Örgütsel bağlılık",
+   "alt": "Örgütsel sessizlik, İş doyumu",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q04",
+     "olay": "Bir öğretmen \"Söylesem de hiçbir şey değişmeyecek.\" düşüncesiyle okul sorunlarını dile getirmemektedir.",
+     "soru": "Bu durum hangisiyle açıklanır?",
+     "dogru": "Kabullenici sessizlik",
+     "yanlis": "Savunmacı sessizlik",
+     "dogruSolda": false,
+     "tabela": "Kabullenici sessizlik",
+     "aciklama": "Değişmeyeceği inancıyla, boyun eğerek susmak kabullenici sessizliktir.",
+     "yanlisNeden": "Savunmacı sessizlik zarar görme korkusuyla susmaktır.",
+     "anlat": [
+      "**Örgütsel bağlılık**\n\nBurada çok kişi yanılıyor: **\"Gitmeye param yetmiyor\"** devam, **\"gitmek ayıp olur\"** normatif, **\"burayı seviyorum\"** duygusal bağlılıktır.",
+      "**Örgütsel sessizlik**\n\nÇalışanların örgütle ilgili sorunlar hakkındaki **bilgi, fikir ve kaygılarını bilinçli olarak dile getirmemesidir** (Morrison ve Milliken, 2000).\n• **Kabullenici sessizlik:** \"Söylesem de bir şey değişmez\" inancıyla susmak.\n• **Savunmacı (korkuya dayalı) sessizlik:** Kendini korumak, zarar görmemek için susmak.\n• **Koruyucu (örgüt yararına) sessizlik:** Örgütü veya başkalarını korumak için gizli bilgiyi paylaşmamak."
+     ]
+    },
+    {
+     "id": "q12",
+     "olay": "Bir öğretmen, okuldaki bir sorunu dile getirirse yöneticilerle arasının bozulacağından ve zarar göreceğinden korktuğu için susmaktadır.",
+     "soru": "Bu davranış hangi sessizlik türüdür?",
+     "dogru": "Savunmacı",
+     "yanlis": "Koruyucu",
+     "dogruSolda": false,
+     "tabela": "Savunmacı",
+     "aciklama": "Kendini korumaya yönelik, korkuya dayalı susma savunmacı sessizliktir.",
+     "yanlisNeden": "Koruyucu sessizlik örgüt ya da başkaları yararına susmaktır."
+    },
+    {
+     "id": "q07",
+     "olay": "Yetki devriyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Yetki devredilir, son sorumluluk devreden yöneticide kalır",
+     "yanlis": "Yetkiyle birlikte sorumluluk da tamamen devredilir",
+     "dogruSolda": false,
+     "tabela": "Yetki devri (delegasyon)",
+     "aciklama": "Yetki devredilir ama sorumluluk devredilmez; devreden yönetici sorumluluğu taşımaya devam eder.",
+     "yanlisNeden": "Sorumluluk tamamen devredilmez.",
+     "anlat": [
+      "**Örgütsel sessizlik**\n\nSakın düşme: **\"Ceza alırım korkusu\"** = savunmacı, **\"Boşuna konuşmam\"** = kabullenici sessizlik. Sessizliğin karşıtı **örgütsel ses (seslilik)** davranışıdır.",
+      "**İş doyumu**\n\nÇalışanın işine ve iş koşullarına ilişkin **duygusal tepkisi, hoşnutluk düzeyidir**. Herzberg'in **güdüleyici** (başarı, takdir, işin kendisi) ve **hijyen** (ücret, çalışma koşulları, yönetim politikası) etkenleriyle ilişkilidir. Düşük iş doyumu **devamsızlık, işten ayrılma niyeti ve tükenmişlikle** ilişkilidir.",
+      "**Yetki devri (delegasyon)**\n\n• Yönetici, karar verme yetkisinin bir kısmını **alt kademeye aktarır**.\n• **Yetki devredilir, sorumluluk devredilmez**: devreden yönetici, son sorumluluğu taşımaya devam eder.\n• Yetki ile sorumluluk **dengeli** olmalı, yetki **açık ve tercihen yazılı** devredilmeli, devralanın **yeterliği** dikkate alınmalıdır."
+     ]
+    },
+    {
+     "id": "q05",
+     "olay": "Japon ve Amerikan yönetim anlayışlarını birleştiren Z kuramını geliştiren kuramcı hangisidir?",
+     "soru": "",
+     "dogru": "Ouchi",
+     "yanlis": "Likert",
+     "dogruSolda": true,
+     "tabela": "Ouchi",
+     "aciklama": "Z kuramı William Ouchi'ye (1981) aittir; X ve Y kuramları McGregor'undur.",
+     "yanlisNeden": "Likert yönetim sistemleriyle bilinir.",
+     "anlat": [
+      "**Z kuramı (William Ouchi, 1981)**\n\n**Japon ve Amerikan yönetim anlayışlarını birleştiren** kuramdır. McGregor'un X ve Y kuramlarının üzerine \"Z\" adıyla kurulmuştur.\n• **İstihdam**: **Uzun süreli** (ömür boyu istihdama yakın)\n• **Karar alma**: **Katılımlı ve uzlaşmacı**\n• **Sorumluluk**: **Bireysel** sorumluluk\n• **Değerlendirme ve yükselme**: **Yavaş** değerlendirme ve yükselme\n• **Kariyer**: **Orta düzeyde uzmanlaşmış** kariyer yolu"
+     ]
+    },
+    {
+     "id": "q06",
+     "olay": "Hangisi Z kuramının özelliklerinden biri değildir?",
+     "soru": "",
+     "dogru": "Hızlı değerlendirme ve yükselme",
+     "yanlis": "Çalışana bütüncül ilgi",
+     "dogruSolda": true,
+     "tabela": "Z kuramı (William Ouchi",
+     "aciklama": "Z kuramında değerlendirme ve yükselme yavaştır; hızlı yükselme Amerikan (A tipi) örgüt özelliğidir.",
+     "yanlisNeden": "Bütüncül ilgi Z kuramının özelliğidir."
+    },
+    {
+     "id": "q16",
+     "olay": "Z kuramıyla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Katılımlı karar ile bireysel sorumluluğu birleştirir",
+     "yanlis": "Kolektif sorumluluğu esas alır ve Amerikan modeliyle aynıdır.",
+     "dogruSolda": true,
+     "tabela": "Z kuramı (William Ouchi",
+     "aciklama": "Z kuramı Japon katılımcılığı ile Amerikan bireysel sorumluluğunu birleştirir; McGregor çeldiricidir.",
+     "yanlisNeden": "Karıştırıldı: Kolektif sorumluluk Japon (J) tipidir; Z bireysel sorumluluk öngörür.",
+     "anlat": [
+      "**Z kuramı (William Ouchi, 1981)**\n\n• **Çalışana ilgi**: **Bütüncül ilgi** (iş dışı yaşamı da önemsenir)\n• **Denetim**: **Örtük, kültüre dayalı** denetim\nBak hocam: Z kuramında **karar katılımlı, sorumluluk bireysel**dir. Japon (A tipi) örgütünde sorumluluk kolektiftir; Z bu noktada Amerikan modelinden bireysel sorumluluğu alır.",
+      "**Z kuramı (William Ouchi, 1981)**\n\nZihin kodu: **Adalet: \"Sonuç dağıtımdır, süreç işlemdir, saygı etkileşimdir.\"** Ek ders saatleri adil mi paylaşıldı (dağıtım), hangi kurala göre paylaşıldı (işlem), kararı sana kibarca anlatan oldu mu (etkileşim)?\n**Vatandaşlık \"Gönüllü-Görev dışı-Ödülsüz.\"**\n**Bağlılık \"İster-Muhtaç-Borçlu\":** Duygusal ister, devam muhtaç, normatif borçlu hisseder.\n**Z \"Uzun, katılımlı, yavaş, bütüncül.\"**"
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

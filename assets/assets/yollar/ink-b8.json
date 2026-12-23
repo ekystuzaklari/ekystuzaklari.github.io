@@ -1,0 +1,428 @@
+{
+ "konu": "ink-b8",
+ "ad": "I. Dünya Savaşı ve Mondros",
+ "alt": "9 anlatım, 33 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Osmanlı'nın Savaştığı Cepheler",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q26",
+     "olay": "Hangisi I. Dünya Savaşı'nın özel (doğrudan) nedenidir?",
+     "soru": "",
+     "dogru": "Avusturya-Macaristan veliahdının öldürülmesi",
+     "yanlis": "İtilaf ve İttifak bloklarının oluşması",
+     "dogruSolda": true,
+     "tabela": "Genel bakış",
+     "aciklama": "Veliahdın öldürülmesi özel nedendir; diğerleri savaşın genel nedenleridir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** I. Dünya Savaşı Osmanlı'nın sonunu getirdi; Mondros Ateşkesi işgallerin kapısını açtı.\n1914 yılında başlayan I. Dünya Savaşı'nın genel sebepleri sömürgecilik yarışı, hammadde-pazar arayışı, silahlanma ve bloklaşmadır (İtilaf ve İttifak Devletleri); özel sebebi ise Avusturya-Macaristan veliahdının bir Sırp milliyetçisi tarafından öldürülmesidir."
+     ]
+    },
+    {
+     "id": "q01",
+     "olay": "Osmanlı Devleti'nin I. Dünya Savaşı'na girmesine yol açan olay hangisidir?",
+     "soru": "",
+     "dogru": "Goben ve Breslav gemilerinin Rus limanlarını bombalaması",
+     "yanlis": "Çanakkale Boğazı'nın kapatılması",
+     "dogruSolda": true,
+     "tabela": "Genel bakış",
+     "aciklama": "Saraybosna suikastı seçilir; o savaşın başlama sebebidir. Osmanlı, Goben ve Breslav gemilerinin Rus limanlarını bombalamasıyla savaşa girdi.",
+     "yanlisNeden": "Yakın olay: Boğazların kapatılması da gerginlik yarattı ama girişi sağlayan bombardımandır.",
+     "anlat": [
+      "**Genel bakış**\n\n• **Osmanlı'nın Savaşa Girişi:** İngiliz donanmasından kaçan iki Alman savaş gemisi (**Goben ve Breslav**) Çanakkale Boğazı'ndan geçerek Osmanlı'ya sığındı. Osmanlı bu gemileri satın aldığını duyurup adlarını **Yavuz ve Midilli** yaptı; gemiler Karadeniz'e açılıp Rus limanlarını (Sivastopol ve Odessa) bombalayınca Osmanlı, Almanya'nın yanında savaşa girdi."
+     ]
+    },
+    {
+     "id": "q20",
+     "olay": "I. Dünya Savaşı'nın başlarında İngiliz donanmasından kaçarak Osmanlı'ya sığınan Goben ve Breslav gemilerine verilen adlar hangisinde birlikte verilmiştir?",
+     "soru": "",
+     "dogru": "Yavuz ve Midilli",
+     "yanlis": "Hamidiye ve Nusret",
+     "dogruSolda": false,
+     "tabela": "Yavuz ve Midilli",
+     "aciklama": "Hamidiye seçilir; o Osmanlı'nın kendi gemisidir. Goben ve Breslav'ın adları Yavuz ve Midilli oldu.",
+     "yanlisNeden": "Çanakkale tuzağı: Nusret mayın gemisidir."
+    },
+    {
+     "id": "q23",
+     "olay": "Osmanlı'nın I. Dünya Savaşı'na girmesine yol açan olay hangisidir?",
+     "soru": "",
+     "dogru": "Yavuz ve Midilli adı verilen gemilerin Rus limanlarını bombalaması",
+     "yanlis": "Avusturya-Macaristan veliahdının öldürülmesi",
+     "dogruSolda": true,
+     "tabela": "Genel bakış",
+     "aciklama": "Veliaht suikastı savaşın genel değil özel sebebidir; Osmanlı'yı savaşa sokan Goben ve Breslav'ın (Yavuz ve Midilli) Rus limanlarını bombalamasıdır."
+    },
+    {
+     "id": "q02",
+     "olay": "Osmanlı Devleti, I. Dünya Savaşı'nda savunma, taarruz ve yardım amaçlı olmak üzere birçok cephede savaşmıştır.",
+     "soru": "Hangisi Osmanlı Devleti'nin bu savaşta açtığı taarruz cephelerindendir?",
+     "dogru": "Kafkas",
+     "yanlis": "Çanakkale",
+     "dogruSolda": true,
+     "tabela": "Kafkas",
+     "aciklama": "Çanakkale en ünlü cephe olduğu için seçilir; ama savunma cephesidir. Osmanlı'nın taarruz cepheleri Kafkas ve Kanal'dır.",
+     "yanlisNeden": "Ün tuzağı: En ünlü ama savunmadır.",
+     "anlat": [
+      "**Osmanlı'nın Savaştığı Cepheler**\n\n1. **Taarruz (Saldırı) Cepheleri:** **Kafkas** (Sarıkamış faciası yaşandı; Mustafa Kemal Muş ve Bitlis'i geri aldı; Rusya Bolşevik İhtilali sonrası Brest-Litovsk Antlaşması ile savaştan çekilip Kars, Ardahan ve Batum'u geri verdi) ve **Kanal** (Süveyş Kanalı'nı alıp İngiltere'nin sömürge yollarını kesmek için açıldı, başarısız olundu)."
+     ]
+    },
+    {
+     "id": "q04",
+     "olay": "Rusya'nın I. Dünya Savaşı'ndan çekilmesiyle imzalanan ve Kars, Ardahan ve Batum'un Osmanlı Devleti'ne geri verildiği antlaşma hangisidir?",
+     "soru": "",
+     "dogru": "Brest-Litovsk",
+     "yanlis": "Sykes-Picot",
+     "dogruSolda": true,
+     "tabela": "Brest-Litovsk",
+     "aciklama": "Mondros seçilir; Kars, Ardahan, Batum'u geri veren 1918 Brest-Litovsk'tur.",
+     "yanlisNeden": "Gizli paylaşım antlaşmasıdır."
+    },
+    {
+     "id": "q07",
+     "olay": "I. Dünya Savaşı'nda Kafkas Cephesi'nde ağır kış koşulları nedeniyle çok sayıda askerin şehit olduğu büyük felaket hangisidir?",
+     "soru": "",
+     "dogru": "Sarıkamış",
+     "yanlis": "Dumlupınar",
+     "dogruSolda": true,
+     "tabela": "Sarıkamış",
+     "aciklama": "Kanal Harekâtı seçilir; Kafkas Cephesi'nin felaketi Enver Paşa'nın yönettiği Sarıkamış harekâtıdır.",
+     "yanlisNeden": "Savaş karıştırıldı: Kurtuluş Savaşı'dır."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Osmanlı'nın Savaştığı Cepheler (2)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q15",
+     "olay": "Mustafa Kemal'in I. Dünya Savaşı sırasında Kafkas Cephesi'nde Ruslardan geri aldığı yerler hangisinde birlikte verilmiştir?",
+     "soru": "",
+     "dogru": "Muş ve Bitlis",
+     "yanlis": "Kars ve Ardahan",
+     "dogruSolda": false,
+     "tabela": "Muş ve Bitlis",
+     "aciklama": "Kars ve Ardahan seçilir; onlar 1918'de Brest-Litovsk ile geri alındı. Mustafa Kemal 1916'da Muş ve Bitlis'i geri aldı.",
+     "yanlisNeden": "Antlaşma karıştırıldı: Brest-Litovsk ile geri alındı."
+    },
+    {
+     "id": "q27",
+     "olay": "I. Dünya Savaşı'nda Rusya'nın Bolşevik İhtilali'nden sonra savaştan çekildiği antlaşmayla Osmanlı Devleti'ne geri verilen yerler hangisidir?",
+     "soru": "",
+     "dogru": "Kars, Ardahan ve Batum",
+     "yanlis": "Edirne ve Kırklareli",
+     "dogruSolda": true,
+     "tabela": "Kars, Ardahan ve Batum",
+     "aciklama": "Brest-Litovsk Antlaşması ile Rusya Kars, Ardahan ve Batum'u geri verdi."
+    },
+    {
+     "id": "q08",
+     "olay": "I. Dünya Savaşı'nda Irak Cephesi'nde İngilizlere karşı kazanılan zafer hangisidir?",
+     "soru": "",
+     "dogru": "Kut'ül-Amare",
+     "yanlis": "Anafartalar",
+     "dogruSolda": true,
+     "tabela": "Kut'ül-Amare",
+     "aciklama": "Sarıkamış seçilir; o Kafkas Cephesi'nin felaketidir. Irak'ta 1916'da Kut'ül-Amare zaferi kazanıldı.",
+     "yanlisNeden": "Cephe karıştırıldı: Çanakkale'dedir.",
+     "anlat": [
+      "**Osmanlı'nın Savaştığı Cepheler**\n\n2. **Savunma Cepheleri:** **Çanakkale** (Kazanılan tek cephedir; savaşın süresi 2 yıl uzadı, Rusya'da Çarlık yıkıldı, Mustafa Kemal tüm yurtta tanındı), **Irak** (Kut'ül-Amare zaferi kazanılsa da cephe kaybedildi), **Hicaz-Yemen** (Fahrettin Paşa – Çöl Kaplanı) ve **Suriye-Filistin** (Mustafa Kemal Yıldırım Orduları Grup Komutanı olarak düşmanı Halep'in kuzeyinde durdurdu)."
+     ]
+    },
+    {
+     "id": "q14",
+     "olay": "Mustafa Kemal'in I. Dünya Savaşı'nda görev yaptığı cepheler hangisinde birlikte verilmiştir?",
+     "soru": "",
+     "dogru": "Çanakkale, Kafkas, Suriye-Filistin",
+     "yanlis": "Çanakkale, Galiçya, Irak",
+     "dogruSolda": true,
+     "tabela": "Osmanlı'nın Savaştığı",
+     "aciklama": "Şıklara Kanal ve Irak cepheleri konur. Mustafa Kemal'in cepheleri Çanakkale, Kafkas ve Suriye-Filistin'dir.",
+     "yanlisNeden": "Bir doğru + iki yanlış."
+    },
+    {
+     "id": "q21",
+     "olay": "I. Dünya Savaşı'nda Osmanlı'nın kazandığı tek cephe hangisidir?",
+     "soru": "",
+     "dogru": "Çanakkale",
+     "yanlis": "Kafkas",
+     "dogruSolda": false,
+     "tabela": "Çanakkale",
+     "aciklama": "Irak'ta Kut'ül-Amare zaferi kazanılsa da cephe kaybedildi; kazanılan tek cephe Çanakkale'dir."
+    },
+    {
+     "id": "q25",
+     "olay": "Mustafa Kemal'in Yıldırım Orduları Grup Komutanı olarak düşmanı Halep'in kuzeyinde durdurduğu cephe hangisidir?",
+     "soru": "",
+     "dogru": "Suriye-Filistin",
+     "yanlis": "Hicaz-Yemen",
+     "dogruSolda": true,
+     "tabela": "Suriye-Filistin",
+     "aciklama": "Suriye-Filistin Cephesi'nde Yıldırım Orduları Grup Komutanıdır; Kafkas'ta Muş ve Bitlis'i geri aldı."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Osmanlı'nın Savaştığı Cepheler (3)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q11",
+     "olay": "Seviye: evet\nMondros Ateşkes Antlaşması'nın bir maddesi, İtilaf Devletleri'ne güvenliklerini tehdit eden bir durumda herhangi bir stratejik noktayı işgal etme hakkı vermiştir.",
+     "soru": "Bu hüküm aşağıdaki maddelerden hangisinde yer alır?",
+     "dogru": "7. madde",
+     "yanlis": "24. madde",
+     "dogruSolda": true,
+     "tabela": "7. madde",
+     "aciklama": "24. madde seçilir; o yalnız altı vilayetle ilgilidir. İşgallerin genel dayanağı 7. maddedir.",
+     "yanlisNeden": "Bölgesel madde: Altı vilayetle sınırlıdır; en çok düşülen şıktır.",
+     "anlat": [
+      "**Osmanlı'nın Savaştığı Cepheler**\n\n3. **Yardım Cepheleri:** Galiçya, Romanya, Makedonya (Sınırlarımız dışında müttefiklerimize yardım amacıyla savaşılan cepheler).\n• **Mondros Ateşkes Antlaşması (30 Ekim 1918):** Bulgaristan savaştan çekilince Almanya ile kara bağlantımız koptu ve Osmanlı ateşkes imzaladı. **7. Madde** Anadolu'yu işgale açık hâle getirdi; **24. Madde** ise Doğu'daki 6 ilde (Vilayet-i Sitte) Ermeni devleti kurma zemini hazırladı."
+     ]
+    },
+    {
+     "id": "q12",
+     "olay": "Mondros Ateşkes Antlaşması'nın 24. maddesiyle hangisi amaçlanmıştır?",
+     "soru": "",
+     "dogru": "Doğu illerinde bir Ermeni devleti kurulmasına zemin hazırlamak",
+     "yanlis": "Boğazların denetimini ele geçirmek",
+     "dogruSolda": false,
+     "tabela": "Osmanlı'nın Savaştığı",
+     "aciklama": "Ordunun terhisi ve Boğazların denetimi de Mondros'un maddeleridir ama 24. madde değildir. 24. madde doğudaki altı vilayeti hedef alır.",
+     "yanlisNeden": "Başka madde: Boğazlar ilk maddededir."
+    },
+    {
+     "id": "q13",
+     "olay": "Osmanlı Devleti, I. Dünya Savaşı'ndan aşağıdaki antlaşmalardan hangisiyle çekilmiştir?",
+     "soru": "",
+     "dogru": "Mondros Ateşkes Antlaşması",
+     "yanlis": "Londra Antlaşması",
+     "dogruSolda": false,
+     "tabela": "Mondros Ateşkes Antlaşması",
+     "aciklama": "Mudanya ya da Sevr seçilir; Osmanlı 30 Ekim 1918'de imzalanan Mondros ile savaştan çekildi.",
+     "yanlisNeden": "Savaş karıştırıldı: Balkan Savaşı'dır."
+    },
+    {
+     "id": "q17",
+     "olay": "Osmanlı Devleti'nin I. Dünya Savaşı'nın sonlarına doğru ateşkes istemesinde etkili olan gelişme hangisidir?",
+     "soru": "",
+     "dogru": "Bulgaristan'ın savaştan çekilip Almanya ile kara bağlantısının kesilmesi",
+     "yanlis": "Çanakkale'de İtilaf donanmasının geri çekilmesi",
+     "dogruSolda": false,
+     "tabela": "Osmanlı'nın Savaştığı",
+     "aciklama": "Rusya'nın çekilmesi seçilir; o Osmanlı'nın lehineydi. Bulgaristan çekilince Almanya ile kara bağlantısı kesildi ve Mondros imzalandı.",
+     "yanlisNeden": "Tersine çevrildi: Osmanlı'nın başarısıdır."
+    },
+    {
+     "id": "q18",
+     "olay": "Hangisi Osmanlı Devleti'nin I. Dünya Savaşı'nda müttefiklerine destek amacıyla savaştığı yardım cephelerinden biridir?",
+     "soru": "",
+     "dogru": "Galiçya",
+     "yanlis": "Kanal",
+     "dogruSolda": true,
+     "tabela": "Galiçya",
+     "aciklama": "Suriye-Filistin seçilir; o savunma cephesidir. Yardım cepheleri Galiçya, Makedonya ve Romanya'dır.",
+     "yanlisNeden": "Taarruz cephesi."
+    },
+    {
+     "id": "q22",
+     "olay": "Mondros Ateşkes Antlaşması'nın Anadolu'yu işgale açan maddesi hangisidir?",
+     "soru": "",
+     "dogru": "7. madde",
+     "yanlis": "5. madde",
+     "dogruSolda": true,
+     "tabela": "7. madde",
+     "aciklama": "7. madde işgallerin kapısını açtı; 24. madde Doğu'daki 6 ilde Ermeni devletine zemin hazırladı."
+    },
+    {
+     "id": "q24",
+     "olay": "I. Kafkas\nII. Kanal\nIII. Çanakkale\nIV. Galiçya",
+     "soru": "Yukarıdakilerden hangileri Osmanlı Devleti'nin I. Dünya Savaşı'nda açtığı taarruz cephelerindendir?",
+     "dogru": "I ve II",
+     "yanlis": "Yalnız I",
+     "dogruSolda": true,
+     "tabela": "Osmanlı'nın Savaştığı",
+     "aciklama": "Çanakkale savunma, Galiçya yardım cephesidir."
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Osmanlı'nın Savaştığı Cepheler (4)",
+   "alt": "I. Dünya Savaşı'nda gizli antlaşmalar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q28",
+     "olay": "Mondros Ateşkes Antlaşması'nın 24. maddesinin amacı hangisidir?",
+     "soru": "",
+     "dogru": "Doğu'daki altı ilde bir Ermeni devleti kurulmasına zemin hazırlamak",
+     "yanlis": "Osmanlı donanmasını İtilaf Devletleri'ne teslim etmek",
+     "dogruSolda": false,
+     "tabela": "Osmanlı'nın Savaştığı",
+     "aciklama": "7. madde Anadolu'yu işgale açar. 24. madde Vilayet-i Sitte'de (altı il) Ermeni devleti kurma zemini hazırlar."
+    },
+    {
+     "id": "q03",
+     "olay": "Hangisi Çanakkale Savaşları'nın sonuçlarından biri değildir?",
+     "soru": "",
+     "dogru": "ABD'nin savaşa girmesi",
+     "yanlis": "Bulgaristan'ın İttifak Devletleri safında savaşa girmesi",
+     "dogruSolda": false,
+     "tabela": "ABD'nin savaşa girmesi",
+     "aciklama": "\"Bulgaristan'ın savaşa girmesi\" sonuç değil sanılır; Çanakkale'nin sonucudur. ABD 1917'de başka nedenlerle savaşa girdi.",
+     "yanlisNeden": "Doğru bilgi: Az bilindiği için yanlış sanılır.",
+     "anlat": [
+      "**I. Dünya Savaşı'nda gizli antlaşmalar**\n\nİtilaf Devletleri savaş sürerken Osmanlı topraklarını aralarında paylaşmak için gizli antlaşmalar yaptı:\n• **İstanbul (Boğazlar) Antlaşması**: Tarih: Mart 1915; Taraflar: İngiltere, Fransa, Rusya; Paylaşım: **İstanbul ve Boğazlar Rusya'ya**\n• **Londra Antlaşması**: Tarih: Nisan 1915; Taraflar: İtilaf Devletleri – İtalya; Paylaşım: İtalya İtilaf safında savaşa girdi; **12 Ada** ve **Antalya** çevresi vaat edildi"
+     ]
+    },
+    {
+     "id": "q09",
+     "olay": "Çanakkale'de İtilaf donanmasına karşı kazanılan deniz zaferi aşağıdaki tarihlerin hangisindedir?",
+     "soru": "",
+     "dogru": "18 Mart 1915",
+     "yanlis": "25 Nisan 1915",
+     "dogruSolda": false,
+     "tabela": "18 Mart 1915",
+     "aciklama": "25 Nisan 1915 seçilir; o kara savaşlarının başlangıcıdır. Deniz zaferi 18 Mart 1915'tir.",
+     "yanlisNeden": "Deniz-kara karıştırıldı: Kara savaşlarının başlangıcıdır."
+    },
+    {
+     "id": "q29",
+     "olay": "I. Dünya Savaşı sırasında yapılan gizli antlaşmalardan hangisiyle İstanbul ve Boğazlar Rusya'ya bırakılmıştır?",
+     "soru": "",
+     "dogru": "İstanbul (Boğazlar) Antlaşması",
+     "yanlis": "St. Jean de Maurienne Antlaşması",
+     "dogruSolda": true,
+     "tabela": "I. Dünya Savaşı'nda gizli",
+     "aciklama": "Mart 1915 tarihli İstanbul Antlaşması ile İstanbul ve Boğazlar Rusya'ya vaat edildi.",
+     "yanlisNeden": "St. Jean de Maurienne İtalya'ya Batı Anadolu'yu vaat etti."
+    },
+    {
+     "id": "q33",
+     "olay": "İtalya'nın İtilaf Devletleri safında savaşa katılmasını sağlayan ve ona 12 Ada ile Antalya çevresini vaat eden gizli antlaşma hangisidir?",
+     "soru": "",
+     "dogru": "Londra Antlaşması (1915)",
+     "yanlis": "İstanbul Antlaşması",
+     "dogruSolda": false,
+     "tabela": "Londra Antlaşması (1915)",
+     "aciklama": "Nisan 1915 Londra Antlaşması ile İtalya İtilaf safına geçti; 12 Ada ve Antalya çevresi vaat edildi."
+    },
+    {
+     "id": "q05",
+     "olay": "I. Dünya Savaşı sırasında İtilaf Devletleri arasında imzalanan gizli antlaşmalardan hangisiyle İzmir ve çevresi İtalya'ya vaat edilmiştir?",
+     "soru": "",
+     "dogru": "St. Jean de Maurienne",
+     "yanlis": "Sykes-Picot",
+     "dogruSolda": false,
+     "tabela": "St. Jean de Maurienne",
+     "aciklama": "Sykes-Picot seçilir; o İngiltere-Fransa paylaşımıdır. 1917 St. Jean de Maurienne ile İzmir İtalya'ya vaat edildi; Rusya çekildiği için uygulanmadı.",
+     "yanlisNeden": "Taraf karıştırıldı: İngiltere-Fransa paylaşımıdır.",
+     "anlat": [
+      "**I. Dünya Savaşı'nda gizli antlaşmalar**\n\n• **Sykes-Picot Antlaşması**: Tarih: Mayıs 1916; Taraflar: İngiltere – Fransa (Rusya onayıyla); Paylaşım: **Orta Doğu**: Irak İngiltere'ye, Suriye-Lübnan Fransa'ya; Doğu Anadolu'nun bir kısmı Rusya'ya\n• **St. Jean de Maurienne Antlaşması**: Tarih: Nisan 1917; Taraflar: İngiltere, Fransa, İtalya; Paylaşım: **İzmir dahil Batı Anadolu İtalya'ya** (Rusya onay vermediği için geçersiz sayıldı)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y5",
+   "ad": "5. I. Dünya Savaşı'nda gizli antlaşmalar",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q10",
+     "olay": "I. Dünya Savaşı sırasında İngiltere ile Fransa arasında Osmanlı topraklarının paylaşıldığı 1916 tarihli gizli antlaşma hangisidir?",
+     "soru": "",
+     "dogru": "Sykes-Picot",
+     "yanlis": "İstanbul",
+     "dogruSolda": true,
+     "tabela": "Sykes-Picot",
+     "aciklama": "Gizli antlaşmaların kime ne verdiği karıştırılır. Londra ve St. Jean de Maurienne İtalya'ya, İstanbul Rusya'ya vaattir; 1916 Sykes-Picot İngiltere ile Fransa arasındadır.",
+     "yanlisNeden": "Taraf karıştırıldı: Rusya'ya vaattir."
+    },
+    {
+     "id": "q30",
+     "olay": "İngiltere ve Fransa'nın Orta Doğu'yu aralarında paylaştığı gizli antlaşma hangisidir?",
+     "soru": "",
+     "dogru": "Sykes-Picot Antlaşması",
+     "yanlis": "Londra Antlaşması",
+     "dogruSolda": false,
+     "tabela": "Sykes-Picot Antlaşması",
+     "aciklama": "1916 tarihli Sykes-Picot Antlaşması ile İngiltere ve Fransa Orta Doğu'yu paylaştı.",
+     "yanlisNeden": "Londra Antlaşması İtalya'ya Antalya ve Oniki Ada'yı vaat etti."
+    },
+    {
+     "id": "q19",
+     "olay": "Gizli antlaşmalarla İtalya'ya vaat edilen İzmir, Paris Barış Konferansı'nda Yunanistan'a işgal ettirilmiştir.",
+     "soru": "Bu durumun sonucu hangisidir?",
+     "dogru": "İtalya'nın İtilaf Devletleri'ne küsmesi",
+     "yanlis": "Rusya'nın savaştan çekilmesi",
+     "dogruSolda": true,
+     "tabela": "I. Dünya Savaşı'nda gizli",
+     "aciklama": "\"Sevr'in onaylanması\" seçilir; Sevr hiç onaylanmadı. Kendisine vaat edilen İzmir'in Yunanistan'a bırakılması İtalya'yı küstürdü.",
+     "yanlisNeden": "Sebep-sonuç ters: Rusya önce çekildi.",
+     "anlat": [
+      "**I. Dünya Savaşı'nda gizli antlaşmalar**\n\n• **1917 Bolşevik İhtilali**'nden sonra Rusya savaştan çekildi ve **gizli antlaşmaları açıkladı**.\n• Bu gelişme, Ocak 1918'de **Wilson İlkeleri**'nin ilanında da etkili oldu.\n• St. Jean de Maurienne Rusya'nın onayı alınamadığı için uygulanmadı; bu durum **İzmir'in İtalya yerine Yunanistan'a** verilmesinde ve İtalya'nın Paris Barış Konferansı'nda tepkisinde rol oynadı."
+     ]
+    },
+    {
+     "id": "q32",
+     "olay": "I. Dünya Savaşı sırasındaki gizli antlaşmaların açığa çıkmasında aşağıdaki gelişmelerden hangisi etkili olmuştur?",
+     "soru": "",
+     "dogru": "Bolşevik İhtilali sonrası Rusya'nın savaştan çekilmesi",
+     "yanlis": "Bulgaristan'ın savaştan çekilmesi",
+     "dogruSolda": false,
+     "tabela": "I. Dünya Savaşı'nda gizli",
+     "aciklama": "1917 Bolşevik İhtilali'nden sonra savaştan çekilen Rusya gizli antlaşmaları açıkladı."
+    },
+    {
+     "id": "q06",
+     "olay": "Osmanlı Devleti, I. Dünya Savaşı'nda aşağıdaki gruplardan hangisinde yer almıştır?",
+     "soru": "",
+     "dogru": "İttifak Devletleri",
+     "yanlis": "Tarafsız devletler",
+     "dogruSolda": false,
+     "tabela": "İttifak Devletleri",
+     "aciklama": "İtilaf seçilir; Osmanlı; Almanya, Avusturya-Macaristan ve Bulgaristan ile birlikte İttifak Devletleri'nde yer aldı.",
+     "yanlisNeden": "Başlangıç tuzağı: Osmanlı önce tarafsızlık ilan etti.",
+     "anlat": [
+      "**I. Dünya Savaşı'nda gizli antlaşmalar**\n\nSakın düşme: **İstanbul ve Boğazlar** Rusya'ya (İstanbul Antlaşması), **İzmir** İtalya'ya (St. Jean de Maurienne) vaat edildi. **Sykes-Picot** Orta Doğu paylaşımıdır. Rusya çekilip antlaşmaları ifşa edince İstanbul Antlaşması geçersiz kaldı.\n**İlk işgal:** Mondros'un hemen ardından İtilaf Devletleri'nin işgal ettiği **ilk yer Musul**'dur (İngilizler). İzmir'in işgali daha sonra, Mayıs 1919'dadır."
+     ]
+    },
+    {
+     "id": "q16",
+     "olay": "Mondros Ateşkes Antlaşması'ndan sonra İtilaf Devletleri tarafından işgal edilen ilk yer hangisidir?",
+     "soru": "",
+     "dogru": "Musul",
+     "yanlis": "İzmir",
+     "dogruSolda": false,
+     "tabela": "Musul",
+     "aciklama": "İzmir'in işgali çok bilinir ama Mayıs 1919'dadır. Mondros'tan hemen sonra ilk işgal edilen yer İngilizlerin aldığı Musul'dur.",
+     "yanlisNeden": "Ün tuzağı: En bilinen işgaldir ama 1919'dur."
+    },
+    {
+     "id": "q31",
+     "olay": "Gizli antlaşmalarla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "İzmir, St. Jean de Maurienne Antlaşması ile İtalya'ya vaat edilmiştir.",
+     "yanlis": "İzmir, St. Jean de Maurienne Antlaşması ile Yunanistan'a vaat edilmiştir.",
+     "dogruSolda": false,
+     "tabela": "I. Dünya Savaşı'nda gizli",
+     "aciklama": "İzmir'i işgal eden Yunanistan'dır ama gizli antlaşmada İzmir İtalya'ya vaat edilmişti.",
+     "yanlisNeden": "Devlet değiştirildi: Yunanistan İzmir'i 1919'da işgal etti, gizli antlaşmada pay almadı."
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

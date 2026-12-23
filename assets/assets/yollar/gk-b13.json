@@ -1,0 +1,574 @@
+{
+ "konu": "gk-b13",
+ "ad": "Türk-İslam Devletleri ve Anadolu Selçukluları",
+ "alt": "18 anlatım, 44 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. İlk Türk-İslam Devletleri",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q05",
+     "olay": "Tuğrul Bey, 1055 yılında Bağdat'a girerek Abbasi halifesini Büveyhoğulları baskısından kurtarmıştır.",
+     "soru": "Bu olayın en önemli sonucu hangisidir?",
+     "dogru": "Selçukluların İslam dünyasının siyasi lideri olması",
+     "yanlis": "Haçlı Seferlerinin başlaması",
+     "dogruSolda": true,
+     "tabela": "İlk Türk-İslam Devletleri",
+     "aciklama": "Bağdat Seferi ile Selçuklular halifeyi koruma altına aldı ve İslam dünyasının siyasi liderliğini üstlendi.",
+     "yanlisNeden": "Haçlı Seferleri 1096'da başladı.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Türkler Talas sonrası İslamiyet'i benimsedi; Malazgirt ile Anadolu'ya girdi, Miryokefalon ile kalıcı oldu.",
+      "**İlk Türk-İslam Devletleri**\n\n• **Talas Savaşı (751):** Abbasiler ile Çin arasında; Türklerin desteğiyle Abbasiler kazandı. **Türklerin İslamiyet'e geçişi hızlandı**; **kâğıt** yapımı İslam dünyasına geçti."
+     ]
+    },
+    {
+     "id": "q28",
+     "olay": "Türklerin İslamiyet'e geçişini hızlandıran ve kâğıt yapımının İslam dünyasına geçmesini sağlayan savaş hangisidir?",
+     "soru": "",
+     "dogru": "Talas Savaşı",
+     "yanlis": "Katvan Savaşı",
+     "dogruSolda": false,
+     "tabela": "Talas Savaşı",
+     "aciklama": "Talas (751) Abbasiler ile Çin arasındadır; Türklerin desteğiyle Abbasiler kazandı."
+    },
+    {
+     "id": "q01",
+     "olay": "Hangisi ilk Türk-İslam devletidir?",
+     "soru": "",
+     "dogru": "Karahanlılar",
+     "yanlis": "Tolunoğulları",
+     "dogruSolda": false,
+     "tabela": "Karahanlılar",
+     "aciklama": "Satuk Buğra Han'ın İslamiyeti kabul etmesiyle Karahanlılar ilk Türk-İslam devleti oldu.",
+     "yanlisNeden": "Tolunoğulları Türk-İslam devleti sayılmaz.",
+     "anlat": [
+      "**İlk Türk-İslam Devletleri**\n\n• **Karahanlılar:** **İlk Müslüman Türk devleti** (Satuk Buğra Han). **Kutadgu Bilig** (Yusuf Has Hacib; ilk Türk-İslam siyasetnamesi), **Divan-ı Lügati't-Türk** (Kaşgarlı Mahmud; Türkçenin ilk sözlüğü), **Atabetü'l-Hakayık** (Edip Ahmet Yükneki). Türkçe resmî dil.\n• **Gazneliler:** **Gazneli Mahmud**; Hindistan seferleri; **\"sultan\" unvanını ilk kullanan Türk hükümdarı**. Dandanakan Savaşı'nda Selçuklulara yenildi (1040)."
+     ]
+    },
+    {
+     "id": "q14",
+     "olay": "Satuk Buğra Han döneminde İslamiyet'i kabul eden ve bu dini devlet dini olarak benimseyen ilk Türk-İslam devleti hangisidir?",
+     "soru": "",
+     "dogru": "Karahanlılar",
+     "yanlis": "Harezmşahlar",
+     "dogruSolda": false,
+     "tabela": "Karahanlılar",
+     "aciklama": "Karahanlılar Satuk Buğra Han döneminde İslamiyet'i kabul eden ilk Türk-İslam devletidir.",
+     "yanlisNeden": "Harezmşahlar daha sonra güçlendi."
+    },
+    {
+     "id": "q15",
+     "olay": "Kaşgarlı Mahmud tarafından yazılan ve Türkçenin Arapça kadar zengin bir dil olduğunu ispatlamayı amaçlayan eser, Araplara Türkçe öğretmek amacıyla hazırlanmıştır.",
+     "soru": "Bu eser hangisidir?",
+     "dogru": "Divanü Lügati't-Türk",
+     "yanlis": "Atabetü'l-Hakayık",
+     "dogruSolda": false,
+     "tabela": "Divanü Lügati't-Türk",
+     "aciklama": "Kaşgarlı Mahmud'un Divanü Lügati't-Türk'ü Araplara Türkçe öğretmek için yazılmıştır.",
+     "yanlisNeden": "Atabetü'l-Hakayık Edip Ahmet Yükneki'nindir."
+    },
+    {
+     "id": "q16",
+     "olay": "Yusuf Has Hacib tarafından yazılan, devlet yönetimini konu alan ve \"mutluluk veren bilgi\" anlamına gelen eser hangisidir?",
+     "soru": "",
+     "dogru": "Kutadgu Bilig",
+     "yanlis": "Divan-ı Hikmet",
+     "dogruSolda": true,
+     "tabela": "Kutadgu Bilig",
+     "aciklama": "Yusuf Has Hacib'in Kutadgu Bilig'i devlet yönetimi üzerine yazılmıştır.",
+     "yanlisNeden": "Divan-ı Hikmet Ahmet Yesevi'nin tasavvufi şiirleridir."
+    },
+    {
+     "id": "q17",
+     "olay": "\"Sultan\" unvanını kullanan ilk Türk hükümdarı hangisidir?",
+     "soru": "",
+     "dogru": "Gazneli Mahmud",
+     "yanlis": "Satuk Buğra Han",
+     "dogruSolda": false,
+     "tabela": "Gazneli Mahmud",
+     "aciklama": "Sultan unvanını ilk kullanan Türk hükümdarı Gazneli Mahmud'dur.",
+     "yanlisNeden": "Satuk Buğra Han Karahanlı hükümdarıdır, sultan unvanıyla anılmaz."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. İlk Türk-İslam Devletleri (2)",
+   "alt": "Büyük Selçuklu Devleti",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q21",
+     "olay": "I. Divan-ı Hikmet - Hoca Ahmet Yesevi\nII. Atabetü'l-Hakayık - Edip Ahmet Yükneki\nIII. Şehname - Kaşgarlı Mahmud",
+     "soru": "Yukarıda verilen eser - yazar eşleştirmelerinden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "Yalnız I",
+     "dogruSolda": true,
+     "tabela": "İlk Türk-İslam Devletleri",
+     "aciklama": "III yanlıştır: Şehname'yi Firdevsi yazdı.",
+     "yanlisNeden": "II de doğrudur."
+    },
+    {
+     "id": "q22",
+     "olay": "Aşağıdaki devletlerden hangisi ilk Müslüman Türk devletidir?",
+     "soru": "",
+     "dogru": "Karahanlılar",
+     "yanlis": "Harezmşahlar",
+     "dogruSolda": false,
+     "tabela": "Karahanlılar",
+     "aciklama": "Gazneliler ve Selçuklular da Müslüman Türk devletidir ama ilk değildir; ilk Müslüman Türk devleti Karahanlılardır.",
+     "yanlisNeden": "Sonraki devlet: Harezmşahlar Selçuklu'dan sonra güçlendi."
+    },
+    {
+     "id": "q23",
+     "olay": "Aşağıdaki Türk hükümdarlarından hangisi \"Sultan\" unvanını kullanan ilk hükümdardır?",
+     "soru": "",
+     "dogru": "Gazneli Mahmud",
+     "yanlis": "Satuk Buğra Han",
+     "dogruSolda": true,
+     "tabela": "Gazneli Mahmud",
+     "aciklama": "Tuğrul Bey de sultan unvanı aldı ama ilk değildir; sultan unvanını kullanan ilk Türk hükümdarı Gazneli Mahmud'dur.",
+     "yanlisNeden": "\"İlk\" karıştırıldı: Satuk Buğra Han ilk Müslüman Türk hükümdarıdır."
+    },
+    {
+     "id": "q32",
+     "olay": "Türkçenin ilk sözlüğü kabul edilen eser hangisidir?",
+     "soru": "",
+     "dogru": "Divan-ı Lügati't-Türk",
+     "yanlis": "Divan-ı Hikmet",
+     "dogruSolda": true,
+     "tabela": "Divan-ı Lügati't-Türk",
+     "aciklama": "Divan-ı Lügati't-Türk Kaşgarlı Mahmud'un; Kutadgu Bilig Yusuf Has Hacib'indir."
+    },
+    {
+     "id": "q02",
+     "olay": "1040 yılında Gaznelilere karşı kazanılan bir zafer, Büyük Selçuklu Devleti'nin resmen kurulmasını sağlamıştır.",
+     "soru": "Bu savaş hangisidir?",
+     "dogru": "Dandanakan",
+     "yanlis": "Malazgirt",
+     "dogruSolda": true,
+     "tabela": "Dandanakan",
+     "aciklama": "1040 Dandanakan Savaşı'nda Gazneliler yenildi ve Büyük Selçuklu Devleti kuruldu.",
+     "yanlisNeden": "Malazgirt Bizans'a karşı zaferdir.",
+     "anlat": [
+      "**Büyük Selçuklu Devleti**\n\n• **Dandanakan Savaşı (1040):** Gaznelileri yenerek kuruldu.\n• **Tuğrul Bey:** Bağdat'a girip Abbasi halifesini Büveyhoğullarından kurtardı (1055); \"Doğunun ve Batının Sultanı\" unvanı.\n• **Malazgirt Savaşı (26 Ağustos 1071):** **Alparslan**, Bizans İmparatoru Romen Diyojen'i yendi; **Anadolu'nun kapıları Türklere açıldı.**"
+     ]
+    },
+    {
+     "id": "q04",
+     "olay": "Alparslan komutasındaki Selçuklu ordusunun Bizans'ı yendiği ve Anadolu'nun kapılarını Türklere açan savaş hangisidir?",
+     "soru": "",
+     "dogru": "Malazgirt",
+     "yanlis": "Yassıçemen",
+     "dogruSolda": true,
+     "tabela": "Malazgirt",
+     "aciklama": "Alparslan'ın Bizans'ı yendiği 1071 Malazgirt Savaşı ile Anadolu'nun kapıları Türklere açıldı.",
+     "yanlisNeden": "Yassıçemen Harezmşahlara karşıdır."
+    },
+    {
+     "id": "q38",
+     "olay": "Anadolu'nun kapılarının Türklere açılmasını sağlayan savaş hangisidir?",
+     "soru": "",
+     "dogru": "Malazgirt",
+     "yanlis": "Dandanakan",
+     "dogruSolda": false,
+     "tabela": "Malazgirt",
+     "aciklama": "1071 Malazgirt Savaşı ile Anadolu'nun kapıları Türklere açıldı."
+    },
+    {
+     "id": "q12",
+     "olay": "Nizamiye medreselerini kuran ve Siyasetname adlı eseri yazan Selçuklu veziri hangisidir?",
+     "soru": "",
+     "dogru": "Nizamülmülk",
+     "yanlis": "Sadeddin Köpek",
+     "dogruSolda": true,
+     "tabela": "Nizamülmülk",
+     "aciklama": "Alparslan ve Melikşah'ın veziri Nizamülmülk, Nizamiye medreselerini kurmuş ve Siyasetname'yi yazmıştır.",
+     "yanlisNeden": "Sadeddin Köpek Anadolu Selçuklu dönemi devlet adamıdır.",
+     "anlat": [
+      "**Büyük Selçuklu Devleti**\n\n• **Melikşah** dönemi en parlak dönem; vezir **Nizamülmülk** ve **Nizamiye medreseleri** (ilk devlet destekli düzenli medreseler); **Siyasetname**.\n• Yıkılış: **Katvan Savaşı (1141)** ve Oğuz isyanları; **Sultan Sencer**'in ölümüyle (1157) dağıldı."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Büyük Selçuklu Devleti",
+   "alt": "Anadolu Selçuklu Devleti",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q13",
+     "olay": "Büyük Selçuklu Sultanı Sencer'in Karahıtaylara yenildiği ve devletin zayıflama sürecine girdiği savaş hangisidir?",
+     "soru": "",
+     "dogru": "Katvan",
+     "yanlis": "Kösedağ",
+     "dogruSolda": false,
+     "tabela": "Katvan",
+     "aciklama": "Sultan Sencer 1141 Katvan Savaşı'nda Karahıtaylara yenildi.",
+     "yanlisNeden": "Kösedağ Türkiye Selçuklularının Moğol yenilgisidir."
+    },
+    {
+     "id": "q18",
+     "olay": "Devlet desteğiyle kurulan ve devlet memuru yetiştirmeyi de amaçlayan Nizamiye medreseleri aşağıdaki devletlerden hangisinin döneminde açılmıştır?",
+     "soru": "",
+     "dogru": "Büyük Selçuklular",
+     "yanlis": "Anadolu Selçukluları",
+     "dogruSolda": true,
+     "tabela": "Büyük Selçuklular",
+     "aciklama": "Nizamiye medreseleri Büyük Selçuklu veziri Nizamülmülk tarafından kuruldu.",
+     "yanlisNeden": "Anadolu Selçukluları değil."
+    },
+    {
+     "id": "q20",
+     "olay": "Devlet yönetimine ilişkin görüşlerini Siyasetname adlı eserinde toplayan Büyük Selçuklu veziri hangisidir?",
+     "soru": "",
+     "dogru": "Nizamülmülk",
+     "yanlis": "Ahmet Yesevi",
+     "dogruSolda": false,
+     "tabela": "Nizamülmülk",
+     "aciklama": "Siyasetname'yi Büyük Selçuklu veziri Nizamülmülk yazdı.",
+     "yanlisNeden": "Ahmet Yesevi Divan-ı Hikmet'in yazarıdır."
+    },
+    {
+     "id": "q25",
+     "olay": "Nizamiye medreseleri aşağıdaki devletlerden hangisinin döneminde kurulmuştur?",
+     "soru": "",
+     "dogru": "Büyük Selçuklu Devleti",
+     "yanlis": "Anadolu Selçuklu Devleti",
+     "dogruSolda": true,
+     "tabela": "Büyük Selçuklu Devleti",
+     "aciklama": "Anadolu Selçuklu da medrese yaptırdı; Nizamiye medreseleri Büyük Selçuklu'da vezir Nizamülmülk tarafından kuruldu.",
+     "yanlisNeden": "\"Selçuklu\" tuzağı: Anadolu Selçuklu ayrı devlettir."
+    },
+    {
+     "id": "q33",
+     "olay": "Devlet desteğiyle açılan ilk düzenli medreseler olan Nizamiye medreseleri aşağıdaki devletlerden hangisinin döneminde açılmıştır?",
+     "soru": "",
+     "dogru": "Büyük Selçuklu",
+     "yanlis": "Anadolu Selçuklu",
+     "dogruSolda": false,
+     "tabela": "Büyük Selçuklu",
+     "aciklama": "Nizamiye medreseleri Melikşah döneminde vezir Nizamülmülk tarafından açıldı."
+    },
+    {
+     "id": "q37",
+     "olay": "Büyük Selçuklu veziri Nizamülmülk'ün kurdurduğu, en ünlüsü Bağdat'ta bulunan eğitim kurumları hangisidir?",
+     "soru": "",
+     "dogru": "Nizamiye Medreseleri",
+     "yanlis": "Süleymaniye Medreseleri",
+     "dogruSolda": true,
+     "tabela": "Nizamiye Medreseleri",
+     "aciklama": "Nizamiye Medreseleri Nizamülmülk'ün kurdurduğu medreselerdir; en ünlüsü Bağdat'tadır."
+    },
+    {
+     "id": "q07",
+     "olay": "Bizans'ın Türkleri Anadolu'dan atma ümidini kaybettiği ve Anadolu'nun Türk yurdu olduğunun kesinleştiği savaş hangisidir?",
+     "soru": "",
+     "dogru": "Miryokefalon",
+     "yanlis": "Dandanakan",
+     "dogruSolda": true,
+     "tabela": "Miryokefalon",
+     "aciklama": "II. Kılıçarslan'ın 1176 Miryokefalon zaferiyle Anadolu'nun Türk yurdu olduğu kesinleşti.",
+     "yanlisNeden": "Dandanakan Selçuklu kuruluşudur.",
+     "anlat": [
+      "**Anadolu Selçuklu Devleti**\n\n• **Kuruluş (1075)**: **Kutalmışoğlu Süleyman Şah**; başkent İznik, sonra Konya\n• **Miryokefalon Savaşı (1176)**: **II. Kılıç Arslan** Bizans'ı yendi; **Anadolu'nun Türk yurdu olduğu kesinleşti**; Bizans Anadolu'yu geri alma umudunu yitirdi\n• **Altın çağ**: **I. Alaeddin Keykubat**; Antalya, Alanya, Sinop gibi limanlar; **kervansaraylar**; ticaret"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Anadolu Selçuklu Devleti",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q08",
+     "olay": "I. Haçlı Seferi (1096) sırasında Türkiye Selçuklu Devleti'nin başkenti hangisinde belirtildiği gibi taşınmıştır?",
+     "soru": "",
+     "dogru": "İznik'ten Konya'ya",
+     "yanlis": "Bursa'dan İznik'e",
+     "dogruSolda": true,
+     "tabela": "İznik'ten Konya'ya",
+     "aciklama": "I. Haçlı Seferi'nde İznik kaybedilince başkent Konya'ya taşındı.",
+     "yanlisNeden": "Bursa Selçuklu başkenti olmadı; Osmanlı'nın ilk başkentidir."
+    },
+    {
+     "id": "q24",
+     "olay": "Aşağıdaki savaşlardan hangisi Anadolu'nun Türk yurdu olduğunu kesinleştirmiştir?",
+     "soru": "",
+     "dogru": "Miryokefalon (1176)",
+     "yanlis": "Dandanakan (1040)",
+     "dogruSolda": true,
+     "tabela": "Miryokefalon (1176)",
+     "aciklama": "Malazgirt Anadolu'nun kapısını açtı; Türk yurdu olduğunu kesinleştiren Miryokefalon'dur.",
+     "yanlisNeden": "Kuruluş savaşı: Dandanakan Selçuklu'yu kurdu."
+    },
+    {
+     "id": "q31",
+     "olay": "I. Miryokefalon Savaşı ile Anadolu'nun Türk yurdu olduğu kesinleşmiştir.\nII. Kösedağ Savaşı'ndan sonra Moğol egemenliğine girmiştir.\nIII. Malazgirt Savaşı'nı Anadolu Selçuklu Sultanı II. Kılıç Arslan kazanmıştır.",
+     "soru": "Anadolu Selçuklu Devleti ile ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "Yalnız I",
+     "dogruSolda": false,
+     "tabela": "Anadolu Selçuklu Devleti",
+     "aciklama": "Malazgirt'i (1071) Büyük Selçuklu Sultanı Alparslan kazandı. II. Kılıç Arslan Miryokefalon'un galibidir."
+    },
+    {
+     "id": "q34",
+     "olay": "Anadolu Selçuklu Devleti'nin kurucusu hangisidir?",
+     "soru": "",
+     "dogru": "Kutalmışoğlu Süleyman Şah",
+     "yanlis": "I. Alaeddin Keykubat",
+     "dogruSolda": false,
+     "tabela": "Kutalmışoğlu Süleyman Şah",
+     "aciklama": "Anadolu Selçuklu'yu 1075'te Süleyman Şah kurdu; altın çağ Alaeddin Keykubat dönemidir."
+    },
+    {
+     "id": "q10",
+     "olay": "Anadolu'da Moğol egemenliğini başlatan ve Anadolu Selçuklu Devleti'nin zayıflayarak beylikler döneminin açılmasına yol açan savaş hangisidir?",
+     "soru": "",
+     "dogru": "Kösedağ (1243)",
+     "yanlis": "Katvan (1141)",
+     "dogruSolda": false,
+     "tabela": "Kösedağ (1243)",
+     "aciklama": "1243 Kösedağ Savaşı'nda Moğollara yenilen Türkiye Selçukluları Moğol egemenliğine girdi; Anadolu'da beylikler dönemi başladı.",
+     "yanlisNeden": "Katvan Büyük Selçukluların yenilgisidir.",
+     "anlat": [
+      "**Anadolu Selçuklu Devleti**\n\n• **Kösedağ Savaşı (1243)**: **Moğollara** yenilgi; devlet Moğol (İlhanlı) egemenliğine girdi; **beylikler dönemi** başladı\n• **Kültür:** **Ahilik** (Ahi Evran; esnaf-zanaatkâr örgütü, mesleki ve ahlaki eğitim), **Mevlânâ**, **Hacı Bektaş-ı Veli**, **Yunus Emre**. Mimari: Divriği Ulu Camii, Sultan Hanı, İnce Minareli Medrese."
+     ]
+    },
+    {
+     "id": "q19",
+     "olay": "Anadolu Selçuklularında esnaf ve sanatkârları örgütleyen, mesleki eğitimin yanında ahlaki eğitimi de önemseyen teşkilat hangisidir?",
+     "soru": "",
+     "dogru": "Ahilik",
+     "yanlis": "Lonca",
+     "dogruSolda": false,
+     "tabela": "Ahilik",
+     "aciklama": "Esnaf ve sanatkârlar Ahi Evran'ın öncülüğündeki Ahilik teşkilatında örgütlendi.",
+     "yanlisNeden": "Lonca Osmanlı'daki devamıdır."
+    },
+    {
+     "id": "q36",
+     "olay": "I. Kösedağ Savaşı\nII. Malazgirt Savaşı\nIII. Miryokefalon Savaşı",
+     "soru": "Yukarıdaki savaşların eskiden yeniye doğru sıralanışı hangisinde doğru verilmiştir?",
+     "dogru": "II - III - I",
+     "yanlis": "I - II - III",
+     "dogruSolda": false,
+     "tabela": "Anadolu Selçuklu Devleti",
+     "aciklama": "Malazgirt 1071, Miryokefalon 1176, Kösedağ 1243'tür. Kapı açıldı, tapu alındı, Moğol geldi."
+    }
+   ]
+  },
+  {
+   "id": "y5",
+   "ad": "5. Anadolu Selçuklu Devleti (2)",
+   "alt": "Hükümdarlık Sembolleri",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q39",
+     "olay": "Anadolu Selçuklu Devleti'nin dağılma sürecine girmesine yol açan savaş hangisidir?",
+     "soru": "",
+     "dogru": "Kösedağ (1243)",
+     "yanlis": "Malazgirt (1071)",
+     "dogruSolda": true,
+     "tabela": "Kösedağ (1243)",
+     "aciklama": "1243 Kösedağ Savaşı'nda Moğollara yenilen Anadolu Selçukluları dağılma sürecine girdi."
+    },
+    {
+     "id": "q29",
+     "olay": "Türk-İslam devletlerinde bir hükümdarın bağımsızlığını gösteren iki temel işaret hangisinde birlikte verilmiştir?",
+     "soru": "",
+     "dogru": "Hutbe ve sikke",
+     "yanlis": "Çetr ve nevbet",
+     "dogruSolda": false,
+     "tabela": "Hutbe ve sikke",
+     "aciklama": "Cuma hutbesinde adın okunması (hutbe) ve adına para bastırılması (sikke) bağımsızlığın iki temel işaretidir. Hilat ve menşur halifenin onayıdır, bağımsızlık işareti değildir.",
+     "anlat": [
+      "**Hükümdarlık Sembolleri**\n\n• **Hutbe** ve **sikke**: Cuma hutbesinde adının okunması ve adına para bastırılması; bağımsız hükümdarlığın iki temel işareti\n• **Hilat**: Karahanlılardan itibaren **halifenin** Türk hükümdarlarına gönderdiği, **hükümdarlığın onaylandığını** gösteren **kaftan (giysi)**\n• **Menşur**: Halifenin gönderdiği **hükümdarlık beratı** (yazılı belge)\n• **Çetr**: Hükümdarın başı üzerinde tutulan **şemsiye**"
+     ]
+    },
+    {
+     "id": "q30",
+     "olay": "Türk-İslam devletlerindeki hükümdarlık sembolleriyle ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Hilat - Hükümdarın başı üzerinde taşınan şemsiye",
+     "yanlis": "Hutbe - Cuma namazında hükümdarın adının okunması",
+     "dogruSolda": false,
+     "tabela": "Hükümdarlık Sembolleri",
+     "aciklama": "Hükümdarın başı üzerinde taşınan şemsiye çetrdir. Hilat, halifenin gönderdiği kaftandır."
+    },
+    {
+     "id": "q26",
+     "olay": "Türk-İslam devletlerinde halifelerin Türk hükümdarlarına gönderdiği ve hükümdarlığın onaylandığını gösteren giysi hangisidir?",
+     "soru": "",
+     "dogru": "Hilat",
+     "yanlis": "Menşur",
+     "dogruSolda": true,
+     "tabela": "Hilat",
+     "aciklama": "Menşur halifenin gönderdiği belge, çetr hükümdarın şemsiyesi, nevbet davul çalınmasıdır; giysi hilattir.",
+     "yanlisNeden": "Aynı göndericinin başka nesnesi: Menşur halifenin gönderdiği belgedir; en çok düşülen şık budur.",
+     "anlat": [
+      "**Hükümdarlık Sembolleri**\n\n• **Nevbet**: Hükümdar adına belli vakitlerde **davul ve nakkare** çalınması\n• **Tuğ**, **sancak**, **otağ**, **taht**: Hükümdarlığın diğer sembolleri\nSakın düşme: Giysi **hilat**, belge **menşur**, şemsiye **çetr**, davul **nevbet**."
+     ]
+    },
+    {
+     "id": "q27",
+     "olay": "Türk-İslam devletlerinde hükümdarlık sembollerinden biri olan, hükümdar adına belli vakitlerde davul ve nakkare çalınması hangisiyle ifade edilir?",
+     "soru": "",
+     "dogru": "Nevbet",
+     "yanlis": "Menşur",
+     "dogruSolda": true,
+     "tabela": "Nevbet",
+     "aciklama": "Çetr şemsiye, tuğ at kılından sancak, hutbe Cuma vaazında hükümdarın adının okunmasıdır; davul çalınması nevbettir.",
+     "yanlisNeden": "Hükümdarlık sembolü: Menşur halifenin belgesidir."
+    },
+    {
+     "id": "q35",
+     "olay": "Türk-İslam devletlerinde hükümdarın başı üzerinde tutulan şemsiye, aşağıdaki hükümdarlık sembollerinden hangisidir?",
+     "soru": "",
+     "dogru": "Çetr",
+     "yanlis": "Hilat",
+     "dogruSolda": false,
+     "tabela": "Çetr",
+     "aciklama": "Giysi hilat, belge menşur, şemsiye çetr, davul nevbet."
+    },
+    {
+     "id": "q03",
+     "olay": "Türklerle Bizans arasında yapılan ilk savaş hangisidir?",
+     "soru": "",
+     "dogru": "Pasinler (1048)",
+     "yanlis": "Kösedağ (1243)",
+     "dogruSolda": true,
+     "tabela": "Pasinler (1048)",
+     "aciklama": "Tuğrul Bey döneminde yapılan Pasinler Savaşı (1048) ilk Türk-Bizans savaşıdır.",
+     "yanlisNeden": "Kösedağ Moğollara karşıdır.",
+     "anlat": [
+      "**Hükümdarlık Sembolleri**\n\n**Sık sorulan savaş ve fetihler:** **Pasinler (1048)**, Tuğrul Bey döneminde ilk Türk-Bizans savaşıdır. **Yassıçemen (1230)** savaşında Harezmşahlar yenildi; aradaki tampon kalkınca Türkiye Selçukluları **Moğollarla komşu** oldu. **Antalya (1207)** ve **Sinop (1214)** fetihleriyle Akdeniz'e ve Karadeniz'e açılınarak **deniz ticaretinde söz sahibi** olmak amaçlandı."
+     ]
+    },
+    {
+     "id": "q09",
+     "olay": "I. Alaaddin Keykubat'ın 1230 yılında Harezmşahlara karşı yaptığı Yassıçemen Savaşı'nın sonucu hangisidir?",
+     "soru": "",
+     "dogru": "Harezmşahlar yenildi ve Moğollarla komşu olundu",
+     "yanlis": "Moğollara yenilip vergiye bağlanıldı",
+     "dogruSolda": false,
+     "tabela": "Hükümdarlık Sembolleri",
+     "aciklama": "Yassıçemen'de Harezmşahlar yenildi; aradaki tampon devlet ortadan kalkınca Türkiye Selçukluları Moğollarla komşu oldu.",
+     "yanlisNeden": "Moğollara yenilgi 1243 Kösedağ'dır."
+    }
+   ]
+  },
+  {
+   "id": "y6",
+   "ad": "6. Hükümdarlık Sembolleri",
+   "alt": "Selçuklu'da Kurumlar, Divanlar ve Belgeler, Anadolu Selçuklu'da Bilim ve Edebiyat",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q11",
+     "olay": "Türkiye Selçuklu Devleti, 13. yüzyılın başlarında Antalya ve Sinop'u fethetmiştir.",
+     "soru": "Bu fetihlerin ortak amacı hangisidir?",
+     "dogru": "Deniz ticaretinde söz sahibi olmak",
+     "yanlis": "Moğollara karşı savunma hattı kurmak",
+     "dogruSolda": false,
+     "tabela": "Hükümdarlık Sembolleri",
+     "aciklama": "Antalya (1207) Akdeniz'e, Sinop (1214) Karadeniz'e açılmayı sağladı; amaç deniz ticaretinde söz sahibi olmaktı.",
+     "yanlisNeden": "Moğol tehdidi henüz bu dönemde kıyı fethinin nedeni değildi."
+    },
+    {
+     "id": "q06",
+     "olay": "Anadolu'da kurulan ilk Türk beyliklerinden biri, İzmir merkezli olarak Ege'de ilk Türk donanmasını kurmuştur.",
+     "soru": "Bu beylik hangisidir?",
+     "dogru": "Çaka Beyliği",
+     "yanlis": "Saltuklular",
+     "dogruSolda": false,
+     "tabela": "Çaka Beyliği",
+     "aciklama": "İzmir merkezli Çaka Beyliği ilk Türk donanmasını kurmuştur.",
+     "yanlisNeden": "Saltuklular Erzurum'da kuruldu.",
+     "anlat": [
+      "**Selçuklu'da Kurumlar, Divanlar ve Belgeler**\n\n• **Kılıç hakkı**: Fethedilen yerin **fethedene ait** olması. Malazgirt'ten sonra Alparslan komutanlarına fethettikleri yerleri verdi; **ilk Türk beylikleri** (Saltuklu, Mengücekli, Danişmendli, Artuklu, Çaka) böyle kuruldu\n• **Gulam sistemi**: Savaş esiri ya da satın alınan çocukların sarayda eğitilip **asker veya devlet adamı** yapılması; Osmanlı **devşirme**sinin öncüsü"
+     ]
+    },
+    {
+     "id": "q40",
+     "olay": "I. Fethedilen yerin fethedene ait olması\nII. Savaş esiri çocukların eğitilerek asker ve devlet adamı yapılması\nIII. Hükümdar oğullarının yanına yetiştirici olarak verilen devlet adamı",
+     "soru": "Türk-İslam devletlerinde görülen yukarıdaki uygulamalar hangisinde sırasıyla doğru adlandırılmıştır?",
+     "dogru": "Kılıç hakkı - Gulam - Atabey",
+     "yanlis": "Kılıç hakkı - Atabey - Gulam",
+     "dogruSolda": false,
+     "tabela": "Kılıç hakkı - Gulam - Atabey",
+     "aciklama": "Fethedilen yerin fethedene verilmesi kılıç hakkı, eğitilen esirler gulam, melikleri yetiştiren eğitmen atabeydir.",
+     "yanlisNeden": "Atabey ile gulam yer değiştirmiştir."
+    },
+    {
+     "id": "q41",
+     "olay": "Türkiye Selçuklu Devleti'nde hükümdar sefer ya da başka bir nedenle başkentte bulunmadığında devlet işlerini yürütmek üzere toplanan divan hangisidir?",
+     "soru": "",
+     "dogru": "Niyabet-i Saltanat Divanı",
+     "yanlis": "Divan-ı İstifa",
+     "dogruSolda": false,
+     "tabela": "Niyabet-i Saltanat Divanı",
+     "aciklama": "Hükümdar yokken Niyabet-i Saltanat Divanı toplanır; başında hükümdar vekili naib-i saltanat bulunur.",
+     "yanlisNeden": "Divan-ı İstifa maliye işlerine bakar; başı müstevfidir.",
+     "anlat": [
+      "**Selçuklu'da Kurumlar, Divanlar ve Belgeler**\n\n• **Atabey**: Hükümdarın oğullarını (**melik**) yetiştiren eğitmen; şehzadeye yönetim tecrübesi kazandırır\n• **İkta**: Toprağın vergi gelirinin asker beslemek karşılığında komutana bırakılması; Osmanlı tımarının öncüsü\n**Divanlar ve görevliler:**\n• **Divan-ı Saltanat** (Büyük Divan): Devlet işlerinin görüşüldüğü meclis; başkanı vezir",
+      "**Selçuklu'da Kurumlar, Divanlar ve Belgeler**\n\n• **Niyabet-i Saltanat Divanı**: Hükümdar **yokken** (sefer, hastalık) toplanan divan; başında **naib-i saltanat** (hükümdar vekili)\n• **Divan-ı İstifa**: Maliye; başkanı **müstevfi**\n• **Divan-ı İşraf**: Denetim (teftiş); başkanı **müşrif**\n• **Divan-ı Arz**: Ordu işleri; başkanı **arız**\n• **Divan-ı Tuğra (İnşa)**: Yazışmalar, antlaşmalar; başkanı **tuğrai**"
+     ]
+    },
+    {
+     "id": "q42",
+     "olay": "İslam ordularına teslim olan yabancılara can ve mal güvencesi verildiğini gösteren belgeye ne ad verilir?",
+     "soru": "",
+     "dogru": "Amanname",
+     "yanlis": "Ahidname",
+     "dogruSolda": false,
+     "tabela": "Amanname",
+     "aciklama": "Amanname, teslim olanlara verilen can ve mal güvencesidir.",
+     "yanlisNeden": "Ahidname antlaşma ve imtiyaz belgesidir.",
+     "anlat": [
+      "**Selçuklu'da Kurumlar, Divanlar ve Belgeler**\n\n• **Emir-i Dâd**: **Örfi** (şer'i olmayan) davalara bakan adalet görevlisi\n• **Emirü'l-ümera**: Ordu komutanı\nSakın düşme: Müstevfi para (istifa), müşrif denetim (işraf). Hükümdar yokken toplanan divan **Niyabet-i Saltanat**'tır.\n**Belge türleri:**\n• **Amanname:** Teslim olan düşmana verilen **can ve mal güvencesi**.\n• **Fetihname:** Kazanılan zaferi diğer devletlere ve valilere bildiren mektup."
+     ]
+    },
+    {
+     "id": "q43",
+     "olay": "Anadolu'da dünyaya gelmiş, Türkçe divanı bulunan ve Risaletü'n-Nushiyye adlı eseriyle tanınan şair hangisidir?",
+     "soru": "",
+     "dogru": "Yunus Emre",
+     "yanlis": "Âşık Paşa",
+     "dogruSolda": false,
+     "tabela": "Yunus Emre",
+     "aciklama": "Risaletü'n-Nushiyye ve Türkçe divanıyla bilinen, Anadolu'da doğan şair Yunus Emre'dir.",
+     "yanlisNeden": "Âşık Paşa Garipname ile bilinir.",
+     "anlat": [
+      "**Selçuklu'da Kurumlar, Divanlar ve Belgeler**\n\n• **İcazetname:** Eğitimde **diploma**, meslekte yeterlilik izni.\n• **Ahidname:** Antlaşma şartlarını, tanınan hak ve imtiyazları gösteren belge.\n• **Siyasetname:** Hükümdara **devlet yönetimi** konusunda öğüt veren eser (Nizamülmülk'ün Siyasetname'si, Kutadgu Bilig).",
+      "**Anadolu Selçuklu'da Bilim ve Edebiyat**\n\n• **Mevlânâ**: **Mesnevi**, **Divan-ı Kebir**, **Fihi Mafih**; Belh'te doğdu, eserleri **Farsça**\n• **Yunus Emre**: Anadolu'da doğdu, **Türkçe divanı** var; **Risaletü'n-Nushiyye**\n• **Hacı Bektaş-ı Veli**: **Makalat**\n• **Âşık Paşa**: **Garipname**\n• **Gülşehri**: **Mantıku't-Tayr** (Türkçe)\n• **Hoca Dehhanî**: **Selçuklu Şehnamesi**; Anadolu'nun ilk divan şairlerinden\n• **Muhyiddin İbnü'l-Arabî**: **Vahdet-i vücut** anlayışı"
+     ]
+    },
+    {
+     "id": "q44",
+     "olay": "Aşağıdaki kişi - eser eşleştirmelerinden hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Bîrûnî - Mesnevi",
+     "yanlis": "Âşık Paşa - Garipname",
+     "dogruSolda": true,
+     "tabela": "Bîrûnî - Mesnevi",
+     "aciklama": "Mesnevi Mevlânâ'nındır; Bîrûnî'nin eserleri Âsârü'l-Bâkiye ve el-Kanunü'l-Mesudî'dir.",
+     "yanlisNeden": "Garipname Âşık Paşa'nındır; doğrudur.",
+     "anlat": [
+      "**Anadolu Selçuklu'da Bilim ve Edebiyat**\n\n• **Hacı Paşa**: Tıp; \"Anadolu'nun İbn Sina'sı\"\n• **Caca Bey**: Astronomi; Kırşehir'de medrese ve gözlem çalışmaları\n• **İbn Bibi**, **Ravendî**: Selçuklu **tarih**çileri\nBurada çok kişi yanılıyor: \"Anadolu'da dünyaya gelmiş ve **Türkçe divanı** olan\" kişi **Yunus Emre**'dir. Mevlânâ Anadolu'da yaşadı ama Belh'te doğdu ve Farsça yazdı.",
+      "**Anadolu Selçuklu'da Bilim ve Edebiyat**\n\n• **Bîrûnî:** Gazneli Mahmud'un sarayında yaşadı; matematik, astronomi, coğrafya. Dünyanın eksen eğikliğini hesapladı. Eserleri: **Âsârü'l-Bâkiye**, **el-Kanunü'l-Mesudî**."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

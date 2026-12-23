@@ -1,0 +1,382 @@
+{
+ "konu": "mev-b25",
+ "ad": "Analık İzni ve Doğumla İlgili Haklar (2026)",
+ "alt": "8 anlatım, 19 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Analık İzni: 2026 Değişikliği (md. 104/A)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q01",
+     "olay": "Bir öğretmen, doğum yapacağını okul müdürlüğüne bildirmiş ve analık izni talep etmiştir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu öğretmene verilecek analık izninin doğum öncesi ve doğum sonrası süreleri hangisinde doğru olarak verilmiştir?",
+     "dogru": "Önce 8, sonra 16 hafta",
+     "yanlis": "Önce 8, sonra 8 hafta",
+     "dogruSolda": true,
+     "tabela": "Önce 8, sonra 16 hafta",
+     "aciklama": "7578 sayılı Kanunla (2026) analık izni doğumdan önce 8, doğumdan sonra 16 hafta olmak üzere toplam 24 haftaya çıktı. \"Önce 8, sonra 8\" eski düzenlemedir.",
+     "yanlisNeden": "8+8 eski düzenlemedir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** 2026 düzenlemesiyle analık izni tekil gebelikte 24, çoğul gebelikte 26 haftadır.",
+      "**Analık İzni: 2026 Değişikliği (md. 104/A)**\n\n**7578 sayılı Kanun** (1 Mayıs 2026 tarihli ve 33240 sayılı Resmî Gazete) ile kadın memurların analık izni yeniden düzenlendi:\n• **Tekil gebelik**: Doğum öncesi: **8 hafta**; Doğum sonrası: **16 hafta**; Toplam: **24 hafta**\n• **Çoğul gebelik**: Doğum öncesi: **10 hafta**; Doğum sonrası: **16 hafta**; Toplam: **26 hafta**\n• **Önceki düzenleme (karşılaştırma için)**: Doğum öncesi: 8 hafta; Doğum sonrası: 8 hafta; Toplam: 16 hafta"
+     ]
+    },
+    {
+     "id": "q02",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre çoğul gebelik durumunda analık iznine eklenen süreyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Doğum öncesi süreye 2 hafta eklenir",
+     "yanlis": "Doğum öncesi ve sonrasına birer hafta eklenir",
+     "dogruSolda": true,
+     "tabela": "Analık İzni: 2026",
+     "aciklama": "Çoğul gebelikte doğum öncesi 8 haftalık süreye 2 hafta eklenir.",
+     "yanlisNeden": "İki tarafa birer hafta eklenmez."
+    },
+    {
+     "id": "q06",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre tekil gebelikte kadın memura verilen toplam analık izni ile eşi doğum yapan memura verilen babalık izni sırasıyla hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "24 hafta - 10 gün",
+     "yanlis": "16 hafta - 5 gün",
+     "dogruSolda": false,
+     "tabela": "24 hafta - 10 gün",
+     "aciklama": "Eski bilgiyle 16 hafta seçilir. 2026 düzenlemesiyle analık izni doğumdan önce 8, sonra 16 olmak üzere 24 haftadır; babalık izni 10 gündür.",
+     "yanlisNeden": "16 hafta ve 5 gün eski ve yanlış."
+    },
+    {
+     "id": "q08",
+     "olay": "657 sayılı Devlet Memurları Kanunu'nda 2026 yılında yapılan değişikliğe göre tekil gebelikte kadın memurun toplam analık izni süresi hangisidir?",
+     "soru": "",
+     "dogru": "24 hafta",
+     "yanlis": "16 hafta",
+     "dogruSolda": true,
+     "tabela": "24 hafta",
+     "aciklama": "16 hafta eski toplam süredir; 7578 ile doğum öncesi 8, doğum sonrası 16, toplam 24 hafta oldu.",
+     "yanlisNeden": "Eski mevzuat ve parça-bütün karışması: 16 hafta hem eski toplamdır hem yeni doğum sonrası süredir."
+    },
+    {
+     "id": "q09",
+     "olay": "657 sayılı Devlet Memurları Kanunu'nda 2026 yılında yapılan değişiklikle doğum sonrası analık izninin çıkarıldığı süre hangisidir?",
+     "soru": "",
+     "dogru": "16 hafta",
+     "yanlis": "10 hafta",
+     "dogruSolda": true,
+     "tabela": "16 hafta",
+     "aciklama": "24 hafta toplam izindir; doğum sonrası izin 8 haftadan 16 haftaya çıktı.",
+     "yanlisNeden": "Ara değer: 10 hafta kanunda geçmez."
+    },
+    {
+     "id": "q14",
+     "olay": "İkiz bebek bekleyen bir öğretmen, okul müdürüne analık izni süresini sormuştur.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'nda 2026 yılında yapılan düzenlemeye göre bu öğretmenin kullanabileceği toplam analık izni süresi hangisidir?",
+     "dogru": "26 hafta",
+     "yanlis": "16 hafta",
+     "dogruSolda": true,
+     "tabela": "26 hafta",
+     "aciklama": "Tekil gebelikteki 24 hafta seçilir. Çoğul gebelikte doğum öncesi 10, doğum sonrası 16 hafta olmak üzere toplam 26 haftadır.",
+     "yanlisNeden": "Eski düzen: 2026 öncesi tekil gebelik toplamıdır."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Analık İzni: 2026 Değişikliği (md. 104/A) (2)",
+   "alt": "Doğumla İlgili Diğer Haklar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q15",
+     "olay": "Tekil gebeliği olan bir kadın öğretmen analık izni kullanacaktır.",
+     "soru": "2026 düzenlemesine göre bu öğretmenin kullanabileceği toplam analık izni süresi hangisidir?",
+     "dogru": "24",
+     "yanlis": "20",
+     "dogruSolda": false,
+     "tabela": "24",
+     "aciklama": "Tekil 24 (8 + 16), çoğul 26 (10 + 16) hafta. Eski düzende toplam 16 haftaydı."
+    },
+    {
+     "id": "q12",
+     "olay": "Doğum öncesi analık iznine ayrılmayı planlayan bir öğretmen, beklenenden erken doğum yapmıştır.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre kullanılamayan doğum öncesi analık izni süresiyle ilgili hangisi doğrudur?",
+     "dogru": "Doğum sonrası analık iznine eklenir",
+     "yanlis": "Aylıksız izne eklenir",
+     "dogruSolda": true,
+     "tabela": "Analık İzni: 2026",
+     "aciklama": "Kullanılamayan sürenin yandığı sanılır. Erken doğumda kullanılamayan doğum öncesi süre doğum sonrası izne eklenir.",
+     "yanlisNeden": "İzin türü karıştırıldı: Aylıksız izin ayrı bir haktır.",
+     "anlat": [
+      "**Analık İzni: 2026 Değişikliği (md. 104/A)**\n\n• Kadın memur, **tabip raporuyla** doğum öncesi analık izninin bir kısmını doğum sonrasına aktarabilir; 2026 değişikliğiyle **aktarılabilecek süre bir hafta artırılmıştır**.\n• Doğumun **erken** gerçekleşmesi nedeniyle kullanılamayan doğum öncesi izin süresi **doğum sonrası** izne eklenir."
+     ]
+    },
+    {
+     "id": "q18",
+     "olay": "İkiz bebek bekleyen bir öğretmen, tabip raporu almadan doğum öncesi analık iznine ayrılmış; doğum, beklenen tarihten iki hafta önce gerçekleşmiştir.",
+     "soru": "Bu öğretmenin analık izniyle ilgili hangisi doğrudur?",
+     "dogru": "Toplam izni 26 haftadır; kullanamadığı iki hafta doğum sonrası izne eklenir.",
+     "yanlis": "Toplam izni 24 haftadır; kullanamadığı iki hafta doğum sonrası izne eklenir.",
+     "dogruSolda": true,
+     "tabela": "Analık İzni: 2026",
+     "aciklama": "Çoğul gebelikte izin 10 + 16 = 26 haftadır; erken doğum nedeniyle kullanılamayan doğum öncesi süre doğum sonrasına eklenir.",
+     "yanlisNeden": "Çoğul gebelikte toplam 26 haftadır."
+    },
+    {
+     "id": "q13",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre doğumda veya doğum sonrası analık izni sırasında annenin ölümü hâlinde kullandırılmayan süreyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Süre babaya izin olarak verilir",
+     "yanlis": "Süre aylıksız izin olarak babaya verilir",
+     "dogruSolda": true,
+     "tabela": "Analık İzni: 2026",
+     "aciklama": "Babanın hakkı 10 günlük babalık izniyle sınırlı sanılır. Annenin ölümü hâlinde kullandırılmayan süre kadar izin babaya verilir.",
+     "yanlisNeden": "Nitelik değiştirildi: Bu bir analık izni devridir, aylıksız izin değildir.",
+     "anlat": [
+      "**Analık İzni: 2026 Değişikliği (md. 104/A)**\n\n• **Geçiş hükmü:** Değişiklikten önce doğum yapıp 24 haftalık süreyi **1 Nisan 2026** itibarıyla tamamlamamış olan personele, talepleri hâlinde **8 hafta ilave analık izni** verilir.\n• Doğumda veya doğum sonrası analık izni sırasında annenin ölümü hâlinde, kullandırılmayan süre kadar izin **babaya** verilir."
+     ]
+    },
+    {
+     "id": "q17",
+     "olay": "7578 sayılı Kanun'un geçiş hükmüne göre değişiklikten önce doğum yapıp 24 haftalık süreyi 1 Nisan 2026 itibarıyla tamamlamamış personele talebi hâlinde verilecek ilave analık izni hangisidir?",
+     "soru": "",
+     "dogru": "8 hafta",
+     "yanlis": "2 hafta",
+     "dogruSolda": true,
+     "tabela": "8 hafta",
+     "aciklama": "Doğum sonrası izin 8 haftadan 16 haftaya çıktığı için geçiş hükmüyle 8 hafta ilave izin verilir."
+    },
+    {
+     "id": "q03",
+     "olay": "Bir öğretmenin eşi doğum yapmıştır.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu öğretmene isteği üzerine verilecek babalık izni süresi hangisidir?",
+     "dogru": "10",
+     "yanlis": "5",
+     "dogruSolda": false,
+     "tabela": "10",
+     "aciklama": "Memura, eşinin doğum yapması hâlinde isteği üzerine 10 gün babalık izni verilir.",
+     "yanlisNeden": "5 gün evlilik ve ölüm iznidir.",
+     "anlat": [
+      "**Doğumla İlgili Diğer Haklar**\n\n• **Süt izni**: Doğum sonrası analık izninin bitiminden itibaren **ilk 6 ayda günde 3 saat**, **ikinci 6 ayda günde 1,5 saat**\n• **Babalık izni**: Eşi doğum yapan memura **10 gün**"
+     ]
+    },
+    {
+     "id": "q04",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre kadın memura verilen süt izniyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Analık izninin bitiminden itibaren ilk 6 ay günde 3 saat, ikinci 6 ay günde 1,5 saattir.",
+     "yanlis": "Analık izninin bitiminden itibaren 6 ay boyunca günde 2 saattir.",
+     "dogruSolda": false,
+     "tabela": "Doğumla İlgili Diğer Haklar",
+     "aciklama": "Süt izni ilk altı ay günde üç saat, ikinci altı ay günde bir buçuk saattir; saatleri anne belirler.",
+     "yanlisNeden": "İkinci altı ay eksik, süre de yanlış."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Doğumla İlgili Diğer Haklar",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q07",
+     "olay": "Analık iznini tamamlayıp göreve dönen bir öğretmen, süt izni kullanmak istemektedir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre süt izniyle ilgili hangisi doğrudur?",
+     "dogru": "İlk 6 ayda günde 3 saat, ikinci 6 ayda günde 1,5 saattir ve saatleri memur belirler.",
+     "yanlis": "İlk 6 ayda günde 1,5 saat, ikinci 6 ayda günde 3 saattir",
+     "dogruSolda": false,
+     "tabela": "Doğumla İlgili Diğer Haklar",
+     "aciklama": "Saatleri amir değil, memur seçer; süreler de ters yazılarak sorulur. Süt izni analık izni bitince başlar.",
+     "yanlisNeden": "Süreler ters verilmiş."
+    },
+    {
+     "id": "q10",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre süt izninin ikinci altı aylık döneminde günlük izin süresi hangisidir?",
+     "soru": "",
+     "dogru": "1,5 saat",
+     "yanlis": "1 saat",
+     "dogruSolda": true,
+     "tabela": "1,5 saat",
+     "aciklama": "3 saat ilk altı ayın süresidir; ikinci altı ayda süt izni günde 1,5 saattir.",
+     "yanlisNeden": "Sayı değiştirildi: 1 saat yanlış."
+    },
+    {
+     "id": "q16",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre doğum sonrası analık izninin bitiminden itibaren ilk 6 ay içinde kadın memura verilecek günlük süt izni hangisidir?",
+     "soru": "",
+     "dogru": "3 saat",
+     "yanlis": "1 saat",
+     "dogruSolda": false,
+     "tabela": "3 saat",
+     "aciklama": "İlk 6 ayda günde 3 saat, ikinci 6 ayda günde 1,5 saat."
+    },
+    {
+     "id": "q05",
+     "olay": "Analık izninden sonra yarım gün çalışma hakkını kullanmış bir öğretmen, ikinci kez doğum yapmıştır.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu öğretmenin ikinci doğumunda yarım gün çalışabileceği süre hangisidir?",
+     "dogru": "4 ay",
+     "yanlis": "6 ay",
+     "dogruSolda": false,
+     "tabela": "4 ay",
+     "aciklama": "Birinci doğumda 2 ay, ikinci doğumda 4 ay, sonraki doğumlarda 6 ay yarım gün çalışılabilir; bu sürede ayrıca süt izni verilmez.",
+     "yanlisNeden": "6 ay üçüncü ve sonraki doğumlar içindir.",
+     "anlat": [
+      "**Doğumla İlgili Diğer Haklar**\n\n• **Yarı zamanlı çalışma**: Doğum sonrası analık izni bitiminden itibaren, talep hâlinde ilk doğumda 2 ay, ikinci doğumda 4 ay, sonraki doğumlarda 6 ay günlük çalışma süresinin yarısı kadar; ayrıca çocuk **ilkokula başlayana kadar** yarı zamanlı çalışma talebi (md. 43 ve ilgili yönetmelik)"
+     ]
+    },
+    {
+     "id": "q11",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre doğum yapan memura, analık izninin bitiminden itibaren istemi hâlinde verilebilecek en uzun aylıksız izin süresi hangisidir?",
+     "soru": "",
+     "dogru": "24 aya kadar",
+     "yanlis": "12 aya kadar",
+     "dogruSolda": false,
+     "tabela": "24 aya kadar",
+     "aciklama": "12 ay sık kullanılan çeldiricidir; analık izninin bitiminden itibaren aylıksız izin 24 aya kadardır.",
+     "yanlisNeden": "Sayı değiştirildi: 12 ay en sık düşülen çeldiricidir.",
+     "anlat": [
+      "**Doğumla İlgili Diğer Haklar**\n\n• **Aylıksız izin (md. 108/B)**: Doğum yapan memura, doğum sonrası analık izninin bitiminden itibaren istekleri üzerine **24 aya kadar** aylıksız izin; eşi doğum yapan memura da aynı süre (birlikte kullanılamaz)\n• **Evlat edinme**: 3 yaşını doldurmamış çocuğu evlat edinen memura analık iznine benzer izin hakkı"
+     ]
+    },
+    {
+     "id": "q19",
+     "olay": "Eşi doğum yapan erkek öğretmenin izin haklarıyla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "10 gün babalık izni alır; isterse 24 aya kadar aylıksız izin kullanabilir, ancak eşiyle birlikte kullanamaz.",
+     "yanlis": "10 gün babalık izni alır; 24 aya kadar aylıksız izni eşiyle aynı anda kullanabilir.",
+     "dogruSolda": false,
+     "tabela": "Doğumla İlgili Diğer Haklar",
+     "aciklama": "Babalık izni 10 gündür; eşi doğum yapan memura da 24 aya kadar aylıksız izin verilir ama eşler birlikte kullanamaz.",
+     "yanlisNeden": "Eşler aylıksız izni birlikte kullanamaz.",
+     "anlat": [
+      "**Doğumla İlgili Diğer Haklar**\n\n**Okul yöneticisi için** Analık izni süresince öğretmenin yerine **ücretli/görevlendirme** planlaması yapılmalıdır; 2026'dan sonra süre **8 hafta uzadı**. Süt izni saatleri ders programında dikkate alınmalıdır."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": [
+  {
+   "id": "e-xdolr8",
+   "olay": "2026 düzenlemesiyle tekil gebelikte analık izni toplam kaç haftadır?",
+   "soru": "",
+   "dogru": "8 önce + 16 sonra = 24 hafta",
+   "yanlis": "8 önce + 8 sonra = 16 hafta",
+   "dogruSolda": true,
+   "tabela": "8 önce + 16 sonra = 24 hafta",
+   "aciklama": "1 Mayıs 2026 Resmî Gazete. Eski toplam 16 haftaydı; 26 hafta çoğul gebeliktir.",
+   "kart": "xdolr8"
+  },
+  {
+   "id": "e-ag3mse",
+   "olay": "İkiz gebelikte analık izni nasıldır?",
+   "soru": "",
+   "dogru": "10 önce + 16 sonra = 26 hafta",
+   "yanlis": "8 önce + 16 sonra = 24 hafta",
+   "dogruSolda": true,
+   "tabela": "Analık İzni ve Doğumla",
+   "aciklama": "Doğum öncesi iki hafta fazladır. Doğum sonrası yine 16 haftadır.",
+   "kart": "ag3mse"
+  },
+  {
+   "id": "e-1jhlvm1",
+   "olay": "Doğum öncesi izin doğum sonrasına aktarılabilir mi?",
+   "soru": "",
+   "dogru": "Raporla bir kısmı aktarılabilir",
+   "yanlis": "Rapor olmadan istediği kadar aktarılır",
+   "dogruSolda": true,
+   "tabela": "Analık İzni ve Doğumla",
+   "aciklama": "2026'da aktarılabilen süre bir hafta arttı. Rapor şarttır.",
+   "kart": "1jhlvm1"
+  },
+  {
+   "id": "e-1twkv7y",
+   "olay": "Bebek erken doğdu, doğum öncesi iznin bir kısmı kullanılamadı. Ne olur?",
+   "soru": "",
+   "dogru": "Kullanılamayan süre doğum sonrasına eklenir",
+   "yanlis": "O süre düşer",
+   "dogruSolda": true,
+   "tabela": "Analık İzni ve Doğumla",
+   "aciklama": "Kayıp olmaz. Hak düşmez.",
+   "kart": "1twkv7y"
+  },
+  {
+   "id": "e-4p8jlv",
+   "olay": "1 Nisan 2026'da analık izni sürmekte olan ve 24 haftası dolmamış memur ne alabilir?",
+   "soru": "",
+   "dogru": "Talebiyle 8 hafta ilave",
+   "yanlis": "Kendiliğinden 8 hafta ilave",
+   "dogruSolda": false,
+   "tabela": "Talebiyle 8 hafta ilave",
+   "aciklama": "Eski düzenlemeyle doğum yapanlar için geçiş hükmü. Talep şarttır.",
+   "kart": "4p8jlv"
+  },
+  {
+   "id": "e-wgzuct",
+   "olay": "Doğumda anne vefat etti. Kalan analık izni ne olur?",
+   "soru": "",
+   "dogru": "Babaya verilir",
+   "yanlis": "Babaya yalnız 10 gün verilir",
+   "dogruSolda": true,
+   "tabela": "Babaya verilir",
+   "aciklama": "Doğumda ya da analık izni sırasında ölümde kalan süre babanındır. Babalık izni (10 gün) bundan ayrıdır.",
+   "kart": "wgzuct"
+  },
+  {
+   "id": "e-o97ruj",
+   "olay": "Süt izni nasıl kullanılır?",
+   "soru": "",
+   "dogru": "İlk 6 ay günde 3 saat, ikinci 6 ay günde 1,5 saat",
+   "yanlis": "İlk 6 ay günde 1,5 saat, ikinci 6 ay 3 saat",
+   "dogruSolda": false,
+   "tabela": "Analık İzni ve Doğumla",
+   "aciklama": "Analık izni bitince başlar. Okulda ders programında dikkate alınır.",
+   "kart": "o97ruj"
+  },
+  {
+   "id": "e-tj159o",
+   "olay": "Eşi doğum yapan memura kaç gün babalık izni verilir?",
+   "soru": "",
+   "dogru": "10 gün",
+   "yanlis": "5 gün",
+   "dogruSolda": false,
+   "tabela": "10 gün",
+   "aciklama": "Mazeret iznidir. 7 gün değildir.",
+   "kart": "tj159o"
+  },
+  {
+   "id": "e-shxmk8",
+   "olay": "İkinci doğumdan sonra analık izni bitince kaç ay yarım gün çalışılabilir?",
+   "soru": "",
+   "dogru": "4 ay",
+   "yanlis": "2 ay",
+   "dogruSolda": false,
+   "tabela": "4 ay",
+   "aciklama": "İlk doğum 2, ikinci 4, sonraki 6 ay; ayrıca çocuk ilkokula başlayana kadar yarı zamanlı talep. Aylıksız izinden farklıdır.",
+   "kart": "shxmk8"
+  },
+  {
+   "id": "e-1svoa7a",
+   "olay": "Doğum sonrası aylıksız izin en çok ne kadardır?",
+   "soru": "",
+   "dogru": "24 ay (md. 108/B)",
+   "yanlis": "18 ay",
+   "dogruSolda": false,
+   "tabela": "24 ay (md. 108/B)",
+   "aciklama": "Eşi doğum yapan memur da alabilir; ikisi birlikte kullanamaz. 12 ay değildir.",
+   "kart": "1svoa7a"
+  },
+  {
+   "id": "e-1dkzuy9",
+   "olay": "Evlat edinmede analık iznine benzer izin için çocuk kaç yaşından küçük olmalı?",
+   "soru": "",
+   "dogru": "3 yaşını doldurmamış",
+   "yanlis": "6 yaşını doldurmamış",
+   "dogruSolda": false,
+   "tabela": "3 yaşını doldurmamış",
+   "aciklama": "Evlat edinen memura analık iznine benzer izin verilir. Yaş sınırı 3'tür.",
+   "kart": "1dkzuy9"
+  }
+ ]
+}

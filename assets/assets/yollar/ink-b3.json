@@ -1,0 +1,455 @@
+{
+ "konu": "ink-b3",
+ "ad": "Siyasi Alanda İnkılaplar ve Çok Partili Hayat Denemeleri",
+ "alt": "17 anlatım, 34 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Saltanattan Cumhuriyete",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q03",
+     "olay": "Lozan Barış Konferansı'nda Türkiye'yi temsil eden heyetin başkanı hangisidir?",
+     "soru": "",
+     "dogru": "İsmet Paşa",
+     "yanlis": "Rauf Orbay",
+     "dogruSolda": false,
+     "tabela": "İsmet Paşa",
+     "aciklama": "Rauf Orbay da önemli bir diplomat olduğu için seçilir; Lozan heyetinin başkanı İsmet Paşa'dır.",
+     "yanlisNeden": "Diplomat tuzağı: Rauf Orbay Mondros'u imzalayan heyetin başkanıdır.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Saltanatın kaldırılması, Cumhuriyetin ilanı ve halifeliğin kaldırılmasıyla yeni devletin siyasi yapısı kuruldu.",
+      "**Saltanattan Cumhuriyete**\n\n**Saltanatın kaldırılması (1 Kasım 1922)** ile Osmanlı Devleti hukuken sona erdi; ancak devletin rejimi ve başkanı henüz belirlenmemişti. **Ankara** **13 Ekim 1923**'te başkent ilan edildi. Ekim 1923'teki hükümet bunalımı üzerine Mustafa Kemal, rejimin adını koymayı önerdi ve **29 Ekim 1923**'te **Cumhuriyet** ilan edildi.\n• **Cumhurbaşkanı:** Mustafa Kemal; **ilk başbakan:** İsmet Paşa; **Meclis Başkanı:** Fethi (Okyar) Bey."
+     ]
+    },
+    {
+     "id": "q07",
+     "olay": "Kurtuluş Savaşı'nın merkezi olan Ankara, aşağıdaki tarihlerin hangisinde başkent olmuştur?",
+     "soru": "",
+     "dogru": "13 Ekim 1923",
+     "yanlis": "29 Ekim 1923",
+     "dogruSolda": false,
+     "tabela": "13 Ekim 1923",
+     "aciklama": "29 Ekim 1923 seçilir; o Cumhuriyetin ilanıdır, başkent iki hafta önce belirlendi.",
+     "yanlisNeden": "En yakın tarih: Cumhuriyetin ilanı iki hafta sonradır."
+    },
+    {
+     "id": "q11",
+     "olay": "Cumhuriyetin ilanıyla birlikte ilk başbakan hangisi olmuştur?",
+     "soru": "",
+     "dogru": "İsmet Paşa",
+     "yanlis": "Rauf Orbay",
+     "dogruSolda": true,
+     "tabela": "İsmet Paşa",
+     "aciklama": "Fethi Okyar da başbakanlık yaptığı için seçilir; Cumhuriyetin ilk başbakanı İsmet Paşa'dır.",
+     "yanlisNeden": "Önceki dönem: Rauf Orbay İcra Vekilleri Heyeti Reisi olmuştu."
+    },
+    {
+     "id": "q13",
+     "olay": "I. Cumhuriyetin ilanı\nII. Saltanatın kaldırılması\nIII. Ankara'nın başkent olması\nIV. Halifeliğin kaldırılması",
+     "soru": "Yukarıdaki olayların kronolojik sıralaması hangisinde doğru olarak verilmiştir?",
+     "dogru": "II - III - I - IV",
+     "yanlis": "II - I - III - IV",
+     "dogruSolda": false,
+     "tabela": "Saltanattan Cumhuriyete",
+     "aciklama": "Cumhuriyet ile başkentin sırası karıştırılır; Ankara başkent (13 Ekim) Cumhuriyetten (29 Ekim) öncedir. Saltanat 1 Kasım 1922, Ankara başkent 13 Ekim 1923, Cumhuriyet 29 Ekim 1923, halifelik 3 Mart 1924.",
+     "yanlisNeden": "İki öğe yer değiştirdi: Cumhuriyet ile başkent; en sık hata."
+    },
+    {
+     "id": "q30",
+     "olay": "Aşağıdaki gelişmelerden hangisi Cumhuriyet'in ilanından önce gerçekleşmiştir?",
+     "soru": "",
+     "dogru": "Ankara'nın başkent olması",
+     "yanlis": "Halifeliğin kaldırılması",
+     "dogruSolda": true,
+     "tabela": "Ankara'nın başkent olması",
+     "aciklama": "Ankara Cumhuriyet'ten sonra başkent oldu sanılır; Ankara 13 Ekim 1923'te başkent oldu, Cumhuriyet 29 Ekim 1923'te ilan edildi.",
+     "yanlisNeden": "Sonra: 1924."
+    },
+    {
+     "id": "q33",
+     "olay": "Aşağıdaki gelişmelerden hangisi Cumhuriyetin ilanından önce gerçekleşmiştir?",
+     "soru": "",
+     "dogru": "Ankara'nın başkent ilan edilmesi",
+     "yanlis": "1924 Anayasası'nın kabulü",
+     "dogruSolda": true,
+     "tabela": "Saltanattan Cumhuriyete",
+     "aciklama": "Ankara 13 Ekim 1923'te başkent oldu, Cumhuriyet 29 Ekim 1923'te ilan edildi. Diğerleri 1924'tür."
+    },
+    {
+     "id": "q38",
+     "olay": "Saltanatın kaldırılmasından sonra rejim sorunu ancak bir yıl sonra çözülmüş, devletin adı Türkiye Cumhuriyeti olmuştur.",
+     "soru": "Cumhuriyetin ilanıyla birlikte göreve gelen ilk başbakan hangisidir?",
+     "dogru": "İsmet Paşa",
+     "yanlis": "Rauf Orbay",
+     "dogruSolda": true,
+     "tabela": "İsmet Paşa",
+     "aciklama": "Cumhurbaşkanı Mustafa Kemal, ilk başbakan İsmet Paşa, Meclis Başkanı Fethi (Okyar) Bey'dir."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Saltanattan Cumhuriyete (2)",
+   "alt": "Halifeliğin Kaldırılması (3 Mart 1924), 1.3 1924 Anayasası (Teşkilât-ı Esasiye, 20 Nisan 1924)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q08",
+     "olay": "3 Mart 1924 tarihinde TBMM'de laik ve çağdaş devlet yapısına yönelik önemli kararlar alınmıştır.",
+     "soru": "Hangisi bu tarihte gerçekleşmemiştir?",
+     "dogru": "Saltanatın kaldırılması",
+     "yanlis": "Halifeliğin kaldırılması",
+     "dogruSolda": false,
+     "tabela": "Saltanatın kaldırılması",
+     "aciklama": "Şer'iye ve Evkaf ile Erkân-ı Harbiye'nin aynı gün kaldırıldığı unutulur; 3 Mart'ta olmayan saltanatın kaldırılmasıdır.",
+     "yanlisNeden": "Doğru bilgi: Aynı gün kaldırıldı.",
+     "anlat": [
+      "**Saltanattan Cumhuriyete**\n\n• Rejim sorunu çözüldü; **millî egemenlik** tam olarak kurumsallaştı.\n• Hükümet bunalımları sona erdi; **meclis hükümeti sisteminden** parlamenter sisteme geçiş başladı.\n• Devletin adı **Türkiye Cumhuriyeti** oldu.",
+      "**Halifeliğin Kaldırılması (3 Mart 1924)**\n\nSaltanatın kaldırılmasından sonra halifelik makamı, rejime karşı olanların toplandığı bir merkez hâline geldi. Hint Müslümanlarının halifeye destek mektubu da bu tartışmayı alevlendirdi. **3 Mart 1924**'te TBMM aynı gün üç önemli kanun çıkardı:\n• **Halifeliğin kaldırılması**: Osmanlı hanedanı yurt dışına çıkarıldı; **laikliğe** büyük adım",
+      "**Halifeliğin Kaldırılması (3 Mart 1924)**\n\n• **Şeriye ve Evkaf Vekâleti**'nin kaldırılması: Yerine **Diyanet İşleri Başkanlığı** ve **Vakıflar Genel Müdürlüğü** kuruldu\n• **Tevhid-i Tedrisat (Öğretim Birliği) Kanunu**: Bütün okullar **Maarif Vekâleti**'ne bağlandı; medreseler kapatıldı\nAynı gün **Erkân-ı Harbiye (Genelkurmay) Vekâleti** de kaldırılarak ordu siyasetten uzaklaştırıldı; Genelkurmay Başkanlığı kuruldu."
+     ]
+    },
+    {
+     "id": "q21",
+     "olay": "Halifeliğin kaldırıldığı gün hangisi de gerçekleşmiştir?",
+     "soru": "",
+     "dogru": "Tevhid-i Tedrisat Kanunu kabul edildi",
+     "yanlis": "Medeni Kanun kabul edildi",
+     "dogruSolda": false,
+     "tabela": "Halifeliğin Kaldırılması (3",
+     "aciklama": "\"Saltanat kaldırıldı\" seçilir; saltanat 1922'de kaldırılmıştı. 3 Mart 1924'te halifelik kaldırıldı; aynı gün Tevhid-i Tedrisat kabul edildi.",
+     "yanlisNeden": "Sonraki olay: Medeni Kanun 1926'dadır."
+    },
+    {
+     "id": "q34",
+     "olay": "I. Halifelik kaldırılmıştır.\nII. Tevhid-i Tedrisat Kanunu kabul edilmiştir.\nIII. Şapka Kanunu kabul edilmiştir.\nIV. Şeriye ve Evkaf Vekâleti kaldırılmıştır.",
+     "soru": "Yukarıdakilerden hangileri 3 Mart 1924'te gerçekleşmiştir?",
+     "dogru": "I, II ve IV",
+     "yanlis": "I, III ve IV",
+     "dogruSolda": true,
+     "tabela": "Halifeliğin Kaldırılması (3",
+     "aciklama": "Şapka Kanunu 25 Kasım 1925'tir."
+    },
+    {
+     "id": "q39",
+     "olay": "1924 Anayasası ile ilgili hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Laiklik ilkesi anayasanın ilk metninde yer almıştır",
+     "yanlis": "Seçimleri iki dereceli olarak düzenlemiştir",
+     "dogruSolda": true,
+     "tabela": "1.3 1924 Anayasası",
+     "aciklama": "İlk metinde \"Devletin dini İslam'dır\" maddesi vardı; 1928'de çıkarıldı. Laiklik anayasaya 1937'de girdi.",
+     "anlat": [
+      "**1.3 1924 Anayasası (Teşkilât-ı Esasiye, 20 Nisan 1924)**\n\n• **Egemenlik kayıtsız şartsız milletindir.**\n• Yasama ve yürütme TBMM'dedir; yürütmeyi **cumhurbaşkanı ve bakanlar kurulu** aracılığıyla kullanır. Yargı **bağımsız mahkemelere** verildi. Yani güçler birliği ile ayrılığı arasında karma bir yapı vardır.\n• Seçimler **iki dereceli**; seçme yaşı 18, seçilme yaşı 30.\n• \"**Devletin dini İslam'dır**\" maddesi vardı; **1928**'de çıkarıldı. **Laiklik 1937**'de anayasaya girdi."
+     ]
+    },
+    {
+     "id": "q22",
+     "olay": "Cumhuriyet döneminin ilk anayasası olan 1924 Anayasası aşağıdaki tarihlerin hangisinde kabul edilmiştir?",
+     "soru": "",
+     "dogru": "20 Nisan 1924",
+     "yanlis": "20 Ocak 1921",
+     "dogruSolda": false,
+     "tabela": "20 Nisan 1924",
+     "aciklama": "20 Ocak 1921 seçilir; o Teşkilat-ı Esasiye'dir. 1924 Anayasası 20 Nisan 1924'te kabul edildi.",
+     "yanlisNeden": "Önceki anayasa: Teşkilat-ı Esasiye'dir.",
+     "anlat": [
+      "**1.3 1924 Anayasası (Teşkilât-ı Esasiye, 20 Nisan 1924)**\n\n• **Kadınlara milletvekili seçme ve seçilme hakkı 1934**'te bu anayasada yapılan değişiklikle verildi.\n• En uzun süre yürürlükte kalan anayasamızdır (1961'e kadar)."
+     ]
+    },
+    {
+     "id": "q20",
+     "olay": "Mustafa Kemal'in kurduğu ve Cumhuriyet döneminin ilk siyasi partisi olan Halk Fırkası aşağıdaki tarihlerin hangisinde kurulmuştur?",
+     "soru": "",
+     "dogru": "9 Eylül 1923",
+     "yanlis": "29 Ekim 1923",
+     "dogruSolda": true,
+     "tabela": "9 Eylül 1923",
+     "aciklama": "29 Ekim 1923 seçilir; parti Cumhuriyetten önce, 9 Eylül 1923'te kuruldu.",
+     "yanlisNeden": "En yakın tarih: Cumhuriyetin ilanıdır; parti daha önce kuruldu.",
+     "anlat": [
+      "**Çok Partili Hayata Geçiş Denemeleri**\n\n• **Halk Fırkası / CHF**: Kuruluş: 9 Eylül 1923; Kurucular: Mustafa Kemal; Sonu: Cumhuriyetin ilk siyasi partisi; 1924'te Cumhuriyet Halk Fırkası adını aldı\n• **Terakkiperver Cumhuriyet Fırkası**: Kuruluş: 17 Kasım 1924; Kurucular: Kâzım Karabekir, Ali Fuat Cebesoy, Rauf Orbay, Refet Bele; Sonu: **Şeyh Sait İsyanı** sonrası 5 Haziran 1925'te **kapatıldı**"
+     ]
+    },
+    {
+     "id": "q09",
+     "olay": "Şeyh Said İsyanı'ndan sonra hükûmete olağanüstü yetkiler veren kanun hangisidir?",
+     "soru": "",
+     "dogru": "Takrir-i Sükûn Kanunu",
+     "yanlis": "Tekâlif-i Millîye Kanunu",
+     "dogruSolda": false,
+     "tabela": "Takrir-i Sükûn Kanunu",
+     "aciklama": "Hıyanet-i Vataniye de ayaklanmalara karşı çıkarıldığı için seçilir; o 1920'dedir. Şeyh Said İsyanı üzerine 4 Mart 1925'te Takrir-i Sükûn Kanunu çıkarıldı.",
+     "yanlisNeden": "Dönem karıştırıldı: Savaş dönemi düzenlemesidir.",
+     "anlat": [
+      "**Çok Partili Hayata Geçiş Denemeleri**\n\n• **Serbest Cumhuriyet Fırkası**: Kuruluş: 12 Ağustos 1930; Kurucular: **Fethi Okyar** (Atatürk'ün isteğiyle); Sonu: Rejim karşıtlarının toplandığı bir merkez olunca **17 Kasım 1930**'da **kendini feshetti**\n• **Şeyh Sait İsyanı (Şubat 1925):** Dini kullanarak çıkarılan, rejim karşıtı ilk büyük ayaklanmadır. **Takrir-i Sükûn Kanunu** çıkarıldı, İstiklal Mahkemeleri yeniden kuruldu; Musul sorunu Türkiye'nin aleyhine etkilendi."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Çok Partili Hayata Geçiş Denemeleri",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q23",
+     "olay": "1930 yılında Mustafa Kemal'in isteğiyle kurulan Serbest Cumhuriyet Fırkası'nın kurucusu hangisidir?",
+     "soru": "",
+     "dogru": "Fethi Okyar",
+     "yanlis": "Celal Bayar",
+     "dogruSolda": true,
+     "tabela": "Fethi Okyar",
+     "aciklama": "Kâzım Karabekir seçilir; o Terakkiperver'in kurucusudur. Serbest Cumhuriyet Fırkası 12 Ağustos 1930'da Fethi Okyar tarafından kuruldu.",
+     "yanlisNeden": "Sonraki dönem: Celal Bayar Demokrat Parti'nin kurucusudur."
+    },
+    {
+     "id": "q40",
+     "olay": "Kurucusu Fethi Okyar olan, rejim karşıtlarının toplandığı bir merkez hâline gelince kendini fesheden parti hangisidir?",
+     "soru": "",
+     "dogru": "Serbest Cumhuriyet Fırkası",
+     "yanlis": "Ahali Cumhuriyet Fırkası",
+     "dogruSolda": false,
+     "tabela": "Serbest Cumhuriyet Fırkası",
+     "aciklama": "Serbest Cumhuriyet Fırkası 12 Ağustos 1930'da Atatürk'ün isteğiyle kuruldu ve 17 Kasım 1930'da kendini feshetti. Terakkiperver ise kapatıldı."
+    },
+    {
+     "id": "q24",
+     "olay": "Mustafa Kemal'e yönelik bir suikast girişimi olan İzmir Suikastı aşağıdaki yıllardan hangisinde ortaya çıkarılmıştır?",
+     "soru": "",
+     "dogru": "1926",
+     "yanlis": "1923",
+     "dogruSolda": false,
+     "tabela": "1926",
+     "aciklama": "1925 seçilir; o Şeyh Said İsyanı'nın yılıdır. İzmir Suikastı girişimi Haziran 1926'da ortaya çıkarıldı.",
+     "yanlisNeden": "Erken tarih: 1923 Cumhuriyet yılıdır.",
+     "anlat": [
+      "**Çok Partili Hayata Geçiş Denemeleri**\n\n• **İzmir Suikast Girişimi (1926):** Atatürk'e karşı planlanan suikast girişimi önceden ortaya çıkarıldı.\n• **Nutuk (15-20 Ekim 1927):** Mustafa Kemal, CHF İkinci Büyük Kongresi'nde altı gün süren bir söylev okudu. **19 Mayıs 1919**'da Samsun'a çıkışından 1927'ye kadar olan olayları anlatır ve **Gençliğe Hitabe** ile biter. Cumhuriyetin onuncu yılında (1933) okunan **Onuncu Yıl Nutku** ile karıştırma."
+     ]
+    },
+    {
+     "id": "q32",
+     "olay": "Mustafa Kemal'in 1927 yılında Cumhuriyet Halk Fırkası Kurultayı'nda okuduğu Nutuk ile ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "19 Mayıs 1919'dan 1927'ye kadar olan olayları anlatır",
+     "yanlis": "Yalnızca cephelerdeki askerî harekâtı anlatır",
+     "dogruSolda": false,
+     "tabela": "Çok Partili Hayata Geçiş",
+     "aciklama": "Onuncu Yıl Nutku ile karıştırılır. Nutuk 15-20 Ekim 1927'de CHF İkinci Büyük Kongresi'nde okundu; Samsun'a çıkıştan 1927'ye kadar olanları anlatır ve Gençliğe Hitabe ile biter.",
+     "yanlisNeden": "Eksik: Siyasi gelişmeleri ve muhalefete cevapları da anlatır."
+    },
+    {
+     "id": "q37",
+     "olay": "Mustafa Kemal'in 1919'dan 1927'ye kadar olan olayları anlattığı ve Gençliğe Hitabe ile biten eser hangisidir?",
+     "soru": "",
+     "dogru": "Nutuk",
+     "yanlis": "Geometri",
+     "dogruSolda": true,
+     "tabela": "Nutuk",
+     "aciklama": "Nutuk 1927'de okundu; Onuncu Yıl Nutku 1933'tür."
+    },
+    {
+     "id": "q14",
+     "olay": "1930 yılında Menemen'de çıkan bir ayaklanmada yedek subay öğretmen Kubilay şehit edilmiştir.",
+     "soru": "Bu irticai ayaklanma hangisidir?",
+     "dogru": "Menemen Olayı",
+     "yanlis": "31 Mart Olayı",
+     "dogruSolda": false,
+     "tabela": "Menemen Olayı",
+     "aciklama": "Şeyh Said İsyanı da irticai olduğu için seçilir; Kubilay 23 Aralık 1930'daki Menemen Olayı'nda şehit edildi.",
+     "yanlisNeden": "Benzer olay: 31 Mart da irticaidir ama 1909'dadır.",
+     "anlat": [
+      "**Çok Partili Hayata Geçiş Denemeleri**\n\n• **Menemen Olayı (23 Aralık 1930):** Serbest Fırka'nın kapanmasından kısa süre sonra yedek subay öğretmen **Kubilay** şehit edildi. Rejim karşıtlığının hâlâ güçlü olduğunu gösterdi."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Çok Partili Hayata Geçiş Denemeleri (2)",
+   "alt": "Kadınlara Siyasi Haklar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q29",
+     "olay": "Türkiye'de kalıcı çok partili siyasi hayata aşağıdaki yıllardan hangisinde geçilmiştir?",
+     "soru": "",
+     "dogru": "1946",
+     "yanlis": "1924",
+     "dogruSolda": true,
+     "tabela": "1946",
+     "aciklama": "1924 ve 1930 çok partili deneme yıllarıdır ama ikisi de kısa sürdü. Kalıcı çok partili hayata 1946'da geçildi.",
+     "yanlisNeden": "Deneme: 1924 ilk denemedir."
+    },
+    {
+     "id": "q36",
+     "olay": "Türk kadını muhtarlık ve ihtiyar heyeti seçimlerinde seçme ve seçilme hakkını aşağıdaki yıllardan hangisinde elde etmiştir?",
+     "soru": "",
+     "dogru": "1933",
+     "yanlis": "1930",
+     "dogruSolda": true,
+     "tabela": "1933",
+     "aciklama": "Sıra 1930 belediye, 1933 muhtarlık ve ihtiyar heyeti, 1934 milletvekili seçimleridir.",
+     "anlat": [
+      "**Kadınlara Siyasi Haklar**\n\n• **1930**: Belediye seçimlerinde seçme ve seçilme\n• **1933**: Muhtarlık ve ihtiyar heyeti seçimlerinde\n• **5 Aralık 1934**: Milletvekili seçme ve seçilme\n• **1935**: İlk kez seçime katılıp **18 kadın milletvekili** meclise girdi"
+     ]
+    },
+    {
+     "id": "q01",
+     "olay": "TBMM, 1 Kasım 1922'de saltanatı kaldırarak ülkede tek meşru yönetimin kendisi olduğunu göstermiştir.",
+     "soru": "Saltanatın kaldırılmasının doğrudan sebebi hangisidir?",
+     "dogru": "Lozan Konferansı'na hem İstanbul Hükûmeti'nin hem TBMM'nin çağrılması",
+     "yanlis": "Mudanya Ateşkesi'nde İstanbul'un TBMM'ye bırakılması",
+     "dogruSolda": true,
+     "tabela": "Kadınlara Siyasi Haklar",
+     "aciklama": "Mudanya'dan hemen sonra olduğu için Mudanya seçilir; doğrudan sebep Lozan'a iki ayrı davettir. İkili temsil tehlikesi üzerine TBMM 1 Kasım 1922'de saltanatı kaldırdı.",
+     "yanlisNeden": "Ortam-sebep karıştırıldı: Mudanya'nın sonuçları zemini hazırladı ama doğrudan sebep değildir.",
+     "anlat": [
+      "**Kadınlara Siyasi Haklar**\n\n• **Saltanatın kaldırılmasının doğrudan sebebi:** İtilaf Devletleri'nin Lozan Konferansı'na **hem İstanbul Hükûmeti'ni hem TBMM'yi** çağırmasıdır. İkili temsil tehlikesi üzerine TBMM **1 Kasım 1922**'de saltanatı kaldırdı. (Mudanya hemen önce olduğu için tuzak olarak kullanılır.)"
+     ]
+    },
+    {
+     "id": "q02",
+     "olay": "1 Kasım 1922 tarihinde hangisi gerçekleşmiştir?",
+     "soru": "",
+     "dogru": "Yalnız saltanat kaldırıldı",
+     "yanlis": "Saltanat ve halifelik birlikte kaldırıldı",
+     "dogruSolda": false,
+     "tabela": "Kadınlara Siyasi Haklar",
+     "aciklama": "\"Saltanat ve halifelik birlikte kaldırıldı\" seçilir; halifelik 1924'e kadar sürdü. 1 Kasım 1922'de yalnız saltanat kaldırıldı.",
+     "yanlisNeden": "İki olay birleştirildi: Halifelik 1924'te kaldırıldı."
+    },
+    {
+     "id": "q15",
+     "olay": "Saltanat aşağıdaki tarihlerin hangisinde kaldırılmıştır?",
+     "soru": "",
+     "dogru": "1 Kasım 1922",
+     "yanlis": "17 Kasım 1922",
+     "dogruSolda": true,
+     "tabela": "1 Kasım 1922",
+     "aciklama": "3 Mart 1924 seçilir; o halifeliğin kaldırılmasıdır. TBMM saltanatı 1 Kasım 1922'de kaldırdı.",
+     "yanlisNeden": "Yakın tarih: Vahdettin'in İstanbul'dan ayrılışıdır."
+    },
+    {
+     "id": "q41",
+     "olay": "Saltanatın kaldırılması hangi tarihte gerçekleşmiştir?",
+     "soru": "",
+     "dogru": "1 Kasım 1922",
+     "yanlis": "29 Ekim 1923",
+     "dogruSolda": false,
+     "tabela": "1 Kasım 1922",
+     "aciklama": "Saltanat 1 Kasım 1922'de TBMM kararıyla kaldırıldı."
+    },
+    {
+     "id": "q10",
+     "olay": "Cumhuriyet döneminde kurulan partilerden biri, kısa sürede rejim karşıtlarının toplandığı bir yer hâline gelince kendini feshederek siyasi hayattan çekilmiştir.",
+     "soru": "Bu parti hangisidir?",
+     "dogru": "Serbest Cumhuriyet Fırkası",
+     "yanlis": "Ahali Cumhuriyet Fırkası",
+     "dogruSolda": false,
+     "tabela": "Serbest Cumhuriyet Fırkası",
+     "aciklama": "Terakkiperver Cumhuriyet Fırkası seçilir; o kendini feshetmedi, kapatıldı. Fethi Okyar'ın kurduğu Serbest Cumhuriyet Fırkası 1930'da kendini feshetti.",
+     "yanlisNeden": "Küçük parti: Ahali kapatıldı.",
+     "anlat": [
+      "**Kadınlara Siyasi Haklar**\n\n• **İki muhalefet partisinin ortak yönü:** Terakkiperver Cumhuriyet Fırkası (1924) ve Serbest Cumhuriyet Fırkası (1930) **ekonomide liberalizmi** savundu. Terakkiperver, Şeyh Said İsyanı gerekçesiyle **kapatıldı**; Serbest Cumhuriyet ise **kendini feshetti**."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y5",
+   "ad": "5. Kadınlara Siyasi Haklar",
+   "alt": "Programlar, bildiriler ve Kadro hareketi",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q25",
+     "olay": "Cumhuriyet döneminin ilk muhalefet partisi hangisidir?",
+     "soru": "",
+     "dogru": "Terakkiperver Cumhuriyet Fırkası",
+     "yanlis": "Serbest Cumhuriyet Fırkası",
+     "dogruSolda": false,
+     "tabela": "Kadınlara Siyasi Haklar",
+     "aciklama": "Serbest Cumhuriyet Fırkası (1930) ikinci denemedir. İlk muhalefet partisi 1924'te kurulan Terakkiperver Cumhuriyet Fırkası'dır.",
+     "yanlisNeden": "Sıra kaydırıldı: Serbest Cumhuriyet ikinci denemedir."
+    },
+    {
+     "id": "q26",
+     "olay": "Terakkiperver Cumhuriyet Fırkası ile Serbest Cumhuriyet Fırkası'nın ortak özelliği hangisidir?",
+     "soru": "",
+     "dogru": "İkisi de ekonomide liberalizmi savunmuştur",
+     "yanlis": "İkisi de mahkeme kararıyla kapatılmıştır",
+     "dogruSolda": false,
+     "tabela": "Kadınlara Siyasi Haklar",
+     "aciklama": "\"İkisi de kapatıldı\" seçilir; Serbest Cumhuriyet kendini feshetti. İki parti de ekonomide liberal görüşü savundu.",
+     "yanlisNeden": "Yarısı doğru: Terakkiperver kapatıldı, Serbest kendini feshetti."
+    },
+    {
+     "id": "q31",
+     "olay": "Aşağıdaki partilerden hangisi kendi kendini feshederek siyasi hayattan çekilmiştir?",
+     "soru": "",
+     "dogru": "Serbest Cumhuriyet Fırkası",
+     "yanlis": "Ahali Cumhuriyet Fırkası",
+     "dogruSolda": false,
+     "tabela": "Serbest Cumhuriyet Fırkası",
+     "aciklama": "Terakkiperver Cumhuriyet Fırkası 1925'te kapatıldı; kendini 1930'da fesheden Serbest Cumhuriyet Fırkası'dır.",
+     "yanlisNeden": "Küçük parti: Ahali kapatıldı."
+    },
+    {
+     "id": "q35",
+     "olay": "Şeyh Sait İsyanı'ndan sonra kapatılan parti hangisidir?",
+     "soru": "",
+     "dogru": "Terakkiperver Cumhuriyet Fırkası",
+     "yanlis": "Serbest Cumhuriyet Fırkası",
+     "dogruSolda": false,
+     "tabela": "Kadınlara Siyasi Haklar",
+     "aciklama": "Terakkiperver kapatıldı (1925); Serbest Fırka ise kendini feshetti (1930)."
+    },
+    {
+     "id": "q42",
+     "olay": "Türkiye'de çok partili hayata geçiş denemelerinden ilki olan parti hangisidir?",
+     "soru": "",
+     "dogru": "Terakkiperver Cumhuriyet Fırkası",
+     "yanlis": "Serbest Cumhuriyet Fırkası",
+     "dogruSolda": false,
+     "tabela": "Kadınlara Siyasi Haklar",
+     "aciklama": "İlk muhalefet partisi 1924'te kurulan Terakkiperver Cumhuriyet Fırkası'dır; 1930'da Serbest Cumhuriyet Fırkası kuruldu."
+    },
+    {
+     "id": "q43",
+     "olay": "1923 seçimleri öncesinde Anadolu ve Rumeli Müdafaa-i Hukuk Grubu adına yayımlanan, ilk maddesinde egemenliğin kayıtsız şartsız millete ait olduğunu belirten ve Halk Fırkası'nın programına temel olan bildiri hangisidir?",
+     "soru": "",
+     "dogru": "Dokuz Umde",
+     "yanlis": "Misak-ı Millî",
+     "dogruSolda": false,
+     "tabela": "Dokuz Umde",
+     "aciklama": "Dokuz Umde 8 Nisan 1923'te yayımlanan seçim bildirisidir; Halk Fırkası'nın programına temel oldu.",
+     "yanlisNeden": "Misak-ı Millî 1920'de Son Osmanlı Mebusan Meclisi'nde kabul edilen millî sınır kararlarıdır.",
+     "anlat": [
+      "**Programlar, bildiriler ve Kadro hareketi**\n\n• **Halkçılık Programı (Beyannamesi)**: Tarih: **13 Eylül 1920**; Önemi: Mustafa Kemal'in TBMM'ye sunduğu program; **halkçılık** ve **millî egemenlik** ilk kez resmî bir belgede açıkça yer aldı; 1921 Anayasası'na zemin oldu",
+      "**Programlar, bildiriler ve Kadro hareketi**\n\n• **Dokuz Umde (İlke)**: Tarih: **8 Nisan 1923**; Önemi: Anadolu ve Rumeli Müdafaa-i Hukuk Grubu'nun **seçim bildirisi**; ilk maddesi \"Hâkimiyet bilakaydüşart milletindir\"; **Halk Fırkası**'nın programına temel oldu"
+     ]
+    },
+    {
+     "id": "q44",
+     "olay": "1932-1934 yılları arasında yayımlanan; Şevket Süreyya Aydemir, Vedat Nedim Tör ve İsmail Hüsrev Tökin gibi yazarların inkılabı ideolojik bir temele oturtmaya çalıştığı ve devletçiliği savunduğu dergi hangisidir?",
+     "soru": "",
+     "dogru": "Kadro",
+     "yanlis": "Ülkü",
+     "dogruSolda": true,
+     "tabela": "Kadro",
+     "aciklama": "Kadro dergisi inkılaba ideolojik temel kazandırmayı amaçladı ve devletçiliği savundu.",
+     "yanlisNeden": "Ülkü, Ankara Halkevi'nin yayın organıdır.",
+     "anlat": [
+      "**Programlar, bildiriler ve Kadro hareketi**\n\n• **Kadro dergisi**: Tarih: **1932-1934**; Önemi: Şevket Süreyya Aydemir, Vedat Nedim Tör, İsmail Hüsrev Tökin, Burhan Asaf Belge, Yakup Kadri Karaosmanoğlu. İnkılabı **ideolojik bir temele** oturtmak ve **devletçiliği** savunmak istedi\nBak hocam: Seçim bildirisi **Dokuz Umde**dir (1923). TBMM'ye sunulan ilk program **Halkçılık Programı**dır (1920). İkisini tarihlerinden ayırt et."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

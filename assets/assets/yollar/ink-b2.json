@@ -1,0 +1,356 @@
+{
+ "konu": "ink-b2",
+ "ad": "I. TBMM, Ayaklanmalar ve Sevr",
+ "alt": "11 anlatım, 27 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. TBMM'nin açılması (23 Nisan 1920)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q16",
+     "olay": "I. TBMM, olağanüstü savaş koşulları nedeniyle yasama, yürütme ve yargı yetkisini kendinde toplamıştır.",
+     "soru": "Bu durum aşağıdaki ilkelerden hangisiyle ifade edilir?",
+     "dogru": "Güçler birliği",
+     "yanlis": "Güçler ayrılığı",
+     "dogruSolda": true,
+     "tabela": "Güçler birliği",
+     "aciklama": "Güçler ayrılığı bugünkü düzeni çağrıştırdığı için seçilir; I. TBMM'de güçler birliği vardı.",
+     "yanlisNeden": "Zıt ilke: Güçler ayrılığı bugünkü düzeni çağrıştırır.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** TBMM 23 Nisan 1920'de açıldı; iç ayaklanmalarla uğraşırken İstanbul Hükûmeti Sevr'i imzaladı.",
+      "**TBMM'nin açılması (23 Nisan 1920)**\n\nİstanbul'un resmen işgal edilip Mebusan Meclisi'nin dağıtılmasından sonra Mustafa Kemal yeni bir meclis için seçim yapılmasını istedi. **23 Nisan 1920**'de Ankara'da **Türkiye Büyük Millet Meclisi** açıldı; başkanlığına Mustafa Kemal seçildi.\n**I. TBMM'nin özellikleri:**\n• Yasama, yürütme ve yargı yetkisini kendinde topladı: **güçler birliği**."
+     ]
+    },
+    {
+     "id": "q25",
+     "olay": "Türkiye Büyük Millet Meclisi aşağıdaki tarihlerin hangisinde açılmıştır?",
+     "soru": "",
+     "dogru": "23 Nisan 1920",
+     "yanlis": "23 Temmuz 1919",
+     "dogruSolda": true,
+     "tabela": "23 Nisan 1920",
+     "aciklama": "23 Temmuz 1919 Erzurum Kongresi'nin açılışıdır; TBMM 23 Nisan 1920'de açıldı.",
+     "yanlisNeden": "Gün-ay tuzağı: 23 sayısı ortak; 23 Temmuz 1919 Erzurum Kongresi'dir."
+    },
+    {
+     "id": "q45",
+     "olay": "TBMM hangi tarihte açılmıştır?",
+     "soru": "",
+     "dogru": "23 Nisan 1920",
+     "yanlis": "19 Mayıs 1919",
+     "dogruSolda": false,
+     "tabela": "23 Nisan 1920",
+     "aciklama": "TBMM 23 Nisan 1920'de Ankara'da açıldı."
+    },
+    {
+     "id": "q35",
+     "olay": "I. TBMM'nin güçler birliği ilkesini benimsemesinin temel sebebi hangisidir?",
+     "soru": "",
+     "dogru": "Savaş ortamında hızlı karar alma zorunluluğu",
+     "yanlis": "Anayasanın bunu zorunlu kılması",
+     "dogruSolda": true,
+     "tabela": "TBMM'nin açılması (23 Nisan",
+     "aciklama": "\"Padişahın yetkileri devretmesi\" seçilir; padişah TBMM'yi tanımadı, sebep savaş ortamıdır. Savaş şartlarında hızlı karar alabilmek için yasama, yürütme ve yargı mecliste toplandı.",
+     "yanlisNeden": "Sebep-sonuç ters: Anayasa (1921) bu ilkeyi sonradan yazıya geçirdi.",
+     "anlat": [
+      "**TBMM'nin açılması (23 Nisan 1920)**\n\n• Hükümeti meclisin içinden seçti, bakanlar (vekiller) meclise karşı sorumluydu: **meclis hükümeti sistemi**.\n• Olağanüstü yetkilere sahip, anayasa yapan **kurucu** bir meclisti. Savaş şartlarında hızlı karar alabilmek için bu düzen seçildi.\n• \"Meclisin üstünde bir güç yoktur\" anlayışıyla millî egemenliği esas aldı."
+     ]
+    },
+    {
+     "id": "q42",
+     "olay": "I. TBMM'de hükûmet meclisin içinden seçilmiş, bakanlar (vekiller) meclise karşı sorumlu tutulmuştur.",
+     "soru": "Bu uygulama hangisiyle ifade edilir?",
+     "dogru": "Meclis hükûmeti sistemi",
+     "yanlis": "Parlamenter sistem",
+     "dogruSolda": false,
+     "tabela": "Meclis hükûmeti sistemi",
+     "aciklama": "Hükûmetin meclisten çıkması ve meclise karşı sorumlu olması meclis hükûmeti sistemidir. Parlamenter sisteme geçiş Cumhuriyetin ilanıyla başladı."
+    },
+    {
+     "id": "q11",
+     "olay": "Kurtuluş Savaşı yıllarında kabul edilen 1921 Teşkilat-ı Esasiye Kanunu ile ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Egemenliğin kayıtsız şartsız millete ait olduğunu belirtmiştir.",
+     "yanlis": "Kuvvetler ayrılığı ilkesini benimsemiştir",
+     "dogruSolda": true,
+     "tabela": "TBMM'nin açılması (23 Nisan",
+     "aciklama": "Kuvvetler ayrılığı modern anayasaları çağrıştırdığı için seçilir; Teşkilat-ı Esasiye güçler birliğini benimsedi. TBMM döneminin ilk anayasası olan Teşkilat-ı Esasiye, \"Hâkimiyet bilakaydüşart milletindir\" ilkesini koymuştur.",
+     "yanlisNeden": "Tersine çevrildi: Güçler birliğini benimsedi.",
+     "anlat": [
+      "**TBMM'nin açılması (23 Nisan 1920)**\n\n**Teşkilat-ı Esasiye Kanunu (20 Ocak 1921)**: TBMM döneminin **ilk anayasasıdır**. \"Egemenlik kayıtsız şartsız milletindir\" ilkesini koydu; güçler birliğini ve meclis hükümeti sistemini anayasaya yazdı."
+     ]
+    },
+    {
+     "id": "q26",
+     "olay": "I. TBMM döneminde bakanlar meclis üyeleri arasından ve meclis tarafından seçilmiş, meclise karşı sorumlu tutulmuştur.",
+     "soru": "Bu durum aşağıdaki hükümet sistemlerinden hangisini gösterir?",
+     "dogru": "Meclis hükümeti sistemi",
+     "yanlis": "Parlamenter sistem",
+     "dogruSolda": true,
+     "tabela": "Meclis hükümeti sistemi",
+     "aciklama": "Parlamenter sistem de meclise dayandığı için seçilir; I. TBMM'de meclis hükümeti sistemi vardı.",
+     "yanlisNeden": "En yakın sistem: Parlamenter sistem de meclise dayanır; en çok düşülen şık budur."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. TBMM'nin açılması (23 Nisan 1920) (2)",
+   "alt": "TBMM'ye karşı ayaklanmalar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q37",
+     "olay": "23 Nisan 1920'de açılan I. TBMM yasama, yürütme ve yargı yetkilerini kendinde toplamıştır.",
+     "soru": "Bu özellik hangisiyle ifade edilir?",
+     "dogru": "Güçler birliği",
+     "yanlis": "Güçler ayrılığı",
+     "dogruSolda": true,
+     "tabela": "Güçler birliği",
+     "aciklama": "I. TBMM güçler birliğini ve meclis hükümeti sistemini benimsedi."
+    },
+    {
+     "id": "q41",
+     "olay": "TBMM döneminin ilk anayasası hangisidir?",
+     "soru": "",
+     "dogru": "1921 Teşkilat-ı Esasiye Kanunu",
+     "yanlis": "1924 Teşkilât-ı Esasiye Kanunu",
+     "dogruSolda": true,
+     "tabela": "TBMM'nin açılması (23 Nisan",
+     "aciklama": "1921 Teşkilat-ı Esasiye TBMM döneminin ilk anayasasıdır; Osmanlı'nın ilk anayasası 1876 Kanun-i Esasi'dir."
+    },
+    {
+     "id": "q27",
+     "olay": "Millî Mücadele döneminde TBMM'ye karşı çeşitli ayaklanmalar çıkmıştır.",
+     "soru": "Hangisi Kuva-yı Millîye içinden çıkan ayaklanmalardandır?",
+     "dogru": "Çerkez Ethem ayaklanması",
+     "yanlis": "Anzavur ayaklanması",
+     "dogruSolda": true,
+     "tabela": "Çerkez Ethem ayaklanması",
+     "aciklama": "Anzavur, Kuva-yı İnzibatiye ve Delibaş Mehmet ayaklanmaları İstanbul Hükûmeti'nin ve İtilaf'ın kışkırtmasıyla çıktı. Çerkez Ethem ise Kuva-yı Millîye komutanıydı.",
+     "yanlisNeden": "Kaynak karıştırıldı: Anzavur İstanbul'un kışkırtmasıyla çıktı.",
+     "anlat": [
+      "**TBMM'ye karşı ayaklanmalar**\n\nMeclis açılır açılmaz ülkenin birçok yerinde ayaklanmalar çıktı. Sebepleri: İstanbul Hükûmeti'nin ve İtilaf Devletleri'nin kışkırtması, savaştan yorgun halkın yeni bir savaşa girmek istememesi, otorite boşluğu.\n• **İstanbul Hükûmeti ve İtilaf Devletleri'nin kışkırtmasıyla**: **Anzavur** (Balıkesir), **Kuva-yı İnzibatiye** (halife ordusu, İzmit), Düzce, Bolu, Yozgat, Konya (Delibaş Mehmet)"
+     ]
+    },
+    {
+     "id": "q28",
+     "olay": "İstanbul Hükûmeti'nin Millî Mücadele'yi bastırmak amacıyla kurduğu ve \"halife ordusu\" olarak da bilinen kuvvet hangisidir?",
+     "soru": "",
+     "dogru": "Kuva-yı İnzibatiye",
+     "yanlis": "Kuva-yı Seyyare",
+     "dogruSolda": true,
+     "tabela": "Kuva-yı İnzibatiye",
+     "aciklama": "Kuva-yı Seyyare de bir ordu adı olduğu için karışır; o Çerkez Ethem'in kuvvetleridir. Kuva-yı İnzibatiye, İstanbul Hükûmeti'nin kurduğu halife ordusudur.",
+     "yanlisNeden": "Ad benzerliği: Kuva-yı Seyyare Çerkez Ethem'in kuvvetleridir."
+    },
+    {
+     "id": "q40",
+     "olay": "I. Anzavur ayaklanması İstanbul Hükûmeti ve İtilaf Devletleri'nin kışkırtmasıyla çıkmıştır.\nII. Çerkez Ethem, Kuva-yı Millîye içinden çıkan bir isyancıdır.\nIII. Kuva-yı İnzibatiye, Kuva-yı Millîye'nin düzenli ordu birliğidir.",
+     "soru": "TBMM'ye karşı çıkan ayaklanmalarla ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "I ve III",
+     "dogruSolda": true,
+     "tabela": "TBMM'ye karşı ayaklanmalar",
+     "aciklama": "Kuva-yı İnzibatiye halife ordusudur; TBMM'ye karşı kurulmuştur."
+    },
+    {
+     "id": "q31",
+     "olay": "İstanbul Hükûmeti, Millî Mücadelecilerin öldürülmesini dinen uygun gösteren bir fetva yayımlamıştır.",
+     "soru": "Bu fetvaya karşı Ankara'da karşı fetva veren müftü hangisidir?",
+     "dogru": "Rifat Börekçi",
+     "yanlis": "Mehmet Âkif",
+     "dogruSolda": true,
+     "tabela": "Rifat Börekçi",
+     "aciklama": "Fetvayı veren İstanbul'daki Şeyhülislam Dürrizade Abdullah'tır. Karşı fetvayı Ankara Müftüsü Rifat Börekçi verdi.",
+     "yanlisNeden": "Din adamı çağrışımı: Mehmet Âkif vaaz verdi ama fetva vermedi.",
+     "anlat": [
+      "**TBMM'ye karşı ayaklanmalar**\n\n• **Azınlıklar**: Pontus Rumları, Ermeniler\n• **Kuva-yı Millîye içinden**: **Çerkez Ethem**, Demirci Mehmet Efe\n• **Şeyhülislam Dürrizade Abdullah**, Millî Mücadelecilerin öldürülmesinin dinen uygun olduğunu söyleyen bir fetva yayımladı. Ankara Müftüsü **Rifat Börekçi** ve Anadolu müftüleri buna karşı fetva verdi.\n• **Çerkez Ethem**, düzenli orduya katılmak istemedi, sonunda Yunanlılara sığındı (Ocak 1921)."
+     ]
+    },
+    {
+     "id": "q43",
+     "olay": "Şeyhülislam Dürrizade Abdullah'ın Millî Mücadelecilerin öldürülmesinin dinen uygun olduğunu söyleyen fetvasına karşı bir fetva yayımlanmıştır.",
+     "soru": "Bu karşı fetvayı yayımlayan kişi hangisidir?",
+     "dogru": "Rifat Börekçi",
+     "yanlis": "Mehmet Âkif",
+     "dogruSolda": true,
+     "tabela": "Rifat Börekçi",
+     "aciklama": "Ankara Müftüsü Rifat Börekçi ve Anadolu müftüleri İstanbul fetvasına karşı fetva verdi."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. TBMM'ye karşı ayaklanmalar",
+   "alt": "Sevr Antlaşması (10 Ağustos 1920)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q29",
+     "olay": "TBMM'nin ayaklanmalara karşı aldığı önlemlerden hangisi, meclise karşı çıkmayı vatana ihanet saymıştır?",
+     "soru": "",
+     "dogru": "Hıyanet-i Vataniye Kanunu",
+     "yanlis": "Başkomutanlık Kanunu",
+     "dogruSolda": false,
+     "tabela": "Hıyanet-i Vataniye Kanunu",
+     "aciklama": "Takrir-i Sükûn 1925'te Şeyh Said ayaklanmasından sonra çıkarıldı. 1920'deki ayaklanmalara karşı çıkarılan kanun Hıyanet-i Vataniye'dir.",
+     "yanlisNeden": "Savaş önlemi: Başkomutanlık Kanunu Sakarya öncesidir.",
+     "anlat": [
+      "**TBMM'ye karşı ayaklanmalar**\n\n**Meclisin aldığı önlemler:**\n• **Hıyanet-i Vataniye Kanunu (29 Nisan 1920)**: Meclise karşı çıkmak vatana ihanet sayıldı.\n• **İstiklal Mahkemeleri (Eylül 1920)**: Firari Asker Kanunu ile kuruldu; kararları kesindi, ayaklanmaları ve asker kaçaklarını hızla yargıladı."
+     ]
+    },
+    {
+     "id": "q30",
+     "olay": "TBMM, ayaklanmaları ve asker kaçaklarını yargılamak amacıyla İstiklal Mahkemelerini kurmuştur.",
+     "soru": "İstiklal Mahkemeleriyle ilgili hangisi doğrudur?",
+     "dogru": "Kararları kesindir; ayaklanmaları ve asker kaçaklarını yargılamak için kurulmuştur.",
+     "yanlis": "İstanbul Hükûmeti tarafından kurulmuştur",
+     "dogruSolda": true,
+     "tabela": "TBMM'ye karşı ayaklanmalar",
+     "aciklama": "İstiklal Mahkemelerini İstanbul Hükûmeti kurdu sanılır; TBMM kurdu. İstiklal Mahkemeleri Eylül 1920'de TBMM tarafından kuruldu; kararları kesindi ve ayaklanmalarla asker kaçaklarını hızla yargıladı.",
+     "yanlisNeden": "Taraf değiştirildi: TBMM kurdu."
+    },
+    {
+     "id": "q38",
+     "olay": "Meclise karşı çıkmayı vatana ihanet sayan kanun hangisidir?",
+     "soru": "",
+     "dogru": "Hıyanet-i Vataniye Kanunu",
+     "yanlis": "Teşkilat-ı Esasiye Kanunu",
+     "dogruSolda": false,
+     "tabela": "Hıyanet-i Vataniye Kanunu",
+     "aciklama": "Hıyanet-i Vataniye 29 Nisan 1920'de çıktı. İstiklal Mahkemeleri Firari Asker Kanunu ile kuruldu; Takrir-i Sükûn 1925'tir."
+    },
+    {
+     "id": "q14",
+     "olay": "Birinci Dünya Savaşı'ndan sonra Osmanlı Devleti ile İtilaf Devletleri arasında imzalanan Sevr Antlaşması ile ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "İstanbul Hükûmeti imzalamış, ancak onaylanmadığı için hukuken yürürlüğe girmemiştir.",
+     "yanlis": "İstanbul Hükûmeti imzalamış ve Mebusan Meclisi onaylamıştır.",
+     "dogruSolda": false,
+     "tabela": "Sevr Antlaşması (10 Ağustos",
+     "aciklama": "\"Saltanat Şûrası reddetti\" seçilir; Şûra kabul etti ama Mebusan Meclisi dağıtıldığı için onaylanamadı. Sevr (10 Ağustos 1920) İstanbul Hükûmeti ile İtilaf Devletleri arasında imzalandı ve yürürlüğe girmedi.",
+     "yanlisNeden": "İkinci yarı değiştirildi: Mebusan Meclisi dağıtılmıştı, onaylayamadı.",
+     "anlat": [
+      "**Sevr Antlaşması (10 Ağustos 1920)**\n\n• **İstanbul Hükûmeti** ile İtilaf Devletleri arasında imzalandı. **Saltanat Şûrası** antlaşmayı kabul etti, ama Mebusan Meclisi dağıtılmış olduğu için **onaylanamadı**; hukuken **yürürlüğe girmedi**. Bu yüzden \"ölü doğmuş antlaşma\" denir.\n• **Doğu Trakya ve İzmir çevresi**: Yunanistan (İzmir için beş yıl sonra halkoylaması)\n• **Doğu Anadolu**: Bir Ermeni devleti ve Kürtlere özerklik"
+     ]
+    },
+    {
+     "id": "q33",
+     "olay": "Sevr Antlaşması, İstanbul Hükûmeti tarafından imzalanmasına rağmen hukuken yürürlüğe girmemiştir.",
+     "soru": "Bu durumun sebebi hangisidir?",
+     "dogru": "Mebusan Meclisi dağıtılmış olduğu için onaylanamaması",
+     "yanlis": "Saltanat Şûrası'nın antlaşmayı reddetmesi",
+     "dogruSolda": false,
+     "tabela": "Sevr Antlaşması (10 Ağustos",
+     "aciklama": "TBMM Sevr'i tanımadı ama hukuken yürürlüğe girmemesinin sebebi, onaylayacak Mebusan Meclisi'nin dağıtılmış olmasıdır.",
+     "yanlisNeden": "Tersine çevrildi: Şûra kabul etti."
+    },
+    {
+     "id": "q34",
+     "olay": "Hangisi TBMM'ye karşı çıkan ayaklanmaların sebeplerinden biri değildir?",
+     "soru": "",
+     "dogru": "Saltanatın kaldırılması",
+     "yanlis": "Otorite boşluğu",
+     "dogruSolda": false,
+     "tabela": "Saltanatın kaldırılması",
+     "aciklama": "Saltanat 1 Kasım 1922'de kaldırıldı; 1920-1921 ayaklanmalarından sonradır, sebep olamaz.",
+     "yanlisNeden": "Doğru bilgi: Otorite boşluğu sebeptir."
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Sevr Antlaşması (10 Ağustos 1920)",
+   "alt": "İstiklal Marşı'nın hikâyesi",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q36",
+     "olay": "Sevr Antlaşması'nı imzalayan taraf hangisidir?",
+     "soru": "",
+     "dogru": "İstanbul Hükûmeti",
+     "yanlis": "TBMM Hükûmeti",
+     "dogruSolda": true,
+     "tabela": "İstanbul Hükûmeti",
+     "aciklama": "TBMM Hükûmeti seçilir; TBMM Sevr'i tanımadı, imzalayan İstanbul Hükûmeti'dir.",
+     "yanlisNeden": "Taraf ters çevrildi: TBMM Sevr'i tanımadı."
+    },
+    {
+     "id": "q39",
+     "olay": "Sevr Antlaşması için \"ölü doğmuş antlaşma\" denmesinin nedeni hangisidir?",
+     "soru": "",
+     "dogru": "Onaylanmadığı için yürürlüğe girmemesi",
+     "yanlis": "İtilaf Devletleri'nin imzalamaması",
+     "dogruSolda": false,
+     "tabela": "Sevr Antlaşması (10 Ağustos",
+     "aciklama": "Sevr'i İstanbul Hükûmeti imzaladı, Saltanat Şûrası kabul etti ama Mebusan Meclisi olmadığı için onaylanamadı."
+    },
+    {
+     "id": "q44",
+     "olay": "Sevr Antlaşması'nın hükümleriyle ilgili hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Antlaşma TBMM tarafından onaylanarak yürürlüğe girmiştir",
+     "yanlis": "Doğu Trakya ve İzmir çevresi Yunanistan'a verilecektir",
+     "dogruSolda": true,
+     "tabela": "Sevr Antlaşması (10 Ağustos",
+     "aciklama": "TBMM Sevr'i tanımadı. Antlaşma Saltanat Şûrası'nda kabul edildi ama Mebusan Meclisi dağıtılmış olduğu için onaylanamadı, hukuken yürürlüğe girmedi."
+    },
+    {
+     "id": "q18",
+     "olay": "Sevr Antlaşması'nı fiilen ve hukuken geçersiz kılan antlaşma hangisidir?",
+     "soru": "",
+     "dogru": "Lozan",
+     "yanlis": "Gümrü",
+     "dogruSolda": true,
+     "tabela": "Lozan",
+     "aciklama": "Mudanya silahlı mücadeleyi bitirdiği için seçilir; Sevr'i geçersiz kılan Lozan'dır (1923).",
+     "yanlisNeden": "İlk tuzağı: Gümrü TBMM'nin ilk antlaşmasıdır; Sevr'i doğuda delmiştir.",
+     "anlat": [
+      "**Sevr Antlaşması (10 Ağustos 1920)**\n\n• **Boğazlar**: Uluslararası bir komisyon yönetecek\n• **Kapitülasyonlar**: Genişletilerek sürecek\n• **Osmanlı ordusu**: Çok küçük bir jandarma gücüne indirilecek\n• **TBMM Sevr'i tanımadı**; imzalayanları ve onaylayanları **vatan haini** ilan etti.\n• Sevr'in yerine geçen antlaşma **Lozan'dır** (1923)."
+     ]
+    },
+    {
+     "id": "q32",
+     "olay": "Sevr Antlaşması'nın Boğazlarla ilgili hükmü hangisidir?",
+     "soru": "",
+     "dogru": "Boğazlar uluslararası bir komisyon tarafından yönetilecekti.",
+     "yanlis": "Boğazlar Türkiye başkanlığındaki uluslararası bir komisyonca yönetilecekti.",
+     "dogruSolda": false,
+     "tabela": "Sevr Antlaşması (10 Ağustos",
+     "aciklama": "Doğu Trakya'nın Türkiye'de kalması Mudanya ve Lozan'ın sonucudur; Sevr'de Yunanistan'a veriliyordu. Sevr'e göre Boğazlar uluslararası bir komisyona bırakılacak, kapitülasyonlar genişletilecek, Doğu Trakya Yunanistan'a verilecekti.",
+     "yanlisNeden": "Doğruya yanlış ekleme yapıldı: Türk başkanlığındaki komisyon Lozan'ın Boğazlar düzenlemesidir."
+    },
+    {
+     "id": "q46",
+     "olay": "Osmanlı Devleti'ni fiilen ortadan kaldıran ancak uygulanamayan antlaşma hangisidir?",
+     "soru": "",
+     "dogru": "Sevr Antlaşması",
+     "yanlis": "Lozan Antlaşması",
+     "dogruSolda": false,
+     "tabela": "Sevr Antlaşması",
+     "aciklama": "10 Ağustos 1920 Sevr Antlaşması Osmanlı Devleti'ni fiilen ortadan kaldırıyordu ancak uygulanamadı."
+    },
+    {
+     "id": "q47",
+     "olay": "İstiklal Marşı ile ilgili hangisi yanlıştır?",
+     "soru": "",
+     "dogru": "Mehmet Âkif marşı Safahat'ın ilk kitabına almıştır",
+     "yanlis": "Mehmet Âkif yarışma ödülünü Darülmesai'ye bağışlamıştır",
+     "dogruSolda": true,
+     "tabela": "İstiklal Marşı'nın hikâyesi",
+     "aciklama": "Mehmet Âkif İstiklal Marşı'nı milletin eseri saydığı için Safahat'a almadı.",
+     "yanlisNeden": "Âkif ödülü yoksul kadın ve çocuklara iş öğreten Darülmesai'ye bağışladı.",
+     "anlat": [
+      "**İstiklal Marşı'nın hikâyesi**\n\n• **Maarif Vekâleti** millî marş için ödüllü bir yarışma açtı. **Mehmet Âkif** ödül olduğu için katılmadı; **Maarif Vekili Hamdullah Suphi (Tanrıöver)**'nin ricası üzerine yazdı.\n• Âkif marşı Ankara'da kaldığı **Tacettin Dergâhı**'nda yazdı. Marş **12 Mart 1921**'de TBMM'de kabul edildi.",
+      "**İstiklal Marşı'nın hikâyesi**\n\n• Âkif ödülü almadı; yoksul kadın ve çocuklara iş öğreten **Darülmesai**'ye bağışladı. Marşı \"Kahraman Ordumuza\" ithaf etti ve kendi şiir kitabı Safahat'a almadı.\n• Bugünkü bestesi **Osman Zeki Üngör**'ündür (1930)."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

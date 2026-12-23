@@ -1,0 +1,697 @@
+{
+ "konu": "mev-b13",
+ "ad": "4688: Sendikalar, İşyeri Temsilcisi ve Toplu Sözleşme",
+ "alt": "7 anlatım, 37 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Amaç ve Kapsam",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q01",
+     "olay": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nda kamu görevlileri belirli hizmet kollarına ayrılmıştır.",
+     "soru": "Öğretmenler bu Kanun'a göre aşağıdaki hizmet kollarından hangisinde yer alır?",
+     "dogru": "Eğitim, öğretim ve bilim hizmetleri",
+     "yanlis": "Kültür ve sanat hizmetleri",
+     "dogruSolda": false,
+     "tabela": "Amaç ve Kapsam",
+     "aciklama": "Öğretmenler, sendikaların kurulabileceği 11 hizmet kolundan \"Eğitim, öğretim ve bilim hizmetleri\" kolundadır.",
+     "yanlisNeden": "Kültür ve sanat hizmetleri öğretmenlerin kolu değildir.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Kamu görevlileri sendika kurabilir ve üye olabilir; üyelik e-Devletten yapılır.",
+      "**Amaç ve Kapsam**\n\n• **4688 sayılı Kanun (2001)**, kamu görevlilerinin ekonomik, sosyal ve mesleki hak ve menfaatlerini korumak ve geliştirmek amacıyla sendika ve konfederasyon kurmalarını, bunların faaliyetlerini ve **toplu sözleşme** usulünü düzenler (Anayasa md. 51 ve md. 53).\n• Kamu görevlileri **hizmet kollarına** göre örgütlenir; öğretmen ve okul personeli **\"eğitim, öğretim ve bilim hizmetleri\"** kolundadır."
+     ]
+    },
+    {
+     "id": "q12",
+     "olay": "4688 sayılı Kanun'a göre toplu sözleşme hükümleri, kural olarak sendika üyesi olsun olmasın tüm kamu görevlilerine uygulanır.",
+     "soru": "Hangisinde sendika üyesi olanlarla olmayanlar arasında ayrım yapılabilir?",
+     "dogru": "Toplu sözleşme ikramiyesi",
+     "yanlis": "Fazla çalışma ücreti",
+     "dogruSolda": true,
+     "tabela": "Toplu sözleşme ikramiyesi",
+     "aciklama": "Toplu sözleşme ikramiyesi hariç olmak üzere, toplu sözleşme hükümlerinin uygulanmasında sendika üyesi olan ve olmayan kamu görevlileri arasında ayrım yapılamaz.",
+     "yanlisNeden": "Fazla çalışma ücretinde ayırım yapılmaz."
+    },
+    {
+     "id": "q21",
+     "olay": "I. Hâkimler ve savcılar\nII. Mülki idare amirleri\nIII. Öğretmenler\nIV. Emniyet hizmetleri sınıfı mensupları",
+     "soru": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre yukarıdakilerden hangileri sendika kuramaz ve sendikaya üye olamaz?",
+     "dogru": "I, II ve IV",
+     "yanlis": "I, III ve IV",
+     "dogruSolda": true,
+     "tabela": "Amaç ve Kapsam",
+     "aciklama": "Öğretmenler sendika kurabilir ve üye olabilir; eğitim, öğretim ve bilim hizmetleri kolundadır."
+    },
+    {
+     "id": "q26",
+     "olay": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre kurum idari kurullarıyla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "İşveren vekilleri ile en çok üyeli sendikanın temsilcilerinden oluşur.",
+     "yanlis": "Yalnız sendika temsilcilerinden oluşur",
+     "dogruSolda": true,
+     "tabela": "Amaç ve Kapsam",
+     "aciklama": "Kurum idari kurulları eşit sayıda kamu işveren vekili ile en çok üyeye sahip sendikanın temsilcilerinden oluşur ve yılda iki kez toplanır.",
+     "yanlisNeden": "Yalnız sendika temsilcilerinden oluşmaz."
+    },
+    {
+     "id": "q27",
+     "olay": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre kamu görevlileri toplu sözleşme görüşmeleri aşağıdaki yıllardan hangilerinde yapılır?",
+     "soru": "",
+     "dogru": "Son rakamı tek olan yıllarda",
+     "yanlis": "Son rakamı çift olan yıllarda",
+     "dogruSolda": true,
+     "tabela": "Son rakamı tek olan yıllarda",
+     "aciklama": "Toplu sözleşme görüşmeleri son rakamı tek olan yıllarda, ağustos ayının ilk iş günü başlar ve en geç ağustosun son iş günü tamamlanır.",
+     "yanlisNeden": "Çift yıllarda değil, tek yıllarda yapılır."
+    },
+    {
+     "id": "q31",
+     "olay": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre kamu görevlileri toplu sözleşmesi aşağıdaki aralıklardan hangisiyle yapılır?",
+     "soru": "",
+     "dogru": "İki yılda bir",
+     "yanlis": "Üç yılda bir",
+     "dogruSolda": true,
+     "tabela": "İki yılda bir",
+     "aciklama": "Her yıl yapıldığı sanılır; toplu sözleşme iki yılda bir yapılır.",
+     "yanlisNeden": "Sayı değiştirildi: Üç yıl yanlış."
+    },
+    {
+     "id": "q32",
+     "olay": "4688 sayılı Kanun'a göre Kamu Görevlileri Hakem Kurulu kararlarıyla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Kesindir ve toplu sözleşme hükmündedir",
+     "yanlis": "Kesindir; ancak Danıştay'da iptal davası açılabilir",
+     "dogruSolda": true,
+     "tabela": "Amaç ve Kapsam",
+     "aciklama": "Hakem Kurulu kararları yargıya götürülemez; kesindir ve toplu sözleşme hükmündedir.",
+     "yanlisNeden": "Doğruya yargı yolu eklendi: Kararlar yargıya götürülemez."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Amaç ve Kapsam (2)",
+   "alt": "Sendika Kurma",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q35",
+     "olay": "Memurlara ve diğer kamu görevlilerine toplu sözleşme hakkı aşağıdaki düzenlemelerden hangisiyle tanınmıştır?",
+     "soru": "",
+     "dogru": "2010 Anayasa değişikliğiyle",
+     "yanlis": "2017 Anayasa değişikliğiyle",
+     "dogruSolda": false,
+     "tabela": "2010 Anayasa değişikliğiyle",
+     "aciklama": "4688 sendikaları düzenlediği için toplu sözleşmeyi de baştan getirdi sanılır; önce toplu görüşme vardı. Toplu sözleşme hakkı 2010 Anayasa değişikliğiyle tanındı.",
+     "yanlisNeden": "Yakın değişiklik: 2017 değişikliği hükûmet sistemiyle ilgilidir."
+    },
+    {
+     "id": "q40",
+     "olay": "4688 sayılı Kanun'a göre sosyal denge tazminatıyla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Belediye ve il özel idarelerinde ödenebilir",
+     "yanlis": "Bütün kamu görevlilerine ödenmesi zorunludur",
+     "dogruSolda": true,
+     "tabela": "Amaç ve Kapsam",
+     "aciklama": "\"Sözleşme\" kelimesi yüzünden toplu sözleşme sanılır. Md. 32'ye göre yalnız belediye ve il özel idarelerinde ödenir; toplu sözleşme sayılmaz, Hakem Kuruluna götürülemez.",
+     "yanlisNeden": "Kapsam genişletildi: Öğretmeni kapsamaz, zorunlu da değildir."
+    },
+    {
+     "id": "q13",
+     "olay": "Bir grup öğretmen, yeni bir kamu görevlileri sendikası kurmak istemektedir.",
+     "soru": "4688 sayılı Kanun'a göre sendikanın kuruluşu için gereken asgari kamu görevlisi sayısı ve izin durumu hangisinde doğru olarak verilmiştir?",
+     "dogru": "7; önceden izin alınmaz",
+     "yanlis": "5; önceden izin alınmaz",
+     "dogruSolda": false,
+     "tabela": "7; önceden izin alınmaz",
+     "aciklama": "20 ve 5 sık kullanılan çeldiricidir; kamu görevlileri sendikası en az 7 kamu görevlisiyle, izin almadan kurulur.",
+     "yanlisNeden": "Sayı değiştirildi: 5 yanlış.",
+     "anlat": [
+      "**Sendika Kurma**\n\n• Sendikalar, **en az yedi kamu görevlisi** tarafından, **önceden izin almaksızın** kurulur; tüzük ve kuruluş belgeleri valiliğe verilir.\n• Sendikalar **hizmet kolu esasına** göre ve **Türkiye genelinde** faaliyet göstermek üzere kurulur; işyeri veya meslek esasına göre sendika kurulamaz."
+     ]
+    },
+    {
+     "id": "q16",
+     "olay": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre kamu görevlileri sendikalarının kuruluş esası hangisidir?",
+     "soru": "",
+     "dogru": "Hizmet kolu esasına göre, Türkiye genelinde faaliyet göstermek üzere",
+     "yanlis": "Hizmet kolu esasına göre, il düzeyinde faaliyet göstermek üzere",
+     "dogruSolda": true,
+     "tabela": "Sendika Kurma",
+     "aciklama": "İşyeri ve meslek esası çeldiricidir; sendikalar hizmet kolu esasına göre Türkiye genelinde faaliyet göstermek üzere kurulur.",
+     "yanlisNeden": "Kapsam daraltıldı: Esas doğru, ama faaliyet alanı il düzeyine indirilmiş."
+    },
+    {
+     "id": "q17",
+     "olay": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre kamu görevlileri sendikasının kuruluşuyla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Önceden izin almaksızın kurulur; tüzük ve kuruluş belgeleri valiliğe verilir.",
+     "yanlis": "Kurulması için en az 100 kamu görevlisi gerekir",
+     "dogruSolda": false,
+     "tabela": "Sendika Kurma",
+     "aciklama": "Kamu görevlilerinin örgütü olduğu için izin gerektiği sanılır. Sendikalar önceden izin almadan kurulur; belgeler valiliğe verilir.",
+     "yanlisNeden": "Sayı değiştirildi: En az yedi kamu görevlisi yeter."
+    },
+    {
+     "id": "q19",
+     "olay": "4688 sayılı Kanun'a göre sendika kurmak için gereken en az kamu görevlisi sayısı ve kuruluş usulü hangisinde doğru verilmiştir?",
+     "soru": "",
+     "dogru": "En az yedi kamu görevlisi, önceden izin almaksızın",
+     "yanlis": "En az beş kamu görevlisi, önceden izin almaksızın",
+     "dogruSolda": true,
+     "tabela": "Sendika Kurma",
+     "aciklama": "Sendika izinsiz kurulur; tüzük ve belgeler valiliğe verilir."
+    },
+    {
+     "id": "q22",
+     "olay": "4688 sayılı Kanun'a göre kamu görevlileri sendikası kurmak için en az kaç kurucu gerekir?",
+     "soru": "",
+     "dogru": "7",
+     "yanlis": "3",
+     "dogruSolda": true,
+     "tabela": "7",
+     "aciklama": "Sendika izin almadan kurulur; yedi kurucu yeterlidir ve kuruluş belgeleri valiliğe verilir."
+    },
+    {
+     "id": "q23",
+     "olay": "Bir okulda üç farklı sendikaya üye öğretmenler görev yapmaktadır.",
+     "soru": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre bu okulda işyeri sendika temsilcisini hangisi belirler?",
+     "dogru": "Okulda en çok üyesi olan sendika",
+     "yanlis": "Okuldaki bütün sendikalar ortak olarak",
+     "dogruSolda": true,
+     "tabela": "Sendika Kurma",
+     "aciklama": "İşyerinde kamu görevlilerinden en çok üye kaydetmiş sendika, işyeri sendika temsilcisi seçmeye yetkilidir.",
+     "yanlisNeden": "Ortak belirleme yoktur."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Sendika Kurma",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q24",
+     "olay": "150 kamu görevlisinin çalıştığı bir okulda işyeri sendika temsilcisi belirlenecektir.",
+     "soru": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre bu okulda belirlenebilecek en fazla işyeri sendika temsilcisi sayısı hangisidir?",
+     "dogru": "1",
+     "yanlis": "2",
+     "dogruSolda": false,
+     "tabela": "1",
+     "aciklama": "İşyerindeki kamu görevlisi sayısı 200'e kadar ise bir, 201-600 arasında ise en çok iki işyeri sendika temsilcisi seçilebilir.",
+     "yanlisNeden": "İki temsilci 201-600 arası içindir."
+    },
+    {
+     "id": "q25",
+     "olay": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre işyeri sendika temsilcisinin bu görevini yaparken izinli sayıldığı haftalık süre (saat) hangisidir?",
+     "soru": "",
+     "dogru": "4",
+     "yanlis": "2",
+     "dogruSolda": false,
+     "tabela": "4",
+     "aciklama": "İşyeri sendika temsilcileri bu görevlerini işyerinde haftada dört saat olmak üzere yerine getirir ve bu sürede izinli sayılır.",
+     "yanlisNeden": "2 saat değil."
+    },
+    {
+     "id": "q28",
+     "olay": "4688 sayılı Kanun'a göre kamu görevlileri toplu sözleşme görüşmelerinin uzlaşmazlıkla sonuçlanması hâlinde hangisine başvurulur?",
+     "soru": "",
+     "dogru": "Kamu Görevlileri Hakem Kurulu",
+     "yanlis": "Kamu Personeli Danışma Kurulu",
+     "dogruSolda": true,
+     "tabela": "Sendika Kurma",
+     "aciklama": "Uzlaşmazlık hâlinde üç iş günü içinde, sözleşmeyi imzalamaya yetkili olanlarca Kamu Görevlileri Hakem Kurulu'na başvurulabilir. Kurul on bir üyeden oluşur.",
+     "yanlisNeden": "Kamu Personeli Danışma Kurulu görüş bildiren bir kuruldur."
+    },
+    {
+     "id": "q30",
+     "olay": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre kurum idari kurulunun bir yılda en az toplanma sayısı hangisidir?",
+     "soru": "",
+     "dogru": "İki",
+     "yanlis": "Bir",
+     "dogruSolda": false,
+     "tabela": "İki",
+     "aciklama": "Bir ve dört çeldiricidir; kurum idari kurulu yılda en az iki kez toplanır.",
+     "yanlisNeden": "Sayı azaltıldı: \"Yılda bir\" en doğal görünen sayıdır."
+    },
+    {
+     "id": "q33",
+     "olay": "700 kamu görevlisinin çalıştığı bir işyerinde, en çok üyeye sahip sendika işyeri sendika temsilcilerini belirleyecektir.",
+     "soru": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre bu işyerinde belirlenebilecek en fazla işyeri sendika temsilcisi sayısı hangisidir?",
+     "dogru": "Üç",
+     "yanlis": "Bir",
+     "dogruSolda": false,
+     "tabela": "Üç",
+     "aciklama": "Kademeler birbirine kaydırılır. 601-1000 arası kamu görevlisi bulunan işyerinde en çok üç temsilci belirlenir.",
+     "yanlisNeden": "Kademe kaydırıldı: 200'e kadar birdir."
+    },
+    {
+     "id": "q36",
+     "olay": "350 kamu görevlisinin çalıştığı bir işyerinde, en çok üyesi olan sendika işyeri sendika temsilcilerini belirleyecektir.",
+     "soru": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre bu işyerinde belirlenebilecek en fazla işyeri sendika temsilcisi sayısı hangisidir?",
+     "dogru": "2",
+     "yanlis": "1",
+     "dogruSolda": false,
+     "tabela": "2",
+     "aciklama": "Kademe sınırları karıştırılır. 201-600 arası kamu görevlisi bulunan işyerinde en çok iki temsilci belirlenir.",
+     "yanlisNeden": "Kademe kaydırıldı: 200'e kadardır."
+    },
+    {
+     "id": "q37",
+     "olay": "Kamu görevlilerinin toplu sözleşme görüşmelerinde anlaşma sağlanamamıştır.",
+     "soru": "4688 sayılı Kanun'a göre bu durumda kesin kararı veren kurul hangisidir?",
+     "dogru": "Kamu Görevlileri Hakem Kurulu",
+     "yanlis": "Kamu Personeli Danışma Kurulu",
+     "dogruSolda": false,
+     "tabela": "Sendika Kurma",
+     "aciklama": "Kurum İdari Kurulu yılda iki kez toplanır ve görüş bildirir. Uyuşmazlıkta son sözü Hakem Kurulu söyler."
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Sendika Kurma (2)",
+   "alt": "Sendika Kuramayacak ve Üye Olamayacaklar, Üyelik",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q38",
+     "olay": "Bir okulda 350 kamu görevlisi çalışmaktadır.",
+     "soru": "4688 sayılı Kanun'a göre bu işyerinde en çok üyeye sahip sendikanın belirleyebileceği işyeri temsilcisi sayısı en çok kaçtır?",
+     "dogru": "2",
+     "yanlis": "1",
+     "dogruSolda": true,
+     "tabela": "2",
+     "aciklama": "200'e kadar bir temsilci vardır; 201-600 arasında en çok ikidir."
+    },
+    {
+     "id": "q41",
+     "olay": "Anayasa'da belirtilen Cumhuriyetin niteliklerine aykırı faaliyetlerde bulunan bir kamu görevlileri sendikası hangisiyle kapatılır?",
+     "soru": "",
+     "dogru": "Başsavcının istemi üzerine iş mahkemesi kararıyla",
+     "yanlis": "Sendikanın kurulduğu ilin valisinin kararıyla",
+     "dogruSolda": false,
+     "tabela": "Sendika Kurma",
+     "aciklama": "Kuruluş belgeleri valiliğe verildiği için kapatmayı da valinin yaptığı sanılır. Md. 37: başsavcının istemi üzerine iş mahkemesi kapatır.",
+     "yanlisNeden": "Rol karıştırıldı: Vali kuruluş belgelerini alır."
+    },
+    {
+     "id": "q02",
+     "olay": "Bir öğretmen, bir kamu görevlileri sendikasına üyelik başvurusunda bulunmuştur.",
+     "soru": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre sendika bu başvuruyu aşağıdaki sürelerin hangisi içinde reddetmezse üyelik kabul edilmiş sayılır?",
+     "dogru": "30",
+     "yanlis": "15",
+     "dogruSolda": false,
+     "tabela": "30",
+     "aciklama": "Üyelik başvurusu sendika tarafından en çok otuz gün içinde reddedilmezse üyelik istemi kabul edilmiş sayılır.",
+     "yanlisNeden": "15 gün değil.",
+     "anlat": [
+      "**Sendika Kuramayacak ve Üye Olamayacaklar**\n\n• **Cumhurbaşkanlığı ve TBMM'deki** bazı üst düzey görevliler, **hâkimler ve savcılar**, **Silahlı Kuvvetler** mensupları, **emniyet hizmetleri sınıfı** mensupları, **MİT** mensupları, **mülki idare amirleri**, **ceza infaz kurumlarında** görevli bazı personel gibi kanunda sayılanlar sendika kuramaz ve üye olamaz. Ayrıca kurumlarda **üst düzey yöneticiler** (genel müdür vb.) de sendika üyesi olamaz.",
+      "**Üyelik**\n\n• Üyelik **isteğe bağlıdır**; kimse sendikaya üye olmaya veya olmamaya **zorlanamaz**.\n• Üyelik başvurusu **e-Devlet** üzerinden yapılır; sendika başvuruyu **30 gün** içinde reddetmezse üyelik kabul edilmiş sayılır.\n• Bir kamu görevlisi **aynı anda birden fazla sendikaya üye olamaz**.\n• Üyelikten **çekilme** e-Devlet üzerinden yapılır; çekilme, bildirimden itibaren **belirli bir süre sonra** geçerlilik kazanır."
+     ]
+    },
+    {
+     "id": "q03",
+     "olay": "Bir öğretmen, üyesi olduğu sendikadan çekilmek istemektedir.",
+     "soru": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre bu öğretmenle ilgili hangisi doğrudur?",
+     "dogru": "Çekilme bildirimini kurumuna verir, çekilme başvurudan 30 gün sonra geçerli olur.",
+     "yanlis": "Çekilme bildirimi noter aracılığıyla yapılır ve 15 gün sonra geçerli olur.",
+     "dogruSolda": false,
+     "tabela": "Üyelik",
+     "aciklama": "Çekilme, üç nüsha bildirimin kuruma verilmesiyle gerçekleşir ve kamu işverenine başvuru tarihinden başlayarak otuz gün sonra geçerli olur.",
+     "yanlisNeden": "Noter gerekmez; süre 30 gündür."
+    },
+    {
+     "id": "q04",
+     "olay": "Bir kamu görevlisinin aynı anda iki ayrı sendikaya üye olduğu tespit edilmiştir.",
+     "soru": "4688 sayılı Kanun'a göre bu kamu görevlisinin üyelik durumu hangisidir?",
+     "dogru": "Sonraki üyelik geçersizdir",
+     "yanlis": "İki üyelik de geçersizdir",
+     "dogruSolda": false,
+     "tabela": "Sonraki üyelik geçersizdir",
+     "aciklama": "Birden çok sendikaya üye olunamaz; birden çok sendikaya üyelik hâlinde sonraki üyelikler geçersizdir.",
+     "yanlisNeden": "İkisi birden geçersiz olmaz."
+    },
+    {
+     "id": "q14",
+     "olay": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre bir kamu görevlisinin sendika üyeliğiyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Aynı anda birden fazla sendikaya üye olamaz",
+     "yanlis": "Aynı anda en fazla iki sendikaya üye olabilir",
+     "dogruSolda": true,
+     "tabela": "Üyelik",
+     "aciklama": "Hizmet kolu ayrımı yanıltır; kamu görevlisi aynı anda birden fazla sendikaya üye olamaz.",
+     "yanlisNeden": "Sayı değiştirildi: Sınır bir sendikadır."
+    },
+    {
+     "id": "q20",
+     "olay": "Bir öğretmen e-Devlet üzerinden bir sendikaya üyelik başvurusu yapmış, sendika bu başvuru hakkında herhangi bir işlem yapmamıştır.",
+     "soru": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre öğretmenin üyeliğinin kabul edilmiş sayılacağı durum hangisidir?",
+     "dogru": "Sendika 30 gün içinde reddetmezse",
+     "yanlis": "Sendika 15 gün içinde reddetmezse",
+     "dogruSolda": true,
+     "tabela": "Üyelik",
+     "aciklama": "Sendika 30 gün içinde reddetmezse üyelik kabul edilmiş sayılır."
+    },
+    {
+     "id": "q29",
+     "olay": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre işyeri sendika temsilcisini aşağıdaki sendikalardan hangisi belirler?",
+     "soru": "",
+     "dogru": "İşyerinde en fazla üyeye sahip sendika",
+     "yanlis": "Hizmet kolunda en fazla üyeye sahip sendika",
+     "dogruSolda": true,
+     "tabela": "Üyelik",
+     "aciklama": "Ortak belirleme çeldiricidir; işyeri temsilcisini o işyerinde en fazla üyesi olan sendika belirler.",
+     "yanlisNeden": "Ölçek değiştirildi: Ölçüt hizmet kolu değil, işyeridir; yetkili sendika kavramıyla karışır."
+    }
+   ]
+  },
+  {
+   "id": "y5",
+   "ad": "5. Üyelik",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q42",
+     "olay": "4688 sayılı Kanun'a göre kamu görevlisinin sendika üyelik ödentisi nasıl tahsil edilir?",
+     "soru": "",
+     "dogru": "Kamu işvereni aylıktan keser ve sendikaya yatırır",
+     "yanlis": "Üye, ödentiyi her ay sendika şubesine elden verir",
+     "dogruSolda": false,
+     "tabela": "Üyelik",
+     "aciklama": "İşyeri temsilcisinin topladığı sanılır. Md. 25: kamu işvereni aylıktan keser, 5 gün içinde sendikanın hesabına yatırır.",
+     "yanlisNeden": "Eski usul çağrışımı: Elden ödeme yoktur."
+    },
+    {
+     "id": "q18",
+     "olay": "Bir okulda farklı sendikalara üye öğretmenler ile sendika üyesi olmayan öğretmenler birlikte görev yapmaktadır.",
+     "soru": "4688 sayılı Kanun'a göre okul müdürünün öğretmenlerin sendika üyeliği konusundaki tutumuyla ilgili hangisi doğrudur?",
+     "dogru": "Üyelik konusunda yönlendirme ve ayrım yapamaz",
+     "yanlis": "Üyelik başvurularını onaylama yetkisine sahiptir",
+     "dogruSolda": true,
+     "tabela": "Üyelik",
+     "aciklama": "En büyük sendikaya yönlendirmek zararsız sanılır. Üyelik isteğe bağlıdır; müdür yönlendiremez ve ders, nöbet, görevlendirmede ayrım yapamaz.",
+     "yanlisNeden": "Yetki karıştırıldı: Başvuru e-Devletten sendikaya yapılır.",
+     "anlat": [
+      "**Üyelik**\n\n• Kamu görevlileri sendika üyesi oldukları veya olmadıkları için **ayrımcılığa** uğratılamaz; sendikal faaliyete katıldıkları için başka yere atanamaz.\n**Okul müdürü için** Öğretmenleri herhangi bir sendikaya üye olmaya veya üyelikten çekilmeye **yönlendirmek yasaktır**. Sendika üyeliği nedeniyle ders dağılımında, nöbette veya görevlendirmede **ayrım** yapılamaz."
+     ]
+    },
+    {
+     "id": "q34",
+     "olay": "Bir okulda işyeri sendika temsilcisi olarak görev yapan öğretmenin başka bir okula görevlendirilmesi gündeme gelmiştir.",
+     "soru": "4688 sayılı Kanun'a göre işyeri sendika temsilcilerinin güvencesiyle ilgili hangisi doğrudur?",
+     "dogru": "Görev süreleri boyunca rızaları olmadıkça başka bir işyerine veya göreve atanamazlar.",
+     "yanlis": "Temsilcilik görevi nedeniyle disiplin cezası almaları zorunludur.",
+     "dogruSolda": true,
+     "tabela": "Üyelik",
+     "aciklama": "Güvence süreyle sınırlı sanılır. Temsilciler ve sendika yöneticileri görev süreleri boyunca rızaları olmadıkça başka yere atanamaz; görevleri nedeniyle olumsuz işlem yapılamaz.",
+     "yanlisNeden": "Tersine çevrildi: Görev nedeniyle olumsuz işlem yasaktır."
+    },
+    {
+     "id": "q05",
+     "olay": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre bazı kamu görevlileri sendika kuramaz ve sendikalara üye olamaz.",
+     "soru": "Hangisi sendikaya üye olamaz?",
+     "dogru": "Kaymakam",
+     "yanlis": "Müdür yardımcısı",
+     "dogruSolda": false,
+     "tabela": "Kaymakam",
+     "aciklama": "Mülki idare amirleri sendikaya üye olamaz. Okul müdürü, müdür yardımcısı ve öğretmenler üye olabilir.",
+     "yanlisNeden": "Müdür yardımcısı üye olabilir.",
+     "anlat": [
+      "**Üyelik**\n\n• **Mülki idare amirleri** (vali, kaymakam) sendikaya üye olamaz; okul müdürü, müdür yardımcısı ve öğretmen üye olabilir.\n• Sendikaların üye sayıları her yıl **15 Mayıs** itibarıyla tespit edilir; sonuçlar **temmuzun ilk haftasında** Resmî Gazete'de yayımlanır."
+     ]
+    },
+    {
+     "id": "q10",
+     "olay": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre sendikaların üye sayıları her yıl aşağıdaki tarihlerin hangisi itibarıyla tespit edilir?",
+     "soru": "",
+     "dogru": "15 Mayıs",
+     "yanlis": "1 Temmuz",
+     "dogruSolda": true,
+     "tabela": "15 Mayıs",
+     "aciklama": "Üye sayıları her yıl 15 Mayıs tarihi itibarıyla tespit edilir ve sonuçlar temmuz ayının ilk haftasında Resmî Gazete'de yayımlanır.",
+     "yanlisNeden": "1 Temmuz sonuçların yayımlandığı haftaya yakındır, tespit tarihi değildir."
+    },
+    {
+     "id": "q15",
+     "olay": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre hangisi sendika kuramaz ve sendikaya üye olamaz?",
+     "soru": "",
+     "dogru": "Mülki idare amiri",
+     "yanlis": "Sözleşmeli öğretmen",
+     "dogruSolda": false,
+     "tabela": "Mülki idare amiri",
+     "aciklama": "Okul müdürü de üye olabilir; mülki idare amirleri sendika kuramaz ve üye olamaz.",
+     "yanlisNeden": "Kapsam dışı sanılan: Sözleşmeli öğretmen de kamu görevlisidir, üye olabilir."
+    },
+    {
+     "id": "q39",
+     "olay": "Hangisi kamu görevlileri sendikası kuramaz ve sendikaya üye olamaz?",
+     "soru": "",
+     "dogru": "Mülki idare amirleri",
+     "yanlis": "Sözleşmeli öğretmenler",
+     "dogruSolda": true,
+     "tabela": "Mülki idare amirleri",
+     "aciklama": "Vali, kaymakam gibi mülki idare amirleri sendika kuramaz ve üye olamaz."
+    }
+   ]
+  }
+ ],
+ "egzersiz": [
+  {
+   "id": "e-1w34o23",
+   "olay": "4688 sayılı Kanun kamu görevlilerine hangisini tanımaz?",
+   "soru": "",
+   "dogru": "Grev hakkı",
+   "yanlis": "Sendika kurma hakkı",
+   "dogruSolda": true,
+   "tabela": "Grev hakkı",
+   "aciklama": "Ekonomik, sosyal ve mesleki haklar; Anayasa md. 51 ve 53; 2001. Grev hakkı vermez.",
+   "kart": "1w34o23"
+  },
+  {
+   "id": "e-xg6ugq",
+   "olay": "Öğretmen sendikası hangi esasa göre kurulur?",
+   "soru": "",
+   "dogru": "Türkiye genelinde, hizmet koluna göre: eğitim, öğretim ve bilim hizmetleri",
+   "yanlis": "Meslek dalına göre",
+   "dogruSolda": true,
+   "tabela": "4688: Sendikalar, İşyeri",
+   "aciklama": "Hizmet kolu esasıdır. İşyeri ya da meslek sendikası kurulamaz.",
+   "kart": "xg6ugq"
+  },
+  {
+   "id": "e-1b4u2bo",
+   "olay": "Kamu görevlileri sendikası nasıl kurulur?",
+   "soru": "",
+   "dogru": "En az 7 kamu görevlisi, önceden izin almadan",
+   "yanlis": "En az 7 kişi, Bakanlık izniyle",
+   "dogruSolda": true,
+   "tabela": "4688: Sendikalar, İşyeri",
+   "aciklama": "Tüzük valiliğe verilir. İzin alınmaz, bildirilir.",
+   "kart": "1b4u2bo"
+  },
+  {
+   "id": "e-apjzrd",
+   "olay": "Hangisi sendikaya üye olamaz?",
+   "soru": "",
+   "dogru": "Kaymakam",
+   "yanlis": "Okul müdürü",
+   "dogruSolda": true,
+   "tabela": "Kaymakam",
+   "aciklama": "Mülki idare amirleri üye olamaz. Okul müdürü, müdür yardımcısı, öğretmen üye olabilir.",
+   "kart": "apjzrd"
+  },
+  {
+   "id": "e-9a1vk5",
+   "olay": "Hangisi sendikaya üye olabilir?",
+   "soru": "",
+   "dogru": "Öğretmen",
+   "yanlis": "Hâkim",
+   "dogruSolda": false,
+   "tabela": "Öğretmen",
+   "aciklama": "Hâkim-savcı, Silahlı Kuvvetler, emniyet ve MİT mensupları üye olamaz. Öğretmen bu listede değildir.",
+   "kart": "9a1vk5"
+  },
+  {
+   "id": "e-123vaol",
+   "olay": "Okul müdürü üst düzey yönetici sayılır mı, sendikaya üye olabilir mi?",
+   "soru": "",
+   "dogru": "Üst düzey yönetici sayılmaz; üye olabilir",
+   "yanlis": "Üst düzey yöneticidir; üye olamaz",
+   "dogruSolda": true,
+   "tabela": "4688: Sendikalar, İşyeri",
+   "aciklama": "Genel müdür gibi üst düzey yöneticiler üye olamaz. Okul müdürü üst düzey yönetici sayılmaz.",
+   "kart": "123vaol"
+  },
+  {
+   "id": "e-251ail",
+   "olay": "Sendikaya üyelik nasıl olur?",
+   "soru": "",
+   "dogru": "e-Devlet'ten; sendika 30 günde reddetmezse kabul sayılır",
+   "yanlis": "e-Devlet'ten; 15 günde kabul sayılır",
+   "dogruSolda": true,
+   "tabela": "4688: Sendikalar, İşyeri",
+   "aciklama": "Üyelik isteğe bağlıdır. Kâğıt dilekçe şart değildir.",
+   "kart": "251ail"
+  },
+  {
+   "id": "e-nlmte2",
+   "olay": "Öğretmen aynı anda iki sendikaya üye olabilir mi?",
+   "soru": "",
+   "dogru": "Olamaz",
+   "yanlis": "Olabilir",
+   "dogruSolda": true,
+   "tabela": "Olamaz",
+   "aciklama": "Aynı anda tek sendikaya üye olunur. Konfederasyon üyeliği ayrıdır.",
+   "kart": "nlmte2"
+  },
+  {
+   "id": "e-76wheg",
+   "olay": "Müdür, nöbet dağılımında sendika üyesi öğretmene farklı davranabilir mi?",
+   "soru": "",
+   "dogru": "Davranamaz; ayrımcılık yasaktır",
+   "yanlis": "Temsilci onaylarsa davranabilir",
+   "dogruSolda": true,
+   "tabela": "4688: Sendikalar, İşyeri",
+   "aciklama": "Üyelik yüzünden atama yapılamaz, ayrım yapılamaz. Ders dağılımında ve nöbette de ayrım yasaktır.",
+   "kart": "76wheg"
+  },
+  {
+   "id": "e-1n79iix",
+   "olay": "Müdür öğretmenlere \"bizim sendikaya geçin\" diyebilir mi?",
+   "soru": "",
+   "dogru": "Diyemez; üye olmaya ya da çekilmeye yönlendirme yasaktır",
+   "yanlis": "Diyebilir; tavsiye serbesttir",
+   "dogruSolda": true,
+   "tabela": "4688: Sendikalar, İşyeri",
+   "aciklama": "Üyelik serbesttir. \"Bizim sendikaya gel\" demek yasaktır.",
+   "kart": "1n79iix"
+  },
+  {
+   "id": "e-txejrl",
+   "olay": "Sendika üye sayıları her yıl hangi tarihe göre tespit edilir?",
+   "soru": "",
+   "dogru": "15 Mayıs",
+   "yanlis": "1 Eylül",
+   "dogruSolda": true,
+   "tabela": "15 Mayıs",
+   "aciklama": "Sonuç temmuzun ilk haftası Resmî Gazete'de yayımlanır. 1 Ocak değildir.",
+   "kart": "txejrl"
+  },
+  {
+   "id": "e-1ye1x0s",
+   "olay": "Okulun sendika işyeri temsilcisini kim belirler?",
+   "soru": "",
+   "dogru": "İşyerinde en fazla üyesi olan sendika",
+   "yanlis": "Öğretmenler kurulunun seçimi",
+   "dogruSolda": false,
+   "tabela": "4688: Sendikalar, İşyeri",
+   "aciklama": "Seçimle değil, sendikaca belirlenir. Müdür belirlemez.",
+   "kart": "1ye1x0s"
+  },
+  {
+   "id": "e-172o9kb",
+   "olay": "150 kamu görevlisinin çalıştığı işyerinde kaç temsilci olur?",
+   "soru": "",
+   "dogru": "1",
+   "yanlis": "2",
+   "dogruSolda": false,
+   "tabela": "1",
+   "aciklama": "200'e kadar 1; 201-600 en çok 2; 601-1000 en çok 3; 1001-2000 en çok 4; üstü en çok 5. Bir okulda genelde tek temsilci olur.",
+   "kart": "172o9kb"
+  },
+  {
+   "id": "e-6v6y00",
+   "olay": "İşyeri temsilcisi sendika işleri için haftada kaç saat izinli sayılır?",
+   "soru": "",
+   "dogru": "4 saat",
+   "yanlis": "8 saat",
+   "dogruSolda": false,
+   "tabela": "4 saat",
+   "aciklama": "md. 23. Günde 1 saat değildir.",
+   "kart": "6v6y00"
+  },
+  {
+   "id": "e-1cyuv9c",
+   "olay": "İşyeri temsilcisi rızası olmadan başka okula atanabilir mi?",
+   "soru": "",
+   "dogru": "Atanamaz",
+   "yanlis": "Atanabilir",
+   "dogruSolda": false,
+   "tabela": "Atanamaz",
+   "aciklama": "Sendika yöneticileri de bu güvencededir. Görevi yüzünden olumsuz işlem yapılamaz.",
+   "kart": "1cyuv9c"
+  },
+  {
+   "id": "e-pyd4kf",
+   "olay": "Kurum idari kurulu yılda en az kaç kez toplanır?",
+   "soru": "",
+   "dogru": "İki kez",
+   "yanlis": "Bir kez",
+   "dogruSolda": true,
+   "tabela": "İki kez",
+   "aciklama": "İşveren ve en çok üyeli sendikadan eşit sayıda üye; ilde ve merkezde ayrı kurulur. Yılda bir değildir.",
+   "kart": "pyd4kf"
+  },
+  {
+   "id": "e-1woomn6",
+   "olay": "Kamu görevlileri toplu sözleşmesi ne sıklıkla yapılır?",
+   "soru": "",
+   "dogru": "İki yılda bir, son rakamı tek yıllarda",
+   "yanlis": "Üç yılda bir",
+   "dogruSolda": true,
+   "tabela": "4688: Sendikalar, İşyeri",
+   "aciklama": "Ağustosun ilk iş günü başlar, son iş günü biter. Her yıl yapılmaz.",
+   "kart": "1woomn6"
+  },
+  {
+   "id": "e-1srsi6x",
+   "olay": "Hangisi toplu sözleşmenin tarafı değildir?",
+   "soru": "",
+   "dogru": "İşyeri sendika temsilcisi",
+   "yanlis": "En çok üyeli konfederasyon",
+   "dogruSolda": false,
+   "tabela": "İşyeri sendika temsilcisi",
+   "aciklama": "En çok üyeli konfederasyonlar ve hizmet kolu sendikaları taraftır. Bütün sendikalar taraf değildir.",
+   "kart": "1srsi6x"
+  },
+  {
+   "id": "e-vjgmts",
+   "olay": "Toplu sözleşmede anlaşma olmazsa ne olur?",
+   "soru": "",
+   "dogru": "Kamu Görevlileri Hakem Kurulu karar verir; karar kesindir",
+   "yanlis": "Yüksek Hakem Kurulu karar verir",
+   "dogruSolda": false,
+   "tabela": "4688: Sendikalar, İşyeri",
+   "aciklama": "Karar toplu sözleşme hükmündedir. Yüksek Hakem Kurulu işçiler içindir.",
+   "kart": "vjgmts"
+  },
+  {
+   "id": "e-di9vrt",
+   "olay": "Toplu sözleşmedeki sendika ödeneği kime verilir?",
+   "soru": "",
+   "dogru": "Yalnız sendika üyelerine",
+   "yanlis": "Yalnız temsilcilere",
+   "dogruSolda": true,
+   "tabela": "4688: Sendikalar, İşyeri",
+   "aciklama": "Toplu sözleşmeyle belirlenir. Herkese verilmez.",
+   "kart": "di9vrt"
+  },
+  {
+   "id": "e-1sgu123",
+   "olay": "Memurlara toplu sözleşme hakkı ne zaman tanındı?",
+   "soru": "",
+   "dogru": "2010",
+   "yanlis": "1982",
+   "dogruSolda": false,
+   "tabela": "2010",
+   "aciklama": "Önce toplu görüşme vardı. Grev hakkı yine yoktur.",
+   "kart": "1sgu123"
+  }
+ ]
+}

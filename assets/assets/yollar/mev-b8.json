@@ -1,0 +1,388 @@
+{
+ "konu": "mev-b8",
+ "ad": "Yıllık İzin ve Mazeret İzinleri",
+ "alt": "7 anlatım, 22 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Yıllık İzin (md. 102)",
+   "alt": "Konuyu öğren, çatalda dene.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q01",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre hizmet süresi tam 10 yıl olan bir memurun yıllık izin süresi hangisidir?",
+     "soru": "",
+     "dogru": "20",
+     "yanlis": "15",
+     "dogruSolda": true,
+     "tabela": "20",
+     "aciklama": "Hizmeti 1 yıldan 10 yıla kadar (10 yıl dahil) olanların yıllık izni 20 gündür. 30 gün, hizmet 10 yılı aşınca başlar.",
+     "yanlisNeden": "657'de 15 günlük yıllık izin yok; yalnız iki basamak var: 20 ve 30.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Yıllık izin hizmet süresine göre 20 ya da 30 gün; mazeret izinleri olayına göre 7 ya da 10 gündür.",
+      "**Yıllık İzin (md. 102)**\n\n• **1 yıldan 10 yıla kadar** (10 yıl dahil): **20 gün**\n• **10 yıldan fazla**: **30 gün**\n• Zorunlu hâllerde **yol süresi**: Gidiş ve dönüş için **en çok ikişer gün**\n• Yıllık izin, amirin uygun göreceği zamanlarda **toptan veya ihtiyaca göre bölümler hâlinde** kullanılabilir."
+     ]
+    },
+    {
+     "id": "q12",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre hizmet süresi 12 yıl olan bir memurun yıllık izin süresi hangisidir?",
+     "soru": "",
+     "dogru": "30",
+     "yanlis": "20",
+     "dogruSolda": true,
+     "tabela": "30",
+     "aciklama": "Hizmeti 10 yıldan fazla olanların yıllık izni 30 gündür.",
+     "yanlisNeden": "20 gün, 10 yıl dahil hizmeti olanların iznidir; 12 yıl bu sınırı geçmiştir."
+    },
+    {
+     "id": "q14",
+     "olay": "İlçe millî eğitim müdürlüğünde görevli ve hizmeti tam 10 yıl olan bir genel idare hizmetleri sınıfı memuru, yıllık iznini kullanmak istemektedir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu memurun yıllık izin süresi hangisidir?",
+     "dogru": "20 gün",
+     "yanlis": "15 gün",
+     "dogruSolda": false,
+     "tabela": "20 gün",
+     "aciklama": "10 yıl dolunca 30 gün sanılır. Kanun \"10 yıla kadar, 10 yıl dahil\" 20 gün der; 30 gün için 10 yıldan fazla hizmet gerekir.",
+     "yanlisNeden": "15 gün 657'de yıllık izin süresi olarak geçmez."
+    },
+    {
+     "id": "q18",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre hizmeti tam 10 yıl olan bir Devlet memurunun yıllık izin süresi ve en fazla kaç yılın izninin bir arada kullanılabileceği hangisinde doğru olarak verilmiştir?",
+     "soru": "",
+     "dogru": "20 gün / 2 yıl",
+     "yanlis": "30 gün / 2 yıl",
+     "dogruSolda": true,
+     "tabela": "20 gün / 2 yıl",
+     "aciklama": "Hizmeti 1 yıldan 10 yıla kadar (10 yıl dahil) olan memurların yıllık izni 20 gündür; 10 yıldan fazla olunca 30 gün olur. Birbirini izleyen 2 yılın izni bir arada kullanılabilir.",
+     "yanlisNeden": "Sınır kaydırıldı: 30 gün için 10 yılın aşılması gerekir."
+    },
+    {
+     "id": "q19",
+     "olay": "Bir okulda memur olarak görev yapan ve hizmet süresi tam 10 yıl olan bir personel, yıllık izin süresini öğrenmek istemektedir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu personelin yıllık izin süresi hangisidir?",
+     "dogru": "20 gün",
+     "yanlis": "30 gün",
+     "dogruSolda": true,
+     "tabela": "20 gün",
+     "aciklama": "30 gün için 10 yıldan fazla hizmet gerekir; 10 yıl dahil hizmette yıllık izin 20 gündür.",
+     "yanlisNeden": "Sınır kaydırıldı: 30 gün ancak 10 yıldan fazla hizmette başlar."
+    },
+    {
+     "id": "q25",
+     "olay": "Yıllık tatile tabi olmayan bir memurun hizmet süresi 10 yıl 6 aydır.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu memurun yıllık izin süresi hangisidir?",
+     "dogru": "30 gün",
+     "yanlis": "20 gün",
+     "dogruSolda": false,
+     "tabela": "30 gün",
+     "aciklama": "10 yıl dahil 20 gündür. Hizmet 10 yılı aştığı için süre 30 güne çıkar."
+    },
+    {
+     "id": "q29",
+     "olay": "657 sayılı Kanun'a göre hizmet süresi 1 yıldan 10 yıla kadar (10 yıl dahil) olan memurun yıllık izin süresi kaç gündür?",
+     "soru": "",
+     "dogru": "20",
+     "yanlis": "15",
+     "dogruSolda": true,
+     "tabela": "20",
+     "aciklama": "Hizmet süresi 1 yıldan 10 yıla kadar olanlara 20 gün, 10 yıldan fazla olanlara 30 gün yıllık izin verilir."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Yıllık İzin (md. 102) (2)",
+   "alt": "Mazeret İzinleri (md. 104)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q20",
+     "olay": "Bir memur, bir önceki yıl kullanmadığı yıllık iznini bu yılın izniyle birlikte kullanmak istemektedir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre kullanılmayan yıllık izinlerle ilgili hangisi doğrudur?",
+     "dogru": "İçinde bulunulan yıl ile bir önceki yılın izni birleştirilebilir.",
+     "yanlis": "İçinde bulunulan yıl ile önceki iki yılın izni birleştirilebilir.",
+     "dogruSolda": true,
+     "tabela": "Yıllık İzin (md. 102)",
+     "aciklama": "İzinler süresiz birikmez; yalnız içinde bulunulan yıl ile bir önceki yılın izni birleştirilir.",
+     "yanlisNeden": "Sayı değiştirildi: Bir önceki yıl yerine iki önceki yıl yazılmış.",
+     "anlat": [
+      "**Yıllık İzin (md. 102)**\n\n• **Birleştirme:** Memurun **o yıla ait** izni ile **bir önceki yıl** izninden kullanmadığı kısım birleştirilerek kullanılabilir. **İki yıldan önceki** kullanılmayan izinler **düşer**.\n• **Öğretmenler** ve bulundukları kurumun özelliği nedeniyle **yıllık tatile tabi** olanlar, **yıllık izinden yararlanamaz** (tatil, izin yerine geçer)."
+     ]
+    },
+    {
+     "id": "q21",
+     "olay": "Bir öğretmen, okul müdüründen hizmet süresine göre yıllık izin kullanmayı talep etmiştir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre öğretmenlerin yıllık izniyle ilgili hangisi doğrudur?",
+     "dogru": "Yıllık tatile tabi oldukları için ayrıca yıllık izin kullanmazlar.",
+     "yanlis": "Yıllık tatile tabi olsalar da hizmet süresine göre 20 ya da 30 gün yıllık izin kullanırlar.",
+     "dogruSolda": true,
+     "tabela": "Yıllık İzin (md. 102)",
+     "aciklama": "Memurların 20/30 gün kuralı öğretmene uygulanmaz; yıllık tatile tabi oldukları için yıllık izin kullanmazlar.",
+     "yanlisNeden": "Doğru ile yanlış birleştirildi: Yıllık tatil kısmı doğru, ama 20/30 gün izin eklenmesi yanlış."
+    },
+    {
+     "id": "q24",
+     "olay": "Bir okulda 12 yıldır görev yapan bir memur, önceki yıldan kullanmadığı iznini bu yılın izniyle birleştirmek istemektedir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu durumla ilgili hangisi doğrudur?",
+     "dogru": "Yıllık izni 30 gündür; bir önceki yıldan kullanılmayan kısım bu yılın izniyle birleştirilebilir.",
+     "yanlis": "Yıllık izni 30 gündür; son beş yılın izinleri birleştirilebilir.",
+     "dogruSolda": false,
+     "tabela": "Yıllık İzin (md. 102)",
+     "aciklama": "Öğretmenler için geçerli \"yaz tatili\" kuralı idari personele de uygulanır sanılır. 10 yıldan fazla hizmeti olan memurun izni 30 gündür; yalnız bir önceki yılın kullanılmayan izni birleştirilebilir.",
+     "yanlisNeden": "Abartı: İki yıldan önceki izinler düşer."
+    },
+    {
+     "id": "q08",
+     "olay": "Bir okulda görevli memurun annesi vefat etmiştir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu memura verilecek mazeret izni süresi hangisidir?",
+     "dogru": "7",
+     "yanlis": "5",
+     "dogruSolda": false,
+     "tabela": "7",
+     "aciklama": "Eşi, çocuğu, kendisinin veya eşinin anne, baba ve kardeşinin ölümü hâlinde 7 gün izin verilir.",
+     "yanlisNeden": "5 gün de 657'deki mazeret izinlerinde geçmez.",
+     "anlat": [
+      "**Mazeret İzinleri (md. 104)**\n\n• **Kendisinin veya çocuğunun evlenmesi**: **7 gün**\n• **Eşinin, çocuğunun, kendisinin veya eşinin ana, baba veya kardeşinin ölümü**: **7 gün**\n• **Eşinin doğum yapması (babalık izni)**: **10 gün**\n• **Amirin takdiriyle mazeret izni**: Bir yıl içinde toptan veya bölümler hâlinde **10 güne kadar**; zaruret hâlinde, **öğretmenler hariç**, **10 gün daha** verilebilir ve bu süre **yıllık izinden düşülür**"
+     ]
+    },
+    {
+     "id": "q09",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre amirin muvafakatiyle verilen 10 günlük genel mazeret iznine ek olarak, zaruret hâlinde 10 gün daha izin verilebilmektedir.",
+     "soru": "Bu ek 10 günlük izinle ilgili hangisi doğrudur?",
+     "dogru": "Öğretmenler hariç verilir ve yıllık izinden düşülür",
+     "yanlis": "Öğretmenlere de verilir ve yıllık izinden düşülmez",
+     "dogruSolda": true,
+     "tabela": "Mazeret İzinleri (md. 104)",
+     "aciklama": "Zaruret hâlinde, öğretmenler hariç, 10 gün daha izin verilebilir; bu süre yıllık izinden düşülür.",
+     "yanlisNeden": "Tam ters: öğretmenlere verilmez ve verildiği memurun yıllık izninden düşülür."
+    },
+    {
+     "id": "q13",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre\nI. Yıllık izne zorunlu hâllerde gidiş-dönüş için en çok ikişer gün eklenebilir.\nII. Memurun kendisinin evlenmesi hâlinde 10 gün izin verilir.\nIII. Babalık izni 10 gündür.",
+     "soru": "ifadelerinden hangileri doğrudur?",
+     "dogru": "I ve III",
+     "yanlis": "II ve III",
+     "dogruSolda": false,
+     "tabela": "Mazeret İzinleri (md. 104)",
+     "aciklama": "II yanlıştır: Evlenme izni 7 gündür. Babalık izni ise 10 gündür.",
+     "yanlisNeden": "II yanlış: evlenme izni 7 gündür. 10 günü babalık izniyle karıştırma."
+    },
+    {
+     "id": "q22",
+     "olay": "Bir öğretmenin babası vefat etmiştir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu öğretmene verilecek mazeret izni süresi hangisidir?",
+     "dogru": "7 gün",
+     "yanlis": "10 gün",
+     "dogruSolda": true,
+     "tabela": "7 gün",
+     "aciklama": "Babalık izniyle (10 gün) karıştırılır. Ana, baba, eş, çocuk veya kardeşin ölümünde 7 gün mazeret izni verilir.",
+     "yanlisNeden": "İzin karıştırıldı: 10 gün eşinin doğum yapmasıdır."
+    },
+    {
+     "id": "q27",
+     "olay": "I. Memurun kendisinin veya çocuğunun evlenmesinde 7 gün izin verilir.\nII. Eşi doğum yapan memura 10 gün babalık izni verilir.\nIII. Kardeşinin evlenmesinde 7 gün izin verilir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre mazeret izinleriyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "Yalnız I",
+     "dogruSolda": true,
+     "tabela": "Mazeret İzinleri (md. 104)",
+     "aciklama": "Evlenme izni kendisinin veya çocuğunun evlenmesinde verilir; kardeşin evlenmesi sayılmaz."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Mazeret İzinleri (md. 104)",
+   "alt": "Engelli ya da Süreğen Hastalığı Olan Çocuk İçin İzin (md. 104/E)",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q28",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre amirin takdiriyle verilebilecek mazeret izni süresi hangisidir?",
+     "soru": "",
+     "dogru": "10 gün",
+     "yanlis": "15 gün",
+     "dogruSolda": true,
+     "tabela": "10 gün",
+     "aciklama": "Amirin takdiriyle 10 gün mazeret izni verilebilir; zaruret hâlinde 10 gün daha verilir ve yıllık izinden düşülür."
+    },
+    {
+     "id": "q02",
+     "olay": "Bir okul müdürü, öğretmenlerin yıllık izin taleplerini değerlendirmektedir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre öğretmenlerin yıllık izniyle ilgili hangisi doğrudur?",
+     "dogru": "Yaz tatili ve dinlenme tatillerinde izinli sayılırlar",
+     "yanlis": "Yalnız yaz tatilinde 30 gün yıllık izin kullanırlar",
+     "dogruSolda": true,
+     "tabela": "Mazeret İzinleri (md. 104)",
+     "aciklama": "Öğretmenler yaz tatili ile dinlenme tatillerinde izinli sayılır; hastalık ve diğer mazeret izinleri dışında ayrıca yıllık izin verilmez.",
+     "yanlisNeden": "Yaz tatili izin sayılır ama \"30 gün yıllık izin\" diye ayrı bir hak doğmaz.",
+     "anlat": [
+      "**Mazeret İzinleri (md. 104)**\n\n**Okul müdürü açısından** Öğretmenlere amirin takdiriyle verilecek mazeret izni yetkisi okul müdüründedir. Mazeret izni ile yıllık izin farklıdır: öğretmenin yıllık izni olmadığından, **zaruret hâlinde verilen ek 10 günlük izin öğretmenlere verilmez**."
+     ]
+    },
+    {
+     "id": "q16",
+     "olay": "657 sayılı Devlet Memurları Kanunu'na göre amirin takdiriyle verilen 10 günlük mazeret iznine ek olarak, zaruret hâlinde ikinci bir 10 günlük mazeret izni verilebilmektedir.",
+     "soru": "Bu ikinci 10 günlük mazeret izni hangisine verilmez?",
+     "dogru": "Öğretmene",
+     "yanlis": "Okul memuruna",
+     "dogruSolda": true,
+     "tabela": "Öğretmene",
+     "aciklama": "İkinci 10 gün yıllık izinden düşülür. Öğretmenler tatillerde izinli sayıldığı için bu ek izin öğretmenlere verilmez.",
+     "yanlisNeden": "Okul memuru yıllık izin kullanır; ek 10 gün onun yıllık izninden düşülerek verilebilir."
+    },
+    {
+     "id": "q23",
+     "olay": "Amirin takdiriyle verilen 10 günlük mazeret iznini kullanmış bir öğretmen, zaruret nedeniyle 10 gün daha izin istemektedir.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre okul müdürüyle ilgili hangisi doğrudur?",
+     "dogru": "Veremez; zaruret hâlindeki ek 10 günlük izin öğretmenlere verilmez.",
+     "yanlis": "Veremez; ancak il millî eğitim müdürü verebilir",
+     "dogruSolda": false,
+     "tabela": "Mazeret İzinleri (md. 104)",
+     "aciklama": "Ek 10 günün herkese verildiği sanılır. Ek süre yıllık izinden düşüldüğü için yıllık izni olmayan öğretmenlere verilmez.",
+     "yanlisNeden": "Yetki yukarı kaydırıldı: Kural yetkiyle değil kapsamla ilgilidir."
+    },
+    {
+     "id": "q26",
+     "olay": "Bir öğretmen, okul müdüründen zaruret hâli gerekçesiyle ikinci kez 10 günlük ek mazeret izni istiyor.",
+     "soru": "Bu talep için hangisi doğrudur?",
+     "dogru": "Öğretmenlere zaruret hâlinde ek 10 günlük mazeret izni verilmez.",
+     "yanlis": "İzin verilir, bir sonraki yılın mazeret izninden düşülür",
+     "dogruSolda": true,
+     "tabela": "Mazeret İzinleri (md. 104)",
+     "aciklama": "Ek 10 gün yıllık izinden düşülür; öğretmenin yıllık izni olmadığı için öğretmenlere verilmez."
+    },
+    {
+     "id": "q03",
+     "olay": "Bir memur 2023, 2024 ve 2025 yıllarına ait yıllık izinlerini hiç kullanmamıştır ve 2026 yılında henüz izin kullanmamıştır.",
+     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu memurun 2026 yılında kullanabileceği yıllık izinler hangisinde doğru olarak verilmiştir?",
+     "dogru": "2025 ve 2026",
+     "yanlis": "2024, 2025 ve 2026",
+     "dogruSolda": true,
+     "tabela": "2025 ve 2026",
+     "aciklama": "Cari yıl ile bir önceki yıl hariç, önceki yıllara ait kullanılmayan izin hakları düşer.",
+     "yanlisNeden": "2024, 2026'ya göre iki yıl öncesidir; kural yalnız bir önceki yılı kurtarır.",
+     "anlat": [
+      "**Mazeret İzinleri (md. 104)**\n\n**İzin hakkının düşmesi:** Yıllık izin, **cari yıl ile bir önceki yıla** ait olanlar birlikte kullanılabilir; daha önceki yıllardan kullanılmayan izinler düşer. (Ör. 2026'da 2025 ve 2026 izinleri kullanılabilir.)"
+     ]
+    },
+    {
+     "id": "q30",
+     "olay": "Yüzde 75 oranında engelli çocuğu hastalanan bir öğretmenin, 657 sayılı Kanun'un 104/E maddesindeki izin hakkıyla ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Yılda 10 güne kadardır ve hastalık raporu gerekir",
+     "yanlis": "Yılda 30 güne kadardır ve rapor gerekmez",
+     "dogruSolda": true,
+     "tabela": "Engelli ya da Süreğen",
+     "aciklama": "Bu izin, amirin takdirindeki mazeret izniyle karıştırılır. Md. 104/E'de rapora dayalı, yılda 10 güne kadar ve ana babadan yalnız birine verilen ayrı bir haktır.",
+     "yanlisNeden": "Süre büyütüldü, şart kaldırıldı.",
+     "anlat": [
+      "**Engelli ya da Süreğen Hastalığı Olan Çocuk İçin İzin (md. 104/E)**\n\n• Çocuğu **en az yüzde 70 engelli** olan ya da **süreğen hastalığı** bulunan memura, çocuk hastalandığında **yılda 10 güne kadar** mazeret izni verilir.\n• Şart: **hastalık raporu**. Ana ve babadan **yalnız biri** kullanır; toptan ya da bölümler hâlinde olabilir.\n• Bu izin, amirin takdirindeki 10 günlük mazeret izninden **ayrıdır**."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": [
+  {
+   "id": "e-m91q27",
+   "olay": "Tam 10 yıllık memurun yıllık izni kaç gündür?",
+   "soru": "",
+   "dogru": "20 gün",
+   "yanlis": "25 gün",
+   "dogruSolda": false,
+   "tabela": "20 gün",
+   "aciklama": "1-10 yıl hizmette 20 gün; 10 yıl da buna dahildir. 10 yılı dolduran hemen 30 almaz; 10 yıldan fazla olmalı.",
+   "kart": "m91q27"
+  },
+  {
+   "id": "e-q0or0f",
+   "olay": "12 yıllık memurun yıllık izni kaç gündür?",
+   "soru": "",
+   "dogru": "30 gün",
+   "yanlis": "20 gün",
+   "dogruSolda": false,
+   "tabela": "30 gün",
+   "aciklama": "md. 102. 15 yıl şartı yoktur.",
+   "kart": "q0or0f"
+  },
+  {
+   "id": "e-150vfdz",
+   "olay": "Yıllık izne çıkan memura yol süresi ne kadar verilebilir?",
+   "soru": "",
+   "dogru": "Zorunlu hâlde gidiş-dönüş en çok ikişer gün",
+   "yanlis": "Gidiş-dönüş birer gün",
+   "dogruSolda": true,
+   "tabela": "Yıllık İzin ve Mazeret",
+   "aciklama": "Toplam en çok dört gündür. Her izinde otomatik verilmez.",
+   "kart": "150vfdz"
+  },
+  {
+   "id": "e-xwk554",
+   "olay": "Yıllık izinler en fazla nasıl birleştirilebilir?",
+   "soru": "",
+   "dogru": "O yılın izni ile bir önceki yılın izni",
+   "yanlis": "Son üç yılın izni",
+   "dogruSolda": true,
+   "tabela": "Yıllık İzin ve Mazeret",
+   "aciklama": "İki yıldan önceki kullanılmayan izin düşer. Üç yılın izni birleşmez.",
+   "kart": "xwk554"
+  },
+  {
+   "id": "e-1mlpds8",
+   "olay": "Öğretmen yıllık izin isteyebilir mi?",
+   "soru": "",
+   "dogru": "Yıllık izni yoktur; yıllık tatil izin yerine geçer",
+   "yanlis": "Hizmetine göre 20 ya da 30 gün alır",
+   "dogruSolda": false,
+   "tabela": "Yıllık İzin ve Mazeret",
+   "aciklama": "Yıllık tatile tabi olanlara yıllık izin verilmez. Öğretmene 20 gün yıllık izin verilmez.",
+   "kart": "1mlpds8"
+  },
+  {
+   "id": "e-1i9szkr",
+   "olay": "Memurun çocuğu evlendi. Kaç gün izin alır?",
+   "soru": "",
+   "dogru": "7 gün",
+   "yanlis": "3 gün",
+   "dogruSolda": true,
+   "tabela": "7 gün",
+   "aciklama": "Kendi ya da çocuğunun evliliğinde evlenme izni. Kardeşin evliliği sayılmaz.",
+   "kart": "1i9szkr"
+  },
+  {
+   "id": "e-3ogr9l",
+   "olay": "Memurun kayınbiraderi vefat etti. Ölüm izni alabilir mi?",
+   "soru": "",
+   "dogru": "Alır; 7 gün",
+   "yanlis": "Alır; 3 gün",
+   "dogruSolda": false,
+   "tabela": "Alır; 7 gün",
+   "aciklama": "Eş, çocuk, kendisinin ya da eşinin ana-baba-kardeşinin ölümünde 7 gün. Kayınbirader de \"eşinin kardeşi\" olarak dahildir.",
+   "kart": "3ogr9l"
+  },
+  {
+   "id": "e-28jo92",
+   "olay": "Memurun eşi doğum yaptı. Kaç gün babalık izni alır?",
+   "soru": "",
+   "dogru": "10 gün",
+   "yanlis": "7 gün",
+   "dogruSolda": true,
+   "tabela": "10 gün",
+   "aciklama": "Mazeret izni olarak verilir. 7 gün değildir; 7 gün evlilik ve ölüm iznidir.",
+   "kart": "28jo92"
+  },
+  {
+   "id": "e-o1cjv",
+   "olay": "Okul müdürü öğretmene takdirle yılda en çok kaç gün mazeret izni verebilir?",
+   "soru": "",
+   "dogru": "10 güne kadar",
+   "yanlis": "20 güne kadar",
+   "dogruSolda": true,
+   "tabela": "10 güne kadar",
+   "aciklama": "Zarurette 10 gün daha yıllık izinden düşülerek verilebilir. Ek 10 gün öğretmenlere verilmez; yetki okul müdüründe.",
+   "kart": "o1cjv"
+  }
+ ]
+}

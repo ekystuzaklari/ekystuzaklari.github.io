@@ -1,0 +1,458 @@
+{
+ "konu": "eb-b9",
+ "ad": "Öğretim İlkeleri, Stratejileri ve Yöntemleri",
+ "alt": "22 anlatım, 33 çatal.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "1. Kavram Hiyerarşisi",
+   "alt": "Öğretim Stratejileri",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q13",
+     "olay": "Öğretim sürecinde model, strateji, yöntem ve teknik kavramları birbirini kapsayan bir hiyerarşi içinde ele alınır.",
+     "soru": "Bu kavramların genelden özele doğru sıralanışı hangisinde doğru olarak verilmiştir?",
+     "dogru": "Model → strateji → yöntem → teknik",
+     "yanlis": "Yöntem → strateji → teknik → model",
+     "dogruSolda": true,
+     "tabela": "Kavram Hiyerarşisi",
+     "aciklama": "En genelden en özele sıra model, strateji, yöntem ve tekniktir.",
+     "yanlisNeden": "Model en genel kavramdır, sona gelemez.",
+     "anlat": [
+      "**Genel bakış**\n\n**Tek cümlede:** Öğretim stratejisi genel yolu, yöntem ve teknik ise o yoldaki araçları belirler; Ausubel genelden özele, Bruner özelden genele gider.",
+      "**Kavram Hiyerarşisi**\n\n**Model → yaklaşım → strateji → yöntem → teknik** biçiminde genelden özele bir hiyerarşi vardır. **Strateji** hedefe ulaşmak için izlenecek genel yoldur; **yöntem** strateji içindeki işlem yoludur; **teknik** yöntemin sınıf içindeki uygulama biçimidir."
+     ]
+    },
+    {
+     "id": "q01",
+     "olay": "Bir öğretmen yeni bir üniteye başlarken öğrencilere önce konunun genel çerçevesini veren bir kavram haritası sunmuş, ardından ayrıntılara geçerek konuyu genelden özele doğru düzenli bir biçimde anlatmıştır.",
+     "soru": "Öğretmenin uyguladığı öğretim stratejisi hangisidir?",
+     "dogru": "Sunuş yoluyla öğretim",
+     "yanlis": "Buluş yoluyla öğretim",
+     "dogruSolda": false,
+     "tabela": "Sunuş yoluyla öğretim",
+     "aciklama": "Ausubel'in sunuş yoluyla öğretim stratejisinde ön örgütleyiciler kullanılır ve tümdengelim yaklaşımıyla genelden özele gidilir.",
+     "yanlisNeden": "Buluş yoluyla öğretim özelden genele gider.",
+     "anlat": [
+      "**Öğretim Stratejileri**\n\n• **Sunuş yoluyla öğretim (Ausubel)**: Öğretmen merkezli; **genelden özele (tümdengelim)**; **ön örgütleyiciler** kullanılır; anlamlı öğrenme\n• **Buluş yoluyla öğretim (Bruner)**: Öğrenci merkezli; **özelden genele (tümevarım)**; öğrenci örneklerden ilkeye ulaşır\n• **Araştırma-inceleme yoluyla öğretim (Dewey)**: Problem çözme basamakları; öğrenci bilgiye bilimsel süreçlerle ulaşır"
+     ]
+    },
+    {
+     "id": "q02",
+     "olay": "Bir öğretmen öğrencilere farklı örnekler göstermekte ve onlardan bu örneklerdeki ortak kuralı kendilerinin bulmasını istemektedir.",
+     "soru": "Öğretmenin uyguladığı öğretim stratejisi hangisidir?",
+     "dogru": "Buluş yoluyla öğretim",
+     "yanlis": "Sunuş yoluyla öğretim",
+     "dogruSolda": true,
+     "tabela": "Buluş yoluyla öğretim",
+     "aciklama": "Öğrencinin örneklerden genellemeye ulaştığı, tümevarıma dayanan strateji Bruner'in buluş yoluyla öğretimidir.",
+     "yanlisNeden": "Sunuş yoluyla öğretim genelden özele gider."
+    },
+    {
+     "id": "q03",
+     "olay": "Bir fen bilimleri öğretmeni öğrencilerden bir problemi tanımlamalarını, hipotez kurmalarını, veri toplamalarını, hipotezlerini test etmelerini ve sonuca ulaşmalarını istemiştir. Süreç boyunca öğretmen yalnızca rehberlik etmiştir.",
+     "soru": "Bilimsel yöntem basamaklarına dayanan bu öğretim stratejisi hangisidir?",
+     "dogru": "Araştırma-inceleme yoluyla öğretim",
+     "yanlis": "Buluş yoluyla öğretim",
+     "dogruSolda": false,
+     "tabela": "Öğretim Stratejileri",
+     "aciklama": "Dewey'in görüşlerine dayanan araştırma-inceleme yoluyla öğretim, problem çözme ve bilimsel yönteme dayanır ve öğrenci merkezlidir.",
+     "yanlisNeden": "Buluşta öğrenci örneklerden ilkeye ulaşır."
+    },
+    {
+     "id": "q14",
+     "olay": "Bir matematik öğretmeni önce \"Bir sayının sıfırıncı kuvveti 1'dir\" kuralını tahtaya yazmış, ardından bu kuralı çeşitli örneklerle açıklamıştır.",
+     "soru": "Öğretmenin uyguladığı öğretim stratejisi hangisidir?",
+     "dogru": "Sunuş yoluyla öğretim",
+     "yanlis": "Buluş yoluyla öğretim",
+     "dogruSolda": true,
+     "tabela": "Sunuş yoluyla öğretim",
+     "aciklama": "Buluşta örneklerden kurala gidilir; kuraldan örneğe gidilen strateji Ausubel'in sunuş yoluyla öğretimidir.",
+     "yanlisNeden": "Yön ters çevrildi: Buluşta örnekten kurala gidilir."
+    },
+    {
+     "id": "q17",
+     "olay": "Öğretim stratejisi, öğretimin hedeflerine ulaşmak için izlenecek genel yolu ifade eder; yöntem ve teknikler ise bu genel yolun uygulanmasında kullanılır.",
+     "soru": "Buna göre hangisi bir öğretim stratejisidir?",
+     "dogru": "Buluş yoluyla öğretim",
+     "yanlis": "Gösterip yaptırma",
+     "dogruSolda": true,
+     "tabela": "Buluş yoluyla öğretim",
+     "aciklama": "Beyin fırtınası, soru-cevap ve altı şapka tekniktir; buluş yoluyla öğretim bir stratejidir.",
+     "yanlisNeden": "Düzey karıştırıldı: Gösterip yaptırma bir yöntemdir."
+    },
+    {
+     "id": "q20",
+     "olay": "Bir öğretmen derste öğrencilere önce genel ilkeyi veriyor, ardından ön örgütleyiciler kullanarak konuyu genelden özele doğru açıklıyor.",
+     "soru": "Öğretmenin kullandığı strateji hangisidir?",
+     "dogru": "Sunuş yoluyla öğretim",
+     "yanlis": "Buluş yoluyla öğretim",
+     "dogruSolda": true,
+     "tabela": "Sunuş yoluyla öğretim",
+     "aciklama": "Genelden özele ve ön örgütleyici Ausubel'in sunuş yoluyla öğretimidir. Buluş yoluyla öğretim (Bruner) özelden genele gider."
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "2. Öğretim Stratejileri",
+   "alt": "Öğretim Yöntem ve Teknikleri, Öğretim İlkeleri",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q24",
+     "olay": "Bir öğretmen konuyu doğrudan anlatmak yerine öğrencilere örnekler sunmakta, öğrencilerin bu örneklerden genellemeye kendilerinin ulaşmasını beklemektedir.",
+     "soru": "Öğretmenin uyguladığı yaklaşım aşağıdaki kuramcılardan hangisiyle ilişkilidir?",
+     "dogru": "Bruner",
+     "yanlis": "Pavlov",
+     "dogruSolda": true,
+     "tabela": "Bruner",
+     "aciklama": "Örneklerden genellemeye ulaşma buluş yoluyla öğrenmedir (Bruner). Ausubel'de öğretmen genelden özele sunar."
+    },
+    {
+     "id": "q04",
+     "olay": "Bir öğretmen, okul bahçesinin daha verimli kullanılması için öğrencilerden olabildiğince çok fikir üretmelerini istemiş; fikirler söylenirken hiçbirinin eleştirilmemesini, değerlendirmenin daha sonra yapılacağını belirtmiştir.",
+     "soru": "Öğretmenin kullandığı teknik hangisidir?",
+     "dogru": "Beyin fırtınası",
+     "yanlis": "Sempozyum",
+     "dogruSolda": true,
+     "tabela": "Beyin fırtınası",
+     "aciklama": "Beyin fırtınasında amaç çok sayıda fikir üretmektir; fikirler üretilirken eleştirilmez, değerlendirme sonra yapılır.",
+     "yanlisNeden": "Sempozyum hazırlanmış konuşmalardır.",
+     "anlat": [
+      "**Öğretim Yöntem ve Teknikleri**\n\n• **Yöntemler:** anlatım, tartışma, gösterip yaptırma, örnek olay, problem çözme, proje, gezi-gözlem, deney, benzetim (simülasyon), rol oynama.\n• **Teknikler:** soru-cevap, beyin fırtınası, **altı şapkalı düşünme**, **istasyon**, **akvaryum (balık kılçığı ile karıştırılmamalı)**, **balık kılçığı (neden-sonuç)**, münazara, panel, sempozyum, forum, vızıltı grupları, kavram haritası, drama."
+     ]
+    },
+    {
+     "id": "q16",
+     "olay": "Bir öğretmen sınıfı gruplara ayırmış, her gruptaki öğrencilerin konunun farklı bir bölümünü çalışmasını istemiştir. Aynı bölümü çalışan öğrenciler uzman gruplarında bir araya gelip konuyu derinleştirmiş, sonra kendi gruplarına dönerek öğrendiklerini arkadaşlarına öğretmiştir.",
+     "soru": "Öğretmenin kullandığı iş birlikli öğrenme tekniği hangisidir?",
+     "dogru": "Ayrılıp birleşme (jigsaw)",
+     "yanlis": "Takım-oyun-turnuva",
+     "dogruSolda": true,
+     "tabela": "Ayrılıp birleşme (jigsaw)",
+     "aciklama": "Birlikte öğrenme genel iş birliğidir; bölümlere ayrılıp uzmanlaşan ve grubuna öğreten teknik ayrılıp birleşmedir.",
+     "yanlisNeden": "Aynı aileden teknik: Takım-oyun-turnuva yarışmaya dayanır.",
+     "anlat": [
+      "**Öğretim Yöntem ve Teknikleri**\n\n• **İş birlikli öğrenme teknikleri:** **Birlikte öğrenme**, **ayrılıp birleşme (jigsaw)**, **öğrenci takımları-başarı bölümleri (ÖTBB)**, takım-oyun-turnuva."
+     ]
+    },
+    {
+     "id": "q21",
+     "olay": "Bir öğretmen sınıfı gruplara ayırıyor; her gruptaki öğrenci konunun farklı bir parçasını uzman grubunda öğreniyor, sonra kendi grubuna dönüp arkadaşlarına öğretiyor.",
+     "soru": "Kullanılan iş birlikli öğrenme tekniği hangisidir?",
+     "dogru": "Ayrılıp birleşme (jigsaw)",
+     "yanlis": "Takım-oyun-turnuva",
+     "dogruSolda": true,
+     "tabela": "Ayrılıp birleşme (jigsaw)",
+     "aciklama": "Uzman grubunda öğrenip ana gruba öğretmek ayrılıp birleşmedir (jigsaw)."
+    },
+    {
+     "id": "q11",
+     "olay": "Bir öğretmen tarih dersinde önce öğrencilerin yaşadığı şehrin yakın geçmişini, sonra daha uzak dönemleri anlatmaktadır.",
+     "soru": "Öğretmenin bu uygulaması aşağıdaki öğretim ilkelerinden hangisine uygundur?",
+     "dogru": "Yakından uzağa",
+     "yanlis": "Ekonomiklik",
+     "dogruSolda": false,
+     "tabela": "Yakından uzağa",
+     "aciklama": "Yakından uzağa ilkesi hem mekân hem zaman bakımından öğrenciye yakın olandan uzak olana gitmeyi ifade eder.",
+     "yanlisNeden": "Ekonomiklik zaman ve kaynağı verimli kullanmaktır.",
+     "anlat": [
+      "**Öğretim İlkeleri**\n\n• Öğrenciye görelik, hedefe görelik, **somuttan soyuta**, **yakından uzağa**, **bilinenden bilinmeyene**, **basitten karmaşığa**, yaşama yakınlık, bütünlük, tasarruf, açıklık, aktiflik, Atatürkçülük."
+     ]
+    },
+    {
+     "id": "q12",
+     "olay": "Bir öğretmen, derslerini planlarken öğrencilerinin hazırbulunuşluk düzeylerini, ilgi ve yeteneklerini dikkate almakta; etkinlikleri bu özelliklere göre farklılaştırmaktadır.",
+     "soru": "Öğretmenin uyduğu öğretim ilkesi hangisidir?",
+     "dogru": "Öğrenciye görelik",
+     "yanlis": "Ekonomiklik",
+     "dogruSolda": true,
+     "tabela": "Öğrenciye görelik",
+     "aciklama": "Öğrenciye görelik ilkesi öğretimin öğrencinin hazırbulunuşluğuna, ilgi ve yeteneklerine uygun düzenlenmesini ister.",
+     "yanlisNeden": "Ekonomiklik verimli kaynak kullanımıdır."
+    }
+   ]
+  },
+  {
+   "id": "y3",
+   "ad": "3. Öğretim İlkeleri",
+   "alt": "Değer Eğitimi Yaklaşımları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q05",
+     "olay": "Bir okulda düzenlenen etkinlikte alanında uzman dört kişi, bir başkanın yönetiminde dinleyicilerin önünde, sohbet havası içinde bir konuyu tartışmıştır.",
+     "soru": "Bu etkinlikte kullanılan tartışma tekniği hangisidir?",
+     "dogru": "Panel",
+     "yanlis": "Forum",
+     "dogruSolda": true,
+     "tabela": "Panel",
+     "aciklama": "Panelde küçük bir uzman grubu başkanın yönetiminde sohbet havasında tartışır.",
+     "yanlisNeden": "Forumda dinleyiciler aktif katılır.",
+     "anlat": [
+      "**Öğretim İlkeleri**\n\n**Tartışma teknikleri** **Panel:** Küçük bir uzman grubu dinleyiciler önünde **sohbet havasında** tartışır. **Sempozyum:** Uzmanlar sırayla **hazırlanmış konuşmalar** yapar. **Forum:** Dinleyicilerin de **aktif katıldığı** tartışma. **Münazara:** İki karşıt grubun bir jüri önünde **savunma** yaptığı tartışma."
+     ]
+    },
+    {
+     "id": "q06",
+     "olay": "Bir okulda \"Dijital çağda okuma kültürü\" konulu bir etkinlik düzenlenmiştir. Etkinlikte konuşmacılar, konunun farklı yönlerini önceden hazırladıkları bildiriler hâlinde sırayla dinleyicilere sunmuştur.",
+     "soru": "Bu etkinlikte kullanılan teknik hangisidir?",
+     "dogru": "Sempozyum",
+     "yanlis": "Münazara",
+     "dogruSolda": true,
+     "tabela": "Sempozyum",
+     "aciklama": "Sempozyumda konuşmacılar konunun farklı yönlerini sırayla hazırladıkları bildirilerle sunar.",
+     "yanlisNeden": "Münazara karşıt savunmadır."
+    },
+    {
+     "id": "q07",
+     "olay": "Bir öğretmen sınıfı iki gruba ayırmış, gruplardan birinin \"Okullarda cep telefonu yasaklanmalıdır\" görüşünü, diğerinin ise karşıt görüşü savunmasını istemiştir. Tartışmanın sonunda bir jüri hangi grubun daha ikna edici olduğuna karar vermiştir.",
+     "soru": "Öğretmenin kullandığı teknik hangisidir?",
+     "dogru": "Münazara",
+     "yanlis": "Sempozyum",
+     "dogruSolda": false,
+     "tabela": "Münazara",
+     "aciklama": "Münazarada iki grup bir konuyu karşıt görüşlerle savunur ve jüri hangi tarafın daha başarılı olduğuna karar verir.",
+     "yanlisNeden": "Sempozyumda hazırlanmış konuşmalar yapılır."
+    },
+    {
+     "id": "q15",
+     "olay": "Bir okulda düzenlenen etkinlikte uzmanlar, konunun farklı boyutlarına ilişkin önceden hazırladıkları konuşmaları sırayla yapmış; konuşmalar arasında karşılıklı tartışmaya yer verilmemiştir.",
+     "soru": "Bu tartışma tekniği hangisidir?",
+     "dogru": "Sempozyum",
+     "yanlis": "Münazara",
+     "dogruSolda": true,
+     "tabela": "Sempozyum",
+     "aciklama": "Panelde uzmanlar kendi aralarında sohbet havasında tartışır; sırayla hazırlanmış konuşma yapılan teknik sempozyumdur.",
+     "yanlisNeden": "Benzer teknik: Münazarada iki karşıt grup tartışır."
+    },
+    {
+     "id": "q19",
+     "olay": "Bir öğretmen öğrencilerin kendi değerlerini fark etmelerini sağlamak için onlara seçim yapmalarını gerektiren durumlar sunmakta; kendi değer yargılarını dayatmadan öğrencilerin bu değerleri sorgulamalarına ve sahiplenmelerine yardımcı olmaktadır.",
+     "soru": "Öğretmenin kullandığı yaklaşım hangisidir?",
+     "dogru": "Değer açıklama",
+     "yanlis": "Değer aşılama",
+     "dogruSolda": false,
+     "tabela": "Değer açıklama",
+     "aciklama": "Değer aşılama doğrudan telkindir; değer analizi kanıtla karar vermedir. Öğrencinin kendi değerlerini fark etmesi değer açıklamadır.",
+     "yanlisNeden": "Zıt yaklaşım: Değer aşılama doğrudan telkindir.",
+     "anlat": [
+      "**Değer Eğitimi Yaklaşımları**\n\n• **Değer aşılama (telkin)**: Değerler doğrudan öğretilir, örnek ve öğütle kazandırılır\n• **Değer açıklama**: Öğrenci **kendi değerlerinin farkına varır**; öğretmen yargılamaz, doğruyu dayatmaz"
+     ]
+    },
+    {
+     "id": "q22",
+     "olay": "Değer eğitimi uygulayan bir öğretmen, öğrencilerin kendi değerlerinin farkına varmasını sağlıyor; öğrencileri yargılamıyor ve doğruyu dayatmıyor.",
+     "soru": "Öğretmenin kullandığı yaklaşım hangisidir?",
+     "dogru": "Değer açıklama",
+     "yanlis": "Değer aşılama",
+     "dogruSolda": false,
+     "tabela": "Değer açıklama",
+     "aciklama": "Öğrencinin kendi değerlerinin farkına varması ve öğretmenin yargılamaması değer açıklamadır. Değer analizinde mantık ve kanıt kullanılır."
+    },
+    {
+     "id": "q18",
+     "olay": "Bir öğretmen değer analizi yaklaşımını uygulayarak sınıfta bir değer sorununu ele almaktadır.",
+     "soru": "Öğretmenin aşağıdaki davranışlarından hangisi değer analizi yaklaşımına aykırıdır?",
+     "dogru": "Değer sorununa kendi çözüm önerisini sunması",
+     "yanlis": "Öğrencilere değer sorununu soru olarak yöneltmesi",
+     "dogruSolda": false,
+     "tabela": "Değer Eğitimi Yaklaşımları",
+     "aciklama": "Değer analizinde kanıtları öğrenciler toplar ve kararı öğrenciler verir; öğretmenin kendi çözümünü sunması yaklaşıma aykırıdır.",
+     "yanlisNeden": "Uygun davranış: Sorun soru olarak yöneltilir.",
+     "anlat": [
+      "**Değer Eğitimi Yaklaşımları**\n\n• **Değer analizi**: Değer sorunları **mantıksal düşünme ve bilimsel araştırma** yoluyla çözülür. Aşamalar: değer sorununu tanımlama, **kanıt toplama**, kanıtları değerlendirme, gerekirse ek kanıt toplama, karşıt kanıtlar ve alternatiflerle tartışma, **öğrencinin karar vermesi**\n• **Ahlaki muhakeme (ikilem)**: Kohlberg'in ikilemleriyle ahlaki düşünme düzeyini geliştirme",
+      "**Değer Eğitimi Yaklaşımları**\n\n• **Eylem öğrenme**: Öğrenci değeri topluma yönelik bir **eyleme** dönüştürür\nBurada çok kişi yanılıyor: Değer analizinde **öğretmen çözüm önerisi sunmaz**; kanıtları öğrenciler toplar, kararı öğrenciler verir. Öğretmenin kendi çözümünü vermesi bu yaklaşımda **hatadır**."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y4",
+   "ad": "4. Değer Eğitimi Yaklaşımları",
+   "alt": "Bloom Taksonomisi, Tam Öğrenme ve Gagne'nin Öğretim Durumları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q23",
+     "olay": "I. Değer sorunları mantıksal düşünme ve bilimsel araştırma yoluyla çözülür.\nII. Kanıtları öğrenciler toplar.\nIII. Öğretmen sonunda kendi çözüm önerisini sunar.",
+     "soru": "Değer analizi yaklaşımıyla ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "dogru": "I ve II",
+     "yanlis": "Yalnız I",
+     "dogruSolda": false,
+     "tabela": "Değer Eğitimi Yaklaşımları",
+     "aciklama": "Değer analizinde öğretmen çözüm önerisi sunmaz; kararı öğrenciler verir."
+    },
+    {
+     "id": "q30",
+     "olay": "Krathwohl'un duyuşsal alan sınıflamasının en üst basamağı hangisidir?",
+     "soru": "",
+     "dogru": "Nitelenme",
+     "yanlis": "Örgütleme",
+     "dogruSolda": true,
+     "tabela": "Nitelenme",
+     "aciklama": "Duyuşsal alan basamakları alma, tepkide bulunma, değer verme, örgütleme ve nitelenmedir; en üst basamak nitelenmedir.",
+     "anlat": [
+      "**Bloom Taksonomisi, Tam Öğrenme ve Gagne'nin Öğretim Durumları**\n\n**Bloom taksonomisi (bilişsel alan, 1956):** Bilgi → Kavrama → Uygulama → Analiz → Sentez → Değerlendirme.\n**Yenilenmiş taksonomi (Anderson ve Krathwohl, 2001):** **Hatırlama → Anlama → Uygulama → Çözümleme → Değerlendirme → Yaratma.** Basamak adları fiile dönüştü; **yaratma en üst basamak** oldu ve bilgi boyutu (olgusal, kavramsal, işlemsel, üst bilişsel) eklendi.",
+      "**Bloom Taksonomisi, Tam Öğrenme ve Gagne'nin Öğretim Durumları**\n\n• **Duyuşsal alan (Krathwohl):** Alma → Tepkide bulunma → Değer verme → Örgütleme → Nitelenme (kişilik hâline getirme).\n• **Psikomotor alan:** Uyarılma, kılavuz denetiminde yapma, beceri hâline getirme, duruma uydurma, yaratma.\n**Tam öğrenme modeli (Bloom, 1968; Carroll'un okulda öğrenme modeline dayanır):** Uygun koşullar sağlanırsa öğrencilerin büyük çoğunluğu öğretilenleri **tam öğrenebilir**. Değişkenler:\n• **Öğrenci nitelikleri:** **Bilişsel giriş davranışları** (ön öğrenmeler) ve **duyuşsal giriş özellikleri** (ilgi, tutum, güdü)."
+     ]
+    },
+    {
+     "id": "q27",
+     "olay": "Öğretmen derse ilginç bir video ile başlayıp ardından öğrencilere dersin sonunda neyi başarabileceklerini söylemiştir.",
+     "soru": "Bu öğretmen Gagne'nin öğretim durumlarından hangi ikisini sırasıyla uygulamıştır?",
+     "dogru": "Dikkati çekme – hedeften haberdar etme",
+     "yanlis": "Ön öğrenmeleri hatırlatma – dönüt sağlama",
+     "dogruSolda": true,
+     "tabela": "Bloom Taksonomisi, Tam",
+     "aciklama": "Video dikkati çeker; neyi başarabileceklerini söylemek hedeften haberdar etmedir. Bunlar Gagne'nin ilk iki öğretim durumudur.",
+     "yanlisNeden": "Ön öğrenmeleri hatırlatma üçüncü, dönüt sağlama daha sonraki adımdır.",
+     "anlat": [
+      "**Bloom Taksonomisi, Tam Öğrenme ve Gagne'nin Öğretim Durumları**\n\n• **Öğretim hizmetinin niteliği:** **İpucu, katılım, pekiştireç, dönüt ve düzeltme.**\n• **Öğrenme ürünleri:** Erişi düzeyi, öğrenme hızı, duyuşsal ürünler.\n• Ünite sonunda **izleme testi** yapılır; ölçütü karşılamayan öğrenciye **ek öğrenme süresi ve düzeltme** sağlanır.\n**Gagne'nin dokuz öğretim durumu (öğretim olayları):**\n1. Dikkati çekme\n2. Hedeften haberdar etme\n3. Ön öğrenmeleri hatırlatma\n4. Uyarıcı materyali (içeriği) sunma"
+     ]
+    },
+    {
+     "id": "q29",
+     "olay": "Tam öğrenme modelinde ünite sonunda yapılan izleme testinde ölçütü karşılayamayan öğrenciye ne yapılır?",
+     "soru": "",
+     "dogru": "Ek öğrenme süresi ve düzeltme etkinlikleri sağlanır",
+     "yanlis": "Bir sonraki üniteye doğrudan geçilir",
+     "dogruSolda": true,
+     "tabela": "Bloom Taksonomisi, Tam",
+     "aciklama": "Tam öğrenmede ölçütü karşılamayan öğrenciye ek süre ve düzeltme sağlanır; amaç herkesin üniteyi tam öğrenmesidir."
+    },
+    {
+     "id": "q25",
+     "olay": "Yenilenmiş Bloom taksonomisinde (Anderson ve Krathwohl) bilişsel sürecin en üst basamağı hangisidir?",
+     "soru": "",
+     "dogru": "Yaratma",
+     "yanlis": "Sentez",
+     "dogruSolda": true,
+     "tabela": "Yaratma",
+     "aciklama": "Yenilenmiş taksonomide en üst basamak yaratmadır; eski taksonomide en üstte değerlendirme vardı.",
+     "yanlisNeden": "Sentez eski taksonominin basamağıdır.",
+     "anlat": [
+      "**Bloom Taksonomisi, Tam Öğrenme ve Gagne'nin Öğretim Durumları**\n\n5. Öğrenme rehberliği sağlama\n6. Performansı ortaya çıkarma (davranışı yaptırma)\n7. Dönüt sağlama\n8. Performansı değerlendirme\n9. Kalıcılığı ve transferi sağlama\nGagne ayrıca beş öğrenme ürünü tanımlar: **sözel bilgi, zihinsel beceriler, bilişsel stratejiler, tutumlar, psikomotor beceriler.**",
+      "**Bloom Taksonomisi, Tam Öğrenme ve Gagne'nin Öğretim Durumları**\n\nSakın düşme: Yenilenmiş taksonomide en üst basamak **yaratma**dır, **değerlendirme** bir alttadır. Eski taksonomide en üstte değerlendirme vardı. Tam öğrenmede \"**ipucu, katılım, pekiştireç, dönüt-düzeltme**\" öğretim hizmetinin niteliğidir; öğrencinin özelliği değildir."
+     ]
+    },
+    {
+     "id": "q26",
+     "olay": "Bloom'un tam öğrenme modelinde öğretim hizmetinin niteliğini oluşturan öğelerden biri değildir?",
+     "soru": "",
+     "dogru": "Bilişsel giriş davranışları",
+     "yanlis": "Dönüt ve düzeltme",
+     "dogruSolda": true,
+     "tabela": "Bilişsel giriş davranışları",
+     "aciklama": "Bilişsel giriş davranışları öğrenci niteliğidir; öğretim hizmetinin niteliği ipucu, katılım, pekiştireç, dönüt ve düzeltmedir.",
+     "yanlisNeden": "Dönüt ve düzeltme öğretim hizmetinin öğesidir."
+    }
+   ]
+  },
+  {
+   "id": "y5",
+   "ad": "5. Bloom Taksonomisi, Tam Öğrenme ve Gagne'nin Öğretim Durumları",
+   "alt": "Adil Topluluk Okulları ve İstasyon Tekniği, Ters Yüz Öğrenme ve Harmanlanmış Öğrenme",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q28",
+     "olay": "Bloom taksonomisiyle ilgili hangisi doğrudur?",
+     "soru": "",
+     "dogru": "Yenilenmiş taksonomide en üst basamak yaratmadır",
+     "yanlis": "Yenilenmiş taksonomide en üst basamak değerlendirmedir",
+     "dogruSolda": false,
+     "tabela": "Bloom Taksonomisi, Tam",
+     "aciklama": "Eski taksonominin tepesi değerlendirme, yenisinin tepesi yaratmadır.",
+     "yanlisNeden": "Eski bilgi: Değerlendirme eski taksonominin en üstüdür."
+    },
+    {
+     "id": "q08",
+     "olay": "Bir öğretmen sınıfta altı şapkalı düşünme tekniğini uygulamaktadır. Öğrencilerden biri tartışmanın düzenli ilerlemesini sağlamakta, sırayı belirlemekte ve sonunda tartışmayı özetlemektedir.",
+     "soru": "Bu öğrencinin taktığı şapka hangisidir?",
+     "dogru": "Mavi",
+     "yanlis": "Beyaz",
+     "dogruSolda": false,
+     "tabela": "Mavi",
+     "aciklama": "Mavi şapka düşünme sürecinin yönetimini temsil eder; tartışmayı düzenler ve özetler.",
+     "yanlisNeden": "Beyaz şapka nesnel bilgidir.",
+     "anlat": [
+      "**Bloom Taksonomisi, Tam Öğrenme ve Gagne'nin Öğretim Durumları**\n\n**Altı şapkalı düşünme (de Bono):** **Beyaz** nesnel bilgi ve veri · **Kırmızı** duygu ve sezgi · **Siyah** riskler, sakıncalar, eleştiri · **Sarı** olumlu yönler, yararlar · **Yeşil** yaratıcı yeni fikirler · **Mavi** düşünme sürecini yönetme (sıra verir, düzenler, özetler)."
+     ]
+    },
+    {
+     "id": "q09",
+     "olay": "Bir öğretmen altı şapkalı düşünme tekniğini uygularken bir öğrenciden okul projesine ilişkin \"Bu projenin riskleri ve sakıncaları nelerdir?\" sorusunu yanıtlamasını istemiştir.",
+     "soru": "Bu soru aşağıdaki şapkalardan hangisine karşılık gelir?",
+     "dogru": "Siyah",
+     "yanlis": "Yeşil",
+     "dogruSolda": false,
+     "tabela": "Siyah",
+     "aciklama": "Siyah şapka olumsuz yönleri, riskleri ve eleştiriyi temsil eder. Sarı şapka olumlu yönleri temsil eder.",
+     "yanlisNeden": "Yeşil şapka yaratıcılıktır."
+    },
+    {
+     "id": "q10",
+     "olay": "Bir öğretmen sınıfını altışar kişilik gruplara ayırmış ve her grubun belirli bir konuyu altı dakika içinde tartışıp sonucunu sınıfa sunmasını istemiştir.",
+     "soru": "Öğretmenin kullandığı teknik hangisidir?",
+     "dogru": "Vızıltı",
+     "yanlis": "Kartopu",
+     "dogruSolda": true,
+     "tabela": "Vızıltı",
+     "aciklama": "Vızıltı (6x6) tekniğinde sınıf 6 kişilik gruplara ayrılır ve gruplar 6 dakika tartışır.",
+     "yanlisNeden": "Kartopu ikili gruplardan başlayıp büyüyen tartışmadır.",
+     "anlat": [
+      "**Bloom Taksonomisi, Tam Öğrenme ve Gagne'nin Öğretim Durumları**\n\n**Vızıltı (6x6):** Sınıf altı kişilik gruplara ayrılır, her grup altı dakika tartışıp sonucu sunar. **Kartopu:** İkili gruplarla başlayan tartışma gruplar birleşerek büyür. **Akvaryum:** Bir grup ortada tartışır, diğerleri dışarıdan izler."
+     ]
+    },
+    {
+     "id": "q31",
+     "olay": "Bir okul müdürü okulda öğrenci meclisi kurmuş; okul kurallarını öğrencilerle birlikte açıkça tartışarak belirlemiş ve kararları her üyenin eşit oy hakkı bulunan toplantılarda almıştır. Amacı öğrencilerin adalet ve sorumluluk değerlerini demokratik bir ortamda yaşayarak kazanmasıdır.",
+     "soru": "Müdürün benimsediği değer eğitimi yaklaşımı hangisidir?",
+     "dogru": "Adil topluluk okulları",
+     "yanlis": "Değer açıklama",
+     "dogruSolda": false,
+     "tabela": "Adil topluluk okulları",
+     "aciklama": "Okulun demokratik bir topluluk olarak örgütlenmesi Kohlberg'in adil topluluk okulları yaklaşımıdır.",
+     "yanlisNeden": "Değer açıklamada öğrenci kendi değerlerinin farkına varır; okul yönetimine katılım yoktur.",
+     "anlat": [
+      "**Adil Topluluk Okulları ve İstasyon Tekniği**\n\n• **Adil topluluk okulları (Kohlberg):** Okul **demokratik bir topluluk** gibi örgütlenir. Kurallar öğrencilerle birlikte açıkça tartışılarak konur, kararlar toplantılarda oylanır; öğrenci, ahlaki ilkeleri **yaşayarak** öğrenir. Değer eğitimi yaklaşımlarından biridir."
+     ]
+    },
+    {
+     "id": "q32",
+     "olay": "Bir öğretmen sınıfı dört gruba ayırmış, her grubun bir masada bir afişe başlamasını istemiştir. Belli bir süre sonra gruplar yer değiştirmiş ve her grup bir önceki grubun yarım bıraktığı afişi bir adım ileri götürmüştür.",
+     "soru": "Öğretmenin kullandığı teknik hangisidir?",
+     "dogru": "İstasyon",
+     "yanlis": "Akvaryum",
+     "dogruSolda": false,
+     "tabela": "İstasyon",
+     "aciklama": "Grupların sırayla istasyonları dolaşıp başkasının başladığı işi tamamlaması istasyon tekniğidir.",
+     "yanlisNeden": "Akvaryumda bir grup tartışırken diğer grup dışarıdan gözlem yapar.",
+     "anlat": [
+      "**Adil Topluluk Okulları ve İstasyon Tekniği**\n\n• **İstasyon tekniği:** Sınıf gruplara ayrılır; her grup bir istasyonda bir işe başlar, sonra sırayla diğer istasyonlara geçerek **önceki grubun yaptığı işi bir adım ileri götürür**. Ekip çalışması ve yarım kalan bir işi tamamlama becerisi kazandırır."
+     ]
+    },
+    {
+     "id": "q33",
+     "olay": "Bir öğretmen konu anlatım videosunu dersten önce öğrencilerine göndermekte, ders saatini ise problem çözme ve tartışmaya ayırmaktadır.",
+     "soru": "Bu öğretmenin uyguladığı yaklaşım hangisidir?",
+     "dogru": "Ters yüz öğrenme",
+     "yanlis": "Tam öğrenme",
+     "dogruSolda": false,
+     "tabela": "Ters yüz öğrenme",
+     "aciklama": "Video geçtiği için uzaktan eğitim seçilir. Ders sınıfta yapılmaktadır; anlatım ile uygulamanın yeri değişmiştir.",
+     "yanlisNeden": "Ek süre ve tamamlayıcı öğretimle herkesin öğrenmesi hedeflenir (Bloom).",
+     "anlat": [
+      "**Adil Topluluk Okulları ve İstasyon Tekniği**\n\nBak hocam: \"Kurallar öğrencilerle birlikte konuldu, okul meclisinde oylandı\" deniyorsa **adil topluluk** yaklaşımıdır. \"Bir önceki grubun yarım bıraktığını tamamladılar\" deniyorsa **istasyon tekniği**dir.",
+      "**Ters Yüz Öğrenme ve Harmanlanmış Öğrenme**\n\n• **Ters yüz öğrenme (flipped classroom):** Konu anlatımı **evde** (video, okuma), uygulama ve ödev **sınıfta** yapılır. Sınıf süresi soru, tartışma ve **üst düzey** etkinliklere kalır. Bergmann ve Sams yaygınlaştırdı.\n• **Harmanlanmış öğrenme:** Yüz yüze öğretim ile çevrim içi öğretimin **birlikte** kullanılması. Ters yüz öğrenme bunun bir türüdür.",
+      "**Ters Yüz Öğrenme ve Harmanlanmış Öğrenme**\n\n• **Webinar:** İnternet üzerinden **canlı** yapılan seminer; katılımcı soru sorabilir.\nSakın düşme: Evde video izletmek tek başına ters yüz öğrenme değildir. Sınıf süresinin **uygulamaya** ayrılması gerekir."
+     ]
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}
