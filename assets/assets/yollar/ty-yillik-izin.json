@@ -19,7 +19,7 @@
      "tabela": "1-10 yıl: 20 gün",
      "aciklama": "Hizmeti 1 yıldan 10 yıla kadar olanın izni 20 gündür.",
      "anlat": [
-      "**Yıllık izin süresi**\n\n• **1-10 yıl (10 dahil)**: 20 gün\n• **10 yıldan fazla**: 30 gün\n• Gerekirse gidiş-dönüş için toplam 2 güne kadar yol izni eklenir."
+      "**Yıllık izin süresi**\n\n• **1-10 yıl (10 dahil)**: 20 gün\n• **10 yıldan fazla**: 30 gün\n• Zorunlu hâlde yol için gidişe en çok 2, dönüşe en çok 2 gün eklenir."
      ],
      "yanlisNeden": "30 gün, 10 yıldan fazla hizmeti olanlar içindir."
     },
@@ -49,14 +49,14 @@
     },
     {
      "id": "i4",
-     "olay": "Memur memleketine gidecek ve yol izni istiyor.",
-     "soru": "En çok ne kadar eklenir?",
-     "dogru": "Gidiş-dönüş toplam 2 gün",
-     "yanlis": "Gidiş 2, dönüş 2 gün",
+     "olay": "Zorunlu bir durumda memurun yıllık iznine yol süresi eklenecek.",
+     "soru": "En çok ne kadar?",
+     "dogru": "Gidiş 2, dönüş 2 gün",
+     "yanlis": "Gidiş-dönüş toplam 2 gün",
      "dogruSolda": false,
-     "tabela": "Yol izni: toplam 2 gün",
-     "aciklama": "Gerekirse gidiş ve dönüş için toplam 2 güne kadar eklenir.",
-     "yanlisNeden": "2 gün, gidiş ve dönüşün toplamıdır."
+     "tabela": "Yol: ikişer gün",
+     "aciklama": "Zorunlu hâllerde gidiş ve dönüş için en çok ikişer gün eklenebilir (657 md. 102).",
+     "yanlisNeden": "Kanun \"ikişer gün\" der: 2 gün gidiş, 2 gün dönüş içindir."
     },
     {
      "id": "i5",

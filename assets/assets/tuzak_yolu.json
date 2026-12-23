@@ -171,7 +171,7 @@
       "metin": "1–10 yıl (10 dahil)",
       "sonuc": {
        "baslik": "20 gün yıllık izin",
-       "aciklama": "Gerekirse gidiş-dönüş için toplam 2 güne kadar yol izni eklenir.",
+       "aciklama": "Zorunlu hâlde yol için gidişe ve dönüşe en çok ikişer gün eklenir.",
        "tuzak": "Tam 10 yıl hâlâ 20 gündür."
       }
      },
@@ -179,7 +179,7 @@
       "metin": "10 yıldan fazla",
       "sonuc": {
        "baslik": "30 gün yıllık izin",
-       "aciklama": "Gerekirse gidiş-dönüş için toplam 2 güne kadar yol izni eklenir.",
+       "aciklama": "Zorunlu hâlde yol için gidişe ve dönüşe en çok ikişer gün eklenir.",
        "tuzak": "İzin birikmez; yalnızca bir önceki yılınki bu yılınkiyle birleştirilebilir."
       }
      }
@@ -200,7 +200,7 @@
         "20 gün yıllık izin",
         "30 gün yıllık izin"
        ],
-       "aciklama": "Gerekirse gidiş-dönüş için toplam 2 güne kadar yol izni eklenir.",
+       "aciklama": "Zorunlu hâlde yol için gidişe ve dönüşe en çok ikişer gün eklenir.",
        "tuzak": "Tam 10 yıl hâlâ 20 gündür."
       }
      ]
@@ -218,7 +218,7 @@
         "20 gün yıllık izin",
         "30 gün yıllık izin"
        ],
-       "aciklama": "Gerekirse gidiş-dönüş için toplam 2 güne kadar yol izni eklenir.",
+       "aciklama": "Zorunlu hâlde yol için gidişe ve dönüşe en çok ikişer gün eklenir.",
        "tuzak": "İzin birikmez; yalnızca bir önceki yılınki bu yılınkiyle birleştirilebilir."
       }
      ]
