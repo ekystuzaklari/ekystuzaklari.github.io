@@ -1,0 +1,94 @@
+{
+ "konu": "ty-sureler",
+ "ad": "Hangi süre?",
+ "alt": "Dilekçe, bilgi edinme, disiplin ve soruşturma izni.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "Hangi süre?",
+   "alt": "Dilekçe, bilgi edinme, disiplin ve soruşturma izni.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "s1",
+     "olay": "Vatandaş okula dilekçe verdi.",
+     "soru": "Kaç günde cevap verilir?",
+     "dogru": "30 gün",
+     "yanlis": "15 iş günü",
+     "dogruSolda": true,
+     "tabela": "Dilekçe: 30 gün",
+     "aciklama": "3071 sayılı Kanun: 30 gün. Sonuç gerekçeli olarak yazıyla bildirilir.",
+     "anlat": [
+      "**Vatandaş başvurusu**\n\n• **Dilekçe (3071)**: 30 gün\n• **Bilgi edinme (4982)**: 15 iş günü\n• Başka kurumdan bilgi ya da birden fazla birimin görüşü gerekirse: 30 iş günü\n• Bilgi edinme reddedilirse Kurul'a itiraz: 15 gün"
+     ],
+     "yanlisNeden": "15 iş günü bilgi edinmenin süresidir.",
+     "kart": "qdukiu"
+    },
+    {
+     "id": "s2",
+     "olay": "Vatandaş bilgi edinme başvurusu yaptı.",
+     "soru": "Kaç günde cevap verilir?",
+     "dogru": "15 iş günü",
+     "yanlis": "15 gün",
+     "dogruSolda": false,
+     "tabela": "Bilgi edinme: 15 iş günü",
+     "aciklama": "4982 sayılı Kanun: 15 iş günü. Başka kurumdan bilgi gerekirse 30 iş günü.",
+     "yanlisNeden": "Süre \"gün\" değil, \"iş günü\" ile sayılır.",
+     "kart": "9smq4l"
+    },
+    {
+     "id": "s3",
+     "olay": "Bilgi edinme başvurusu reddedildi. Vatandaş Kurul'a itiraz edecek.",
+     "soru": "Süre ne kadar?",
+     "dogru": "15 gün",
+     "yanlis": "30 iş günü",
+     "dogruSolda": true,
+     "tabela": "Kurul'a itiraz: 15 gün",
+     "aciklama": "İtiraz 15 gün içinde yapılır. Kurul 30 iş gününde karar verir. İtiraz isteğe bağlıdır, doğrudan idari yargıya da gidilebilir.",
+     "yanlisNeden": "30 iş günü, Kurul'un karar süresidir.",
+     "kart": "1vsk06p"
+    },
+    {
+     "id": "s4",
+     "olay": "Memura disiplin cezası tebliğ edildi. İtiraz edecek.",
+     "soru": "Süre ne kadar?",
+     "dogru": "7 gün",
+     "yanlis": "10 gün",
+     "dogruSolda": false,
+     "tabela": "Disiplin itirazı: 7 gün",
+     "aciklama": "Tebliğden itibaren 7 gün. İtiraz mercii 30 günde karar verir.",
+     "anlat": [
+      "**7 mi, 10 mu?**\n\n• **Disiplin cezasına itiraz (657)**: 7 gün\n• **Soruşturma iznine itiraz (4483)**: 10 gün\n• **Soruşturma izni kararı (4483)**: 30 gün, zorunlu hâlde en fazla 15 gün uzar"
+     ],
+     "yanlisNeden": "10 gün, 4483'ün itiraz süresidir.",
+     "kart": "4xnewy"
+    },
+    {
+     "id": "s5",
+     "olay": "Memur hakkında soruşturma izni istendi.",
+     "soru": "Karar kaç günde verilir?",
+     "dogru": "30 gün, en fazla 15 gün uzar",
+     "yanlis": "15 gün, en fazla 30 gün uzar",
+     "dogruSolda": true,
+     "tabela": "İzin kararı: 30 + 15",
+     "aciklama": "4483: 30 gün. Zorunlu hâllerde en fazla 15 gün uzar, üst sınır 45 gündür.",
+     "yanlisNeden": "Asıl süre 30 gün, uzatma 15 gündür.",
+     "kart": "114pewd"
+    },
+    {
+     "id": "s6",
+     "olay": "Soruşturma izni verildi. Memur bu karara itiraz edecek.",
+     "soru": "Süre ne kadar?",
+     "dogru": "10 gün",
+     "yanlis": "7 gün",
+     "dogruSolda": false,
+     "tabela": "İzne itiraz: 10 gün",
+     "aciklama": "4483: 10 gün. İzin verilirse memur, verilmezse Cumhuriyet başsavcılığı veya şikâyetçi itiraz eder.",
+     "yanlisNeden": "7 gün, disiplin cezasına itirazın süresidir.",
+     "kart": "124x5d6"
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

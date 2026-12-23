@@ -1,0 +1,66 @@
+{
+ "konu": "ty-kongreler",
+ "ad": "Kongreler",
+ "alt": "Amasya, Erzurum ve Sivas karışmasın.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "Kongreler",
+   "alt": "Amasya, Erzurum ve Sivas karışmasın.",
+   "varis": "Sivas",
+   "duraklar": [
+    {
+     "id": "k1",
+     "olay": "\"Milletin istiklalini yine milletin azim ve kararı kurtaracaktır.\"",
+     "soru": "Hangi belge?",
+     "dogru": "Amasya Genelgesi",
+     "yanlis": "Havza Genelgesi",
+     "dogruSolda": true,
+     "tabela": "Amasya: gerekçe, amaç",
+     "aciklama": "Millî Mücadele'nin gerekçesi, amacı ve yöntemi Amasya Genelgesi'ndedir.",
+     "anlat": [
+      "**Üç durak, üç ipucu**\n\n• **Amasya Genelgesi**: gerekçe, amaç, yöntem\n• **Erzurum Kongresi**: manda ilk kez reddedildi, Temsil Heyeti ilk kez kuruldu. Bölgesel toplandı, ulusal karar aldı.\n• **Sivas Kongresi**: cemiyetler birleşti. Toplanışı da kararları da ulusaldır."
+     ],
+     "yanlisNeden": "Havza Genelgesi protesto mitingleriyle ilgilidir.",
+     "kart": "bd494v"
+    },
+    {
+     "id": "k2",
+     "olay": "Manda ve himaye ilk kez reddedildi.",
+     "soru": "Nerede?",
+     "dogru": "Erzurum Kongresi",
+     "yanlis": "Sivas Kongresi",
+     "dogruSolda": false,
+     "tabela": "Manda reddi, ilk: Erzurum",
+     "aciklama": "\"İlk kez\" Erzurum'dur. Karar Sivas'ta tekrarlandı.",
+     "yanlisNeden": "Sivas'ta karar tekrarlandı, ilk değildir.",
+     "kart": "1n52lk6"
+    },
+    {
+     "id": "k3",
+     "olay": "Bölgesel toplandı ama ulusal kararlar aldı.",
+     "soru": "Hangi kongre?",
+     "dogru": "Erzurum Kongresi",
+     "yanlis": "Sivas Kongresi",
+     "dogruSolda": true,
+     "tabela": "Bölgesel toplanış: Erzurum",
+     "aciklama": "Erzurum Kongresi toplanış bakımından bölgesel, kararları bakımından ulusaldır.",
+     "yanlisNeden": "Sivas hem toplanışı hem kararlarıyla ulusaldır."
+    },
+    {
+     "id": "k4",
+     "olay": "Millî cemiyetler tek çatı altında birleşti.",
+     "soru": "Hangi kongre?",
+     "dogru": "Sivas Kongresi",
+     "yanlis": "Erzurum Kongresi",
+     "dogruSolda": false,
+     "tabela": "Cemiyetler birleşti: Sivas",
+     "aciklama": "Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti Sivas'ta kuruldu.",
+     "yanlisNeden": "Erzurum'un ipucu \"ilk kez\" manda reddidir.",
+     "kart": "1ooq29t"
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

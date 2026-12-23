@@ -1,0 +1,76 @@
+{
+ "konu": "ty-yillik-izin",
+ "ad": "Yıllık izin",
+ "alt": "Hizmet süresi izin gününü belirler.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "Yıllık izin",
+   "alt": "Hizmet süresi izin gününü belirler.",
+   "varis": "Tatil",
+   "duraklar": [
+    {
+     "id": "i1",
+     "olay": "Memurun hizmet süresi 6 yıl.",
+     "soru": "Yıllık izni kaç gün?",
+     "dogru": "20 gün",
+     "yanlis": "30 gün",
+     "dogruSolda": true,
+     "tabela": "1-10 yıl: 20 gün",
+     "aciklama": "Hizmeti 1 yıldan 10 yıla kadar olanın izni 20 gündür.",
+     "anlat": [
+      "**Yıllık izin süresi**\n\n• **1-10 yıl (10 dahil)**: 20 gün\n• **10 yıldan fazla**: 30 gün\n• Gerekirse gidiş-dönüş için toplam 2 güne kadar yol izni eklenir."
+     ],
+     "yanlisNeden": "30 gün, 10 yıldan fazla hizmeti olanlar içindir."
+    },
+    {
+     "id": "i2",
+     "olay": "Memurun hizmet süresi tam 10 yıl.",
+     "soru": "Yıllık izni kaç gün?",
+     "dogru": "20 gün",
+     "yanlis": "30 gün",
+     "dogruSolda": false,
+     "tabela": "Tam 10 yıl: 20 gün",
+     "aciklama": "10 yıl dahildir. Tam 10 yılı olan memurun izni hâlâ 20 gündür.",
+     "yanlisNeden": "30 gün için 10 yılı aşmak gerekir.",
+     "kart": "1glrmbz"
+    },
+    {
+     "id": "i3",
+     "olay": "Memurun hizmet süresi 11 yıl.",
+     "soru": "Yıllık izni kaç gün?",
+     "dogru": "30 gün",
+     "yanlis": "20 gün",
+     "dogruSolda": true,
+     "tabela": "10 yıldan fazla: 30",
+     "aciklama": "Hizmeti 10 yıldan fazla olanın izni 30 gündür.",
+     "yanlisNeden": "20 gün, 10 yıla kadar (10 dahil) olanlar içindir.",
+     "kart": "12uqr1q"
+    },
+    {
+     "id": "i4",
+     "olay": "Memur memleketine gidecek ve yol izni istiyor.",
+     "soru": "En çok ne kadar eklenir?",
+     "dogru": "Gidiş-dönüş toplam 2 gün",
+     "yanlis": "Gidiş 2, dönüş 2 gün",
+     "dogruSolda": false,
+     "tabela": "Yol izni: toplam 2 gün",
+     "aciklama": "Gerekirse gidiş ve dönüş için toplam 2 güne kadar eklenir.",
+     "yanlisNeden": "2 gün, gidiş ve dönüşün toplamıdır."
+    },
+    {
+     "id": "i5",
+     "olay": "Memur, son üç yılın izinlerini bu yıl birleştirmek istiyor.",
+     "soru": "Olur mu?",
+     "dogru": "Yalnız bir önceki yılınki birleşir",
+     "yanlis": "Üç yılın izni birleşir",
+     "dogruSolda": true,
+     "tabela": "İzin birikmez",
+     "aciklama": "İzin birikmez. Yalnız bir önceki yılın izni bu yılınkiyle birleştirilebilir.",
+     "yanlisNeden": "Daha eski yılların izni bu yıla taşınmaz."
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

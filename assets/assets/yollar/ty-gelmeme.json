@@ -1,0 +1,81 @@
+{
+ "konu": "ty-gelmeme",
+ "ad": "Göreve gelmeme",
+ "alt": "Gün sayısı ve nasıl sayıldığı sonucu belirler.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "Göreve gelmeme",
+   "alt": "Gün sayısı ve nasıl sayıldığı sonucu belirler.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "g1",
+     "olay": "Memur, özürsüz olarak 2 gün göreve gelmedi.",
+     "soru": "Sonuç ne?",
+     "dogru": "Aylıktan kesme",
+     "yanlis": "Kademe ilerlemesinin durdurulması",
+     "dogruSolda": true,
+     "tabela": "1-2 gün: aylıktan kesme",
+     "aciklama": "1 veya 2 gün gelmemek aylıktan kesmedir. Brüt aylıktan 1/30 ile 1/8 arası kesilir.",
+     "anlat": [
+      "**Önce gün sayısına bak**\n\n• **1-2 gün**: aylıktan kesme\n• **Kesintisiz 3-9 gün**: kademe ilerlemesinin durdurulması\n• **İzinsiz ve kesintisiz 10 gün**: çekilmiş sayılma\n• **Bir yılda toplam 20 gün**: memurluktan çıkarma"
+     ],
+     "yanlisNeden": "Kademe ilerlemesinin durdurulması 3. günde başlar.",
+     "kart": "c9puiq"
+    },
+    {
+     "id": "g2",
+     "olay": "Memur, özürsüz ve kesintisiz 3 gün göreve gelmedi.",
+     "soru": "Sonuç ne?",
+     "dogru": "Kademe ilerlemesinin durdurulması",
+     "yanlis": "Aylıktan kesme",
+     "dogruSolda": false,
+     "tabela": "3-9 gün: kademe",
+     "aciklama": "3. gün sınırdır. Kesintisiz 3-9 günde kademe ilerlemesi 1-3 yıl durdurulur.",
+     "yanlisNeden": "Aylıktan kesme 1-2 gün içindir."
+    },
+    {
+     "id": "g3",
+     "olay": "Memur, özürsüz ve kesintisiz 9 gün göreve gelmedi.",
+     "soru": "Sonuç ne?",
+     "dogru": "Kademe ilerlemesinin durdurulması",
+     "yanlis": "Çekilmiş sayılır",
+     "dogruSolda": true,
+     "tabela": "9 gün hâlâ kademe",
+     "aciklama": "9 gün bu aralığın son günüdür. Kademe ilerlemesi 1-3 yıl durdurulur.",
+     "yanlisNeden": "Çekilmiş sayılmak için kesintisiz 10 gün gerekir.",
+     "kart": "9gjlx4"
+    },
+    {
+     "id": "g4",
+     "olay": "Memur, izinsiz ve kesintisiz 10 gün göreve gelmedi.",
+     "soru": "Sonuç ne?",
+     "dogru": "Çekilmiş sayılır",
+     "yanlis": "Devlet memurluğundan çıkarma",
+     "dogruSolda": false,
+     "tabela": "10 gün: çekilmiş",
+     "aciklama": "Memur görevinden çekilmiş sayılır (657 md. 94). Bu bir disiplin cezası değildir.",
+     "anlat": [
+      "**İki büyük sayı: 10 ve 20**\n\n• **10 gün kesintisiz**: çekilmiş sayılma. Ceza değildir.\n• **20 gün toplam**: bir yıl içinde parça parça birikir. Sonucu memurluktan çıkarma cezasıdır."
+     ],
+     "yanlisNeden": "Çıkarma, bir yılda toplam 20 gündür. Kesintisiz 10 gün ceza değil, çekilmedir.",
+     "kart": "77869s"
+    },
+    {
+     "id": "g5",
+     "olay": "Memur, bir yıl içinde farklı zamanlarda toplam 20 gün özürsüz gelmedi.",
+     "soru": "Sonuç ne?",
+     "dogru": "Devlet memurluğundan çıkarma",
+     "yanlis": "Çekilmiş sayılır",
+     "dogruSolda": true,
+     "tabela": "Toplam 20 gün: çıkarma",
+     "aciklama": "Günler kesintili olsa da toplam 20 gün çıkarma sebebidir. Kararı yüksek disiplin kurulu verir.",
+     "yanlisNeden": "Çekilmiş sayılma, kesintisiz 10 gün içindir.",
+     "kart": "l1xxvx"
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}

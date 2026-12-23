@@ -1,0 +1,66 @@
+{
+ "konu": "ty-liderlik",
+ "ad": "Liderlik",
+ "alt": "Liderin davranışından türünü bul.",
+ "yollar": [
+  {
+   "id": "y1",
+   "ad": "Liderlik",
+   "alt": "Liderin davranışından türünü bul.",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "l1",
+     "olay": "Müdür bir vizyon çiziyor, öğretmenlerine ilham veriyor.",
+     "soru": "Hangi liderlik?",
+     "dogru": "Dönüşümcü liderlik",
+     "yanlis": "Etkileşimci liderlik",
+     "dogruSolda": true,
+     "tabela": "İlham, vizyon: dönüşümcü",
+     "aciklama": "İlham ve vizyon dönüşümcü liderin ipucudur.",
+     "anlat": [
+      "**Üç lider, üç ipucu**\n\n• **Dönüşümcü**: ilham, vizyon, bireysel ilgi, entelektüel uyarım\n• **Etkileşimci**: ödül ve ceza, karşılıklı alışveriş\n• **Otokratik**: tek başına karar, katılım yok"
+     ],
+     "yanlisNeden": "Etkileşimci lider ödül ve cezayla iş yaptırır.",
+     "kart": "1rdqqpj"
+    },
+    {
+     "id": "l2",
+     "olay": "Müdür, işini bitirene ödül, aksatana ceza veriyor.",
+     "soru": "Hangi liderlik?",
+     "dogru": "Etkileşimci liderlik",
+     "yanlis": "Dönüşümcü liderlik",
+     "dogruSolda": false,
+     "tabela": "Ödül, ceza: etkileşimci",
+     "aciklama": "Karşılıklı alışverişe dayanır.",
+     "yanlisNeden": "Vizyon ve ilham yoksa dönüşümcü değildir.",
+     "kart": "htfhqi"
+    },
+    {
+     "id": "l3",
+     "olay": "Müdür kimseye danışmadan tek başına karar veriyor.",
+     "soru": "Hangi liderlik?",
+     "dogru": "Otokratik liderlik",
+     "yanlis": "Etkileşimci liderlik",
+     "dogruSolda": true,
+     "tabela": "Tek karar: otokratik",
+     "aciklama": "Otokratik lider katılıma yer vermez.",
+     "yanlisNeden": "Etkileşimci liderin ipucu ödül ve cezadır.",
+     "kart": "1nuunwq"
+    },
+    {
+     "id": "l4",
+     "olay": "Müdür her öğretmenle ayrı ayrı ilgileniyor, yeni fikirlere cesaretlendiriyor.",
+     "soru": "Hangi liderlik?",
+     "dogru": "Dönüşümcü liderlik",
+     "yanlis": "Otokratik liderlik",
+     "dogruSolda": false,
+     "tabela": "Bireysel ilgi: dönüşümcü",
+     "aciklama": "Bireysel ilgi ve entelektüel uyarım dönüşümcü liderliğin parçasıdır.",
+     "yanlisNeden": "Yeniliğe cesaretlendiren lider otokratik değildir."
+    }
+   ]
+  }
+ ],
+ "egzersiz": []
+}
