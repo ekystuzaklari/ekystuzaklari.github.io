@@ -9457,16 +9457,16 @@
          "metin": "Sözleşmeli personel",
          "sonuc": {
           "baslik": "4/B",
-          "aciklama": "Zorunlu hâllerde sözleşmeyle.",
-          "tuzak": "4/C geçici personeldir."
+          "aciklama": "Zorunlu hâllerde sözleşmeyle; kısa süreli ve mevsimlik işler de burada.",
+          "tuzak": "Eski kitaplardaki 4/C'yi seçme."
          }
         },
         {
-         "metin": "Geçici personel",
+         "metin": "Bir yıldan az süreli ya da mevsimlik iş",
          "sonuc": {
-          "baslik": "4/C",
-          "aciklama": "Bir yıldan az süreli işler.",
-          "tuzak": "İşçi değildir."
+          "baslik": "4/B",
+          "aciklama": "4/C bendi 2017'de 696 sayılı KHK ile kaldırıldı.",
+          "tuzak": "\"Geçici personel\" sözü maddenin girişinde durur, ama bendi yoktur."
          }
         },
         {
@@ -11732,7 +11732,7 @@
        "soru": "Suç nasıl?",
        "secenekler": [
         {
-         "metin": "Görev sebebiyle ya da görev sırasında",
+         "metin": "Görev sebebiyle",
          "sonuc": {
           "baslik": "4483 kapsamında; soruşturma izni gerekir",
           "aciklama": "1999 tarihli kanun.",
@@ -11784,7 +11784,7 @@
          "sonuc": {
           "baslik": "Yetkili merci ya da görevlendirdiği muhakkik",
           "aciklama": "Müfettiş ya da görevli personel.",
-          "tuzak": "Muhakkik ilgiliden üst ya da aynı derecede olmalı."
+          "tuzak": "Denetim elemanı ya da ilgilinin üstü olmalı; aynı derece yetmez."
          }
         },
         {
@@ -12339,6 +12339,70 @@
         }
        ]
       }
+     },
+     {
+      "metin": "Bakanlar ve hesap dönemi",
+      "sonraki": {
+       "soru": "Ne soruluyor?",
+       "secenekler": [
+        {
+         "metin": "Bakanlar kime karşı sorumlu?",
+         "sonuc": {
+          "baslik": "Cumhurbaşkanına",
+          "aciklama": "Hukuki ve mali konularda; md. 10.",
+          "tuzak": "TBMM'ye karşı değil."
+         }
+        },
+        {
+         "metin": "Üniversite, YÖK, ÖSYM",
+         "sonuc": {
+          "baslik": "Millî Eğitim Bakanı sorumlu",
+          "aciklama": "Mahallî idarelerde Çevre ve Şehircilik Bakanı.",
+          "tuzak": "Hazine ve Maliye Bakanı değildir."
+         }
+        },
+        {
+         "metin": "Bütçe yetişmezse",
+         "sonuc": {
+          "baslik": "Geçici bütçe kanunu",
+          "aciklama": "Ödenekler bir önceki yılın başlangıç ödeneklerinin bir oranı.",
+          "tuzak": "Eski bütçe kendiliğinden uygulanmaz."
+         }
+        },
+        {
+         "metin": "Kamu yatırım programı",
+         "sonuc": {
+          "baslik": "Bütçe kanunundan sonra 15 gün içinde",
+          "aciklama": "Cumhurbaşkanı kararıyla yayımlanır.",
+          "tuzak": "75 gün bütçe teklifinin süresidir."
+         }
+        },
+        {
+         "metin": "Birkaç yıl süren yatırım",
+         "sonuc": {
+          "baslik": "Gelecek yıllara yaygın yüklenme",
+          "aciklama": "md. 28.",
+          "tuzak": "Ertesi yıla geçen yüklenme yüzde 50 sınırlıdır."
+         }
+        },
+        {
+         "metin": "Ödenemeyen tutar",
+         "sonuc": {
+          "baslik": "Emanette 5. yıl sonuna kadar bekler",
+          "aciklama": "Sonra bütçeye gelir; ancak mahkeme kararıyla ödenir.",
+          "tuzak": "1 ay mahsup süresidir."
+         }
+        },
+        {
+         "metin": "Mahsup dönemi",
+         "sonuc": {
+          "baslik": "Yılı izleyen 1 ay",
+          "aciklama": "Uzatma bütçe giderlerinde 1 ay, diğerlerinde 2 ay.",
+          "tuzak": "Emanetin 5 yılıyla karıştırma."
+         }
+        }
+       ]
+      }
      }
     ]
    }
@@ -12510,6 +12574,70 @@
         }
        ]
       }
+     },
+     {
+      "metin": "Yaptırımlar ve kurullar",
+      "sonraki": {
+       "soru": "Ne soruluyor?",
+       "secenekler": [
+        {
+         "metin": "Ödenek üstü harcama talimatı",
+         "sonuc": {
+          "baslik": "Harcama yetkilisine aylık net ödemenin 2 katına kadar ceza",
+          "aciklama": "Kamu zararı olmasa bile; md. 70.",
+          "tuzak": "Muhasebe yetkilisi cezalandırılmaz."
+         }
+        },
+        {
+         "metin": "Kayıt parası, hizmet karşılığı bağış",
+         "sonuc": {
+          "baslik": "Yetkisiz tahsilat",
+          "aciklama": "Para alınır, bütçeye gelir ya da emanete; md. 72.",
+          "tuzak": "Makbuz kesmek yasal yapmaz."
+         }
+        },
+        {
+         "metin": "Para cezasını veren",
+         "sonuc": {
+          "baslik": "Üst yönetici",
+          "aciklama": "Aylık net ödemenin dörtte biri kesilir; md. 73.",
+          "tuzak": "Sayıştay vermez."
+         }
+        },
+        {
+         "metin": "Kamu zararında zamanaşımı",
+         "sonuc": {
+          "baslik": "10 yıl",
+          "aciklama": "İzleyen mali yıl başından; md. 74.",
+          "tuzak": "657'de disiplin cezası verme süresi 2 yıldır."
+         }
+        },
+        {
+         "metin": "Küçük alacağı silen",
+         "sonuc": {
+          "baslik": "Üst yönetici",
+          "aciklama": "Bütçe kanunundaki tutara kadar; md. 79.",
+          "tuzak": "Muhasebe yetkilisi silemez."
+         }
+        },
+        {
+         "metin": "İç Denetim Koordinasyon Kurulu",
+         "sonuc": {
+          "baslik": "Hazine ve Maliye Bakanlığına bağlı, 7 üye",
+          "aciklama": "Standartları belirler, iç denetçi eğitimini düzenler.",
+          "tuzak": "Sayıştay'a bağlı değildir."
+         }
+        },
+        {
+         "metin": "Muhasebe yetkilisi olma şartı",
+         "sonuc": {
+          "baslik": "4 yıllık lisans, 4 yıl deneyim, sertifika",
+          "aciklama": "Son 3 yılda olumsuz sicil yok; aylıktan kesme ve kademe durdurma almamış.",
+          "tuzak": "Kınama engel sayılmaz."
+         }
+        }
+       ]
+      }
      }
     ]
    }
@@ -12546,9 +12674,9 @@
         {
          "metin": "Sıfatı",
          "sonuc": {
-          "baslik": "İlde Devletin ve Cumhurbaşkanının temsilcisi; idari ve siyasi yürütme vasıtası",
-          "aciklama": "Her bakanlığın ildeki temsilcisi.",
-          "tuzak": "Yalnız İçişleri'nin temsilcisi değildir."
+          "baslik": "İlde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtası",
+          "aciklama": "2018'den beri md. 9; bakanlıkların ildeki teşkilatı valinin emrinde.",
+          "tuzak": "\"Hükümetin temsilcisi, siyasi yürütme\" eski metindir."
          }
         },
         {
@@ -12589,7 +12717,7 @@
      {
       "metin": "İl idare kurulu",
       "sonuc": {
-       "baslik": "Valinin başkanlığında; vali yardımcısı, hukuk işleri müdürü, defterdar, il müdürleri",
+       "baslik": "Valinin başkanlığında; hukuk işleri müdürü, defterdar, il müdürleri",
        "aciklama": "Toplantı yeter sayısı yarıdan bir fazla; eşitlikte başkanın tarafı.",
        "tuzak": "Belediye meclisi ile karıştırma."
       }
@@ -12597,8 +12725,8 @@
      {
       "metin": "Kaymakam",
       "sonuc": {
-       "baslik": "İlçede Devletin temsilcisi, valinin emri altında",
-       "aciklama": "Her bakanlığın ilçedeki temsilcisi; Cumhurbaşkanı kararıyla atanır.",
+       "baslik": "İlçe genel idaresinin başı; Cumhurbaşkanının idari yürütme vasıtası",
+       "aciklama": "Valinin emirlerini yürütür; Cumhurbaşkanı kararıyla atanır.",
        "tuzak": "Validen bağımsız değildir."
       }
      },
@@ -12665,6 +12793,110 @@
        "aciklama": "Sendika kuramaz ve üye olamaz.",
        "tuzak": "İlçe millî eğitim müdürü mülki amir değildir."
       }
+     },
+     {
+      "metin": "İşten el çektirme",
+      "sonraki": {
+       "soru": "Kim, kimi?",
+       "secenekler": [
+        {
+         "metin": "Vali",
+         "sonuc": {
+          "baslik": "Kendi sorumluluğunda; derhal bildirir",
+          "aciklama": "md. 16.",
+          "tuzak": "Kimsenin onayını aramaz."
+         }
+        },
+        {
+         "metin": "Kaymakam, şube başkanını",
+         "sonuc": {
+          "baslik": "Valinin muvafakatiyle",
+          "aciklama": "md. 31/D.",
+          "tuzak": "Kendiliğinden değil."
+         }
+        },
+        {
+         "metin": "Kaymakam, diğer memuru",
+         "sonuc": {
+          "baslik": "Kendiliğinden (re'sen)",
+          "aciklama": "md. 31/D.",
+          "tuzak": "Vali onayı aranmaz."
+         }
+        }
+       ]
+      }
+     },
+     {
+      "metin": "Toplantılar",
+      "sonraki": {
+       "soru": "Hangi toplantı?",
+       "secenekler": [
+        {
+         "metin": "Vali ve şube başkanları",
+         "sonuc": {
+          "baslik": "Yılda en az dört",
+          "aciklama": "md. 24; kararlar bütün şubeler için mecburi.",
+          "tuzak": "Yılda bir değil."
+         }
+        },
+        {
+         "metin": "Vali ve kaymakamlar",
+         "sonuc": {
+          "baslik": "Yılda bir",
+          "aciklama": "md. 25.",
+          "tuzak": "Dört değil."
+         }
+        },
+        {
+         "metin": "Kaymakam ve şube başkanları, belediye, odalar",
+         "sonuc": {
+          "baslik": "Gerek gördükçe",
+          "aciklama": "Gelmemek vazifeden kaçınma; kararlar valiye.",
+          "tuzak": "İsteğe bağlı değil."
+         }
+        }
+       ]
+      }
+     },
+     {
+      "metin": "Yazışma",
+      "sonraki": {
+       "soru": "Kim nasıl yazışır?",
+       "secenekler": [
+        {
+         "metin": "Bakanlık ve il",
+         "sonuc": {
+          "baslik": "Doğrudan valilik",
+          "aciklama": "md. 9/B; hesap ve teknik işte \"vali adına\" imza.",
+          "tuzak": "Şube başkanına doğrudan değil."
+         }
+        },
+        {
+         "metin": "Kaymakam ve bakanlık",
+         "sonuc": {
+          "baslik": "Olağanüstü hâlde doğrudan",
+          "aciklama": "Valiye bilgi verir; normalde valiyle yazışır.",
+          "tuzak": "Her zaman doğrudan değil."
+         }
+        },
+        {
+         "metin": "Muhtar, belediye başkanı",
+         "sonuc": {
+          "baslik": "Kaymakamlık aracılığıyla",
+          "aciklama": "md. 35.",
+          "tuzak": "Doğrudan bakanlığa değil."
+         }
+        }
+       ]
+      }
+     },
+     {
+      "metin": "Valinin kararına aykırılık",
+      "sonuc": {
+       "baslik": "Toplumsal olayda 3 ay–1 yıl hapis",
+       "aciklama": "md. 66; diğer hâllerde Kabahatler Kanunu md. 32.",
+       "tuzak": "Yalnız para cezası değil."
+      }
      }
     ]
    }
@@ -12695,7 +12927,7 @@
          "sonuc": {
           "baslik": "Evet, MEB",
           "aciklama": "Okul öncesinden hayat boyu öğrenmeye.",
-          "tuzak": "Kitap onayı Talim ve Terbiye Kurulundadır."
+          "tuzak": "Kitapları Talim ve Terbiye Kurulu inceler."
          }
         },
         {
@@ -12723,11 +12955,11 @@
        "soru": "Hangisi?",
        "secenekler": [
         {
-         "metin": "Bilimsel danışma ve karar organı",
+         "metin": "Bilimsel danışma ve inceleme organı",
          "sonuc": {
           "baslik": "Talim ve Terbiye Kurulu",
-          "aciklama": "Program, kitap, materyali karara bağlar; başkanlık olarak örgütlü.",
-          "tuzak": "Kararları tavsiye değil, karardır."
+          "aciklama": "Program ve kitapları inceler, görüşünü Bakana sunar; başkanlık olarak örgütlü.",
+          "tuzak": "\"Danışma ve karar organı\" eski metindir."
          }
         },
         {
@@ -12781,16 +13013,16 @@
         {
          "metin": "Personel atama",
          "sonuc": {
-          "baslik": "İnsan Kaynakları GM",
-          "aciklama": "Yardımcı birim.",
-          "tuzak": "Öğretmen Yetiştirme GM değildir."
+          "baslik": "Personel GM",
+          "aciklama": "Öğretmen adaylarının Akademiye alınma işleri de onda.",
+          "tuzak": "Öğretmen Yetiştirme GM 2024'te kapatıldı."
          }
         },
         {
-         "metin": "Maarif müfettişleri",
+         "metin": "Bakanlık müfettişleri",
          "sonuc": {
-          "baslik": "Rehberlik ve denetimle ilgili başkanlık",
-          "aciklama": "Denetim birimi.",
+          "baslik": "Teftiş Kurulu Başkanlığı",
+          "aciklama": "Bakanın emri ya da onayıyla çalışır.",
           "tuzak": "Hukuk Hizmetleri değildir."
          }
         }
@@ -15613,6 +15845,292 @@
           "baslik": "Balkan Antantı, Sadabat Paktı",
           "aciklama": "Bölgesel güvenlik arandı.",
           "tuzak": "Sadabat Orta Doğu, Balkan Antantı Balkanlar içindir."
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ink-b13",
+   "ad": "II. Dünya Savaşı ve çok partili hayat",
+   "kod": "İNK",
+   "bolum": "ink-b13",
+   "kok": {
+    "soru": "Soru hangi konuyu soruyor?",
+    "secenekler": [
+     {
+      "metin": "Savaşın olayları",
+      "sonraki": {
+       "soru": "Olay ne yaptı?",
+       "secenekler": [
+        {
+         "metin": "Savaşı başlattı",
+         "sonuc": {
+          "baslik": "Polonya'nın işgali (1 Eylül 1939)",
+          "aciklama": "Almanya saldırdı.",
+          "tuzak": "Pearl Harbor savaşı başlatmadı, ABD'yi savaşa soktu."
+         }
+        },
+        {
+         "metin": "ABD'yi savaşa soktu",
+         "sonuc": {
+          "baslik": "Pearl Harbor (7 Aralık 1941)",
+          "aciklama": "Japonya saldırdı.",
+          "tuzak": "Normandiya 1944'tedir."
+         }
+        }
+       ]
+      }
+     },
+     {
+      "metin": "Türkiye'nin görüşmeleri",
+      "sonraki": {
+       "soru": "Masada kim var?",
+       "secenekler": [
+        {
+         "metin": "İnönü ve Churchill",
+         "sonuc": {
+          "baslik": "Adana Görüşmesi (Ocak 1943)",
+          "aciklama": "İki kişi.",
+          "tuzak": "Roosevelt varsa Adana değildir."
+         }
+        },
+        {
+         "metin": "İnönü, Churchill, Roosevelt",
+         "sonuc": {
+          "baslik": "Kahire Konferansı (Aralık 1943)",
+          "aciklama": "Üç kişi.",
+          "tuzak": "Yalta'ya Türkiye katılmadı."
+         }
+        }
+       ]
+      }
+     },
+     {
+      "metin": "Savaş ilanı",
+      "sonuc": {
+       "baslik": "23 Şubat 1945, BM'ye kurucu üyelik için",
+       "aciklama": "Almanya ve Japonya'ya; fiilen savaşılmadı.",
+       "tuzak": "Toprak kazanmak için değildir."
+      }
+     },
+     {
+      "metin": "Savaş ekonomisi",
+      "sonraki": {
+       "soru": "Ne aranıyor?",
+       "secenekler": [
+        {
+         "metin": "Müdahale yetkisi, karaborsa",
+         "sonuc": {
+          "baslik": "Millî Korunma Kanunu (1940)",
+          "aciklama": "Ekmek karnesi bu dönemdedir.",
+          "tuzak": "Teşvik-i Sanayi 1927'dir."
+         }
+        },
+        {
+         "metin": "Çiftçinin ürününden vergi",
+         "sonuc": {
+          "baslik": "Toprak Mahsulleri Vergisi (1943)",
+          "aciklama": "Varlık Vergisi 1942'dir.",
+          "tuzak": "Aşar 1925'te kaldırıldı."
+         }
+        }
+       ]
+      }
+     },
+     {
+      "metin": "Çok partili hayat",
+      "sonraki": {
+       "soru": "Ne soruluyor?",
+       "secenekler": [
+        {
+         "metin": "Savaş sonrasının ilk partisi",
+         "sonuc": {
+          "baslik": "Millî Kalkınma Partisi (1945)",
+          "aciklama": "Nuri Demirağ kurdu.",
+          "tuzak": "Demokrat Parti 1946'dadır."
+         }
+        },
+        {
+         "metin": "Açık oy, gizli sayım",
+         "sonuc": {
+          "baslik": "1946 seçimi",
+          "aciklama": "CHP kazandı.",
+          "tuzak": "1950'de tam tersi."
+         }
+        },
+        {
+         "metin": "Gizli oy, açık sayım",
+         "sonuc": {
+          "baslik": "1950 seçimi",
+          "aciklama": "Demokrat Parti iktidar oldu.",
+          "tuzak": "Kuruluşu 1946, iktidarı 1950."
+         }
+        }
+       ]
+      }
+     },
+     {
+      "metin": "Yardımlar",
+      "sonraki": {
+       "soru": "Yardımın türü ne?",
+       "secenekler": [
+        {
+         "metin": "Askerî",
+         "sonuc": {
+          "baslik": "Truman Doktrini (1947)",
+          "aciklama": "Türkiye ve Yunanistan.",
+          "tuzak": "Marshall değildir."
+         }
+        },
+        {
+         "metin": "Ekonomik",
+         "sonuc": {
+          "baslik": "Marshall Planı (1948)",
+          "aciklama": "Avrupa ülkeleri.",
+          "tuzak": "Truman değildir."
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ink-b14",
+   "ad": "Soğuk Savaş'tan bugüne Türkiye",
+   "kod": "İNK",
+   "bolum": "ink-b14",
+   "kok": {
+    "soru": "Soru hangi konuyu soruyor?",
+    "secenekler": [
+     {
+      "metin": "Paktlar",
+      "sonraki": {
+       "soru": "Hangi üye dikkat çekiyor?",
+       "secenekler": [
+        {
+         "metin": "Yugoslavya",
+         "sonuc": {
+          "baslik": "Balkan Paktı (1953-1954)",
+          "aciklama": "Türkiye ve Yunanistan ile.",
+          "tuzak": "Romanya varsa 1934 Balkan Antantı'dır."
+         }
+        },
+        {
+         "metin": "Irak, Pakistan, İngiltere",
+         "sonuc": {
+          "baslik": "Bağdat Paktı (1955)",
+          "aciklama": "Irak ayrılınca CENTO oldu.",
+          "tuzak": "Afganistan varsa 1937 Sadabat'tır."
+         }
+        },
+        {
+         "metin": "Yunanistan ile aynı gün üyelik",
+         "sonuc": {
+          "baslik": "NATO (18 Şubat 1952)",
+          "aciklama": "Kuruluşu 1949.",
+          "tuzak": "Kuruluş yılıyla karıştırma."
+         }
+        }
+       ]
+      }
+     },
+     {
+      "metin": "Kıbrıs",
+      "sonraki": {
+       "soru": "Hangi yıl ya da olay?",
+       "secenekler": [
+        {
+         "metin": "Garantörlüğün kaynağı",
+         "sonuc": {
+          "baslik": "Zürih ve Londra (1959)",
+          "aciklama": "Türkiye, Yunanistan, İngiltere.",
+          "tuzak": "ABD garantör değildir."
+         }
+        },
+        {
+         "metin": "Barış Harekâtı",
+         "sonuc": {
+          "baslik": "20 Temmuz 1974",
+          "aciklama": "EOKA darbesi üzerine.",
+          "tuzak": "KKTC bu yıl kurulmadı."
+         }
+        },
+        {
+         "metin": "KKTC'nin ilanı",
+         "sonuc": {
+          "baslik": "15 Kasım 1983",
+          "aciklama": "İlk Cumhurbaşkanı Rauf Denktaş.",
+          "tuzak": "1975 federe devletin yılıdır."
+         }
+        }
+       ]
+      }
+     },
+     {
+      "metin": "Darbe ve muhtıra",
+      "sonraki": {
+       "soru": "Sonucu ne oldu?",
+       "secenekler": [
+        {
+         "metin": "1961 Anayasası, Anayasa Mahkemesi",
+         "sonuc": {
+          "baslik": "27 Mayıs 1960",
+          "aciklama": "Senato ve DPT de geldi.",
+          "tuzak": "Mahkeme 1982 ile gelmedi."
+         }
+        },
+        {
+         "metin": "Hükûmet istifa etti, Meclis açık",
+         "sonuc": {
+          "baslik": "12 Mart 1971 muhtırası",
+          "aciklama": "Uyarıdır.",
+          "tuzak": "Meclisi kapatan 1980'dir."
+         }
+        },
+        {
+         "metin": "Meclis ve partiler kapatıldı",
+         "sonuc": {
+          "baslik": "12 Eylül 1980",
+          "aciklama": "Ardından 1982 Anayasası.",
+          "tuzak": "24 Ocak 1980 ekonomi kararıdır."
+         }
+        }
+       ]
+      }
+     },
+     {
+      "metin": "Ankara Antlaşmaları",
+      "sonraki": {
+       "soru": "Hangi yıl?",
+       "secenekler": [
+        {
+         "metin": "1921",
+         "sonuc": {
+          "baslik": "Fransa, güney cephesi",
+          "aciklama": "Sakarya'dan sonra.",
+          "tuzak": "Musul değildir."
+         }
+        },
+        {
+         "metin": "1926",
+         "sonuc": {
+          "baslik": "İngiltere, Musul",
+          "aciklama": "Musul Irak'a bırakıldı.",
+          "tuzak": "Avrupa ile ilgisi yoktur."
+         }
+        },
+        {
+         "metin": "1963",
+         "sonuc": {
+          "baslik": "AET ile ortaklık",
+          "aciklama": "Avrupa yolunun başlangıcı.",
+          "tuzak": "Gümrük Birliği 1996'dır."
          }
         }
        ]
