@@ -1,291 +1,1302 @@
 {
  "konu": "eb-b1",
  "ad": "Klasik Yönetim Kuramları",
- "alt": "10 anlatım, 22 çatal.",
+ "alt": "Taylor, Fayol, Weber, Gulick-Urwick: her ilke ve özellik.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Klasik Kuramın Genel Özellikleri",
-   "alt": "Bilimsel Yönetim: Frederick W. Taylor",
+   "id": "kisa",
+   "ad": "Kısa yol: dört isim",
+   "alt": "Kim neye bakar?",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q17",
-     "olay": "Klasik yönetim kuramları, Hawthorne araştırmalarından sonra özellikle neoklasik kuramcılar tarafından eleştirilmiştir.",
-     "soru": "Bu kuramlara yöneltilen temel eleştiri hangisidir?",
-     "dogru": "İnsan faktörünü ve informal yapıyı ihmal etmeleri",
-     "yanlis": "İnsan faktörünü abartıp yapıyı ihmal etmeleri",
-     "dogruSolda": false,
-     "tabela": "Klasik Kuramın Genel",
-     "aciklama": "Klasik kuramlar verimliliğe odaklanır; eleştiri insanı ve informal yapıyı ihmal etmeleri, örgütü kapalı sistem görmeleridir.",
-     "yanlisNeden": "Tersine çevrildi: Bu, neoklasik kurama yöneltilen eleştiridir.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Klasik kuramlar insanı ekonomik varlık sayar; verimlilik ve biçimsel yapı için Taylor iş düzeyine, Fayol üst yönetime, Weber bürokrasiye bakar.",
-      "**Klasik Kuramın Genel Özellikleri**\n\nKlasik yönetim kuramları 19. yüzyıl sonu ile 20. yüzyıl başında, sanayileşmenin etkisiyle ortaya çıktı. Ortak noktaları: örgütü **kapalı bir sistem** olarak görmeleri, **verimlilik** ve **biçimsel yapıya** odaklanmaları, insanı **ekonomik varlık** (\"rasyonel-ekonomik insan\") kabul etmeleridir. **İnsan faktörünü ihmal ettikleri** için eleştirilir."
-     ]
-    },
-    {
-     "id": "q01",
-     "olay": "Seviye: evet\nBir fabrikada yöneticiler işçilerin her hareketini kronometreyle ölçmüş, gereksiz hareketleri ayıklayarak işin standart bir yapılış biçimini belirlemiş ve verimi artıran işçilere parça başı ücret ödemeye başlamıştır.",
-     "soru": "Bu uygulamalar aşağıdaki yönetim yaklaşımlarından hangisine dayanmaktadır?",
-     "dogru": "Bilimsel yönetim",
-     "yanlis": "Bürokrasi kuramı",
-     "dogruSolda": true,
-     "tabela": "Bilimsel yönetim",
-     "aciklama": "Zaman ve hareket etüdü Taylor'ın bilimsel yönetim yaklaşımının temel aracıdır.",
-     "yanlisNeden": "Bürokrasi Weber'in hiyerarşi ve yazılı kurallara dayalı modelidir.",
-     "anlat": [
-      "**Bilimsel Yönetim: Frederick W. Taylor**\n\n• Amaç **iş düzeyinde verimliliği** artırmaktır; \"her işin en iyi tek bir yolu vardır.\"\n• **Zaman ve hareket etüdü**, işin standartlaştırılması, işçinin bilimsel seçimi ve eğitimi, **parça başı ücret**.\n• Planlama ile uygulamanın ayrılması: düşünen yönetim, uygulayan işçi.\n• Katkıda bulunanlar: Gilbreth'ler (hareket etüdü), Gantt (Gantt şeması)."
-     ]
-    },
-    {
-     "id": "q09",
-     "olay": "Bir okul müdürü, sınav evraklarının hazırlanmasında her öğretmenin aynı adımları aynı sırayla izlemesini istemekte ve bunun işi yapmanın tek ve en iyi yolu olduğunu savunmaktadır.",
-     "soru": "Bu müdürün anlayışı aşağıdaki yaklaşımlardan hangisiyle örtüşmektedir?",
-     "dogru": "Bilimsel yönetim",
-     "yanlis": "Sistem yaklaşımı",
-     "dogruSolda": false,
-     "tabela": "Bilimsel yönetim",
-     "aciklama": "Tek en iyi yol arayışı Taylor'ın bilimsel yönetimine aittir. Durumsallık yaklaşımı tek en iyi yol olmadığını savunur.",
-     "yanlisNeden": "Sistem yaklaşımı örgütü açık sistem olarak görür."
-    },
-    {
-     "id": "q14",
-     "olay": "Bir okul müdürü, kayıt işlemlerinde her aşamanın ne kadar sürdüğünü ölçtürmüş, gereksiz adımları çıkararak işlemi herkesin aynı biçimde uyguladığı standart bir sürece dönüştürmüştür.",
-     "soru": "Bu müdürün uygulaması hangisinin anlayışını yansıtmaktadır?",
-     "dogru": "Taylor'ın bilimsel yönetimi",
-     "yanlis": "Fayol'un yönetim süreci",
-     "dogruSolda": true,
-     "tabela": "Taylor'ın bilimsel yönetimi",
-     "aciklama": "Fayol yönetimin süreçlerini anlatır; zaman ve hareket etüdü, işin en iyi yolu Taylor'ın bilimsel yönetimidir.",
-     "yanlisNeden": "Aynı dönemden kuramcı: Fayol yönetimin süreçlerini ve ilkelerini anlatır; iş düzeyine inmez."
-    },
-    {
-     "id": "q18",
-     "olay": "Bir okul müdürü, öğretmenlerin ders hazırlık sürelerini dakika dakika ölçüp her ders için \"en iyi tek yöntemi\" belirlemeye ve herkesin bu yöntemi uygulamasına karar vermiştir.",
-     "soru": "Müdürün bu yaklaşımı aşağıdaki kuramcılardan hangisinin görüşlerini en çok yansıtır?",
-     "dogru": "Frederick Taylor",
-     "yanlis": "Chester Barnard",
-     "dogruSolda": true,
-     "tabela": "Frederick Taylor",
-     "aciklama": "Zaman-hareket etüdü ve \"her işin en iyi tek yolu\" Taylor'ın bilimsel yönetimidir. Fayol yönetime üst kademe gözüyle, Weber örgüt yapısına bakar."
-    },
-    {
-     "id": "q23",
-     "olay": "\"Her işin en iyi tek bir yolu vardır.\" görüşüyle tanınan kuramcı hangisidir?",
-     "soru": "",
+     "id": "k1",
+     "olay": "Müdür, her derse giriş işinin saniye saniye nasıl yapılacağını ölçtürdü.",
+     "soru": "Bu kimin yaklaşımı?",
      "dogru": "Taylor",
-     "yanlis": "Gulick",
+     "yanlis": "Fayol",
      "dogruSolda": true,
      "tabela": "Taylor",
-     "aciklama": "Bilimsel yönetim kuramının kurucusu Taylor, her işin en iyi tek bir yolu olduğunu savundu."
-    },
-    {
-     "id": "q25",
-     "olay": "Taylor'ın bilimsel yönetim anlayışında, işin nasıl yapılacağına ilişkin kararlar ile işin fiilen yapılması birbirinden ayrılmıştır.",
-     "soru": "Taylor'a göre iş ve sorumluluk hangisinde belirtildiği gibi bölüşülür?",
-     "dogru": "Planlama yönetime, uygulama işçiye aittir",
-     "yanlis": "Planlama ve uygulama işçiye aittir",
-     "dogruSolda": true,
-     "tabela": "Bilimsel Yönetim: Frederick",
-     "aciklama": "Taylor'a göre yönetim işi planlar, işçi uygular; sorumluluk ikisi arasında bölüşülür.",
-     "yanlisNeden": "İkisi de işçiye ait değildir."
-    }
-   ]
-  },
-  {
-   "id": "y2",
-   "ad": "2. Yönetim Süreci: Henri Fayol",
-   "alt": "Bürokrasi: Max Weber",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q03",
-     "olay": "Bir okulda bir öğretmen, aynı konuda hem müdür yardımcısından hem de zümre başkanından birbiriyle çelişen talimatlar almakta ve hangisini uygulayacağını bilememektedir.",
-     "soru": "Bu durum Fayol'un aşağıdaki yönetim ilkelerinden hangisine aykırıdır?",
-     "dogru": "Emir-komuta birliği",
-     "yanlis": "Yönetim birliği",
-     "dogruSolda": false,
-     "tabela": "Emir-komuta birliği",
-     "aciklama": "Emir-komuta birliği, bir çalışanın yalnız bir amirden emir almasıdır.",
-     "yanlisNeden": "Yönetim birliği aynı amaçlı faaliyetlerin tek plan ve tek yönetici altında toplanmasıdır.",
+     "aciklama": "Taylor iş düzeyine, işin en iyi yoluna bakar.",
+     "yanlisNeden": "Fayol işçiye değil, üst yöneticiye bakar.",
      "anlat": [
-      "**Yönetim Süreci: Henri Fayol**\n\nYönetime **üst kademe yöneticisi** gözüyle bakar; yönetimi evrensel bir süreç olarak tanımlar. **14 yönetim ilkesi** geliştirmiştir:\n• İş bölümü, yetki ve sorumluluk, disiplin, **emir birliği**, **yönetim birliği**, kişisel çıkarların genel çıkara bağlılığı, personelin ücretlendirilmesi, merkezîleşme, **hiyerarşi (basamaklar zinciri)**, düzen, eşitlik, personelin görevde kalıcılığı, girişimcilik (inisiyatif), **birlik ruhu**.",
-      "**Yönetim Süreci: Henri Fayol**\n\n**İki \"birlik\" ilkesi** **Emir birliği:** Her çalışan yalnızca **bir amirden** emir alır. **Yönetim birliği:** Aynı amaca yönelik faaliyetler **tek bir plan ve tek bir yönetici** altında toplanır."
+      "**Klasik kuramların dört ismi:**\n• **Taylor:** iş düzeyi, verimlilik (bilimsel yönetim)\n• **Fayol:** üst kademe, yönetim süreci, 14 ilke\n• **Weber:** bürokrasi, ideal örgüt\n• **Gulick ve Urwick:** POSDCORB, denetim alanı"
      ]
     },
     {
-     "id": "q04",
-     "olay": "Bir ilçede okulların yaz okulu, telafi ve yetiştirme kursu gibi aynı amaca yönelik bütün çalışmaları tek bir eylem planında birleştirilmiş ve tek bir koordinatörün yönetimine verilmiştir.",
-     "soru": "Bu uygulama Fayol'un aşağıdaki ilkelerinden hangisiyle açıklanabilir?",
-     "dogru": "Yönetim birliği",
-     "yanlis": "Emir-komuta birliği",
-     "dogruSolda": true,
-     "tabela": "Yönetim birliği",
-     "aciklama": "Bu tanım yönetim birliğidir. Emir-komuta birliği ise kişiyle ilgilidir: bir çalışan, bir amir.",
-     "yanlisNeden": "Emir-komuta birliği çalışan-amir ilişkisidir."
-    },
-    {
-     "id": "q15",
-     "olay": "Bir okulda her öğretmenin yalnızca bağlı olduğu müdür yardımcısından talimat alması, diğer yöneticilerin öğretmenlere doğrudan görev vermemesi kuralı getirilmiştir.",
-     "soru": "Bu kural aşağıdaki yönetim ilkelerinden hangisinin gereğidir?",
-     "dogru": "Emir birliği",
-     "yanlis": "Yönetim birliği",
-     "dogruSolda": false,
-     "tabela": "Emir birliği",
-     "aciklama": "Yönetim birliği aynı amaca yönelik işlerin tek plan ve tek yönetici altında toplanmasıdır; tek amirden emir almak emir birliğidir.",
-     "yanlisNeden": "Ortak kelime tuzağı: \"Birlik\" kelimesi ortak; yönetim birliği aynı amaçlı işlerin tek plan altında toplanmasıdır."
-    },
-    {
-     "id": "q19",
-     "olay": "Bir okulda bir öğretmene aynı gün hem müdür yardımcısı hem de zümre başkanı birbiriyle çelişen iki ayrı talimat vermiş, öğretmen ne yapacağını bilememiştir.",
-     "soru": "Bu durum Fayol'un aşağıdaki yönetim ilkelerinden hangisinin ihlalidir?",
-     "dogru": "Emir birliği",
-     "yanlis": "Yönetim birliği",
-     "dogruSolda": true,
-     "tabela": "Emir birliği",
-     "aciklama": "Emir birliği \"her çalışan tek amirden emir alır\" demektir. Yönetim birliği ise aynı amaçlı işlerin tek plan ve tek yönetici altında toplanmasıdır."
-    },
-    {
-     "id": "q08",
-     "olay": "Max Weber'in ideal bürokrasi modeline göre hangisi bürokratik örgütün özelliklerinden biri değildir?",
-     "soru": "",
-     "dogru": "Kişisel ve duygusal ilişkiler",
-     "yanlis": "Liyakate dayalı kariyer",
-     "dogruSolda": false,
-     "tabela": "Bürokrasi: Max Weber",
-     "aciklama": "Bürokraside ilişkiler kişisel değildir, nesneldir; kurallar herkese aynı uygulanır.",
-     "yanlisNeden": "Liyakat bürokratik özelliktir.",
-     "anlat": [
-      "**Bürokrasi: Max Weber**\n\nWeber, ideal örgüt modeli olarak **bürokrasiyi** tanımladı. Bürokrasinin özellikleri:\n• **Hiyerarşi** (yetki basamakları), **iş bölümü ve uzmanlaşma**, **yazılı kurallar**, **kişisel olmayan (gayrişahsi) ilişkiler**, **liyakate** dayalı atama ve yükselme, kayıtların yazılı tutulması, örgüt ile kişisel mülkiyetin ayrılması."
-     ]
-    },
-    {
-     "id": "q07",
-     "olay": "Weber'e göre bürokratik bir örgütte yöneticinin emirlerine uyulmasının temel dayanağı onun kişisel özellikleri ya da gelenekler değil, yasalarla belirlenmiş makamıdır.",
-     "soru": "Bu açıklama Weber'in aşağıdaki otorite türlerinden hangisini tanımlamaktadır?",
-     "dogru": "Yasal-ussal otorite",
-     "yanlis": "Geleneksel otorite",
-     "dogruSolda": true,
-     "tabela": "Yasal-ussal otorite",
-     "aciklama": "Bürokrasi kurallara ve yasalara dayanan yasal-ussal otoritenin örgütlenme biçimidir.",
-     "yanlisNeden": "Geleneksel otorite gelenek ve göreneklere dayanır.",
-     "anlat": [
-      "**Bürokrasi: Max Weber**\n\n• Weber'e göre **otorite** üç türlüdür: **geleneksel**, **karizmatik**, **yasal-ussal (rasyonel)**. Bürokrasi yasal-ussal otoriteye dayanır.\n• Bürokrasinin olumsuz sonuçları (**bürokratik aksaklıklar**): kırtasiyecilik, katılık, araçların amaç hâline gelmesi (Merton)."
-     ]
-    },
-    {
-     "id": "q10",
-     "olay": "Bir okulda öğretmenler, müdürün makamından ya da okulun geleneklerinden çok onun olağanüstü kişisel özelliklerine, vizyonuna ve etkileyiciliğine bağlılık duymaktadır.",
-     "soru": "Weber'e göre bu müdürün dayandığı otorite türü hangisidir?",
-     "dogru": "Karizmatik otorite",
-     "yanlis": "Geleneksel otorite",
-     "dogruSolda": false,
-     "tabela": "Karizmatik otorite",
-     "aciklama": "Weber'e göre karizmatik otorite liderin olağanüstü kişisel niteliklerine duyulan bağlılığa dayanır.",
-     "yanlisNeden": "Geleneksel otorite geleneklere dayanır."
-    },
-    {
-     "id": "q13",
-     "olay": "I. Fayol - Yönetim süreci ve 14 ilke\nII. Weber - Bürokrasi ve otorite türleri\nIII. Taylor - Hawthorne araştırmaları",
-     "soru": "Yukarıdaki eşleştirmelerden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": true,
-     "tabela": "Bürokrasi: Max Weber",
-     "aciklama": "III yanlıştır: Hawthorne araştırmaları Elton Mayo ve arkadaşlarına aittir ve neoklasik kuramın başlangıcıdır.",
-     "yanlisNeden": "II de doğrudur."
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Bürokrasi: Max Weber",
-   "alt": "Gulick ve Urwick, Sık sorulan iki ayrıntı",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q16",
-     "olay": "Bir okulda öğretmenlerin müdürün kararlarına uymasının nedeni, bu kararların mevzuata dayanması ve müdürün yasal yollarla göreve atanmış olmasıdır.",
-     "soru": "Weber'e göre bu durum aşağıdaki otorite türlerinden hangisine örnektir?",
-     "dogru": "Yasal-ussal (rasyonel) otorite",
-     "yanlis": "Geleneksel ve yasal otoritenin bileşimi",
-     "dogruSolda": true,
-     "tabela": "Bürokrasi: Max Weber",
-     "aciklama": "Karizmatik otorite liderin kişisel çekiciliğine dayanır; bürokrasi kurallara dayanan yasal-ussal otoriteye dayanır.",
-     "yanlisNeden": "İki tür birleştirildi: Weber bürokrasiyi saf yasal-ussal otoriteye bağlar."
-    },
-    {
-     "id": "q20",
-     "olay": "I. Yazılı kurallar\nII. Kişisel olmayan (gayrişahsi) ilişkiler\nIII. Liyakate dayalı atama ve yükselme\nIV. Karizmatik otoriteye dayanma",
-     "soru": "Yukarıdakilerden hangileri Weber'in bürokrasi modelinin özelliklerindendir?",
-     "dogru": "I, II ve III",
-     "yanlis": "I, III ve IV",
-     "dogruSolda": true,
-     "tabela": "Bürokrasi: Max Weber",
-     "aciklama": "Bürokrasi yasal-ussal (rasyonel) otoriteye dayanır, karizmatik otoriteye değil."
-    },
-    {
-     "id": "q21",
-     "olay": "Bir vatandaş, okuldan basit bir belge almak için yedi ayrı masaya imza için gönderiliyor; görevliler kurala uymayı işin amacından daha önemli görüyor.",
-     "soru": "Bürokraside araçların amaç hâline gelmesini vurgulayan düşünür hangisidir?",
-     "dogru": "Merton",
+     "id": "k2",
+     "olay": "Müdür, okulu yöneten kişinin uyacağı genel ilkeleri yazdı.",
+     "soru": "Bu kimin yaklaşımı?",
+     "dogru": "Fayol",
      "yanlis": "Taylor",
      "dogruSolda": false,
-     "tabela": "Merton",
-     "aciklama": "Bürokrasiyi tanımlayan Weber'dir; bürokratik aksaklıkları, özellikle araçların amaçlaşmasını vurgulayan Merton'dur."
+     "tabela": "Fayol",
+     "aciklama": "Fayol yönetime üst kademe gözüyle bakar ve 14 ilke koyar.",
+     "yanlisNeden": "Taylor yöneticiyi değil, işi ölçer."
     },
     {
-     "id": "q22",
-     "olay": "Weber'e göre bürokratik örgütün dayandığı otorite türü hangisidir?",
-     "soru": "",
-     "dogru": "Yasal-ussal (rasyonel) otorite",
-     "yanlis": "Ödüllendirici otorite",
+     "id": "k3",
+     "olay": "Müdür, her işi yazılı kurala ve yetki basamaklarına bağladı.",
+     "soru": "Bu kimin yaklaşımı?",
+     "dogru": "Weber",
+     "yanlis": "Gulick ve Urwick",
      "dogruSolda": true,
-     "tabela": "Bürokrasi: Max Weber",
-     "aciklama": "Weber otoriteyi geleneksel, karizmatik ve yasal-ussal olarak üçe ayırır; bürokrasi yasal-ussal otoriteye dayanır."
+     "tabela": "Weber",
+     "aciklama": "Yazılı kural ve hiyerarşi Weber'in bürokrasisidir.",
+     "yanlisNeden": "Gulick ve Urwick yönetim görevlerini (POSDCORB) sıralar."
     },
     {
-     "id": "q24",
-     "olay": "Weber'e göre bürokrasi hangi otorite türüne dayanır?",
-     "soru": "",
-     "dogru": "Yasal-ussal otorite",
-     "yanlis": "Geleneksel otorite",
+     "id": "k4",
+     "olay": "Müdür, bir yöneticinin en fazla kaç kişiyi etkili yönetebileceğini hesapladı.",
+     "soru": "Bu kimin kavramı?",
+     "dogru": "Gulick ve Urwick",
+     "yanlis": "Weber",
      "dogruSolda": false,
-     "tabela": "Yasal-ussal otorite",
-     "aciklama": "Bürokrasi yazılı kurallara dayanan yasal-ussal otoriteye dayanır."
-    },
+     "tabela": "Gulick ve Urwick",
+     "aciklama": "Denetim alanı (kontrol genişliği) Gulick ve Urwick'indir.",
+     "yanlisNeden": "Weber otorite ve bürokrasiyle anılır."
+    }
+   ]
+  },
+  {
+   "id": "ortak",
+   "ad": "Ortak yanlar yolu",
+   "alt": "Klasik kuramın beş özelliği",
+   "varis": "Okul",
+   "duraklar": [
     {
-     "id": "q12",
-     "olay": "Klasik yönetim kuramları örgütü; parçaları önceden belirlenmiş görevleri yerine getiren, insanı bir dişli gibi gören ve verimliliği esas alan bir yapı olarak ele alır.",
-     "soru": "Bu bakış açısı aşağıdaki benzetmelerden hangisiyle en iyi şekilde ifade edilir?",
-     "dogru": "Bir makine",
-     "yanlis": "Bir pazar",
-     "dogruSolda": false,
-     "tabela": "Bir makine",
-     "aciklama": "Klasik kuram örgütü verimlilik, iş bölümü ve kurallarla işleyen bir makine gibi görür.",
-     "yanlisNeden": "Pazar benzetmesi klasik kurama ait değildir.",
+     "id": "o1",
+     "olay": "Müdür, velilerin ve çevrenin okula etkisini hiç hesaba katmadı.",
+     "soru": "Klasik kuramın hangi özelliği?",
+     "dogru": "Kapalı sistem",
+     "yanlis": "Açık sistem",
+     "dogruSolda": true,
+     "tabela": "Kapalı sistem",
+     "aciklama": "Klasik kuram örgütü kapalı sistem sayar.",
+     "yanlisNeden": "Çevreyle etkileşimi esas alan açık sistem, sistem yaklaşımıdır.",
      "anlat": [
-      "**Gulick ve Urwick**\n\n• **POSDCORB** ile yönetim süreçlerini açıkladılar.\n• **Denetim alanı (kontrol genişliği):** Bir yöneticinin etkili biçimde yönetebileceği astların sınırlı olduğunu vurguladılar.",
-      "**Sık sorulan iki ayrıntı**\n\n• **Makine benzetmesi:** Klasik kuram örgütü bir **makine** gibi görür; insan bu makinenin bir **dişlisi**dir. Verimlilik, iş bölümü ve kurallar esastır. (Sistem yaklaşımı ise örgütü **canlı bir organizmaya** benzetir.)"
+      "**Klasik kuramlar** 19. yüzyıl sonu ile 20. yüzyıl başında, **sanayileşmenin** etkisiyle doğdu.\n\nOrtak özellikleri:\n• **Kapalı sistem:** örgüt çevreden etkilenmeyen bir yapı sayılır.\n• **Verimlilik:** asıl amaç daha çok ve daha hızlı üretmektir."
      ]
     },
     {
-     "id": "q05",
-     "olay": "Bir okulda deprem tatbikatı sırasında aynı düzeydeki iki müdür yardımcısı, hiyerarşik yolu izlemeden doğrudan birbiriyle iletişim kurarak sorunu hızla çözmüştür.",
-     "soru": "Fayol'a göre aynı düzeydeki birimler arasında kurulan bu doğrudan iletişim hangisiyle adlandırılır?",
+     "id": "o2",
+     "olay": "Müdürün tek ölçütü, öğretmen başına daha çok ders ve daha çok çıktıydı.",
+     "soru": "Klasik kuramın hangi özelliği?",
+     "dogru": "Verimlilik",
+     "yanlis": "İnsan ilişkileri",
+     "dogruSolda": false,
+     "tabela": "Verimlilik",
+     "aciklama": "Klasik kuramların ortak hedefi verimliliktir.",
+     "yanlisNeden": "İnsan ilişkileri neoklasik kuramın konusudur."
+    },
+    {
+     "id": "o3",
+     "olay": "Müdür, öğretmenler arasındaki dostlukları değil, yalnız resmî görev şemasını önemsedi.",
+     "soru": "Klasik kuramın hangi özelliği?",
+     "dogru": "Biçimsel yapı",
+     "yanlis": "Biçimsel olmayan örgüt",
+     "dogruSolda": true,
+     "tabela": "Biçimsel yapı",
+     "aciklama": "Klasik kuram biçimsel (resmî) yapıya odaklanır.",
+     "yanlisNeden": "Biçimsel olmayan örgütü Hawthorne deneyleri ortaya çıkardı.",
+     "anlat": [
+      "• **Biçimsel yapı:** resmî şema, görev tanımı ve kurallar esastır.\n• **Rasyonel-ekonomik insan:** insan, parayla güdülenen bir varlık sayılır.\n• **İnsan faktörünü ihmal:** klasik kuram en çok bu yüzden eleştirilir."
+     ]
+    },
+    {
+     "id": "o4",
+     "olay": "Müdür, \"Öğretmeni çalıştırmanın yolu ek ders ücretidir\" dedi.",
+     "soru": "Hangi insan anlayışı?",
+     "dogru": "Rasyonel-ekonomik insan",
+     "yanlis": "Sosyal insan",
+     "dogruSolda": false,
+     "tabela": "Rasyonel-ekonomik insan",
+     "aciklama": "Klasik kuram insanı parayla güdülenen ekonomik varlık sayar.",
+     "yanlisNeden": "Sosyal insan, neoklasik kuramın insan anlayışıdır."
+    },
+    {
+     "id": "o5",
+     "olay": "Klasik kuramlar en çok hangi yönüyle eleştirilir?",
+     "soru": "",
+     "dogru": "İnsan faktörünü ihmal",
+     "yanlis": "Verimliliği önemsememesi",
+     "dogruSolda": true,
+     "tabela": "İnsan faktörünü ihmal",
+     "aciklama": "Klasik kuram insanı unuttuğu için eleştirilir.",
+     "yanlisNeden": "Verimlilik zaten klasik kuramın merkezindedir."
+    },
+    {
+     "id": "o6",
+     "olay": "Bir yazar, \"Okul bir saat gibidir; her öğretmen onun bir dişlisidir\" dedi.",
+     "soru": "Hangi yaklaşım?",
+     "dogru": "Klasik kuram",
+     "yanlis": "Sistem yaklaşımı",
+     "dogruSolda": false,
+     "tabela": "Klasik kuram",
+     "aciklama": "Makine ve dişli benzetmesi klasik kuramındır.",
+     "yanlisNeden": "Sistem yaklaşımı örgütü canlı organizmaya benzetir.",
+     "anlat": [
+      "**Makine benzetmesi:** Klasik kuram örgütü bir **makine**, insanı bu makinenin bir **dişlisi** olarak görür.\n\nSistem yaklaşımı ise örgütü **canlı bir organizmaya** benzetir."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taylor",
+   "ad": "Taylor yolu",
+   "alt": "Bilimsel yönetim",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "t1",
+     "olay": "Müdür, \"Yoklama almanın en iyi tek bir yolu var, onu bulacağız\" dedi.",
+     "soru": "Kimin anlayışı?",
+     "dogru": "Taylor",
+     "yanlis": "Weber",
+     "dogruSolda": false,
+     "tabela": "Taylor",
+     "aciklama": "\"En iyi tek yol\" Taylor'ın bilimsel yönetimidir.",
+     "yanlisNeden": "Weber işin yolunu değil, örgütün yapısını (bürokrasi) anlatır.",
+     "anlat": [
+      "**Frederick W. Taylor, Bilimsel Yönetim:**\nAmaç **iş düzeyinde verimliliği** artırmaktır. Sözü: **\"Her işin en iyi tek bir yolu vardır.\"**\n\n• **Zaman ve hareket etüdü:** bir işin her hareketi ölçülür, gereksiz hareket atılır.\n• **İşin standartlaştırılması:** herkes işi aynı, en iyi yoldan yapar."
+     ]
+    },
+    {
+     "id": "t2",
+     "olay": "Müdür yardımcısı, sınav kâğıdı dağıtırken yapılan her hareketi kronometreyle ölçtü.",
+     "soru": "Hangi teknik?",
+     "dogru": "Zaman ve hareket etüdü",
+     "yanlis": "Denetim alanı",
+     "dogruSolda": true,
+     "tabela": "Zaman ve hareket etüdü",
+     "aciklama": "Hareketleri ölçmek, zaman ve hareket etüdüdür.",
+     "yanlisNeden": "Denetim alanı, yöneticinin kaç kişiyi yönetebileceğidir."
+    },
+    {
+     "id": "t3",
+     "olay": "Müdür, bütün öğretmenlerin nöbet çizelgesini aynı adımlarla doldurmasını şart koştu.",
+     "soru": "Taylor'ın hangi ilkesi?",
+     "dogru": "İşin standartlaştırılması",
+     "yanlis": "Emir birliği",
+     "dogruSolda": false,
+     "tabela": "İşin standartlaştırılması",
+     "aciklama": "Herkesin işi aynı en iyi yoldan yapması standartlaştırmadır.",
+     "yanlisNeden": "Emir birliği tek amirden emir almaktır (Fayol)."
+    },
+    {
+     "id": "t4",
+     "olay": "Kurum, işe alacağı kişiyi testle seçip işe başlamadan önce eğitti.",
+     "soru": "Taylor'ın hangi ilkesi?",
+     "dogru": "Bilimsel seçim ve eğitim",
+     "yanlis": "Liyakat",
+     "dogruSolda": true,
+     "tabela": "Bilimsel seçim ve eğitim",
+     "aciklama": "Seçip yetiştirmek Taylor'ın bilimsel seçim ve eğitimidir.",
+     "yanlisNeden": "Liyakat Weber'in bürokrasi özelliğidir; atama ve yükselmeyle ilgilidir.",
+     "anlat": [
+      "• **Bilimsel seçim ve eğitim:** işe en uygun kişi seçilir ve yetiştirilir.\n• **Parça başı ücret:** çok üreten çok kazanır.\n• **Planlama ile uygulamanın ayrılması:** yönetim düşünür, işçi uygular."
+     ]
+    },
+    {
+     "id": "t5",
+     "olay": "Atölyede öğrencinin ürettiği her parça için ayrı ödeme yapıldı.",
+     "soru": "Taylor'ın hangi ilkesi?",
+     "dogru": "Parça başı ücret",
+     "yanlis": "Sabit aylık",
+     "dogruSolda": false,
+     "tabela": "Parça başı ücret",
+     "aciklama": "Ürettikçe kazanmak parça başı ücrettir.",
+     "yanlisNeden": "Taylor üretime bağlı ücreti savunur."
+    },
+    {
+     "id": "t6",
+     "olay": "Müdür, \"Planı biz yaparız, öğretmen yalnız uygular\" dedi.",
+     "soru": "Taylor'ın hangi ilkesi?",
+     "dogru": "Planlama ile uygulamanın ayrılması",
+     "yanlis": "Katılımcı yönetim",
+     "dogruSolda": true,
+     "tabela": "Planlama ile uygulamanın",
+     "aciklama": "Taylor'da düşünen yönetim, uygulayan işçidir.",
+     "yanlisNeden": "Katılım klasik kurama değil, sonraki yaklaşımlara aittir."
+    },
+    {
+     "id": "t7",
+     "olay": "Müdür, yıllık iş takvimini çubuklarla zamana yayılmış bir şemada gösterdi.",
+     "soru": "Bu şema kimin adını taşır?",
+     "dogru": "Gantt",
+     "yanlis": "Gilbreth",
+     "dogruSolda": false,
+     "tabela": "Gantt",
+     "aciklama": "Zaman çubuklu iş şeması Gantt şemasıdır.",
+     "yanlisNeden": "Gilbreth'ler hareket etüdüyle anılır.",
+     "anlat": [
+      "**Taylor'a katkı verenler:**\n• **Gilbreth'ler:** hareket etüdü\n• **Gantt:** işlerin zamana göre gösterildiği **Gantt şeması**"
+     ]
+    },
+    {
+     "id": "t8",
+     "olay": "Bilimsel yönetimde hareket etüdüyle anılan isimler hangisi?",
+     "soru": "",
+     "dogru": "Gilbreth'ler",
+     "yanlis": "Gulick ve Urwick",
+     "dogruSolda": true,
+     "tabela": "Gilbreth'ler",
+     "aciklama": "Hareket etüdü Gilbreth'lerin katkısıdır.",
+     "yanlisNeden": "Gulick ve Urwick POSDCORB ve denetim alanıyla anılır."
+    }
+   ]
+  },
+  {
+   "id": "fayol",
+   "ad": "Fayol yolu",
+   "alt": "Yönetim süreci ve 14 ilke",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "f1",
+     "olay": "Bir yazar, işçinin hareketini değil, genel müdürün nasıl yönettiğini inceledi.",
+     "soru": "Kimin bakışı?",
+     "dogru": "Fayol",
+     "yanlis": "Taylor",
+     "dogruSolda": false,
+     "tabela": "Fayol",
+     "aciklama": "Fayol üst kademeye bakar.",
+     "yanlisNeden": "Taylor iş düzeyine, işçinin işine bakar.",
+     "anlat": [
+      "**Henri Fayol, Yönetim Süreci:**\nYönetime **üst kademe yöneticisi** gözüyle bakar. Yönetimi **evrensel bir süreç** sayar: her örgütte aynıdır.\n\n**14 yönetim ilkesi** koymuştur. Taylor iş düzeyine, Fayol yönetimin tepesine bakar."
+     ]
+    },
+    {
+     "id": "f2",
+     "olay": "\"Yönetim okulda da, fabrikada da, orduda da aynı süreçtir.\"",
+     "soru": "Bu görüş kimin?",
+     "dogru": "Fayol",
+     "yanlis": "Weber",
+     "dogruSolda": true,
+     "tabela": "Fayol",
+     "aciklama": "Fayol yönetimi evrensel bir süreç sayar.",
+     "yanlisNeden": "Weber ideal örgüt olarak bürokrasiyi tanımlar."
+    },
+    {
+     "id": "f3",
+     "olay": "Rehberlik işlerini yalnız rehber öğretmen, laboratuvarı yalnız fen öğretmeni yürüttü.",
+     "soru": "Fayol'un hangi ilkesi?",
+     "dogru": "İş bölümü",
+     "yanlis": "Merkezîleşme",
+     "dogruSolda": false,
+     "tabela": "İş bölümü",
+     "aciklama": "Her işi uzmanının yapması iş bölümüdür.",
+     "yanlisNeden": "Merkezîleşme kararın nerede alındığıyla ilgilidir.",
+     "anlat": [
+      "**Fayol'un 14 ilkesi (1-5):**\n• **İş bölümü:** her işi uzmanı yapar.\n• **Yetki ve sorumluluk:** yetki veren sorumluluk da verir; ikisi denk olur.\n• **Disiplin:** kurallara ve anlaşmalara uyulur.\n• **Emir birliği:** her çalışan **yalnız bir amirden** emir alır.\n• **Yönetim birliği:** aynı amaçlı işler **tek plan ve tek yönetici** altında toplanır."
+     ]
+    },
+    {
+     "id": "f4",
+     "olay": "Müdür yardımcısına sorumluluk verildi ama hiçbir karar yetkisi verilmedi.",
+     "soru": "Fayol'un hangi ilkesi çiğnendi?",
+     "dogru": "Yetki ve sorumluluk",
+     "yanlis": "Disiplin",
+     "dogruSolda": true,
+     "tabela": "Yetki ve sorumluluk",
+     "aciklama": "Fayol'a göre yetki ile sorumluluk denk olmalıdır.",
+     "yanlisNeden": "Disiplin kurallara uymaktır; burada sorun yetkinin verilmemesidir."
+    },
+    {
+     "id": "f5",
+     "olay": "Okulda herkes kararlaştırılan nöbet kurallarına ve sözleşmeye uydu.",
+     "soru": "Fayol'un hangi ilkesi?",
+     "dogru": "Disiplin",
+     "yanlis": "Düzen",
+     "dogruSolda": false,
+     "tabela": "Disiplin",
+     "aciklama": "Kurallara ve anlaşmalara uyum disiplindir.",
+     "yanlisNeden": "Düzen, her şeyin ve herkesin yerinde olmasıdır."
+    },
+    {
+     "id": "f6",
+     "olay": "Öğretmen aynı gün hem müdürden hem iki müdür yardımcısından farklı emir aldı.",
+     "soru": "Fayol'un hangi ilkesi çiğnendi?",
+     "dogru": "Emir birliği",
+     "yanlis": "Yönetim birliği",
+     "dogruSolda": true,
+     "tabela": "Emir birliği",
+     "aciklama": "Tek amirden emir almak emir birliğidir.",
+     "yanlisNeden": "Yönetim birliği, aynı amaçlı işlerin tek plana bağlanmasıdır."
+    },
+    {
+     "id": "f7",
+     "olay": "Okulun üç ayrı kulübü aynı gezi için üç ayrı plan yaptı.",
+     "soru": "Fayol'un hangi ilkesi çiğnendi?",
+     "dogru": "Yönetim birliği",
+     "yanlis": "Emir birliği",
+     "dogruSolda": false,
+     "tabela": "Yönetim birliği",
+     "aciklama": "Aynı amaçlı işler tek plan, tek yönetici altında olmalıdır.",
+     "yanlisNeden": "Emir birliği kişiyle ilgilidir: tek amir."
+    },
+    {
+     "id": "f8",
+     "olay": "Öğretmen kendi dersini artırmak için okulun programını bozmak istedi, müdür izin vermedi.",
+     "soru": "Fayol'un hangi ilkesi?",
+     "dogru": "Kişisel çıkarın genel çıkara bağlılığı",
+     "yanlis": "Eşitlik",
+     "dogruSolda": true,
+     "tabela": "Kişisel çıkarın genel",
+     "aciklama": "Kurumun yararı kişinin çıkarından önce gelir.",
+     "yanlisNeden": "Eşitlik, herkese adil ve iyi niyetle davranmaktır.",
+     "anlat": [
+      "**Fayol'un 14 ilkesi (6-10):**\n• **Kişisel çıkarların genel çıkara bağlılığı:** kurumun yararı önce gelir.\n• **Personelin ücretlendirilmesi:** ücret adil ve tatmin edici olur.\n• **Merkezîleşme:** kararların ne kadar tepede toplanacağı ayarlanır.\n• **Hiyerarşi (basamaklar zinciri):** yetki yukarıdan aşağı basamak basamak iner.\n• **Düzen:** her şeyin ve herkesin bir yeri vardır, herkes yerindedir."
+     ]
+    },
+    {
+     "id": "f9",
+     "olay": "Fayol'a göre ücret nasıl olmalıdır?",
+     "soru": "",
+     "dogru": "Adil ve tatmin edici",
+     "yanlis": "Yalnız parça başı",
+     "dogruSolda": false,
+     "tabela": "Adil ve tatmin edici",
+     "aciklama": "Fayol'un ilkesi adil, tatmin edici ücrettir.",
+     "yanlisNeden": "Parça başı ücret Taylor'ındır."
+    },
+    {
+     "id": "f10",
+     "olay": "Müdür, küçük kararları da dahil bütün kararları kendinde topladı.",
+     "soru": "Fayol'un hangi ilkesiyle ilgilidir?",
+     "dogru": "Merkezîleşme",
+     "yanlis": "İş bölümü",
+     "dogruSolda": false,
+     "tabela": "Merkezîleşme",
+     "aciklama": "Kararın tepede toplanma derecesi merkezîleşmedir.",
+     "yanlisNeden": "İş bölümü uzmanlaşmayla ilgilidir."
+    },
+    {
+     "id": "f11",
+     "olay": "Öğretmenin talebi önce müdür yardımcısına, sonra müdüre, sonra ilçeye çıktı.",
+     "soru": "Fayol'un hangi ilkesi?",
+     "dogru": "Hiyerarşi (basamaklar zinciri)",
+     "yanlis": "Yönetim birliği",
+     "dogruSolda": true,
+     "tabela": "Hiyerarşi (basamaklar",
+     "aciklama": "Basamak basamak ilerleyen yetki yolu hiyerarşidir.",
+     "yanlisNeden": "Yönetim birliği tek plan, tek yöneticidir."
+    },
+    {
+     "id": "f12",
+     "olay": "Her dolabın, her dosyanın ve her görevlinin belli bir yeri vardı.",
+     "soru": "Fayol'un hangi ilkesi?",
+     "dogru": "Düzen",
+     "yanlis": "Disiplin",
+     "dogruSolda": false,
+     "tabela": "Düzen",
+     "aciklama": "Her şeyin ve herkesin yerinde olması düzendir.",
+     "yanlisNeden": "Disiplin kurallara uymaktır."
+    },
+    {
+     "id": "f13",
+     "olay": "Müdür, bütün öğretmenlere aynı adaletle ve iyi niyetle davrandı.",
+     "soru": "Fayol'un hangi ilkesi?",
+     "dogru": "Eşitlik",
+     "yanlis": "Birlik ruhu",
+     "dogruSolda": true,
+     "tabela": "Eşitlik",
+     "aciklama": "Adil ve iyi niyetli davranmak eşitliktir.",
+     "yanlisNeden": "Birlik ruhu ekip içi uyum ve dayanışmadır.",
+     "anlat": [
+      "**Fayol'un 14 ilkesi (11-14):**\n• **Eşitlik:** herkese adil ve iyi niyetle davranılır.\n• **Personelin görevde kalıcılığı:** sık yer değiştirme verimi düşürür.\n• **Girişimcilik (inisiyatif):** çalışanın plan yapıp uygulamasına izin verilir.\n• **Birlik ruhu:** ekip içinde uyum ve dayanışma sağlanır."
+     ]
+    },
+    {
+     "id": "f14",
+     "olay": "Müdür, öğretmenlerin her yıl başka okula kaydırılmasının verimi düşürdüğünü söyledi.",
+     "soru": "Fayol'un hangi ilkesi?",
+     "dogru": "Personelin görevde kalıcılığı",
+     "yanlis": "Düzen",
+     "dogruSolda": false,
+     "tabela": "Personelin görevde",
+     "aciklama": "Sık yer değiştirme verimi düşürür; kalıcılık ilkesidir.",
+     "yanlisNeden": "Düzen herkesin yerinde olmasıdır, süreklilikle ilgili değildir."
+    },
+    {
+     "id": "f15",
+     "olay": "Müdür, öğretmenin kendi hazırladığı proje planını uygulamasına izin verdi.",
+     "soru": "Fayol'un hangi ilkesi?",
+     "dogru": "Girişimcilik (inisiyatif)",
+     "yanlis": "Merkezîleşme",
+     "dogruSolda": true,
+     "tabela": "Girişimcilik (inisiyatif)",
+     "aciklama": "Çalışanın plan yapıp uygulaması girişimciliktir.",
+     "yanlisNeden": "Merkezîleşme tam tersine kararı tepede toplar."
+    },
+    {
+     "id": "f16",
+     "olay": "Müdür, öğretmenler odasında dayanışmayı ve takım havasını güçlendirdi.",
+     "soru": "Fayol'un hangi ilkesi?",
+     "dogru": "Birlik ruhu",
+     "yanlis": "Yönetim birliği",
+     "dogruSolda": false,
+     "tabela": "Birlik ruhu",
+     "aciklama": "Ekip içi uyum ve dayanışma birlik ruhudur.",
+     "yanlisNeden": "Yönetim birliği tek plan, tek yöneticidir."
+    },
+    {
+     "id": "f17",
+     "olay": "İki zümre başkanı, müdür yardımcısının bilgisiyle birbirine doğrudan yazıştı.",
+     "soru": "Fayol'da bunun adı nedir?",
      "dogru": "Fayol köprüsü",
      "yanlis": "Emir birliği",
      "dogruSolda": true,
      "tabela": "Fayol köprüsü",
-     "aciklama": "Fayol, basamaklar zinciri ilkesine istisna olarak yatay iletişimi önerir; buna Fayol köprüsü denir.",
-     "yanlisNeden": "Emir birliği bir çalışan-bir amir ilkesidir.",
+     "aciklama": "Aynı düzeyde, amirin bilgisiyle yatay iletişim Fayol köprüsüdür.",
+     "yanlisNeden": "Emir birliği kimden emir alınacağıyla ilgilidir.",
      "anlat": [
-      "**Sık sorulan iki ayrıntı**\n\n• **Fayol köprüsü:** Fayol, basamaklar zinciri (hiyerarşi) ilkesine bir istisna tanır: aynı düzeydeki iki birimin sorumluları, amirlerinin bilgisi dahilinde **doğrudan yatay iletişim** kurabilir. İşler hızlanır, hiyerarşi bozulmaz."
+      "**Fayol köprüsü:**\nHiyerarşiye bir istisnadır. Aynı düzeydeki iki birimin sorumluları, **amirlerinin bilgisi dahilinde** **doğrudan yatay iletişim** kurabilir.\n\nİş hızlanır, hiyerarşi bozulmaz."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "weber",
+   "ad": "Weber yolu",
+   "alt": "Bürokrasi, otorite, aksaklıklar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "w1",
+     "olay": "Weber'e göre ideal örgüt modeli hangisidir?",
+     "soru": "",
+     "dogru": "Bürokrasi",
+     "yanlis": "Bilimsel yönetim",
+     "dogruSolda": true,
+     "tabela": "Bürokrasi",
+     "aciklama": "Weber ideal örgüt olarak bürokrasiyi tanımlar.",
+     "yanlisNeden": "Bilimsel yönetim Taylor'ındır.",
+     "anlat": [
+      "**Max Weber, Bürokrasi:**\nWeber ideal örgüt modeli olarak **bürokrasiyi** tanımlar. Özellikleri:\n• **Hiyerarşi:** yetki basamakları\n• **İş bölümü ve uzmanlaşma**\n• **Yazılı kurallar:** her iş kurala bağlıdır\n• **Kişisel olmayan (gayrişahsi) ilişkiler:** duygu değil kural belirler"
+     ]
+    },
+    {
+     "id": "w2",
+     "olay": "Okulda her işin nasıl yapılacağı yönergede tek tek yazılıydı.",
+     "soru": "Bürokrasinin hangi özelliği?",
+     "dogru": "Yazılı kurallar",
+     "yanlis": "Kişisel olmayan ilişkiler",
+     "dogruSolda": false,
+     "tabela": "Yazılı kurallar",
+     "aciklama": "Her işin kurala bağlanması yazılı kurallardır.",
+     "yanlisNeden": "Kişisel olmayan ilişki, kararı duygunun değil kuralın vermesidir."
+    },
+    {
+     "id": "w3",
+     "olay": "Müdür, en yakın arkadaşı olan öğretmene de kuralı aynen uyguladı.",
+     "soru": "Bürokrasinin hangi özelliği?",
+     "dogru": "Kişisel olmayan ilişkiler",
+     "yanlis": "Liyakat",
+     "dogruSolda": true,
+     "tabela": "Kişisel olmayan ilişkiler",
+     "aciklama": "Duygu değil kural belirler: gayrişahsi ilişki.",
+     "yanlisNeden": "Liyakat atama ve yükselmenin başarıya dayanmasıdır."
+    },
+    {
+     "id": "w4",
+     "olay": "Bürokraside her görevli kendi uzmanlık işini yapar.",
+     "soru": "Bu hangi özelliktir?",
+     "dogru": "İş bölümü ve uzmanlaşma",
+     "yanlis": "Hiyerarşi",
+     "dogruSolda": false,
+     "tabela": "İş bölümü ve uzmanlaşma",
+     "aciklama": "Uzmanlık işini yapmak iş bölümü ve uzmanlaşmadır.",
+     "yanlisNeden": "Hiyerarşi yetki basamaklarıdır."
+    },
+    {
+     "id": "w5",
+     "olay": "Müdür yardımcılığına, sınavda en başarılı olan öğretmen getirildi.",
+     "soru": "Bürokrasinin hangi özelliği?",
+     "dogru": "Liyakat",
+     "yanlis": "Hiyerarşi",
+     "dogruSolda": true,
+     "tabela": "Liyakat",
+     "aciklama": "Başarıya dayalı atama liyakattir.",
+     "yanlisNeden": "Hiyerarşi yetki basamaklarıdır; kimin atanacağını söylemez.",
+     "anlat": [
+      "Bürokrasinin öteki özellikleri:\n• **Liyakat:** atama ve yükselme başarıya, yeterliğe dayanır\n• **Kayıtların yazılı tutulması**\n• **Örgüt ile kişisel mülkiyetin ayrılması:** makam malı kişinin malı değildir"
+     ]
+    },
+    {
+     "id": "w6",
+     "olay": "Bütün kararlar ve yazışmalar dosyada saklandı.",
+     "soru": "Bürokrasinin hangi özelliği?",
+     "dogru": "Kayıtların yazılı tutulması",
+     "yanlis": "Kişisel olmayan ilişkiler",
+     "dogruSolda": false,
+     "tabela": "Kayıtların yazılı tutulması",
+     "aciklama": "Her işlemin kaydı yazılı tutulur.",
+     "yanlisNeden": "Kişisel olmayan ilişki kararın duygusuz verilmesidir."
+    },
+    {
+     "id": "w7",
+     "olay": "Müdür, okulun bilgisayarını evine götürüp kendi malı gibi kullanamaz.",
+     "soru": "Bürokrasinin hangi özelliği?",
+     "dogru": "Örgüt ile kişisel mülkiyetin ayrılması",
+     "yanlis": "İş bölümü",
+     "dogruSolda": true,
+     "tabela": "Örgüt ile kişisel",
+     "aciklama": "Makam malı kişinin malı değildir.",
+     "yanlisNeden": "İş bölümü uzmanlaşmadır."
+    },
+    {
+     "id": "w8",
+     "olay": "Köyde herkes, babası da dedesi de ağa olan kişinin sözünü dinledi.",
+     "soru": "Hangi otorite?",
+     "dogru": "Geleneksel",
+     "yanlis": "Karizmatik",
+     "dogruSolda": false,
+     "tabela": "Geleneksel",
+     "aciklama": "Soydan ve gelenekten gelen otorite gelenekseldir.",
+     "yanlisNeden": "Karizmatik otorite kişinin olağanüstü kişiliğinden gelir.",
+     "anlat": [
+      "**Weber'e göre üç otorite:**\n• **Geleneksel:** gelenek ve soydan gelir (aşiret reisi, kral)\n• **Karizmatik:** liderin olağanüstü kişiliğinden gelir\n• **Yasal-ussal (rasyonel):** kurallardan ve makamdan gelir\n\nBürokrasi **yasal-ussal otoriteye** dayanır."
+     ]
+    },
+    {
+     "id": "w9",
+     "olay": "Öğretmenler, unvanı olmayan ama etkileyici kişiliğiyle herkesi peşinden sürükleyen meslektaşlarını izledi.",
+     "soru": "Hangi otorite?",
+     "dogru": "Karizmatik",
+     "yanlis": "Yasal-ussal",
+     "dogruSolda": true,
+     "tabela": "Karizmatik",
+     "aciklama": "Kişilikten gelen otorite karizmatiktir.",
+     "yanlisNeden": "Yasal-ussal otorite makamdan ve kuraldan gelir."
+    },
+    {
+     "id": "w10",
+     "olay": "Öğretmenler, atama kararnamesi olduğu için yeni müdürün talimatına uydu.",
+     "soru": "Hangi otorite?",
+     "dogru": "Yasal-ussal (rasyonel)",
+     "yanlis": "Geleneksel",
+     "dogruSolda": true,
+     "tabela": "Yasal-ussal (rasyonel)",
+     "aciklama": "Makamdan ve kuraldan gelen otorite yasal-ussaldır.",
+     "yanlisNeden": "Geleneksel otorite soydan ve gelenekten gelir."
+    },
+    {
+     "id": "w11",
+     "olay": "Bürokrasi hangi otorite türüne dayanır?",
+     "soru": "",
+     "dogru": "Yasal-ussal",
+     "yanlis": "Karizmatik",
+     "dogruSolda": false,
+     "tabela": "Yasal-ussal",
+     "aciklama": "Bürokrasi kurala ve makama, yani yasal-ussal otoriteye dayanır.",
+     "yanlisNeden": "Karizma kurala değil kişiye bağlıdır."
+    },
+    {
+     "id": "w12",
+     "olay": "Öğrencinin belgesi için yedi ayrı imza ve üç dilekçe istendi.",
+     "soru": "Hangi bürokratik aksaklık?",
+     "dogru": "Kırtasiyecilik",
+     "yanlis": "Liyakat",
+     "dogruSolda": true,
+     "tabela": "Kırtasiyecilik",
+     "aciklama": "Kâğıt ve imza yığını kırtasiyeciliktir.",
+     "yanlisNeden": "Liyakat bir aksaklık değil, bürokrasinin özelliğidir.",
+     "anlat": [
+      "**Bürokratik aksaklıklar (Merton):**\n• **Kırtasiyecilik:** iş, kâğıt ve imza yığınında boğulur\n• **Katılık:** kural, duruma göre esnetilemez\n• **Araçların amaç hâline gelmesi:** kurala uymak, işin kendisinden önemli olur"
+     ]
+    },
+    {
+     "id": "w13",
+     "olay": "Görevli, \"Yönetmelik böyle diyor\" deyip öğrencinin olağanüstü durumunu hiç dikkate almadı.",
+     "soru": "Hangi bürokratik aksaklık?",
+     "dogru": "Katılık",
+     "yanlis": "Kırtasiyecilik",
+     "dogruSolda": false,
+     "tabela": "Katılık",
+     "aciklama": "Kuralın duruma göre esnetilmemesi katılıktır.",
+     "yanlisNeden": "Kırtasiyecilik kâğıt ve imza yığınıdır."
+    },
+    {
+     "id": "w14",
+     "olay": "Okulda formu eksiksiz doldurmak, öğrencinin öğrenmesinden daha önemli hâle geldi.",
+     "soru": "Hangi aksaklık?",
+     "dogru": "Araçların amaç hâline gelmesi",
+     "yanlis": "Kişisel olmayan ilişkiler",
+     "dogruSolda": true,
+     "tabela": "Araçların amaç hâline",
+     "aciklama": "Kural (araç), eğitimin (amaç) önüne geçti.",
+     "yanlisNeden": "Kişisel olmayan ilişki bürokrasinin özelliğidir, aksaklık değildir."
+    },
+    {
+     "id": "w15",
+     "olay": "Bürokratik aksaklıkları (araçların amaca dönüşmesi) ortaya koyan isim kimdir?",
+     "soru": "",
+     "dogru": "Merton",
+     "yanlis": "Weber",
+     "dogruSolda": false,
+     "tabela": "Merton",
+     "aciklama": "Bürokrasinin olumsuz sonuçlarını Merton anlattı.",
+     "yanlisNeden": "Weber bürokrasiyi ideal model olarak tanımladı."
+    }
+   ]
+  },
+  {
+   "id": "gulick",
+   "ad": "Gulick ve Urwick yolu",
+   "alt": "POSDCORB ve denetim alanı",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "g1",
+     "olay": "Müdür, eylül ayında yılın etkinlik takvimini önceden belirledi.",
+     "soru": "POSDCORB'un hangi görevi?",
+     "dogru": "Planlama",
+     "yanlis": "Örgütleme",
+     "dogruSolda": true,
+     "tabela": "Planlama",
+     "aciklama": "Ne yapılacağına önceden karar vermek planlamadır.",
+     "yanlisNeden": "Örgütleme işi ve kişileri yapıya bağlamaktır.",
+     "anlat": [
+      "**Gulick ve Urwick, POSDCORB:**\nYönetimin yedi görevi, İngilizce baş harfleriyle:\n• **Planlama:** ne yapılacağına önceden karar vermek\n• **Örgütleme:** işi ve görevlileri yapıya bağlamak\n• **Kadrolama:** personeli seçmek, yerleştirmek\n• **Yöneltme:** emir ve talimatla işi yürütmek"
+     ]
+    },
+    {
+     "id": "g2",
+     "olay": "Müdür, zümreleri ve kurulları kurup kimin hangi işten sorumlu olduğunu belirledi.",
+     "soru": "POSDCORB'un hangi görevi?",
+     "dogru": "Örgütleme",
+     "yanlis": "Kadrolama",
+     "dogruSolda": false,
+     "tabela": "Örgütleme",
+     "aciklama": "İşi ve görevlileri yapıya bağlamak örgütlemedir.",
+     "yanlisNeden": "Kadrolama personeli seçip yerleştirmektir."
+    },
+    {
+     "id": "g3",
+     "olay": "Müdür, boş kalan rehberlik görevine uygun öğretmeni seçip yerleştirdi.",
+     "soru": "POSDCORB'un hangi görevi?",
+     "dogru": "Kadrolama",
+     "yanlis": "Yöneltme",
+     "dogruSolda": true,
+     "tabela": "Kadrolama",
+     "aciklama": "Personeli seçip yerleştirmek kadrolamadır.",
+     "yanlisNeden": "Yöneltme emir ve talimatla işi yürütmektir."
+    },
+    {
+     "id": "g4",
+     "olay": "Müdür, sabah toplantısında herkese günün talimatlarını verdi.",
+     "soru": "POSDCORB'un hangi görevi?",
+     "dogru": "Yöneltme",
+     "yanlis": "Raporlama",
+     "dogruSolda": false,
+     "tabela": "Yöneltme",
+     "aciklama": "Emir ve talimatla işi yürütmek yöneltmedir.",
+     "yanlisNeden": "Raporlama bilgiyi üste ve ilgililere bildirmektir."
+    },
+    {
+     "id": "g5",
+     "olay": "Müdür, rehberlik servisi ile sınıf öğretmenlerinin çalışmalarını birbirine uyumlu hâle getirdi.",
+     "soru": "POSDCORB'un hangi görevi?",
+     "dogru": "Eşgüdüm",
+     "yanlis": "Örgütleme",
+     "dogruSolda": true,
+     "tabela": "Eşgüdüm",
+     "aciklama": "Birimlerin işlerini birbirine uydurmak eşgüdümdür.",
+     "yanlisNeden": "Örgütleme yapıyı kurmaktır; eşgüdüm kurulan yapıyı uyumlu çalıştırır.",
+     "anlat": [
+      "POSDCORB'un kalan üç görevi:\n• **Eşgüdüm:** birimlerin işlerini birbirine uydurmak\n• **Raporlama:** olanı üste ve ilgililere bildirmek\n• **Bütçeleme:** geliri ve gideri planlayıp denetlemek"
+     ]
+    },
+    {
+     "id": "g6",
+     "olay": "Müdür, dönem sonunda yapılanları ilçeye yazıyla bildirdi.",
+     "soru": "POSDCORB'un hangi görevi?",
+     "dogru": "Raporlama",
+     "yanlis": "Planlama",
+     "dogruSolda": false,
+     "tabela": "Raporlama",
+     "aciklama": "Olanı üste bildirmek raporlamadır.",
+     "yanlisNeden": "Planlama ileriye dönüktür."
+    },
+    {
+     "id": "g7",
+     "olay": "Müdür, okul aile birliğinin gelir ve giderlerini planlayıp izledi.",
+     "soru": "POSDCORB'un hangi görevi?",
+     "dogru": "Bütçeleme",
+     "yanlis": "Kadrolama",
+     "dogruSolda": true,
+     "tabela": "Bütçeleme",
+     "aciklama": "Gelir ve gideri planlamak bütçelemedir.",
+     "yanlisNeden": "Kadrolama personelle ilgilidir."
+    },
+    {
+     "id": "g8",
+     "olay": "Müdür, altmış öğretmeni tek başına izleyemeyince zümre başkanları atadı.",
+     "soru": "Hangi kavram?",
+     "dogru": "Denetim alanı (kontrol genişliği)",
+     "yanlis": "Emir birliği",
+     "dogruSolda": false,
+     "tabela": "Denetim alanı (kontrol",
+     "aciklama": "Yöneticinin yönetebileceği ast sayısının sınırı denetim alanıdır.",
+     "yanlisNeden": "Emir birliği tek amirden emir almaktır.",
+     "anlat": [
+      "**Denetim alanı (kontrol genişliği):**\nBir yöneticinin **etkili biçimde yönetebileceği ast sayısı sınırlıdır.**\n\nGulick ve Urwick bunu vurgular. Astı çok olan yönetici herkesi gözetemez."
      ]
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Yeni müdür ilk iş, okulun her bölümünü gösteren resmî şemayı astı; öğretmenler arasındaki arkadaşlıkları hiç sormadı.",
+   "soru": "Bu müdür hangi kurama yakın?",
+   "dogru": "Klasik kuram",
+   "yanlis": "Neoklasik kuram",
+   "dogruSolda": true,
+   "tabela": "Klasik kuram",
+   "aciklama": "Resmî şema ve biçimsel yapı klasik kuramdır.",
+   "yanlisNeden": "Neoklasik kuram arkadaşlık gibi biçimsel olmayan ilişkilere bakar."
+  },
+  {
+   "id": "e2",
+   "olay": "Müdür, öğretmenin motivasyonunu yalnız ücretle açıkladı.",
+   "soru": "Hangi insan anlayışı?",
+   "dogru": "Rasyonel-ekonomik insan",
+   "yanlis": "Kendini gerçekleştiren insan",
+   "dogruSolda": false,
+   "tabela": "Rasyonel-ekonomik insan",
+   "aciklama": "Parayla güdülenen insan klasik kuramın anlayışıdır.",
+   "yanlisNeden": "Kendini gerçekleştirme Maslow'un ihtiyaç basamağıdır."
+  },
+  {
+   "id": "e3",
+   "olay": "Bir okulda velilerden, köydeki değişimden ve yeni yönetmeliklerden hiç etkilenilmeden plan yapıldı.",
+   "soru": "Hangi örgüt görüşü?",
+   "dogru": "Kapalı sistem",
+   "yanlis": "Açık sistem",
+   "dogruSolda": true,
+   "tabela": "Kapalı sistem",
+   "aciklama": "Çevreyi yok saymak kapalı sistem görüşüdür.",
+   "yanlisNeden": "Açık sistem çevreden girdi alır ve onunla etkileşir."
+  },
+  {
+   "id": "e4",
+   "olay": "Bir yazar okulu \"dişlileri olan bir makine\" olarak anlattı.",
+   "soru": "Bu benzetme hangi yaklaşımındır?",
+   "dogru": "Klasik kuram",
+   "yanlis": "Sistem yaklaşımı",
+   "dogruSolda": false,
+   "tabela": "Klasik kuram",
+   "aciklama": "Makine-dişli benzetmesi klasik kuramındır.",
+   "yanlisNeden": "Sistem yaklaşımında örgüt canlı bir organizmadır."
+  },
+  {
+   "id": "e5",
+   "olay": "Müdür, ders çizelgesini hazırlamanın tek doğru yöntemini bulmak için denemeler yaptı.",
+   "soru": "Kimin anlayışı?",
+   "dogru": "Taylor",
+   "yanlis": "Fayol",
+   "dogruSolda": true,
+   "tabela": "Taylor",
+   "aciklama": "\"Her işin en iyi tek yolu\" Taylor'ındır.",
+   "yanlisNeden": "Fayol yönetimin genel ilkelerini anlatır."
+  },
+  {
+   "id": "e6",
+   "olay": "Spor hocası, öğrencinin şut atarken yaptığı gereksiz hareketleri video ile ayıkladı.",
+   "soru": "Hangi tekniğe benzer?",
+   "dogru": "Zaman ve hareket etüdü",
+   "yanlis": "Gantt şeması",
+   "dogruSolda": false,
+   "tabela": "Zaman ve hareket etüdü",
+   "aciklama": "Gereksiz hareketi ayıklamak hareket etüdüdür.",
+   "yanlisNeden": "Gantt şeması işlerin zamana yayılmış gösterimidir."
+  },
+  {
+   "id": "e7",
+   "olay": "Müdür, \"Öğretmenler toplantısının tutanağını herkes aynı biçimde yazacak\" dedi.",
+   "soru": "Taylor'ın hangi ilkesi?",
+   "dogru": "İşin standartlaştırılması",
+   "yanlis": "Yazılı kurallar",
+   "dogruSolda": true,
+   "tabela": "İşin standartlaştırılması",
+   "aciklama": "Herkesin işi aynı en iyi yoldan yapması standartlaştırmadır (Taylor).",
+   "yanlisNeden": "Yazılı kurallar Weber'in bürokrasi özelliğidir; soru Taylor'ı soruyor."
+  },
+  {
+   "id": "e8",
+   "olay": "Usta öğretici, çırak seçerken önce yetenek testi yaptı, sonra onu yöntemle eğitti.",
+   "soru": "Taylor'ın hangi ilkesi?",
+   "dogru": "Bilimsel seçim ve eğitim",
+   "yanlis": "Görevde kalıcılık",
+   "dogruSolda": false,
+   "tabela": "Bilimsel seçim ve eğitim",
+   "aciklama": "Seçip yetiştirmek bilimsel seçim ve eğitimdir.",
+   "yanlisNeden": "Görevde kalıcılık Fayol'un ilkesidir."
+  },
+  {
+   "id": "e9",
+   "olay": "İşletmede çalışana sabit maaş yerine ürettiği kadar ödendi.",
+   "soru": "Hangi ilke?",
+   "dogru": "Parça başı ücret (Taylor)",
+   "yanlis": "Adil ücret (Fayol)",
+   "dogruSolda": true,
+   "tabela": "Parça başı ücret (Taylor)",
+   "aciklama": "Ürettiği kadar kazanmak Taylor'ın parça başı ücretidir.",
+   "yanlisNeden": "Fayol ücretin adil ve tatmin edici olmasını söyler, üretime bağlamaz."
+  },
+  {
+   "id": "e10",
+   "olay": "Müdür yardımcısı, \"Programı yönetim hazırladı; size düşen uygulamak\" dedi.",
+   "soru": "Taylor'ın hangi ilkesi?",
+   "dogru": "Planlama ile uygulamanın ayrılması",
+   "yanlis": "Yönetim birliği",
+   "dogruSolda": true,
+   "tabela": "Planlama ile uygulamanın",
+   "aciklama": "Düşünen yönetim, uygulayan çalışan: Taylor.",
+   "yanlisNeden": "Yönetim birliği tek plan ve tek yöneticidir."
+  },
+  {
+   "id": "e11",
+   "olay": "Proje takvimi, her işin başlangıç ve bitişini gösteren yatay çubuklarla çizildi.",
+   "soru": "Hangi araç?",
+   "dogru": "Gantt şeması",
+   "yanlis": "POSDCORB",
+   "dogruSolda": false,
+   "tabela": "Gantt şeması",
+   "aciklama": "Zaman çubukları Gantt şemasıdır.",
+   "yanlisNeden": "POSDCORB yönetim görevlerinin baş harfleridir."
+  },
+  {
+   "id": "e12",
+   "olay": "Bir müfettiş, okulun nasıl yönetildiğini müdürün gözünden incelemeye başladı.",
+   "soru": "Kimin bakışına uyar?",
+   "dogru": "Fayol",
+   "yanlis": "Taylor",
+   "dogruSolda": true,
+   "tabela": "Fayol",
+   "aciklama": "Üst kademe bakışı Fayol'undur.",
+   "yanlisNeden": "Taylor işçinin işini inceler."
+  },
+  {
+   "id": "e13",
+   "olay": "Kulüp danışmanı aynı anda hem müdürden hem ilçe şube müdüründen çelişen talimat aldı.",
+   "soru": "Fayol'un hangi ilkesi bozuldu?",
+   "dogru": "Emir birliği",
+   "yanlis": "Hiyerarşi",
+   "dogruSolda": false,
+   "tabela": "Emir birliği",
+   "aciklama": "Tek amirden emir alma, emir birliğidir.",
+   "yanlisNeden": "Hiyerarşi basamaklar zinciridir; burada sorun iki amirdir."
+  },
+  {
+   "id": "e14",
+   "olay": "Okulun bilim fuarı için iki ayrı komisyon iki ayrı program hazırladı.",
+   "soru": "Fayol'un hangi ilkesi bozuldu?",
+   "dogru": "Yönetim birliği",
+   "yanlis": "Emir birliği",
+   "dogruSolda": true,
+   "tabela": "Yönetim birliği",
+   "aciklama": "Aynı amaca tek plan ve tek yönetici gerekir: yönetim birliği.",
+   "yanlisNeden": "Emir birliği kişinin tek amiri olmasıdır."
+  },
+  {
+   "id": "e15",
+   "olay": "Müdür, müdür yardımcısını kayıt işinden sorumlu tuttu ama hiçbir kayıt kararını ona bırakmadı.",
+   "soru": "Fayol'a göre sorun ne?",
+   "dogru": "Yetki ile sorumluluk denk değil",
+   "yanlis": "Emir birliği bozuldu",
+   "dogruSolda": false,
+   "tabela": "Yetki ile sorumluluk denk",
+   "aciklama": "Yetki veren sorumluluk da verir; ikisi denk olmalıdır.",
+   "yanlisNeden": "Emir birliği, birden çok amirden emir alınca bozulur."
+  },
+  {
+   "id": "e16",
+   "olay": "Okulda herkes, yıl başında imzaladığı nöbet sözleşmesine uydu.",
+   "soru": "Fayol'un hangi ilkesi?",
+   "dogru": "Disiplin",
+   "yanlis": "Eşitlik",
+   "dogruSolda": true,
+   "tabela": "Disiplin",
+   "aciklama": "Anlaşmaya ve kurala uymak disiplindir.",
+   "yanlisNeden": "Eşitlik adil davranmaktır."
+  },
+  {
+   "id": "e17",
+   "olay": "Müdür, okulun yararına olmadığı için bir öğretmenin kişisel isteğini reddetti.",
+   "soru": "Fayol'un hangi ilkesi?",
+   "dogru": "Kişisel çıkarın genel çıkara bağlılığı",
+   "yanlis": "Girişimcilik",
+   "dogruSolda": false,
+   "tabela": "Kişisel çıkarın genel",
+   "aciklama": "Kurumun yararı önce gelir.",
+   "yanlisNeden": "Girişimcilik çalışanın plan yapıp uygulamasıdır."
+  },
+  {
+   "id": "e18",
+   "olay": "Okulda dilekçeler müdür yardımcısı atlanmadan basamak basamak müdüre ulaştı.",
+   "soru": "Fayol'un hangi ilkesi?",
+   "dogru": "Hiyerarşi (basamaklar zinciri)",
+   "yanlis": "Fayol köprüsü",
+   "dogruSolda": true,
+   "tabela": "Hiyerarşi (basamaklar",
+   "aciklama": "Basamak basamak ilerleme hiyerarşidir.",
+   "yanlisNeden": "Köprü, aynı düzeydekilerin yatay iletişimidir."
+  },
+  {
+   "id": "e19",
+   "olay": "İki müdür yardımcısı, müdürü bilgilendirerek aralarındaki işi doğrudan çözdü.",
+   "soru": "Fayol'un hangi kavramı?",
+   "dogru": "Fayol köprüsü",
+   "yanlis": "Emir birliği",
+   "dogruSolda": false,
+   "tabela": "Fayol köprüsü",
+   "aciklama": "Aynı düzeyde, amirin bilgisiyle yatay iletişim köprüdür.",
+   "yanlisNeden": "Emir birliği tek amirden emir almaktır."
+  },
+  {
+   "id": "e20",
+   "olay": "Müdür, kararların bir kısmını zümre başkanlarına bırakıp bir kısmını kendinde tuttu.",
+   "soru": "Fayol'un hangi ilkesi?",
+   "dogru": "Merkezîleşme",
+   "yanlis": "Düzen",
+   "dogruSolda": false,
+   "tabela": "Merkezîleşme",
+   "aciklama": "Kararın ne kadar tepede toplanacağını ayarlamak merkezîleşmedir.",
+   "yanlisNeden": "Düzen herkesin ve her şeyin yerinde olmasıdır."
+  },
+  {
+   "id": "e21",
+   "olay": "Müdür, deneyimli öğretmenlerin her yıl yer değiştirmesinin okula zarar verdiğini düşündü.",
+   "soru": "Fayol'un hangi ilkesi?",
+   "dogru": "Personelin görevde kalıcılığı",
+   "yanlis": "İş bölümü",
+   "dogruSolda": true,
+   "tabela": "Personelin görevde",
+   "aciklama": "Sık yer değiştirme verimi düşürür.",
+   "yanlisNeden": "İş bölümü uzmanlaşmadır."
+  },
+  {
+   "id": "e22",
+   "olay": "Müdür, öğretmenlerden kendi kulüp planlarını hazırlayıp yürütmelerini istedi.",
+   "soru": "Fayol'un hangi ilkesi?",
+   "dogru": "Girişimcilik (inisiyatif)",
+   "yanlis": "Disiplin",
+   "dogruSolda": false,
+   "tabela": "Girişimcilik (inisiyatif)",
+   "aciklama": "Çalışanın kendi planını yürütmesi girişimciliktir.",
+   "yanlisNeden": "Disiplin kurala uymaktır."
+  },
+  {
+   "id": "e23",
+   "olay": "Okul arşivinde her dosyanın rafı ve numarası belliydi.",
+   "soru": "Fayol'un hangi ilkesi?",
+   "dogru": "Düzen",
+   "yanlis": "Kayıtların yazılı tutulması",
+   "dogruSolda": true,
+   "tabela": "Düzen",
+   "aciklama": "Her şeyin bir yeri olması Fayol'un düzen ilkesidir.",
+   "yanlisNeden": "Yazılı kayıt Weber'in bürokrasi özelliğidir; soru yerleşimi soruyor."
+  },
+  {
+   "id": "e24",
+   "olay": "Müdür, hiçbir öğretmene ayrıcalık tanımadan herkese adil davrandı.",
+   "soru": "Fayol'un hangi ilkesi?",
+   "dogru": "Eşitlik",
+   "yanlis": "Kişisel olmayan ilişkiler",
+   "dogruSolda": false,
+   "tabela": "Eşitlik",
+   "aciklama": "Fayol'un 14 ilkesinden biri eşitliktir.",
+   "yanlisNeden": "Kişisel olmayan ilişki Weber'in bürokrasi özelliğidir."
+  },
+  {
+   "id": "e25",
+   "olay": "Müdür, öğretmenler arasında dayanışma ve takım ruhu oluşturmak için etkinlik düzenledi.",
+   "soru": "Fayol'un hangi ilkesi?",
+   "dogru": "Birlik ruhu",
+   "yanlis": "Yönetim birliği",
+   "dogruSolda": true,
+   "tabela": "Birlik ruhu",
+   "aciklama": "Dayanışma ve uyum birlik ruhudur.",
+   "yanlisNeden": "Yönetim birliği tek plan ve tek yöneticidir."
+  },
+  {
+   "id": "e26",
+   "olay": "Müdür, rehberlik ve ölçme işlerini alanında uzman öğretmenlere ayırdı.",
+   "soru": "Hangi ilke?",
+   "dogru": "İş bölümü",
+   "yanlis": "Merkezîleşme",
+   "dogruSolda": false,
+   "tabela": "İş bölümü",
+   "aciklama": "Her işi uzmanının yapması iş bölümüdür.",
+   "yanlisNeden": "Merkezîleşme kararın tepede toplanmasıdır."
+  },
+  {
+   "id": "e27",
+   "olay": "Müdür, öğretmenin emeğine karşılık ödemenin adil ve tatmin edici olması gerektiğini söyledi.",
+   "soru": "Fayol'un hangi ilkesi?",
+   "dogru": "Personelin ücretlendirilmesi",
+   "yanlis": "Parça başı ücret",
+   "dogruSolda": true,
+   "tabela": "Personelin ücretlendirilmesi",
+   "aciklama": "Adil ve tatmin edici ücret Fayol'un ilkesidir.",
+   "yanlisNeden": "Parça başı ücret Taylor'ındır."
+  },
+  {
+   "id": "e28",
+   "olay": "Bir kurumda yetki yukarıdan aşağı basamaklar hâlinde iner.",
+   "soru": "Bürokrasinin hangi özelliği?",
+   "dogru": "Hiyerarşi",
+   "yanlis": "Kişisel olmayan ilişkiler",
+   "dogruSolda": false,
+   "tabela": "Hiyerarşi",
+   "aciklama": "Yetki basamakları hiyerarşidir.",
+   "yanlisNeden": "Kişisel olmayan ilişki kararın duygusuz verilmesidir."
+  },
+  {
+   "id": "e29",
+   "olay": "Müdür, akrabası olan veliye de kuralı herkese uyguladığı gibi uyguladı.",
+   "soru": "Bürokrasinin hangi özelliği?",
+   "dogru": "Kişisel olmayan (gayrişahsi) ilişkiler",
+   "yanlis": "Liyakat",
+   "dogruSolda": true,
+   "tabela": "Kişisel olmayan",
+   "aciklama": "Duygunun değil kuralın belirlemesi gayrişahsi ilişkidir.",
+   "yanlisNeden": "Liyakat başarıya dayalı atama ve yükselmedir."
+  },
+  {
+   "id": "e30",
+   "olay": "Kurumda terfi, kıdeme ve tanıdığa değil sınav başarısına göre yapıldı.",
+   "soru": "Bürokrasinin hangi özelliği?",
+   "dogru": "Liyakat",
+   "yanlis": "Hiyerarşi",
+   "dogruSolda": true,
+   "tabela": "Liyakat",
+   "aciklama": "Başarıya dayalı yükselme liyakattir.",
+   "yanlisNeden": "Hiyerarşi yetki basamaklarıdır."
+  },
+  {
+   "id": "e31",
+   "olay": "Okulda her görüşme tutanağa bağlanıp dosyalandı.",
+   "soru": "Bürokrasinin hangi özelliği?",
+   "dogru": "Kayıtların yazılı tutulması",
+   "yanlis": "Düzen",
+   "dogruSolda": false,
+   "tabela": "Kayıtların yazılı tutulması",
+   "aciklama": "Her işlemin yazılı kaydı bürokrasinin özelliğidir.",
+   "yanlisNeden": "Düzen Fayol'un ilkesidir, her şeyin yerinde olmasıdır."
+  },
+  {
+   "id": "e32",
+   "olay": "Okulun aracı, müdürün tatil gezisinde kullanılamaz.",
+   "soru": "Bürokrasinin hangi özelliği?",
+   "dogru": "Örgüt ile kişisel mülkiyetin ayrılması",
+   "yanlis": "Kişisel olmayan ilişkiler",
+   "dogruSolda": true,
+   "tabela": "Örgüt ile kişisel",
+   "aciklama": "Makam malı kişinin malı değildir.",
+   "yanlisNeden": "Kişisel olmayan ilişki kararın duygusuz verilmesidir."
+  },
+  {
+   "id": "e33",
+   "olay": "Okulda her işin kuralı yönetmelik ve yönergelerde yazılıdır.",
+   "soru": "Bürokrasinin hangi özelliği?",
+   "dogru": "Yazılı kurallar",
+   "yanlis": "İş bölümü",
+   "dogruSolda": false,
+   "tabela": "Yazılı kurallar",
+   "aciklama": "Her işin yazılı kurala bağlanması bürokrasinin özelliğidir.",
+   "yanlisNeden": "İş bölümü uzmanlaşmadır."
+  },
+  {
+   "id": "e34",
+   "olay": "Kurumda muhasebe işini muhasebeci, hukuk işini hukukçu yaptı.",
+   "soru": "Bürokrasinin hangi özelliği?",
+   "dogru": "İş bölümü ve uzmanlaşma",
+   "yanlis": "Liyakat",
+   "dogruSolda": true,
+   "tabela": "İş bölümü ve uzmanlaşma",
+   "aciklama": "Herkesin uzmanlık işini yapması iş bölümüdür.",
+   "yanlisNeden": "Liyakat atama ve yükselmenin başarıya bağlı olmasıdır."
+  },
+  {
+   "id": "e35",
+   "olay": "Toplum, kralın oğlu olduğu için yeni kralın sözünü dinledi.",
+   "soru": "Hangi otorite?",
+   "dogru": "Geleneksel",
+   "yanlis": "Yasal-ussal",
+   "dogruSolda": false,
+   "tabela": "Geleneksel",
+   "aciklama": "Soydan gelen otorite gelenekseldir.",
+   "yanlisNeden": "Yasal-ussal otorite makamdan ve yazılı kuraldan gelir."
+  },
+  {
+   "id": "e36",
+   "olay": "Halk, büyük bir önderin olağanüstü kişiliğine bağlanıp onu izledi.",
+   "soru": "Hangi otorite?",
+   "dogru": "Karizmatik",
+   "yanlis": "Geleneksel",
+   "dogruSolda": true,
+   "tabela": "Karizmatik",
+   "aciklama": "Kişilikten gelen otorite karizmatiktir.",
+   "yanlisNeden": "Geleneksel otorite soydan ve gelenekten gelir."
+  },
+  {
+   "id": "e37",
+   "olay": "Polis memurunun dur ihtarına, üniforması ve yasal görevi olduğu için uyuldu.",
+   "soru": "Hangi otorite?",
+   "dogru": "Yasal-ussal",
+   "yanlis": "Karizmatik",
+   "dogruSolda": false,
+   "tabela": "Yasal-ussal",
+   "aciklama": "Makamdan ve kuraldan gelen otorite yasal-ussaldır.",
+   "yanlisNeden": "Karizma kişiden gelir, makamdan değil."
+  },
+  {
+   "id": "e38",
+   "olay": "Belge almak için öğrenciden dört fotokopi, iki dilekçe ve beş imza istendi.",
+   "soru": "Hangi aksaklık?",
+   "dogru": "Kırtasiyecilik",
+   "yanlis": "Katılık",
+   "dogruSolda": true,
+   "tabela": "Kırtasiyecilik",
+   "aciklama": "Kâğıt ve imza yığını kırtasiyeciliktir.",
+   "yanlisNeden": "Katılık kuralın esnetilmemesidir."
+  },
+  {
+   "id": "e39",
+   "olay": "Görevli, sel nedeniyle geç kalan öğrencinin kaydını \"Süre doldu\" diyerek almadı.",
+   "soru": "Hangi aksaklık?",
+   "dogru": "Katılık",
+   "yanlis": "Liyakat",
+   "dogruSolda": false,
+   "tabela": "Katılık",
+   "aciklama": "Kuralın olağanüstü durumda da esnetilmemesi katılıktır.",
+   "yanlisNeden": "Liyakat bir aksaklık değildir."
+  },
+  {
+   "id": "e40",
+   "olay": "Okulda imza çizelgesinin tam olması, dersin işlenip işlenmemesinden daha çok önemsendi.",
+   "soru": "Hangi aksaklık?",
+   "dogru": "Araçların amaç hâline gelmesi",
+   "yanlis": "Kırtasiyecilik",
+   "dogruSolda": false,
+   "tabela": "Araçların amaç hâline",
+   "aciklama": "Araç (çizelge), amacın (ders) önüne geçti.",
+   "yanlisNeden": "Kırtasiyecilik belge yığınıdır; burada sorun önceliklerin karışmasıdır."
+  },
+  {
+   "id": "e41",
+   "olay": "Bürokrasinin katılık ve kırtasiyecilik gibi olumsuz sonuçlarını anlatan isim hangisi?",
+   "soru": "",
+   "dogru": "Merton",
+   "yanlis": "Gulick",
+   "dogruSolda": true,
+   "tabela": "Merton",
+   "aciklama": "Bürokratik aksaklıkları Merton anlattı.",
+   "yanlisNeden": "Gulick POSDCORB ile anılır."
+  },
+  {
+   "id": "e42",
+   "olay": "Müdür, yaz tatilinde gelecek yılın sınav takvimini hazırladı.",
+   "soru": "POSDCORB'un hangi harfi?",
+   "dogru": "Planlama (P)",
+   "yanlis": "Raporlama (R)",
+   "dogruSolda": false,
+   "tabela": "Planlama (P)",
+   "aciklama": "Önceden karar vermek planlamadır.",
+   "yanlisNeden": "Raporlama olmuş işi bildirmektir."
+  },
+  {
+   "id": "e43",
+   "olay": "Müdür, yeni açılan pansiyonda kimin hangi görevi alacağını belirledi.",
+   "soru": "POSDCORB'un hangi görevi?",
+   "dogru": "Örgütleme",
+   "yanlis": "Eşgüdüm",
+   "dogruSolda": true,
+   "tabela": "Örgütleme",
+   "aciklama": "İşi ve görevlileri yapıya bağlamak örgütlemedir.",
+   "yanlisNeden": "Eşgüdüm var olan birimlerin işlerini uydurmaktır."
+  },
+  {
+   "id": "e44",
+   "olay": "Müdür, açık kalan kütüphane görevine en uygun öğretmeni seçti.",
+   "soru": "POSDCORB'un hangi görevi?",
+   "dogru": "Kadrolama",
+   "yanlis": "Örgütleme",
+   "dogruSolda": false,
+   "tabela": "Kadrolama",
+   "aciklama": "Kişiyi seçip yerleştirmek kadrolamadır.",
+   "yanlisNeden": "Örgütleme yapıyı ve görev dağılımını kurmaktır."
+  },
+  {
+   "id": "e45",
+   "olay": "Müdür, deprem tatbikatı günü öğretmenlere ne yapacaklarını tek tek söyledi.",
+   "soru": "POSDCORB'un hangi görevi?",
+   "dogru": "Yöneltme",
+   "yanlis": "Planlama",
+   "dogruSolda": true,
+   "tabela": "Yöneltme",
+   "aciklama": "Talimatla işi yürütmek yöneltmedir.",
+   "yanlisNeden": "Planlama işten önce yapılır."
+  },
+  {
+   "id": "e46",
+   "olay": "Müdür, sınav haftasında rehberlik, nöbet ve sınav komisyonunun işlerini çakışmayacak biçimde ayarladı.",
+   "soru": "POSDCORB'un hangi görevi?",
+   "dogru": "Eşgüdüm",
+   "yanlis": "Kadrolama",
+   "dogruSolda": false,
+   "tabela": "Eşgüdüm",
+   "aciklama": "Birimlerin işlerini uydurmak eşgüdümdür.",
+   "yanlisNeden": "Kadrolama kişi seçmektir."
+  },
+  {
+   "id": "e47",
+   "olay": "Müdür, yıl sonunda başarı sonuçlarını ilçe millî eğitime bildirdi.",
+   "soru": "POSDCORB'un hangi görevi?",
+   "dogru": "Raporlama",
+   "yanlis": "Bütçeleme",
+   "dogruSolda": true,
+   "tabela": "Raporlama",
+   "aciklama": "Olanı üste bildirmek raporlamadır.",
+   "yanlisNeden": "Bütçeleme gelir-gider planıdır."
+  },
+  {
+   "id": "e48",
+   "olay": "Müdür, kantin gelirini ve temizlik giderlerini yıl başında hesaplayıp izledi.",
+   "soru": "POSDCORB'un hangi görevi?",
+   "dogru": "Bütçeleme",
+   "yanlis": "Planlama",
+   "dogruSolda": false,
+   "tabela": "Bütçeleme",
+   "aciklama": "Gelir ve giderin planı bütçelemedir.",
+   "yanlisNeden": "Planlama genel olarak ne yapılacağına karar vermektir; para işi bütçelemedir."
+  },
+  {
+   "id": "e49",
+   "olay": "Bir şube müdürünün 15 okulu etkili izleyemediği görülünce bölge sorumluları atandı.",
+   "soru": "Hangi kavram?",
+   "dogru": "Denetim alanı",
+   "yanlis": "Yönetim birliği",
+   "dogruSolda": true,
+   "tabela": "Denetim alanı",
+   "aciklama": "Yöneticinin etkili yönetebileceği ast sayısı sınırlıdır.",
+   "yanlisNeden": "Yönetim birliği tek plan ve tek yöneticidir."
+  },
+  {
+   "id": "e50",
+   "olay": "Klasik kuramlar hangi dönemde ve neyin etkisiyle ortaya çıktı?",
+   "soru": "",
+   "dogru": "19. yy sonu, sanayileşme",
+   "yanlis": "20. yy ortası, bilgi çağı",
+   "dogruSolda": true,
+   "tabela": "19. yy sonu, sanayileşme",
+   "aciklama": "Klasik kuramlar sanayileşmeyle 19. yüzyıl sonunda doğdu.",
+   "yanlisNeden": "Bilgi çağı çok sonradır; sistem ve çağdaş yaklaşımların dönemidir."
+  }
+ ]
 }
