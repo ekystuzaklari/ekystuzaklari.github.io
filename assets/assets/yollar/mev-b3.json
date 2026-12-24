@@ -1,224 +1,331 @@
 {
  "konu": "mev-b3",
  "ad": "Genel Amaçlar ve Özel Amaçlar",
- "alt": "9 anlatım, 16 çatal.",
+ "alt": "1739 sayılı Millî Eğitim Temel Kanunu: kapsam, genel amaçlar (md. 2), özel amaçlar (md. 3).",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Kanunun Kapsamı",
-   "alt": "Genel Amaçlar (md. 2)",
+   "id": "kisa",
+   "ad": "Kısa yol: üç genel amaç",
+   "alt": "Yurttaş, kişilik, meslek",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'nda Türk millî eğitiminin dayandığı temel ilkeler ayrı başlıklar hâlinde düzenlenmiştir.",
-     "soru": "Bu Kanun'da sayılan temel ilke sayısı hangisidir?",
-     "dogru": "14",
-     "yanlis": "10",
+     "id": "k1",
+     "olay": "1739'un birinci genel amacının özü nedir?",
+     "soru": "",
+     "dogru": "İyi yurttaş yetiştirmek",
+     "yanlis": "Meslek sahibi yapmak",
+     "dogruSolda": false,
+     "tabela": "İyi yurttaş yetiştirmek",
+     "aciklama": "Birinci amaç yurttaştır.",
+     "yanlisNeden": "Meslek üçüncü amaçtır.",
+     "anlat": [
+      "**1739 sayılı Kanun** Türk millî eğitiminin **genel ve özel amaçlarını** belirler.\n\n**Üç genel amacın özü:**\n• **1. amaç:** iyi **yurttaş** yetiştirmek\n• **2. amaç:** dengeli ve sağlıklı **kişilik** geliştirmek\n• **3. amaç:** **meslek** sahibi yapmak\n\n**Nihai hedef:** Türk Milletini **çağdaş uygarlığın yapıcı, yaratıcı, seçkin bir ortağı** yapmak."
+     ]
+    },
+    {
+     "id": "k2",
+     "olay": "1739'un ikinci genel amacının özü nedir?",
+     "soru": "",
+     "dogru": "Dengeli ve sağlıklı kişilik",
+     "yanlis": "İyi yurttaş",
      "dogruSolda": true,
-     "tabela": "14",
-     "aciklama": "Temel ilkeler 4. maddeden 17. maddeye kadar 14 maddede düzenlenmiştir.",
-     "yanlisNeden": "10 değil.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** 1739 sayılı Kanun Türk millî eğitiminin genel ve özel amaçlarını belirler.",
-      "**Kanunun Kapsamı**\n\n1739 sayılı Kanun **14 Haziran 1973**'te kabul edildi. Türk millî eğitiminin **amaçlarını, temel ilkelerini, sistemin genel yapısını, öğretmenlik mesleğini, okul bina ve tesislerini, ders araç ve gereçlerini** ve Devletin eğitim alanındaki görev ve sorumluluklarını düzenler."
-     ]
+     "tabela": "Dengeli ve sağlıklı kişilik",
+     "aciklama": "İkinci amaç kişiliktir.",
+     "yanlisNeden": "Yurttaş birinci amaçtır."
     },
     {
-     "id": "q25",
-     "olay": "Türk millî eğitim sisteminin amaçlarını, temel ilkelerini ve genel yapısını düzenleyen 1739 sayılı Millî Eğitim Temel Kanunu aşağıdaki tarihlerin hangisinde kabul edilmiştir?",
+     "id": "k3",
+     "olay": "1739'un üçüncü genel amacının özü nedir?",
      "soru": "",
-     "dogru": "14 Haziran 1973",
-     "yanlis": "14 Haziran 1937",
+     "dogru": "Meslek sahibi yapmak",
+     "yanlis": "Dengeli kişilik",
      "dogruSolda": false,
-     "tabela": "14 Haziran 1973",
-     "aciklama": "Eğitim mevzuatının tarihleri birbirine karıştırılır. 1739 sayılı Kanun 14 Haziran 1973'te kabul edildi.",
-     "yanlisNeden": "Yıl kaydırıldı: Gün ve ay doğru, yıl rakamları yer değiştirmiş."
+     "tabela": "Meslek sahibi yapmak",
+     "aciklama": "Üçüncü amaç meslektir.",
+     "yanlisNeden": "Kişilik ikinci amaçtır."
     },
     {
-     "id": "q26",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'nda yer alan \"insan haklarına ve Anayasanın başlangıcındaki temel ilkelere dayanan millî, demokratik, laik ve sosyal bir hukuk Devleti olan Türkiye Cumhuriyetine karşı görev ve sorumluluklarını bilen\" yurttaşlar yetiştirme ifadesi hangisinde yer alır?",
+     "id": "k4",
+     "olay": "1739'a göre millî eğitimin nihai hedefi nedir?",
      "soru": "",
-     "dogru": "Birinci genel amaç (yurttaş yetiştirme)",
-     "yanlis": "İkinci genel amaç (kişilik geliştirme)",
-     "dogruSolda": true,
-     "tabela": "Genel Amaçlar (md. 2)",
-     "aciklama": "\"Hukuk Devleti\" ifadesi temel ilkeleri çağrıştırır. Bu ifade birinci genel amaçtadır: görev ve sorumluluklarını bilen ve davranış hâline getirmiş yurttaş.",
-     "yanlisNeden": "Sıra kaydırıldı: İkinci amaç beden, zihin, ahlak, ruh ve duygu dengesidir.",
-     "anlat": [
-      "**Genel Amaçlar (md. 2)**\n\nTürk millî eğitiminin genel amacı, Türk Milletinin bütün fertlerini:\n• **1.** Atatürk inkılap ve ilkelerine ve Anayasada ifadesini bulan Atatürk milliyetçiliğine bağlı; Türk Milletinin millî, ahlaki, insani, manevi ve kültürel değerlerini benimseyen, koruyan ve geliştiren; ailesini, vatanını, milletini seven ve daima yüceltmeye çalışan; insan haklarına ve Anayasanın başlangıcındaki temel ilkelere dayanan **demokratik, laik ve sosyal bir hukuk Devleti** olan Türkiye Cumhuriyetine karşı görev ve sorumluluklarını bilen ve bunları davranış hâline getirmiş **yurttaşlar** olarak yetiştirmek;"
-     ]
-    },
-    {
-     "id": "q27",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'na göre \"hür ve bilimsel düşünme gücüne, geniş bir dünya görüşüne sahip\" bireyler yetiştirmek hangisinin parçasıdır?",
-     "soru": "",
-     "dogru": "İkinci genel amaç",
-     "yanlis": "Üçüncü genel amaç",
-     "dogruSolda": false,
-     "tabela": "İkinci genel amaç",
-     "aciklama": "\"Bilimsel düşünme\" ifadesi temel ilkelerdeki bilimsellik ile karıştırılır. Bu ifade ikinci genel amaçtadır; dengeli kişilik ve karakterin parçasıdır.",
-     "yanlisNeden": "Sıra kaydırıldı: Üçüncü amaç meslektir.",
-     "anlat": [
-      "**Genel Amaçlar (md. 2)**\n\n• **2.** Beden, zihin, ahlak, ruh ve duygu bakımından **dengeli ve sağlıklı şekilde gelişmiş** bir kişiliğe ve karaktere, hür ve bilimsel düşünme gücüne, geniş bir dünya görüşüne sahip, insan haklarına saygılı, kişilik ve teşebbüse değer veren, topluma karşı sorumluluk duyan; yapıcı, yaratıcı ve verimli kişiler olarak yetiştirmek;"
-     ]
-    },
-    {
-     "id": "q23",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'na göre bireylerin \"ilgi, istidat ve kabiliyetlerini geliştirerek gerekli bilgi, beceri, davranışlar ve birlikte iş görme alışkanlığı kazandırmak suretiyle hayata hazırlamak ve onların kendilerini mutlu kılacak ve toplumun da mutluluğuna katkıda bulunacak bir meslek sahibi olmalarını sağlamak\" aşağıdaki amaçlardan hangisiyle ilgilidir?",
-     "soru": "",
-     "dogru": "Üçüncü genel amaç",
-     "yanlis": "İkinci genel amaç",
-     "dogruSolda": false,
-     "tabela": "Üçüncü genel amaç",
-     "aciklama": "Üç genel amaç sırasıyla yurttaş, kişilik ve meslek yönünü anlatır; meslek sahibi olmak üçüncüsüdür.",
-     "yanlisNeden": "Sıra kaydırıldı: İkinci amaç kişiliktir.",
-     "anlat": [
-      "**Genel Amaçlar (md. 2)**\n\n• **3.** İlgi, istidat ve kabiliyetlerini geliştirerek gerekli bilgi, beceri, davranışlar ve birlikte iş görme alışkanlığı kazandırmak suretiyle hayata hazırlamak ve onların, kendilerini mutlu kılacak ve toplumun mutluluğuna katkıda bulunacak **bir meslek sahibi** olmalarını sağlamak;"
-     ]
-    },
-    {
-     "id": "q28",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'nda genel amaçlar yoluyla ulaşılmak istenen hedefler belirtilmiştir.",
-     "soru": "Hangisi bu hedefler arasında yer alır?",
-     "dogru": "Millî birlik ve bütünlük içinde iktisadi, sosyal ve kültürel kalkınmayı desteklemek ve hızlandırmak",
-     "yanlis": "Türkiye'yi dünyanın en gelişmiş ülkesi yapmak",
-     "dogruSolda": true,
-     "tabela": "Genel Amaçlar (md. 2)",
-     "aciklama": "Şıklara kulağa hoş gelen ama kanunda olmayan hedefler konur. Kanun iki ara hedef sayar: refah ve mutluluğu artırmak, millî birlik içinde kalkınmayı hızlandırmak; nihai hedef ise çağdaş uygarlığın seçkin ortağı olmaktır.",
-     "yanlisNeden": "Abartı: Kanundaki ifade \"çağdaş uygarlığın yapıcı, yaratıcı, seçkin bir ortağı\"dır.",
-     "anlat": [
-      "**Genel Amaçlar (md. 2)**\n\nBöylece bir yandan Türk vatandaşlarının ve Türk toplumunun refah ve mutluluğunu artırmak; öte yandan millî birlik ve bütünlük içinde iktisadi, sosyal ve kültürel kalkınmayı desteklemek ve hızlandırmak ve nihayet **Türk Milletini çağdaş uygarlığın yapıcı, yaratıcı, seçkin bir ortağı** yapmaktır."
-     ]
-    },
-    {
-     "id": "q09",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'na göre Türk millî eğitiminin genel amacı, Türk Milletinin bütün fertlerini belirli yönlerden yetiştirmektir.",
-     "soru": "Bu yönler hangisinde birlikte verilmiştir?",
-     "dogru": "Yurttaş, kişi, meslek sahibi",
-     "yanlis": "Akademik, sosyal, sportif",
-     "dogruSolda": false,
-     "tabela": "Yurttaş, kişi, meslek sahibi",
-     "aciklama": "Genel amaçlar yurttaş olarak, dengeli ve sağlıklı kişilik sahibi kişiler olarak ve meslek sahibi olarak yetiştirmeyi içerir.",
-     "yanlisNeden": "Akademik-sosyal-sportif Kanundaki ifade değildir.",
-     "anlat": [
-      "**Genel Amaçlar (md. 2)**\n\n**Üç genel amacın özü** **1. amaç:** İyi **yurttaş** yetiştirmek. **2. amaç:** Dengeli ve sağlıklı **kişilik** geliştirmek. **3. amaç:** **Meslek** sahibi yapmak. **Nihai hedef:** Türk Milletini **çağdaş uygarlığın yapıcı, yaratıcı, seçkin bir ortağı** yapmak."
-     ]
-    },
-    {
-     "id": "q20",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'nda genel amaçlar sayıldıktan sonra, bu amaçlar yoluyla ulaşılmak istenen nihai bir hedef belirtilmiştir.",
-     "soru": "Türk millî eğitiminin nihai hedefi hangisidir?",
      "dogru": "Türk Milletini çağdaş uygarlığın yapıcı, yaratıcı, seçkin bir ortağı yapmak",
-     "yanlis": "Türk Milletini çağdaş uygarlığın takipçisi ve uygulayıcısı bir toplum yapmak",
+     "yanlis": "Her vatandaşı üniversite mezunu yapmak",
      "dogruSolda": true,
-     "tabela": "Genel Amaçlar (md. 2)",
-     "aciklama": "Kişilik, meslek ve yurttaşlık genel amaçların parçalarıdır; nihai hedef milleti çağdaş uygarlığın yapıcı, yaratıcı, seçkin bir ortağı yapmaktır.",
-     "yanlisNeden": "Tek kelime değiştirildi: \"Yapıcı, yaratıcı ortak\" yerine \"takipçi ve uygulayıcı\" yazılmış. Kanun ortaklıktan söz eder."
+     "tabela": "Türk Milletini çağdaş",
+     "aciklama": "Nihai hedef çağdaş uygarlığın seçkin ortağıdır.",
+     "yanlisNeden": "Üniversite hedefi kanunda yok."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Genel Amaçlar (md. 2)",
-   "alt": "Özel Amaçlar (md. 3)",
+   "id": "kapsam",
+   "ad": "Kanunun kapsamı yolu",
+   "alt": "14 Haziran 1973",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q21",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'nda yer alan \"beden, zihin, ahlak, ruh ve duygu bakımlarından dengeli ve sağlıklı şekilde gelişmiş bir kişiliğe ve karaktere sahip\" bireyler yetiştirme ifadesi hangisinde yer alır?",
+     "id": "c1",
+     "olay": "1739 sayılı Kanun hangi tarihte kabul edildi?",
      "soru": "",
-     "dogru": "İkinci genel amaç",
-     "yanlis": "Üçüncü genel amaç",
-     "dogruSolda": true,
-     "tabela": "İkinci genel amaç",
-     "aciklama": "Birinci amaç yurttaş, ikinci amaç kişilik, üçüncü amaç meslek ile ilgilidir.",
-     "yanlisNeden": "Sıra kaydırıldı: Üçüncü amaç meslek sahibi yapmaktır."
-    },
-    {
-     "id": "q31",
-     "olay": "1739 sayılı Kanun'a göre Türk millî eğitiminin genel amaçlarının sırası hangisinde doğru verilmiştir?",
-     "soru": "",
-     "dogru": "Yurttaş yetiştirmek – kişilik geliştirmek – meslek sahibi yapmak",
-     "yanlis": "Meslek sahibi yapmak – yurttaş yetiştirmek – kişilik geliştirmek",
-     "dogruSolda": true,
-     "tabela": "Genel Amaçlar (md. 2)",
-     "aciklama": "1. iyi yurttaş, 2. dengeli kişilik, 3. meslek sahibi."
-    },
-    {
-     "id": "q32",
-     "olay": "1739 sayılı Kanun'a göre Türk millî eğitiminin nihai hedefi hangisidir?",
-     "soru": "",
-     "dogru": "Türk Milletini çağdaş uygarlığın yapıcı, yaratıcı, seçkin bir ortağı yapmak",
-     "yanlis": "Türk Milletini muasır medeniyet seviyesinin üstüne çıkarmak",
-     "dogruSolda": true,
-     "tabela": "Genel Amaçlar (md. 2)",
-     "aciklama": "Nihai hedefteki üç sıfat sabittir: yapıcı, yaratıcı, seçkin."
-    },
-    {
-     "id": "q22",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'nda genel amaçların yanı sıra her kademe ve türdeki okulun özel amaçlarına da yer verilmiştir.",
-     "soru": "Millî eğitimin özel amaçlarıyla ilgili hangisi doğrudur?",
-     "dogru": "Her kademe ve türdeki okulun özel amaçları, genel amaçlar doğrultusunda belirlenir.",
-     "yanlis": "Her kademe ve türdeki okulun özel amaçları, genel amaçlardan bağımsız olarak belirlenir.",
-     "dogruSolda": true,
-     "tabela": "Özel Amaçlar (md. 3)",
-     "aciklama": "Özel amaçlar kanunda tek tek sayılmaz; okul kademe ve türüne göre, genel amaçlar doğrultusunda belirlenir.",
-     "yanlisNeden": "Tersine çevrildi: \"Doğrultusunda\" yerine \"bağımsız olarak\" yazılmış.",
+     "dogru": "14 Haziran 1973",
+     "yanlis": "24 Nisan 1930",
+     "dogruSolda": false,
+     "tabela": "14 Haziran 1973",
+     "aciklama": "1739, 14 Haziran 1973'tedir.",
+     "yanlisNeden": "1930 başka bir kanundur.",
      "anlat": [
-      "**Özel Amaçlar (md. 3)**\n\nMillî eğitim sistemi, genel amaçlar doğrultusunda her **kademe ve türdeki** eğitim kurumlarının **özel amaçlarına** göre düzenlenir. Yani her okul türünün kendine özgü amaçları, genel amaçlarla uyumlu biçimde belirlenir."
+      "1739 sayılı Kanun **14 Haziran 1973**'te kabul edildi. Düzenledikleri:\n• Türk millî eğitiminin **amaçları** ve **temel ilkeleri**\n• sistemin **genel yapısı**\n• **öğretmenlik mesleği**\n• **okul bina ve tesisleri**, **ders araç ve gereçleri**\n• Devletin eğitim alanındaki görev ve sorumlulukları\n\n**Madde numaraları:** **genel amaçlar md. 2**, **temel ilkeler md. 4-17**. Üniversitelerin akademik teşkilatı ve öğretim üyesi atanması 1739'un değil, **2547 sayılı Yükseköğretim Kanunu**'nun konusudur."
      ]
     },
     {
-     "id": "q24",
-     "olay": "Bir okul müdürü, öğretim programlarının dayanağını öğretmenlere açıklarken 1739 sayılı Millî Eğitim Temel Kanunu'ndaki genel amaçlara atıfta bulunmaktadır.",
-     "soru": "Türk millî eğitiminin genel amaçları 1739 sayılı Kanun'un aşağıdaki maddelerinden hangisinde düzenlenmiştir?",
-     "dogru": "2. madde",
-     "yanlis": "4. madde",
+     "id": "c2",
+     "olay": "1739'da genel amaçlar hangi maddededir?",
+     "soru": "",
+     "dogru": "Madde 2",
+     "yanlis": "Madde 4",
+     "dogruSolda": true,
+     "tabela": "Madde 2",
+     "aciklama": "Genel amaçlar md. 2'dedir.",
+     "yanlisNeden": "Md. 4 temel ilkelerin başlangıcıdır."
+    },
+    {
+     "id": "c3",
+     "olay": "1739'da temel ilkeler hangi maddelerdedir?",
+     "soru": "",
+     "dogru": "Madde 4-17",
+     "yanlis": "Madde 2-3",
      "dogruSolda": false,
-     "tabela": "2. madde",
-     "aciklama": "Temel ilkeler 4-17. maddelerdedir; genel amaçlar 2. maddededir.",
-     "yanlisNeden": "Komşu madde: 4. madde temel ilkelerin başladığı maddedir.",
+     "tabela": "Madde 4-17",
+     "aciklama": "Temel ilkeler md. 4-17'dir.",
+     "yanlisNeden": "Md. 2-3 amaçlardır."
+    },
+    {
+     "id": "c4",
+     "olay": "Hangisi 1739'un düzenlediği konulardan değildir?",
+     "soru": "",
+     "dogru": "Öğretim üyesi atanması",
+     "yanlis": "Öğretmenlik mesleği",
+     "dogruSolda": true,
+     "tabela": "Öğretim üyesi atanması",
+     "aciklama": "Öğretim üyesi 2547'nin konusudur.",
+     "yanlisNeden": "Öğretmenlik mesleği 1739'dadır."
+    },
+    {
+     "id": "c5",
+     "olay": "Okul bina ve tesisleri ile ders araç-gereçleri hangi kanunda düzenlenir?",
+     "soru": "",
+     "dogru": "1739",
+     "yanlis": "2547",
+     "dogruSolda": false,
+     "tabela": "1739",
+     "aciklama": "Bina ve araç-gereç 1739'dadır.",
+     "yanlisNeden": "2547 yükseköğretimdir."
+    },
+    {
+     "id": "c6",
+     "olay": "Üniversitelerin akademik teşkilatı hangi kanunun konusudur?",
+     "soru": "",
+     "dogru": "2547 sayılı Yükseköğretim Kanunu",
+     "yanlis": "1739 sayılı Kanun",
+     "dogruSolda": true,
+     "tabela": "2547 sayılı Yükseköğretim",
+     "aciklama": "Akademik teşkilat 2547'dedir.",
+     "yanlisNeden": "1739 değildir."
+    }
+   ]
+  },
+  {
+   "id": "genel",
+   "ad": "Genel amaçlar yolu",
+   "alt": "Madde 2'nin üç bendi",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "g1",
+     "olay": "\"Demokratik, laik ve sosyal bir hukuk Devleti\"ne karşı görev ve sorumluluklarını bilen yurttaş hangi bentte geçer?",
+     "soru": "",
+     "dogru": "Birinci bent",
+     "yanlis": "İkinci bent",
+     "dogruSolda": false,
+     "tabela": "Birinci bent",
+     "aciklama": "Bu ifade birinci bentteki yurttaş amacıdır.",
+     "yanlisNeden": "İkinci bent kişiliktir.",
      "anlat": [
-      "**Özel Amaçlar (md. 3)**\n\n**Madde numaraları:** 1739'da **genel amaçlar md. 2**'de, **temel ilkeler md. 4-17**'dedir. Üniversitelerin akademik teşkilatı ve öğretim üyesi atanması 1739'un değil, **2547 sayılı Yükseköğretim Kanunu**'nun konusudur."
+      "**1.** Atatürk inkılap ve ilkelerine ve **Atatürk milliyetçiliğine** bağlı; millî, ahlaki, insani, manevi ve kültürel değerleri benimseyen, koruyan, geliştiren; ailesini, vatanını, milletini seven; **demokratik, laik ve sosyal bir hukuk Devleti** olan Türkiye Cumhuriyetine karşı görev ve sorumluluklarını bilen ve davranış hâline getirmiş **yurttaşlar** yetiştirmek.",
+      "**2.** Beden, zihin, ahlak, ruh ve duygu bakımından **dengeli ve sağlıklı** gelişmiş kişilik ve karakter; **hür ve bilimsel düşünme gücü**, **geniş dünya görüşü**; insan haklarına saygılı, kişilik ve teşebbüse değer veren, topluma karşı sorumluluk duyan; **yapıcı, yaratıcı ve verimli** kişiler yetiştirmek.\n\n**3.** İlgi, istidat ve kabiliyetlerini geliştirerek bilgi, beceri, davranış ve **birlikte iş görme alışkanlığı** kazandırıp hayata hazırlamak; kendilerini ve toplumu mutlu kılacak **bir meslek sahibi** olmalarını sağlamak.",
+      "**Böylece:** bir yandan vatandaşların ve toplumun **refah ve mutluluğunu** artırmak; öte yandan **millî birlik ve bütünlük** içinde iktisadi, sosyal ve kültürel **kalkınmayı** desteklemek ve hızlandırmak."
      ]
     },
     {
-     "id": "q29",
-     "olay": "Türkiye Yüzyılı Maarif Modeli öğretim programları, 1739 sayılı Millî Eğitim Temel Kanunu'nun bir maddesinde yer alan amaçlar esas alınarak hazırlanmıştır.",
-     "soru": "Bu programların dayanağı olan madde hangisidir?",
-     "dogru": "Madde 2 (genel amaçlar)",
-     "yanlis": "Madde 4 (genellik ve eşitlik)",
-     "dogruSolda": true,
-     "tabela": "Madde 2 (genel amaçlar)",
-     "aciklama": "\"Temel ilkeler\" bölümü dayanak sanılır. Maarif Modeli programlarının kökü 1739 md. 2'deki genel amaçlardır.",
-     "yanlisNeden": "İlke tuzağı: Temel ilkeler md. 4'ten başlar; en çok düşülen şıktır."
-    },
-    {
-     "id": "q30",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu, Türk millî eğitim sisteminin temel çerçevesini çizen bir kanundur.",
-     "soru": "Hangisi bu Kanun'un düzenlediği konulardan biri değildir?",
-     "dogru": "Üniversitelerin akademik teşkilatı ve öğretim üyelerinin atanması",
-     "yanlis": "Devletin eğitim alanındaki görev ve sorumlulukları",
-     "dogruSolda": false,
-     "tabela": "Özel Amaçlar (md. 3)",
-     "aciklama": "1739 bütün eğitim sistemini kapsadığı için yükseköğretimin ayrıntıları da onda sanılır. Üniversitelerin teşkilatı 2547 sayılı Yükseköğretim Kanunu'nun konusudur.",
-     "yanlisNeden": "Doğru bilgi: Devletin eğitimdeki görevleri 1739'dadır."
-    },
-    {
-     "id": "q33",
-     "olay": "1739 sayılı Kanun'a göre Türk Millî Eğitiminin genel amaçlarını belirleyen madde hangisidir?",
+     "id": "g2",
+     "olay": "\"Hür ve bilimsel düşünme gücü\" hangi bentte geçer?",
      "soru": "",
-     "dogru": "2. madde",
-     "yanlis": "1. madde",
+     "dogru": "İkinci bent",
+     "yanlis": "Üçüncü bent",
+     "dogruSolda": true,
+     "tabela": "İkinci bent",
+     "aciklama": "Hür ve bilimsel düşünme ikinci benttedir.",
+     "yanlisNeden": "Üçüncü bent meslektir."
+    },
+    {
+     "id": "g3",
+     "olay": "\"Birlikte iş görme alışkanlığı\" hangi bentte geçer?",
+     "soru": "",
+     "dogru": "Üçüncü bent",
+     "yanlis": "Birinci bent",
      "dogruSolda": false,
-     "tabela": "2. madde",
-     "aciklama": "Türk Millî Eğitiminin genel amaçları 1739 sayılı Kanun'un 2. maddesinde yer alır."
+     "tabela": "Üçüncü bent",
+     "aciklama": "Birlikte iş görme üçüncü benttedir.",
+     "yanlisNeden": "Birinci bent yurttaştır."
+    },
+    {
+     "id": "g4",
+     "olay": "\"Yapıcı, yaratıcı ve verimli kişiler\" hangi bentte geçer?",
+     "soru": "",
+     "dogru": "İkinci bent",
+     "yanlis": "Birinci bent",
+     "dogruSolda": true,
+     "tabela": "İkinci bent",
+     "aciklama": "Bu ifade ikinci benttedir.",
+     "yanlisNeden": "Birinci bent değildir."
+    },
+    {
+     "id": "g5",
+     "olay": "Birinci bentte hangi milliyetçilik anlayışı geçer?",
+     "soru": "",
+     "dogru": "Atatürk milliyetçiliği",
+     "yanlis": "Kültürel milliyetçilik",
+     "dogruSolda": false,
+     "tabela": "Atatürk milliyetçiliği",
+     "aciklama": "Bentte Atatürk milliyetçiliği geçer.",
+     "yanlisNeden": "Kültürel milliyetçilik ifadesi yoktur."
+    },
+    {
+     "id": "g6",
+     "olay": "Beden, zihin, ahlak, ruh ve duygu bakımından dengeli kişilik hangi bentte geçer?",
+     "soru": "",
+     "dogru": "İkinci bent",
+     "yanlis": "Üçüncü bent",
+     "dogruSolda": true,
+     "tabela": "İkinci bent",
+     "aciklama": "Dengeli kişilik ikinci benttir.",
+     "yanlisNeden": "Üçüncü bent meslektir."
+    },
+    {
+     "id": "g7",
+     "olay": "Genel amaçlarla kalkınma hangi çerçevede desteklenir?",
+     "soru": "",
+     "dogru": "Millî birlik ve bütünlük içinde",
+     "yanlis": "Bölgesel öncelikler içinde",
+     "dogruSolda": false,
+     "tabela": "Millî birlik ve bütünlük",
+     "aciklama": "Kalkınma millî birlik içinde desteklenir.",
+     "yanlisNeden": "Bölgesel öncelik ifadesi yoktur."
+    },
+    {
+     "id": "g8",
+     "olay": "Genel amaçlar hangi iki sonucu hedefler?",
+     "soru": "",
+     "dogru": "Refah ve mutluluk ile kalkınmanın desteklenmesi",
+     "yanlis": "Sınav başarısı ile uluslararası sıralama",
+     "dogruSolda": true,
+     "tabela": "Refah ve mutluluk",
+     "aciklama": "Refah, mutluluk ve kalkınma hedeflenir.",
+     "yanlisNeden": "Sıralama kanunda yok."
+    },
+    {
+     "id": "g9",
+     "olay": "\"Geniş bir dünya görüşü\" hangi bentte geçer?",
+     "soru": "",
+     "dogru": "İkinci bent",
+     "yanlis": "Birinci bent",
+     "dogruSolda": false,
+     "tabela": "İkinci bent",
+     "aciklama": "Geniş dünya görüşü ikinci benttedir.",
+     "yanlisNeden": "Birinci bent yurttaşlıktır."
+    }
+   ]
+  },
+  {
+   "id": "ozel",
+   "ad": "Özel amaçlar yolu",
+   "alt": "Madde 3",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "z1",
+     "olay": "1739'da özel amaçlar hangi maddededir?",
+     "soru": "",
+     "dogru": "Madde 3",
+     "yanlis": "Madde 2",
+     "dogruSolda": true,
+     "tabela": "Madde 3",
+     "aciklama": "Özel amaçlar md. 3'tedir.",
+     "yanlisNeden": "Md. 2 genel amaçlardır.",
+     "anlat": [
+      "**Madde 3:** millî eğitim sistemi, genel amaçlar doğrultusunda her **kademe ve türdeki** eğitim kurumlarının **özel amaçlarına** göre düzenlenir.\n\nYani her okul türünün kendine özgü amaçları, **genel amaçlarla uyumlu** biçimde belirlenir."
+     ]
+    },
+    {
+     "id": "z2",
+     "olay": "Özel amaçlar neye göre belirlenir?",
+     "soru": "",
+     "dogru": "Her kademe ve türdeki kurumun özelliğine, genel amaçlarla uyumlu",
+     "yanlis": "Genel amaçlardan bağımsız olarak",
+     "dogruSolda": false,
+     "tabela": "Her kademe ve türdeki",
+     "aciklama": "Özel amaçlar genel amaçlarla uyumludur.",
+     "yanlisNeden": "Bağımsız değildir."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Bir okulun misyon metninde \"Öğrencilerimizi bir meslek sahibi yaparak hayata hazırlarız\" yazıyor.",
+   "soru": "Hangi genel amaca dayanır?",
+   "dogru": "Üçüncü (meslek)",
+   "yanlis": "İkinci (kişilik)",
+   "dogruSolda": true,
+   "tabela": "Üçüncü (meslek)",
+   "aciklama": "Meslek sahibi yapmak üçüncü amaçtır.",
+   "yanlisNeden": "Kişilik ikinci amaçtır."
+  },
+  {
+   "id": "x2",
+   "olay": "Bir öğretmen \"Öğretim üyesi atamaları 1739'a göre yapılır\" dedi.",
+   "soru": "Doğru mu?",
+   "dogru": "Hayır, 2547'nin konusudur",
+   "yanlis": "Evet",
+   "dogruSolda": false,
+   "tabela": "Hayır, 2547'nin konusudur",
+   "aciklama": "Öğretim üyesi 2547'dedir.",
+   "yanlisNeden": "1739 yükseköğretim akademik teşkilatını düzenlemez."
+  },
+  {
+   "id": "x3",
+   "olay": "Hangisi 1739'un genel amaçlarından biri değildir?",
+   "soru": "",
+   "dogru": "Öğrencileri merkezî sınavlara hazırlamak",
+   "yanlis": "Hür ve bilimsel düşünme gücü kazandırmak",
+   "dogruSolda": true,
+   "tabela": "Öğrencileri merkezî",
+   "aciklama": "Sınav hazırlığı genel amaçta yoktur.",
+   "yanlisNeden": "Bilimsel düşünme ikinci amaçtadır."
+  },
+  {
+   "id": "x4",
+   "olay": "Meslek lisesinin amaçları ile genel amaçlar arasındaki ilişki nedir?",
+   "soru": "",
+   "dogru": "Meslek lisesinin özel amaçları genel amaçlarla uyumludur",
+   "yanlis": "Meslek liseleri genel amaçlardan muaftır",
+   "dogruSolda": false,
+   "tabela": "Meslek lisesinin özel",
+   "aciklama": "Özel amaçlar genel amaçlarla uyumludur.",
+   "yanlisNeden": "Muafiyet yoktur."
+  },
   {
    "id": "e-r12vfh",
    "olay": "1739 sayılı Millî Eğitim Temel Kanunu ne zaman kabul edildi?",

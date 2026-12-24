@@ -1,258 +1,340 @@
 {
  "konu": "mev-b32",
  "ad": "4982 Sayılı Bilgi Edinme Hakkı Kanunu",
- "alt": "7 anlatım, 19 çatal.",
+ "alt": "4982 sayılı Bilgi Edinme Hakkı Kanunu: amaç, başvuru, süreler, itiraz, sınırlar, okulda uygulama.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Amaç ve Kapsam",
-   "alt": "Başvuru ve Süreler",
+   "id": "kisa",
+   "ad": "Kısa yol: herkes, 15 iş günü",
+   "alt": "Bilgi edinme",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q13",
-     "olay": "4982 sayılı Bilgi Edinme Hakkı Kanunu, demokratik ve şeffaf yönetimin gereği olarak bilgi edinme hakkını belirli ilkelere uygun biçimde düzenler.",
-     "soru": "Bu ilkeler hangisinde birlikte verilmiştir?",
-     "dogru": "Eşitlik, tarafsızlık ve açıklık",
-     "yanlis": "Karşılıklılık, gizlilik ve tarafsızlık",
+     "id": "k1",
+     "olay": "Bilgi edinme başvurusuna kaç gün içinde cevap verilir?",
+     "soru": "",
+     "dogru": "15 iş günü",
+     "yanlis": "30 gün",
+     "dogruSolda": false,
+     "tabela": "15 iş günü",
+     "aciklama": "Cevap 15 iş günüdür.",
+     "yanlisNeden": "30 gün dilekçe süresidir.",
+     "anlat": [
+      "**Herkes bilgi ve belge isteyebilir**; kurum **15 iş günü** içinde cevap verir.\n\n• **4982 sayılı Bilgi Edinme Hakkı Kanunu (2003)**: demokratik ve şeffaf yönetimin gereği **eşitlik, tarafsızlık ve açıklık** ilkelerine uygun bilgi edinme.\n• **Herkes** bu hakka sahiptir. **Yabancılar** **karşılıklılık** esasına göre ve **kendileriyle ya da faaliyet alanlarıyla ilgili** konularda yararlanır."
+     ]
+    },
+    {
+     "id": "k2",
+     "olay": "4982 sayılı Kanun hangi yıldandır?",
+     "soru": "",
+     "dogru": "2003",
+     "yanlis": "1984",
      "dogruSolda": true,
-     "tabela": "Amaç ve Kapsam",
-     "aciklama": "Kamu yönetiminin başka ilkeleri karıştırılır. 4982, demokratik ve şeffaf yönetimin gereği olan eşitlik, tarafsızlık ve açıklık ilkelerine dayanır.",
-     "yanlisNeden": "Kısmen doğru: Karşılıklılık yabancılar için şarttır; gizlilik ilke değildir.",
+     "tabela": "2003",
+     "aciklama": "4982, 2003 tarihlidir.",
+     "yanlisNeden": "1984 3071'dir."
+    },
+    {
+     "id": "k3",
+     "olay": "4982 hangi ilkelere dayanır?",
+     "soru": "",
+     "dogru": "Eşitlik, tarafsızlık, açıklık",
+     "yanlis": "Gizlilik, hız, verimlilik",
+     "dogruSolda": false,
+     "tabela": "Eşitlik, tarafsızlık",
+     "aciklama": "İlkeler eşitlik, tarafsızlık, açıklıktır.",
+     "yanlisNeden": "Gizlilik ilke değildir."
+    },
+    {
+     "id": "k4",
+     "olay": "Yabancılar bilgi edinme hakkından nasıl yararlanır?",
+     "soru": "",
+     "dogru": "Karşılıklılık esasıyla, kendileri veya faaliyet alanlarıyla ilgili konularda",
+     "yanlis": "Hiç yararlanamaz",
+     "dogruSolda": true,
+     "tabela": "Karşılıklılık esasıyla",
+     "aciklama": "Yabancılar şartlı yararlanır.",
+     "yanlisNeden": "Tamamen yasak değildir."
+    }
+   ]
+  },
+  {
+   "id": "basvuru",
+   "ad": "Başvuru ve süreler yolu",
+   "alt": "15, 30, 15",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "b1",
+     "olay": "Bilgi edinme başvurusu nasıl yapılır?",
+     "soru": "",
+     "dogru": "Yazılı veya elektronik",
+     "yanlis": "Yalnız sözlü",
+     "dogruSolda": true,
+     "tabela": "Yazılı veya elektronik",
+     "aciklama": "Başvuru yazılı ya da elektronik olur.",
+     "yanlisNeden": "Sözlü başvuru yoktur.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Herkes bilgi ve belge isteyebilir; kurum 15 iş günü içinde cevap verir.",
-      "**Amaç ve Kapsam**\n\n• **4982 sayılı Bilgi Edinme Hakkı Kanunu (2003)**, demokratik ve şeffaf yönetimin gereği olan **eşitlik, tarafsızlık ve açıklık** ilkelerine uygun olarak kişilerin bilgi edinme hakkını kullanmalarına ilişkin esasları düzenler.\n• **Herkes** bilgi edinme hakkına sahiptir. **Yabancılar**, karşılıklılık esasına göre ve kendileriyle ilgili ya da faaliyet alanlarıyla ilgili konularda bu haktan yararlanır."
+      "• **Başvuru:** **yazılı** veya **elektronik**; dilekçede **ad-soyad, imza, yerleşim yeri veya iş adresi** (tüzel kişide **yetki belgesi**).\n• **Cevap süresi:** **15 iş günü**.\n• **Uzatma:** bilgi başka kurumdan sağlanacaksa ya da birden fazla birimin görüşü gerekiyorsa **30 iş günü**; uzatma ve gerekçesi **15 iş günü** içinde yazılı bildirilir.\n• **Ücret:** gerekirse **maliyet tutarı kadar** ücret alınabilir.\n• **Ret kararına itiraz:** **15 gün** içinde **Bilgi Edinme Değerlendirme Kurulu**'na ya da **idari yargıya**."
      ]
     },
     {
-     "id": "q01",
-     "olay": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre kurumların, bilgi edinme başvurusunda istenen bilgi veya belgeye erişimi sağlama süresi kural olarak hangisidir?",
-     "soru": "",
-     "dogru": "15 iş günü",
-     "yanlis": "30 iş günü",
-     "dogruSolda": false,
-     "tabela": "15 iş günü",
-     "aciklama": "Kural olarak 15 iş günüdür. Başka kurumdan görüş gerekirse ya da başvuru birden çok birimi ilgilendirirse 30 iş günüdür.",
-     "yanlisNeden": "30 iş günü istisnai süredir.",
-     "anlat": [
-      "**Başvuru ve Süreler**\n\n• **Başvuru**: Kurumlara **yazılı** veya **elektronik** ortamda; dilekçede ad-soyad, imza, yerleşim yeri veya iş adresi (tüzel kişilerde yetki belgesi) bulunur\n• **Cevap süresi**: **15 iş günü**\n• **Uzatılabilme**: İstenen bilgi başka bir kurumdan sağlanacaksa veya başvurunun kurum içinde birden fazla birimin görüşünü gerektirmesi hâlinde **30 iş günü**; uzatma ve gerekçesi başvurana **15 iş günü** içinde yazılı bildirilir"
-     ]
-    },
-    {
-     "id": "q02",
-     "olay": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre bilgi edinme başvurusunda cevap süresi aşağıdaki durumların hangisinde 30 iş günü olur?",
-     "soru": "",
-     "dogru": "İstenen bilgi başka bir kurumdan görüş alınmasını gerektiriyorsa",
-     "yanlis": "İstenen bilgi gizli ise",
-     "dogruSolda": false,
-     "tabela": "Başvuru ve Süreler",
-     "aciklama": "Başka kurum ya da kuruluşun görüşü gerekiyorsa veya başvuru birden fazla birimi ilgilendiriyorsa süre 30 iş günüdür.",
-     "yanlisNeden": "Gizli bilgi istenirse başvuru reddedilir; süre uzamaz."
-    },
-    {
-     "id": "q09",
-     "olay": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre bilgi edinme başvurusuna kural olarak cevap verilmesi gereken süre hangisidir?",
-     "soru": "",
-     "dogru": "15 iş günü",
-     "yanlis": "30 iş günü",
-     "dogruSolda": false,
-     "tabela": "15 iş günü",
-     "aciklama": "30 gün 3071'deki dilekçe süresidir; bilgi edinme başvurusuna 15 iş günü içinde cevap verilir (istisnai hâlde 30 iş günü).",
-     "yanlisNeden": "İstisna kural yapıldı: 30 iş günü, başka kurumdan bilgi gerektiğinde uygulanan uzatmalı süredir."
-    },
-    {
-     "id": "q16",
-     "olay": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre kurumların bilgi edinme başvurularına cevap vermesi gereken süre hangisidir?",
-     "soru": "",
-     "dogru": "15",
-     "yanlis": "20",
-     "dogruSolda": false,
-     "tabela": "15",
-     "aciklama": "15 iş günü; başka kurumdan bilgi gerekiyorsa 30 iş günü. Dilekçede cevap süresi 30 gündür."
-    },
-    {
-     "id": "q18",
-     "olay": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre istenen bilgi veya belgenin başka bir birimden sağlanması gerektiğinde başvuruya cevap süresi en çok hangisi olabilir?",
+     "id": "b2",
+     "olay": "Bilgi başka kurumdan sağlanacaksa süre ne olur?",
      "soru": "",
      "dogru": "30 iş günü",
-     "yanlis": "15 gün",
-     "dogruSolda": true,
+     "yanlis": "45 iş günü",
+     "dogruSolda": false,
      "tabela": "30 iş günü",
-     "aciklama": "Kural olarak cevap süresi 15 iş günüdür; bilgi veya belge başka birimden sağlanacaksa süre 30 iş günü olur."
+     "aciklama": "Uzatılmış süre 30 iş günüdür.",
+     "yanlisNeden": "45 yanlıştır."
+    },
+    {
+     "id": "b3",
+     "olay": "Süre uzatması başvurana ne zaman bildirilir?",
+     "soru": "",
+     "dogru": "15 iş günü içinde, gerekçesiyle",
+     "yanlis": "Süre bitince",
+     "dogruSolda": true,
+     "tabela": "15 iş günü içinde",
+     "aciklama": "Uzatma ilk 15 iş gününde bildirilir.",
+     "yanlisNeden": "Süre sonu yanlıştır."
+    },
+    {
+     "id": "b4",
+     "olay": "Bilgiye erişim için ücret alınabilir mi?",
+     "soru": "",
+     "dogru": "Evet, maliyet tutarı kadar",
+     "yanlis": "Hayır, hiçbir zaman",
+     "dogruSolda": false,
+     "tabela": "Evet, maliyet tutarı kadar",
+     "aciklama": "Maliyet kadar ücret alınabilir.",
+     "yanlisNeden": "Mutlak ücretsizlik yoktur."
+    },
+    {
+     "id": "b5",
+     "olay": "Ret kararına kaç gün içinde itiraz edilir?",
+     "soru": "",
+     "dogru": "15 gün",
+     "yanlis": "30 gün",
+     "dogruSolda": true,
+     "tabela": "15 gün",
+     "aciklama": "İtiraz süresi 15 gündür.",
+     "yanlisNeden": "30 yanlıştır."
+    },
+    {
+     "id": "b6",
+     "olay": "Ret kararına itiraz nereye yapılır?",
+     "soru": "",
+     "dogru": "Bilgi Edinme Değerlendirme Kurulu",
+     "yanlis": "Kamu Denetçiliği Kurumu",
+     "dogruSolda": false,
+     "tabela": "Bilgi Edinme Değerlendirme",
+     "aciklama": "İtiraz Değerlendirme Kuruluna yapılır.",
+     "yanlisNeden": "KDK ayrı kurumdur."
+    },
+    {
+     "id": "b7",
+     "olay": "Tüzel kişi başvurusunda ek olarak ne aranır?",
+     "soru": "",
+     "dogru": "Yetki belgesi",
+     "yanlis": "Noter onaylı tercüme",
+     "dogruSolda": true,
+     "tabela": "Yetki belgesi",
+     "aciklama": "Tüzel kişide yetki belgesi gerekir.",
+     "yanlisNeden": "Tercüme aranmaz."
+    },
+    {
+     "id": "b8",
+     "olay": "Birden fazla birimin görüşü gerekiyorsa süre nedir?",
+     "soru": "",
+     "dogru": "30 iş günü",
+     "yanlis": "15 iş günü",
+     "dogruSolda": false,
+     "tabela": "30 iş günü",
+     "aciklama": "Bu da uzatma sebebidir.",
+     "yanlisNeden": "15 olağan süredir."
+    },
+    {
+     "id": "b9",
+     "olay": "Ret kararına karşı Kurul dışında hangi yol vardır?",
+     "soru": "",
+     "dogru": "İdari yargı",
+     "yanlis": "Adli yargı",
+     "dogruSolda": true,
+     "tabela": "İdari yargı",
+     "aciklama": "İdari yargıya da gidilebilir.",
+     "yanlisNeden": "Adli yargı değildir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Başvuru ve Süreler",
-   "alt": "Bilgi Edinme Hakkının Sınırları",
+   "id": "sinir",
+   "ad": "Sınırlar ve okulda uygulama yolu",
+   "alt": "Sır, gizlilik, yayımlanmış bilgi",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q19",
-     "olay": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre bilgi edinme başvurularına kural olarak kaç iş günü içinde cevap verilir?",
+     "id": "s1",
+     "olay": "Bir öğrencinin sağlık raporu başka bir veliye verilebilir mi?",
      "soru": "",
-     "dogru": "15",
-     "yanlis": "10",
+     "dogru": "Hayır, özel hayatın gizliliği",
+     "yanlis": "Evet, bilgi edinme hakkıdır",
      "dogruSolda": false,
-     "tabela": "15",
-     "aciklama": "Kurumlar bilgi edinme başvurularına kural olarak 15 iş günü içinde cevap verir; gerektiğinde süre 30 iş gününe uzayabilir."
-    },
-    {
-     "id": "q03",
-     "olay": "Bir vatandaşın bilgi edinme başvurusu ilçe millî eğitim müdürlüğünce reddedilmiştir.",
-     "soru": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre bu kişinin Bilgi Edinme Değerlendirme Kuruluna itiraz süresi hangisidir?",
-     "dogru": "15",
-     "yanlis": "10",
-     "dogruSolda": false,
-     "tabela": "15",
-     "aciklama": "İtiraz, kararın tebliğinden itibaren 15 gün içinde yapılır.",
-     "yanlisNeden": "10 gün 4483'teki itiraz süresidir.",
+     "tabela": "Hayır, özel hayatın",
+     "aciklama": "Kişisel sağlık bilgisi verilemez.",
+     "yanlisNeden": "Bilgi edinme sınırsız değildir.",
      "anlat": [
-      "**Başvuru ve Süreler**\n\n• **Ücret**: Bilgiye erişim için kurum gerekiyorsa **maliyet tutarı kadar ücret** alabilir\n• **Ret kararına itiraz**: Kişi, **15 gün** içinde **Bilgi Edinme Değerlendirme Kurulu**'na itiraz edebilir; ya da idari yargıya başvurabilir"
+      "• **Devlet sırrı**, ülkenin **ekonomik çıkarları**, **istihbarat**, **idari soruşturma** ve **adli soruşturma** bilgileri.\n• **Özel hayatın gizliliği:** sağlık bilgileri, aile hayatı.\n• **Kurum içi düzenlemeler** ve kurum içi görüş, not, öneriler (aksi kararlaştırılmadıkça).\n• **Ticari sır** ve **fikrî-sınai mülkiyet**.\n• Kurumun **yayımlanmış** veya kamuya açıklanmış bilgileri başvuruya **konu olamaz** (kişi oraya yönlendirilir).\n• Hak kurumda **var olan** bilgi ve belgeleri kapsar; **ayrı bir çalışma, araştırma, inceleme veya analiz** gerektiren talepte kurum **yeni belge üretmek zorunda değildir**.\n\n**Okulda uygulama:** velinin **kendi çocuğuna ait** not ve devamsızlık bilgisini istemesi hakkıdır. **Başka öğrencilerin** kişisel bilgileri **özel hayatın gizliliği** kapsamında verilemez."
      ]
     },
     {
-     "id": "q04",
-     "olay": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre bilgi veya belgeye erişim için başvurandan alınabilecek ücret hangisidir?",
+     "id": "s2",
+     "olay": "Velinin kendi çocuğunun devamsızlık bilgisini istemesi nedir?",
      "soru": "",
-     "dogru": "Yalnızca maliyet tutarı kadar",
-     "yanlis": "Kurumun belirlediği hizmet bedeli kadar",
+     "dogru": "Hakkıdır, verilir",
+     "yanlis": "Gizlidir, verilmez",
      "dogruSolda": true,
-     "tabela": "Başvuru ve Süreler",
-     "aciklama": "Bilgi veya belgeye erişim için yalnızca maliyet tutarında ücret alınabilir.",
-     "yanlisNeden": "Hizmet bedeli değil, maliyet alınır."
+     "tabela": "Hakkıdır, verilir",
+     "aciklama": "Kendi çocuğunun bilgisi verilir.",
+     "yanlisNeden": "Gizlilik başkalarının bilgisi içindir."
     },
     {
-     "id": "q08",
-     "olay": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre\nI. Bilgi edinme başvurusunda genel süre 15 iş günüdür.\nII. Başvuru reddedilirse itiraz süresi 30 gündür.\nIII. Bilgi ve belge için yalnızca maliyet tutarında ücret alınabilir.",
-     "soru": "ifadelerinden hangileri doğrudur?",
-     "dogru": "I ve III",
-     "yanlis": "II ve III",
-     "dogruSolda": true,
-     "tabela": "Başvuru ve Süreler",
-     "aciklama": "II yanlıştır: Bilgi Edinme Değerlendirme Kuruluna itiraz süresi 15 gündür.",
-     "yanlisNeden": "II yanlıştır."
-    },
-    {
-     "id": "q10",
-     "olay": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre bilgi edinme başvurusunun reddine karşı Bilgi Edinme Değerlendirme Kuruluna itiraz süresi hangisidir?",
+     "id": "s3",
+     "olay": "Kurumun web sitesinde yayımlanmış bilgi için başvuru yapılırsa ne olur?",
      "soru": "",
-     "dogru": "15 gün",
-     "yanlis": "30 gün",
+     "dogru": "Başvuru konusu olamaz, kişi oraya yönlendirilir",
+     "yanlis": "15 iş gününde yeniden gönderilir",
      "dogruSolda": false,
-     "tabela": "15 gün",
-     "aciklama": "30 ve 60 gün dava açma süreleriyle karıştırılır; Kurula itiraz süresi 15 gündür.",
-     "yanlisNeden": "Sayı değiştirildi: 30 gün dilekçe cevap süresidir."
+     "tabela": "Başvuru konusu olamaz, kişi",
+     "aciklama": "Yayımlanmış bilgi başvuruya konu olmaz.",
+     "yanlisNeden": "Yeniden gönderme gerekmez."
     },
     {
-     "id": "q17",
-     "olay": "Bir vatandaşın bilgi edinme başvurusu reddedilmiştir.",
-     "soru": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre bu kişinin Bilgi Edinme Değerlendirme Kuruluna itiraz edebileceği süre hangisidir?",
-     "dogru": "15 gün",
-     "yanlis": "30 gün",
-     "dogruSolda": false,
-     "tabela": "15 gün",
-     "aciklama": "Cevap süreleri iş günüyle, itiraz süresi takvim günüyle (15 gün) hesaplanır."
-    },
-    {
-     "id": "q05",
-     "olay": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre hangisi bilgi edinme hakkının kapsamı dışındadır?",
+     "id": "s4",
+     "olay": "Ayrı bir araştırma gerektiren talepte kurum yeni belge üretmek zorunda mıdır?",
      "soru": "",
-     "dogru": "Bir öğretmen hakkında yürütülen idari soruşturmanın bilgileri",
-     "yanlis": "Okulun bütçe harcamalarıyla ilgili yayımlanmış bir rapor",
+     "dogru": "Hayır",
+     "yanlis": "Evet, 30 iş gününde",
      "dogruSolda": true,
-     "tabela": "Bilgi Edinme Hakkının",
-     "aciklama": "İdari soruşturmaya ilişkin bilgiler bilgi edinme hakkının dışındadır.",
-     "yanlisNeden": "Yayımlanmış rapor zaten kamuya açıktır.",
-     "anlat": [
-      "**Bilgi Edinme Hakkının Sınırları**\n\n• **Devlet sırrı**, ülkenin ekonomik çıkarları, istihbarat, idari soruşturma ve adli soruşturma ile ilgili bilgiler.\n• **Özel hayatın gizliliği**: kişinin sağlık bilgileri, aile hayatı gibi.\n• **Kurum içi düzenlemeler** ve kurum içi görüş, not ve öneriler (kurumca aksi kararlaştırılmadıkça).\n• **Ticari sır** ve fikrî-sınai mülkiyet hakları."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Bilgi Edinme Hakkının Sınırları",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q11",
-     "olay": "Bir okul müdürlüğüne çeşitli konularda bilgi edinme başvuruları yapılmıştır.",
-     "soru": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre hangisi bilgi edinme hakkının kapsamı dışındadır?",
-     "dogru": "Özel hayatın gizliliğine ilişkin bilgiler",
-     "yanlis": "Kurumun yaptığı ihale sonuçları",
-     "dogruSolda": true,
-     "tabela": "Bilgi Edinme Hakkının",
-     "aciklama": "Bütçe ve faaliyet bilgileri saydamlık gereği açıktır; özel hayatın gizliliği, devlet sırrı ve soruşturma bilgileri kapsam dışıdır.",
-     "yanlisNeden": "Doğru bilgi: İhale sonuçları açıktır; ticari sır sanılabilir."
+     "tabela": "Hayır",
+     "aciklama": "Kurum yalnız var olanı verir.",
+     "yanlisNeden": "Yeni belge zorunluluğu yoktur."
     },
     {
-     "id": "q12",
-     "olay": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre bilgi edinme hakkıyla ilgili hangisi doğrudur?",
+     "id": "s5",
+     "olay": "Devam eden idari soruşturmanın bilgileri istenebilir mi?",
      "soru": "",
-     "dogru": "Kurum içi düzenlemeler ve görüşler kural olarak kapsam dışıdır.",
-     "yanlis": "Kurum, istenen her türlü bilgi ve belgeyi vermek zorundadır.",
-     "dogruSolda": true,
-     "tabela": "Bilgi Edinme Hakkının",
-     "aciklama": "\"Her türlü bilgi\" ifadesi çeldiricidir; kurum içi düzenleme ve görüşler, devlet sırrı ve ticari sırlar istisnadır.",
-     "yanlisNeden": "Kural genelleştirildi: \"Her türlü bilgi\" yanlış; kanun istisnalar sayar."
-    },
-    {
-     "id": "q14",
-     "olay": "Bir veli, bilgi edinme başvurusuyla çocuğunun sınıf arkadaşlarının not ve devamsızlık bilgilerini istemektedir.",
-     "soru": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre okul müdürüyle ilgili hangisi doğrudur?",
-     "dogru": "Başka öğrencilerin kişisel bilgileri özel hayatın gizliliği kapsamında verilemez; veli yalnız kendi çocuğunun bilgilerini isteyebilir.",
-     "yanlis": "Bilgiler yalnız sınıf ortalaması olarak verilebilir ve buna itiraz edilemez.",
-     "dogruSolda": true,
-     "tabela": "Bilgi Edinme Hakkının",
-     "aciklama": "\"Herkesin bilgi edinme hakkı vardır\" ifadesi sınırsız sanılır. Özel hayatın gizliliği bilgi edinme hakkının sınırıdır; veli yalnız kendi çocuğunun bilgilerini isteyebilir.",
-     "yanlisNeden": "İtiraz tuzağı: Ret kararına 15 gün içinde itiraz edilebilir.",
-     "anlat": [
-      "**Bilgi Edinme Hakkının Sınırları**\n\n• Kurumların **yayımlanmış** veya kamuya açıklanmış bilgileri bilgi edinme başvurusuna konu olamaz (kişi buraya yönlendirilir).\n**Okulda uygulama** Velinin **kendi çocuğuna ait** not, devamsızlık bilgilerini istemesi hakkıdır. Başka öğrencilerin kişisel bilgileri **özel hayatın gizliliği** kapsamında verilemez."
-     ]
-    },
-    {
-     "id": "q15",
-     "olay": "Bir veli, okulun internet sitesinde zaten yayımlanmış olan sınav takvimini bilgi edinme başvurusuyla istemektedir.",
-     "soru": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre okulun yapması gereken hangisidir?",
-     "dogru": "Yayımlanmış bilgi bilgi edinme başvurusuna konu olamayacağı için veliyi yayımlandığı yere yönlendirmek",
-     "yanlis": "Başvuruyu Bilgi Edinme Değerlendirme Kuruluna göndermek",
-     "dogruSolda": true,
-     "tabela": "Bilgi Edinme Hakkının",
-     "aciklama": "Her başvuruya belge gönderilmesi gerektiği sanılır. Kamuya açıklanmış bilgiler başvuruya konu olamaz; başvuran bilginin yayımlandığı yere yönlendirilir.",
-     "yanlisNeden": "Kurul karıştırıldı: Kurul itiraz mercidir."
-    },
-    {
-     "id": "q06",
-     "olay": "Bir veli, okuldan \"son beş yılın sınav sonuçlarını karşılaştıran yeni bir analiz\" istemektedir. Okulda böyle bir belge bulunmamaktadır.",
-     "soru": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre bu durumla ilgili hangisi doğrudur?",
-     "dogru": "Okul, ayrı bir çalışma ya da araştırma gerektiren belgeyi üretmek zorunda değildir.",
-     "yanlis": "Okul analizi okul-aile birliğine hazırlatmak zorundadır",
+     "dogru": "Hayır, sınırlar kapsamındadır",
+     "yanlis": "Evet",
      "dogruSolda": false,
-     "tabela": "Bilgi Edinme Hakkının",
-     "aciklama": "Bilgi edinme hakkı kurumda var olan bilgi ve belgeleri kapsar. Ayrı veya özel bir çalışma, araştırma, inceleme ya da analiz gerektiren talepler için kurum yeni belge üretmek zorunda değildir.",
-     "yanlisNeden": "Başka birime hazırlatma yükümlülüğü de yoktur.",
-     "anlat": [
-      "**Bilgi Edinme Hakkının Sınırları**\n\nBilgi edinme hakkı kurumda **var olan** bilgi ve belgeleri kapsar. **Ayrı bir çalışma, araştırma, inceleme veya analiz** gerektiren taleplerde kurum yeni belge üretmek zorunda değildir."
-     ]
+     "tabela": "Hayır, sınırlar",
+     "aciklama": "İdari soruşturma bilgisi sınır kapsamındadır.",
+     "yanlisNeden": "Verilmez."
     },
     {
-     "id": "q07",
-     "olay": "Bir öğretmen, hakkında düzenlenen ve kendisine tebliğ edilmemiş performans raporunun bir örneğini okul müdürlüğünden istemektedir.",
-     "soru": "Bu öğretmen aşağıdaki haklardan hangisini kullanmaktadır?",
-     "dogru": "Bilgi edinme hakkı",
-     "yanlis": "Dilekçe hakkı",
+     "id": "s6",
+     "olay": "Kurum içi görüş ve notlar bilgi edinmeye açık mıdır?",
+     "soru": "",
+     "dogru": "Kural olarak hayır, kurumca aksi kararlaştırılmadıkça",
+     "yanlis": "Her zaman açıktır",
      "dogruSolda": true,
-     "tabela": "Bilgi edinme hakkı",
-     "aciklama": "Kurumda var olan bir belgenin örneğini istemek bilgi edinme hakkının konusudur.",
-     "yanlisNeden": "Dilekçe hakkı dilek ve şikâyet bildirmektir."
+     "tabela": "Kural olarak hayır, kurumca",
+     "aciklama": "Kurum içi görüşler sınır kapsamındadır.",
+     "yanlisNeden": "Her zaman açık değildir."
+    },
+    {
+     "id": "s7",
+     "olay": "Bir şirketin ticari sırrı bilgi edinme ile istenebilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Ticari sır sınırdır.",
+     "yanlisNeden": "Verilmez."
+    },
+    {
+     "id": "s8",
+     "olay": "Hangisi bilgi edinme hakkının sınırlarından biri değildir?",
+     "soru": "",
+     "dogru": "Velinin kendi çocuğunun not bilgisi",
+     "yanlis": "Devlet sırrı",
+     "dogruSolda": true,
+     "tabela": "Velinin kendi çocuğunun not",
+     "aciklama": "Kendi çocuğunun bilgisi veliye verilir.",
+     "yanlisNeden": "Devlet sırrı sınırdır."
+    },
+    {
+     "id": "s9",
+     "olay": "Ülkenin ekonomik çıkarlarına ilişkin bilgiler hakkında ne denir?",
+     "soru": "",
+     "dogru": "Bilgi edinmenin sınırları içindedir",
+     "yanlis": "Her zaman açıklanır",
+     "dogruSolda": false,
+     "tabela": "Bilgi edinmenin sınırları",
+     "aciklama": "Ekonomik çıkar bilgisi sınırdadır.",
+     "yanlisNeden": "Her zaman açık değildir."
+    },
+    {
+     "id": "s10",
+     "olay": "Fikrî ve sınai mülkiyet hakları bilgi edinme ile ilgili nedir?",
+     "soru": "",
+     "dogru": "Sınırlar kapsamındadır",
+     "yanlis": "Başvuruya açıktır",
+     "dogruSolda": false,
+     "tabela": "Sınırlar kapsamındadır",
+     "aciklama": "Fikrî-sınai mülkiyet korunur.",
+     "yanlisNeden": "Açık değildir."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Bir veli, sınıftaki tüm öğrencilerin not listesini istedi.",
+   "soru": "Müdür ne yapmalı?",
+   "dogru": "Yalnız kendi çocuğunun notlarını vermeli",
+   "yanlis": "Tüm listeyi vermeli",
+   "dogruSolda": true,
+   "tabela": "Yalnız kendi çocuğunun",
+   "aciklama": "Başka öğrencilerin bilgisi özel hayattır.",
+   "yanlisNeden": "Tüm liste verilemez."
+  },
+  {
+   "id": "x2",
+   "olay": "Bir vatandaş \"Son 20 yılın okul başarı istatistiklerini analiz edip bana rapor hazırlayın\" diye başvurdu.",
+   "soru": "Kurum yapmak zorunda mı?",
+   "dogru": "Hayır, ayrı araştırma ve analiz gerektiren talepte yeni belge üretmez",
+   "yanlis": "Evet, 30 iş gününde",
+   "dogruSolda": false,
+   "tabela": "Hayır, ayrı araştırma",
+   "aciklama": "Hak var olan bilgiyi kapsar.",
+   "yanlisNeden": "Analiz yükümlülüğü yoktur."
+  },
+  {
+   "id": "x3",
+   "olay": "Bilgi edinme başvurusu reddedilen kişi 20 gün sonra Kurula itiraz etti.",
+   "soru": "İtiraz süresinde mi?",
+   "dogru": "Hayır, 15 gün içinde yapılmalıydı",
+   "yanlis": "Evet",
+   "dogruSolda": true,
+   "tabela": "Hayır, 15 gün içinde",
+   "aciklama": "İtiraz süresi 15 gündür.",
+   "yanlisNeden": "20 gün geçmiştir."
+  },
+  {
+   "id": "x4",
+   "olay": "Başvuruya 10. iş gününde cevap verildi.",
+   "soru": "Süreye uygun mu?",
+   "dogru": "Evet, 15 iş günü içindedir",
+   "yanlis": "Hayır",
+   "dogruSolda": false,
+   "tabela": "Evet, 15 iş günü içindedir",
+   "aciklama": "15 iş günü içinde cevap yeterlidir.",
+   "yanlisNeden": "Süre aşılmamıştır."
+  },
   {
    "id": "e-1xzvyer",
    "olay": "Hangisi 4982'deki ilkelerden biri değildir?",

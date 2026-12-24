@@ -1,694 +1,672 @@
 {
  "konu": "maa-b9",
  "ad": "Okul Temelli Planlama, Program Dışı Etkinlikler ve Öğretmen Yansıtmaları",
- "alt": "18 anlatım, 54 çatal.",
+ "alt": "Okul temelli planlama, program dışı etkinlikler, Kapsamlı Gelişimsel Rehberlik Programı, öğretmen yansıtmaları, program yapıları.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Okul Temelli Planlama",
-   "alt": "Program Dışı Etkinlikler",
+   "id": "kisa",
+   "ad": "Kısa yol: okul kendi planını yapar",
+   "alt": "Zümre kararı, sınıf dışı eğitim",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q28",
-     "olay": "Bir okulda öğretmenler, yerel bir araştırma çalışması için derslerden ne kadar süre ayrılacağını belirlemek istemektedir.",
-     "soru": "Okul temelli planlama kapsamındaki çalışmalara ayrılacak süreye kimin karar verdiği ve bu sürenin nerede gösterildiği hangisinde doğru olarak verilmiştir?",
-     "dogru": "Zümre öğretmenler kurulu; yıllık plan",
-     "yanlis": "Öğretmenler kurulu; yıllık plan",
-     "dogruSolda": true,
-     "tabela": "Okul Temelli Planlama",
-     "aciklama": "Öğretmenler kurulu ve okul gelişim planı çeldiricidir; karar zümrenindir ve yıllık planda gösterilir.",
-     "yanlisNeden": "Birinci öğe değiştirildi: Belge doğru, kurul yanlış.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Okul, zümre kararıyla kendi planlamasını yapar; program dışı etkinlikler ve rehberlikle eğitimi sınıfın dışına taşır.",
-      "**Okul Temelli Planlama**\n\nModelin esnekliğinin en somut göstergesidir. Yerel ve bölgesel ihtiyaçlara göre, **zümre öğretmenler kurulunun kararıyla** araştırma, gözlem, proje, yerel çalışma, okuma etkinliği gibi çalışmalara süre ayrılır. Bu süre **yıllık planda** gösterilir.\n• Okul temelli planlama, okulun bulunduğu çevrenin özelliklerini (tarım, sanayi, turizm, tarihî miras vb.) öğrenme fırsatına dönüştürür."
-     ]
-    },
-    {
-     "id": "q45",
-     "olay": "Bir okul müdürü, ilçedeki zeytin üretimini tanıtan bir yerel çalışma için derslerden süre ayrılmasına kendisi karar verip öğretmenlere duyurmak istemektedir.",
-     "soru": "Ortak Metin'e göre izlenmesi gereken doğru süreç hangisidir?",
-     "dogru": "Karar zümre öğretmenler kuruluna aittir; ayrılan süre yıllık planda gösterilir.",
-     "yanlis": "Müdür kararını verir; süre ders kitabına eklenir",
-     "dogruSolda": true,
-     "tabela": "Okul Temelli Planlama",
-     "aciklama": "Okulun yöneticisi olduğu için müdürün karar vereceği sanılır. Okul temelli planlama zümre öğretmenler kurulunun kararıyla yapılır; müdür kararın alınmasını ve uygulanmasını izler.",
-     "yanlisNeden": "Yetki karıştırıldı: Müdür izler, karar vermez."
-    },
-    {
-     "id": "q48",
-     "olay": "Bir lisede zümre öğretmenler kurulu, ilçedeki tarihî çarşıda yerel bir araştırma çalışması yapılmasına karar veriyor. Bu çalışma için ayrılan süre yıllık planda gösteriliyor ve sonunda etkisi değerlendiriliyor.",
-     "soru": "Bu uygulama hangisine örnektir?",
-     "dogru": "Okul temelli planlama",
-     "yanlis": "Öğretmen yansıtması",
-     "dogruSolda": true,
-     "tabela": "Okul temelli planlama",
-     "aciklama": "Zümre kararı, ayrılan süre ve yıllık plan üçlüsü okul temelli planlamayı gösterir."
-    },
-    {
-     "id": "q64",
-     "olay": "Maarif Modeli'nde okul temelli planlamaya ayrılacak süreye kim karar verir?",
+     "id": "k1",
+     "olay": "Okul temelli planlama kimin kararıyla yapılır?",
      "soru": "",
      "dogru": "Zümre öğretmenler kurulu",
-     "yanlis": "Talim ve Terbiye Kurulu",
-     "dogruSolda": false,
+     "yanlis": "Okul müdürü tek başına",
+     "dogruSolda": true,
      "tabela": "Zümre öğretmenler kurulu",
-     "aciklama": "Okul temelli planlamada çalışmalara ayrılacak süreye zümre öğretmenler kurulu karar verir; süre yıllık planda gösterilir."
+     "aciklama": "Karar zümre öğretmenler kurulunundur.",
+     "yanlisNeden": "Müdür tek başına karar vermez.",
+     "anlat": [
+      "Okul, **zümre kararıyla** kendi planlamasını yapar; **program dışı etkinlikler** ve **rehberlikle** eğitimi sınıfın dışına taşır."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "otp",
+   "ad": "Okul temelli planlama yolu",
+   "alt": "Esnekliğin en somut göstergesi",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "p1",
+     "olay": "Modelin esnekliğinin en somut göstergesi nedir?",
+     "soru": "",
+     "dogru": "Okul temelli planlama",
+     "yanlis": "Merkezî sınavlar",
+     "dogruSolda": false,
+     "tabela": "Okul temelli planlama",
+     "aciklama": "Okul temelli planlama esnekliğin göstergesidir.",
+     "yanlisNeden": "Merkezî sınav esneklik değildir.",
+     "anlat": [
+      "Modelin **esnekliğinin en somut göstergesi**.\n\n• **Tanım:** zümre öğretmenler kurulunun ders kapsamında karar verdiği **araştırma ve gözlem, sosyal etkinlikler, proje çalışmaları, yerel çalışmalar, okuma etkinlikleri** gibi çalışmalara ayrılan **süre**.\n• **Amaç:** öğretmene programı **uyarlama imkânı**, **esneklik** ve **özerklik**; programın **tamamlayıcısı ve destekleyicisi**.\n• Okulun çevresinin özelliklerini (tarım, sanayi, turizm, tarihî miras) **öğrenme fırsatına** dönüştürür.",
+      "• **Dikkate alınacaklar:** **1739 sayılı Kanun**'daki **genel amaçlar ve temel ilkeler**, programların **genel amaçları** ve **öğrenme çıktıları**.\n• **Süre nerede?** Her programın **süre tablolarında** belirtilir; yıl içinde planlanır ve **yıllık planda** gösterilir.\n• **Sistematik yaklaşım:** ihtiyacı net belirlemek → faaliyeti yürütmek → etkisini **değerlendirmek**.\n• Öğrenci katılımı desteklenir, **yaparak yaşayarak** öğrenilir, **bütüncül gelişime** hizmet edilir.\n• **Okul yöneticisi** kararı tek başına vermez; zümre kararlarının alınmasını, **yıllık plana işlenmesini** ve uygulanmasını **izler**."
+     ]
     },
     {
-     "id": "q65",
-     "olay": "Maarif Modeli'ne göre okul temelli planlama süresi nerede gösterilir?",
+     "id": "p2",
+     "olay": "Okul temelli planlama nedir?",
+     "soru": "",
+     "dogru": "Zümrenin karar verdiği çalışmalara ayrılan süre",
+     "yanlis": "Okulun yıllık bütçe planı",
+     "dogruSolda": true,
+     "tabela": "Zümrenin karar verdiği",
+     "aciklama": "Okul temelli planlama bir süredir.",
+     "yanlisNeden": "Bütçe planı değildir."
+    },
+    {
+     "id": "p3",
+     "olay": "Okul temelli planlama süresi nerede gösterilir?",
      "soru": "",
      "dogru": "Yıllık planda",
-     "yanlis": "Okul web sitesinde",
-     "dogruSolda": true,
+     "yanlis": "Öğrenci karnesinde",
+     "dogruSolda": false,
      "tabela": "Yıllık planda",
-     "aciklama": "Okul temelli planlama süresi yıllık planda gösterilir."
+     "aciklama": "Süre yıllık planda gösterilir.",
+     "yanlisNeden": "Karnede yer almaz."
     },
     {
-     "id": "q31",
-     "olay": "Bir okulda zümre öğretmenler kurulu, okul temelli planlama kapsamında yapılacak çalışmalara ilişkin kararlar almıştır.",
-     "soru": "Okul temelli planlamada okul yöneticisinin rolü hangisidir?",
-     "dogru": "Zümre kararlarının alınmasını, yıllık plana işlenmesini ve uygulanmasını izler ve destekler.",
-     "yanlis": "Zümre kararlarını okul gelişim planına işler ve öğretmenler kurulunda onaylatır.",
+     "id": "p4",
+     "olay": "Okul temelli planlama süresi programda nerede belirtilir?",
+     "soru": "",
+     "dogru": "Ünite/tema süre tablolarında",
+     "yanlis": "Ortak Metin'in sonunda",
      "dogruSolda": true,
-     "tabela": "Okul Temelli Planlama",
-     "aciklama": "Karar zümrenindir; yönetici kararı tek başına vermez ama alınmasını ve uygulanmasını izler, destekler.",
-     "yanlisNeden": "Belge ve kurul değiştirildi: Karar yıllık plana işlenir; öğretmenler kurulu onayı gerekmez.",
-     "anlat": [
-      "**Okul Temelli Planlama**\n\n• Okul yöneticisi kararı tek başına vermez; zümre kararlarının alınmasını, yıllık plana işlenmesini ve uygulanmasını izler."
-     ]
+     "tabela": "Ünite/tema süre tablolarında",
+     "aciklama": "Süre tablolarında yazar.",
+     "yanlisNeden": "Ortak Metin sonu değildir."
     },
     {
-     "id": "q29",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde program dışı etkinlikler, öğrencilerin okul dışındaki yaşamla bağ kurmasını sağlayan iki ana başlık altında düzenlenmiştir.",
-     "soru": "Bu iki ana başlık hangisidir?",
-     "dogru": "Sosyal sorumluluk programı ve hayat boyu öğrenme/kariyer deneyimleri",
-     "yanlis": "Sosyal sorumluluk programı ve kulüp çalışmaları",
+     "id": "p5",
+     "olay": "Okul temelli planlamada hangisi dikkate alınmaz?",
+     "soru": "",
+     "dogru": "Okul aile birliğinin bütçe önceliği",
+     "yanlis": "1739 sayılı Kanun'un genel amaçları",
+     "dogruSolda": false,
+     "tabela": "Okul aile birliğinin bütçe",
+     "aciklama": "Dikkate alınanlar kanun, programın amaçları ve çıktılarıdır.",
+     "yanlisNeden": "Kanunun amaçları dikkate alınır."
+    },
+    {
+     "id": "p6",
+     "olay": "Okul temelli planlamanın öğretmene sağladığı nedir?",
+     "soru": "",
+     "dogru": "Uyarlama imkânı, esneklik ve özerklik",
+     "yanlis": "Ders saatini azaltma yetkisi",
      "dogruSolda": true,
-     "tabela": "Program Dışı Etkinlikler",
-     "aciklama": "Kulüp ve geziler akla gelir; iki ana başlık sosyal sorumluluk ile hayat boyu öğrenme ve kariyer deneyimleridir.",
-     "yanlisNeden": "Yarısı değiştirildi: İkinci başlık kulüp yapılmış.",
-     "anlat": [
-      "**Program Dışı Etkinlikler**\n\n• **Sosyal sorumluluk programı**: Eğitim, kültür, spor, sağlık, sosyal hizmet, çevre ve afet alanlarında öğrencilerin topluma katkı sunduğu çalışmalar\n• **Hayat boyu öğrenme / kariyer deneyimleri**: Öğrencinin ilgi ve yeteneklerini keşfetmesine, meslekleri tanımasına yönelik deneyimler"
-     ]
+     "tabela": "Uyarlama imkânı, esneklik",
+     "aciklama": "Öğretmene esneklik ve özerklik tanır.",
+     "yanlisNeden": "Ders saati azaltma yoktur."
+    },
+    {
+     "id": "p7",
+     "olay": "Okul temelli planlamanın sistematik yaklaşımında son adım nedir?",
+     "soru": "",
+     "dogru": "Faaliyetin etkisini değerlendirmek",
+     "yanlis": "İhtiyacı belirlemek",
+     "dogruSolda": false,
+     "tabela": "Faaliyetin etkisini",
+     "aciklama": "Son adım değerlendirmedir.",
+     "yanlisNeden": "İhtiyaç belirleme ilk adımdır."
+    },
+    {
+     "id": "p8",
+     "olay": "Okul temelli planlamada okul yöneticisinin rolü nedir?",
+     "soru": "",
+     "dogru": "Zümre kararlarının alınmasını ve uygulanmasını izlemek",
+     "yanlis": "Kararı tek başına vermek",
+     "dogruSolda": true,
+     "tabela": "Zümre kararlarının",
+     "aciklama": "Yönetici izler.",
+     "yanlisNeden": "Tek başına karar tuzaktır."
+    },
+    {
+     "id": "p9",
+     "olay": "Okulun çevresindeki tarihî miras okul temelli planlamada nasıl kullanılır?",
+     "soru": "",
+     "dogru": "Öğrenme fırsatına dönüştürülür",
+     "yanlis": "Programın dışında tutulur",
+     "dogruSolda": false,
+     "tabela": "Öğrenme fırsatına",
+     "aciklama": "Çevre öğrenme fırsatıdır.",
+     "yanlisNeden": "Dışarıda tutulmaz."
+    },
+    {
+     "id": "p10",
+     "olay": "Hangisi okul temelli planlamada yapılabilecek çalışmalardan biridir?",
+     "soru": "",
+     "dogru": "Yerel çalışmalar ve okuma etkinlikleri",
+     "yanlis": "Ek yazılı sınav",
+     "dogruSolda": false,
+     "tabela": "Yerel çalışmalar ve okuma",
+     "aciklama": "Yerel çalışma ve okuma sayılır.",
+     "yanlisNeden": "Ek sınav sayılmaz."
+    },
+    {
+     "id": "p11",
+     "olay": "Okul temelli planlamanın programla ilişkisi nedir?",
+     "soru": "",
+     "dogru": "Tamamlayıcısı ve destekleyicisi",
+     "yanlis": "Yerine geçen ayrı bir program",
+     "dogruSolda": true,
+     "tabela": "Tamamlayıcısı",
+     "aciklama": "Programı tamamlar.",
+     "yanlisNeden": "Yerine geçmez."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Program Dışı Etkinlikler",
-   "alt": "Öğretmen Yansıtmaları",
+   "id": "dis",
+   "ad": "Program dışı etkinlikler yolu",
+   "alt": "Sınıfın ve okulun ötesi",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q46",
-     "olay": "Öğrenciler, deprem bölgesindeki okullar için kitap toplama ve okulda afet farkındalığı bilgilendirmesi yapma projesi yürütmektedir.",
-     "soru": "Bu çalışma program dışı etkinliklerin aşağıdaki boyutlarından hangisinde yer alır?",
-     "dogru": "Sosyal sorumluluk programı",
-     "yanlis": "Okul temelli planlama",
-     "dogruSolda": false,
-     "tabela": "Sosyal sorumluluk programı",
-     "aciklama": "Bilgilendirme yapıldığı için öğrenme etkinliği, yani hayat boyu öğrenme sanılır. Afet ve eğitim alanında topluma katkı sunan proje sosyal sorumluluk programıdır.",
-     "yanlisNeden": "Kavram karıştırıldı: Zümrenin ders içinde ayırdığı süredir."
-    },
-    {
-     "id": "q67",
-     "olay": "Maarif Modeli'ndeki program dışı etkinlikler arasında hangisi yer alır?",
+     "id": "d1",
+     "olay": "Program dışı etkinliklerin bütüncül eğitimle ilişkisi nedir?",
      "soru": "",
-     "dogru": "Sosyal sorumluluk programı",
-     "yanlis": "Destekleme kursu zorunluluğu",
+     "dogru": "Destekleyicisidir",
+     "yanlis": "Yerine geçer",
      "dogruSolda": false,
-     "tabela": "Sosyal sorumluluk programı",
-     "aciklama": "Program dışı etkinlikler sosyal sorumluluk programı ile hayat boyu öğrenme ve kariyer deneyimleridir."
-    },
-    {
-     "id": "q73",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde program dışı etkinlikler, öğrencilerin okul dışındaki yaşamla bağ kurmasını sağlayan iki boyutta düzenlenmiştir.",
-     "soru": "Bu iki boyut hangisinde birlikte verilmiştir?",
-     "dogru": "Sosyal sorumluluk programı ve hayat boyu öğrenme",
-     "yanlis": "Sportif yarışmalar ve sınavlar",
-     "dogruSolda": false,
-     "tabela": "Program Dışı Etkinlikler",
-     "aciklama": "Ortak Metne göre program dışı etkinlikler iki başlıktan oluşur: sosyal sorumluluk programı ile hayat boyu öğrenme ve kariyer deneyimleri.",
-     "yanlisNeden": "Yarışma ve sınav bu iki boyut değildir."
-    },
-    {
-     "id": "q74",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde program dışı etkinliklerin bir boyutu hayat boyu öğrenmedir.",
-     "soru": "Hayat boyu öğrenme boyutunun kapsadığı unsurlardan biri hangisidir?",
-     "dogru": "Kariyer deneyimlerini",
-     "yanlis": "Ders kitabı seçimini",
-     "dogruSolda": true,
-     "tabela": "Kariyer deneyimlerini",
-     "aciklama": "Program dışı etkinliklerin iki boyutundan biri hayat boyu öğrenme ve kariyer deneyimleridir; diğeri sosyal sorumluluk programıdır.",
-     "yanlisNeden": "Ders kitabı seçimi bu kapsamda değildir."
-    },
-    {
-     "id": "q16",
-     "olay": "Bir öğretmen, ünite sonunda bir yansıtma raporu hazırlamaktadır.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre öğretmenin yansıtma yaparken değerlendirdiği unsurlar hangisidir?",
-     "dogru": "Hem kendisini hem öğretim programını",
-     "yanlis": "Yalnız öğrencilerin başarısını",
-     "dogruSolda": false,
-     "tabela": "Öğretmen Yansıtmaları",
-     "aciklama": "Yansıtma yoluyla öğretmenler hem kendilerinin hem de öğretim programlarının güçlü ve iyileştirilmesi gereken yönlerini değerlendirir.",
-     "yanlisNeden": "Yalnız öğrenci başarısı değildir; bu öğrenme kanıtlarının konusudur.",
+     "tabela": "Destekleyicisidir",
+     "aciklama": "Program dışı etkinlikler destekleyicidir.",
+     "yanlisNeden": "Yerine geçmez.",
      "anlat": [
-      "**Öğretmen Yansıtmaları**\n\nÖğretmen, kendi uygulamasını ve öğretim programının **güçlü ve geliştirilmesi gereken yönlerini** değerlendirir. Ders sonrası günlükler, zümreyle paylaşılan notlar ve dönem sonu raporları yansıtmanın veri kaynaklarıdır. Öğretmen yansıtmaları **öğretmenin ve öğretimin gelişimini** amaçlar; öğrencinin öğrendiğini gösteren öğrenme kanıtlarından farklıdır."
+      "Program dışı etkinlikler **bütüncül eğitimin destekleyicisidir**; eğitimi **sınıf ve okul sınırlarının ötesine** taşır.\n\n**Amaçları:** zihinsel, sosyal-duygusal, fiziksel ve ahlaki gelişim; becerilerin **gerçek hayatta** uygulanması; akademik çalışmaları zenginleştirme; **zamanı etkili kullanma**; **estetik duyarlılık**.\n\n**Katkı alanları:**\n• Bireysel: ilgi ve yetenek keşfi, öz güven, güçlü şahsiyet\n• Zihinsel: karar verme, eleştirel düşünme, problem çözme\n• Sosyal-duygusal: **stres ve kaygıyla başa çıkma**, takım çalışması, çatışma çözme\n• Fiziksel: sağlıklı hayat tarzı, **kendi sınırlarını zorlama**\n• Ahlaki: merhamet, dayanışma, **adil rekabet**, yardımlaşma",
+      "**İki boyut:**\n• **Sosyal sorumluluk programı:** eğitim, kültür, spor, sağlık, sosyal hizmetler, **çevre koruma**, **afet ve acil durum yönetimi**. Öğrenciyi **sosyal girişimcilikle** tanıştırır; **dayanışma ve ağ oluşturmayı** gerektirir.\n• **Hayat boyu öğrenme / kariyer deneyimleri:** öğrenen toplumun ve bilgi toplumunun yansıması; bilgiyi **içsel motivasyonla** arama; **istihdam öncelikli** yaklaşımı destekler. **Öğrenmeyi öğrenme, liderlik, kariyer gelişimi ve inisiyatif alma** deneyimi kazandırır; ilgi-yetenek keşfi ve meslekleri tanıma."
      ]
     },
     {
-     "id": "q30",
-     "olay": "Bir öğretmen, her ders sonrasında derste neyin işe yaradığını ve neyin geliştirilmesi gerektiğini bir günlüğe yazmakta ve bu notları zümre toplantılarında meslektaşlarıyla paylaşmaktadır.",
-     "soru": "Bu uygulama öğretim programının aşağıdaki bölümlerinden hangisine karşılık gelir?",
-     "dogru": "Öğretmen yansıtmaları",
-     "yanlis": "Okul temelli planlama",
-     "dogruSolda": false,
-     "tabela": "Öğretmen yansıtmaları",
-     "aciklama": "Kanıt öğrenciye aittir; öğretmenin kendi notları öğretmen yansıtmalarıdır.",
-     "yanlisNeden": "Zümre çağrışımı: Zümre okul temelli planlamada karar verir."
-    },
-    {
-     "id": "q47",
-     "olay": "Bir öğretmen her ders sonunda programın sınıfında işe yarayan ve geliştirilmesi gereken yönlerini not almakta, dönem sonunda bunları zümresiyle paylaşmaktadır.",
-     "soru": "Bu uygulamanın temel amacı hangisidir?",
-     "dogru": "Öğretmenin ve öğretimin gelişimini sağlamak",
-     "yanlis": "Öğrencileri başarılarına göre sıralamak",
-     "dogruSolda": true,
-     "tabela": "Öğretmen Yansıtmaları",
-     "aciklama": "Yansıtma notları değerlendirme aracı sanılır. Öğretmen yansıtmaları öğretmenin ve öğretimin gelişimini amaçlar; öğrenci notu ya da denetim raporu değildir.",
-     "yanlisNeden": "Model ruhuna aykırı: Sıralama amaçlanmaz."
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Öğretmen Yansıtmaları",
-   "alt": "Okul Temelli Planlamanın Ayrıntıları (Ortak Metin 1.4.10)",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q50",
-     "olay": "Bir öğretmen her dersten sonra günlük tutuyor, zümresiyle notlarını paylaşıyor ve dönem sonunda programın güçlü ve geliştirilmesi gereken yönlerini raporluyor.",
-     "soru": "Öğretmenin bu çalışmalarının temel amacı hangisidir?",
-     "dogru": "Öğretmenin ve öğretimin gelişimini desteklemek",
-     "yanlis": "Okul temelli planlama süresini belirlemek",
-     "dogruSolda": false,
-     "tabela": "Öğretmen Yansıtmaları",
-     "aciklama": "Öğretmen yansıtmaları öğretmeni ve öğretimi geliştirir. Öğrencinin öğrendiğini gösteren şey öğrenme kanıtlarıdır."
-    },
-    {
-     "id": "q66",
-     "olay": "Maarif Modeli'nde öğretmen yansıtmalarının amacı hangisidir?",
+     "id": "d2",
+     "olay": "Hangisi program dışı etkinliklerin amaçlarından biridir?",
      "soru": "",
-     "dogru": "Öğretmenin ve öğretimin gelişimini sağlamak",
-     "yanlis": "Öğrencinin not ortalamasını hesaplamak",
+     "dogru": "Zamanı etkili kullanmak ve estetik duyarlılık",
+     "yanlis": "Sınav puanını artırmak",
      "dogruSolda": true,
-     "tabela": "Öğretmen Yansıtmaları",
-     "aciklama": "Öğretmen yansıtmaları öğretmenin ve öğretimin gelişimini amaçlar; öğrenme kanıtlarından farklıdır."
+     "tabela": "Zamanı etkili kullanmak",
+     "aciklama": "Zaman ve estetik amaçlardandır.",
+     "yanlisNeden": "Sınav puanı amaç değildir."
     },
     {
-     "id": "q49",
-     "olay": "I. Sosyal sorumluluk programı\nII. Hayat boyu öğrenme\nIII. Okul temelli planlama",
-     "soru": "Ortak Metin'e göre yukarıdakilerden hangileri program dışı etkinliklerin boyutlarındandır?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": false,
-     "tabela": "Okul Temelli Planlamanın",
-     "aciklama": "Program dışı etkinliklerin iki boyutu sosyal sorumluluk ve hayat boyu öğrenmedir. Okul temelli planlama ders kapsamında zümre kararıyla ayrılan süredir.",
-     "anlat": [
-      "**Öğretmen Yansıtmaları**\n\n**Okul yöneticisinin Maarif Modeli kontrol listesi** Zümre kararları: okul temelli planlama süreleri yıllık planlarda mı? Her ünitede en az bir performans görevi planlanmış mı? Farklılaştırma (zenginleştirme-destekleme) zümre planlarında yer alıyor mu? Sosyal sorumluluk ve kariyer deneyimleri planlandı mı? Öğretmen yansıtmaları zümrede paylaşılıyor mu?",
-      "**Okul Temelli Planlamanın Ayrıntıları (Ortak Metin 1.4.10)**\n\n• **Tanım:** Zümre öğretmenler kurulunun ders kapsamında yapılmasına karar verdiği **araştırma ve gözlem, sosyal etkinlikler, proje çalışmaları, yerel çalışmalar, okuma etkinlikleri** gibi çalışmalara ayrılan **süredir**.\n• **Amaç:** Öğretmene programı **uyarlama imkânı** vererek **esneklik** sağlamak. Öğretmene **özerklik** tanır; programın **tamamlayıcısı ve destekleyicisi** sayılır."
-     ]
-    },
-    {
-     "id": "q24",
-     "olay": "Türkiye Yüzyılı Maarif Modeli öğretim programları, Türk millî eğitiminin genel amaçları ve temel ilkeleri esas alınarak hazırlanmıştır.",
-     "soru": "Bu genel amaçlar ve temel ilkeler aşağıdaki düzenlemelerden hangisinde yer alır?",
-     "dogru": "1739 sayılı Millî Eğitim Temel Kanunu",
-     "yanlis": "222 sayılı İlköğretim ve Eğitim Kanunu",
-     "dogruSolda": false,
-     "tabela": "Okul Temelli Planlamanın",
-     "aciklama": "Öğretim programları 1739 sayılı Millî Eğitim Temel Kanunu'nun 2. maddesindeki genel amaçlar ile temel ilkeler esas alınarak hazırlanmıştır.",
-     "yanlisNeden": "222 sayılı Kanun ilköğretimin işleyişini düzenler.",
-     "anlat": [
-      "**Okul Temelli Planlamanın Ayrıntıları (Ortak Metin 1.4.10)**\n\n• **Dikkate alınacaklar:** 1739 sayılı Kanun'daki **genel amaçlar** ve **temel ilkeler**, programların **genel amaçları** ve **öğrenme çıktıları**.\n• **Süre nerede yazar?** Her programın ünite/tema/öğrenme alanı **süre tablolarında** belirtilir; yıl içinde planlanır ve **yıllık planda** gösterilir.\n• **Sistematik yaklaşım:** ihtiyacı net belirlemek → ihtiyacı giderecek faaliyeti yürütmek → faaliyetin etkisini **değerlendirmek**."
-     ]
-    },
-    {
-     "id": "q32",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde okul temelli planlama kapsamında yürütülecek çalışmalarda dikkate alınacak hususlar belirtilmiştir.",
-     "soru": "Hangisinin dikkate alınması öngörülmemiştir?",
-     "dogru": "Okulun bir önceki yılki merkezî sınav sıralaması",
-     "yanlis": "Öğretim programlarının öğrenme çıktıları",
-     "dogruSolda": false,
-     "tabela": "Okul Temelli Planlamanın",
-     "aciklama": "Ortak Metin okul temelli planlamada 1739 sayılı Kanun'un genel amaçları ve temel ilkeleri ile programların genel amaçları ve öğrenme çıktılarının dikkate alınmasını ister. Sınav sıralaması sayılmaz.",
-     "yanlisNeden": "Doğru bilgi: Öğrenme çıktıları dikkate alınır."
-    },
-    {
-     "id": "q33",
-     "olay": "Bir okul müdürü, okul temelli planlamaya ayrılan sürenin nasıl belirlendiğini öğretmenlere açıklamaktadır.",
-     "soru": "Okul temelli planlamaya ayrılan süreyle ilgili hangisi doğrudur?",
-     "dogru": "Programların süre tablolarında belirtilir ve yıllık planlarda gösterilir.",
-     "yanlis": "Programların süre tablolarında belirtilir ve okul gelişim planında gösterilir.",
-     "dogruSolda": false,
-     "tabela": "Okul Temelli Planlamanın",
-     "aciklama": "Süre her programın ünite/tema/öğrenme alanı süre tablolarında yer alır; zümre kararıyla yıl içinde planlanır ve yıllık planda gösterilir. \"Öğretmenler kurulu\" ve \"okul gelişim planı\" çeldiricidir.",
-     "yanlisNeden": "Belge değiştirildi: Okul gelişim planı en sık çeldiricidir."
-    }
-   ]
-  },
-  {
-   "id": "y4",
-   "ad": "4. Okul Temelli Planlamanın Ayrıntıları (Ortak Metin 1.4.10)",
-   "alt": "Program Dışı Etkinliklerin Ayrıntıları (1.4.11)",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q34",
-     "olay": "Bir zümre, okul temelli planlama süresini kullanmadan önce öğrencilerin yakın çevrelerindeki tarihî yapıları tanımadığını tespit etmiş, ardından yerel bir araştırma çalışması yürütmüş ve sonunda çalışmanın etkisini ölçmüştür.",
-     "soru": "Zümrenin izlediği bu yol, Ortak Metin'deki aşağıdaki beklentilerden hangisiyle örtüşür?",
-     "dogru": "Sistematik yaklaşım: ihtiyaç belirleme, faaliyet, değerlendirme",
-     "yanlis": "Ön değerlendirme süreci",
-     "dogruSolda": false,
-     "tabela": "Okul Temelli Planlamanın",
-     "aciklama": "Ortak Metin okul temelli planlamanın sistematik bir yaklaşım gerektirdiğini; ihtiyacın net belirlenmesini, uygun faaliyetin yürütülmesini ve etkisinin değerlendirilmesini bekler.",
-     "yanlisNeden": "İlk adım tuzağı: Tespit adımı ön değerlendirmeye benzer ama süreç bütün olarak sistematik yaklaşımdır."
-    },
-    {
-     "id": "q54",
-     "olay": "Okul temelli planlamada dikkate alınacaklar arasında hangisi yer almaz?",
+     "id": "d3",
+     "olay": "Adil rekabet hangi gelişim alanına katkıdır?",
      "soru": "",
-     "dogru": "Merkezî sınav soru dağılımı",
-     "yanlis": "Programların genel amaçları",
+     "dogru": "Ahlaki gelişim",
+     "yanlis": "Fiziksel gelişim",
      "dogruSolda": false,
-     "tabela": "Merkezî sınav soru dağılımı",
-     "aciklama": "Okul temelli planlama 1739'un genel amaç ve ilkelerine, programların amaç ve öğrenme çıktılarına dayanır."
+     "tabela": "Ahlaki gelişim",
+     "aciklama": "Adil rekabet ahlaki gelişimdedir.",
+     "yanlisNeden": "Spor yüzünden fiziksel sanılır."
     },
     {
-     "id": "q61",
-     "olay": "Ortak Metin'e göre okul temelli planlamada izlenecek sistematik yaklaşımın sırası hangisidir?",
+     "id": "d4",
+     "olay": "Stres ve kaygıyla başa çıkma hangi gelişim alanına katkıdır?",
      "soru": "",
-     "dogru": "İhtiyacı net belirlemek – İhtiyacı giderecek faaliyeti yürütmek – Faaliyetin etkisini değerlendirmek",
-     "yanlis": "Faaliyeti yürütmek – İhtiyacı belirlemek – Değerlendirmek",
+     "dogru": "Sosyal-duygusal gelişim",
+     "yanlis": "Bireysel gelişim",
      "dogruSolda": true,
-     "tabela": "Okul Temelli Planlamanın",
-     "aciklama": "Sıra: ihtiyacı net belirlemek, ihtiyacı giderecek faaliyeti yürütmek, faaliyetin etkisini değerlendirmek."
+     "tabela": "Sosyal-duygusal gelişim",
+     "aciklama": "Stresle başa çıkma sosyal-duygusaldır.",
+     "yanlisNeden": "Bireysel ilgi ve yetenek keşfidir."
     },
     {
-     "id": "q35",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde program dışı etkinliklerin amaçları sıralanmıştır.",
-     "soru": "Hangisi bu amaçlar arasında yer almaz?",
-     "dogru": "Öğrencileri merkezî sınavlara hazırlamak",
-     "yanlis": "Akademik çalışmaları zenginleştirmek",
-     "dogruSolda": true,
-     "tabela": "Program Dışı Etkinliklerin",
-     "aciklama": "Program dışı etkinliklerin amaçları zihinsel, sosyal-duygusal, fiziksel ve ahlaki gelişimi desteklemek, becerileri gerçek hayatta uygulatmak, akademik çalışmaları zenginleştirmek, zamanı etkili kullanmak ve estetik duyarlılığı artırmaktır. Sınava hazırlık sayılmaz.",
-     "yanlisNeden": "Doğru bilgi: Akademik zenginleştirme amaçtır.",
-     "anlat": [
-      "**Okul Temelli Planlamanın Ayrıntıları (Ortak Metin 1.4.10)**\n\n• Faaliyetlerde öğrenci katılımı desteklenir, **yaparak yaşayarak** öğrenmeye imkân verilir, öğrencinin **bütüncül gelişimine** hizmet edilir.",
-      "**Program Dışı Etkinliklerin Ayrıntıları (1.4.11)**\n\nProgram dışı etkinlikler **bütüncül eğitimin destekleyicisidir**; eğitimi **sınıf ve okul sınırlarının ötesine** taşır. Amaçları: zihinsel, sosyal-duygusal, fiziksel ve ahlaki gelişimi desteklemek; becerilerin gerçek hayatta uygulanmasına imkân vermek; akademik çalışmaları zenginleştirmek; **zamanı etkili kullanmak**; **estetik duyarlılığı** artırmak.\n• **Bireysel gelişim**: İlgi ve yeteneği keşfetme, öz güven, güçlü şahsiyet"
-     ]
-    },
-    {
-     "id": "q63",
-     "olay": "Ortak Metin'e göre hangisi program dışı etkinliklerin amaçlarından biri değildir?",
+     "id": "d5",
+     "olay": "Kendi sınırlarını zorlama hangi gelişim alanına katkıdır?",
      "soru": "",
-     "dogru": "Ders saatlerini artırarak konu yetiştirmeyi hızlandırmak",
-     "yanlis": "Becerilerin gerçek hayatta uygulanmasına imkân vermek",
+     "dogru": "Fiziksel gelişim",
+     "yanlis": "Zihinsel gelişim",
      "dogruSolda": false,
-     "tabela": "Program Dışı Etkinliklerin",
-     "aciklama": "Program dışı etkinlikler eğitimi sınıf ve okul sınırlarının ötesine taşıyan, bütüncül eğitimi destekleyen etkinliklerdir; konu yetiştirme amacı taşımaz."
+     "tabela": "Fiziksel gelişim",
+     "aciklama": "Sınırları zorlama fizikseldir.",
+     "yanlisNeden": "Zihinsel karar verme ve problem çözmedir."
     },
     {
-     "id": "q38",
-     "olay": "Bir okulda öğrenciler, mahallelerindeki yaşlılar için bir yardım ağı kurmak amacıyla belediye ve sivil toplum kuruluşlarıyla iş birliği yapmaktadır.",
-     "soru": "Ortak Metin'e göre sosyal sorumluluk programıyla ilgili hangisi doğrudur?",
-     "dogru": "Öğrencileri sosyal girişimcilikle tanıştırır; kişi ve kuruluşlarla dayanışma ve ağ oluşturmayı gerektirir.",
-     "yanlis": "Okul içindeki etkinliklerle sınırlıdır; dış kuruluşlarla iş birliği yapılmaz.",
-     "dogruSolda": false,
-     "tabela": "Program Dışı Etkinliklerin",
-     "aciklama": "Ortak Metin sosyal sorumluluk programının öğrencileri sosyal girişimcilikle tanıştırdığını ve benzer düşünen kişi ve kuruluşlarla dayanışma ve ağ oluşturmayı gerektirdiğini belirtir.",
-     "yanlisNeden": "Tersine çevrildi: Dış kuruluşlarla ağ oluşturmak gerekir.",
-     "anlat": [
-      "**Program Dışı Etkinliklerin Ayrıntıları (1.4.11)**\n\n• **Zihinsel gelişim**: Karar verme, eleştirel düşünme, problem çözme\n• **Sosyal-duygusal gelişim**: Stres ve kaygıyla başa çıkma, takım çalışması, çatışma çözme\n• **Fiziksel gelişim**: Sağlıklı hayat tarzı, kendi sınırlarını zorlama\n• **Ahlaki gelişim**: Merhamet, dayanışma, **adil rekabet**, yardımlaşma\n**İki boyut:**\n• **Sosyal sorumluluk programı:** eğitim, kültür, spor, sağlık, sosyal hizmetler, **çevre koruma**, **afet ve acil durum yönetimi** gibi alanlarda proje ve faaliyetler. Öğrenciyi **sosyal girişimcilikle** tanıştırır; benzer düşünen kişi ve kuruluşlarla **dayanışma ve ağ oluşturmayı** gerektirir."
-     ]
+     "id": "d6",
+     "olay": "Öz güven ve güçlü şahsiyet hangi gelişim alanına katkıdır?",
+     "soru": "",
+     "dogru": "Bireysel gelişim",
+     "yanlis": "Ahlaki gelişim",
+     "dogruSolda": true,
+     "tabela": "Bireysel gelişim",
+     "aciklama": "Öz güven bireysel gelişimdir.",
+     "yanlisNeden": "Ahlaki merhamet ve dayanışmadır."
     },
     {
-     "id": "q58",
-     "olay": "Program dışı etkinliklerin, öğrenciyi sosyal girişimcilikle tanıştıran ve dayanışma ile ağ oluşturmayı gerektiren boyutu hangisidir?",
+     "id": "d7",
+     "olay": "Karar verme ve eleştirel düşünme hangi gelişim alanına katkıdır?",
+     "soru": "",
+     "dogru": "Zihinsel gelişim",
+     "yanlis": "Sosyal-duygusal gelişim",
+     "dogruSolda": false,
+     "tabela": "Zihinsel gelişim",
+     "aciklama": "Bunlar zihinsel gelişimdir.",
+     "yanlisNeden": "Sosyal-duygusal stres ve takım çalışmasıdır."
+    },
+    {
+     "id": "d8",
+     "olay": "Program dışı etkinliklerin iki boyutu hangileridir?",
+     "soru": "",
+     "dogru": "Sosyal sorumluluk ve hayat boyu öğrenme",
+     "yanlis": "Kulüp ve tören",
+     "dogruSolda": true,
+     "tabela": "Sosyal sorumluluk ve hayat",
+     "aciklama": "İki boyut sosyal sorumluluk ve hayat boyu öğrenmedir.",
+     "yanlisNeden": "Kulüp ve tören boyut değildir."
+    },
+    {
+     "id": "d9",
+     "olay": "Afet ve acil durum yönetimi hangi boyuttadır?",
      "soru": "",
      "dogru": "Sosyal sorumluluk programı",
-     "yanlis": "Kapsamlı Gelişimsel Rehberlik Programı",
+     "yanlis": "Hayat boyu öğrenme",
      "dogruSolda": false,
      "tabela": "Sosyal sorumluluk programı",
-     "aciklama": "Sosyal girişimcilik ve ağ oluşturma sosyal sorumluluk programının özelliğidir."
+     "aciklama": "Afet sosyal sorumluluk alanıdır.",
+     "yanlisNeden": "Hayat boyu öğrenme kariyer ve meslektir."
+    },
+    {
+     "id": "d10",
+     "olay": "Sosyal sorumluluk programı öğrenciyi neyle tanıştırır?",
+     "soru": "",
+     "dogru": "Sosyal girişimcilik",
+     "yanlis": "Borsa ve yatırım",
+     "dogruSolda": false,
+     "tabela": "Sosyal girişimcilik",
+     "aciklama": "Sosyal girişimcilikle tanıştırır.",
+     "yanlisNeden": "Borsa ilgisizdir."
+    },
+    {
+     "id": "d11",
+     "olay": "Hayat boyu öğrenme nasıl tanımlanır?",
+     "soru": "",
+     "dogru": "Bilgiyi içsel motivasyonla aramak",
+     "yanlis": "Zorunlu hizmet içi eğitim",
+     "dogruSolda": true,
+     "tabela": "Bilgiyi içsel motivasyonla",
+     "aciklama": "Tanım içsel motivasyondur.",
+     "yanlisNeden": "Zorunluluk dış motivasyondur."
+    },
+    {
+     "id": "d12",
+     "olay": "Hayat boyu öğrenme hangi yaklaşımı destekler?",
+     "soru": "",
+     "dogru": "İstihdam öncelikli",
+     "yanlis": "Sınav öncelikli",
+     "dogruSolda": false,
+     "tabela": "İstihdam öncelikli",
+     "aciklama": "Hayat boyu öğrenme istihdam önceliklidir.",
+     "yanlisNeden": "Sınav öncelikli değildir."
+    },
+    {
+     "id": "d13",
+     "olay": "Meslekleri tanıma ve ilgi-yetenek keşfi hangi boyuttadır?",
+     "soru": "",
+     "dogru": "Hayat boyu öğrenme / kariyer deneyimleri",
+     "yanlis": "Sosyal sorumluluk",
+     "dogruSolda": true,
+     "tabela": "Hayat boyu öğrenme",
+     "aciklama": "Meslek tanıma kariyer deneyimidir.",
+     "yanlisNeden": "Sosyal sorumluluk topluma katkıdır."
+    },
+    {
+     "id": "d14",
+     "olay": "Sosyal sorumluluk programı neyi gerektirir?",
+     "soru": "",
+     "dogru": "Dayanışma ve ağ oluşturma",
+     "yanlis": "Yalnız bireysel çalışma",
+     "dogruSolda": false,
+     "tabela": "Dayanışma ve ağ oluşturma",
+     "aciklama": "Dayanışma ve ağ gerekir.",
+     "yanlisNeden": "Yalnız bireysel değildir."
+    },
+    {
+     "id": "d15",
+     "olay": "Model hayat boyu öğrenmeyi hangi deneyimler için önemli görür?",
+     "soru": "",
+     "dogru": "Öğrenmeyi öğrenme, liderlik, kariyer gelişimi, inisiyatif alma",
+     "yanlis": "Yalnız yabancı dil öğrenme",
+     "dogruSolda": true,
+     "tabela": "Öğrenmeyi öğrenme",
+     "aciklama": "Dört deneyim sayılır.",
+     "yanlisNeden": "Yalnız dil eksiktir."
     }
    ]
   },
   {
-   "id": "y5",
-   "ad": "5. Program Dışı Etkinliklerin Ayrıntıları (1.4.11)",
-   "alt": "Kapsamlı Gelişimsel Rehberlik Programı (1.4.12)",
+   "id": "rehber",
+   "ad": "Kapsamlı Gelişimsel Rehberlik Programı yolu",
+   "alt": "Önle, çöz, beceri kazandır",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q36",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde hayat boyu öğrenme, program dışı etkinliklerin başlıklarından biri olarak ele alınmaktadır.",
-     "soru": "Hayat boyu öğrenmeyle ilgili hangisi doğrudur?",
-     "dogru": "Kişinin bilgiyi içsel bir motivasyonla araması olarak tanımlanır.",
-     "yanlis": "Okul temelli planlama süresi içinde yürütülen bir derstir",
-     "dogruSolda": true,
-     "tabela": "Program Dışı Etkinliklerin",
-     "aciklama": "Hayat boyu öğrenme, öğrenen toplumun yansıması ve kişinin bilgiyi içsel motivasyonla araması olarak tanımlanır. Sosyal sorumluluk programıyla birlikte program dışı etkinliklerin iki boyutundan biridir; onun alt başlığı değildir.",
-     "yanlisNeden": "Kavram karıştırıldı: Program dışı etkinliktir, ders değildir.",
-     "anlat": [
-      "**Program Dışı Etkinliklerin Ayrıntıları (1.4.11)**\n\n• **Hayat boyu öğrenme:** öğrenen toplumun ve bilgi toplumunun yansımasıdır; kişinin bilgiyi **içsel motivasyonla** araması olarak tanımlanır; **istihdam öncelikli** yaklaşımı destekler. Model, hayat boyu öğrenmeyi **öğrenmeyi öğrenme, liderlik, kariyer gelişimi ve inisiyatif alma** konularında deneyim kazandırdığı için önemli görür."
-     ]
-    },
-    {
-     "id": "q37",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'ne göre hayat boyu öğrenme, öğrencilerin çeşitli konularda deneyim kazanmasını sağlamaktadır.",
-     "soru": "Hangisi bu konular arasında önemli görülmez?",
-     "dogru": "Rekabetçi sınav stratejileri",
-     "yanlis": "Öğrenmeyi öğrenme",
-     "dogruSolda": true,
-     "tabela": "Rekabetçi sınav stratejileri",
-     "aciklama": "Ortak Metin hayat boyu öğrenmeyi öğrenmeyi öğrenme, liderlik, kariyer gelişimi ve inisiyatif alma konularında deneyim kazandırdığı için önemli görür.",
-     "yanlisNeden": "Doğru bilgi: Öğrenmeyi öğrenme önemlidir."
-    },
-    {
-     "id": "q57",
-     "olay": "Ortak Metin'de program dışı etkinliklerin hayat boyu öğrenme boyutu, öğrencilere bazı konularda deneyim kazandırdığı için önemli görülür.",
-     "soru": "Bu konular hangisinde doğru olarak verilmiştir?",
-     "dogru": "Öğrenmeyi öğrenme ve liderlik",
-     "yanlis": "Yalnız sınav hazırlığı",
-     "dogruSolda": true,
-     "tabela": "Program Dışı Etkinliklerin",
-     "aciklama": "Hayat boyu öğrenme öğrenmeyi öğrenme, liderlik, kariyer ve inisiyatif konularında deneyim kazandırır."
-    },
-    {
-     "id": "q06",
-     "olay": "Bir okulda rehberlik hizmetleri yalnızca sorun yaşayan öğrencilere değil, bütün öğrencilere yönelik olarak ve gelişim dönemlerinin gereklerine göre planlanmaktadır.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'nde okul rehberlik ve psikolojik danışma hizmetleri aşağıdaki modellerden hangisi temelinde yürütülür?",
+     "id": "r1",
+     "olay": "RPD hizmetleri hangi model temelinde yürütülür?",
+     "soru": "",
      "dogru": "Gelişimsel rehberlik modeli",
      "yanlis": "Krize yönelik rehberlik modeli",
-     "dogruSolda": true,
+     "dogruSolda": false,
      "tabela": "Gelişimsel rehberlik modeli",
-     "aciklama": "Maarif Modeli kapsamında RPD hizmetleri gelişimsel rehberlik modeli temelinde yürütülür.",
-     "yanlisNeden": "Yalnız krize yönelik değildir; önleyicidir.",
+     "aciklama": "Model gelişimsel rehberliktir.",
+     "yanlisNeden": "Krize yönelik model değildir.",
      "anlat": [
-      "**Kapsamlı Gelişimsel Rehberlik Programı (1.4.12)**\n\n• RPD hizmetleri hem **programlı** hem **program dışı** etkinlikler kapsamındadır ve **gelişimsel rehberlik modeli** temelinde yürütülür.\n• Gelişimsel rehberlik modeli üç şey amaçlar: **bağımlılık, şiddet, zorbalık** gibi sorunları **önlemek**; var olan sorunları çözmesine yardım etmek; **yaşam becerileri** kazandırmak."
+      "• RPD hizmetleri hem **programlı** hem **program dışı** etkinliklerdedir; **gelişimsel rehberlik modeli** temelinde yürütülür.\n• Gelişimsel rehberliğin üç amacı: **bağımlılık, şiddet, zorbalık** gibi sorunları **önlemek** · var olan sorunları çözmeye yardım · **yaşam becerileri** kazandırmak.\n• KGRP'nin **dayanağı öğrenci profilidir** (ahlaklı, bilge, cesaretli, estetik, iradeli, merhametli, sağlıklı, sorgulayıcı, üretken, vatansever).\n• KGRP **sosyal-duygusal, eğitsel ve mesleki** becerileri geliştirir; **öğrenme ürünü/çıktısı temelli**, somut ve kanıtlanabilir beceriler kazandırır."
      ]
     },
     {
-     "id": "q08",
-     "olay": "Bir okul müdürü, rehberlik çalışmalarının ders saatleri dışında da sürmesini sağlamak için okulun yıllık planını hazırlamaktadır.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre okul rehberlik ve psikolojik danışma hizmetleri aşağıdaki etkinliklerden hangisi kapsamında yer alır?",
-     "dogru": "Hem programlı hem program dışı etkinlikler",
-     "yanlis": "Yalnız program dışı etkinlikler",
-     "dogruSolda": false,
-     "tabela": "Kapsamlı Gelişimsel",
-     "aciklama": "Okul RPD hizmetleri hem programlı etkinlikler hem de program dışı etkinlikler kapsamında yer alır.",
-     "yanlisNeden": "Yalnız program dışı değildir."
-    },
-    {
-     "id": "q40",
-     "olay": "Bir okul müdürü, okuldaki rehberlik hizmetlerinin bütün öğrencileri kapsayacak ve gelişim dönemlerine uygun olacak şekilde planlanmasını istemektedir.",
-     "soru": "Ortak Metin'e göre okul rehberlik ve psikolojik danışma hizmetleri aşağıdaki modellerden hangisi temelinde yürütülür?",
-     "dogru": "Gelişimsel rehberlik modeli",
-     "yanlis": "Önleyici rehberlik modeli",
-     "dogruSolda": true,
-     "tabela": "Gelişimsel rehberlik modeli",
-     "aciklama": "Maarif Modeli'nde RPD hizmetleri gelişimsel rehberlik modeli temelinde yürütülür. Bu model önlemeyi, sorun çözmeye yardımı ve yaşam becerisi kazandırmayı amaçlar.",
-     "yanlisNeden": "Parça-bütün karıştırıldı: Önleme gelişimsel modelin amaçlarından biridir; modelin adı değildir."
-    },
-    {
-     "id": "q52",
-     "olay": "I. Bağımlılık, şiddet ve zorbalık gibi sorunları önlemek\nII. Var olan sorunları çözmeye yardım etmek\nIII. Yaşam becerileri kazandırmak",
-     "soru": "Yukarıdakilerden hangileri gelişimsel rehberlik modelinin amaçlarındandır?",
-     "dogru": "I, II ve III",
-     "yanlis": "II ve III",
-     "dogruSolda": false,
-     "tabela": "Kapsamlı Gelişimsel",
-     "aciklama": "Gelişimsel rehberlik yalnız önleyici değildir; önleme, sorun çözmeye yardım ve yaşam becerisi kazandırmayı birlikte amaçlar."
-    }
-   ]
-  },
-  {
-   "id": "y6",
-   "ad": "6. Kapsamlı Gelişimsel Rehberlik Programı (1.4.12)",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q62",
-     "olay": "Kapsamlı gelişimsel rehberlik programının dayandığı gelişimsel rehberlik modelinin amaçlarından biri hangisi değildir?",
+     "id": "r2",
+     "olay": "Gelişimsel rehberliğin önlemeyi amaçladığı sorunlar hangileridir?",
      "soru": "",
-     "dogru": "Öğrencileri akademik başarılarına göre sıralayıp yerleştirmek",
-     "yanlis": "Öğrencinin var olan sorunları çözmesine yardım etmek",
-     "dogruSolda": false,
-     "tabela": "Kapsamlı Gelişimsel",
-     "aciklama": "Gelişimsel rehberlik modeli önlemeyi, sorun çözmeye yardımı ve yaşam becerisi kazandırmayı amaçlar; öğrencileri sıralamak amacı değildir."
-    },
-    {
-     "id": "q70",
-     "olay": "Bir okulda gelişimsel rehberlik modeline göre hazırlanan rehberlik programı, öğretmenler kurulunda tanıtılmaktadır.",
-     "soru": "Hangisi gelişimsel rehberlik modelinin amaçları arasında yer almaz?",
-     "dogru": "Öğrencileri başarı sırasına göre sınıflara ayırmak",
-     "yanlis": "Öğrencilerin kendini tanımasına yardım etmek",
-     "dogruSolda": false,
-     "tabela": "Kapsamlı Gelişimsel",
-     "aciklama": "Gelişimsel rehberlik; olası sorunları önlemeyi, var olan sorunların çözümüne yardım etmeyi ve yaşam becerileri kazandırmayı amaçlar.",
-     "yanlisNeden": "Kendini tanımaya yardım amaçtır."
-    },
-    {
-     "id": "q39",
-     "olay": "Bir okulda Kapsamlı Gelişimsel Rehberlik Programı (KGRP) uygulanmaktadır.",
-     "soru": "Ortak Metin'e göre KGRP öğrencilerin aşağıdaki becerilerinden hangisini geliştirmeyi amaçlar?",
-     "dogru": "Sosyal-duygusal, eğitsel ve mesleki",
-     "yanlis": "Sosyal-duygusal, akademik ve kişisel",
+     "dogru": "Bağımlılık, şiddet, zorbalık",
+     "yanlis": "Düşük not ve devamsızlık",
      "dogruSolda": true,
-     "tabela": "Kapsamlı Gelişimsel",
-     "aciklama": "KGRP öğrencilerin sosyal-duygusal, eğitsel ve mesleki becerilerini geliştirmeye odaklanır. \"Benlik, sosyal, entelektüel\" eğilimlerin, \"temel, bütünleşik, üst düzey\" kavramsal becerilerin sınıflamasıdır.",
-     "yanlisNeden": "İki öğe değiştirildi: \"Eğitsel\" ve \"mesleki\" yerine benzer görünen kavramlar.",
-     "anlat": [
-      "**Kapsamlı Gelişimsel Rehberlik Programı (1.4.12)**\n\n• KGRP'nin **dayanağı öğrenci profilidir** (ahlaklı, bilge, cesaretli, estetik, iradeli, merhametli, sağlıklı, sorgulayıcı, üretken, vatansever).\n• KGRP öğrencilerin **sosyal-duygusal, eğitsel ve mesleki** becerilerini geliştirir; **öğrenme ürünü/çıktısı temelli**, somut ve kanıtlanabilir beceriler kazandırır."
-     ]
+     "tabela": "Bağımlılık, şiddet, zorbalık",
+     "aciklama": "Önlenecekler bağımlılık, şiddet, zorbalıktır.",
+     "yanlisNeden": "Not ve devamsızlık sayılmaz."
     },
     {
-     "id": "q51",
-     "olay": "Kapsamlı Gelişimsel Rehberlik Programı'nın (KGRP) dayanağı hangisidir?",
+     "id": "r3",
+     "olay": "KGRP'nin dayanağı nedir?",
      "soru": "",
      "dogru": "Öğrenci profili",
-     "yanlis": "Farklılaştırma",
+     "yanlis": "Merkezî sınav sonuçları",
      "dogruSolda": false,
      "tabela": "Öğrenci profili",
-     "aciklama": "KGRP'nin dayanağı öğrenci profilidir (ahlaklı, bilge, cesaretli, estetik, iradeli, merhametli, sağlıklı, sorgulayıcı, üretken, vatansever)."
+     "aciklama": "Dayanak öğrenci profilidir.",
+     "yanlisNeden": "Sınav sonucu dayanak değildir."
     },
     {
-     "id": "q56",
-     "olay": "Kapsamlı Gelişimsel Rehberlik Programı'nın öğrencilerde geliştirmeyi amaçladığı beceriler hangisinde doğru olarak verilmiştir?",
+     "id": "r4",
+     "olay": "KGRP hangi becerileri geliştirir?",
      "soru": "",
      "dogru": "Sosyal-duygusal, eğitsel ve mesleki",
-     "yanlis": "Yalnız mesleki",
+     "yanlis": "Yalnız akademik",
      "dogruSolda": true,
-     "tabela": "Kapsamlı Gelişimsel",
-     "aciklama": "KGRP sosyal-duygusal, eğitsel ve mesleki becerileri geliştirir."
+     "tabela": "Sosyal-duygusal, eğitsel",
+     "aciklama": "Üç alan sayılır.",
+     "yanlisNeden": "Yalnız akademik eksiktir."
     },
     {
-     "id": "q68",
-     "olay": "Bir okulda rehberlik servisi, Kapsamlı Gelişimsel Rehberlik Programı'nı (KGRP) uygulamaya hazırlanmaktadır.",
-     "soru": "KGRP'nin dayanağını hangisi oluşturur?",
-     "dogru": "Modeldeki öğrenci profili",
-     "yanlis": "Okulun fiziki imkânları",
+     "id": "r5",
+     "olay": "KGRP nasıl beceriler kazandırır?",
+     "soru": "",
+     "dogru": "Öğrenme ürünü/çıktısı temelli, somut ve kanıtlanabilir",
+     "yanlis": "Soyut ve ölçülemez",
+     "dogruSolda": false,
+     "tabela": "Öğrenme ürünü/çıktısı",
+     "aciklama": "KGRP kanıtlanabilir beceri kazandırır.",
+     "yanlisNeden": "Ölçülemezlik yanlıştır."
+    },
+    {
+     "id": "r6",
+     "olay": "Hangisi öğrenci profilindeki özelliklerden biridir?",
+     "soru": "",
+     "dogru": "İradeli",
+     "yanlis": "Rekabetçi",
      "dogruSolda": true,
-     "tabela": "Modeldeki öğrenci profili",
-     "aciklama": "Öğrenci profili özellikleri (ahlaklı, bilge, cesaretli, estetik, iradeli, merhametli, sağlıklı, sorgulayıcı, üretken, vatansever) KGRP'nin dayanağını oluşturur.",
-     "yanlisNeden": "Fiziki imkânlar dayanak değildir."
+     "tabela": "İradeli",
+     "aciklama": "İradeli profilde yer alır.",
+     "yanlisNeden": "Rekabetçi profilde yok."
+    },
+    {
+     "id": "r7",
+     "olay": "RPD hizmetleri hangi etkinlikler kapsamındadır?",
+     "soru": "",
+     "dogru": "Hem programlı hem program dışı",
+     "yanlis": "Yalnız program dışı",
+     "dogruSolda": false,
+     "tabela": "Hem programlı hem program",
+     "aciklama": "İkisi birden kapsanır.",
+     "yanlisNeden": "Yalnız program dışı eksiktir."
+    },
+    {
+     "id": "r8",
+     "olay": "Gelişimsel rehberliğin amaçlarından biri hangisidir?",
+     "soru": "",
+     "dogru": "Yaşam becerileri kazandırmak",
+     "yanlis": "Öğrenciye not vermek",
+     "dogruSolda": true,
+     "tabela": "Yaşam becerileri kazandırmak",
+     "aciklama": "Yaşam becerileri amaçtır.",
+     "yanlisNeden": "Not vermek rehberliğin işi değildir."
     }
    ]
   },
   {
-   "id": "y7",
-   "ad": "7. Kapsamlı Gelişimsel Rehberlik Programı (1.4.12) (2)",
-   "alt": "Öğretmen Yansıtmalarının Veri Kaynakları (1.4.13)",
+   "id": "yansitma",
+   "ad": "Öğretmen yansıtmaları yolu",
+   "alt": "Öğretmenin ve öğretimin gelişimi",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q69",
-     "olay": "Bir okul müdürü, Kapsamlı Gelişimsel Rehberlik Programı'nın (KGRP) yalnızca sorun yaşayan öğrencilere yönelik olmadığını vurgulamaktadır.",
-     "soru": "KGRP öğrencilerin aşağıdaki becerilerinden hangisini geliştirmeyi amaçlar?",
-     "dogru": "Sosyal-duygusal, eğitsel ve mesleki becerilerini",
-     "yanlis": "Yalnız yabancı dil becerilerini",
-     "dogruSolda": true,
-     "tabela": "Kapsamlı Gelişimsel",
-     "aciklama": "KGRP öğrencilerin sosyal-duygusal, eğitsel ve mesleki becerilerinin geliştirilmesine odaklanır.",
-     "yanlisNeden": "Yalnız yabancı dil değildir."
-    },
-    {
-     "id": "q71",
-     "olay": "Kapsamlı Gelişimsel Rehberlik Programı, Türkiye Yüzyılı Maarif Modeli'nde tanımlanan öğrenci profili özelliklerine dayanmaktadır.",
-     "soru": "Hangisi bu öğrenci profili özelliklerinden biri değildir?",
-     "dogru": "Rekabetçi",
-     "yanlis": "Cesaretli",
+     "id": "t1",
+     "olay": "Öğretmen yansıtmalarının temel amacı nedir?",
+     "soru": "",
+     "dogru": "Öğretmenin ve öğretimin gelişimi",
+     "yanlis": "Öğrencinin not ortalaması",
      "dogruSolda": false,
-     "tabela": "Rekabetçi",
-     "aciklama": "Öğrenci profili özellikleri ahlaklı, bilge, cesaretli, estetik, iradeli, merhametli, sağlıklı, sorgulayıcı, üretken ve vatanseverdir; \"rekabetçi\" bu listede yoktur.",
-     "yanlisNeden": "Cesaretli profil özelliğidir."
-    },
-    {
-     "id": "q09",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde öğretmenlerin yansıtma yaparken yararlanabileceği çeşitli veri kaynakları sayılmaktadır.",
-     "soru": "Hangisi bu veri kaynaklarından biri değildir?",
-     "dogru": "Merkezî sınav başarı sıralamaları",
-     "yanlis": "Zümre öğretmenler kurulu raporları",
-     "dogruSolda": false,
-     "tabela": "Öğretmen Yansıtmalarının",
-     "aciklama": "Görüşme ve öz değerlendirme formları, anekdot kayıtları, günlükler, zümre ve şube öğretmenler kurulu raporları, gelişim dosyaları, mikro öğretim değerlendirmeleri ve ders raporları veri kaynağı olarak sayılır.",
-     "yanlisNeden": "Zümre raporu veri kaynağıdır.",
+     "tabela": "Öğretmenin ve öğretimin",
+     "aciklama": "Yansıtma öğretmen gelişimi içindir.",
+     "yanlisNeden": "Not öğrenme kanıtıdır.",
      "anlat": [
-      "**Öğretmen Yansıtmalarının Veri Kaynakları (1.4.13)**\n\nYansıtmanın temel amacı **öğretmenin ve öğretimin gelişimini** desteklemektir. Öğretmen yalnız sınıftan değil, **okul yöneticileri, öğretmenler, veliler, akademisyenler** gibi paydaşlardan gelen geri bildirimi de kullanır. Veri kaynakları: **görüşme formları, öz değerlendirme formları, anekdot kayıtları, günlükler, münazara, zümre ve şube öğretmenler kurulu raporları, öğretmenler kurulu raporları, gelişim dosyaları, mikro öğretim değerlendirmeleri, ders raporları.**"
+      "Öğretmen, kendi uygulamasını ve programın **güçlü ve geliştirilmesi gereken yönlerini** değerlendirir. Temel amaç **öğretmenin ve öğretimin gelişimi**; öğrencinin öğrendiğini gösteren **öğrenme kanıtlarından farklıdır**.\n\nÖğretmen yalnız sınıftan değil, **okul yöneticileri, öğretmenler, veliler, akademisyenler** gibi paydaşlardan gelen geri bildirimi de kullanır.\n\n**Veri kaynakları:** görüşme formları · öz değerlendirme formları · **anekdot kayıtları** · günlükler · münazara · zümre ve şube öğretmenler kurulu raporları · öğretmenler kurulu raporları · gelişim dosyaları · **mikro öğretim değerlendirmeleri** · ders raporları."
      ]
     },
     {
-     "id": "q10",
-     "olay": "Bir öğretmen, dönem boyunca öğretim uygulamalarını değerlendirmek için öğretmen yansıtması yapmaktadır.",
-     "soru": "Öğretmen yansıtmasıyla ilgili hangisi doğrudur?",
-     "dogru": "Meslektaş ve veli geri bildirimleri de kullanılabilir",
-     "yanlis": "Öğrencilerin notlarını değerlendirmek için yapılır",
-     "dogruSolda": true,
-     "tabela": "Öğretmen Yansıtmalarının",
-     "aciklama": "Öğretmenler yansıtma yaparken okul yöneticileri, öğretmenler, veliler, akademisyenler gibi paydaşlardan aldıkları geri bildirimleri de kullanabilir.",
-     "yanlisNeden": "Not değerlendirmek için yapılmaz."
-    },
-    {
-     "id": "q41",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde öğretmen yansıtmaları için çeşitli veri kaynakları önerilmektedir.",
-     "soru": "Hangisi bu veri kaynaklarından biri değildir?",
-     "dogru": "Merkezî sınav başarı sıralaması",
-     "yanlis": "Mikro öğretim değerlendirmeleri",
-     "dogruSolda": false,
-     "tabela": "Öğretmen Yansıtmalarının",
-     "aciklama": "Ortak Metin görüşme formları, öz değerlendirme formları, anekdot kayıtları, günlükler, münazara, zümre ve şube öğretmenler kurulu raporları, öğretmenler kurulu raporları, gelişim dosyaları, mikro öğretim değerlendirmeleri ve ders raporlarını sayar.",
-     "yanlisNeden": "Doğru bilgi: Mikro öğretim değerlendirmeleri veri kaynağıdır."
-    },
-    {
-     "id": "q55",
-     "olay": "Öğretmen yansıtmalarında öğretmenin geri bildirim alabileceği kaynaklar arasında hangisi yer almaz?",
+     "id": "t2",
+     "olay": "Öğretmen yansıtmaları ile öğrenme kanıtları arasındaki fark nedir?",
      "soru": "",
-     "dogru": "Merkezî sınav sıralamaları",
-     "yanlis": "Okul yöneticileri",
-     "dogruSolda": false,
-     "tabela": "Merkezî sınav sıralamaları",
-     "aciklama": "Öğretmen yöneticiler, öğretmenler, veliler ve akademisyenler gibi paydaşlardan geri bildirim alır."
+     "dogru": "Yansıtma öğretimi, kanıt öğrencinin öğrendiğini gösterir",
+     "yanlis": "İkisi aynıdır",
+     "dogruSolda": true,
+     "tabela": "Yansıtma öğretimi, kanıt",
+     "aciklama": "Kanıt öğrenciye, yansıtma öğretmene dönüktür.",
+     "yanlisNeden": "Aynı sanmak tuzaktır."
     },
     {
-     "id": "q72",
-     "olay": "Bir okul müdürü, öğretmenlerden her ünitenin sonunda öğretmen yansıtmalarını yazmalarını istemiştir. Bazı öğretmenler bunun bir denetim aracı olduğunu düşünmektedir.",
-     "soru": "Öğretmen yansıtmalarının temel amacı hangisidir?",
-     "dogru": "Öğretmenin ve öğretimin gelişimini desteklemek",
-     "yanlis": "Veli şikâyetlerini kayda almak",
+     "id": "t3",
+     "olay": "Öğretmen yansıtmalarında geri bildirim kimlerden alınır?",
+     "soru": "",
+     "dogru": "Yöneticiler, öğretmenler, veliler, akademisyenler",
+     "yanlis": "Yalnız öğrencilerden",
      "dogruSolda": false,
-     "tabela": "Öğretmen Yansıtmalarının",
-     "aciklama": "Yansıtmanın temel amacı öğretmen ve öğretimin gelişimini desteklemektir.",
-     "yanlisNeden": "Veli şikâyeti kaydı değildir."
+     "tabela": "Yöneticiler, öğretmenler",
+     "aciklama": "Bütün paydaşlardan alınır.",
+     "yanlisNeden": "Yalnız öğrenci eksiktir."
+    },
+    {
+     "id": "t4",
+     "olay": "Hangisi öğretmen yansıtmasının veri kaynaklarından biridir?",
+     "soru": "",
+     "dogru": "Mikro öğretim değerlendirmeleri",
+     "yanlis": "Öğrenci karneleri",
+     "dogruSolda": true,
+     "tabela": "Mikro öğretim",
+     "aciklama": "Mikro öğretim veri kaynağıdır.",
+     "yanlisNeden": "Karne öğrenci başarısıdır."
+    },
+    {
+     "id": "t5",
+     "olay": "Hangisi öğretmen yansıtmasının veri kaynaklarından biridir?",
+     "soru": "",
+     "dogru": "Anekdot kayıtları",
+     "yanlis": "Kalem kâğıt testinin puanları",
+     "dogruSolda": false,
+     "tabela": "Anekdot kayıtları",
+     "aciklama": "Anekdot kaydı yansıtma kaynağıdır.",
+     "yanlisNeden": "Test puanı öğrenme kanıtıdır."
+    },
+    {
+     "id": "t6",
+     "olay": "Zümre ve şube öğretmenler kurulu raporları neyin veri kaynağıdır?",
+     "soru": "",
+     "dogru": "Öğretmen yansıtmalarının",
+     "yanlis": "Öğrenci disiplininin",
+     "dogruSolda": true,
+     "tabela": "Öğretmen yansıtmalarının",
+     "aciklama": "Kurul raporları yansıtma kaynağıdır.",
+     "yanlisNeden": "Disiplin ayrı süreçtir."
+    },
+    {
+     "id": "t7",
+     "olay": "Öğretmen yansıtmasında neler değerlendirilir?",
+     "soru": "",
+     "dogru": "Programın güçlü ve geliştirilmesi gereken yönleri",
+     "yanlis": "Yalnız öğrencilerin eksikleri",
+     "dogruSolda": false,
+     "tabela": "Programın güçlü",
+     "aciklama": "Programın güçlü ve zayıf yönleri değerlendirilir.",
+     "yanlisNeden": "Yalnız öğrenci eksiği değildir."
+    },
+    {
+     "id": "t8",
+     "olay": "Görüşme formları, günlükler ve gelişim dosyaları neyin veri kaynağıdır?",
+     "soru": "",
+     "dogru": "Öğretmen yansıtmalarının",
+     "yanlis": "Okul temelli planlamanın",
+     "dogruSolda": true,
+     "tabela": "Öğretmen yansıtmalarının",
+     "aciklama": "Bunlar yansıtma kaynağıdır.",
+     "yanlisNeden": "Okul temelli planlama süredir."
     }
    ]
   },
   {
-   "id": "y8",
-   "ad": "8. Öğretim Programlarının Yapısı (1.4.14)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "yapi",
+   "ad": "Program yapıları ve yönetici kontrolü yolu",
+   "alt": "Üç yapı, beş soru",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q43",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde farklı öğretim programı yapıları bulunmaktadır.",
-     "soru": "Ortak Metin'e göre süreç detaylı öğretim programı yapısı aşağıdaki derslerden hangisi için kullanılır?",
-     "dogru": "Tutarlılığın ve uygulama birliğinin kritik olduğu dersler",
-     "yanlis": "Öğretmene geniş hareket alanı bırakılması gereken dersler",
-     "dogruSolda": false,
-     "tabela": "Öğretim Programlarının",
-     "aciklama": "Süreç detaylı yapı tutarlılık ve uygulama birliğinin kritik olduğu derslerde kullanılır. Mesleki ve teknik eğitimde ise çerçeve öğretim programları ve ders bilgi formları vardır.",
-     "yanlisNeden": "Zıt yapı: Geniş hareket alanı esnek tasarımın özelliğidir.",
-     "anlat": [
-      "**Öğretim Programlarının Yapısı (1.4.14)**\n\n• **Süreç detaylı öğretim programı**: Öğrenme çıktıları, içerik, öğrenme-öğretme süreçleri ve ölçme-değerlendirmenin tamamına rehberlik eder. **Tutarlılığın ve uygulama birliğinin kritik olduğu** derslerde kullanılır"
-     ]
-    },
-    {
-     "id": "q53",
-     "olay": "Tutarlılığın ve uygulama birliğinin kritik olduğu derslerde kullanılan, öğrenme çıktılarından ölçme-değerlendirmeye kadar bütün süreçlere rehberlik eden program yapısı hangisidir?",
+     "id": "y1",
+     "olay": "Öğretmene en geniş hareket alanını veren yapı hangisidir?",
      "soru": "",
-     "dogru": "Süreç detaylı öğretim programı",
-     "yanlis": "Disiplinler arası öğretim programı",
-     "dogruSolda": false,
-     "tabela": "Öğretim Programlarının",
-     "aciklama": "Esnek tasarıma dayalı program öğretmene geniş hareket alanı bırakır; tutarlılığın kritik olduğu derslerde süreç detaylı program kullanılır."
-    },
-    {
-     "id": "q42",
-     "olay": "Bir okulda bazı derslerde öğrenme çıktılarından ölçmeye kadar bütün süreç ayrıntılı olarak tarif edilmiş, bazı derslerde ise öğretmenlere yaşantı ve ölçme planlamasında geniş hareket alanı bırakılmıştır.",
-     "soru": "Ortak Metin'e göre ikinci gruptaki derslerde öğretmenin yaşantı tasarlarken dikkate alması zorunlu olan unsurlar hangisidir?",
-     "dogru": "Eğilimler ve programlar arası bileşenler",
-     "yanlis": "Zümre kararları ve okul gelişim planı",
+     "dogru": "Esnek tasarıma dayalı",
+     "yanlis": "Süreç detaylı",
      "dogruSolda": true,
-     "tabela": "Öğretim Programlarının",
-     "aciklama": "Esnek tasarıma dayalı programlarda öğrenme-öğretme uygulamaları tasarlanırken eğilimleri ve programlar arası bileşenleri dikkate almak zorunludur.",
-     "yanlisNeden": "Yakın bileşenler: Okul düzeyi belgelerdir; zorunlu tasarım unsuru değildir.",
+     "tabela": "Esnek tasarıma dayalı",
+     "aciklama": "Esnek tasarım geniş alan bırakır.",
+     "yanlisNeden": "Süreç detaylı her şeyi tanımlar.",
      "anlat": [
-      "**Öğretim Programlarının Yapısı (1.4.14)**\n\n• **Esnek tasarıma dayalı öğretim programı**: Öğrenme çıktılarını, içerik çerçevesini ve programlar arası bileşenleri belirler; yaşantıları ve ölçmeyi planlamada **öğretmene geniş hareket alanı** bırakır. Bu yapıda yaşantı tasarlanırken **eğilimleri ve programlar arası bileşenleri dikkate almak zorunludur**"
+      "• **Süreç detaylı:** bütün sürece rehberlik; **uygulama birliği kritik** derslerde.\n• **Esnek tasarıma dayalı:** yaşantı ve ölçmede **öğretmene geniş hareket alanı**; eğilimleri ve programlar arası bileşenleri dikkate almak **zorunlu**.\n• **Çerçeve program:** mesleki ve teknik eğitim; **meslek standartları**, **sektörle iş birliği**, **ders bilgi formları**.",
+      "**Okul yöneticisinin kontrol listesi:**\n• Okul temelli planlama süreleri **yıllık planlarda** mı?\n• Her ünitede **en az bir performans görevi** planlanmış mı?\n• **Farklılaştırma** (zenginleştirme-destekleme) zümre planlarında var mı?\n• **Sosyal sorumluluk ve kariyer deneyimleri** planlandı mı?\n• **Öğretmen yansıtmaları** zümrede paylaşılıyor mu?"
      ]
     },
     {
-     "id": "q59",
-     "olay": "Bir öğretim programı öğrenme çıktılarını, içerik çerçevesini ve programlar arası bileşenleri belirlemekte; öğrenme yaşantılarını ve ölçmeyi planlamada öğretmene geniş hareket alanı bırakmaktadır.",
-     "soru": "Bu program yapısı hangisidir?",
-     "dogru": "Esnek tasarıma dayalı öğretim programı",
-     "yanlis": "Süreç detaylı öğretim programı",
-     "dogruSolda": true,
-     "tabela": "Öğretim Programlarının",
-     "aciklama": "Öğretmene geniş hareket alanı bırakan yapı esnek tasarıma dayalı öğretim programıdır; bu yapıda eğilimleri ve programlar arası bileşenleri dikkate almak zorunludur."
-    },
-    {
-     "id": "q21",
-     "olay": "Bir meslek lisesinde öğretmenler, çerçeve öğretim programlarıyla ilişkilendirilen bileşenlerin ayrıntılarına ulaşmak istemektedir.",
-     "soru": "Mesleki ve teknik eğitimde bu ayrıntılar hangisinde açıklanır?",
-     "dogru": "Ders bilgi formlarında",
-     "yanlis": "Okul temelli planlamada",
-     "dogruSolda": false,
-     "tabela": "Ders bilgi formlarında",
-     "aciklama": "Ders bilgi formlarında çerçeve öğretim programı ile ilişkilendirilen tüm bileşenler ayrıntılı olarak açıklanır.",
-     "yanlisNeden": "Okul temelli planlama ayrılan süredir.",
-     "anlat": [
-      "**Öğretim Programlarının Yapısı (1.4.14)**\n\n• **Mesleki ve teknik eğitim: çerçeve öğretim programları**: **Ulusal meslek standartları** başta olmak üzere referans belgelere uygun, **sektörle iş birliği** içinde geliştirilir. Ayrıntılar **ders bilgi formlarında** açıklanır\nSakın düşme: Öğretmene en geniş hareket alanını veren yapı **esnek tasarıma dayalı** programdır; \"uygulama birliği\" geçiyorsa cevap **süreç detaylı** programdır."
-     ]
-    },
-    {
-     "id": "q44",
-     "olay": "Bir meslek lisesi müdürü, okulda uygulanan çerçeve öğretim programlarının nasıl geliştirildiğini öğretmenlerle paylaşmaktadır.",
-     "soru": "Ortak Metin'e göre mesleki ve teknik eğitimin çerçeve öğretim programlarıyla ilgili hangisi doğrudur?",
-     "dogru": "Ulusal meslek standartlarına uygun olarak sektörle iş birliği içinde geliştirilir.",
-     "yanlis": "Ulusal meslek standartlarına uygun olarak, sektörden bağımsız biçimde Bakanlıkça geliştirilir.",
-     "dogruSolda": true,
-     "tabela": "Öğretim Programlarının",
-     "aciklama": "Çerçeve öğretim programları ulusal meslek standartları başta olmak üzere referans belgelere uygun, sektörle iş birliği içinde geliştirilir ve Maarif Modeli'nin beceri örgüsü esas alınır. Ayrıntılar ders bilgi formlarında yer alır.",
-     "yanlisNeden": "Yarısı ters çevrildi: Standart doğru, \"sektörden bağımsız\" yanlış."
-    },
-    {
-     "id": "q60",
-     "olay": "Mesleki ve teknik eğitimdeki çerçeve öğretim programlarıyla ilgili hangisi doğrudur?",
+     "id": "y2",
+     "olay": "Soruda \"uygulama birliği\" geçiyorsa hangi yapıdır?",
      "soru": "",
-     "dogru": "Ulusal meslek standartları başta olmak üzere referans belgelere uygun, sektörle iş birliği içinde geliştirilir.",
-     "yanlis": "Yalnız Bakanlık merkez teşkilatınca, sektörden bağımsız hazırlanır.",
+     "dogru": "Süreç detaylı",
+     "yanlis": "Çerçeve program",
      "dogruSolda": false,
-     "tabela": "Öğretim Programlarının",
-     "aciklama": "Çerçeve öğretim programları ulusal meslek standartlarına uygun ve sektörle iş birliği içinde geliştirilir; ayrıntıları ders bilgi formlarındadır."
+     "tabela": "Süreç detaylı",
+     "aciklama": "Uygulama birliği süreç detaylıdır.",
+     "yanlisNeden": "Çerçeve program meslektir."
+    },
+    {
+     "id": "y3",
+     "olay": "Yönetici kontrol listesine göre her ünitede en az ne planlanmalıdır?",
+     "soru": "",
+     "dogru": "Bir performans görevi",
+     "yanlis": "İki yazılı sınav",
+     "dogruSolda": true,
+     "tabela": "Bir performans görevi",
+     "aciklama": "Her ünitede en az bir performans görevi.",
+     "yanlisNeden": "Yazılı sınav sayısı listede yok."
+    },
+    {
+     "id": "y4",
+     "olay": "Hangisi yöneticinin Maarif Modeli kontrol listesinde yer almaz?",
+     "soru": "",
+     "dogru": "Öğretmenlerin derse giriş saatleri",
+     "yanlis": "Farklılaştırmanın zümre planında olması",
+     "dogruSolda": false,
+     "tabela": "Öğretmenlerin derse giriş",
+     "aciklama": "Giriş saati listede yok.",
+     "yanlisNeden": "Farklılaştırma listededir."
+    },
+    {
+     "id": "y5",
+     "olay": "Yönetici öğretmen yansıtmalarıyla ilgili neyi kontrol eder?",
+     "soru": "",
+     "dogru": "Zümrede paylaşılıp paylaşılmadığını",
+     "yanlis": "Puanla değerlendirilip değerlendirilmediğini",
+     "dogruSolda": true,
+     "tabela": "Zümrede paylaşılıp",
+     "aciklama": "Paylaşım kontrol edilir.",
+     "yanlisNeden": "Puanlama yoktur."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Bir köy okulunda zümre, bölgedeki zeytincilik üzerine iki haftalık yerel çalışma yapmaya karar verdi.",
+   "soru": "Bu uygulama nedir?",
+   "dogru": "Okul temelli planlama",
+   "yanlis": "Program dışı etkinlik",
+   "dogruSolda": true,
+   "tabela": "Okul temelli planlama",
+   "aciklama": "Zümre kararlı ders kapsamı çalışma okul temelli planlamadır.",
+   "yanlisNeden": "Program dışı etkinlik ders dışıdır."
+  },
+  {
+   "id": "e2",
+   "olay": "Müdür okul temelli planlama süresini kendisi belirleyip öğretmenlere duyurdu.",
+   "soru": "Bu uygulama doğru mu?",
+   "dogru": "Hayır, karar zümre öğretmenler kurulunundur",
+   "yanlis": "Evet, müdürün yetkisidir",
+   "dogruSolda": false,
+   "tabela": "Hayır, karar zümre",
+   "aciklama": "Yönetici kararı tek başına vermez.",
+   "yanlisNeden": "Müdür kararı tuzaktır."
+  },
+  {
+   "id": "e3",
+   "olay": "Öğrenciler deprem bölgesindeki bir okula kitap kampanyası düzenledi.",
+   "soru": "Hangi boyuttur?",
+   "dogru": "Sosyal sorumluluk programı",
+   "yanlis": "Hayat boyu öğrenme",
+   "dogruSolda": true,
+   "tabela": "Sosyal sorumluluk programı",
+   "aciklama": "Topluma katkı sosyal sorumluluktur.",
+   "yanlisNeden": "Hayat boyu öğrenme kariyer deneyimidir."
+  },
+  {
+   "id": "e4",
+   "olay": "Bir öğretmen dönem sonunda kendi ders uygulamalarının zayıf yanlarını günlüğüne yazdı.",
+   "soru": "Bu nedir?",
+   "dogru": "Öğretmen yansıtması",
+   "yanlis": "Öğrenme kanıtı",
+   "dogruSolda": false,
+   "tabela": "Öğretmen yansıtması",
+   "aciklama": "Kendi uygulamasını değerlendirmek yansıtmadır.",
+   "yanlisNeden": "Öğrenme kanıtı öğrencinin öğrendiğidir."
+  },
+  {
+   "id": "e5",
+   "olay": "Rehber öğretmen zorbalık olmadan önce sınıflarda farkındalık etkinlikleri yaptı.",
+   "soru": "Bu hangi amaçtır?",
+   "dogru": "Önleme",
+   "yanlis": "Var olan sorunu çözme",
+   "dogruSolda": true,
+   "tabela": "Önleme",
+   "aciklama": "Sorun çıkmadan çalışmak önlemedir.",
+   "yanlisNeden": "Çözme var olan sorundadır."
+  },
+  {
+   "id": "e6",
+   "olay": "Öğrenciler bir fabrikayı gezip mühendislerle mesleklerini konuştu.",
+   "soru": "Hangi boyuttur?",
+   "dogru": "Hayat boyu öğrenme / kariyer deneyimi",
+   "yanlis": "Sosyal sorumluluk programı",
+   "dogruSolda": false,
+   "tabela": "Hayat boyu öğrenme",
+   "aciklama": "Meslek tanıma kariyer deneyimidir.",
+   "yanlisNeden": "Sosyal sorumluluk topluma katkıdır."
+  }
+ ]
 }

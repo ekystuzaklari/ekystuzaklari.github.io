@@ -1,307 +1,781 @@
 {
  "konu": "maa-b15",
  "ad": "Karışan Kavramlar: Aynı Kelime, Farklı Kutu",
- "alt": "12 anlatım, 23 çatal.",
+ "alt": "Karışan kavramlar: aynı kelimenin modelde geçtiği farklı yerler; düşünme, değer-kişilik ve süreç kelimeleri.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Bu bölüm nasıl çalışılır?",
-   "alt": "Düşünme kelimeleri",
+   "id": "kisa",
+   "ad": "Kısa yol: kelimeye değil kutuya bak",
+   "alt": "Önce sorunun sorduğu kutuyu bul",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde bazı kavramlar birden fazla çerçevede farklı işlevlerle yer almaktadır.",
-     "soru": "Hangisi modelde hem bütünleşik beceri (KB2) hem de entelektüel eğilim (E3) olarak yer alır?",
-     "dogru": "Muhakeme",
-     "yanlis": "Esneklik",
-     "dogruSolda": true,
-     "tabela": "Muhakeme",
-     "aciklama": "Muhakeme hem KB2 bütünleşik becerisi hem E3.1 entelektüel eğilimdir. Yaratıcılık yalnız eğilim, karar verme KB3, empati sosyal eğilim, esneklik SDB3'tür.",
-     "yanlisNeden": "Grup karıştırıldı: Esneklik SDB3'tür.",
-     "anlat": [
-      "**Bu bölüm nasıl çalışılır?**\n\nMaarif sorularındaki tuzakların çoğu aynı yoldan gelir: bir kelime modelde **birden fazla yerde** geçer, soru ise **tek bir yeri** sorar. Önce sorunun hangi kutuyu sorduğunu bul: **beceri mi, eğilim mi, değer mi, profil özelliği mi, sosyal-duygusal beceri mi, okuryazarlık mı?** Sonra tabloya bak.\n**Tek cümlede:** Kelimeye değil, sorunun sorduğu kutuya bak.",
-      "**Düşünme kelimeleri**\n\n• **Muhakeme**: KB2 bütünleşik beceri (tümevarımsal, tümdengelimsel, analojik) · E3.1 entelektüel eğilim · \"Mantıksal muhakeme\" sosyal bilimler alan becerisi · \"Matematiksel muhakeme\" matematik alan becerisi\n• **Karar verme**: Yalın hâli KB3 üst düzey düşünme becerisi · \"**Sorumlu** karar verme\" SDB3 · \"Tarihsel sorun analizi ve karar verme\" sosyal bilimler · \"Veriye dayalı karar verme\" matematik"
-     ]
-    },
-    {
-     "id": "q03",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde \"sorumlu karar verme\" ve \"karar verme\" adları birbirine benzese de farklı gruplarda yer almaktadır.",
-     "soru": "Bu iki kavramın yer aldığı gruplar sırasıyla hangisinde verilmiştir?",
-     "dogru": "SDB3 ortak/birleşik beceriler - KB3 üst düzey düşünme becerileri",
-     "yanlis": "SDB3 ortak/birleşik beceriler - KB2 bütünleşik beceriler",
-     "dogruSolda": true,
-     "tabela": "Düşünme kelimeleri",
-     "aciklama": "Sıfatlı \"sorumlu karar verme\" sosyal-duygusal becerilerin ortak/birleşik grubundadır; yalın \"karar verme\" üst düzey düşünme becerisidir.",
-     "yanlisNeden": "İkinci öğe kaydırıldı: KB2 bütünleşik becerilerdir."
-    },
-    {
-     "id": "q05",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde \"esneklik\" kavramı farklı bağlamlarda kullanılmaktadır.",
-     "soru": "Hangisi bu kavramın yer aldığı yerlerden biri değildir?",
-     "dogru": "Kavramsal becerilerden üst düzey düşünme becerileri",
-     "yanlis": "Sosyal-duygusal öğrenme becerilerinden ortak/birleşik beceriler",
-     "dogruSolda": false,
-     "tabela": "Düşünme kelimeleri",
-     "aciklama": "Esneklik SDB3'te, farklılaştırmanın en önemli özelliği olarak ve sorgulayıcının bileşeni olarak geçer; programlar da esnek bir yapıya sahiptir. KB3 yalnız karar verme, problem çözme ve eleştirel düşünmedir.",
-     "yanlisNeden": "Doğru bilgi: Esneklik SDB3'tedir."
-    },
-    {
-     "id": "q17",
-     "olay": "Bir öğretmen, öğrencilerinin \"sorumlu karar verme\" becerisini geliştirmeyi amaçlamaktadır.",
-     "soru": "Bu beceri Maarif Modeli'nde hangisinde yer alır?",
-     "dogru": "SDB3 ortak/birleşik beceriler",
-     "yanlis": "Matematik alan becerileri",
-     "dogruSolda": true,
-     "tabela": "Düşünme kelimeleri",
-     "aciklama": "Yalın \"karar verme\" KB3'tür; \"sorumlu karar verme\" ise SDB3 sosyal-duygusal becerisidir."
-    },
-    {
-     "id": "q21",
-     "olay": "Bir soruda \"Hangisi bir eğilimdir?\" diye sorulmaktadır.",
-     "soru": "Maarif Modeli'ne göre hangisi eğilimlerden biridir?",
-     "dogru": "Merak",
-     "yanlis": "Sabır",
-     "dogruSolda": false,
-     "tabela": "Merak",
-     "aciklama": "Merak E1.1 benlik eğilimidir. Sabır ve vatanseverlik değer, sorumlu karar verme SDB3, eleştirel düşünme KB3'tür."
-    },
-    {
-     "id": "q04",
-     "olay": "Bir okul müdürü, \"yaratıcı\" ifadesinin Türkiye Yüzyılı Maarif Modeli'nde ayrı bir beceri ya da profil özelliği olduğunu düşünmektedir.",
-     "soru": "\"Yaratıcı\" ifadesi modelde hangisinde yer alır?",
-     "dogru": "Üretken profil özelliğinin bileşenleri",
-     "yanlis": "Estetik profil özelliğinin bileşenleri",
-     "dogruSolda": true,
-     "tabela": "Düşünme kelimeleri",
-     "aciklama": "Yaratıcılık bir entelektüel eğilimdir; KB3'te, on profil özelliğinde ve SDB'de yer almaz. \"Yaratıcı\" üretken profil özelliğinin bileşenidir.",
-     "yanlisNeden": "Sanat çağrışımı: Yaratıcılık estetikle ilişkilendirilir.",
-     "anlat": [
-      "**Düşünme kelimeleri**\n\n• **Eleştirel**: \"Eleştirel düşünme\" KB3 · \"Eleştirel bakma\" E3.10 eğilim · \"Eleştirel düşünen\" sorgulayıcı profil bileşeni · \"Eleştirel sosyolojik düşünme\" sosyal bilimler\n• **Problem çözme**: KB3 · \"Matematiksel problem çözme\" matematik · \"Problem çözen\" sorgulayıcı profil bileşeni\n• **Yaratıcılık**: E3.3 entelektüel eğilim (**KB3'te yok**) · \"Yaratıcı\" üretken profil bileşeni · \"Müziksel yaratıcılık\" sanat alan becerisi"
-     ]
-    },
-    {
-     "id": "q16",
-     "olay": "Maarif Modeli'nde \"yaratıcılık\" kavramının yeri hangisidir?",
+     "id": "k1",
+     "olay": "Bir Maarif sorusunu çözerken ilk adım nedir?",
      "soru": "",
-     "dogru": "E3 entelektüel eğilim",
-     "yanlis": "OB okuryazarlık becerisi",
-     "dogruSolda": true,
-     "tabela": "E3 entelektüel eğilim",
-     "aciklama": "Yaratıcılık KB3'te yoktur; E3.3 entelektüel eğilimdir. \"Yaratıcı\" ise üretken profil bileşenidir."
+     "dogru": "Sorunun hangi kutuyu sorduğunu bulmak",
+     "yanlis": "Kelimeyi ilk hatırladığın yere koymak",
+     "dogruSolda": false,
+     "tabela": "Sorunun hangi kutuyu",
+     "aciklama": "Önce kutu bulunur.",
+     "yanlisNeden": "Kelimeye göre cevap vermek tuzaktır.",
+     "anlat": [
+      "Maarif tuzaklarının çoğu aynı yoldan gelir: bir kelime modelde **birden fazla yerde** geçer, soru ise **tek bir yeri** sorar.\n\nÖnce sorunun hangi kutuyu sorduğunu bul: **beceri mi, eğilim mi, değer mi, profil özelliği mi, sosyal-duygusal beceri mi, okuryazarlık mı?** Sonra tabloya bak.\n\nSoruda \"**eğilim**\" geçiyorsa **E** listesine, \"**değer**\" geçiyorsa **Erdem-Değer-Eylem** tablosuna, \"**profil özelliği**\" geçiyorsa **on özelliğe**, \"**bileşen**\" geçiyorsa **profil bileşenlerine** bak."
+     ]
     },
     {
-     "id": "q15",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde \"tümevarımsal\" ifadesi belirli bir bağlamda kullanılmaktadır.",
-     "soru": "Bu ifade hangisinde yer alır?",
-     "dogru": "Yabancı dil öğretimi yaklaşımları",
-     "yanlis": "Sosyal-duygusal öğrenme becerileri",
+     "id": "k2",
+     "olay": "Soruda \"eğilim\" geçiyorsa nereye bakılır?",
+     "soru": "",
+     "dogru": "E kodlu eğilim listesine",
+     "yanlis": "Değerler tablosuna",
+     "dogruSolda": true,
+     "tabela": "E kodlu eğilim listesine",
+     "aciklama": "Eğilim sorusu E listesidir.",
+     "yanlisNeden": "Değerler ayrı kutudur."
+    },
+    {
+     "id": "k3",
+     "olay": "Soruda \"profil özelliği\" geçiyorsa nereye bakılır?",
+     "soru": "",
+     "dogru": "On profil özelliğine",
+     "yanlis": "Profil bileşenlerine",
      "dogruSolda": false,
-     "tabela": "Düşünme kelimeleri",
-     "aciklama": "Tümevarımsal ifadesi üç yerde geçer: KB2 muhakemenin türü, fen bilimleri alan becerisi (tümevarımsal akıl yürütme) ve yabancı dil öğretimindeki tümevarımsal yaklaşım. Okuryazarlık düzeyleri farkındalık, işlevsellik ve eylemselliktir.",
-     "yanlisNeden": "Bileşen karıştırıldı: SDB'de yoktur.",
-     "anlat": [
-      "**Düşünme kelimeleri**\n\n• **Merak**: E1.1 benlik eğilimi · \"Meraklı\" sorgulayıcı profil bileşeni\n• **Tümevarımsal**: KB2 muhakemenin türü · \"Tümevarımsal akıl yürütme\" fen alan becerisi · \"Tümevarımsal yaklaşım\" yabancı dil öğretimi\n• **Gözlem**: \"Gözlemleme\" KB2 · \"Bilimsel gözlem\" fen · \"Coğrafi gözlem ve saha çalışması\" sosyal bilimler\n• **Sınıflandırma**: KB2 bütünleşik beceri · fen alan becerisi"
-     ]
+     "tabela": "On profil özelliğine",
+     "aciklama": "Özellik sorusu on özelliktir.",
+     "yanlisNeden": "Bileşen sorusu bileşenlere bakar."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Düşünme kelimeleri",
-   "alt": "Değer ve kişilik kelimeleri",
+   "id": "dusunme",
+   "ad": "Düşünme kelimeleri yolu",
+   "alt": "Muhakemeden sisteme",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q12",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde \"sistem düşüncesi\" ve \"sistematiklik\" adları birbirine benzese de farklı yapılarda yer almaktadır.",
-     "soru": "Bu iki kavramın yer aldığı yapılar sırasıyla hangisinde verilmiştir?",
-     "dogru": "Programlar arası bileşen - Entelektüel eğilim",
-     "yanlis": "Entelektüel eğilim - Programlar arası bileşen",
+     "id": "d1",
+     "olay": "Muhakeme eğilim olarak hangi koddadır?",
+     "soru": "",
+     "dogru": "E3.1",
+     "yanlis": "E1.1",
      "dogruSolda": true,
-     "tabela": "Düşünme kelimeleri",
-     "aciklama": "Sistem düşüncesi okuryazarlık becerileriyle birlikte programlar arası bileşendir; sistematiklik E3.7 entelektüel eğilimdir.",
-     "yanlisNeden": "Sıra ters çevrildi.",
+     "tabela": "E3.1",
+     "aciklama": "Muhakeme eğilimi E3.1'dir.",
+     "yanlisNeden": "E1.1 meraktır.",
      "anlat": [
-      "**Düşünme kelimeleri**\n\n• **Sistem**: \"Sistem düşüncesi\" okuryazarlıkla birlikte programlar arası bileşen · \"Sistematiklik\" E3.7 eğilim"
+      "• **Muhakeme:** KB2 (tümevarımsal, tümdengelimsel, analojik) · E3.1 eğilim · \"mantıksal muhakeme\" **sosyal bilimler** · \"matematiksel muhakeme\" **matematik**.\n• **Karar verme:** yalın hâli **KB3** · \"**sorumlu** karar verme\" **SDB3** · \"tarihsel sorun analizi ve karar verme\" sosyal bilimler · \"veriye dayalı karar verme\" matematik.\n• **Eleştirel:** \"eleştirel düşünme\" **KB3** · \"eleştirel bakma\" **E3.10** · \"eleştirel düşünen\" **sorgulayıcı** bileşeni · \"eleştirel sosyolojik düşünme\" sosyal bilimler.\n• **Problem çözme:** **KB3** · \"matematiksel problem çözme\" matematik · \"problem çözen\" **sorgulayıcı** bileşeni.\n• **Yaratıcılık:** **E3.3** (KB3'te yok) · \"yaratıcı\" **üretken** bileşeni · \"müziksel yaratıcılık\" **sanat**.",
+      "• **Merak:** **E1.1** · \"meraklı\" **sorgulayıcı** bileşeni.\n• **Tümevarımsal:** KB2 muhakeme türü · \"tümevarımsal akıl yürütme\" **fen** · \"tümevarımsal yaklaşım\" **yabancı dil**.\n• **Gözlem:** \"gözlemleme\" KB2 · \"bilimsel gözlem\" fen · \"coğrafi gözlem ve saha çalışması\" sosyal bilimler.\n• **Sınıflandırma:** KB2 · fen alan becerisi.\n• **Sistem:** \"sistem düşüncesi\" okuryazarlıkla birlikte **programlar arası bileşen** · \"sistematiklik\" **E3.7**."
      ]
     },
     {
-     "id": "q02",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde \"sorumluluk\" kavramı farklı çerçevelerde yer almaktadır.",
-     "soru": "Sorumluluk aşağıdaki çerçevelerden hangisinde çatı değer olarak yer alır?",
-     "dogru": "Erdem-Değer-Eylem Çerçevesi",
-     "yanlis": "Eğilimler çerçevesi",
+     "id": "d2",
+     "olay": "\"Mantıksal muhakeme\" hangi alanın becerisidir?",
+     "soru": "",
+     "dogru": "Sosyal bilimler",
+     "yanlis": "Matematik",
      "dogruSolda": false,
-     "tabela": "Erdem-Değer-Eylem Çerçevesi",
-     "aciklama": "Saygı, sorumluluk ve adalet Erdem-Değer-Eylem Çerçevesi'nin çatı değerleridir. Sorumluluk ayrıca sosyal eğilim (E2.2) olarak da geçer ama orada çatı değer değildir.",
-     "yanlisNeden": "Çift yer tuzağı: Sorumluluk eğilim olarak da geçer ama orada çatı değer değildir.",
-     "anlat": [
-      "**Değer ve kişilik kelimeleri**\n\n• **Sorumluluk**: **Çatı değer** · E2.2 sosyal eğilim · \"Sorumlu karar verme\" SDB3 · \"Sorumluluk alan\" iradeli profil bileşeni\n• **Merhamet**: Profil özelliği (merhametli) · Değer (**fiziksel çevre** alanında)\n• **Estetik**: Profil özelliği · Değer (fiziksel çevre) · \"Estetik duyarlılık sahibi\" bilge bileşeni · Aksiyolojik olgunluğun estetik bakış açısı"
-     ]
+     "tabela": "Sosyal bilimler",
+     "aciklama": "Mantıksal muhakeme sosyal bilimlerdedir.",
+     "yanlisNeden": "Matematiğin becerisi matematiksel muhakemedir."
     },
     {
-     "id": "q06",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde \"merhamet\" kavramı birden fazla çerçevede yer almaktadır.",
-     "soru": "Merhametle ilgili hangisi doğrudur?",
-     "dogru": "Hem profil özelliğidir hem de fiziksel çevre alanında bir değerdir.",
-     "yanlis": "Hem profil özelliğidir hem de aile ve sosyal çevre alanında bir değerdir.",
+     "id": "d3",
+     "olay": "Muhakemenin tümevarımsal, tümdengelimsel ve analojik türleri nerededir?",
+     "soru": "",
+     "dogru": "KB2",
+     "yanlis": "KB3",
      "dogruSolda": true,
-     "tabela": "Değer ve kişilik kelimeleri",
-     "aciklama": "Merhamet on profil özelliğinden biridir (merhametli) ve Erdem-Değer-Eylem Çerçevesi'nde fiziksel çevre alanındaki değerlerdendir (temizlik, duyarlılık, estetik, merhamet).",
-     "yanlisNeden": "Alan değiştirildi: İnsanlara yönelik çağrışımıyla aile ve sosyal çevre sanılır."
+     "tabela": "KB2",
+     "aciklama": "Türler KB2'dedir.",
+     "yanlisNeden": "KB3 değildir."
     },
     {
-     "id": "q18",
-     "olay": "Maarif Modeli'nde \"esneklik\" kavramının geçtiği yerlerle ilgili hangisi yanlıştır?",
+     "id": "d4",
+     "olay": "\"Sorumlu karar verme\" nerededir?",
      "soru": "",
-     "dogru": "Çatı değerlerden biridir",
-     "yanlis": "SDB3 ortak/birleşik becerilerdendir",
+     "dogru": "SDB3",
+     "yanlis": "KB3",
      "dogruSolda": false,
-     "tabela": "Çatı değerlerden biridir",
-     "aciklama": "Çatı değerler saygı, sorumluluk ve adalettir; esneklik çatı değer değildir."
+     "tabela": "SDB3",
+     "aciklama": "Sorumlu karar verme SDB3'tedir.",
+     "yanlisNeden": "Yalın karar verme KB3'tedir."
     },
     {
-     "id": "q20",
-     "olay": "Maarif Modeli'nde \"güven\" ile ilgili ifadelerin yerleri eşleştirilmiştir.",
-     "soru": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
-     "dogru": "Güven – Çatı değer",
-     "yanlis": "Güven – E2.4 sosyal eğilim",
+     "id": "d5",
+     "olay": "\"Veriye dayalı karar verme\" hangi alanın becerisindedir?",
+     "soru": "",
+     "dogru": "Matematik",
+     "yanlis": "Bilişim",
      "dogruSolda": true,
-     "tabela": "Güven – Çatı değer",
-     "aciklama": "Güven çatı değer değildir; çatı değerler saygı, sorumluluk ve adalettir."
+     "tabela": "Matematik",
+     "aciklama": "Matematikteki veri ile çalışma becerisidir.",
+     "yanlisNeden": "Bilişimde veri yönetimi vardır."
     },
     {
-     "id": "q22",
-     "olay": "\"Sorumluluk\" kavramı Maarif Modeli'nde hangisinde yer almaz?",
+     "id": "d6",
+     "olay": "\"Eleştirel bakma\" nerededir?",
      "soru": "",
-     "dogru": "Okuryazarlık becerisi",
-     "yanlis": "Sosyal eğilim",
+     "dogru": "E3.10 eğilim",
+     "yanlis": "KB3",
      "dogruSolda": false,
-     "tabela": "Okuryazarlık becerisi",
-     "aciklama": "Sorumluluk çatı değer, sosyal eğilim, SDB3 ve iradeli profil bileşeni olarak geçer; okuryazarlık becerisi değildir."
+     "tabela": "E3.10 eğilim",
+     "aciklama": "Eleştirel bakma eğilimdir.",
+     "yanlisNeden": "KB3'teki eleştirel düşünmedir."
     },
     {
-     "id": "q23",
-     "olay": "\"Merhamet\" Maarif Modeli'nde hangisinde yer alır?",
+     "id": "d7",
+     "olay": "\"Eleştirel düşünen\" hangi profil özelliğinin bileşenidir?",
      "soru": "",
-     "dogru": "Hem profil özelliği hem değer olarak",
-     "yanlis": "Yalnız profil özelliği olarak",
+     "dogru": "Sorgulayıcı",
+     "yanlis": "Bilge",
+     "dogruSolda": true,
+     "tabela": "Sorgulayıcı",
+     "aciklama": "Eleştirel düşünen sorgulayıcıdadır.",
+     "yanlisNeden": "Bilge belagat ve ilimdir."
+    },
+    {
+     "id": "d8",
+     "olay": "\"Problem çözen\" hangi profil özelliğinin bileşenidir?",
+     "soru": "",
+     "dogru": "Sorgulayıcı",
+     "yanlis": "Üretken",
      "dogruSolda": false,
-     "tabela": "Değer ve kişilik kelimeleri",
-     "aciklama": "Merhamet hem profil özelliği (merhametli) hem de fiziksel çevre alanında değerdir."
+     "tabela": "Sorgulayıcı",
+     "aciklama": "Problem çözen sorgulayıcıdadır.",
+     "yanlisNeden": "Üretken değildir."
+    },
+    {
+     "id": "d9",
+     "olay": "\"Yaratıcı\" hangi profil özelliğinin bileşenidir?",
+     "soru": "",
+     "dogru": "Üretken",
+     "yanlis": "Estetik",
+     "dogruSolda": true,
+     "tabela": "Üretken",
+     "aciklama": "Yaratıcı üretkendedir.",
+     "yanlisNeden": "Estetik sanılır."
+    },
+    {
+     "id": "d10",
+     "olay": "\"Müziksel yaratıcılık\" nerededir?",
+     "soru": "",
+     "dogru": "Sanat alan becerisi",
+     "yanlis": "E3.3 eğilim",
+     "dogruSolda": true,
+     "tabela": "Sanat alan becerisi",
+     "aciklama": "Müziksel yaratıcılık sanattadır.",
+     "yanlisNeden": "E3.3 genel yaratıcılıktır."
+    },
+    {
+     "id": "d19",
+     "olay": "Merak eğilim olarak hangi koddadır?",
+     "soru": "",
+     "dogru": "E1.1 benlik eğilimi",
+     "yanlis": "E3.8 entelektüel eğilim",
+     "dogruSolda": false,
+     "tabela": "E1.1 benlik eğilimi",
+     "aciklama": "Merak E1.1 benlik eğilimidir.",
+     "yanlisNeden": "E3.8 soru sormadır."
+    },
+    {
+     "id": "d11",
+     "olay": "\"Meraklı\" hangi profil özelliğinin bileşenidir?",
+     "soru": "",
+     "dogru": "Sorgulayıcı",
+     "yanlis": "Bilge",
+     "dogruSolda": false,
+     "tabela": "Sorgulayıcı",
+     "aciklama": "Meraklı sorgulayıcıdadır.",
+     "yanlisNeden": "Bilge değildir."
+    },
+    {
+     "id": "d12",
+     "olay": "\"Tümevarımsal yaklaşım\" nerede geçer?",
+     "soru": "",
+     "dogru": "Yabancı dil öğretimi",
+     "yanlis": "Fen alan becerisi",
+     "dogruSolda": true,
+     "tabela": "Yabancı dil öğretimi",
+     "aciklama": "Tümevarımsal yaklaşım yabancı dildedir.",
+     "yanlisNeden": "Fende tümevarımsal akıl yürütmedir."
+    },
+    {
+     "id": "d13",
+     "olay": "\"Gözlemleme\" nerededir?",
+     "soru": "",
+     "dogru": "KB2",
+     "yanlis": "Fen alan becerisi",
+     "dogruSolda": false,
+     "tabela": "KB2",
+     "aciklama": "Gözlemleme KB2'dir.",
+     "yanlisNeden": "Fendeki bilimsel gözlemdir."
+    },
+    {
+     "id": "d14",
+     "olay": "\"Coğrafi gözlem ve saha çalışması\" nerededir?",
+     "soru": "",
+     "dogru": "Sosyal bilimler alan becerisi",
+     "yanlis": "Fen alan becerisi",
+     "dogruSolda": true,
+     "tabela": "Sosyal bilimler alan",
+     "aciklama": "Coğrafi gözlem sosyal bilimlerdedir.",
+     "yanlisNeden": "Fende bilimsel gözlem vardır."
+    },
+    {
+     "id": "d15",
+     "olay": "Sınıflandırma nerelerde geçer?",
+     "soru": "",
+     "dogru": "KB2 ve fen alan becerisi",
+     "yanlis": "Yalnız KB1",
+     "dogruSolda": false,
+     "tabela": "KB2 ve fen alan becerisi",
+     "aciklama": "Sınıflandırma iki yerdedir.",
+     "yanlisNeden": "KB1 değildir."
+    },
+    {
+     "id": "d16",
+     "olay": "\"Sistematiklik\" nerededir?",
+     "soru": "",
+     "dogru": "E3.7 eğilim",
+     "yanlis": "Programlar arası bileşen",
+     "dogruSolda": true,
+     "tabela": "E3.7 eğilim",
+     "aciklama": "Sistematiklik eğilimdir.",
+     "yanlisNeden": "Bileşen olan sistem düşüncesidir."
+    },
+    {
+     "id": "d17",
+     "olay": "\"Sistem düşüncesi\" nerededir?",
+     "soru": "",
+     "dogru": "Okuryazarlıkla birlikte programlar arası bileşen",
+     "yanlis": "E3.7 eğilim",
+     "dogruSolda": false,
+     "tabela": "Okuryazarlıkla birlikte",
+     "aciklama": "Sistem düşüncesi bileşendir.",
+     "yanlisNeden": "E3.7 sistematikliktir."
+    },
+    {
+     "id": "d18",
+     "olay": "\"Eleştirel sosyolojik düşünme\" nerededir?",
+     "soru": "",
+     "dogru": "Sosyal bilimler alan becerisi",
+     "yanlis": "KB3",
+     "dogruSolda": true,
+     "tabela": "Sosyal bilimler alan",
+     "aciklama": "Bu bir sosyal bilimler becerisidir.",
+     "yanlisNeden": "KB3'teki eleştirel düşünmedir."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Değer ve kişilik kelimeleri",
-   "alt": "Süreç kelimeleri",
+   "id": "deger",
+   "ad": "Değer ve kişilik kelimeleri yolu",
+   "alt": "Sorumluluktan seçiciliğe",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q07",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde \"kendine güvenme (öz güven)\" ve \"güven\" adları birbirine benzese de farklı eğilim gruplarında yer almaktadır.",
-     "soru": "Bu iki eğilimin yer aldığı gruplar sırasıyla hangisinde verilmiştir?",
-     "dogru": "Benlik eğilimleri - Sosyal eğilimler",
-     "yanlis": "Sosyal eğilimler - Benlik eğilimleri",
-     "dogruSolda": false,
-     "tabela": "Değer ve kişilik kelimeleri",
-     "aciklama": "Kendine güvenme (öz güven) E1.5 benlik eğilimidir; yalın güven, karşı tarafın niyet ve davranışlarının öngörülebilir olduğuna inanç olarak E2.4 sosyal eğilimdir.",
-     "yanlisNeden": "Sıra ters çevrildi.",
-     "anlat": [
-      "**Değer ve kişilik kelimeleri**\n\n• **Vatanseverlik**: Değer (aile ve sosyal çevre) · Profil özelliği (vatansever)\n• **Sağlık**: Profil özelliği (sağlıklı) · \"Sağlıklı yaşam\" değeri (insan alanı)\n• **Empati**: E2.1 sosyal eğilim · SDB tanımının içinde geçer · \"Tarihsel empati\" sosyal bilimler alan becerisi\n• **Güven**: \"Güven\" E2.4 sosyal eğilim · \"Kendine güvenme (öz güven)\" E1.5 benlik eğilimi · \"Güvenilir\" ahlaklı bileşeni · \"Kendine güvenen\" iradeli bileşeni"
-     ]
-    },
-    {
-     "id": "q14",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde \"empati\" kavramı farklı adlarla birden fazla yapıda karşımıza çıkmaktadır.",
-     "soru": "Empatiyle ilgili hangisi doğrudur?",
-     "dogru": "Sosyal eğilimdir; sosyal bilimlerde \"tarihsel empati\" alan becerisi olarak geçer.",
-     "yanlis": "Sosyal eğilimdir; sosyal bilimlerde \"tarihsel empati\" kavramsal beceri olarak geçer.",
-     "dogruSolda": false,
-     "tabela": "Değer ve kişilik kelimeleri",
-     "aciklama": "Empati E2.1 sosyal eğilimdir; SDB2 sosyal yaşam becerileri iletişim, iş birliği ve sosyal farkındalıktır. Sosyal bilimlerde tarihsel empati bir alan becerisidir.",
-     "yanlisNeden": "İkinci yarı değiştirildi: Tarihsel empati kavramsal değil alan becerisidir."
-    },
-    {
-     "id": "q08",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde \"girişkenlik\", \"girişimcilik\" ve \"girişimci\" kavramları farklı yapılarda yer almaktadır.",
-     "soru": "Bu kavramların yer aldığı yapılar sırasıyla hangisinde verilmiştir?",
-     "dogru": "Sosyal eğilim - Sosyal bilimler alan becerisi - Cesaretli profil bileşeni",
-     "yanlis": "Benlik eğilimi - Sosyal bilimler alan becerisi - Cesaretli profil bileşeni",
-     "dogruSolda": true,
-     "tabela": "Değer ve kişilik kelimeleri",
-     "aciklama": "Girişkenlik E2.3 sosyal eğilim, girişimcilik 17 sosyal bilimler alan becerisinden biri, girişimci ise cesaretli profil özelliğinin bileşenidir.",
-     "yanlisNeden": "İlk öğe değiştirildi: Girişkenlik benlik değil sosyal eğilimdir.",
-     "anlat": [
-      "**Değer ve kişilik kelimeleri**\n\n• **Bağımsızlık**: E1.2 benlik eğilimi · \"Bağımsız ve özgür düşünen\" bilge bileşeni · \"Özgürlük\" değer (aile ve sosyal çevre)\n• **Azim ve sabır**: \"Azim ve kararlılık\" E1.3 · \"Azimli ve sabırlı\" üretken bileşeni · \"Sabır\" değer (insan alanı)\n• **Giriş-**: \"Girişkenlik\" E2.3 sosyal eğilim · \"Girişimcilik\" sosyal bilimler alan becerisi · \"Girişimci\" cesaretli profil bileşeni"
-     ]
-    },
-    {
-     "id": "q13",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde \"bağımsızlık\" ve \"özgürlük\" kavramları farklı çerçevelerde yer almaktadır.",
-     "soru": "Bu kavramlarla ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
-     "dogru": "Bağımsızlık - Benlik eğilimi; Bağımsız ve özgür düşünen - Bilge bileşeni; Özgürlük - Aile ve sosyal çevre değeri",
-     "yanlis": "Bağımsızlık - Benlik eğilimi; Bağımsız ve özgür düşünen - Bilge bileşeni; Özgürlük - İnsan alanı değeri",
-     "dogruSolda": true,
-     "tabela": "Değer ve kişilik kelimeleri",
-     "aciklama": "Bağımsızlık E1.2 benlik eğilimi, \"bağımsız ve özgür düşünen\" bilge profil özelliğinin bileşeni, özgürlük ise aile ve sosyal çevre alanındaki değerdir.",
-     "yanlisNeden": "Son öğe değiştirildi: Özgürlük insan alanında değildir."
-    },
-    {
-     "id": "q09",
-     "olay": "Bir öğretmen dönem sonunda kendi uygulamalarının güçlü ve geliştirilmesi gereken yönlerini değerlendirmiştir. Bir öğrenci ise yazdığı metni yeniden okuyup bir dahaki sefere neyi değiştireceğini belirlemiştir.",
-     "soru": "Bu iki durum sırasıyla aşağıdaki kavramların hangisiyle ifade edilir?",
-     "dogru": "Öğretmen yansıtması - Kendine uyarlama (öz yansıtma)",
-     "yanlis": "Kendine uyarlama - Öğretmen yansıtması",
-     "dogruSolda": true,
-     "tabela": "Süreç kelimeleri",
-     "aciklama": "Öğretmenin kendisini ve programı değerlendirmesi öğretmen yansıtmasıdır. Öğrencinin kendi dil becerisini değerlendirip uyarlaması kendine uyarlamadır (öz yansıtma); Türkçe alan becerilerinin son işlemi ve SDB1 benlik becerisidir.",
-     "yanlisNeden": "Sıra ters çevrildi.",
-     "anlat": [
-      "**Değer ve kişilik kelimeleri**\n\n• **Seçicilik**: E1.6 benlik eğilimi · \"Seçici\" estetik profil bileşeni",
-      "**Süreç kelimeleri**\n\n• **Esneklik**: SDB3 ortak/birleşik beceri · Farklılaştırmanın **en önemli özelliği** · \"Esnek\" sorgulayıcı profil bileşeni\n• **Yansıtma**: \"Yansıtma\" KB2 bütünleşik beceri · \"Kendine uyarlama (öz yansıtma)\" SDB1 ve Türkçenin son işlemi · **Öğretmen yansıtmaları** (öğretmenin kendini değerlendirmesi)\n• **Görsel**: \"Görsel mesajı okuma\" **sanat** alan becerisi · \"Görsel okuryazarlık\" OB4"
-     ]
-    },
-    {
-     "id": "q10",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde \"görsel mesajı okuma\" ve \"görsel okuryazarlık\" adları birbirine benzese de farklı yapılarda yer almaktadır.",
-     "soru": "Bu iki kavramın yer aldığı yapılar sırasıyla hangisinde verilmiştir?",
-     "dogru": "Sanat alan becerisi - Okuryazarlık becerisi (OB4)",
-     "yanlis": "Tasarım alan becerisi - Okuryazarlık becerisi",
-     "dogruSolda": true,
-     "tabela": "Süreç kelimeleri",
-     "aciklama": "Görsel mesajı okuma 14 sanat alan becerisinden biridir; görsel okuryazarlık dokuz okuryazarlık becerisinden biridir (OB4). Sosyal bilimler alan becerileri arasında görsel mesajı okuma yoktur.",
-     "yanlisNeden": "İlk öğe değiştirildi: Görsel çağrışımıyla tasarım sanılır."
-    },
-    {
-     "id": "q19",
-     "olay": "\"Görsel\" kelimesinin Maarif Modeli'nde geçtiği yerlerle ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+     "id": "v1",
+     "olay": "Sorumluluk değer olarak nasıl bir değerdir?",
      "soru": "",
-     "dogru": "Görsel okuryazarlık – OB4",
-     "yanlis": "Görsel okuryazarlık – KB2",
-     "dogruSolda": false,
-     "tabela": "Görsel okuryazarlık – OB4",
-     "aciklama": "\"Görsel okuryazarlık\" OB4'tür; \"görsel mesajı okuma\" ise sanat alan becerisidir."
+     "dogru": "Çatı değer",
+     "yanlis": "İnsan alanı değeri",
+     "dogruSolda": true,
+     "tabela": "Çatı değer",
+     "aciklama": "Sorumluluk çatı değerdir.",
+     "yanlisNeden": "Bir alana ait değildir.",
+     "anlat": [
+      "• **Sorumluluk:** **çatı değer** · **E2.2** sosyal eğilim · \"sorumlu karar verme\" **SDB3** · \"sorumluluk alan\" **iradeli** bileşeni.\n• **Merhamet:** profil özelliği (merhametli) · değer (**fiziksel çevre**).\n• **Estetik:** profil özelliği · değer (fiziksel çevre) · \"estetik duyarlılık sahibi\" **bilge** bileşeni · aksiyolojik olgunluğun estetik bakış açısı.\n• **Vatanseverlik:** değer (**aile ve sosyal çevre**) · profil özelliği (vatansever).\n• **Sağlık:** profil özelliği (sağlıklı) · \"sağlıklı yaşam\" değeri (**insan** alanı).\n• **Empati:** **E2.1** · SDB tanımının içinde · \"tarihsel empati\" **sosyal bilimler**.",
+      "• **Güven:** \"güven\" **E2.4** · \"kendine güvenme (öz güven)\" **E1.5** · \"güvenilir\" **ahlaklı** bileşeni · \"kendine güvenen\" **iradeli** bileşeni.\n• **Bağımsızlık:** **E1.2** · \"bağımsız ve özgür düşünen\" **bilge** bileşeni · \"özgürlük\" değer (**aile ve sosyal çevre**).\n• **Azim ve sabır:** \"azim ve kararlılık\" **E1.3** · \"azimli ve sabırlı\" **üretken** bileşeni · \"sabır\" değer (**insan**).\n• **Giriş-:** \"girişkenlik\" **E2.3** · \"girişimcilik\" **sosyal bilimler** · \"girişimci\" **cesaretli** bileşeni.\n• **Seçicilik:** **E1.6** · \"seçici\" **estetik** bileşeni."
+     ]
     },
     {
-     "id": "q11",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde \"veri\" kelimesini içeren kavramlar farklı beceri gruplarında yer almaktadır.",
-     "soru": "Aşağıdaki kavram - beceri grubu eşleştirmelerinden hangisi yanlıştır?",
-     "dogru": "Veri yönetimi - Matematik alan becerisi",
-     "yanlis": "Veri okuryazarlığı - Okuryazarlık becerisi",
+     "id": "v2",
+     "olay": "Sorumluluk eğilim olarak hangi koddadır?",
+     "soru": "",
+     "dogru": "E2.2",
+     "yanlis": "E1.2",
+     "dogruSolda": false,
+     "tabela": "E2.2",
+     "aciklama": "Sorumluluk E2.2'dir.",
+     "yanlisNeden": "E1.2 bağımsızlıktır."
+    },
+    {
+     "id": "v3",
+     "olay": "\"Sorumluluk alan\" hangi profil özelliğinin bileşenidir?",
+     "soru": "",
+     "dogru": "İradeli",
+     "yanlis": "Ahlaklı",
      "dogruSolda": true,
-     "tabela": "Süreç kelimeleri",
-     "aciklama": "Veri yönetimi bilişim teknolojileri ve yazılım alan becerisidir. Matematikteki karşılığı \"veri ile çalışma ve veriye dayalı karar verme\"dir.",
-     "yanlisNeden": "Doğru bilgi: Veri okuryazarlığı okuryazarlık becerisidir.",
+     "tabela": "İradeli",
+     "aciklama": "Sorumluluk alan iradelidedir.",
+     "yanlisNeden": "Ahlaklı sanılır."
+    },
+    {
+     "id": "v4",
+     "olay": "Merhamet değer olarak hangi alandadır?",
+     "soru": "",
+     "dogru": "Fiziksel çevre",
+     "yanlis": "Aile ve sosyal çevre",
+     "dogruSolda": false,
+     "tabela": "Fiziksel çevre",
+     "aciklama": "Merhamet fiziksel çevrededir.",
+     "yanlisNeden": "Sosyal sanılır."
+    },
+    {
+     "id": "v5",
+     "olay": "\"Estetik duyarlılık sahibi\" hangi profil özelliğinin bileşenidir?",
+     "soru": "",
+     "dogru": "Bilge",
+     "yanlis": "Estetik",
+     "dogruSolda": true,
+     "tabela": "Bilge",
+     "aciklama": "Bu bileşen bilgededir.",
+     "yanlisNeden": "Estetik özelliğinde sanılır."
+    },
+    {
+     "id": "v6",
+     "olay": "Vatanseverlik değer olarak hangi alandadır?",
+     "soru": "",
+     "dogru": "Aile ve sosyal çevre",
+     "yanlis": "Fiziksel çevre",
+     "dogruSolda": false,
+     "tabela": "Aile ve sosyal çevre",
+     "aciklama": "Vatanseverlik aile ve sosyal çevrededir.",
+     "yanlisNeden": "Fiziksel sanılır."
+    },
+    {
+     "id": "v7",
+     "olay": "\"Sağlıklı yaşam\" değeri hangi alandadır?",
+     "soru": "",
+     "dogru": "İnsan",
+     "yanlis": "Fiziksel çevre",
+     "dogruSolda": true,
+     "tabela": "İnsan",
+     "aciklama": "Sağlıklı yaşam insan alanındadır.",
+     "yanlisNeden": "Fiziksel çevre yanlıştır."
+    },
+    {
+     "id": "v8",
+     "olay": "\"Tarihsel empati\" nerededir?",
+     "soru": "",
+     "dogru": "Sosyal bilimler alan becerisi",
+     "yanlis": "E2.1 eğilim",
+     "dogruSolda": false,
+     "tabela": "Sosyal bilimler alan",
+     "aciklama": "Tarihsel empati sosyal bilimlerdedir.",
+     "yanlisNeden": "E2.1 genel empatidir."
+    },
+    {
+     "id": "v9",
+     "olay": "\"Güven\" eğilim olarak hangi koddadır?",
+     "soru": "",
+     "dogru": "E2.4",
+     "yanlis": "E1.5",
+     "dogruSolda": true,
+     "tabela": "E2.4",
+     "aciklama": "Güven E2.4 sosyal eğilimdir.",
+     "yanlisNeden": "E1.5 öz güvendir."
+    },
+    {
+     "id": "v10",
+     "olay": "\"Kendine güvenme (öz güven)\" hangi koddadır?",
+     "soru": "",
+     "dogru": "E1.5",
+     "yanlis": "E2.4",
+     "dogruSolda": true,
+     "tabela": "E1.5",
+     "aciklama": "Öz güven E1.5 benlik eğilimidir.",
+     "yanlisNeden": "E2.4 güvendir."
+    },
+    {
+     "id": "v11",
+     "olay": "\"Güvenilir\" hangi profil özelliğinin bileşenidir?",
+     "soru": "",
+     "dogru": "Ahlaklı",
+     "yanlis": "İradeli",
+     "dogruSolda": false,
+     "tabela": "Ahlaklı",
+     "aciklama": "Güvenilir ahlaklıdadır.",
+     "yanlisNeden": "İradeli kendine güvendir."
+    },
+    {
+     "id": "v12",
+     "olay": "\"Kendine güvenen\" hangi profil özelliğinin bileşenidir?",
+     "soru": "",
+     "dogru": "İradeli",
+     "yanlis": "Cesaretli",
+     "dogruSolda": true,
+     "tabela": "İradeli",
+     "aciklama": "Kendine güvenen iradelidedir.",
+     "yanlisNeden": "Cesaretli sanılır."
+    },
+    {
+     "id": "v13",
+     "olay": "\"Bağımsız ve özgür düşünen\" hangi profil özelliğinin bileşenidir?",
+     "soru": "",
+     "dogru": "Bilge",
+     "yanlis": "Cesaretli",
+     "dogruSolda": false,
+     "tabela": "Bilge",
+     "aciklama": "Bu bileşen bilgededir.",
+     "yanlisNeden": "Cesaretli değildir."
+    },
+    {
+     "id": "v14",
+     "olay": "\"Özgürlük\" değer olarak hangi alandadır?",
+     "soru": "",
+     "dogru": "Aile ve sosyal çevre",
+     "yanlis": "İnsan",
+     "dogruSolda": true,
+     "tabela": "Aile ve sosyal çevre",
+     "aciklama": "Özgürlük aile ve sosyal çevrededir.",
+     "yanlisNeden": "İnsan sanılır."
+    },
+    {
+     "id": "v15",
+     "olay": "\"Azim ve kararlılık\" hangi koddadır?",
+     "soru": "",
+     "dogru": "E1.3",
+     "yanlis": "E3.2",
+     "dogruSolda": false,
+     "tabela": "E1.3",
+     "aciklama": "Azim E1.3'tür.",
+     "yanlisNeden": "E3.2 odaklanmadır."
+    },
+    {
+     "id": "v16",
+     "olay": "\"Azimli ve sabırlı\" hangi profil özelliğinin bileşenidir?",
+     "soru": "",
+     "dogru": "Üretken",
+     "yanlis": "İradeli",
+     "dogruSolda": true,
+     "tabela": "Üretken",
+     "aciklama": "Bu bileşen üretkendedir.",
+     "yanlisNeden": "İradeli sanılır."
+    },
+    {
+     "id": "v17",
+     "olay": "\"Sabır\" değer olarak hangi alandadır?",
+     "soru": "",
+     "dogru": "İnsan",
+     "yanlis": "Aile ve sosyal çevre",
+     "dogruSolda": false,
+     "tabela": "İnsan",
+     "aciklama": "Sabır insan alanındadır.",
+     "yanlisNeden": "Sosyal sanılır."
+    },
+    {
+     "id": "v18",
+     "olay": "\"Girişkenlik\" nerededir?",
+     "soru": "",
+     "dogru": "E2.3 sosyal eğilim",
+     "yanlis": "Sosyal bilimler alan becerisi",
+     "dogruSolda": true,
+     "tabela": "E2.3 sosyal eğilim",
+     "aciklama": "Girişkenlik eğilimdir.",
+     "yanlisNeden": "Sosyal bilimlerdeki girişimciliktir."
+    },
+    {
+     "id": "v19",
+     "olay": "\"Girişimcilik\" nerededir?",
+     "soru": "",
+     "dogru": "Sosyal bilimler alan becerisi",
+     "yanlis": "E2.3 eğilim",
+     "dogruSolda": false,
+     "tabela": "Sosyal bilimler alan",
+     "aciklama": "Girişimcilik sosyal bilimlerdedir.",
+     "yanlisNeden": "E2.3 girişkenliktir."
+    },
+    {
+     "id": "v20",
+     "olay": "\"Girişimci\" hangi profil özelliğinin bileşenidir?",
+     "soru": "",
+     "dogru": "Cesaretli",
+     "yanlis": "Üretken",
+     "dogruSolda": false,
+     "tabela": "Cesaretli",
+     "aciklama": "Girişimci cesaretlidedir.",
+     "yanlisNeden": "Üretken sanılır."
+    },
+    {
+     "id": "v21",
+     "olay": "\"Seçicilik\" eğilim olarak hangi koddadır?",
+     "soru": "",
+     "dogru": "E1.6",
+     "yanlis": "E3.10",
+     "dogruSolda": true,
+     "tabela": "E1.6",
+     "aciklama": "Seçicilik E1.6'dır.",
+     "yanlisNeden": "E3.10 eleştirel bakmadır."
+    },
+    {
+     "id": "v22",
+     "olay": "\"Seçici\" hangi profil özelliğinin bileşenidir?",
+     "soru": "",
+     "dogru": "Estetik",
+     "yanlis": "Bilge",
+     "dogruSolda": false,
+     "tabela": "Estetik",
+     "aciklama": "Seçici estetiktedir.",
+     "yanlisNeden": "Bilge değildir."
+    },
+    {
+     "id": "v23",
+     "olay": "Sağlık profil özelliği olarak nasıl geçer?",
+     "soru": "",
+     "dogru": "Sağlıklı",
+     "yanlis": "Sportif",
+     "dogruSolda": true,
+     "tabela": "Sağlıklı",
+     "aciklama": "Profil özelliği \"sağlıklı\"dır.",
+     "yanlisNeden": "Sportif yoktur."
+    }
+   ]
+  },
+  {
+   "id": "surec",
+   "ad": "Süreç kelimeleri yolu",
+   "alt": "Esneklikten aksiyolojik olgunluğa",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "s1",
+     "olay": "Esneklik SDB'de hangi gruptadır?",
+     "soru": "",
+     "dogru": "SDB3",
+     "yanlis": "SDB1",
+     "dogruSolda": false,
+     "tabela": "SDB3",
+     "aciklama": "Esneklik ortak/birleşik beceridir.",
+     "yanlisNeden": "SDB1 benliktir.",
      "anlat": [
-      "**Süreç kelimeleri**\n\n• **Veri**: \"Veri okuryazarlığı\" OB7 · \"Veri ile çalışma ve veriye dayalı karar verme\" matematik · \"Veri yönetimi\" bilişim · \"Bilimsel veriye dayalı tahmin\" fen · \"Mevcut bilgiye/veriye dayalı tahmin\" KB2\n• **Hayat boyu öğrenme**: Program dışı etkinliklerin bir boyutu · Temel yaklaşımda eğitime hayat boyu erişim · Sistem düşüncesiyle güçlendirilen yeterlik",
-      "**Süreç kelimeleri**\n\n• **Aksiyolojik olgunluk**: Öğrenci profilinin değer temeli · Din eğitimi ve öğretimi alan becerilerinin hedefi\nSakın düşme: Soruda \"**eğilim**\" geçiyorsa E kodlu listeye, \"**değer**\" geçiyorsa Erdem-Değer-Eylem tablosuna, \"**profil özelliği**\" geçiyorsa on özelliğe, \"**bileşen**\" geçiyorsa profil bileşenlerine bak. Kelime aynı olabilir, kutu aynı değildir."
+      "• **Esneklik:** **SDB3** · farklılaştırmanın **en önemli özelliği** · \"esnek\" **sorgulayıcı** bileşeni.\n• **Yansıtma:** \"yansıtma\" **KB2** · \"kendine uyarlama (öz yansıtma)\" **SDB1** ve **Türkçenin son işlemi** · **öğretmen yansıtmaları** (öğretmenin kendini değerlendirmesi).\n• **Görsel:** \"görsel mesajı okuma\" **sanat** alan becerisi · \"görsel okuryazarlık\" **OB4**.\n• **Veri:** \"veri okuryazarlığı\" **OB7** · \"veri ile çalışma ve veriye dayalı karar verme\" **matematik** · \"veri yönetimi\" **bilişim** · \"bilimsel veriye dayalı tahmin\" **fen** · \"mevcut bilgiye/veriye dayalı tahmin\" **KB2**.\n• **Hayat boyu öğrenme:** program dışı etkinliklerin bir boyutu · temel yaklaşımda eğitime **hayat boyu erişim** · sistem düşüncesiyle güçlendirilen **yeterlik**.\n• **Aksiyolojik olgunluk:** öğrenci profilinin **değer temeli** · **din eğitimi** alan becerilerinin hedefi."
      ]
+    },
+    {
+     "id": "s2",
+     "olay": "Farklılaştırmanın en önemli özelliği nedir?",
+     "soru": "",
+     "dogru": "Esneklik",
+     "yanlis": "Hız",
+     "dogruSolda": true,
+     "tabela": "Esneklik",
+     "aciklama": "En önemli özellik esnekliktir.",
+     "yanlisNeden": "Hız yoktur."
+    },
+    {
+     "id": "s3",
+     "olay": "\"Esnek\" hangi profil özelliğinin bileşenidir?",
+     "soru": "",
+     "dogru": "Sorgulayıcı",
+     "yanlis": "İradeli",
+     "dogruSolda": false,
+     "tabela": "Sorgulayıcı",
+     "aciklama": "Esnek sorgulayıcıdadır.",
+     "yanlisNeden": "İradeli tutarlılıktır."
+    },
+    {
+     "id": "s4",
+     "olay": "\"Yansıtma\" kavramsal beceri olarak hangi gruptadır?",
+     "soru": "",
+     "dogru": "KB2",
+     "yanlis": "KB3",
+     "dogruSolda": true,
+     "tabela": "KB2",
+     "aciklama": "Yansıtma bütünleşik beceridir.",
+     "yanlisNeden": "KB3 değildir."
+    },
+    {
+     "id": "s5",
+     "olay": "\"Kendine uyarlama (öz yansıtma)\" nerelerde geçer?",
+     "soru": "",
+     "dogru": "SDB1 ve Türkçenin son işlemi",
+     "yanlis": "Yalnız KB2",
+     "dogruSolda": false,
+     "tabela": "SDB1 ve Türkçenin son işlemi",
+     "aciklama": "Öz yansıtma iki yerdedir.",
+     "yanlisNeden": "KB2 yalın yansıtmadır."
+    },
+    {
+     "id": "s6",
+     "olay": "Öğretmenin kendi uygulamasını değerlendirmesi nedir?",
+     "soru": "",
+     "dogru": "Öğretmen yansıtmaları",
+     "yanlis": "Öz yansıtma",
+     "dogruSolda": true,
+     "tabela": "Öğretmen yansıtmaları",
+     "aciklama": "Bu öğretmen yansıtmasıdır.",
+     "yanlisNeden": "Öz yansıtma öğrencinin SDB1 becerisidir."
+    },
+    {
+     "id": "s7",
+     "olay": "\"Görsel okuryazarlık\" hangi koddadır?",
+     "soru": "",
+     "dogru": "OB4",
+     "yanlis": "OB9",
+     "dogruSolda": false,
+     "tabela": "OB4",
+     "aciklama": "Görsel okuryazarlık OB4'tür.",
+     "yanlisNeden": "OB9 sanattır."
+    },
+    {
+     "id": "s8",
+     "olay": "\"Veri okuryazarlığı\" hangi koddadır?",
+     "soru": "",
+     "dogru": "OB7",
+     "yanlis": "OB1",
+     "dogruSolda": true,
+     "tabela": "OB7",
+     "aciklama": "Veri okuryazarlığı OB7'dir.",
+     "yanlisNeden": "OB1 bilgidir."
+    },
+    {
+     "id": "s9",
+     "olay": "\"Bilimsel veriye dayalı tahmin\" nerededir?",
+     "soru": "",
+     "dogru": "Fen alan becerisi",
+     "yanlis": "KB2",
+     "dogruSolda": false,
+     "tabela": "Fen alan becerisi",
+     "aciklama": "Bilimsel veriye dayalı tahmin fendedir.",
+     "yanlisNeden": "KB2'deki mevcut bilgiye/veriye dayalı tahmindir."
+    },
+    {
+     "id": "s10",
+     "olay": "\"Mevcut bilgiye/veriye dayalı tahmin\" nerededir?",
+     "soru": "",
+     "dogru": "KB2",
+     "yanlis": "Fen alan becerisi",
+     "dogruSolda": false,
+     "tabela": "KB2",
+     "aciklama": "Bu tahmin KB2'dedir.",
+     "yanlisNeden": "Fendeki bilimsel veriye dayalı tahmindir."
+    },
+    {
+     "id": "s11",
+     "olay": "Hayat boyu öğrenme program dışı etkinliklerde nasıl geçer?",
+     "soru": "",
+     "dogru": "Boyutlarından biri olarak",
+     "yanlis": "Okul temelli planlamanın adı olarak",
+     "dogruSolda": true,
+     "tabela": "Boyutlarından biri olarak",
+     "aciklama": "Hayat boyu öğrenme bir boyuttur.",
+     "yanlisNeden": "Okul temelli planlama ayrı kavramdır."
+    },
+    {
+     "id": "s12",
+     "olay": "Hayat boyu öğrenme temel yaklaşımda nasıl geçer?",
+     "soru": "",
+     "dogru": "Eğitime hayat boyu erişim",
+     "yanlis": "Yalnız yetişkin eğitimi",
+     "dogruSolda": false,
+     "tabela": "Eğitime hayat boyu erişim",
+     "aciklama": "Temel yaklaşım hayat boyu erişimdir.",
+     "yanlisNeden": "Yalnız yetişkin değildir."
+    },
+    {
+     "id": "s13",
+     "olay": "Aksiyolojik olgunluk hangi alan becerilerinin hedefidir?",
+     "soru": "",
+     "dogru": "Din eğitimi ve öğretimi",
+     "yanlis": "Sanat",
+     "dogruSolda": true,
+     "tabela": "Din eğitimi ve öğretimi",
+     "aciklama": "Din eğitimi aksiyolojik olgunluğu hedefler.",
+     "yanlisNeden": "Sanat değildir."
+    },
+    {
+     "id": "s14",
+     "olay": "Aksiyolojik olgunluk öğrenci profilinde neyin temelidir?",
+     "soru": "",
+     "dogru": "Değer temelinin",
+     "yanlis": "Bilgi temelinin",
+     "dogruSolda": false,
+     "tabela": "Değer temelinin",
+     "aciklama": "Aksiyolojik olgunluk değer temelidir.",
+     "yanlisNeden": "Bilgi epistemolojik bütünlüktür."
+    },
+    {
+     "id": "s15",
+     "olay": "Sistem düşüncesiyle güçlendirilen nedir?",
+     "soru": "",
+     "dogru": "Hayat boyu öğrenme yeterliği",
+     "yanlis": "Sınav başarısı",
+     "dogruSolda": true,
+     "tabela": "Hayat boyu öğrenme yeterliği",
+     "aciklama": "Hayat boyu öğrenme yeterliği güçlenir.",
+     "yanlisNeden": "Sınav değildir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Soru \"Hangisi bir eğilimdir?\" diye soruyor; şıklarda \"sorumlu karar verme\" ve \"sorumluluk\" var.",
+   "soru": "Doğru şık hangisidir?",
+   "dogru": "Sorumluluk (E2.2)",
+   "yanlis": "Sorumlu karar verme",
+   "dogruSolda": false,
+   "tabela": "Sorumluluk (E2.2)",
+   "aciklama": "Sorumluluk eğilimdir.",
+   "yanlisNeden": "Sorumlu karar verme SDB3'tür."
+  },
+  {
+   "id": "e2",
+   "olay": "Soru \"Hangisi üst düzey düşünme becerisidir?\" diye soruyor.",
+   "soru": "Hangi şık doğrudur?",
+   "dogru": "Eleştirel düşünme",
+   "yanlis": "Eleştirel bakma",
+   "dogruSolda": true,
+   "tabela": "Eleştirel düşünme",
+   "aciklama": "Eleştirel düşünme KB3'tür.",
+   "yanlisNeden": "Eleştirel bakma E3.10 eğilimdir."
+  },
+  {
+   "id": "e3",
+   "olay": "Soru \"Hangisi bir değerdir?\" diye soruyor; şıklarda \"merhamet\" ve \"empati\" var.",
+   "soru": "Doğru şık hangisidir?",
+   "dogru": "Merhamet",
+   "yanlis": "Empati",
+   "dogruSolda": false,
+   "tabela": "Merhamet",
+   "aciklama": "Merhamet değerdir.",
+   "yanlisNeden": "Empati eğilimdir."
+  },
+  {
+   "id": "e4",
+   "olay": "Soru \"Hangisi cesaretli özelliğinin bileşenidir?\" diye soruyor.",
+   "soru": "Doğru şık hangisidir?",
+   "dogru": "Girişimci",
+   "yanlis": "Girişken",
+   "dogruSolda": true,
+   "tabela": "Girişimci",
+   "aciklama": "Girişimci cesaretli bileşenidir.",
+   "yanlisNeden": "Girişkenlik E2.3 eğilimdir."
+  },
+  {
+   "id": "e5",
+   "olay": "Soru \"Hangisi bir sosyal-duygusal beceridir?\" diye soruyor.",
+   "soru": "Doğru şık hangisidir?",
+   "dogru": "Esneklik",
+   "yanlis": "Sistematiklik",
+   "dogruSolda": false,
+   "tabela": "Esneklik",
+   "aciklama": "Esneklik SDB3'tür.",
+   "yanlisNeden": "Sistematiklik E3.7 eğilimdir."
+  },
+  {
+   "id": "e6",
+   "olay": "Soru \"Hangisi bir okuryazarlık becerisidir?\" diye soruyor; şıklarda \"görsel okuryazarlık\" ve \"görsel mesajı okuma\" var.",
+   "soru": "Doğru şık hangisidir?",
+   "dogru": "Görsel okuryazarlık",
+   "yanlis": "Görsel mesajı okuma",
+   "dogruSolda": true,
+   "tabela": "Görsel okuryazarlık",
+   "aciklama": "Görsel okuryazarlık OB4'tür.",
+   "yanlisNeden": "Görsel mesajı okuma sanat alan becerisidir."
+  }
+ ]
 }

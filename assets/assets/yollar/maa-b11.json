@@ -1,552 +1,594 @@
 {
  "konu": "maa-b11",
  "ad": "Eğilimler",
- "alt": "15 anlatım, 43 çatal.",
+ "alt": "Eğilimler çerçevesi: tanımı, üç grup ve 21 eğilim, tanımları, kuramsal zemin, gelişimi ve izlenmesi.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Eğilim Nedir?",
-   "alt": "Üç Grup, 21 Eğilim",
+   "id": "kisa",
+   "ad": "Kısa yol: beceriyi tetikleyen istek",
+   "alt": "Bilmek yetmez, istemek gerekir",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "Bir öğrenci, problem çözme becerisine sahip olduğu hâlde karşılaştığı problemleri çözmeye istekli olmadığı için bu becerisini kullanmamaktadır.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre eğilimlerin becerilerle ilişkisindeki temel rolü hangisidir?",
-     "dogru": "Becerilerin kullanılmasını tetiklemek",
-     "yanlis": "Becerilerin yerine geçmek",
-     "dogruSolda": true,
-     "tabela": "Eğilim Nedir?",
-     "aciklama": "Eğilimler becerileri tetikleyici, değerler ise besleyici roldedir.",
-     "yanlisNeden": "Becerilerin yerine geçmez; onları harekete geçirir.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Eğilimler, öğrencinin becerisini kullanmaya istekli olmasını sağlayan ve becerileri tetikleyen yönelimlerdir.",
-      "**Eğilim Nedir?**\n\nEğilimler, öğrencinin bilgi ve becerilerini **kullanmaya istekli olması**nı sağlayan yönelimlerdir. Ortak metne göre eğilimler becerilerin işe koşulmasında **tetikleyici** işlev görür. Bir öğrenci problem çözmeyi biliyor olabilir; ama merakı, azmi ve sorumluluk duygusu yoksa bu beceriyi kullanmaz."
-     ]
-    },
-    {
-     "id": "q12",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde eğilimler, beceriler ve değerlerle birlikte ele alınmaktadır.",
-     "soru": "Modelde eğilimlerin işlevi hangisidir?",
-     "dogru": "Becerilerin işe koşulmasında tetikleyici işlev görmek",
-     "yanlis": "Becerilerin süreç bileşenlerini oluşturmak",
-     "dogruSolda": true,
-     "tabela": "Eğilim Nedir?",
-     "aciklama": "Eğilim bilgiyi kalıcı kılmaz; becerinin kullanılmasını tetikleyen \"istek düğmesi\"dir.",
-     "yanlisNeden": "Bileşen karıştırıldı: Süreç bileşenleri becerinin kendi alt adımlarıdır."
-    },
-    {
-     "id": "q42",
-     "olay": "Maarif Modeli'ne göre eğilimlerin becerilerle ilişkisi hangisidir?",
+     "id": "k1",
+     "olay": "Eğilimlerin becerilerle ilişkisi nedir?",
      "soru": "",
      "dogru": "Becerilerin işe koşulmasını tetikler",
-     "yanlis": "Becerilerden bağımsızdır",
-     "dogruSolda": true,
-     "tabela": "Eğilim Nedir?",
-     "aciklama": "Eğilimler öğrencinin becerilerini kullanmaya istekli olmasını sağlar; becerileri tetikleyicidir."
-    },
-    {
-     "id": "q02",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde eğilimler benlik (E1), sosyal (E2) ve entelektüel (E3) eğilimler olmak üzere üç grupta ele alınmaktadır.",
-     "soru": "Hangisi sosyal eğilimlerden (E2) biridir?",
-     "dogru": "Empati",
-     "yanlis": "Merak",
+     "yanlis": "Becerilerin yerine geçer",
      "dogruSolda": false,
-     "tabela": "Empati",
-     "aciklama": "Sosyal eğilimler empati, sorumluluk, girişkenlik, güven ve oyunseverliktir.",
-     "yanlisNeden": "Merak benlik eğilimidir (E1.1).",
+     "tabela": "Becerilerin işe koşulmasını",
+     "aciklama": "Eğilim beceriyi tetikler.",
+     "yanlisNeden": "Yerine geçmez.",
      "anlat": [
-      "**Üç Grup, 21 Eğilim**\n\n• **E1 Benlik eğilimleri (6)**: Merak, bağımsızlık, azim ve kararlılık, kendine inanma (öz yeterlilik), kendine güvenme (öz güven), seçicilik\n• **E2 Sosyal eğilimler (5)**: Empati, sorumluluk, girişkenlik, güven, oyunseverlik\n• **E3 Entelektüel eğilimler (10)**: Muhakeme, odaklanma, **yaratıcılık**, gerçeği arama, açık fikirlilik, analitiklik, sistematiklik, soru sorma, şüphe duyma, eleştirel bakma"
+      "**Eğilimler**, öğrencinin bilgi ve becerilerini **kullanmaya istekli olmasını** sağlayan yönelimlerdir; becerilerin işe koşulmasında **tetikleyicidir**.\n\nBir öğrenci problem çözmeyi biliyor olabilir; ama **merakı, azmi ve sorumluluk duygusu** yoksa bu beceriyi kullanmaz.\n\n**Üç grup, 21 eğilim:** **E1 Benlik (6)**, **E2 Sosyal (5)**, **E3 Entelektüel (10)**."
      ]
     },
     {
-     "id": "q03",
-     "olay": "Bir öğrenci, zor bir matematik problemiyle karşılaştığında \"Bunu çözmek için gereken adımları planlayıp uygulayabilirim\" diyerek işe koyulmaktadır.",
-     "soru": "\"Kendine inanma (öz yeterlilik)\" aşağıdaki eğilim gruplarından hangisinde yer alır?",
-     "dogru": "Benlik eğilimleri",
-     "yanlis": "Sosyal eğilimler",
-     "dogruSolda": true,
-     "tabela": "Benlik eğilimleri",
-     "aciklama": "Öz yeterlilik (E1.4) ve öz güven (E1.5) benlik eğilimleridir.",
-     "yanlisNeden": "Sosyal eğilimler empati, sorumluluk gibi başkalarıyla ilgili yönelimlerdir."
-    },
-    {
-     "id": "q04",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde eğilimler üç grupta ele alınmaktadır.",
-     "soru": "Hangisi entelektüel eğilimlerden (E3) biridir?",
-     "dogru": "Şüphe duyma",
-     "yanlis": "Bağımsızlık",
-     "dogruSolda": false,
-     "tabela": "Şüphe duyma",
-     "aciklama": "Şüphe duyma entelektüel eğilimdir. Oyunseverlik ve güven sosyal, bağımsızlık benlik eğilimidir.",
-     "yanlisNeden": "Bağımsızlık benlik eğilimidir."
-    },
-    {
-     "id": "q05",
-     "olay": "Bir okul müdürü, Türkiye Yüzyılı Maarif Modeli'ndeki eğilimleri tanıtmak için her biri için ayrı bir kart hazırlatmıştır.",
-     "soru": "Modelde tanımlanan toplam eğilim sayısı hangisidir?",
+     "id": "k2",
+     "olay": "Modelde kaç eğilim vardır?",
+     "soru": "",
      "dogru": "21",
      "yanlis": "20",
      "dogruSolda": true,
      "tabela": "21",
-     "aciklama": "Benlik (6), sosyal (5) ve entelektüel (10) olmak üzere 21 eğilim vardır.",
-     "yanlisNeden": "20 değil; 20 kök değer sayısıdır."
+     "aciklama": "21 eğilim vardır.",
+     "yanlisNeden": "20 değer sayısıdır."
+    },
+    {
+     "id": "k3",
+     "olay": "En çok eğilim hangi gruptadır?",
+     "soru": "",
+     "dogru": "E3 Entelektüel (10)",
+     "yanlis": "E1 Benlik (6)",
+     "dogruSolda": false,
+     "tabela": "E3 Entelektüel (10)",
+     "aciklama": "Entelektüel eğilimler 10'dur.",
+     "yanlisNeden": "Benlik 6'dır."
+    },
+    {
+     "id": "k4",
+     "olay": "Sosyal eğilimler kaç tanedir?",
+     "soru": "",
+     "dogru": "5",
+     "yanlis": "6",
+     "dogruSolda": true,
+     "tabela": "5",
+     "aciklama": "Sosyal eğilim 5'tir.",
+     "yanlisNeden": "6 benlik eğilimidir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Üç Grup, 21 Eğilim",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kuram",
+   "ad": "Kuramsal zemin yolu",
+   "alt": "Mizaç, karakter, tetikleyici, besleyici",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q06",
-     "olay": "I. Merak - Benlik eğilimi\nII. Girişkenlik - Sosyal eğilim\nIII. Yaratıcılık - Sosyal eğilim",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre yukarıdaki eğilim - grup eşleştirmelerinden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": true,
-     "tabela": "Üç Grup, 21 Eğilim",
-     "aciklama": "III yanlıştır: Yaratıcılık entelektüel eğilimdir (E3.3).",
-     "yanlisNeden": "II de doğrudur."
-    },
-    {
-     "id": "q07",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde eğilimlerin bir grubu, bireyin kendisine yönelik eğilimlerinden oluşmaktadır.",
-     "soru": "Modelde tanımlanan benlik eğilimi (E1) sayısı hangisidir?",
-     "dogru": "6",
-     "yanlis": "5",
-     "dogruSolda": false,
-     "tabela": "6",
-     "aciklama": "Altı benlik eğilimi vardır: merak, bağımsızlık, azim ve kararlılık, kendine inanma, kendine güvenme, seçicilik.",
-     "yanlisNeden": "5 sosyal eğilim sayısıdır."
-    },
-    {
-     "id": "q08",
-     "olay": "Bir öğretmen, öğrencilerin öğrenme sürecini keyifli ve eğlenceli hâle getirme yönündeki zihinsel yönelimlerini desteklemek için derslerinde oyunlara yer vermektedir.",
-     "soru": "\"Oyunseverlik\" aşağıdaki eğilim gruplarından hangisinde yer alır?",
-     "dogru": "Sosyal eğilimler",
-     "yanlis": "Benlik eğilimleri",
-     "dogruSolda": false,
-     "tabela": "Sosyal eğilimler",
-     "aciklama": "Oyunseverlik; empati, sorumluluk, girişkenlik ve güvenle birlikte sosyal eğilimlerdendir.",
-     "yanlisNeden": "Benlik eğilimleri merak, bağımsızlık gibi yönelimlerdir."
-    },
-    {
-     "id": "q09",
-     "olay": "Bir öğrenci, kendisine sunulan bir bilgiyi hemen kabul etmeyip doğruluğundan emin olana kadar kuşkuyla yaklaşmaktadır.",
-     "soru": "\"Şüphe duyma\" aşağıdaki eğilim gruplarından hangisinde yer alır?",
-     "dogru": "Entelektüel eğilimler",
-     "yanlis": "Ortak/birleşik beceriler",
-     "dogruSolda": true,
-     "tabela": "Entelektüel eğilimler",
-     "aciklama": "Şüphe duyma entelektüel eğilimlerdendir (E3).",
-     "yanlisNeden": "Ortak/birleşik beceriler SDB3'tür."
-    },
-    {
-     "id": "q15",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde merak, bağımsızlık, azim ve kararlılık gibi eğilimler bireyin kendisine yönelik yönelimlerini ifade etmektedir.",
-     "soru": "Bu eğilimler aşağıdaki çerçevelerden hangisine aittir?",
-     "dogru": "Benlik eğilimleri (E1)",
-     "yanlis": "Sosyal eğilimler (E2)",
-     "dogruSolda": true,
-     "tabela": "Benlik eğilimleri (E1)",
-     "aciklama": "\"Benlik\" kelimesi iki çerçevede geçer; SDB1 benlik becerileri öz farkındalık, öz düzenleme ve öz yansıtmadır, merak ve azim ise benlik eğilimidir.",
-     "yanlisNeden": "Eğilim grubu kaydırıldı: Sosyal eğilimler empati, sorumluluk gibi öğelerdir."
-    },
-    {
-     "id": "q19",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde bir eğilim, \"öğrenme sürecinin keyifli ve eğlenceli hâle getirilebilmesine ilişkin zihinsel örüntüler\" olarak tanımlanmaktadır.",
-     "soru": "Bu eğilim ve yer aldığı grup hangisinde doğru olarak verilmiştir?",
-     "dogru": "Sosyal eğilimler (oyunseverlik)",
-     "yanlis": "Benlik eğilimleri (oyunseverlik)",
-     "dogruSolda": false,
-     "tabela": "Üç Grup, 21 Eğilim",
-     "aciklama": "Oyunseverlik beş sosyal eğilimden biridir: empati, sorumluluk, girişkenlik, güven, oyunseverlik.",
-     "yanlisNeden": "Grup değiştirildi: Eğilim doğru, grup yanlış."
-    },
-    {
-     "id": "q24",
-     "olay": "Bir öğrenci, internette bulduğu bilgileri okurken \"Bunu kim yazmış, kanıtı ne?\" diye sorgulayarak kuşkuyla yaklaşmaktadır.",
-     "soru": "Bu yönelim aşağıdaki eğilim gruplarından hangisinde yer alır?",
-     "dogru": "Entelektüel eğilimler",
-     "yanlis": "Benlik eğilimleri",
-     "dogruSolda": true,
-     "tabela": "Entelektüel eğilimler",
-     "aciklama": "Sorgulama eleştirel düşünme becerisini (KB3) çağırır. Ama kuşkuyla ve sorgulayarak yaklaşma isteği (şüphe duyma, eleştirel bakma) entelektüel eğilimlerdendir.",
-     "yanlisNeden": "Grup karıştırıldı: Benlik eğilimleri merak, bağımsızlık, azim gibi."
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Üç Grup, 21 Eğilim (2)",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q26",
-     "olay": "I. Merak\nII. Empati\nIII. Azim ve kararlılık\nIV. Seçicilik",
-     "soru": "Yukarıdakilerden hangileri benlik eğilimleri (E1) arasında yer alır?",
-     "dogru": "I, III ve IV",
-     "yanlis": "II, III ve IV",
-     "dogruSolda": false,
-     "tabela": "Üç Grup, 21 Eğilim",
-     "aciklama": "Empati benlik değil, sosyal eğilimdir (E2)."
-    },
-    {
-     "id": "q27",
-     "olay": "Bir öğretmen, öğrencilerinin oyun ve eğlence içinde öğrenmeye istekli olmalarını desteklemek istemektedir.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre \"oyunseverlik\" eğilimi aşağıdaki gruplardan hangisinde yer alır?",
-     "dogru": "Sosyal eğilimler",
-     "yanlis": "Benlik eğilimleri",
-     "dogruSolda": true,
-     "tabela": "Sosyal eğilimler",
-     "aciklama": "Sosyal eğilimler empati, sorumluluk, girişkenlik, güven ve oyunseverliktir."
-    },
-    {
-     "id": "q32",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'ne göre \"açık fikirlilik\" eğilimi aşağıdaki gruplardan hangisinde yer alır?",
+     "id": "z1",
+     "olay": "Mizaç nedir?",
      "soru": "",
-     "dogru": "Entelektüel eğilimler (E3)",
-     "yanlis": "Benlik eğilimleri (E1)",
-     "dogruSolda": false,
-     "tabela": "Entelektüel eğilimler (E3)",
-     "aciklama": "Entelektüel eğilimler 10 tanedir ve açık fikirlilik bunlardandır."
-    },
-    {
-     "id": "q33",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'ne göre \"girişkenlik\" eğilimi aşağıdaki gruplardan hangisinde yer alır?",
-     "soru": "",
-     "dogru": "Sosyal eğilimler (E2)",
-     "yanlis": "Benlik eğilimleri (E1)",
+     "dogru": "Doğuştan gelen nitelikler",
+     "yanlis": "Çevrenin oluşturduğu yapı",
      "dogruSolda": true,
-     "tabela": "Sosyal eğilimler (E2)",
-     "aciklama": "Girişkenlik sosyal eğilimdir; profil özelliği değildir."
-    },
-    {
-     "id": "q39",
-     "olay": "Hangisi Maarif Modeli'ndeki sosyal eğilimlerden (E2) biridir?",
-     "soru": "",
-     "dogru": "Oyunseverlik",
-     "yanlis": "Analitiklik",
-     "dogruSolda": false,
-     "tabela": "Oyunseverlik",
-     "aciklama": "Sosyal eğilimler empati, sorumluluk, girişkenlik, güven ve oyunseverliktir. Merak ve seçicilik benlik, odaklanma ve analitiklik entelektüel eğilimdir."
-    },
-    {
-     "id": "q40",
-     "olay": "Maarif Modeli'nde eğilimler kaç grupta ve toplam kaç eğilim olarak ele alınır?",
-     "soru": "",
-     "dogru": "3 grup, 21 eğilim",
-     "yanlis": "3 grup, 20 eğilim",
-     "dogruSolda": false,
-     "tabela": "3 grup, 21 eğilim",
-     "aciklama": "Eğilimler benlik (6), sosyal (5) ve entelektüel (10) olmak üzere 3 grupta 21 eğilimdir."
-    },
-    {
-     "id": "q41",
-     "olay": "Hangisi entelektüel eğilimlerden biridir?",
-     "soru": "",
-     "dogru": "Yaratıcılık",
-     "yanlis": "Oyunseverlik",
-     "dogruSolda": true,
-     "tabela": "Yaratıcılık",
-     "aciklama": "Yaratıcılık E3 entelektüel eğilimdir; merak ve öz güven benlik, empati ve oyunseverlik sosyal eğilimdir."
-    },
-    {
-     "id": "q43",
-     "olay": "Maarif Modeli'nde \"empati\" hangi kategoride yer alır?",
-     "soru": "",
-     "dogru": "Sosyal eğilim",
-     "yanlis": "Sosyal-duygusal öğrenme becerisi",
-     "dogruSolda": false,
-     "tabela": "Sosyal eğilim",
-     "aciklama": "Empati E2 sosyal eğilimdir; SDB2'deki karşılığı sosyal farkındalıktır."
-    }
-   ]
-  },
-  {
-   "id": "y4",
-   "ad": "4. Üç Grup, 21 Eğilim (3)",
-   "alt": "Eğilimler Nasıl Gelişir?, Eğilimlerin Kuramsal Zemini",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q10",
-     "olay": "Bir öğrenci, derste öğrendiği yeni bir konuyu daha fazla öğrenmek için kendiliğinden araştırmalar yapmaktadır.",
-     "soru": "\"Merak\" aşağıdaki eğilim gruplarından hangisinde yer alır?",
-     "dogru": "Benlik eğilimleri",
-     "yanlis": "Entelektüel eğilimler",
-     "dogruSolda": true,
-     "tabela": "Benlik eğilimleri",
-     "aciklama": "Merak benlik eğilimlerinin (E1) ilkidir.",
-     "yanlisNeden": "Entelektüel eğilim değildir; adı çağrıştırsa da merak E1'dedir.",
+     "tabela": "Doğuştan gelen nitelikler",
+     "aciklama": "Mizaç doğuştandır.",
+     "yanlisNeden": "Karakter çevreyle şekillenir.",
      "anlat": [
-      "**Üç Grup, 21 Eğilim**\n\n**İki adresli kavramlar** **Muhakeme:** hem bütünleşik beceri (KB2) hem entelektüel eğilim (E3.1). **Sorumluluk:** hem sosyal eğilim (E2) hem **çatı değer**. **Empati:** bir **eğilimdir**; sosyal-duygusal öğrenme becerisi değildir. **Merak:** benlik eğilimidir (E1.1); bir öğrencinin sürekli \"neden?\" diye sorması ve araştırmaya istekli olması bu eğilimin göstergesidir."
+      "• Eğilimler **kişiliğin** (mizaç ve karakter) bileşenidir. **Mizaç doğuştan** gelir; **karakter** mizaç ve çevrenin etkilediği yapıdır.\n• Eğilimler **hem doğuştan hem çevresel etkilerle** öğrenilip geliştirilebilir; zamanla **kararlı kişilik yapısına** dönüşür.\n• **Öğrenmenin niteliği** açısından **becerileri tetikleyici**, **eğitimin niteliği** açısından **değerleri besleyicidir**. Becerinin öğrenilmesini **kolaylaştırır**, niteliğini **zenginleştirir**.\n• Bir ünitede hangi eğilimin geliştirileceğine, çıktıya dönüşen becerilerle kurduğu **kuramsal ilişkiye** bakılarak karar verilir.\n• Program tablosunda eğilim, becerilerin **niyet, duyarlılık, isteklilik ve değerlendirme** ögeleriyle nasıl kullanıldığına dair **zihinsel örüntüler** olarak tanımlanır."
      ]
     },
     {
-     "id": "q14",
-     "olay": "Bir öğrenci, arkadaşının yaşadığı üzüntüyü onun bakış açısından anlamaya çalışmakta ve ona göre davranmaktadır.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'nde empati aşağıdaki gruplardan hangisinde yer alır?",
-     "dogru": "Sosyal eğilimler",
-     "yanlis": "Benlik eğilimleri",
-     "dogruSolda": true,
-     "tabela": "Sosyal eğilimler",
-     "aciklama": "Sosyal farkındalık bir SDB'dir; empati ise sosyal eğilimdir (E2).",
-     "yanlisNeden": "Eğilim grubu kaydırıldı: Benlik eğilimleri merak, azim gibi öğelerdir."
-    },
-    {
-     "id": "q31",
-     "olay": "Hangisi hem sosyal eğilim hem de çatı değer olarak geçer?",
+     "id": "z2",
+     "olay": "Karakter nedir?",
      "soru": "",
-     "dogru": "Sorumluluk",
-     "yanlis": "Empati",
-     "dogruSolda": true,
-     "tabela": "Sorumluluk",
-     "aciklama": "Sorumluluk iki adreslidir: sosyal eğilim (E2) ve çatı değer. Adalet yalnız çatı değer, empati yalnız eğilimdir."
-    },
-    {
-     "id": "q28",
-     "olay": "Bir okul müdürü, öğrencilerin eğilimlerinin gelişimini nasıl izleyeceklerini öğretmenlerle konuşuyor.",
-     "soru": "Ortak Metin'e göre eğilimlerin izlenmesinde temel araç hangisidir?",
-     "dogru": "Gözlem ve öğrenci gelişim dosyası notları",
-     "yanlis": "Dönem sonu yazılı sınavları",
-     "dogruSolda": true,
-     "tabela": "Eğilimler Nasıl Gelişir?",
-     "aciklama": "Eğilimler doğrudan öğretilmez, testle de ölçülmez; uygun ortamla beslenir ve gözlemle izlenir.",
-     "anlat": [
-      "**Eğilimler Nasıl Gelişir?**\n\n• Eğilimler doğrudan \"öğretilmez\"; **uygun öğrenme ortamı ve yaşantılarla** beslenir.\n• Öğretmenin merakı ödüllendirmesi, hata yapmaya izin veren güvenli bir sınıf iklimi kurması, öğrencinin seçim yapmasına alan açması eğilimleri geliştirir.\n• Eğilimler **gözlem** ve **öğrenci gelişim dosyası** notlarıyla izlenir."
-     ]
-    },
-    {
-     "id": "q29",
-     "olay": "I. Eğilimler doğrudan öğretilerek kazandırılır.\nII. Eğilimler becerilerin işe koşulmasında tetikleyici rol oynar.\nIII. Eğilimler eğitimin niteliği açısından değerleri besler.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre eğilimlerle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "II ve III",
-     "yanlis": "I ve III",
-     "dogruSolda": true,
-     "tabela": "Eğilimler Nasıl Gelişir?",
-     "aciklama": "Eğilimler doğrudan öğretilmez; uygun öğrenme ortamı ve yaşantılarla beslenir."
-    },
-    {
-     "id": "q16",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde eğilimlerin özellikleri açıklanmaktadır.",
-     "soru": "Ortak Metin'e göre eğilimlerle ilgili hangisi yanlıştır?",
-     "dogru": "Yalnızca doğuştan gelir, sonradan geliştirilemez",
-     "yanlis": "Becerilerin harekete geçirilmesinde tetikleyicidir",
+     "dogru": "Mizaç ve çevrenin etkilediği yapı",
+     "yanlis": "Yalnız doğuştan gelen yapı",
      "dogruSolda": false,
-     "tabela": "Eğilimlerin Kuramsal Zemini",
-     "aciklama": "Ortak Metin eğilimlerin hem doğuştan gelen hem de çevresel etkilerle öğrenilip geliştirilebilen özellikler olduğunu belirtir.",
-     "yanlisNeden": "Doğru bilgi: Tetikleyicidir.",
-     "anlat": [
-      "**Eğilimlerin Kuramsal Zemini**\n\n• Ortak Metin eğilimleri **kişiliğin** (mizaç ve karakter) bir bileşeni olarak görür. **Mizaç doğuştan** gelen nitelikleri, **karakter** mizaç ve çevrenin etkilediği yapıyı ifade eder.\n• Eğilimler **hem doğuştan gelen hem de çevresel etkilerle öğrenilip geliştirilebilen** özelliklerdir; zamanla **kararlı kişilik yapısına** dönüşür."
-     ]
+     "tabela": "Mizaç ve çevrenin",
+     "aciklama": "Karakter mizaç ve çevreden oluşur.",
+     "yanlisNeden": "Yalnız doğuştan mizaçtır."
     },
     {
-     "id": "q30",
-     "olay": "Ortak Metin'e göre eğilimler hangisinin bir bileşeni olarak görülür?",
+     "id": "z3",
+     "olay": "Eğilimler nasıl özelliklerdir?",
      "soru": "",
-     "dogru": "Kişiliğin (mizaç ve karakter)",
-     "yanlis": "Programlar arası bileşenlerin",
-     "dogruSolda": false,
-     "tabela": "Eğilimlerin Kuramsal Zemini",
-     "aciklama": "Eğilimler kişiliğin bileşenidir; mizaç doğuştan, karakter mizaç ve çevrenin etkisiyle oluşur. Eğilimler programlar arası bileşen değildir."
-    }
-   ]
-  },
-  {
-   "id": "y5",
-   "ad": "5. Eğilimlerin Kuramsal Zemini",
-   "alt": "Eğilim Tanımları (Sınavda tanımdan sorulur)",
-   "varis": "Okul",
-   "duraklar": [
+     "dogru": "Hem doğuştan hem çevresel etkilerle geliştirilebilir",
+     "yanlis": "Yalnız doğuştan, değiştirilemez",
+     "dogruSolda": true,
+     "tabela": "Hem doğuştan hem çevresel",
+     "aciklama": "Eğilimler geliştirilebilir.",
+     "yanlisNeden": "Değişmez sanmak tuzaktır."
+    },
     {
-     "id": "q11",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde beceriler, eğilimler ve değerler birbiriyle ilişkili bir ağ oluşturmaktadır.",
-     "soru": "Becerilerin oluşturduğu bu ağda değerlerin rolü hangisidir?",
+     "id": "z4",
+     "olay": "Eğilimler eğitimin niteliği açısından değerlere karşı nasıl bir rol üstlenir?",
+     "soru": "",
      "dogru": "Besleyici",
      "yanlis": "Tetikleyici",
-     "dogruSolda": true,
+     "dogruSolda": false,
      "tabela": "Besleyici",
-     "aciklama": "Beceriler ağında eğilimler tetikleyici, değerler ise besleyici rol üstlenir.",
-     "yanlisNeden": "Tetikleyici rol eğilimlerindir.",
-     "anlat": [
-      "**Eğilimlerin Kuramsal Zemini**\n\n• Eğilimler **öğrenmenin niteliği açısından becerileri tetikleyici**, **eğitimin niteliği açısından değerleri besleyici** rol üstlenir. Becerinin öğrenilmesini **kolaylaştırır**, niteliğini **zenginleştirir**.\n• Bir ünitede hangi eğilimin geliştirileceğine, öğrenme çıktısına dönüşen becerilerle kurduğu **kuramsal ilişkiye** bakılarak karar verilir."
-     ]
+     "aciklama": "Değerleri besler.",
+     "yanlisNeden": "Tetikleyici becerilere karşıdır."
     },
     {
-     "id": "q21",
-     "olay": "Bir zümre öğretmenler kurulu, bir ünitede hangi eğilimin geliştirileceğini belirlemeye çalışmaktadır.",
-     "soru": "Ortak Metin'e göre bu karar hangisine dayanarak verilir?",
-     "dogru": "Öğrenme çıktısına dönüştürülen becerilerle kurduğu kuramsal ilişkiye",
-     "yanlis": "Ünitedeki değerlerle kurduğu ilişkiye",
-     "dogruSolda": false,
-     "tabela": "Eğilimlerin Kuramsal Zemini",
-     "aciklama": "Ortak Metin hangi eğilimin geliştirileceğine, öğrenme çıktısına dönüştürülen kavramsal ve/veya alan becerileriyle kurduğu kuramsal ilişki temel alınarak karar verilmesini ister.",
-     "yanlisNeden": "Yakın bileşen: Eğilimler değerleri besler ama seçim ölçütü değerler değildir."
-    },
-    {
-     "id": "q34",
-     "olay": "Bir zümre, bir ünitede hangi eğilimin geliştirileceğine karar vermek istemektedir.",
-     "soru": "Ortak Metin'e göre bu kararın verilmesinde esas alınan ölçüt hangisidir?",
-     "dogru": "Çıktıdaki becerilerle kuramsal ilişkisine göre",
-     "yanlis": "Öğretmenin kişisel tercihine göre",
-     "dogruSolda": true,
-     "tabela": "Eğilimlerin Kuramsal Zemini",
-     "aciklama": "Eğilim, beceriyle kurduğu kuramsal ilişkiye göre seçilir."
-    },
-    {
-     "id": "q38",
-     "olay": "Ortak Metin'e göre eğilimlerin öğrenme ve eğitim açısından üstlendiği roller hangisinde doğru olarak verilmiştir?",
+     "id": "z5",
+     "olay": "Eğilimler öğrenmenin niteliği açısından becerilere karşı nasıl bir rol üstlenir?",
      "soru": "",
-     "dogru": "Öğrenmenin niteliği açısından becerileri tetikleyici, eğitimin niteliği açısından değerleri besleyici",
-     "yanlis": "Öğrenmenin niteliği açısından değerleri besleyici, eğitimin niteliği açısından becerileri tetikleyici",
+     "dogru": "Tetikleyici",
+     "yanlis": "Besleyici",
      "dogruSolda": true,
-     "tabela": "Eğilimlerin Kuramsal Zemini",
-     "aciklama": "Eğilimler öğrenmenin niteliği açısından becerileri tetikleyici, eğitimin niteliği açısından değerleri besleyici rol üstlenir."
+     "tabela": "Tetikleyici",
+     "aciklama": "Becerileri tetikler.",
+     "yanlisNeden": "Besleyici değerlere karşıdır."
     },
     {
-     "id": "q20",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde bir eğilim, \"başka kişilerin haklarına saygılı olmak koşuluyla belirli sınırlar içerisinde yapılmak istenileni ve istenilmeyeni belirleyebilme gücü ve enerjisi\" olarak tanımlanmaktadır.",
-     "soru": "Bu tanım aşağıdaki eğilimlerden hangisine aittir?",
-     "dogru": "Girişkenlik",
-     "yanlis": "Bağımsızlık",
+     "id": "z6",
+     "olay": "Ünitede hangi eğilimin geliştirileceğine nasıl karar verilir?",
+     "soru": "",
+     "dogru": "Çıktıdaki becerilerle kuramsal ilişkiye bakılarak",
+     "yanlis": "Öğretmenin keyfine göre",
      "dogruSolda": false,
-     "tabela": "Girişkenlik",
-     "aciklama": "Bu tanım sosyal eğilimlerden girişkenliğe aittir. Bağımsızlık otorite baskısı olmadan özgür seçim yapıp sorumluluğunu almak, seçicilik anlamlı olanı ayırt edip bilinçli tercih etmektir.",
-     "yanlisNeden": "\"Özgür seçim\" tuzağı: Bağımsızlık otorite baskısı olmadan seçim yapmaktır.",
-     "anlat": [
-      "**Eğilimlerin Kuramsal Zemini**\n\n• Programın yapı tablosunda eğilim, becerilerin **niyet, duyarlılık, isteklilik ve değerlendirme** ögeleri doğrultusunda nasıl kullanıldığıyla ilgili zihinsel örüntüler olarak tanımlanır.",
-      "**Eğilim Tanımları (Sınavda tanımdan sorulur)**\n\n**Benlik eğilimleri (E1)**\n• **Merak** (E1.1): Yeni ve ilginç bilgiyle karşılaşınca gözlemleme, araştırma, keşfetme ve **anlama arzusu**\n• **Bağımsızlık** (E1.2): Otoritenin etkisi ve baskısı olmadan özgür seçim yapıp **sorumluluğunu alabilme**\n• **Azim ve kararlılık** (E1.3): Kararları her türlü zorluğa karşı **yılmadan** uygulama çabası"
-     ]
+     "tabela": "Çıktıdaki becerilerle",
+     "aciklama": "Karar kuramsal ilişkiye göre verilir.",
+     "yanlisNeden": "Keyfî seçim değildir."
     },
     {
-     "id": "q23",
-     "olay": "Bir öğrencinin robot projesi birkaç kez çalışmamasına rağmen öğrenci projeyi bırakmamış ve yılmadan yeniden denemiştir.",
-     "soru": "Bu davranış en çok aşağıdaki eğilimlerden hangisiyle ilgilidir?",
-     "dogru": "Azim ve kararlılık",
-     "yanlis": "Problem çözme",
-     "dogruSolda": false,
-     "tabela": "Azim ve kararlılık",
-     "aciklama": "Başarısızlığa rağmen devam etmek öz düzenleme sanılır. Kararını zorluklara rağmen yılmadan uygulamak benlik eğilimlerinden azim ve kararlılıktır.",
-     "yanlisNeden": "Çerçeve karıştırıldı: Problem çözme bir beceridir (KB3)."
-    },
-    {
-     "id": "q25",
-     "olay": "Bir öğrenci, derste duyduğu yeni bir bilgiyi ilginç bulmuş; teneffüste kendiliğinden araştırmış ve öğretmenine sorular sormuştur.",
-     "soru": "Bu davranış en çok aşağıdaki eğilimlerden hangisini gösterir?",
-     "dogru": "Merak",
-     "yanlis": "Seçicilik",
+     "id": "z7",
+     "olay": "Program tablosunda eğilim hangi ögelerle tanımlanır?",
+     "soru": "",
+     "dogru": "Niyet, duyarlılık, isteklilik, değerlendirme",
+     "yanlis": "Bilgi, beceri, tutum, davranış",
      "dogruSolda": true,
-     "tabela": "Merak",
-     "aciklama": "Soru sormak girişkenlik sanılır. Yeni ve ilginç bilgiyle karşılaşınca araştırma ve anlama arzusu merak eğilimidir.",
-     "yanlisNeden": "Tanım karıştırıldı: Seçicilik anlamlı olanı ayırt etmektir."
+     "tabela": "Niyet, duyarlılık",
+     "aciklama": "Dört öge niyet, duyarlılık, isteklilik, değerlendirmedir.",
+     "yanlisNeden": "Bilgi-beceri-tutum eski sınıflamadır."
+    },
+    {
+     "id": "z8",
+     "olay": "Eğilimler zamanla neye dönüşür?",
+     "soru": "",
+     "dogru": "Kararlı kişilik yapısına",
+     "yanlis": "Bir alan becerisine",
+     "dogruSolda": false,
+     "tabela": "Kararlı kişilik yapısına",
+     "aciklama": "Eğilim kişilik yapısına dönüşür.",
+     "yanlisNeden": "Beceriye dönüşmez."
     }
    ]
   },
   {
-   "id": "y6",
-   "ad": "6. Eğilim Tanımları (Sınavda tanımdan sorulur)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "e1",
+   "ad": "Benlik eğilimleri yolu",
+   "alt": "E1: altı eğilim",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q17",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde bir eğilim, \"belirlenen hedefleri gerçekleştirme sürecinde gerekli eylemleri planlama ve yürütme becerisine olan kişisel inanç\" olarak tanımlanmaktadır.",
-     "soru": "Bu tanım aşağıdaki eğilimlerden hangisine aittir?",
-     "dogru": "Kendine inanma (öz yeterlilik)",
-     "yanlis": "Kendine güvenme (öz güven)",
+     "id": "b1",
+     "olay": "Yeni bilgiyle karşılaşınca keşfetme ve anlama arzusu hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Merak (E1.1)",
+     "yanlis": "Soru sorma (E3.8)",
+     "dogruSolda": true,
+     "tabela": "Merak (E1.1)",
+     "aciklama": "Anlama arzusu meraktır.",
+     "yanlisNeden": "Soru sorma özgürce sorgulamadır.",
+     "anlat": [
+      "• **Merak (E1.1):** yeni ve ilginç bilgiyle karşılaşınca gözlemleme, araştırma, keşfetme ve **anlama arzusu**.\n• **Bağımsızlık (E1.2):** **otoritenin etkisi ve baskısı olmadan** özgür seçim yapıp **sorumluluğunu alabilme**.\n• **Azim ve kararlılık (E1.3):** kararları her türlü zorluğa karşı **yılmadan** uygulama.\n• **Kendine inanma / öz yeterlilik (E1.4):** hedef için gereken eylemleri **planlama ve yürütme becerisine** inanç.\n• **Kendine güvenme / öz güven (E1.5):** işi gerçekleştirebileceğine dair **yeteneğe, kapasiteye ve yargılara** inanç.\n• **Seçicilik (E1.6):** anlamlı ve etkili olanı **ayırt etme**, bilinçli **tercih etme ya da etmeme**.\n\nSakın düşme: **öz yeterlilik** \"eylemleri planlayıp yürütebileceğime inanırım\", **öz güven** \"bu işi yapacak yeteneğim var\"."
+     ]
+    },
+    {
+     "id": "b2",
+     "olay": "Otoritenin baskısı olmadan özgür seçim yapıp sorumluluk alabilme hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Bağımsızlık (E1.2)",
+     "yanlis": "Girişkenlik (E2.3)",
      "dogruSolda": false,
-     "tabela": "Eğilim Tanımları (Sınavda",
-     "aciklama": "Bu tanım kendine inanmaya (öz yeterlilik) aittir. Kendine güvenme (öz güven) bir işi gerçekleştirebileceğine ilişkin yeteneğe, kapasiteye ve yargılara olan inançtır.",
-     "yanlisNeden": "Yakın kavram: Öz güven yetenek ve kapasiteye inançtır; en çok düşülen şık budur.",
-     "anlat": [
-      "**Eğilim Tanımları (Sınavda tanımdan sorulur)**\n\n• **Kendine inanma / öz yeterlilik** (E1.4): Hedef için gereken eylemleri **planlama ve yürütme becerisine** olan inanç\n• **Kendine güvenme / öz güven** (E1.5): İşi gerçekleştirebileceğine dair **yeteneğe, kapasiteye ve yargılara** olan inanç\n• **Seçicilik** (E1.6): Anlamlı ve etkili olanı **ayırt etme**, kendi ölçütlerine uygun olanı bilinçli **tercih etme ya da etmeme**\n**Sosyal eğilimler (E2)**"
-     ]
+     "tabela": "Bağımsızlık (E1.2)",
+     "aciklama": "Bu bağımsızlıktır.",
+     "yanlisNeden": "Girişkenlik istediğini belirleme gücüdür."
     },
     {
-     "id": "q37",
-     "olay": "Bir öğrenci, araştırma için bulduğu kaynaklar arasından anlamlı ve etkili olanları ayırt etmekte ve kendi ölçütlerine uygun olanları bilinçli olarak tercih etmektedir.",
-     "soru": "Bu öğrencinin sergilediği eğilim hangisidir?",
-     "dogru": "Seçicilik",
-     "yanlis": "Odaklanma",
+     "id": "b3",
+     "olay": "Kararları zorluklara karşı yılmadan uygulamak hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Azim ve kararlılık (E1.3)",
+     "yanlis": "Odaklanma (E3.2)",
      "dogruSolda": true,
-     "tabela": "Seçicilik",
-     "aciklama": "Anlamlı ve etkili olanı ayırt edip kendi ölçütüne uygun olanı bilinçli tercih etmek seçiciliktir (E1.6)."
+     "tabela": "Azim ve kararlılık (E1.3)",
+     "aciklama": "Yılmamak azimdir.",
+     "yanlisNeden": "Odaklanma enerjinin kullanımıdır."
     },
     {
-     "id": "q35",
-     "olay": "Bir öğrenci, arkadaşlarının haklarına saygı göstererek grup çalışmasında neyi yapmak istediğini ve neyi istemediğini açıkça ifade edebilmektedir.",
-     "soru": "Bu öğrencinin sergilediği eğilim hangisidir?",
-     "dogru": "Girişkenlik",
-     "yanlis": "Bağımsızlık",
-     "dogruSolda": true,
-     "tabela": "Girişkenlik",
-     "aciklama": "Başkalarının haklarına saygılı olarak istediğini ve istemediğini belirleyebilme gücü girişkenliktir (E2.3).",
-     "anlat": [
-      "**Eğilim Tanımları (Sınavda tanımdan sorulur)**\n\n• **Empati** (E2.1): Başkalarının duygu ve düşüncelerini hissedip içselleştirerek **dönüt verme**\n• **Sorumluluk** (E2.2): Kararların ve eylemlerin sonuçlarını üstlenip gerektiğinde **hesap verme**\n• **Girişkenlik** (E2.3): Başkalarının haklarına saygılı olarak **istediğini ve istemediğini belirleyebilme gücü**\n• **Güven** (E2.4): Karşı tarafın niyet ve davranışlarının ahlaka uygun, adaletli ve **öngörülebilir** olduğuna inanç"
-     ]
-    },
-    {
-     "id": "q13",
-     "olay": "Bir öğretmen, öğrencilerinin alışılmışın dışında özgün fikirler üretmeye yönelik zihinsel eğilimlerini desteklemektedir.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'nde yaratıcılık aşağıdaki bileşenlerden hangisinde yer alır?",
-     "dogru": "Entelektüel eğilimler",
-     "yanlis": "Üst düzey düşünme becerileri",
-     "dogruSolda": true,
-     "tabela": "Entelektüel eğilimler",
-     "aciklama": "Yaratıcılık üst düzey düşünme becerisi sanılır; modelde entelektüel eğilimdir (E3).",
-     "yanlisNeden": "Beceri-eğilim karıştırıldı: KB3 sanılır; en çok düşülen şık budur.",
-     "anlat": [
-      "**Eğilim Tanımları (Sınavda tanımdan sorulur)**\n\n• **Oyunseverlik** (E2.5): Öğrenme sürecini **keyifli ve eğlenceli** hâle getirebilme\n**Entelektüel eğilimler (E3)**\n• **Muhakeme** (E3.1): Bilgileri dikkatle değerlendirip **mantıklı, tutarlı ve doğru sonuçlara** ulaşma\n• **Odaklanma** (E3.2): Hedef için çabanın, **zihinsel ve bedensel enerjinin** en iyi düzeyde kullanılması\n• **Yaratıcılık** (E3.3): Alışılagelmiş kalıpların dışında **özgün ürün ve fikir** üretme"
-     ]
-    },
-    {
-     "id": "q22",
-     "olay": "Bir öğrenci, her görevi belirli bir yöntemle, düzenli, örgütlü ve odaklı biçimde ele almaktadır.",
-     "soru": "Bu öğrencide öne çıkan entelektüel eğilim hangisidir?",
-     "dogru": "Sistematiklik",
-     "yanlis": "Analitiklik",
-     "dogruSolda": true,
-     "tabela": "Sistematiklik",
-     "aciklama": "Ortak Metin sistematikliği çeşitli durumların belirli bir yöntemle düzenli, örgütlü, odaklı ve gayretli şekilde ele alınması olarak tanımlar. Odaklanma hedef için zihinsel ve bedensel enerjinin en iyi kullanımıdır.",
-     "yanlisNeden": "Yakın eğilim: Analitiklik parçalara ayırıp incelemedir.",
-     "anlat": [
-      "**Eğilim Tanımları (Sınavda tanımdan sorulur)**\n\n• **Gerçeği arama** (E3.4): Gerçeği bulmak için **nesnel ve dürüst** yaklaşım, kararlı sorgulama\n• **Açık fikirlilik** (E3.5): Durumlara **ön yargısız** bakma, farklı fikirlere açık olma\n• **Analitiklik** (E3.6): Durumları öngörerek **nesnel kanıt ve akıl yürütme** ile çözüme ulaşma\n• **Sistematiklik** (E3.7): Durumları **belirli bir yöntemle düzenli, örgütlü** ele alma"
-     ]
-    },
-    {
-     "id": "q18",
-     "olay": "Bir öğrenci, kendisine sunulan bilgiden emin olamadığı için bilgiyi en küçük parçalarına ayırmakta, her adımı kontrol ederek emin olduğu noktada bir üst basamağa geçmektedir.",
-     "soru": "Bu öğrencinin sergilediği eğilim hangisidir?",
-     "dogru": "Şüphe duyma",
-     "yanlis": "Analitiklik",
+     "id": "b4",
+     "olay": "Hedef için gereken eylemleri planlayıp yürütebileceğine inanç hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Öz yeterlilik (E1.4)",
+     "yanlis": "Öz güven (E1.5)",
      "dogruSolda": false,
-     "tabela": "Şüphe duyma",
-     "aciklama": "Ortak Metin şüphe duymayı, emin olunamayan bilgiyi en küçük parçalarına bölme ve her aşamayı kontrol ederek ilerleme olarak tanımlar. Eleştirel bakma bilginin doğruluğunu, çelişik ve güvenilir olup olmadığını değerlendirmedir.",
-     "yanlisNeden": "Görünüş tuzağı: \"Parçalara ayırma\" analitikliği çağrıştırır; kilit ifade \"emin olamama\"dır.",
+     "tabela": "Öz yeterlilik (E1.4)",
+     "aciklama": "Planlama ve yürütme inancı öz yeterliliktir.",
+     "yanlisNeden": "Öz güven yetenek ve kapasiteye inançtır."
+    },
+    {
+     "id": "b5",
+     "olay": "İşi gerçekleştirebileceğine dair yeteneğine ve kapasitesine inanç hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Öz güven (E1.5)",
+     "yanlis": "Öz yeterlilik (E1.4)",
+     "dogruSolda": true,
+     "tabela": "Öz güven (E1.5)",
+     "aciklama": "Yetenek ve kapasite inancı öz güvendir.",
+     "yanlisNeden": "Öz yeterlilik eylem planlamaya inançtır."
+    },
+    {
+     "id": "b6",
+     "olay": "Anlamlı olanı ayırt edip bilinçli tercih etme ya da etmeme hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Seçicilik (E1.6)",
+     "yanlis": "Eleştirel bakma (E3.10)",
+     "dogruSolda": false,
+     "tabela": "Seçicilik (E1.6)",
+     "aciklama": "Bilinçli tercih seçiciliktir.",
+     "yanlisNeden": "Eleştirel bakma bilginin güvenilirliğidir."
+    },
+    {
+     "id": "b7",
+     "olay": "Merak hangi grupta yer alır?",
+     "soru": "",
+     "dogru": "E1 Benlik",
+     "yanlis": "E3 Entelektüel",
+     "dogruSolda": true,
+     "tabela": "E1 Benlik",
+     "aciklama": "Merak benlik eğilimidir.",
+     "yanlisNeden": "Entelektüel sanılır."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "ad": "Sosyal eğilimler yolu",
+   "alt": "E2: beş eğilim",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "s1",
+     "olay": "Başkalarının duygularını içselleştirip dönüt vermek hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Empati (E2.1)",
+     "yanlis": "Güven (E2.4)",
+     "dogruSolda": false,
+     "tabela": "Empati (E2.1)",
+     "aciklama": "Bu empatidir.",
+     "yanlisNeden": "Güven öngörülebilirlik inancıdır.",
      "anlat": [
-      "**Eğilim Tanımları (Sınavda tanımdan sorulur)**\n\n• **Soru sorma** (E3.8): Bilme ve anlama ihtiyacıyla **özgürce sorgulama**\n• **Şüphe duyma** (E3.9): Emin olamadığı bilgiyi **en küçük parçalarına bölüp** her adımı kontrol ederek ilerleme\n• **Eleştirel bakma** (E3.10): Bilginin doğruluğunu, **çelişik ve güvenilir** olup olmadığını değerlendirme"
+      "• **Empati (E2.1):** başkalarının duygu ve düşüncelerini hissedip içselleştirerek **dönüt verme**.\n• **Sorumluluk (E2.2):** kararların ve eylemlerin sonuçlarını üstlenip gerektiğinde **hesap verme**.\n• **Girişkenlik (E2.3):** başkalarının haklarına saygılı olarak **istediğini ve istemediğini belirleyebilme gücü**.\n• **Güven (E2.4):** karşı tarafın niyet ve davranışlarının ahlaka uygun, adaletli ve **öngörülebilir** olduğuna inanç.\n• **Oyunseverlik (E2.5):** öğrenme sürecini **keyifli ve eğlenceli** hâle getirebilme."
      ]
     },
     {
-     "id": "q36",
-     "olay": "Bir öğrenci, emin olamadığı bir bilgiyi en küçük parçalarına ayırmakta ve her adımı kontrol ederek ilerlemektedir.",
-     "soru": "Bu öğrencinin sergilediği entelektüel eğilim hangisidir?",
-     "dogru": "Şüphe duyma",
-     "yanlis": "Analitiklik",
+     "id": "s2",
+     "olay": "Eylemlerin sonuçlarını üstlenip hesap vermek hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Sorumluluk (E2.2)",
+     "yanlis": "Bağımsızlık (E1.2)",
+     "dogruSolda": true,
+     "tabela": "Sorumluluk (E2.2)",
+     "aciklama": "Hesap vermek sorumluluktur.",
+     "yanlisNeden": "Bağımsızlık özgür seçimdir."
+    },
+    {
+     "id": "s3",
+     "olay": "İstediğini ve istemediğini başkalarının haklarına saygılı olarak belirleyebilme gücü hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Girişkenlik (E2.3)",
+     "yanlis": "Öz güven (E1.5)",
      "dogruSolda": false,
-     "tabela": "Şüphe duyma",
-     "aciklama": "Emin olunamayan bilgiyi en küçük parçalarına bölüp her adımı kontrol ederek ilerlemek şüphe duymadır (E3.9).",
+     "tabela": "Girişkenlik (E2.3)",
+     "aciklama": "Bu girişkenliktir.",
+     "yanlisNeden": "Öz güven yetenek inancıdır."
+    },
+    {
+     "id": "s4",
+     "olay": "Karşı tarafın davranışlarının öngörülebilir olduğuna inanç hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Güven (E2.4)",
+     "yanlis": "Öz güven (E1.5)",
+     "dogruSolda": true,
+     "tabela": "Güven (E2.4)",
+     "aciklama": "Başkasına inanç güvendir.",
+     "yanlisNeden": "Öz güven kendine inançtır."
+    },
+    {
+     "id": "s5",
+     "olay": "Öğrenme sürecini keyifli ve eğlenceli hâle getirebilmek hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Oyunseverlik (E2.5)",
+     "yanlis": "Yaratıcılık (E3.3)",
+     "dogruSolda": false,
+     "tabela": "Oyunseverlik (E2.5)",
+     "aciklama": "Keyifli öğrenme oyunseverliktir.",
+     "yanlisNeden": "Yaratıcılık özgün üründür."
+    },
+    {
+     "id": "s6",
+     "olay": "Empati modelde nedir?",
+     "soru": "",
+     "dogru": "Bir sosyal eğilim",
+     "yanlis": "Bir sosyal-duygusal öğrenme becerisi",
+     "dogruSolda": true,
+     "tabela": "Bir sosyal eğilim",
+     "aciklama": "Empati eğilimdir.",
+     "yanlisNeden": "SDB'deki karşılığı sosyal farkındalıktır."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "ad": "Entelektüel eğilimler yolu",
+   "alt": "E3: on eğilim",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "t1",
+     "olay": "Mantıklı, tutarlı ve doğru sonuçlara ulaşma hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Muhakeme (E3.1)",
+     "yanlis": "Analitiklik (E3.6)",
+     "dogruSolda": true,
+     "tabela": "Muhakeme (E3.1)",
+     "aciklama": "Doğru sonuca ulaşmak muhakemedir.",
+     "yanlisNeden": "Analitiklik kanıtla çözüme ulaşmadır.",
      "anlat": [
-      "**Eğilim Tanımları (Sınavda tanımdan sorulur)**\n\nSakın düşme: **Öz yeterlilik** \"yapabilmek için gereken eylemleri planlayıp yürütebileceğime inanırım\"dır; **öz güven** \"bu işi yapacak yeteneğim ve kapasitem var\"dır. **Merak** keşfetme arzusu, **soru sorma** özgürce sorgulama, **şüphe duyma** bilgiyi parçalarına bölüp kontrol etmedir."
+      "• **Muhakeme (E3.1):** bilgileri değerlendirip **mantıklı, tutarlı ve doğru sonuçlara** ulaşma.\n• **Odaklanma (E3.2):** hedef için **zihinsel ve bedensel enerjinin** en iyi kullanımı.\n• **Yaratıcılık (E3.3):** alışılagelmiş kalıpların dışında **özgün ürün ve fikir**.\n• **Gerçeği arama (E3.4):** **nesnel ve dürüst** yaklaşım, kararlı sorgulama.\n• **Açık fikirlilik (E3.5):** **ön yargısız** bakma, farklı fikirlere açıklık.",
+      "• **Analitiklik (E3.6):** durumları öngörerek **nesnel kanıt ve akıl yürütme** ile çözüme ulaşma.\n• **Sistematiklik (E3.7):** **belirli bir yöntemle düzenli, örgütlü** ele alma.\n• **Soru sorma (E3.8):** bilme ve anlama ihtiyacıyla **özgürce sorgulama**.\n• **Şüphe duyma (E3.9):** emin olmadığı bilgiyi **en küçük parçalarına bölüp** her adımı kontrol etme.\n• **Eleştirel bakma (E3.10):** bilginin doğruluğunu, **çelişik ve güvenilir** olup olmadığını değerlendirme."
      ]
+    },
+    {
+     "id": "t2",
+     "olay": "Zihinsel ve bedensel enerjinin hedef için en iyi kullanımı hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Odaklanma (E3.2)",
+     "yanlis": "Azim ve kararlılık (E1.3)",
+     "dogruSolda": false,
+     "tabela": "Odaklanma (E3.2)",
+     "aciklama": "Enerji kullanımı odaklanmadır.",
+     "yanlisNeden": "Azim yılmamaktır."
+    },
+    {
+     "id": "t3",
+     "olay": "Kalıpların dışında özgün fikir üretmek hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Yaratıcılık (E3.3)",
+     "yanlis": "Oyunseverlik (E2.5)",
+     "dogruSolda": true,
+     "tabela": "Yaratıcılık (E3.3)",
+     "aciklama": "Özgün fikir yaratıcılıktır.",
+     "yanlisNeden": "Oyunseverlik keyifli öğrenmedir."
+    },
+    {
+     "id": "t4",
+     "olay": "Gerçeği bulmak için nesnel ve dürüst yaklaşım hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Gerçeği arama (E3.4)",
+     "yanlis": "Şüphe duyma (E3.9)",
+     "dogruSolda": false,
+     "tabela": "Gerçeği arama (E3.4)",
+     "aciklama": "Nesnel ve dürüst yaklaşım gerçeği aramadır.",
+     "yanlisNeden": "Şüphe duyma parçalara bölmedir."
+    },
+    {
+     "id": "t5",
+     "olay": "Ön yargısız bakmak hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Açık fikirlilik (E3.5)",
+     "yanlis": "Empati (E2.1)",
+     "dogruSolda": true,
+     "tabela": "Açık fikirlilik (E3.5)",
+     "aciklama": "Ön yargısızlık açık fikirliliktir.",
+     "yanlisNeden": "Empati duygu içselleştirmedir."
+    },
+    {
+     "id": "t6",
+     "olay": "Nesnel kanıt ve akıl yürütmeyle çözüme ulaşmak hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Analitiklik (E3.6)",
+     "yanlis": "Sistematiklik (E3.7)",
+     "dogruSolda": false,
+     "tabela": "Analitiklik (E3.6)",
+     "aciklama": "Kanıt ve akıl yürütme analitikliktir.",
+     "yanlisNeden": "Sistematiklik düzenli yöntemdir."
+    },
+    {
+     "id": "t7",
+     "olay": "Durumları belirli bir yöntemle düzenli ele almak hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Sistematiklik (E3.7)",
+     "yanlis": "Analitiklik (E3.6)",
+     "dogruSolda": true,
+     "tabela": "Sistematiklik (E3.7)",
+     "aciklama": "Düzenli yöntem sistematikliktir.",
+     "yanlisNeden": "Analitiklik kanıttır."
+    },
+    {
+     "id": "t8",
+     "olay": "Bilme ihtiyacıyla özgürce sorgulamak hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Soru sorma (E3.8)",
+     "yanlis": "Merak (E1.1)",
+     "dogruSolda": false,
+     "tabela": "Soru sorma (E3.8)",
+     "aciklama": "Özgürce sorgulama soru sormadır.",
+     "yanlisNeden": "Merak keşfetme arzusudur."
+    },
+    {
+     "id": "t9",
+     "olay": "Bilgiyi en küçük parçalarına bölüp her adımı kontrol etmek hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Şüphe duyma (E3.9)",
+     "yanlis": "Eleştirel bakma (E3.10)",
+     "dogruSolda": true,
+     "tabela": "Şüphe duyma (E3.9)",
+     "aciklama": "Parçalara bölmek şüphe duymadır.",
+     "yanlisNeden": "Eleştirel bakma güvenilirlik değerlendirmesidir."
+    },
+    {
+     "id": "t10",
+     "olay": "Bilginin çelişik ve güvenilir olup olmadığını değerlendirmek hangi eğilimdir?",
+     "soru": "",
+     "dogru": "Eleştirel bakma (E3.10)",
+     "yanlis": "Gerçeği arama (E3.4)",
+     "dogruSolda": true,
+     "tabela": "Eleştirel bakma (E3.10)",
+     "aciklama": "Güvenilirlik değerlendirmesi eleştirel bakmadır.",
+     "yanlisNeden": "Gerçeği arama nesnel yaklaşımdır."
+    }
+   ]
+  },
+  {
+   "id": "iki",
+   "ad": "İki adresli kavramlar ve gelişim yolu",
+   "alt": "Muhakeme, sorumluluk, empati",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "i1",
+     "olay": "Muhakeme modelde nerelerde geçer?",
+     "soru": "",
+     "dogru": "Hem KB2 bütünleşik beceri hem E3.1 eğilim",
+     "yanlis": "Yalnız KB3'te",
+     "dogruSolda": false,
+     "tabela": "Hem KB2 bütünleşik beceri",
+     "aciklama": "Muhakeme iki adreslidir.",
+     "yanlisNeden": "KB3'te değildir.",
+     "anlat": [
+      "**İki adresli kavramlar:**\n• **Muhakeme:** hem bütünleşik beceri (**KB2**) hem entelektüel eğilim (**E3.1**).\n• **Sorumluluk:** hem sosyal eğilim (**E2**) hem **çatı değer**.\n• **Empati:** bir **eğilimdir**; sosyal-duygusal öğrenme becerisi değildir.\n• **Yaratıcılık:** KB3'te değil, **entelektüel eğilimdir (E3.3)**.",
+      "**Eğilimler nasıl gelişir?**\n• Doğrudan \"öğretilmez\"; **uygun öğrenme ortamı ve yaşantılarla** beslenir.\n• Öğretmenin **merakı ödüllendirmesi**, **hata yapmaya izin veren güvenli** sınıf iklimi, öğrencinin **seçim yapmasına alan** açması eğilimleri geliştirir.\n• Eğilimler **gözlem** ve **öğrenci gelişim dosyası** notlarıyla izlenir."
+     ]
+    },
+    {
+     "id": "i2",
+     "olay": "Sorumluluk modelde nerelerde geçer?",
+     "soru": "",
+     "dogru": "Hem sosyal eğilim hem çatı değer",
+     "yanlis": "Yalnız SDB'de",
+     "dogruSolda": true,
+     "tabela": "Hem sosyal eğilim hem çatı",
+     "aciklama": "Sorumluluk iki adreslidir.",
+     "yanlisNeden": "SDB'de sorumlu karar verme vardır, sorumluluk değil."
+    },
+    {
+     "id": "i3",
+     "olay": "Eğilimler nasıl gelişir?",
+     "soru": "",
+     "dogru": "Uygun ortam ve yaşantılarla beslenerek",
+     "yanlis": "Doğrudan tanımı öğretilerek",
+     "dogruSolda": false,
+     "tabela": "Uygun ortam ve yaşantılarla",
+     "aciklama": "Eğilim yaşantıyla beslenir.",
+     "yanlisNeden": "Doğrudan öğretilmez."
+    },
+    {
+     "id": "i4",
+     "olay": "Hangisi eğilimleri geliştiren bir öğretmen davranışıdır?",
+     "soru": "",
+     "dogru": "Hata yapmaya izin veren güvenli sınıf iklimi kurmak",
+     "yanlis": "Hatayı hemen cezalandırmak",
+     "dogruSolda": true,
+     "tabela": "Hata yapmaya izin veren",
+     "aciklama": "Güvenli iklim eğilimi geliştirir.",
+     "yanlisNeden": "Ceza eğilimi söndürür."
+    },
+    {
+     "id": "i5",
+     "olay": "Eğilimler nasıl izlenir?",
+     "soru": "",
+     "dogru": "Gözlem ve öğrenci gelişim dosyası notlarıyla",
+     "yanlis": "Yazılı sınavla",
+     "dogruSolda": false,
+     "tabela": "Gözlem ve öğrenci gelişim",
+     "aciklama": "Eğilimler gözlemle izlenir.",
+     "yanlisNeden": "Yazılı sınav uygun değildir."
+    },
+    {
+     "id": "i6",
+     "olay": "Öğrencinin seçim yapmasına alan açmak neyi geliştirir?",
+     "soru": "",
+     "dogru": "Eğilimleri",
+     "yanlis": "Yalnız temel becerileri",
+     "dogruSolda": true,
+     "tabela": "Eğilimleri",
+     "aciklama": "Seçim alanı eğilimleri geliştirir.",
+     "yanlisNeden": "Yalnız KB1 değildir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Öğrenci internetteki bir haberin kaynağını, çelişkili bilgi içerip içermediğini kontrol etti.",
+   "soru": "Hangi eğilimdir?",
+   "dogru": "Eleştirel bakma",
+   "yanlis": "Merak",
+   "dogruSolda": false,
+   "tabela": "Eleştirel bakma",
+   "aciklama": "Güvenilirlik değerlendirmesi eleştirel bakmadır.",
+   "yanlisNeden": "Merak keşfetme arzusudur."
+  },
+  {
+   "id": "e2",
+   "olay": "Öğrenci \"Bu projeyi yapacak yeteneğim var\" dedi.",
+   "soru": "Hangi eğilimdir?",
+   "dogru": "Öz güven",
+   "yanlis": "Öz yeterlilik",
+   "dogruSolda": true,
+   "tabela": "Öz güven",
+   "aciklama": "Yetenek inancı öz güvendir.",
+   "yanlisNeden": "Öz yeterlilik eylemleri planlama inancıdır."
+  },
+  {
+   "id": "e3",
+   "olay": "Öğrenci arkadaşının baskısına rağmen kendi seçtiği kulübe yazıldı ve sonucunu üstlendi.",
+   "soru": "Hangi eğilimdir?",
+   "dogru": "Bağımsızlık",
+   "yanlis": "Girişkenlik",
+   "dogruSolda": false,
+   "tabela": "Bağımsızlık",
+   "aciklama": "Baskıdan bağımsız seçim bağımsızlıktır.",
+   "yanlisNeden": "Girişkenlik istediğini belirleme gücüdür."
+  },
+  {
+   "id": "e4",
+   "olay": "Bir öğretmen \"Yaratıcılık üst düzey düşünme becerisidir\" dedi.",
+   "soru": "Doğru mu?",
+   "dogru": "Hayır, yaratıcılık entelektüel eğilimdir",
+   "yanlis": "Evet, KB3'tedir",
+   "dogruSolda": true,
+   "tabela": "Hayır, yaratıcılık",
+   "aciklama": "Yaratıcılık E3.3'tür.",
+   "yanlisNeden": "KB3'e koymak tuzaktır."
+  },
+  {
+   "id": "e5",
+   "olay": "Öğrenci matematik problemini çözerken her adımı tek tek kontrol edip emin olmadığı yerde durdu.",
+   "soru": "Hangi eğilimdir?",
+   "dogru": "Şüphe duyma",
+   "yanlis": "Sistematiklik",
+   "dogruSolda": false,
+   "tabela": "Şüphe duyma",
+   "aciklama": "Parçalara bölüp kontrol şüphe duymadır.",
+   "yanlisNeden": "Sistematiklik düzenli yöntemdir."
+  },
+  {
+   "id": "e6",
+   "olay": "Hangisi sosyal eğilim değildir?",
+   "soru": "",
+   "dogru": "Açık fikirlilik",
+   "yanlis": "Oyunseverlik",
+   "dogruSolda": true,
+   "tabela": "Açık fikirlilik",
+   "aciklama": "Açık fikirlilik entelektüel eğilimdir.",
+   "yanlisNeden": "Oyunseverlik sosyaldir."
+  }
+ ]
 }

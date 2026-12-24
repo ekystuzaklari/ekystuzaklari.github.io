@@ -1,225 +1,374 @@
 {
  "konu": "mev-b18",
  "ad": "Genel Esaslar",
- "alt": "10 anlatım, 16 çatal.",
+ "alt": "1982 Anayasası genel esaslar: kabul, değiştirilemeyen ilk dört madde, md. 5-11.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Anayasanın Kabulü ve Yapısı",
-   "alt": "Değiştirilemeyen İlk Dört Madde, Diğer Genel Esaslar",
+   "id": "kisa",
+   "ad": "Kısa yol: ilk üç madde değiştirilemez",
+   "alt": "1982 Anayasası",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q19",
-     "olay": "1982 Anayasası'nın başlangıç kısmıyla ilgili hangisi doğrudur?",
+     "id": "k1",
+     "olay": "1982 Anayasası hangi tarihte kabul edildi?",
      "soru": "",
-     "dogru": "Anayasa metnine dâhildir",
-     "yanlis": "Yalnız Anayasa Mahkemesini bağlar",
-     "dogruSolda": true,
-     "tabela": "Anayasa metnine dâhildir",
-     "aciklama": "Anayasa md. 176'ya göre başlangıç kısmı Anayasa metnine dâhildir.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Anayasanın ilk maddeleri devletin şeklini, niteliklerini ve değiştirilemeyecek hükümleri belirler.",
-      "**Anayasanın Kabulü ve Yapısı**\n\n1982 Anayasası **7 Kasım 1982**'de halkoylamasıyla kabul edildi; **2709** sayılıdır. Başlangıç bölümü ve **177 madde** ile geçici maddelerden oluşur. **Başlangıç kısmı Anayasa metnine dâhildir** (md. 176)."
-     ]
-    },
-    {
-     "id": "q01",
-     "olay": "1982 Anayasası'nda bazı maddelerin değiştirilemeyeceği ve değiştirilmesinin teklif edilemeyeceği hükme bağlanmıştır.",
-     "soru": "Bu hükümler Anayasa'nın aşağıdaki maddelerinin hangisinde yer alır?",
-     "dogru": "1, 2 ve 3. maddeler",
-     "yanlis": "1, 2, 3 ve 4. maddeler",
-     "dogruSolda": true,
-     "tabela": "1, 2 ve 3. maddeler",
-     "aciklama": "Md. 4'e göre 1. maddedeki devletin şeklinin Cumhuriyet olduğu hükmü, 2. maddedeki Cumhuriyetin nitelikleri ve 3. madde hükümleri değiştirilemez.",
-     "yanlisNeden": "4. madde yasağı koyan maddedir.",
-     "anlat": [
-      "**Değiştirilemeyen İlk Dört Madde**\n\n• **md. 1**: Türkiye Devleti bir **Cumhuriyettir**.\n• **md. 2**: Cumhuriyetin nitelikleri: toplumun huzuru, millî dayanışma ve adalet anlayışı içinde **insan haklarına saygılı**, **Atatürk milliyetçiliğine bağlı**, başlangıçta belirtilen temel ilkelere dayanan, **demokratik, laik ve sosyal bir hukuk Devletidir**."
-     ]
-    },
-    {
-     "id": "q12",
-     "olay": "1982 Anayasası'na göre Cumhurbaşkanı, yürütme yetkisine ilişkin konularda Cumhurbaşkanlığı kararnamesi çıkarabilir; ancak bazı konular bu yolla düzenlenemez.",
-     "soru": "Aşağıdaki konulardan hangisi Cumhurbaşkanlığı kararnamesiyle düzenlenemez?",
-     "dogru": "Temel haklar, kişi hakları ve siyasi haklar",
-     "yanlis": "Üst kademe yöneticilerin atanma usulü",
+     "dogru": "7 Kasım 1982",
+     "yanlis": "18 Ekim 1982",
      "dogruSolda": false,
-     "tabela": "Değiştirilemeyen İlk Dört",
-     "aciklama": "Anayasa'nın ikinci kısmının birinci ve ikinci bölümlerindeki temel haklar ve kişi hakları ile dördüncü bölümdeki siyasi haklar Cumhurbaşkanlığı kararnamesiyle düzenlenemez.",
-     "yanlisNeden": "Üst kademe yöneticilerin atanma usulü CBK ile düzenlenir."
-    },
-    {
-     "id": "q11",
-     "olay": "1982 Anayasası'nın 3. maddesinde Devletin bütünlüğü, resmî dili, bayrağı, millî marşı ve başkenti düzenlenmiştir.",
-     "soru": "Hangisi bu maddede yer almaz?",
-     "dogru": "Devletin laik olması",
-     "yanlis": "Millî marşın İstiklal Marşı olması",
-     "dogruSolda": true,
-     "tabela": "Devletin laik olması",
-     "aciklama": "Md. 3'te devletin bütünlüğü, dili, bayrağı, millî marşı ve başkenti yer alır. Laiklik md. 2'deki Cumhuriyetin nitelikleri arasındadır.",
-     "yanlisNeden": "İstiklal Marşı md. 3'tedir.",
+     "tabela": "7 Kasım 1982",
+     "aciklama": "Kabul 7 Kasım 1982 halkoylamasıdır.",
+     "yanlisNeden": "18 Ekim yanlıştır.",
      "anlat": [
-      "**Değiştirilemeyen İlk Dört Madde**\n\n• **md. 3**: Devletin **ülkesi ve milletiyle bölünmez bütünlüğü**; dili **Türkçe**; bayrağı; millî marşı **İstiklal Marşı**; başkenti **Ankara**.\n• **md. 4**: İlk üç madde **değiştirilemez ve değiştirilmesi teklif edilemez.**"
+      "Anayasanın ilk maddeleri devletin **şeklini, niteliklerini** ve **değiştirilemeyecek** hükümleri belirler.\n\n• 1982 Anayasası **7 Kasım 1982**'de **halkoylamasıyla** kabul edildi; **2709** sayılıdır.\n• **Başlangıç** bölümü, **177 madde** ve geçici maddelerden oluşur.\n• **Başlangıç kısmı Anayasa metnine dâhildir** (md. 176)."
      ]
     },
     {
-     "id": "q14",
-     "olay": "1982 Anayasası'na göre değiştirilemez ve değiştirilmesi teklif edilemez maddeler hangisidir?",
+     "id": "k2",
+     "olay": "1982 Anayasası kaç sayılıdır?",
      "soru": "",
-     "dogru": "İlk üç madde",
-     "yanlis": "İlk iki madde",
+     "dogru": "2709",
+     "yanlis": "2547",
      "dogruSolda": true,
-     "tabela": "İlk üç madde",
-     "aciklama": "4. madde bu yasağı koyan maddedir; değiştirilemez olan ilk üç maddedir.",
-     "yanlisNeden": "Sayı eksiltildi: 3. madde (devletin bütünlüğü, dil, bayrak, başkent) atılmış."
+     "tabela": "2709",
+     "aciklama": "Anayasa 2709 sayılıdır.",
+     "yanlisNeden": "2547 YÖK Kanunudur."
     },
     {
-     "id": "q03",
-     "olay": "1982 Anayasası'na göre yasama yetkisiyle ilgili hangisi doğrudur?",
+     "id": "k3",
+     "olay": "Anayasa kaç maddedir?",
      "soru": "",
-     "dogru": "TBMM'nindir ve devredilemez",
-     "yanlis": "Cumhurbaşkanı ile TBMM arasında paylaşılır",
+     "dogru": "177 madde",
+     "yanlis": "155 madde",
      "dogruSolda": false,
-     "tabela": "TBMM'nindir ve devredilemez",
-     "aciklama": "Yasama yetkisi Türk Milleti adına TBMM'nindir ve bu yetki devredilemez.",
-     "yanlisNeden": "Cumhurbaşkanıyla paylaşılmaz.",
-     "anlat": [
-      "**Diğer Genel Esaslar**\n\n• **md. 5 – Devletin temel amaç ve görevleri:** Türk milletinin bağımsızlığını ve bütünlüğünü, ülkenin bölünmezliğini, Cumhuriyeti ve demokrasiyi korumak; kişilerin ve toplumun refah, huzur ve mutluluğunu sağlamak; kişinin temel hak ve hürriyetlerini sınırlayan engelleri kaldırmak; **insanın maddi ve manevi varlığının gelişmesi için gerekli şartları hazırlamak**.",
-      "**Diğer Genel Esaslar**\n\n• **md. 6 – Egemenlik:** Egemenlik **kayıtsız şartsız Milletindir**. Türk Milleti egemenliğini, Anayasanın koyduğu esaslara göre **yetkili organlar eliyle** kullanır. Egemenliğin kullanılması **hiçbir kişiye, zümreye veya sınıfa bırakılamaz**.\n• **md. 7 – Yasama yetkisi:** Türk Milleti adına **TBMM**'nindir; bu yetki **devredilemez**."
-     ]
+     "tabela": "177 madde",
+     "aciklama": "Anayasa 177 maddedir.",
+     "yanlisNeden": "155 yanlıştır."
     },
     {
-     "id": "q07",
-     "olay": "1982 Anayasası'na göre egemenlik hangisine aittir?",
+     "id": "k4",
+     "olay": "Başlangıç kısmı Anayasa metnine dâhil midir?",
      "soru": "",
-     "dogru": "Kayıtsız şartsız Millete",
-     "yanlis": "Anayasa Mahkemesine",
+     "dogru": "Evet (md. 176)",
+     "yanlis": "Hayır, yalnız açıklamadır",
      "dogruSolda": true,
-     "tabela": "Kayıtsız şartsız Millete",
-     "aciklama": "Egemenlik kayıtsız şartsız Milletindir; Türk Milleti egemenliğini Anayasa'nın koyduğu esaslara göre yetkili organları eliyle kullanır.",
-     "yanlisNeden": "AYM egemenliğin sahibi değildir."
-    },
-    {
-     "id": "q15",
-     "olay": "1982 Anayasası'na göre egemenliğin kullanılma biçimi hangisinde doğru olarak verilmiştir?",
-     "soru": "",
-     "dogru": "Millet, egemenliğini Anayasanın koyduğu esaslara göre yetkili organları eliyle kullanır.",
-     "yanlis": "Millet, egemenliğini yetkili organları eliyle kullanır; kanunla belirli kişi veya zümreye devredilebilir.",
-     "dogruSolda": false,
-     "tabela": "Diğer Genel Esaslar",
-     "aciklama": "\"Doğrudan\" ifadesi çeldiricidir; egemenlik Anayasanın koyduğu esaslara göre yetkili organlar eliyle kullanılır ve hiçbir kişiye, zümreye veya sınıfa bırakılamaz.",
-     "yanlisNeden": "Doğruya yanlış ekleme yapıldı: Egemenlik hiçbir kişiye, zümreye veya sınıfa bırakılamaz."
+     "tabela": "Evet (md. 176)",
+     "aciklama": "Başlangıç metne dâhildir.",
+     "yanlisNeden": "Açıklama değildir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Diğer Genel Esaslar",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "ilk",
+   "ad": "Değiştirilemeyen ilk dört madde yolu",
+   "alt": "Md. 1-4",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q18",
-     "olay": "1982 Anayasası'na göre aşağıdaki hükümlerden hangisi değiştirilemeyecek ve değiştirilmesi teklif edilemeyecek hükümler arasında yer almaz?",
+     "id": "i1",
+     "olay": "\"Türkiye Devleti bir Cumhuriyettir\" hangi maddededir?",
      "soru": "",
-     "dogru": "Egemenlik kayıtsız şartsız Milletindir",
-     "yanlis": "Türkiye Devletinin başkenti Ankara'dır",
+     "dogru": "Md. 1",
+     "yanlis": "Md. 2",
      "dogruSolda": false,
-     "tabela": "Diğer Genel Esaslar",
-     "aciklama": "Değiştirilemeyen hükümler md. 1, 2 ve 3'tür (md. 4). \"Egemenlik kayıtsız şartsız Milletindir\" md. 6'dadır; bu kapsamda değildir."
-    },
-    {
-     "id": "q20",
-     "olay": "Bir milletvekili, eğitimle ilgili bazı konularda kanun çıkarma yetkisinin Bakanlığa bırakılmasını önermektedir.",
-     "soru": "1982 Anayasası'na göre bu öneri ile ilgili hangisi söylenebilir?",
-     "dogru": "Yasama yetkisi TBMM'ye aittir ve devredilemez; öneri Anayasa'ya aykırıdır.",
-     "yanlis": "TBMM'nin beşte üç çoğunluğuyla kabul edilirse uygulanabilir.",
-     "dogruSolda": false,
-     "tabela": "Diğer Genel Esaslar",
-     "aciklama": "Anayasa md. 7: Yasama yetkisi Türk Milleti adına TBMM'nindir; bu yetki devredilemez."
-    },
-    {
-     "id": "q09",
-     "olay": "1982 Anayasası'na göre Anayasa değişikliği teklifi için gereken en az milletvekili sayısı hangisidir?",
-     "soru": "",
-     "dogru": "200",
-     "yanlis": "360",
-     "dogruSolda": true,
-     "tabela": "200",
-     "aciklama": "Anayasa değişikliği TBMM üye tam sayısının (600) en az üçte biri, yani 200 milletvekili tarafından yazıyla teklif edilebilir.",
-     "yanlisNeden": "360 kabul için gereken en az sayıdır.",
+     "tabela": "Md. 1",
+     "aciklama": "Devletin şekli md. 1'dedir.",
+     "yanlisNeden": "Md. 2 niteliklerdir.",
      "anlat": [
-      "**Diğer Genel Esaslar**\n\n• **md. 8 – Yürütme yetkisi ve görevi:** **Cumhurbaşkanı** tarafından, Anayasaya ve kanunlara uygun olarak kullanılır ve yerine getirilir.\n• **md. 9 – Yargı yetkisi:** Türk Milleti adına **bağımsız ve tarafsız mahkemelerce** kullanılır."
+      "• **Md. 1:** Türkiye Devleti bir **Cumhuriyettir**.\n• **Md. 2:** toplumun huzuru, millî dayanışma ve adalet anlayışı içinde **insan haklarına saygılı**, **Atatürk milliyetçiliğine bağlı**, başlangıçtaki temel ilkelere dayanan, **demokratik, laik ve sosyal bir hukuk Devletidir**.\n• **Md. 3:** **ülkesi ve milletiyle bölünmez bütünlük**; dili **Türkçe**; bayrak; millî marş **İstiklal Marşı**; başkent **Ankara**.\n• **Md. 4:** ilk üç madde **değiştirilemez ve değiştirilmesi teklif edilemez**.\n\nAnayasa'da **federal** yapı **yoktur**."
      ]
     },
     {
-     "id": "q17",
-     "olay": "1982 Anayasası'nda 2017 yılında yapılan değişiklikten sonra yürütme yetkisi hangisine aittir?",
+     "id": "i2",
+     "olay": "Cumhuriyetin nitelikleri hangi maddededir?",
+     "soru": "",
+     "dogru": "Md. 2",
+     "yanlis": "Md. 3",
+     "dogruSolda": true,
+     "tabela": "Md. 2",
+     "aciklama": "Nitelikler md. 2'dedir.",
+     "yanlisNeden": "Md. 3 bütünlük, dil, bayrak, başkenttir."
+    },
+    {
+     "id": "i3",
+     "olay": "Devletin dili ve başkenti hangi maddededir?",
+     "soru": "",
+     "dogru": "Md. 3",
+     "yanlis": "Md. 1",
+     "dogruSolda": false,
+     "tabela": "Md. 3",
+     "aciklama": "Dil ve başkent md. 3'tedir.",
+     "yanlisNeden": "Md. 1 Cumhuriyettir."
+    },
+    {
+     "id": "i4",
+     "olay": "İlk üç maddenin değiştirilemeyeceği hangi maddededir?",
+     "soru": "",
+     "dogru": "Md. 4",
+     "yanlis": "Md. 175",
+     "dogruSolda": true,
+     "tabela": "Md. 4",
+     "aciklama": "Değiştirilemezlik md. 4'tedir.",
+     "yanlisNeden": "Md. 175 anayasa değişikliği usulüdür."
+    },
+    {
+     "id": "i5",
+     "olay": "Hangisi md. 2'deki niteliklerden biri değildir?",
+     "soru": "",
+     "dogru": "Federal",
+     "yanlis": "Sosyal",
+     "dogruSolda": false,
+     "tabela": "Federal",
+     "aciklama": "Federal yapı Anayasa'da yoktur.",
+     "yanlisNeden": "Sosyal hukuk devleti niteliktir."
+    },
+    {
+     "id": "i6",
+     "olay": "Md. 2'de hangi milliyetçilik anlayışı geçer?",
+     "soru": "",
+     "dogru": "Atatürk milliyetçiliği",
+     "yanlis": "Kültürel milliyetçilik",
+     "dogruSolda": true,
+     "tabela": "Atatürk milliyetçiliği",
+     "aciklama": "Md. 2'de Atatürk milliyetçiliği vardır.",
+     "yanlisNeden": "Kültürel milliyetçilik geçmez."
+    },
+    {
+     "id": "i7",
+     "olay": "İlk üç maddenin değiştirilmesi teklif edilebilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet, 400 oyla",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Teklif bile edilemez.",
+     "yanlisNeden": "Nitelikli çoğunluk da yetmez."
+    },
+    {
+     "id": "i8",
+     "olay": "Millî marş hangi maddede belirtilir?",
+     "soru": "",
+     "dogru": "Md. 3",
+     "yanlis": "Md. 2",
+     "dogruSolda": true,
+     "tabela": "Md. 3",
+     "aciklama": "İstiklal Marşı md. 3'tedir.",
+     "yanlisNeden": "Md. 2 niteliklerdir."
+    },
+    {
+     "id": "i9",
+     "olay": "Md. 2'deki nitelikler hangi anlayış içinde sayılır?",
+     "soru": "",
+     "dogru": "Toplumun huzuru, millî dayanışma ve adalet",
+     "yanlis": "Ekonomik kalkınma ve refah",
+     "dogruSolda": false,
+     "tabela": "Toplumun huzuru, millî",
+     "aciklama": "Md. 2 huzur, dayanışma ve adalet der.",
+     "yanlisNeden": "Kalkınma md. 2'de geçmez."
+    }
+   ]
+  },
+  {
+   "id": "esas",
+   "ad": "Diğer genel esaslar yolu",
+   "alt": "Md. 5-11",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "e1",
+     "olay": "Egemenlik kime aittir?",
+     "soru": "",
+     "dogru": "Kayıtsız şartsız Millete",
+     "yanlis": "TBMM'ye",
+     "dogruSolda": false,
+     "tabela": "Kayıtsız şartsız Millete",
+     "aciklama": "Egemenlik Milletindir.",
+     "yanlisNeden": "TBMM yasama yetkisini kullanır.",
+     "anlat": [
+      "• **Md. 5 temel amaç ve görevler:** bağımsızlık ve bütünlük, ülkenin bölünmezliği, Cumhuriyet ve demokrasiyi korumak; **refah, huzur ve mutluluk**; temel hak ve hürriyetleri sınırlayan **engelleri kaldırmak**; **insanın maddi ve manevi varlığının gelişmesi** için şartları hazırlamak.\n• **Md. 6 egemenlik:** **kayıtsız şartsız Milletindir**; **yetkili organlar eliyle** kullanılır; **hiçbir kişiye, zümreye veya sınıfa bırakılamaz**.\n• **Md. 7 yasama:** Türk Milleti adına **TBMM**'nindir; **devredilemez**.\n• **Md. 8 yürütme:** **Cumhurbaşkanı** tarafından, Anayasa ve kanunlara uygun kullanılır.\n• **Md. 9 yargı:** Türk Milleti adına **bağımsız ve tarafsız mahkemelerce**.",
+      "• **Md. 10 kanun önünde eşitlik:** dil, ırk, renk, cinsiyet, siyasi düşünce, felsefi inanç, din, mezhep ve benzeri sebeplerle ayırım yoktur. **Kadınlar ve erkekler eşit haklara** sahiptir; Devlet bunu hayata geçirmekle **yükümlüdür**. **Çocuklar, yaşlılar, engelliler, şehit dul ve yetimleri, malul ve gaziler** için tedbirler **eşitlik ilkesine aykırı sayılmaz** (pozitif ayrımcılık).\n• **Md. 11 bağlayıcılık ve üstünlük:** Anayasa **yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri** bağlar. **Kanunlar Anayasaya aykırı olamaz.**"
+     ]
+    },
+    {
+     "id": "e2",
+     "olay": "Egemenlik nasıl kullanılır?",
+     "soru": "",
+     "dogru": "Yetkili organlar eliyle",
+     "yanlis": "Doğrudan halk oylamasıyla",
+     "dogruSolda": true,
+     "tabela": "Yetkili organlar eliyle",
+     "aciklama": "Egemenlik yetkili organlarla kullanılır.",
+     "yanlisNeden": "Yalnız halkoylaması değildir."
+    },
+    {
+     "id": "e3",
+     "olay": "Egemenliğin kullanılması bir sınıfa bırakılabilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet, kanunla",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Hiçbir kişi, zümre, sınıfa bırakılamaz.",
+     "yanlisNeden": "Kanunla da bırakılamaz."
+    },
+    {
+     "id": "e4",
+     "olay": "Yasama yetkisi devredilebilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet, Cumhurbaşkanına",
+     "dogruSolda": true,
+     "tabela": "Hayır",
+     "aciklama": "Yasama yetkisi devredilemez.",
+     "yanlisNeden": "Cumhurbaşkanına devir yoktur."
+    },
+    {
+     "id": "e5",
+     "olay": "Yürütme yetkisi ve görevi kime aittir?",
      "soru": "",
      "dogru": "Cumhurbaşkanına",
-     "yanlis": "Cumhurbaşkanı ve bakanlara",
+     "yanlis": "Bakanlar Kuruluna",
      "dogruSolda": false,
      "tabela": "Cumhurbaşkanına",
-     "aciklama": "Bakanlar Kurulu 2017 değişikliğiyle kaldırıldı; yürütme yetkisi Cumhurbaşkanına aittir.",
-     "yanlisNeden": "Öğe eklendi: Bakanlar Cumhurbaşkanına karşı sorumludur, yetki onların değildir."
+     "aciklama": "Yürütme Cumhurbaşkanınındır.",
+     "yanlisNeden": "Bakanlar Kurulu 2017'de kalktı."
     },
     {
-     "id": "q04",
-     "olay": "Bir okul müdürü, okuldaki engelli öğrenciler için sınav süresinin uzatılması ve sınıfların zemin kata alınması gibi ek düzenlemeler yapmıştır. Bazı veliler bu uygulamanın diğer öğrencilere haksızlık olduğunu ileri sürmüştür.",
-     "soru": "1982 Anayasası'nın eşitlik ilkesi bakımından bu düzenlemelerle ilgili hangisi doğrudur?",
-     "dogru": "Eşitlik ilkesine aykırı sayılmaz",
-     "yanlis": "Eşitlik ilkesine aykırıdır",
-     "dogruSolda": true,
-     "tabela": "Diğer Genel Esaslar",
-     "aciklama": "Md. 10'a göre çocuklar, yaşlılar, engelliler, şehitlerin dul ve yetimleri ile malul ve gaziler için alınacak tedbirler eşitlik ilkesine aykırı sayılmaz.",
-     "yanlisNeden": "Aykırı sayılmaz.",
-     "anlat": [
-      "**Diğer Genel Esaslar**\n\n• **md. 10 – Kanun önünde eşitlik:** Herkes, dil, ırk, renk, cinsiyet, siyasi düşünce, felsefi inanç, din, mezhep ve benzeri sebeplerle ayırım gözetilmeksizin kanun önünde eşittir. Kadınlar ve erkekler eşit haklara sahiptir; Devlet bunu hayata geçirmekle yükümlüdür. Çocuklar, yaşlılar, engelliler, şehit dul ve yetimleri ile malul ve gaziler için alınacak tedbirler **eşitlik ilkesine aykırı sayılmaz**."
-     ]
-    },
-    {
-     "id": "q16",
-     "olay": "1982 Anayasası'na göre engelliler için alınan özel tedbirlerin eşitlik ilkesi bakımından değerlendirilmesiyle ilgili hangisi doğrudur?",
+     "id": "e6",
+     "olay": "Yargı yetkisi kim tarafından kullanılır?",
      "soru": "",
-     "dogru": "Eşitlik ilkesine aykırı sayılmaz",
-     "yanlis": "Eşitlik ilkesine aykırıdır; ancak kanunla alınabilir",
+     "dogru": "Bağımsız ve tarafsız mahkemeler",
+     "yanlis": "Adalet Bakanlığı",
+     "dogruSolda": true,
+     "tabela": "Bağımsız ve tarafsız",
+     "aciklama": "Yargı mahkemelerindir.",
+     "yanlisNeden": "Bakanlık yürütmedir."
+    },
+    {
+     "id": "e7",
+     "olay": "Engelliler için alınan özel tedbirler eşitlik ilkesine aykırı mıdır?",
+     "soru": "",
+     "dogru": "Hayır, aykırı sayılmaz",
+     "yanlis": "Evet",
      "dogruSolda": false,
-     "tabela": "Diğer Genel Esaslar",
-     "aciklama": "Pozitif ayrımcılık eşitliğe aykırı sanılır; Anayasa md. 10'a göre engelliler için alınan tedbirler eşitlik ilkesine aykırı sayılmaz.",
-     "yanlisNeden": "Tersine çevrildi: \"Aykırı sayılmaz\" yerine \"aykırıdır\" yazılmış."
+     "tabela": "Hayır, aykırı sayılmaz",
+     "aciklama": "Md. 10 bu tedbirleri aykırı saymaz.",
+     "yanlisNeden": "Pozitif ayrımcılık serbesttir."
     },
     {
-     "id": "q13",
-     "olay": "1982 Anayasası'nda yer alan \"Kanunlar Anayasaya aykırı olamaz.\" hükmü aşağıdaki ilkelerden hangisiyle ilgilidir?",
+     "id": "e8",
+     "olay": "Kadın-erkek eşitliğini hayata geçirmek kimin yükümlülüğüdür?",
      "soru": "",
-     "dogru": "Anayasanın bağlayıcılığı ve üstünlüğü",
-     "yanlis": "Kuvvetler ayrılığı",
+     "dogru": "Devletin",
+     "yanlis": "Sivil toplumun",
      "dogruSolda": true,
-     "tabela": "Diğer Genel Esaslar",
-     "aciklama": "Md. 11'e göre Anayasa hükümleri bütün organları ve kişileri bağlayan temel hukuk kurallarıdır; kanunlar Anayasa'ya aykırı olamaz.",
-     "yanlisNeden": "Kuvvetler ayrılığı md. 7-9 ile ilgilidir.",
-     "anlat": [
-      "**Diğer Genel Esaslar**\n\n• **md. 11 – Anayasanın bağlayıcılığı ve üstünlüğü:** Anayasa hükümleri **yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri** bağlayan temel hukuk kurallarıdır. **Kanunlar Anayasaya aykırı olamaz.**"
-     ]
+     "tabela": "Devletin",
+     "aciklama": "Devlet yükümlüdür.",
+     "yanlisNeden": "Sivil toplum değildir."
     },
     {
-     "id": "q02",
-     "olay": "1982 Anayasası'nın 2. maddesinde Türkiye Cumhuriyeti'nin nitelikleri sayılmıştır.",
-     "soru": "Hangisi bu niteliklerden biri değildir?",
-     "dogru": "Üniter ve federal",
-     "yanlis": "Sosyal hukuk devleti",
+     "id": "e9",
+     "olay": "Anayasa kimleri bağlar?",
+     "soru": "",
+     "dogru": "Yasama, yürütme, yargı, idare, kuruluş ve kişileri",
+     "yanlis": "Yalnız devlet organlarını",
+     "dogruSolda": false,
+     "tabela": "Yasama, yürütme, yargı",
+     "aciklama": "Anayasa herkesi bağlar.",
+     "yanlisNeden": "Yalnız organlar eksiktir."
+    },
+    {
+     "id": "e10",
+     "olay": "Kanunlar Anayasaya aykırı olabilir mi?",
+     "soru": "",
+     "dogru": "Hayır (md. 11)",
+     "yanlis": "Evet, TBMM kabul ederse",
+     "dogruSolda": false,
+     "tabela": "Hayır (md. 11)",
+     "aciklama": "Kanunlar Anayasaya aykırı olamaz.",
+     "yanlisNeden": "TBMM kabulü yetmez."
+    },
+    {
+     "id": "e11",
+     "olay": "İnsanın maddi ve manevi varlığının gelişmesi için şartları hazırlamak hangi maddededir?",
+     "soru": "",
+     "dogru": "Md. 5",
+     "yanlis": "Md. 10",
      "dogruSolda": true,
-     "tabela": "Üniter ve federal",
-     "aciklama": "Md. 2'ye göre Türkiye Cumhuriyeti insan haklarına saygılı, Atatürk milliyetçiliğine bağlı, demokratik, laik ve sosyal bir hukuk devletidir. Federal yapı Anayasa'da yer almaz.",
-     "yanlisNeden": "Sosyal hukuk devleti nitelik vardır.",
-     "anlat": [
-      "**Diğer Genel Esaslar**\n\n**Md. 2:** Türkiye Cumhuriyeti toplumun huzuru, millî dayanışma ve adalet anlayışı içinde, insan haklarına saygılı, Atatürk milliyetçiliğine bağlı, **demokratik, laik ve sosyal bir hukuk devletidir**. Anayasa'da **federal** yapı yoktur."
-     ]
+     "tabela": "Md. 5",
+     "aciklama": "Bu Devletin temel amacıdır, md. 5.",
+     "yanlisNeden": "Md. 10 eşitliktir."
+    },
+    {
+     "id": "e12",
+     "olay": "Kanun önünde eşitlik hangi maddededir?",
+     "soru": "",
+     "dogru": "Md. 10",
+     "yanlis": "Md. 11",
+     "dogruSolda": false,
+     "tabela": "Md. 10",
+     "aciklama": "Eşitlik md. 10'dur.",
+     "yanlisNeden": "Md. 11 bağlayıcılıktır."
+    },
+    {
+     "id": "e13",
+     "olay": "Şehit dul ve yetimleri için tedbirler hangi maddede düzenlenir?",
+     "soru": "",
+     "dogru": "Md. 10",
+     "yanlis": "Md. 5",
+     "dogruSolda": true,
+     "tabela": "Md. 10",
+     "aciklama": "Bu tedbirler md. 10'dadır.",
+     "yanlisNeden": "Md. 5 temel amaçlardır."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Bir milletvekili başkentin değiştirilmesini teklif etmek istiyor.",
+   "soru": "Mümkün mü?",
+   "dogru": "Hayır, md. 3 değiştirilemez ve teklif edilemez",
+   "yanlis": "Evet, 400 oyla",
+   "dogruSolda": true,
+   "tabela": "Hayır, md. 3 değiştirilemez",
+   "aciklama": "Başkent md. 3'tedir.",
+   "yanlisNeden": "Nitelikli çoğunluk da yetmez."
+  },
+  {
+   "id": "x2",
+   "olay": "Bir kanun, Anayasa'daki eşitlik ilkesine aykırı hüküm içeriyor.",
+   "soru": "Bu kanunun durumu nedir?",
+   "dogru": "Anayasaya aykırıdır; kanunlar Anayasaya aykırı olamaz",
+   "yanlis": "Kanun Anayasadan sonra çıktığı için geçerlidir",
+   "dogruSolda": false,
+   "tabela": "Anayasaya aykırıdır",
+   "aciklama": "Md. 11 Anayasanın üstünlüğüdür.",
+   "yanlisNeden": "Sonra çıkmak üstünlük vermez."
+  },
+  {
+   "id": "x3",
+   "olay": "Bir okul, engelli öğrencilere özel servis ayırdı; bir veli \"eşitliğe aykırı\" dedi.",
+   "soru": "Haklı mı?",
+   "dogru": "Hayır, md. 10'a göre aykırı sayılmaz",
+   "yanlis": "Evet",
+   "dogruSolda": true,
+   "tabela": "Hayır, md. 10'a göre aykırı",
+   "aciklama": "Engelliler için tedbir eşitliğe aykırı değildir.",
+   "yanlisNeden": "Pozitif ayrımcılıktır."
+  },
+  {
+   "id": "x4",
+   "olay": "Hangisi Cumhuriyetin md. 2'deki niteliklerinden biridir?",
+   "soru": "",
+   "dogru": "Laik",
+   "yanlis": "Üniter federal",
+   "dogruSolda": false,
+   "tabela": "Laik",
+   "aciklama": "Laiklik md. 2'dedir.",
+   "yanlisNeden": "Federal yapı yoktur."
+  },
   {
    "id": "e-5kmq91",
    "olay": "1982 Anayasası'nda Başlangıç kısmının hukuki durumu nedir?",

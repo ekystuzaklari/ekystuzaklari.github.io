@@ -1,258 +1,297 @@
 {
  "konu": "mev-b12",
  "ad": "İlköğretimin Kapsamı ve Zorunluluğu",
- "alt": "7 anlatım, 19 çatal.",
+ "alt": "222 sayılı İlköğretim ve Eğitim Kanunu: amaç, zorunluluk ve parasızlık, 4+4, ilköğretim çağı, kayıt yaşı, öğretim yılı.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Kanunun Amacı ve Kapsamı",
-   "alt": "İlköğretimin Amacı, Zorunluluk ve Parasızlık",
+   "id": "kisa",
+   "ad": "Kısa yol: zorunlu ve parasız",
+   "alt": "222",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q05",
-     "olay": "Bir köy okulunda birleştirilmiş sınıf uygulaması yapılmaktadır.",
-     "soru": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre birleştirilmiş sınıflar dâhil bir öğretmene düşebilecek en fazla öğrenci sayısı hangisidir?",
-     "dogru": "40",
-     "yanlis": "30",
-     "dogruSolda": false,
-     "tabela": "40",
-     "aciklama": "Birleştirilmiş sınıflar da dahil olmak üzere bir öğretmene düşen öğrenci sayısı 40'tan fazla olamaz.",
-     "yanlisNeden": "30 değil.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** İlköğretim zorunlu ve devlet okullarında parasızdır; kayıt yaşı ay esasına göre belirlenir.",
-      "**Kanunun Amacı ve Kapsamı**\n\n222 sayılı Kanun **5 Ocak 1961** tarihlidir. İlköğretimin amacını, zorunluluğunu, ilköğretim kurumlarının kuruluşunu, yönetimini ve giderlerini düzenler. 1739 sayılı Kanun eğitim sisteminin genel çerçevesini çizerken, **222 sayılı Kanun zorunlu ilköğretimin uygulanmasını** ayrıntılı olarak düzenler."
-     ]
-    },
-    {
-     "id": "q16",
-     "olay": "Zorunlu ilköğretimin uygulanmasını; okula kayıt, devam ve velinin yükümlülükleri gibi yönleriyle ayrıntılı olarak düzenleyen kanun hangisidir?",
-     "soru": "",
-     "dogru": "222 sayılı İlköğretim ve Eğitim Kanunu",
-     "yanlis": "1739 sayılı Millî Eğitim Temel Kanunu",
-     "dogruSolda": true,
-     "tabela": "Kanunun Amacı ve Kapsamı",
-     "aciklama": "1739 eğitimin temel ilkelerini koyar; zorunlu ilköğretimin uygulamasını 1961 tarihli 222 sayılı Kanun düzenler.",
-     "yanlisNeden": "Üst kanun seçildi: 1739 temel ilkeleri koyar; uygulama ayrıntısına girmez."
-    },
-    {
-     "id": "q18",
-     "olay": "Türkiye'de zorunlu ilköğretimi düzenleyen 222 sayılı İlköğretim ve Eğitim Kanunu aşağıdaki tarihlerin hangisinde kabul edilmiştir?",
+     "id": "k1",
+     "olay": "222 sayılı Kanun hangi tarihlidir?",
      "soru": "",
      "dogru": "5 Ocak 1961",
-     "yanlis": "5 Ocak 1971",
-     "dogruSolda": true,
+     "yanlis": "14 Haziran 1973",
+     "dogruSolda": false,
      "tabela": "5 Ocak 1961",
-     "aciklama": "1739 ile 222'nin tarihleri karıştırılır. 222 sayılı Kanun 5 Ocak 1961 tarihlidir.",
-     "yanlisNeden": "Yıl kaydırıldı: Gün ve ay doğru, yıl on yıl kaydırılmış."
+     "aciklama": "222, 5 Ocak 1961 tarihlidir.",
+     "yanlisNeden": "1973 1739'dur.",
+     "anlat": [
+      "**İlköğretim zorunlu** ve **Devlet okullarında parasızdır**; kayıt yaşı **ay esasına** göre belirlenir.\n\n**222 sayılı Kanun** **5 Ocak 1961** tarihlidir. İlköğretimin amacını, zorunluluğunu, kurumların **kuruluşunu, yönetimini ve giderlerini** düzenler.\n\n**1739** eğitim sisteminin **genel çerçevesini** çizer; **222** **zorunlu ilköğretimin uygulanmasını** ayrıntılı düzenler."
+     ]
     },
     {
-     "id": "q23",
-     "olay": "İlköğretimin kapsamını ve zorunluluğunu düzenleyen 222 sayılı İlköğretim ve Eğitim Kanunu aşağıdaki yıllardan hangisinde çıkarılmıştır?",
+     "id": "k2",
+     "olay": "Zorunlu ilköğretimin uygulanmasını ayrıntılı olarak hangi kanun düzenler?",
      "soru": "",
-     "dogru": "1961",
-     "yanlis": "1983",
-     "dogruSolda": false,
-     "tabela": "1961",
-     "aciklama": "222 sayılı Kanun 5 Ocak 1961, 1739 ise 14 Haziran 1973 tarihlidir."
-    },
-    {
-     "id": "q20",
-     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre hangisi ilköğretimin amaçlarından biridir?",
-     "soru": "",
-     "dogru": "Her Türk çocuğunu ilgi ve yetenekleri doğrultusunda hayata ve üst öğrenime hazırlamak",
-     "yanlis": "Öğrencileri yalnız üniversite sınavına hazırlamak",
+     "dogru": "222",
+     "yanlis": "1739",
      "dogruSolda": true,
-     "tabela": "İlköğretimin Amacı",
-     "aciklama": "\"Yalnız\" kelimesi amacı daraltır. İlköğretim, iyi vatandaş olmak için temel bilgi ve becerileri kazandırır ve çocuğu ilgi ve yeteneklerine göre hayata ve üst öğrenime hazırlar.",
-     "yanlisNeden": "Daraltma: Sınav kanunda geçmez.",
-     "anlat": [
-      "**İlköğretimin Amacı**\n\nİlköğretim; her Türk çocuğuna iyi bir vatandaş olmak için gerekli temel bilgi, beceri, davranış ve alışkanlıkları kazandırmak, onu millî ahlak anlayışına uygun olarak yetiştirmek ve **ilgi ve yetenekleri doğrultusunda hayata ve üst öğrenime hazırlamak** amacını taşır."
-     ]
+     "tabela": "222",
+     "aciklama": "Uygulama 222'dedir.",
+     "yanlisNeden": "1739 genel çerçevedir."
     },
     {
-     "id": "q15",
-     "olay": "1982 Anayasası ve 222 sayılı İlköğretim ve Eğitim Kanunu'na göre ilköğretimin parasızlığıyla ilgili hangisi doğrudur?",
+     "id": "k3",
+     "olay": "İlköğretim Devlet okullarında nasıldır?",
      "soru": "",
-     "dogru": "Devlet okullarında parasızdır",
-     "yanlis": "Bütün okullarda parasızdır",
+     "dogru": "Parasız",
+     "yanlis": "Katkı paylı",
      "dogruSolda": false,
-     "tabela": "Zorunluluk ve Parasızlık",
-     "aciklama": "Özel okullar ücretlidir; ilköğretim Devlet okullarında parasızdır.",
-     "yanlisNeden": "Kural genelleştirildi: Özel okullar da kapsama alınmış.",
-     "anlat": [
-      "**Zorunluluk ve Parasızlık**\n\n• İlköğretim, **kız ve erkek bütün çocuklar için zorunludur** ve **Devlet okullarında parasızdır** (Anayasa md. 42 ile uyumlu).\n• **6287 sayılı Kanun (2012)** ile ilköğretim kurumları **dört yıl süreli ilkokul** ile **dört yıl süreli ortaokuldan** oluşur."
-     ]
+     "tabela": "Parasız",
+     "aciklama": "Devlet okullarında parasızdır.",
+     "yanlisNeden": "Katkı payı yoktur."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Zorunluluk ve Parasızlık",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "amac",
+   "ad": "Amaç ve zorunluluk yolu",
+   "alt": "4+4, Anayasa md. 42",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q17",
-     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre ilköğretim kurumlarının yapısı hangisinde doğru olarak verilmiştir?",
+     "id": "a1",
+     "olay": "İlköğretim kimler için zorunludur?",
      "soru": "",
-     "dogru": "4 yıl ilkokul ve 4 yıl ortaokul",
-     "yanlis": "4 yıl ilkokul, 4 yıl ortaokul ve 4 yıl lise",
+     "dogru": "Kız ve erkek bütün çocuklar",
+     "yanlis": "Yalnız Türk vatandaşı erkek çocuklar",
      "dogruSolda": false,
-     "tabela": "Zorunluluk ve Parasızlık",
-     "aciklama": "8 yıllık kesintisiz sistem 1997-2012 arasındaydı; 6287 ile ilköğretim 4 yıl ilkokul ve 4 yıl ortaokul oldu.",
-     "yanlisNeden": "Kapsam genişletildi: Lise ilköğretim değil ortaöğretimdir; 12 yıl zorunlu eğitim ile ilköğretim karıştırılmış."
-    },
-    {
-     "id": "q22",
-     "olay": "6287 sayılı Kanun'a göre ilköğretim kurumlarının yapısı hangisidir?",
-     "soru": "",
-     "dogru": "Dört yıllık ilkokul ve dört yıllık ortaokul",
-     "yanlis": "Beş yıllık ilkokul ve üç yıllık ortaokul",
-     "dogruSolda": true,
-     "tabela": "Zorunluluk ve Parasızlık",
-     "aciklama": "2012'den itibaren ilköğretim 4 yıl ilkokul + 4 yıl ortaokuldur; 8 yıl kesintisiz 1997 düzenlemesidir."
-    },
-    {
-     "id": "q24",
-     "olay": "Bir veli, çocuğunu kaydettirdiği özel ilkokulun ücret istemesinin 222 sayılı Kanun'a aykırı olduğunu ileri sürmüştür.",
-     "soru": "Velinin bu iddiasıyla ilgili hangisi doğrudur?",
-     "dogru": "Haksızdır; parasızlık Devlet okulları için geçerlidir",
-     "yanlis": "Haksızdır; ilköğretim hiçbir okulda parasız değildir",
-     "dogruSolda": true,
-     "tabela": "Zorunluluk ve Parasızlık",
-     "aciklama": "İlköğretim herkes için zorunludur, ama parasızlık yalnız Devlet okullarındadır."
-    },
-    {
-     "id": "q01",
-     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre mecburi ilköğretim çağı aşağıdaki yaş gruplarından hangisini kapsar?",
-     "soru": "",
-     "dogru": "6-14",
-     "yanlis": "7-14",
-     "dogruSolda": true,
-     "tabela": "6-14",
-     "aciklama": "Mecburi ilköğretim çağı 6-14 yaş grubundaki çocukları kapsar.",
-     "yanlisNeden": "7-14 eski düzenlemedir.",
+     "tabela": "Kız ve erkek bütün çocuklar",
+     "aciklama": "Zorunluluk bütün çocuklar içindir.",
+     "yanlisNeden": "Cinsiyet ayrımı yoktur.",
      "anlat": [
-      "**Zorunluluk ve Parasızlık**\n\n• **İlköğretim çağı:** Kanuna göre çocukların zorunlu ilköğretim çağı, **6 yaşını bitirdiği** yılın eylül ayı sonundan itibaren başlar; ilköğretim çağı **14 yaşını bitirip 15 yaşına girdiği** öğretim yılı sonunda biter."
+      "**İlköğretimin amacı:** her Türk çocuğuna **iyi bir vatandaş** olmak için temel bilgi, beceri, davranış ve alışkanlıkları kazandırmak; **millî ahlak** anlayışına uygun yetiştirmek; **ilgi ve yetenekleri doğrultusunda hayata ve üst öğrenime hazırlamak**.\n\n• İlköğretim **kız ve erkek bütün çocuklar için zorunludur**, **Devlet okullarında parasızdır** (**Anayasa md. 42** ile uyumlu).\n• **6287 sayılı Kanun (2012):** ilköğretim **dört yıllık ilkokul** ve **dört yıllık ortaokuldan** oluşur."
      ]
     },
     {
-     "id": "q13",
-     "olay": "Bir okul müdürü, 222 sayılı İlköğretim ve Eğitim Kanunu'nda yer alan \"İlköğretim Haftası\" etkinliklerini yıllık çalışma takvimine işleyecektir.",
-     "soru": "Bu Kanun'a göre İlköğretim Haftası hangisidir?",
-     "dogru": "Eylül ayının üçüncü haftası",
-     "yanlis": "Eylül ayının ilk haftası",
-     "dogruSolda": false,
-     "tabela": "Eylül ayının üçüncü haftası",
-     "aciklama": "Her yıl Eylül ayının üçüncü haftası İlköğretim Haftası'dır.",
-     "yanlisNeden": "Eylülün ilk haftası değil."
+     "id": "a2",
+     "olay": "İlköğretimi 4+4 yapan kanun hangisidir?",
+     "soru": "",
+     "dogru": "6287 sayılı Kanun (2012)",
+     "yanlis": "4306 sayılı Kanun (1997)",
+     "dogruSolda": true,
+     "tabela": "6287 sayılı Kanun (2012)",
+     "aciklama": "4+4, 6287 ile geldi.",
+     "yanlisNeden": "4306 sekiz yıllık kesintisiz eğitimdir."
     },
     {
-     "id": "q26",
-     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu'yla ilgili aşağıdaki ifadeler veriliyor:\nI. İlköğretim çağı, çocuğun 6 yaşını bitirdiği yılın eylül ayı sonunda başlar.\nII. İlköğretim çağı, 14 yaşını bitirip 15 yaşına girdiği öğretim yılı sonunda biter.\nIII. İlköğretim yalnız Devlet okullarında zorunludur.",
-     "soru": "Bu ifadelerden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
+     "id": "a3",
+     "olay": "İlköğretimin amacında hangi hazırlık geçer?",
+     "soru": "",
+     "dogru": "İlgi ve yetenekleri doğrultusunda hayata ve üst öğrenime hazırlamak",
+     "yanlis": "Yalnız meslek edinmeye hazırlamak",
      "dogruSolda": false,
-     "tabela": "Zorunluluk ve Parasızlık",
-     "aciklama": "İlköğretim bütün kız ve erkek çocuklar için zorunludur; Devlet okullarında olan parasızlıktır. I ve II doğrudur.",
-     "yanlisNeden": "II de doğrudur."
+     "tabela": "İlgi ve yetenekleri",
+     "aciklama": "Amaç hayata ve üst öğrenime hazırlamaktır.",
+     "yanlisNeden": "Yalnız meslek eksiktir."
     },
     {
-     "id": "q02",
-     "olay": "Bir ilkokul müdürü, yeni öğretim yılında birinci sınıfa kaydedilecek çocukları belirlemektedir.",
-     "soru": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre ilkokulların birinci sınıflarına aşağıdaki çocuklardan hangilerinin kaydı yapılır?",
-     "dogru": "O yılın 31 Aralık tarihinde 72 ayını dolduranların",
-     "yanlis": "O yılın 30 Eylül tarihinde 60 ayını dolduranların",
+     "id": "a4",
+     "olay": "İlköğretimin amacında hangi ahlak anlayışı geçer?",
+     "soru": "",
+     "dogru": "Millî ahlak anlayışı",
+     "yanlis": "Evrensel ahlak anlayışı",
+     "dogruSolda": true,
+     "tabela": "Millî ahlak anlayışı",
+     "aciklama": "Amaçta millî ahlak geçer.",
+     "yanlisNeden": "Evrensel ifadesi yoktur."
+    },
+    {
+     "id": "a5",
+     "olay": "İlköğretimin zorunlu ve parasız oluşu Anayasa'nın hangi maddesiyle uyumludur?",
+     "soru": "",
+     "dogru": "Madde 42",
+     "yanlis": "Madde 74",
      "dogruSolda": false,
-     "tabela": "Zorunluluk ve Parasızlık",
-     "aciklama": "İlkokulların birinci sınıflarına o yılın 31 Aralık tarihinde 72 ayını dolduran çocukların kaydı yapılır. Erken başlama ve erteleme yönetmelikle düzenlenir.",
-     "yanlisNeden": "60 ay okul öncesi için konuşulan bir yaştır.",
-     "anlat": [
-      "**Zorunluluk ve Parasızlık**\n\n• **Okula başlama yaşı:** İlkokula kayıt **ay esasına** göre yapılır; kayıt yılının eylül ayı sonunda **69 ayını dolduran** çocuklar ilkokula kayıt edilir. **66, 67 ve 68 aylık** çocuklar velinin yazılı isteğiyle kayıt yaptırabilir (ayrıntılar ilgili yönetmelikte). **222 md. 3** (2019, 7180 sayılı Kanun) aynı kuralı başka biçimde yazar: o yılın **31 Aralık** tarihinde **72 ayını** dolduran çocuklar kaydedilir. Eylül sonunda 69 ay ile 31 Aralıkta 72 ay **aynı çocuktur**; ikisi de doğrudur."
-     ]
+     "tabela": "Madde 42",
+     "aciklama": "Eğitim hakkı md. 42'dedir.",
+     "yanlisNeden": "Md. 74 dilekçedir."
+    },
+    {
+     "id": "a6",
+     "olay": "İlköğretim kaç kademedir?",
+     "soru": "",
+     "dogru": "İki: 4 yıllık ilkokul ve 4 yıllık ortaokul",
+     "yanlis": "Tek: 8 yıllık kesintisiz",
+     "dogruSolda": true,
+     "tabela": "İki: 4 yıllık ilkokul ve 4",
+     "aciklama": "6287 ile 4+4 oldu.",
+     "yanlisNeden": "Kesintisiz 8 yıl eski düzendir."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Zorunluluk ve Parasızlık (2)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "yas",
+   "ad": "İlköğretim çağı ve kayıt yaşı yolu",
+   "alt": "69 ay, 72 ay",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q14",
-     "olay": "Bir veli, çocuğunun ilkokul birinci sınıfa kaydı için okul müdürlüğüne başvurmuştur.",
-     "soru": "İlkokul birinci sınıfa kayıtta esas alınan temel ölçüt hangisidir?",
-     "dogru": "Eylül sonu itibarıyla 69 ayını doldurmak",
-     "yanlis": "Eylül sonu itibarıyla 66 ayını doldurmak",
-     "dogruSolda": false,
-     "tabela": "Zorunluluk ve Parasızlık",
-     "aciklama": "Kayıt takvim yılına değil ay esasına göre yapılır; 69 ayını dolduran kaydedilir, 66-68 aylık çocuklar velinin yazılı isteğiyle kaydedilebilir.",
-     "yanlisNeden": "İstisna kural yapıldı: 66 ay, veli isteğiyle kayıtta alt sınırdır."
-    },
-    {
-     "id": "q19",
-     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 7180 sayılı Kanun'la 2019 yılında değiştirilen 3. maddesine göre ilkokula aşağıdaki çocuklardan hangileri kaydedilir?",
+     "id": "y1",
+     "olay": "Eylül sonunda kaç ayını dolduran çocuk ilkokula kaydedilir?",
      "soru": "",
-     "dogru": "O yılın 31 Aralık tarihinde 72 ayını dolduranlar",
-     "yanlis": "O yılın 31 Aralık tarihinde 60 ayını dolduranlar",
+     "dogru": "69 ay",
+     "yanlis": "72 ay",
      "dogruSolda": false,
-     "tabela": "Zorunluluk ve Parasızlık",
-     "aciklama": "Kanundaki \"31 Aralık-72 ay\" ile yönetmelikteki \"eylül sonu-69 ay\" ölçütü karıştırılır. İkisi aynı çocuğu tarif eder; kanun 31 Aralıkta 72 ayı söyler.",
-     "yanlisNeden": "Ay değiştirildi: 60 ay okul öncesine denk gelir."
-    },
-    {
-     "id": "q21",
-     "olay": "Kayıt yılının 31 Aralık tarihinde 72 ayını dolduran bir çocuk için hangisi doğrudur?",
-     "soru": "",
-     "dogru": "İlkokula kaydı yapılır",
-     "yanlis": "Kaydı ancak rapor ile yapılabilir",
-     "dogruSolda": true,
-     "tabela": "İlkokula kaydı yapılır",
-     "aciklama": "222 md. 3'e göre 31 Aralıkta 72 ayını dolduran çocuk kaydedilir; bu, eylül sonunda 69 ay ile aynı çocuktur."
-    },
-    {
-     "id": "q25",
-     "olay": "Yönetmeliğe göre kayıt yılının eylül ayı sonunda 67 aylık olan bir çocukla ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Velinin yazılı isteğiyle ilkokula kaydı yapılabilir",
-     "yanlis": "İlkokula kaydı zorunlu olarak yapılır",
-     "dogruSolda": false,
-     "tabela": "Zorunluluk ve Parasızlık",
-     "aciklama": "Eylül sonunda 69 ayını dolduran zorunlu kayıt edilir; 66, 67 ve 68 aylık çocuklar velinin yazılı isteğiyle kaydedilebilir.",
-     "yanlisNeden": "Zorunlu kayıt 69 aydan itibarendir."
-    },
-    {
-     "id": "q03",
-     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu'nda ilköğretim kurumları, mecburi ve isteğe bağlı olmak üzere ikiye ayrılmıştır.",
-     "soru": "Hangisi bu Kanun'a göre isteğe bağlı ilköğretim kurumlarındandır?",
-     "dogru": "Okul öncesi eğitim kurumları",
-     "yanlis": "Yatılı ilköğretim okulları",
-     "dogruSolda": false,
-     "tabela": "Okul öncesi eğitim kurumları",
-     "aciklama": "Okul öncesi eğitim kurumları ile tamamlayıcı sınıflar ve kurslar isteğe bağlı kurumlardır. Diğerleri zorunlu ilköğretim kurumlarıdır.",
-     "yanlisNeden": "Yatılı ilköğretim okulları mecburidir.",
+     "tabela": "69 ay",
+     "aciklama": "Eylül sonunda 69 ay esastır.",
+     "yanlisNeden": "72 ay 31 Aralık ölçüsüdür.",
      "anlat": [
-      "**Zorunluluk ve Parasızlık**\n\n**Dikkat** Okula başlama yaşıyla ilgili ay sınırları (66-69 ay) **ilgili yönetmelikle** belirlenir ve zaman zaman değiştirilir. Sınav öncesi **Okul Öncesi Eğitim ve İlköğretim Kurumları Yönetmeliği**'nin güncel hâline bakılmalıdır.\n**Öğretim yılı:** Okulda derslerin başlamasından **bir hafta önceki** tarihten son sınıf sınavlarının bittiği güne kadar geçen süredir."
+      "• **İlköğretim çağı:** **6 yaşını bitirdiği** yılın **eylül ayı sonundan** başlar; **14 yaşını bitirip 15 yaşına girdiği** öğretim yılı sonunda biter.\n• **Kayıt:** **ay esasına** göre; kayıt yılının **eylül sonunda 69 ayını** dolduran çocuk ilkokula kaydedilir.\n• **66, 67 ve 68 aylık** çocuklar **velinin yazılı isteğiyle** kayıt yaptırabilir.\n• **222 md. 3** (2019, **7180 sayılı Kanun**): o yılın **31 Aralık**'ında **72 ayını** dolduran çocuk kaydedilir. Eylül sonunda 69 ay ile 31 Aralıkta 72 ay **aynı çocuktur**; ikisi de doğrudur.",
+      "**Dikkat:** ay sınırları **ilgili yönetmelikle** belirlenir ve değişebilir; sınav öncesi **Okul Öncesi Eğitim ve İlköğretim Kurumları Yönetmeliği**'nin güncel hâline bakılmalıdır.\n\n**Öğretim yılı:** derslerin başlamasından **bir hafta önceki** tarihten **son sınıf sınavlarının bittiği** güne kadar geçen süre."
      ]
     },
     {
-     "id": "q04",
-     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre bir öğretim yılı aşağıdaki sürelerden hangisini kapsar?",
+     "id": "y2",
+     "olay": "222 md. 3'e göre hangi tarihte 72 ayını dolduran çocuk kaydedilir?",
      "soru": "",
-     "dogru": "Derslerin başlamasından bir hafta önceki tarihten son sınıf sınavlarının bittiği güne kadar",
-     "yanlis": "Derslerin başladığı günden kesildiği güne kadar",
+     "dogru": "O yılın 31 Aralık'ında",
+     "yanlis": "O yılın eylül sonunda",
      "dogruSolda": true,
-     "tabela": "Zorunluluk ve Parasızlık",
-     "aciklama": "Bir öğretim yılı, okulda derslerin başlamasından bir hafta önceki tarihten son sınıf sınavlarının bittiği güne kadarki süredir.",
-     "yanlisNeden": "Bu ders yılının tanımına yakındır."
+     "tabela": "O yılın 31 Aralık'ında",
+     "aciklama": "72 ay 31 Aralık'a göredir.",
+     "yanlisNeden": "Eylül sonu 69 aydır."
+    },
+    {
+     "id": "y3",
+     "olay": "Velinin yazılı isteğiyle kaç aylık çocuklar kayıt yaptırabilir?",
+     "soru": "",
+     "dogru": "66, 67 ve 68 aylık",
+     "yanlis": "60-65 aylık",
+     "dogruSolda": false,
+     "tabela": "66, 67 ve 68 aylık",
+     "aciklama": "Veli isteğiyle 66-68 ay.",
+     "yanlisNeden": "60-65 yanlıştır."
+    },
+    {
+     "id": "y4",
+     "olay": "İlköğretim çağı ne zaman başlar?",
+     "soru": "",
+     "dogru": "6 yaşını bitirdiği yılın eylül sonundan",
+     "yanlis": "7 yaşını bitirdiği yılın başından",
+     "dogruSolda": true,
+     "tabela": "6 yaşını bitirdiği yılın",
+     "aciklama": "Çağ 6 yaşın bitiminden başlar.",
+     "yanlisNeden": "7 yaş yanlıştır."
+    },
+    {
+     "id": "y5",
+     "olay": "İlköğretim çağı ne zaman biter?",
+     "soru": "",
+     "dogru": "14 yaşını bitirip 15'e girdiği öğretim yılı sonunda",
+     "yanlis": "18 yaşını doldurunca",
+     "dogruSolda": false,
+     "tabela": "14 yaşını bitirip 15'e",
+     "aciklama": "Çağ 14 yaş sonunda biter.",
+     "yanlisNeden": "18 yaş zorunlu eğitimin tümü için yanlış ölçüdür."
+    },
+    {
+     "id": "y6",
+     "olay": "222 md. 3'teki 72 ay kuralı hangi kanunla geldi?",
+     "soru": "",
+     "dogru": "7180 sayılı Kanun (2019)",
+     "yanlis": "6287 sayılı Kanun (2012)",
+     "dogruSolda": true,
+     "tabela": "7180 sayılı Kanun (2019)",
+     "aciklama": "72 ay 7180 ile geldi.",
+     "yanlisNeden": "6287 4+4'tür."
+    },
+    {
+     "id": "y7",
+     "olay": "Eylül sonunda 69 ay ile 31 Aralıkta 72 ay kuralları çelişir mi?",
+     "soru": "",
+     "dogru": "Hayır, aynı çocuğu tarif eder",
+     "yanlis": "Evet, biri yürürlükten kalkmıştır",
+     "dogruSolda": false,
+     "tabela": "Hayır, aynı çocuğu tarif",
+     "aciklama": "İkisi aynı çocuktur.",
+     "yanlisNeden": "Çelişki yoktur."
+    },
+    {
+     "id": "y8",
+     "olay": "Kayıt yaşı ay sınırları nerede belirlenir?",
+     "soru": "",
+     "dogru": "İlgili yönetmelikte",
+     "yanlis": "Anayasada",
+     "dogruSolda": true,
+     "tabela": "İlgili yönetmelikte",
+     "aciklama": "Ay sınırları yönetmeliktedir.",
+     "yanlisNeden": "Anayasada yoktur."
+    },
+    {
+     "id": "y9",
+     "olay": "Öğretim yılı ne zaman başlar?",
+     "soru": "",
+     "dogru": "Derslerin başlamasından bir hafta önce",
+     "yanlis": "Derslerin başladığı gün",
+     "dogruSolda": false,
+     "tabela": "Derslerin başlamasından bir",
+     "aciklama": "Öğretim yılı derslerden bir hafta önce başlar.",
+     "yanlisNeden": "Ders başlangıcı tuzaktır."
+    },
+    {
+     "id": "y10",
+     "olay": "Öğretim yılı ne zaman biter?",
+     "soru": "",
+     "dogru": "Son sınıf sınavlarının bittiği gün",
+     "yanlis": "Karne günü",
+     "dogruSolda": false,
+     "tabela": "Son sınıf sınavlarının",
+     "aciklama": "Bitiş son sınıf sınavlarının bitimidir.",
+     "yanlisNeden": "Karne günü tuzaktır."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Eylül sonunda 67 aylık olan çocuğun velisi kayıt istiyor.",
+   "soru": "Ne yapılır?",
+   "dogru": "Velinin yazılı isteğiyle kayıt yapılabilir",
+   "yanlis": "Kayıt yapılamaz",
+   "dogruSolda": true,
+   "tabela": "Velinin yazılı isteğiyle",
+   "aciklama": "66-68 ay veli isteğiyle kaydedilir.",
+   "yanlisNeden": "Kayıt engeli yoktur."
+  },
+  {
+   "id": "x2",
+   "olay": "Bir öğretmen \"Zorunlu ilköğretimi 1739 ayrıntılı düzenler\" dedi.",
+   "soru": "Doğru mu?",
+   "dogru": "Hayır, ayrıntı 222'dedir",
+   "yanlis": "Evet",
+   "dogruSolda": false,
+   "tabela": "Hayır, ayrıntı 222'dedir",
+   "aciklama": "1739 genel çerçeve, 222 uygulamadır.",
+   "yanlisNeden": "1739 ayrıntı vermez."
+  },
+  {
+   "id": "x3",
+   "olay": "Eylül sonunda 69 aylık bir çocuk var.",
+   "soru": "Kaydı nasıl olur?",
+   "dogru": "Kayıt yapılır (zorunlu)",
+   "yanlis": "Velinin isteğine bırakılır",
+   "dogruSolda": true,
+   "tabela": "Kayıt yapılır (zorunlu)",
+   "aciklama": "69 ay dolan çocuk kaydedilir.",
+   "yanlisNeden": "Veli isteği 66-68 ay içindir."
+  },
+  {
+   "id": "x4",
+   "olay": "Özel bir okul ücret alıyor; veli \"ilköğretim parasız değil mi\" diye soruyor.",
+   "soru": "Doğru cevap nedir?",
+   "dogru": "Parasızlık Devlet okulları içindir",
+   "yanlis": "Tüm okullarda parasızdır",
+   "dogruSolda": false,
+   "tabela": "Parasızlık Devlet okulları",
+   "aciklama": "Parasızlık Devlet okullarındadır.",
+   "yanlisNeden": "Özel okul kapsamda değildir."
+  },
   {
    "id": "e-1n59vjw",
    "olay": "222 sayılı İlköğretim ve Eğitim Kanunu ne zaman kabul edildi?",

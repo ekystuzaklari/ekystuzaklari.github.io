@@ -1,459 +1,718 @@
 {
  "konu": "mev-b38",
  "ad": "Anayasa: Kişinin Hakları ve Ödevleri",
- "alt": "28 anlatım, 32 çatal.",
+ "alt": "Anayasa'da kişinin hakları ve ödevleri: hak grupları, genel hükümler, md. 17-40.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Hakların üç grubu",
-   "alt": "Genel hükümler (md. 12-16)",
+   "id": "kisa",
+   "ad": "Kısa yol: 17-41-66",
+   "alt": "Hakların üç grubu",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "Hangisi 1982 Anayasası'nda \"kişinin hakları ve ödevleri\" bölümünde yer alır?",
+     "id": "k1",
+     "olay": "Kişinin hakları Anayasa'nın hangi maddeleri arasındadır?",
      "soru": "",
-     "dogru": "Mülkiyet hakkı",
-     "yanlis": "Konut hakkı",
+     "dogru": "Md. 17-40",
+     "yanlis": "Md. 41-65",
      "dogruSolda": false,
-     "tabela": "Mülkiyet hakkı",
-     "aciklama": "Mülkiyet hakkı md. 35'te, kişinin hakları arasındadır. Sendika, eğitim, sosyal güvenlik ve konut hakkı sosyal ve ekonomik haklardır.",
-     "yanlisNeden": "Konut hakkı sosyal ve ekonomik haktır; konut dokunulmazlığı ise kişi hakkıdır.",
+     "tabela": "Md. 17-40",
+     "aciklama": "Kişinin hakları 17-40'tır.",
+     "yanlisNeden": "41-65 sosyal haklardır.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Anayasa hakları üç gruba ayırır: kişinin hakları (md. 17-40), sosyal ve ekonomik haklar (md. 41-65), siyasi haklar (md. 66-74); bu bölüm birinci grubu, yani kişiyi devlete karşı koruyan hakları anlatır.",
-      "**Hakların üç grubu**\n\n• **Kişinin hakları ve ödevleri**: Maddeler: md. 17-40; Ne korur?: Kişiyi devlete karşı korur (negatif statü); Örnek: Konut dokunulmazlığı, basın, dernek, mülkiyet\n• **Sosyal ve ekonomik haklar ve ödevler**: Maddeler: md. 41-65; Ne korur?: Devletten hizmet ve koruma ister (pozitif statü); Örnek: Eğitim, sendika, sağlık, konut",
-      "**Hakların üç grubu**\n\n• **Siyasi haklar ve ödevler**: Maddeler: md. 66-74; Ne korur?: Yönetime katılmayı sağlar (aktif statü); Örnek: Seçme-seçilme, parti, kamu hizmetine girme\nSakın düşme: **Mülkiyet hakkı** (md. 35) kişinin haklarındadır, sosyal haklarda değil. **Sendika** (md. 51) ve **eğitim** (md. 42) ise sosyal ve ekonomik haklardadır."
+      "Anayasa hakları üç gruba ayırır:\n• **Kişinin hakları ve ödevleri (md. 17-40):** kişiyi devlete karşı korur (**negatif statü**). Örnek: konut dokunulmazlığı, basın, dernek, mülkiyet.\n• **Sosyal ve ekonomik haklar ve ödevler (md. 41-65):** devletten hizmet ve koruma ister (**pozitif statü**). Örnek: eğitim, sendika, sağlık, konut.\n• **Siyasi haklar ve ödevler (md. 66-74):** yönetime katılmayı sağlar (**aktif statü**). Örnek: seçme-seçilme, parti, kamu hizmetine girme.\n\nSakın düşme: **mülkiyet** (md. 35) kişinin haklarındadır; **sendika** (md. 51) ve **eğitim** (md. 42) sosyal ve ekonomik haklardadır.\n\n**Zihin kodu \"17-41-66\":** 17'de kişi, 41'de sosyal, 66'da siyasi başlar."
      ]
     },
     {
-     "id": "q14",
-     "olay": "Hangisi 1982 Anayasası'na göre kişinin hakları ve ödevleri arasında yer almaz?",
+     "id": "k2",
+     "olay": "Mülkiyet hakkı hangi gruptadır?",
      "soru": "",
-     "dogru": "Sendika kurma hakkı",
-     "yanlis": "Dernek kurma hürriyeti",
-     "dogruSolda": false,
-     "tabela": "Sendika kurma hakkı",
-     "aciklama": "Sendika kurma hakkı (md. 51) sosyal ve ekonomik haklardır; diğerleri kişinin haklarıdır.",
-     "yanlisNeden": "Konu benzerliği: Dernek de örgütlenmedir ama md. 33 ile kişinin haklarındadır; sendikayla karıştırılır."
-    },
-    {
-     "id": "q19",
-     "olay": "Anayasa'ya göre hangisi temel hak ve hürriyetlerin niteliklerinden biri değildir?",
-     "soru": "",
-     "dogru": "Sınırsızlık",
-     "yanlis": "Dokunulmazlık",
-     "dogruSolda": false,
-     "tabela": "Sınırsızlık",
-     "aciklama": "md. 12: Temel haklar kişiliğe bağlı, dokunulmaz, devredilmez ve vazgeçilmezdir; ancak md. 13'e göre kanunla sınırlanabilir, sınırsız değildir.",
-     "anlat": [
-      "**Genel hükümler (md. 12-16)**\n\n• **md. 12 – Niteliği:** Herkes, kişiliğine bağlı, **dokunulmaz, devredilmez, vazgeçilmez** temel hak ve hürriyetlere sahiptir. Temel haklar kişinin topluma, ailesine ve diğer kişilere karşı **ödev ve sorumluluklarını da** içerir.\n• **md. 13 – Sınırlama:** Ancak kanunla, özüne dokunmadan (bkz. Temel Hak ve Ödevler bölümü)."
-     ]
-    },
-    {
-     "id": "q23",
-     "olay": "1982 Anayasası'na göre temel hak ve hürriyetlerin sınırlanmasıyla ilgili hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Yönetmelikle de sınırlanabilir",
-     "yanlis": "Ancak kanunla sınırlanabilir",
+     "dogru": "Kişinin hakları",
+     "yanlis": "Sosyal ve ekonomik haklar",
      "dogruSolda": true,
-     "tabela": "Genel hükümler (md. 12-16)",
-     "aciklama": "Temel hak ve hürriyetler özlerine dokunulmaksızın, Anayasa'da belirtilen sebeplere bağlı olarak ve ancak kanunla sınırlanabilir; yönetmelikle sınırlanamaz.",
-     "yanlisNeden": "Kanunla sınırlama doğrudur."
+     "tabela": "Kişinin hakları",
+     "aciklama": "Mülkiyet md. 35, kişinin haklarıdır.",
+     "yanlisNeden": "Sosyal hak değildir."
     },
     {
-     "id": "q25",
-     "olay": "1982 Anayasası'nın 12. maddesinde temel hak ve hürriyetlerin niteliği düzenlenmiştir.",
-     "soru": "Bu düzenlemeye göre temel hak ve hürriyetlerle ilgili hangisi yanlıştır?",
-     "dogru": "Devredilebilir",
-     "yanlis": "Kişiliğe bağlıdır",
-     "dogruSolda": true,
-     "tabela": "Devredilebilir",
-     "aciklama": "Herkes kişiliğine bağlı, dokunulmaz, devredilmez ve vazgeçilmez temel hak ve hürriyetlere sahiptir.",
-     "yanlisNeden": "Kişiliğe bağlılık doğrudur."
-    },
-    {
-     "id": "q27",
-     "olay": "1982 Anayasası'na göre temel hak ve hürriyetler, aşağıdaki düzenleyici işlemlerin hangisiyle sınırlanabilir?",
+     "id": "k3",
+     "olay": "Eğitim hakkı hangi gruptadır?",
      "soru": "",
-     "dogru": "Ancak kanunla",
-     "yanlis": "Ancak Cumhurbaşkanlığı kararnamesiyle",
+     "dogru": "Sosyal ve ekonomik haklar",
+     "yanlis": "Kişinin hakları",
      "dogruSolda": false,
-     "tabela": "Ancak kanunla",
-     "aciklama": "CBK ve yönetmelik çeldiricidir; Anayasa md. 13'e göre temel hak ve hürriyetler ancak kanunla sınırlanabilir.",
-     "yanlisNeden": "Makam değiştirildi: \"Ancak\" kelimesi korunmuş, ama kanun yerine CBK yazılmış."
+     "tabela": "Sosyal ve ekonomik haklar",
+     "aciklama": "Eğitim md. 42, sosyal haktır.",
+     "yanlisNeden": "Kişi hakkı değildir."
+    },
+    {
+     "id": "k4",
+     "olay": "Seçme ve seçilme hakkı hangi statüdür?",
+     "soru": "",
+     "dogru": "Aktif statü (siyasi haklar)",
+     "yanlis": "Negatif statü",
+     "dogruSolda": true,
+     "tabela": "Aktif statü (siyasi haklar)",
+     "aciklama": "Yönetime katılma aktif statüdür.",
+     "yanlisNeden": "Negatif statü kişiyi korur."
+    },
+    {
+     "id": "k5",
+     "olay": "Kişiyi devlete karşı koruyan haklar hangi statüdür?",
+     "soru": "",
+     "dogru": "Negatif statü",
+     "yanlis": "Pozitif statü",
+     "dogruSolda": false,
+     "tabela": "Negatif statü",
+     "aciklama": "Koruma negatif statüdür.",
+     "yanlisNeden": "Pozitif statü devletten hizmet istemektir."
+    },
+    {
+     "id": "k6",
+     "olay": "Sendika hakkı hangi gruptadır?",
+     "soru": "",
+     "dogru": "Sosyal ve ekonomik haklar (md. 51)",
+     "yanlis": "Siyasi haklar",
+     "dogruSolda": true,
+     "tabela": "Sosyal ve ekonomik haklar",
+     "aciklama": "Sendika md. 51'dedir.",
+     "yanlisNeden": "Siyasi hak değildir."
+    },
+    {
+     "id": "k7",
+     "olay": "Siyasi haklar hangi maddeler arasındadır?",
+     "soru": "",
+     "dogru": "Md. 66-74",
+     "yanlis": "Md. 41-65",
+     "dogruSolda": false,
+     "tabela": "Md. 66-74",
+     "aciklama": "Siyasi haklar 66-74'tür.",
+     "yanlisNeden": "41-65 sosyaldir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Genel hükümler (md. 12-16)",
-   "alt": "Kişi dokunulmazlığı ve hürriyeti (md. 17-19), Özel hayat, konut ve haberleşme (md. 20-22)",
+   "id": "genel",
+   "ad": "Genel hükümler ve kişi dokunulmazlığı yolu",
+   "alt": "Md. 12-19",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q32",
-     "olay": "I. İlköğretim kız ve erkek bütün vatandaşlar için zorunludur.\nII. İlköğretim Devlet okullarında parasızdır.\nIII. Eğitim ve öğretim hürriyeti Anayasaya sadakat borcunu ortadan kaldırır.",
-     "soru": "Anayasa'nın 42. maddesine göre eğitim hakkıyla ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": true,
-     "tabela": "Genel hükümler (md. 12-16)",
-     "aciklama": "Eğitim ve öğretim hürriyeti Anayasaya sadakat borcunu ortadan kaldırmaz.",
-     "anlat": [
-      "**Genel hükümler (md. 12-16)**\n\n• **md. 14 – Kötüye kullanılamama:** Hiçbir hak, Devletin ülkesi ve milletiyle bölünmez bütünlüğünü bozmayı ve demokratik, laik Cumhuriyeti ortadan kaldırmayı amaçlayan faaliyetler biçiminde kullanılamaz.\n• **md. 15 – Durdurma:** Savaş, seferberlik, olağanüstü hâl.\n• **md. 16 – Yabancılar:** Yabancılar için temel hak ve hürriyetler, **milletlerarası hukuka uygun olarak kanunla** sınırlanabilir."
-     ]
-    },
-    {
-     "id": "q30",
-     "olay": "Anayasa'ya göre savaş, seferberlik veya olağanüstü hâllerde bile dokunulamayacak haklardan biri hangisidir?",
+     "id": "g1",
+     "olay": "Temel haklar hangi niteliktedir?",
      "soru": "",
-     "dogru": "Suç ve cezaların geçmişe yürütülmemesi",
-     "yanlis": "Toplantı ve gösteri yürüyüşü hakkı",
-     "dogruSolda": true,
-     "tabela": "Kişi dokunulmazlığı",
-     "aciklama": "Çekirdek haklar: yaşama hakkı, maddi-manevi bütünlük, düşünceyi açıklamaya zorlanamama, suç ve cezaların geçmişe yürümemesi, masumiyet karinesi.",
+     "dogru": "Dokunulmaz, devredilmez, vazgeçilmez",
+     "yanlis": "Devredilebilir, sınırsız",
+     "dogruSolda": false,
+     "tabela": "Dokunulmaz, devredilmez",
+     "aciklama": "Md. 12 bu üç niteliği sayar.",
+     "yanlisNeden": "Devredilemez.",
      "anlat": [
-      "**Kişi dokunulmazlığı ve hürriyeti (md. 17-19)**\n\n• **md. 17:** Herkes yaşama, maddi ve manevi varlığını koruma ve geliştirme hakkına sahiptir. **Tıbbi zorunluluklar ve kanunda yazılı hâller dışında** vücut bütünlüğüne dokunulamaz; rızası olmadan bilimsel ve tıbbi deneylere tabi tutulamaz. Kimseye **işkence ve eziyet** yapılamaz; insan haysiyetiyle bağdaşmayan ceza veya muamele uygulanamaz."
+      "• **Md. 12 niteliği:** temel haklar kişiliğe bağlı, **dokunulmaz, devredilmez, vazgeçilmezdir**; kişinin topluma, ailesine, diğer kişilere karşı **ödev ve sorumluluklarını da** içerir.\n• **Md. 13 sınırlama:** ancak **kanunla**, **özüne dokunmadan**.\n• **Md. 14 kötüye kullanılamama:** hiçbir hak bölünmez bütünlüğü bozmayı ve demokratik, laik Cumhuriyeti ortadan kaldırmayı amaçlayan faaliyetle kullanılamaz.\n• **Md. 15 durdurma:** **savaş, seferberlik, olağanüstü hâl**.\n• **Md. 16 yabancılar:** **milletlerarası hukuka uygun olarak kanunla** sınırlanabilir.",
+      "• **Md. 17:** yaşama, maddi ve manevi varlığını koruma hakkı. **Tıbbi zorunluluklar ve kanunda yazılı hâller dışında** vücut bütünlüğüne dokunulamaz; **rızası olmadan** bilimsel ve tıbbi deneye tabi tutulamaz; **işkence ve eziyet** yapılamaz.\n• **Md. 18 zorla çalıştırma yasağı:** **angarya yasaktır**. Zorla çalıştırma **sayılmayanlar**: hükümlü/tutuklu kanuni çalıştırma, olağanüstü hâlde istenen hizmetler, **vatandaşlık ödevi** niteliğindeki beden ve fikir çalışmaları.\n• **Md. 19 kişi hürriyeti:** yakalanan veya tutuklanan, en yakın mahkemeye gönderilme süresi hariç **en geç 48 saat**, **toplu suçlarda en çok 4 gün** içinde hâkim önüne çıkarılır; durum **yakınlarına derhâl** bildirilir."
      ]
     },
     {
-     "id": "q10",
-     "olay": "Anayasa'ya göre hangisi zorla çalıştırma sayılmaz?",
+     "id": "g2",
+     "olay": "Temel haklar ödev de içerir mi?",
      "soru": "",
-     "dogru": "Hükümlülük süresince kanuni çalıştırma",
-     "yanlis": "Öğrencinin okul bahçesinde zorla çalıştırılması",
+     "dogru": "Evet, topluma, ailesine ve diğer kişilere karşı",
+     "yanlis": "Hayır, yalnız haktır",
      "dogruSolda": true,
-     "tabela": "Kişi dokunulmazlığı",
-     "aciklama": "md. 18'e göre hükümlülük veya tutukluluk süresince kanuni çalıştırmalar zorla çalıştırma sayılmaz; angarya ise yasaktır.",
-     "yanlisNeden": "Öğrenciyi zorla çalıştırmak yasaktır.",
-     "anlat": [
-      "**Kişi dokunulmazlığı ve hürriyeti (md. 17-19)**\n\n• **md. 18 – Zorla çalıştırma yasağı:** Hiç kimse zorla çalıştırılamaz; **angarya yasaktır**. Şunlar zorla çalıştırma **sayılmaz**: hükümlülük veya tutukluluk süresince kanuni çalıştırmalar, olağanüstü hâllerde vatandaşlardan istenecek hizmetler, ülke ihtiyaçlarının zorunlu kıldığı alanlarda **vatandaşlık ödevi** niteliğindeki beden ve fikir çalışmaları."
-     ]
+     "tabela": "Evet, topluma, ailesine",
+     "aciklama": "Md. 12 ödevleri de içerir.",
+     "yanlisNeden": "Yalnız hak eksiktir."
     },
     {
-     "id": "q02",
-     "olay": "1982 Anayasası'na göre toplu olarak işlenen suçlarda yakalanan kişi, yol süresi hariç en geç ne kadar süre içinde hâkim önüne çıkarılır?",
+     "id": "g3",
+     "olay": "Temel haklar nasıl sınırlanabilir?",
+     "soru": "",
+     "dogru": "Ancak kanunla, özüne dokunmadan",
+     "yanlis": "Yönetmelikle",
+     "dogruSolda": false,
+     "tabela": "Ancak kanunla, özüne",
+     "aciklama": "Sınırlama kanunladır.",
+     "yanlisNeden": "Yönetmelik yetmez."
+    },
+    {
+     "id": "g4",
+     "olay": "Temel hakların kullanımı hangi durumlarda durdurulabilir?",
+     "soru": "",
+     "dogru": "Savaş, seferberlik, olağanüstü hâl",
+     "yanlis": "Seçim dönemlerinde",
+     "dogruSolda": true,
+     "tabela": "Savaş, seferberlik",
+     "aciklama": "Md. 15 bu üç durumu sayar.",
+     "yanlisNeden": "Seçim dönemi sayılmaz."
+    },
+    {
+     "id": "g5",
+     "olay": "Yabancıların hakları nasıl sınırlanabilir?",
+     "soru": "",
+     "dogru": "Milletlerarası hukuka uygun olarak kanunla",
+     "yanlis": "Valilik kararıyla",
+     "dogruSolda": false,
+     "tabela": "Milletlerarası hukuka uygun",
+     "aciklama": "Md. 16 kanunla sınırlamayı öngörür.",
+     "yanlisNeden": "Valilik değildir."
+    },
+    {
+     "id": "g6",
+     "olay": "Vücut bütünlüğüne hangi durumlarda dokunulabilir?",
+     "soru": "",
+     "dogru": "Tıbbi zorunluluklar ve kanunda yazılı hâller",
+     "yanlis": "Okul yönetiminin kararıyla",
+     "dogruSolda": true,
+     "tabela": "Tıbbi zorunluluklar",
+     "aciklama": "Yalnız tıbbi zorunluluk ve kanun hâlleri.",
+     "yanlisNeden": "Okul kararı değildir."
+    },
+    {
+     "id": "g7",
+     "olay": "Hükümlünün kanuni çalıştırılması zorla çalıştırma sayılır mı?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Md. 18 bunu zorla çalıştırma saymaz.",
+     "yanlisNeden": "Angarya değildir."
+    },
+    {
+     "id": "g8",
+     "olay": "Yakalanan kişi tek kişilik suçta en geç kaç saatte hâkim önüne çıkarılır?",
+     "soru": "",
+     "dogru": "48 saat",
+     "yanlis": "24 saat",
+     "dogruSolda": true,
+     "tabela": "48 saat",
+     "aciklama": "Tek kişide 48 saattir.",
+     "yanlisNeden": "24 saat konut-haberleşmede hâkime sunma süresidir."
+    },
+    {
+     "id": "g9",
+     "olay": "Toplu suçlarda gözaltı en çok kaç gündür?",
      "soru": "",
      "dogru": "4 gün",
-     "yanlis": "24 saat",
+     "yanlis": "2 gün",
      "dogruSolda": false,
      "tabela": "4 gün",
-     "aciklama": "Yakalanan kişi en geç 48 saat, toplu suçlarda en çok 4 gün içinde hâkim önüne çıkarılır.",
-     "yanlisNeden": "24 saat arama kararının hâkime sunulma süresidir.",
+     "aciklama": "Toplu suçta 4 gündür.",
+     "yanlisNeden": "2 gün 48 saattir."
+    },
+    {
+     "id": "g10",
+     "olay": "Yakalanan kişinin durumu kime bildirilir?",
+     "soru": "",
+     "dogru": "Yakınlarına derhâl",
+     "yanlis": "Yalnız savcıya",
+     "dogruSolda": false,
+     "tabela": "Yakınlarına derhâl",
+     "aciklama": "Yakınlarına derhâl bildirilir.",
+     "yanlisNeden": "Yalnız savcı eksiktir."
+    },
+    {
+     "id": "g11",
+     "olay": "Angarya Anayasa'da nasıl düzenlenir?",
+     "soru": "",
+     "dogru": "Yasaktır",
+     "yanlis": "Olağanüstü hâlde serbesttir",
+     "dogruSolda": true,
+     "tabela": "Yasaktır",
+     "aciklama": "Angarya yasaktır.",
+     "yanlisNeden": "Olağanüstü hizmet angarya sayılmaz ama angarya serbest değildir."
+    },
+    {
+     "id": "g12",
+     "olay": "Rızası olmadan bir kişi tıbbi deneye tabi tutulabilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet, bilimsel amaçla",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Rıza şarttır.",
+     "yanlisNeden": "Bilim amacı yetmez."
+    },
+    {
+     "id": "g13",
+     "olay": "Hangi faaliyet için hakların kullanılması yasaktır (md. 14)?",
+     "soru": "",
+     "dogru": "Bölünmez bütünlüğü bozmayı amaçlayan",
+     "yanlis": "Kanuna uygun toplantı",
+     "dogruSolda": true,
+     "tabela": "Bölünmez bütünlüğü bozmayı",
+     "aciklama": "Md. 14 kötüye kullanımı yasaklar.",
+     "yanlisNeden": "Kanuna uygun toplantı serbesttir."
+    }
+   ]
+  },
+  {
+   "id": "ozel",
+   "ad": "Özel hayat, konut, düşünce ve basın yolu",
+   "alt": "Md. 20-32",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "o1",
+     "olay": "Konuta girmek için kural olarak ne gerekir?",
+     "soru": "",
+     "dogru": "Hâkim kararı",
+     "yanlis": "Muhtarın izni",
+     "dogruSolda": false,
+     "tabela": "Hâkim kararı",
+     "aciklama": "Konuta hâkim kararıyla girilir.",
+     "yanlisNeden": "Muhtar izni değildir.",
      "anlat": [
-      "**Kişi dokunulmazlığı ve hürriyeti (md. 17-19)**\n\n• **md. 19 – Kişi hürriyeti ve güvenliği:** Yakalanan veya tutuklanan kişi, yakalama yerine en yakın mahkemeye gönderilme süresi hariç **en geç 48 saat**, toplu suçlarda **en çok 4 gün** içinde hâkim önüne çıkarılır. Yakalanan kişinin durumu **yakınlarına derhâl** bildirilir.\nBak hocam: **48 saat** tek kişilik suçta, **4 gün** toplu suçta. Konut ve haberleşmedeki **24 saat / 48 saat** ise başka bir saattir; karıştırma."
+      "• **Md. 20:** özel hayatın gizliliği ve kişisel verilerin korunması.\n• **Md. 21 konut dokunulmazlığı:** **hâkim kararı** ya da gecikmede sakınca varsa yetkili merciin **yazılı emri** olmadıkça girilemez, aranamaz, el konamaz. Karar **24 saat** içinde hâkime sunulur; hâkim **48 saat** içinde açıklar, yoksa el koyma kalkar.\n• **Md. 22 haberleşme:** **gizliliği esastır**; aynı **24 saat / 48 saat** düzeni.\n• **Md. 23 yerleşme ve seyahat:** kanunla sınırlanabilir; yurt dışına çıkış ancak suç soruşturması/kovuşturması nedeniyle **hâkim kararıyla**. **Vatandaş sınır dışı edilemez**.\n• **Md. 24:** din ve vicdan hürriyeti; **din kültürü ve ahlak öğretimi zorunlu ders**.\n• **Md. 25:** kimse düşüncesinden dolayı **kınanamaz, suçlanamaz**; açıklamaya **zorlanamaz**.\n• **Md. 26:** düşünceyi açıklama ve yayma.\n• **Md. 27 bilim ve sanat:** serbestçe öğrenme, öğretme, araştırma; ama **yayma hakkı** Anayasanın **1, 2 ve 3. maddelerini** değiştirmek amacıyla kullanılamaz.",
+      "• **Md. 28:** basın hürdür, **sansür edilemez**; basımevi kurmak izne ve **mali teminata** bağlanamaz. Dağıtımın önlenmesi hâkim kararıyla; acelede yetkili merci, hâkim **48 saatte** onaylamazsa yok sayılır.\n• **Md. 29:** süreli ve süresiz yayın **önceden izne** ve **mali teminata** bağlanamaz.\n• **Md. 30:** kanuna uygun basımevi suç aleti gerekçesiyle **zapt ve müsadere edilemez**.\n• **Md. 31:** kişiler ve partiler **basın dışı kitle iletişim araçlarından** yararlanır.\n• **Md. 32 düzeltme ve cevap hakkı:** şeref ve haysiyete dokunan veya gerçeğe aykırı yayında; yayımlanmazsa hâkim **başvurudan en geç 7 gün** içinde karar verir.\n\nBak hocam: **48 saat** gözaltı tek kişi, **4 gün** toplu suç. Konut ve haberleşmede **24 saat** hâkime sunma, **48 saat** karar."
      ]
     },
     {
-     "id": "q15",
-     "olay": "1982 Anayasası'na göre yakalanan kişi, toplu suçlarda en geç ne kadar sürede hâkim önüne çıkarılır?",
+     "id": "o2",
+     "olay": "Yetkili merciin konut araması kararı kaç saatte hâkime sunulur?",
      "soru": "",
-     "dogru": "4 gün",
-     "yanlis": "7 gün",
-     "dogruSolda": true,
-     "tabela": "4 gün",
-     "aciklama": "48 saat tek kişilik suçlar içindir; toplu suçlarda süre en çok 4 gündür.",
-     "yanlisNeden": "Başka kural: 7 gün düzeltme ve cevap hakkında hâkimin karar süresidir."
-    },
-    {
-     "id": "q03",
-     "olay": "Gecikmesinde sakınca bulunan hâlde kanunla yetkili kılınmış merciin yazılı emriyle konutta arama yapılmıştır.",
-     "soru": "Bu karar en geç ne kadar sürede görevli hâkimin onayına sunulmalıdır?",
      "dogru": "24 saat",
      "yanlis": "48 saat",
      "dogruSolda": true,
      "tabela": "24 saat",
-     "aciklama": "Yetkili merci kararı 24 saat içinde hâkimin onayına sunulur; hâkim kararını el koymadan itibaren 48 saat içinde açıklar.",
-     "yanlisNeden": "48 saat hâkimin karar süresidir.",
-     "anlat": [
-      "**Özel hayat, konut ve haberleşme (md. 20-22)**\n\n• **md. 20:** Özel hayatın gizliliği ve kişisel verilerin korunması (bkz. Temel Hak ve Ödevler).",
-      "**Özel hayat, konut ve haberleşme (md. 20-22)**\n\n• **md. 21 – Konut dokunulmazlığı:** Kimsenin konutuna dokunulamaz. **Hâkim kararı** olmadıkça ya da gecikmesinde sakınca bulunan hâlde kanunla yetkili kılınmış merciin **yazılı emri** olmadıkça konuta girilemez, arama yapılamaz, eşyaya el konulamaz. Yetkili merciin kararı **24 saat** içinde hâkimin onayına sunulur; hâkim kararını el koymadan itibaren **48 saat** içinde açıklar, aksi hâlde el koyma kendiliğinden kalkar."
-     ]
+     "aciklama": "Sunma süresi 24 saattir.",
+     "yanlisNeden": "48 saat hâkimin karar süresidir."
     },
     {
-     "id": "q21",
-     "olay": "Anayasa'ya göre aşağıdaki hürriyetlerden hangisinde, gecikmesinde sakınca bulunan hâlde yetkili merciin kararı 24 saat içinde hâkimin onayına sunulur?\nI. Konut dokunulmazlığı\nII. Haberleşme hürriyeti",
-     "soru": "III. Dernek kurma hürriyeti",
-     "dogru": "I, II ve III",
-     "yanlis": "II ve III",
-     "dogruSolda": false,
-     "tabela": "Özel hayat, konut",
-     "aciklama": "Konut (md. 21), haberleşme (md. 22) ve dernek (md. 33) hürriyetlerinde yetkili merci kararı 24 saatte hâkime sunulur, hâkim 48 saatte açıklar."
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Özel hayat, konut ve haberleşme (md. 20-22)",
-   "alt": "Yerleşme, düşünce, bilim ve sanat (md. 23-27), Basın hürriyeti (md. 28-32)",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q11",
-     "olay": "Vatandaşın yurt dışına çıkma hürriyeti Anayasa'ya göre hangi durumda sınırlanabilir?",
+     "id": "o3",
+     "olay": "Hâkim el koyma kararını kaç saatte açıklamazsa el koyma kalkar?",
      "soru": "",
-     "dogru": "Suç soruşturması sebebiyle hâkim kararıyla",
-     "yanlis": "Valinin kararıyla her zaman",
-     "dogruSolda": true,
-     "tabela": "Yerleşme, düşünce, bilim",
-     "aciklama": "md. 23: Vatandaşın yurt dışına çıkma hürriyeti, ancak suç soruşturması veya kovuşturması sebebiyle hâkim kararına bağlı olarak sınırlanabilir.",
-     "yanlisNeden": "Vali kararıyla sınırlanamaz.",
-     "anlat": [
-      "**Özel hayat, konut ve haberleşme (md. 20-22)**\n\n• **md. 22 – Haberleşme hürriyeti:** Herkes haberleşme hürriyetine sahiptir; haberleşmenin **gizliliği esastır**. Engelleme ve gizliliğe dokunma da aynı hâkim kararı / yazılı emir ve **24 saat / 48 saat** düzenine bağlıdır.",
-      "**Yerleşme, düşünce, bilim ve sanat (md. 23-27)**\n\n• **md. 23 – Yerleşme ve seyahat:** Kanunla sınırlanabilir. Vatandaşın yurt dışına çıkma hürriyeti, ancak suç soruşturması veya kovuşturması sebebiyle **hâkim kararına** bağlı olarak sınırlanabilir. **Vatandaş sınır dışı edilemez** ve yurda girme hakkından yoksun bırakılamaz.\n• **md. 24:** Din ve vicdan hürriyeti; din kültürü ve ahlak öğretimi zorunlu ders."
-     ]
+     "dogru": "48 saat",
+     "yanlis": "24 saat",
+     "dogruSolda": false,
+     "tabela": "48 saat",
+     "aciklama": "Hâkim 48 saatte açıklar.",
+     "yanlisNeden": "24 saat sunma süresidir."
     },
     {
-     "id": "q26",
-     "olay": "1982 Anayasası'na göre din kültürü ve ahlak öğretimi, ilk ve ortaöğretim kurumlarında okutulan derslerden biridir.",
-     "soru": "Bu dersin niteliği hangisidir?",
+     "id": "o4",
+     "olay": "Vatandaş sınır dışı edilebilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet, mahkeme kararıyla",
+     "dogruSolda": true,
+     "tabela": "Hayır",
+     "aciklama": "Vatandaş sınır dışı edilemez.",
+     "yanlisNeden": "Mahkeme kararı da yetmez."
+    },
+    {
+     "id": "o5",
+     "olay": "Vatandaşın yurt dışına çıkışı hangi durumda sınırlanabilir?",
+     "soru": "",
+     "dogru": "Suç soruşturması veya kovuşturması nedeniyle hâkim kararıyla",
+     "yanlis": "Valilik kararıyla",
+     "dogruSolda": false,
+     "tabela": "Suç soruşturması",
+     "aciklama": "Sınırlama hâkim kararıyladır.",
+     "yanlisNeden": "Valilik değildir."
+    },
+    {
+     "id": "o6",
+     "olay": "Bilim ve sanatı yayma hakkı hangi amaçla kullanılamaz?",
+     "soru": "",
+     "dogru": "Anayasanın 1, 2 ve 3. maddelerini değiştirmek",
+     "yanlis": "Yeni bir kuram önermek",
+     "dogruSolda": true,
+     "tabela": "Anayasanın 1, 2 ve 3.",
+     "aciklama": "Yayma hakkı ilk üç maddeyi değiştirmek için kullanılamaz.",
+     "yanlisNeden": "Yeni kuram serbesttir."
+    },
+    {
+     "id": "o7",
+     "olay": "Kişi düşüncelerini açıklamaya zorlanabilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet, mahkemede",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Md. 25 zorlamayı yasaklar.",
+     "yanlisNeden": "Zorlanamaz."
+    },
+    {
+     "id": "o8",
+     "olay": "Basımevi kurmak mali teminata bağlanabilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
+     "dogruSolda": true,
+     "tabela": "Hayır",
+     "aciklama": "Md. 28 mali teminatı yasaklar.",
+     "yanlisNeden": "Bağlanamaz."
+    },
+    {
+     "id": "o9",
+     "olay": "Kanuna uygun basımevi suç aleti olduğu gerekçesiyle müsadere edilebilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Md. 30 zapt ve müsadereyi yasaklar.",
+     "yanlisNeden": "Edilemez."
+    },
+    {
+     "id": "o10",
+     "olay": "Düzeltme ve cevap yayımlanmazsa hâkim kaç günde karar verir?",
+     "soru": "",
+     "dogru": "7 gün",
+     "yanlis": "15 gün",
+     "dogruSolda": false,
+     "tabela": "7 gün",
+     "aciklama": "Hâkim 7 günde karar verir.",
+     "yanlisNeden": "15 yanlıştır."
+    },
+    {
+     "id": "o11",
+     "olay": "Basın sansür edilebilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet, olağanüstü hâlde",
+     "dogruSolda": true,
+     "tabela": "Hayır",
+     "aciklama": "Basın sansür edilemez.",
+     "yanlisNeden": "Sansür yoktur."
+    },
+    {
+     "id": "o12",
+     "olay": "Haberleşmenin gizliliği nasıldır?",
+     "soru": "",
+     "dogru": "Esastır",
+     "yanlis": "İstisnadır",
+     "dogruSolda": false,
+     "tabela": "Esastır",
+     "aciklama": "Md. 22 gizliliği esas sayar.",
+     "yanlisNeden": "İstisna değildir."
+    },
+    {
+     "id": "o13",
+     "olay": "Din kültürü ve ahlak öğretimi Anayasa'ya göre nasıldır?",
+     "soru": "",
      "dogru": "Zorunlu ders",
-     "yanlis": "Yalnız ilkokulda zorunlu ders",
-     "dogruSolda": false,
+     "yanlis": "Seçmeli ders",
+     "dogruSolda": true,
      "tabela": "Zorunlu ders",
-     "aciklama": "Anayasa md. 24'e göre din kültürü ve ahlak öğretimi ilk ve ortaöğretimde okutulan zorunlu dersler arasındadır.",
-     "yanlisNeden": "Yalnız ilkokulda değil, ortaöğretimde de zorunludur."
+     "aciklama": "Md. 24 zorunlu ders der.",
+     "yanlisNeden": "Seçmeli değildir."
     },
     {
-     "id": "q28",
-     "olay": "1982 Anayasası'nda din kültürü ve ahlak öğretiminin ilk ve ortaöğretim kurumlarında okutulan zorunlu dersler arasında yer aldığı belirtilmektedir.",
-     "soru": "Bu hüküm Anayasa'nın aşağıdaki maddelerinden hangisinde yer alır?",
-     "dogru": "24. madde",
-     "yanlis": "42. madde",
-     "dogruSolda": true,
-     "tabela": "24. madde",
-     "aciklama": "42. madde eğitim hakkını düzenler; din kültürü ve ahlak öğretimi din ve vicdan hürriyetini düzenleyen 24. maddededir.",
-     "yanlisNeden": "Konu benzerliği: 42. madde eğitim hakkıdır; \"ders\" kelimesi yüzünden seçilir."
-    },
-    {
-     "id": "q04",
-     "olay": "Anayasa'ya göre bilim ve sanatı yayma hakkı, hangisinin değiştirilmesi amacıyla kullanılamaz?",
+     "id": "o14",
+     "olay": "Süreli yayın önceden izne bağlanabilir mi?",
      "soru": "",
-     "dogru": "Anayasanın 1, 2 ve 3. maddeleri",
-     "yanlis": "Cumhurbaşkanlığı kararnameleri",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
      "dogruSolda": false,
-     "tabela": "Yerleşme, düşünce, bilim",
-     "aciklama": "md. 27: Yayma hakkı, Anayasanın 1, 2 ve 3. maddeleri hükümlerinin değiştirilmesi amacıyla kullanılamaz.",
-     "yanlisNeden": "CBK'ların değiştirilmesi bu sınırda sayılmaz.",
-     "anlat": [
-      "**Yerleşme, düşünce, bilim ve sanat (md. 23-27)**\n\n• **md. 25 – Düşünce ve kanaat hürriyeti:** Kimse düşünce ve kanaatlerinden dolayı **kınanamaz ve suçlanamaz**; düşünce ve kanaatlerini açıklamaya **zorlanamaz**.\n• **md. 26:** Düşünceyi açıklama ve yayma hürriyeti.",
-      "**Yerleşme, düşünce, bilim ve sanat (md. 23-27)**\n\n• **md. 27 – Bilim ve sanat hürriyeti:** Herkes bilim ve sanatı serbestçe öğrenme, öğretme, açıklama, yayma ve araştırma hakkına sahiptir. Ancak **yayma hakkı**, Anayasanın **1, 2 ve 3. maddelerinin** değiştirilmesi amacıyla kullanılamaz."
-     ]
+     "tabela": "Hayır",
+     "aciklama": "Md. 29 izne bağlamayı yasaklar.",
+     "yanlisNeden": "Bağlanamaz."
     },
     {
-     "id": "q12",
-     "olay": "Anayasa'ya göre süreli ve süresiz yayınla ilgili hangisi doğrudur?",
+     "id": "o15",
+     "olay": "Kişiler ve partiler hangi araçlardan yararlanma hakkına sahiptir (md. 31)?",
      "soru": "",
-     "dogru": "Önceden izin almaya ve mali teminat yatırmaya bağlanamaz",
-     "yanlis": "Mali teminat yatırılmasına bağlıdır",
+     "dogru": "Kamu tüzel kişilerinin basın dışı kitle iletişim araçları",
+     "yanlis": "Özel televizyonların reklam kuşakları",
      "dogruSolda": true,
-     "tabela": "Basın hürriyeti (md. 28-32)",
-     "aciklama": "md. 29: Süreli veya süresiz yayın önceden izin alma ve mali teminat yatırma şartına bağlanamaz.",
-     "yanlisNeden": "Mali teminat şartı konamaz.",
-     "anlat": [
-      "**Basın hürriyeti (md. 28-32)**\n\n• **md. 28**: Basın hürdür, **sansür edilemez**. Basımevi kurmak izin alma ve **mali teminat** yatırma şartına bağlanamaz. Dağıtımın önlenmesi hâkim kararıyla; acele hâlde yetkili merci karar verir, hâkim **48 saat** içinde onaylamazsa karar yok sayılır.\n• **md. 29**: Süreli ve süresiz yayın **önceden izin** almaya ve **mali teminat** yatırmaya bağlanamaz."
-     ]
+     "tabela": "Kamu tüzel kişilerinin",
+     "aciklama": "Md. 31 kamu yayın araçlarıdır.",
+     "yanlisNeden": "Özel reklam değildir."
     },
     {
-     "id": "q20",
-     "olay": "Anayasa'ya göre basımevi kurmak ve basın hürriyetiyle ilgili hangisi yanlıştır?",
+     "id": "o16",
+     "olay": "Kişisel verilerin korunması hangi maddededir?",
      "soru": "",
-     "dogru": "Basımevi kurmak mali teminat yatırma şartına bağlanabilir",
-     "yanlis": "Basımevi kurmak izin alma şartına bağlanamaz",
-     "dogruSolda": true,
-     "tabela": "Basın hürriyeti (md. 28-32)",
-     "aciklama": "md. 28: Basımevi kurmak izin alma ve mali teminat yatırma şartına bağlanamaz."
+     "dogru": "Md. 20",
+     "yanlis": "Md. 26",
+     "dogruSolda": false,
+     "tabela": "Md. 20",
+     "aciklama": "Özel hayat ve veriler md. 20'dedir.",
+     "yanlisNeden": "Md. 26 düşünce açıklamadır."
     }
    ]
   },
   {
-   "id": "y4",
-   "ad": "4. Basın hürriyeti (md. 28-32)",
-   "alt": "Dernek, toplantı ve mülkiyet (md. 33-35), Hak arama ve yargı güvenceleri (md. 36-40)",
+   "id": "dernek",
+   "ad": "Dernek, toplantı, mülkiyet ve yargı güvenceleri yolu",
+   "alt": "Md. 33-40",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q05",
-     "olay": "Gerçeğe aykırı bir haberle ilgili düzeltme ve cevap metni yayımlanmamıştır.",
-     "soru": "Anayasa'ya göre hâkim bu konuda başvurudan itibaren en geç kaç gün içinde karar verir?",
-     "dogru": "7",
-     "yanlis": "3",
-     "dogruSolda": false,
-     "tabela": "7",
-     "aciklama": "md. 32: Düzeltme ve cevap yayımlanmazsa hâkim, başvurudan itibaren en geç 7 gün içinde karar verir.",
-     "yanlisNeden": "3 gün değil.",
-     "anlat": [
-      "**Basın hürriyeti (md. 28-32)**\n\n• **md. 30**: Kanuna uygun kurulan basımevi, suç aleti olduğu gerekçesiyle **zapt ve müsadere edilemez**, işletilmekten alıkonulamaz.\n• **md. 31**: Kişiler ve siyasi partiler, kamu tüzel kişilerinin elindeki **basın dışı kitle iletişim araçlarından** yararlanma hakkına sahiptir.",
-      "**Basın hürriyeti (md. 28-32)**\n\n• **md. 32**: **Düzeltme ve cevap hakkı:** Şeref ve haysiyete dokunulması veya gerçeğe aykırı yayın hâlinde tanınır. Yayımlanmazsa **hâkim, başvurudan itibaren en geç 7 gün** içinde karar verir."
-     ]
-    },
-    {
-     "id": "q06",
-     "olay": "Anayasa'ya göre dernek kurma hürriyetiyle ilgili hangisi yanlıştır?",
+     "id": "d1",
+     "olay": "Dernek kurmak için önceden izin gerekir mi?",
      "soru": "",
-     "dogru": "Dernek ancak mülki amirin izniyle kurulabilir",
-     "yanlis": "Dernek hâkim kararıyla kapatılabilir",
-     "dogruSolda": false,
-     "tabela": "Dernek, toplantı ve mülkiyet",
-     "aciklama": "md. 33'e göre dernek önceden izin almaksızın kurulur; mülki amirin izni gerekmez.",
-     "yanlisNeden": "Hâkim kararıyla kapatma doğrudur.",
-     "anlat": [
-      "**Dernek, toplantı ve mülkiyet (md. 33-35)**\n\n• **md. 33 – Dernek kurma:** Herkes **önceden izin almaksızın** dernek kurma, üye olma ve **üyelikten çıkma** hürriyetine sahiptir. **Hiç kimse bir derneğe üye olmaya ve üye kalmaya zorlanamaz.** Dernek **hâkim kararıyla** kapatılır veya faaliyetten alıkonulur; gecikmede sakınca varsa yetkili merci durdurur, karar **24 saat** içinde hâkime sunulur, hâkim **48 saat** içinde açıklar."
-     ]
-    },
-    {
-     "id": "q16",
-     "olay": "Anayasa'ya göre dernek kurmayla ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Önceden izin almaksızın kurulur; kimse üye olmaya ve üye kalmaya zorlanamaz.",
-     "yanlis": "Önceden izin almaksızın kurulur; kurucular üyelikten çıkamaz.",
+     "dogru": "Hayır",
+     "yanlis": "Evet, valilik izni",
      "dogruSolda": true,
-     "tabela": "Dernek, toplantı ve mülkiyet",
-     "aciklama": "\"İzin\" ve \"vali kararıyla kapatma\" çeldiricidir; dernek izinsiz kurulur, hâkim kararıyla kapatılır.",
-     "yanlisNeden": "Kural tersine çevrildi: Üyelikten çıkma hürriyeti de güvencededir."
+     "tabela": "Hayır",
+     "aciklama": "Dernek izinsiz kurulur.",
+     "yanlisNeden": "Valilik izni yoktur.",
+     "anlat": [
+      "• **Md. 33 dernek:** **önceden izin almaksızın** kurma, üye olma, **üyelikten çıkma**. **Kimse üye olmaya ve üye kalmaya zorlanamaz.** Kapatma **hâkim kararıyla**; acelede yetkili merci durdurur, **24 saat / 48 saat**.\n• **Md. 34:** **izinsiz, silahsız ve saldırısız** toplantı ve gösteri yürüyüşü; kanunla millî güvenlik, kamu düzeni vb. için sınırlanabilir.\n• **Md. 35 mülkiyet:** mülkiyet ve miras hakkı; ancak **kamu yararı amacıyla, kanunla** sınırlanır; **toplum yararına aykırı** kullanılamaz.\n• **Md. 36 hak arama:** **davacı veya davalı** olarak iddia, savunma, **adil yargılanma**. **Hiçbir mahkeme görevindeki davaya bakmaktan kaçınamaz.**\n• **Md. 37 kanuni hâkim:** kimse tabi olduğu mahkemeden başka mercie çıkarılamaz; **olağanüstü yetkili merciler kurulamaz**.",
+      "**Md. 38 suç ve cezalar:**\n• Fiil işlendiğinde **suç sayılmıyorsa** ceza yok; **daha ağır ceza** verilemez.\n• Ceza ve güvenlik tedbirleri **ancak kanunla**.\n• **Masumiyet karinesi:** hükmen sabit oluncaya kadar kimse **suçlu sayılamaz**.\n• Kimse kendini ve yakınlarını suçlamaya **zorlanamaz**.\n• **Kanuna aykırı elde edilen bulgular delil olamaz.**\n• **Ceza sorumluluğu şahsidir.**\n• **Sözleşme borcunu ödeyememek** nedeniyle hürriyet kısıtlanamaz.\n• **Ölüm cezası ve genel müsadere** verilemez.\n• **İdare** hürriyeti kısıtlayan müeyyide **uygulayamaz** (Silahlı Kuvvetler iç düzeni istisnası).\n• **Vatandaş** suç sebebiyle yabancı ülkeye **verilemez** (Uluslararası Ceza Divanı yükümlülükleri hariç).",
+      "• **Md. 39 ispat hakkı:** kamu görevlisine görevle ilgili isnat nedeniyle açılan **hakaret davasında** sanık isnadın doğruluğunu **ispat** edebilir.\n• **Md. 40:** hakkı ihlal edilen yetkili makama başvurabilir. **Devlet, işlemlerinde hangi kanun yolları ve mercilere başvurulacağını ve sürelerini belirtmek zorundadır.** Görevlinin haksız işleminden doğan zarar **Devletçe tazmin** edilir; Devletin görevliye **rücu hakkı** saklıdır.\n\nBurada çok kişi yanılıyor: öğretmene verilen ceza ya da veliye yazılan ret yazısının altına \"**Bu işleme karşı tebliğden itibaren ... gün içinde ... başvurabilirsiniz**\" yazmak **Anayasal zorunluluktur**.\n\n**Yazılmaz yasaklar:** ölüm cezası yok, genel müsadere yok, angarya yok, sansür yok."
+     ]
     },
     {
-     "id": "q22",
-     "olay": "Anayasa'ya göre mülkiyet hakkı hangisi amacıyla ve hangi düzenlemeyle sınırlanabilir?",
+     "id": "d2",
+     "olay": "Kimse bir derneğe üye kalmaya zorlanabilir mi?",
      "soru": "",
-     "dogru": "Kamu yararı, kanunla",
-     "yanlis": "Kamu düzeni, yönetmelikle",
+     "dogru": "Hayır",
+     "yanlis": "Evet, tüzük gereğiyse",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Üye kalmaya zorlama yasaktır.",
+     "yanlisNeden": "Tüzük de zorlayamaz."
+    },
+    {
+     "id": "d3",
+     "olay": "Dernek nasıl kapatılır?",
+     "soru": "",
+     "dogru": "Hâkim kararıyla",
+     "yanlis": "Bakanlık kararıyla",
      "dogruSolda": true,
-     "tabela": "Kamu yararı, kanunla",
-     "aciklama": "md. 35: Mülkiyet ve miras hakları ancak kamu yararı amacıyla, kanunla sınırlanabilir.",
-     "anlat": [
-      "**Dernek, toplantı ve mülkiyet (md. 33-35)**\n\n• **md. 34 – Toplantı ve gösteri yürüyüşü:** Herkes **önceden izin almadan, silahsız ve saldırısız** toplantı ve gösteri yürüyüşü düzenleme hakkına sahiptir. Ancak kanunla, millî güvenlik, kamu düzeni, suç işlenmesinin önlenmesi, genel sağlık ve genel ahlak ile başkalarının hak ve hürriyetlerinin korunması amacıyla sınırlanabilir.",
-      "**Dernek, toplantı ve mülkiyet (md. 33-35)**\n\n• **md. 35 – Mülkiyet hakkı:** Herkes mülkiyet ve miras haklarına sahiptir. Bu haklar ancak **kamu yararı amacıyla, kanunla** sınırlanabilir. Mülkiyet hakkının kullanılması **toplum yararına aykırı olamaz**."
-     ]
+     "tabela": "Hâkim kararıyla",
+     "aciklama": "Kapatma hâkim kararıdır.",
+     "yanlisNeden": "Bakanlık kapatamaz."
     },
     {
-     "id": "q29",
-     "olay": "1982 Anayasası'nın 15. maddesine göre olağanüstü hâllerde bile bazı temel haklara dokunulamaz.",
-     "soru": "Hangisi bu dokunulamayan haklardan biri değildir?",
-     "dogru": "Toplantı ve gösteri yürüyüşü hakkı",
-     "yanlis": "Yaşama hakkı",
-     "dogruSolda": false,
-     "tabela": "Dernek, toplantı ve mülkiyet",
-     "aciklama": "Toplantı hakkı olağanüstü hâlde durdurulabilir; yaşama hakkı, din-vicdan hürriyeti, geriye yürümezlik ve masumiyet karinesi çekirdek haklardır.",
-     "yanlisNeden": "Doğru bilgi: Yaşama hakkı çekirdek haktır."
-    },
-    {
-     "id": "q13",
-     "olay": "\"Hiç kimse kanunen tabi olduğu mahkemeden başka bir merci önüne çıkarılamaz.\" hükmü aşağıdaki güvencelerden hangisini ifade eder?",
+     "id": "d4",
+     "olay": "Toplantı ve gösteri yürüyüşü için hangi şart aranır?",
      "soru": "",
-     "dogru": "Kanuni hâkim güvencesi",
-     "yanlis": "Hak arama hürriyeti",
+     "dogru": "Silahsız ve saldırısız olmak",
+     "yanlis": "Önceden izin almak",
      "dogruSolda": false,
-     "tabela": "Kanuni hâkim güvencesi",
-     "aciklama": "Bu hüküm md. 37'deki kanuni hâkim güvencesidir; bu sonucu doğuracak olağanüstü yetkili merciler kurulamaz.",
-     "yanlisNeden": "Hak arama hürriyeti yargıya başvurma hakkıdır.",
-     "anlat": [
-      "**Hak arama ve yargı güvenceleri (md. 36-40)**\n\n• **md. 36 – Hak arama hürriyeti:** Herkes meşru vasıta ve yollardan faydalanmak suretiyle yargı mercileri önünde **davacı veya davalı** olarak iddia ve savunma ile **adil yargılanma** hakkına sahiptir. **Hiçbir mahkeme, görev ve yetkisi içindeki davaya bakmaktan kaçınamaz.**",
-      "**Hak arama ve yargı güvenceleri (md. 36-40)**\n\n• **md. 37 – Kanuni hâkim güvencesi:** Hiç kimse kanunen tabi olduğu mahkemeden başka bir merci önüne çıkarılamaz. Bu sonucu doğuracak **olağanüstü yetkili merciler kurulamaz**.\n• **md. 38 – Suç ve cezalara ilişkin esaslar:**\n• Kimse, işlendiği zaman yürürlükte bulunan kanunun suç saymadığı bir fiilden dolayı cezalandırılamaz; işlendiği zaman kanunda öngörülenden **daha ağır ceza** verilemez."
-     ]
+     "tabela": "Silahsız ve saldırısız olmak",
+     "aciklama": "Toplantı izinsiz ama silahsız olur.",
+     "yanlisNeden": "İzin şartı yoktur."
     },
     {
-     "id": "q24",
-     "olay": "1982 Anayasası'na göre savaş, seferberlik veya olağanüstü hâllerde temel hak ve hürriyetlerin kullanılması kısmen veya tamamen durdurulabilir; ancak bazı haklara bu durumlarda bile dokunulamaz.",
-     "soru": "Hangisi bu dokunulamayan haklardan biridir?",
-     "dogru": "Suç ve cezaların geçmişe yürütülmemesi",
-     "yanlis": "Toplantı ve gösteri yürüyüşü hakkı",
-     "dogruSolda": false,
-     "tabela": "Hak arama ve yargı",
-     "aciklama": "Md. 15'e göre bu durumlarda da yaşama hakkına dokunulamaz, kimse din ve vicdanını açıklamaya zorlanamaz, suç ve cezalar geçmişe yürütülemez ve masumiyet karinesi korunur.",
-     "yanlisNeden": "Toplantı ve gösteri hakkı durdurulabilir."
-    }
-   ]
-  },
-  {
-   "id": "y5",
-   "ad": "5. Hak arama ve yargı güvenceleri (md. 36-40)",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q07",
-     "olay": "1982 Anayasası'nın suç ve cezalara ilişkin esaslarıyla ilgili\nI. Ceza sorumluluğu şahsidir.\nII. Kanuna aykırı elde edilmiş bulgular delil olarak kabul edilemez.\nIII. İdare, kişi hürriyetini kısıtlayan bir müeyyide uygulayabilir.",
-     "soru": "ifadelerinden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
+     "id": "d5",
+     "olay": "Mülkiyet hakkı hangi amaçla sınırlanabilir?",
+     "soru": "",
+     "dogru": "Kamu yararı amacıyla, kanunla",
+     "yanlis": "Komşuların isteğiyle",
      "dogruSolda": true,
-     "tabela": "Hak arama ve yargı",
-     "aciklama": "III yanlıştır: md. 38'e göre idare, kişi hürriyetinin kısıtlanması sonucunu doğuran bir müeyyide uygulayamaz.",
-     "yanlisNeden": "II de doğrudur.",
-     "anlat": [
-      "**Hak arama ve yargı güvenceleri (md. 36-40)**\n\n• Ceza ve güvenlik tedbirleri **ancak kanunla** konulur.\n• Suçluluğu hükmen sabit oluncaya kadar kimse **suçlu sayılamaz** (masumiyet karinesi).\n• Kimse kendisini ve kanunda gösterilen yakınlarını suçlayan bir beyanda bulunmaya veya delil göstermeye **zorlanamaz**.\n• **Kanuna aykırı elde edilmiş bulgular delil olarak kabul edilemez.**\n• **Ceza sorumluluğu şahsidir.**",
-      "**Hak arama ve yargı güvenceleri (md. 36-40)**\n\n• Sözleşmeden doğan bir yükümlülüğü yerine getirememekten dolayı kimse hürriyetinden alıkonulamaz.\n• **Ölüm cezası ve genel müsadere cezası verilemez.**\n• **İdare**, kişi hürriyetinin kısıtlanması sonucunu doğuran bir müeyyide **uygulayamaz** (Silahlı Kuvvetlerin iç düzeni bakımından kanunla istisna getirilebilir)."
-     ]
+     "tabela": "Kamu yararı amacıyla",
+     "aciklama": "Sınırlama kamu yararı içindir.",
+     "yanlisNeden": "Komşu isteği değildir."
     },
     {
-     "id": "q08",
-     "olay": "Anayasa'ya göre ispat hakkı aşağıdaki davaların hangisinde sanığa tanınmıştır?",
+     "id": "d6",
+     "olay": "Bir mahkeme görevi içindeki davaya bakmaktan kaçınabilir mi?",
      "soru": "",
-     "dogru": "Kamu görevlisine göreviyle ilgili hakaret davası",
-     "yanlis": "Bütün ceza davaları",
+     "dogru": "Hayır (md. 36)",
+     "yanlis": "Evet, iş yükü fazlaysa",
      "dogruSolda": false,
-     "tabela": "Hak arama ve yargı",
-     "aciklama": "md. 39: Kamu görev ve hizmetinde bulunanlara karşı görevleriyle ilgili isnatlar dolayısıyla açılan hakaret davalarında sanık ispat hakkına sahiptir.",
-     "yanlisNeden": "Bütün ceza davaları için böyle bir hüküm yoktur.",
-     "anlat": [
-      "**Hak arama ve yargı güvenceleri (md. 36-40)**\n\n• Uluslararası Ceza Divanına taraf olmanın gerektirdiği yükümlülükler hariç, **vatandaş suç sebebiyle yabancı bir ülkeye verilemez**.\n• **md. 39 – İspat hakkı:** Kamu görev ve hizmetinde bulunanlara karşı bu görev ve hizmetleriyle ilgili isnatlar dolayısıyla açılan **hakaret davalarında**, sanık isnadın doğruluğunu **ispat hakkına** sahiptir."
-     ]
+     "tabela": "Hayır (md. 36)",
+     "aciklama": "Mahkeme kaçınamaz.",
+     "yanlisNeden": "İş yükü gerekçe değildir."
     },
     {
-     "id": "q09",
-     "olay": "Bir okul müdürü, öğretmenin izin talebini reddeden yazıya itiraz merci ve süresini yazmamıştır.",
-     "soru": "Bu durum Anayasa'nın hangi hükmüne aykırıdır?",
-     "dogru": "Temel hak ve hürriyetlerin korunması (md. 40)",
-     "yanlis": "Hak arama hürriyeti (md. 36)",
-     "dogruSolda": false,
-     "tabela": "Hak arama ve yargı",
-     "aciklama": "md. 40: Devlet, işlemlerinde ilgili kişilerin hangi kanun yolları ve mercilere başvuracağını ve sürelerini belirtmek zorundadır.",
-     "yanlisNeden": "Hak arama hürriyeti yargıya başvurma hakkıdır.",
-     "anlat": [
-      "**Hak arama ve yargı güvenceleri (md. 36-40)**\n\n• **md. 40 – Temel hak ve hürriyetlerin korunması:** Hakları ihlal edilen herkes yetkili makama geciktirilmeden başvurma imkânının sağlanmasını isteme hakkına sahiptir. **Devlet, işlemlerinde, ilgili kişilerin hangi kanun yolları ve mercilere başvuracağını ve sürelerini belirtmek zorundadır.** Resmî görevlilerin haksız işlemleri sonucu uğranılan zarar Devletçe tazmin edilir; Devletin sorumlu olan ilgili görevliye **rücu hakkı saklıdır**."
-     ]
-    },
-    {
-     "id": "q18",
-     "olay": "Devletin işlemlerinde kanun yollarını, mercileri ve süreleri belirtme zorunluluğu Anayasa'nın hangi maddesinde düzenlenmiştir?",
+     "id": "d7",
+     "olay": "Olağanüstü yetkili merciler kurulabilir mi?",
      "soru": "",
-     "dogru": "40. madde",
-     "yanlis": "36. madde",
+     "dogru": "Hayır (md. 37)",
+     "yanlis": "Evet, savaş hâlinde",
      "dogruSolda": true,
-     "tabela": "40. madde",
-     "aciklama": "36 hak arama, 125 yargı yolu, 74 dilekçedir; kanun yolunu belirtme zorunluluğu 40. maddededir.",
-     "yanlisNeden": "Konu benzerliği: 36. madde hak arama hürriyetidir."
+     "tabela": "Hayır (md. 37)",
+     "aciklama": "Kanuni hâkim güvencesi bunu yasaklar.",
+     "yanlisNeden": "Kurulamaz."
     },
     {
-     "id": "q31",
-     "olay": "Bir idari işlemin altında başvurulacak kanun yolu, merci ve süre yazılmamıştır.",
-     "soru": "Devletin işlemlerinde bunları belirtme zorunluluğu Anayasa'nın aşağıdaki maddelerinden hangisinde düzenlenmiştir?",
-     "dogru": "40. madde",
-     "yanlis": "13. madde",
-     "dogruSolda": false,
-     "tabela": "40. madde",
-     "aciklama": "36. madde hak arama hürriyetidir. Kanun yolu ve süreyi yazma zorunluluğu 40. maddededir."
-    },
-    {
-     "id": "q17",
-     "olay": "1982 Anayasası'nın 38. maddesine göre hangisi verilemeyecek cezalardandır?",
+     "id": "d8",
+     "olay": "Kanuna aykırı elde edilen bulgu delil sayılır mı?",
      "soru": "",
-     "dogru": "Genel müsadere cezası",
-     "yanlis": "Hapis cezası",
+     "dogru": "Hayır",
+     "yanlis": "Evet, gerçeği gösteriyorsa",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Hukuka aykırı delil kabul edilmez.",
+     "yanlisNeden": "Gerçeğe uygunluk kurtarmaz."
+    },
+    {
+     "id": "d9",
+     "olay": "Ceza sorumluluğu nasıldır?",
+     "soru": "",
+     "dogru": "Şahsidir",
+     "yanlis": "Ailevidir",
      "dogruSolda": true,
-     "tabela": "Genel müsadere cezası",
-     "aciklama": "md. 38'e göre ölüm cezası ve genel müsadere cezası verilemez; özel müsadere ve güvenlik tedbirleri kanunla konabilir.",
-     "yanlisNeden": "Kanunla konan ceza: Hapis cezası yasak değildir.",
-     "anlat": [
-      "**Hak arama ve yargı güvenceleri (md. 36-40)**\n\nBurada çok kişi yanılıyor: md. 40 okul müdürünü doğrudan ilgilendirir. Öğretmene verdiğiniz bir cezanın ya da veliye yazdığınız ret yazısının altına **\"Bu işleme karşı tebliğden itibaren ... gün içinde ... başvurabilirsiniz\"** cümlesini yazmak Anayasal zorunluluktur.\nZihin kodu: **Gruplar \"17-41-66\":** 17'de kişi başlar, 41'de sosyal başlar, 66'da siyasi başlar.",
-      "**Hak arama ve yargı güvenceleri (md. 36-40)**\n\n**Saatler \"48-4 / 24-48\":** Gözaltı 48 saat, toplu 4 gün; konut-haberleşme-dernek 24'te hâkime, 48'de karar.\n**Yazılmaz yasaklar:** Ölüm cezası yok, genel müsadere yok, angarya yok, sansür yok."
-     ]
+     "tabela": "Şahsidir",
+     "aciklama": "Ceza sorumluluğu şahsidir.",
+     "yanlisNeden": "Aileye geçmez."
+    },
+    {
+     "id": "d10",
+     "olay": "Borcunu ödeyemeyen kişi bu nedenle hapsedilebilir mi?",
+     "soru": "",
+     "dogru": "Hayır, sözleşme borcu için hürriyet kısıtlanamaz",
+     "yanlis": "Evet",
+     "dogruSolda": true,
+     "tabela": "Hayır, sözleşme borcu için",
+     "aciklama": "Md. 38 bunu yasaklar.",
+     "yanlisNeden": "Hapsedilemez."
+    },
+    {
+     "id": "d11",
+     "olay": "Anayasa'ya göre hangi cezalar verilemez?",
+     "soru": "",
+     "dogru": "Ölüm cezası ve genel müsadere",
+     "yanlis": "Hapis ve para cezası",
+     "dogruSolda": false,
+     "tabela": "Ölüm cezası ve genel",
+     "aciklama": "Ölüm ve genel müsadere yasaktır.",
+     "yanlisNeden": "Hapis serbesttir."
+    },
+    {
+     "id": "d12",
+     "olay": "İdare kişi hürriyetini kısıtlayan bir müeyyide uygulayabilir mi?",
+     "soru": "",
+     "dogru": "Hayır (Silahlı Kuvvetler iç düzeni hariç)",
+     "yanlis": "Evet",
+     "dogruSolda": true,
+     "tabela": "Hayır (Silahlı Kuvvetler iç",
+     "aciklama": "İdare hürriyeti kısıtlayamaz.",
+     "yanlisNeden": "İstisna yalnız askerî iç düzendir."
+    },
+    {
+     "id": "d13",
+     "olay": "Vatandaş suç sebebiyle yabancı ülkeye verilebilir mi?",
+     "soru": "",
+     "dogru": "Hayır (Uluslararası Ceza Divanı yükümlülükleri hariç)",
+     "yanlis": "Evet, karşılıklılık varsa",
+     "dogruSolda": false,
+     "tabela": "Hayır (Uluslararası Ceza",
+     "aciklama": "Vatandaş verilemez.",
+     "yanlisNeden": "Karşılıklılık istisna değildir."
+    },
+    {
+     "id": "d14",
+     "olay": "Kamu görevlisine isnat nedeniyle açılan hakaret davasında sanığın hakkı nedir?",
+     "soru": "",
+     "dogru": "İspat hakkı",
+     "yanlis": "Susma yükümlülüğü",
+     "dogruSolda": true,
+     "tabela": "İspat hakkı",
+     "aciklama": "Md. 39 ispat hakkıdır.",
+     "yanlisNeden": "Yükümlülük değildir."
+    },
+    {
+     "id": "d15",
+     "olay": "Devlet işlemlerinde neyi belirtmek zorundadır?",
+     "soru": "",
+     "dogru": "Başvurulacak kanun yollarını, mercileri ve süreleri",
+     "yanlis": "İşlemi yapan memurun adresini",
+     "dogruSolda": false,
+     "tabela": "Başvurulacak kanun",
+     "aciklama": "Md. 40 bu zorunluluğu koyar.",
+     "yanlisNeden": "Adres değildir."
+    },
+    {
+     "id": "d16",
+     "olay": "Görevlinin haksız işleminden doğan zararı kim öder?",
+     "soru": "",
+     "dogru": "Devlet (görevliye rücu hakkı saklı)",
+     "yanlis": "Doğrudan görevli",
+     "dogruSolda": true,
+     "tabela": "Devlet (görevliye rücu",
+     "aciklama": "Zararı Devlet tazmin eder.",
+     "yanlisNeden": "Önce Devlet öder."
+    },
+    {
+     "id": "d17",
+     "olay": "Masumiyet karinesi nedir?",
+     "soru": "",
+     "dogru": "Suçluluğu hükmen sabit oluncaya kadar kimse suçlu sayılamaz",
+     "yanlis": "Şüpheli kendini savunamaz",
+     "dogruSolda": false,
+     "tabela": "Suçluluğu hükmen sabit",
+     "aciklama": "Bu masumiyet karinesidir.",
+     "yanlisNeden": "Savunma hakkı vardır."
+    },
+    {
+     "id": "d18",
+     "olay": "Ceza ve güvenlik tedbirleri nasıl konur?",
+     "soru": "",
+     "dogru": "Ancak kanunla",
+     "yanlis": "Yönetmelikle",
+     "dogruSolda": true,
+     "tabela": "Ancak kanunla",
+     "aciklama": "Ceza kanunla konur.",
+     "yanlisNeden": "Yönetmelik yetmez."
+    },
+    {
+     "id": "d19",
+     "olay": "Kişi kendini suçlayan beyana zorlanabilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet, mahkemede",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Md. 38 zorlamayı yasaklar.",
+     "yanlisNeden": "Zorlanamaz."
+    },
+    {
+     "id": "d20",
+     "olay": "Fiil işlendiği zaman suç değilse sonradan çıkan kanunla cezalandırılabilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Kanunsuz suç ve ceza olmaz.",
+     "yanlisNeden": "Geriye yürüme yoktur."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Müdür, öğretmene verdiği uyarma cezasının yazısına itiraz yolu ve süresini yazmadı.",
+   "soru": "Hangi Anayasa maddesine aykırıdır?",
+   "dogru": "Md. 40",
+   "yanlis": "Md. 38",
+   "dogruSolda": true,
+   "tabela": "Md. 40",
+   "aciklama": "Devlet başvuru yolu ve süresini belirtmek zorundadır.",
+   "yanlisNeden": "Md. 38 suç ve cezadır."
+  },
+  {
+   "id": "x2",
+   "olay": "Bir veli derneğe üye olmayan öğretmenin derneğe girmesi için baskı yapılmasını istedi.",
+   "soru": "Anayasa ne der?",
+   "dogru": "Kimse derneğe üye olmaya zorlanamaz",
+   "yanlis": "Okul yararına zorlanabilir",
+   "dogruSolda": false,
+   "tabela": "Kimse derneğe üye olmaya",
+   "aciklama": "Md. 33 zorlamayı yasaklar.",
+   "yanlisNeden": "Okul yararı gerekçe değildir."
+  },
+  {
+   "id": "x3",
+   "olay": "Bir şıkta \"Mülkiyet hakkı sosyal ve ekonomik haklar arasındadır\" yazıyor.",
+   "soru": "Doğru mu?",
+   "dogru": "Hayır, kişinin haklarındadır (md. 35)",
+   "yanlis": "Evet",
+   "dogruSolda": true,
+   "tabela": "Hayır, kişinin",
+   "aciklama": "Mülkiyet md. 35, kişi hakkıdır.",
+   "yanlisNeden": "Sosyal haklar 41'den başlar."
+  },
+  {
+   "id": "x4",
+   "olay": "Okul yönetimi, kopya çeken öğrenciyi bir gün okulda bir odaya kilitledi.",
+   "soru": "Hangi ilke çiğnenmiştir?",
+   "dogru": "İdare kişi hürriyetini kısıtlayan müeyyide uygulayamaz",
+   "yanlis": "Ceza sorumluluğu şahsidir",
+   "dogruSolda": false,
+   "tabela": "İdare kişi hürriyetini",
+   "aciklama": "Md. 38 idarenin hürriyet kısıtlamasını yasaklar.",
+   "yanlisNeden": "Şahsilik başka konudur."
+  },
   {
    "id": "e-1joqgj1",
    "olay": "Konut dokunulmazlığı, basın ve mülkiyet hangi hak grubundadır?",

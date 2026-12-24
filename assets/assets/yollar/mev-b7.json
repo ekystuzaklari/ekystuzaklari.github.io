@@ -1,411 +1,718 @@
 {
  "konu": "mev-b7",
  "ad": "Resmî Yazışma Kuralları",
- "alt": "17 anlatım, 30 çatal.",
+ "alt": "Resmî Yazışma Yönetmeliği: e-imza, sayfa düzeni, belgenin bölümleri, metnin son cümlesi, yetki devri ve vekâlet, gizlilik ve ivedilik.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Hangi yönetmelik?",
-   "alt": "Sayfa düzeni, Belgenin bölümleri, yukarıdan aşağıya",
+   "id": "kisa",
+   "ad": "Kısa yol: elektronik, e-imzalı, düzenli",
+   "alt": "10 Haziran 2020 yönetmeliği",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q11",
-     "olay": "Bir okul müdürü, resmî yazıları güvenli elektronik imzayla imzalamaktadır.",
-     "soru": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre güvenli elektronik imzayla imzalanmış bir belgeyle ilgili hangisi doğrudur?",
-     "dogru": "Tek nüsha hazırlanır; çıktısı elle imzalanmaz ve kâğıtta saklanmaz.",
-     "yanlis": "Çıktısı alınıp ayrıca elle imzalanır",
+     "id": "k1",
+     "olay": "Resmî yazışmalar kural olarak nasıl yapılır?",
+     "soru": "",
+     "dogru": "Elektronik ortamda, güvenli elektronik imzayla",
+     "yanlis": "Kâğıtta, ıslak imzayla",
      "dogruSolda": false,
-     "tabela": "Hangi yönetmelik?",
-     "aciklama": "Güvenli elektronik imzalı belge tek nüsha hazırlanır, çıktısı elle imzalanmaz ve fiziksel ortamda saklanmaz.",
-     "yanlisNeden": "Çıktıya elle imza atılmaz.",
+     "tabela": "Elektronik ortamda, güvenli",
+     "aciklama": "Kural elektronik ve e-imzadır.",
+     "yanlisNeden": "Islak imza zorunlu hâller içindir.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Resmî yazışmalar elektronik ortamda, güvenli elektronik imzayla ve belirli bir düzenle yapılır.",
-      "**Hangi yönetmelik?**\n\nKamu kurumlarındaki yazışmalar, 10 Haziran 2020 tarihli **Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik** ile düzenlenir. Yazışmalar kural olarak elektronik ortamda, **güvenli elektronik imzayla** yapılır. Zorunlu ya da olağanüstü hâllerde el yazısıyla imzalı belge kullanılır.\n• Güvenli elektronik imzalı belge **tek nüsha** hazırlanır. Çıktısı alınıp ayrıca elle imzalanmaz ve kâğıtta saklanmaz."
+      "Kamu kurumlarındaki yazışmalar, **10 Haziran 2020** tarihli **Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik** ile düzenlenir.\n\n• Kural: **elektronik ortamda**, **güvenli elektronik imzayla**. Zorunlu ya da olağanüstü hâllerde **el yazısıyla imzalı** belge.\n• Güvenli e-imzalı belge **tek nüsha** hazırlanır; çıktısı alınıp **ayrıca elle imzalanmaz**, kâğıtta saklanmaz.\n• Kâğıt boyutu **A4**."
      ]
     },
     {
-     "id": "q14",
-     "olay": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre elektronik ortamda hazırlanan bir belgenin sayısı aşağıdaki harflerden hangisiyle başlar?",
+     "id": "k2",
+     "olay": "Güvenli e-imzalı belgenin çıktısı alınıp ayrıca elle imzalanır mı?",
      "soru": "",
-     "dogru": "E",
-     "yanlis": "Z",
+     "dogru": "Hayır, tek nüsha olur",
+     "yanlis": "Evet, arşiv için",
      "dogruSolda": true,
-     "tabela": "E",
-     "aciklama": "Z zorunlu hâli, O olağanüstü durumu gösterir; elektronik ortamda hazırlanan belgenin sayısı E ile başlar.",
-     "yanlisNeden": "Benzer kod: Z, elektronik sistemin kullanılamadığı zorunlu hâli gösterir."
+     "tabela": "Hayır, tek nüsha olur",
+     "aciklama": "E-imzalı belge tek nüshadır.",
+     "yanlisNeden": "Elle imza gerekmez."
     },
     {
-     "id": "q16",
-     "olay": "Bir okulda resmî yazılar güvenli elektronik imzayla imzalanmakta ve belgeler elektronik ortamda saklanmaktadır.",
-     "soru": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre güvenli elektronik imzalı bir belgeyle ilgili hangisi doğrudur?",
-     "dogru": "Tek nüsha hazırlanır; çıktısı ayrıca elle imzalanmaz",
-     "yanlis": "Tek nüsha hazırlanır; çıktısı alınırsa ayrıca elle imzalanır.",
+     "id": "k3",
+     "olay": "Resmî yazışmada kâğıt boyutu nedir?",
+     "soru": "",
+     "dogru": "A4",
+     "yanlis": "A5",
      "dogruSolda": false,
-     "tabela": "Hangi yönetmelik?",
-     "aciklama": "Elektronik imza belgeyi tamamlar; çıktıya ayrıca elle imza atılmaz ve belge kâğıtta saklanmaz.",
-     "yanlisNeden": "Sonuna ekleme yapıldı: İlk yarısı doğru, \"elle imzalanır\" kısmı yanlış."
+     "tabela": "A4",
+     "aciklama": "Kâğıt A4'tür.",
+     "yanlisNeden": "A5 yanlıştır."
     },
     {
-     "id": "q01",
-     "olay": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre resmî yazışmalarda Times New Roman yazı tipi kullanıldığında esas alınan punto hangisidir?",
+     "id": "k4",
+     "olay": "Resmî yazışma yönetmeliği hangi tarihlidir?",
+     "soru": "",
+     "dogru": "10 Haziran 2020",
+     "yanlis": "2 Şubat 2004",
+     "dogruSolda": true,
+     "tabela": "10 Haziran 2020",
+     "aciklama": "Yönetmelik 10 Haziran 2020 tarihlidir.",
+     "yanlisNeden": "2004 eski yönetmeliktir."
+    }
+   ]
+  },
+  {
+   "id": "duzen",
+   "ad": "Sayfa düzeni yolu",
+   "alt": "Punto, boşluk, girinti",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "d1",
+     "olay": "Times New Roman kullanılırsa kaç punto olmalıdır?",
      "soru": "",
      "dogru": "12",
      "yanlis": "11",
-     "dogruSolda": false,
+     "dogruSolda": true,
      "tabela": "12",
-     "aciklama": "Times New Roman için 12, Arial için 11 punto esastır. Gerekirse yazı alanında 9 puntoya kadar düşürülebilir.",
-     "yanlisNeden": "11 punto Arial için esastır.",
+     "aciklama": "Times New Roman 12 puntodur.",
+     "yanlisNeden": "11 Arial içindir.",
      "anlat": [
-      "**Hangi yönetmelik?**\n\n• Kâğıt boyutu **A4**'tür.",
-      "**Sayfa düzeni**\n\n• **Yazı tipi**: Times New Roman 12 punto ya da Arial 11 punto\n• **Gerekirse küçültme**: Yazı alanında 9 puntoya, iletişim bilgisinde 8 puntoya kadar\n• **Kenar boşluğu**: Üst, sol ve sağdan 1,5 cm\n• **Logo varsa**: Üst boşluk 0,5 cm\n• **Paragraf girintisi**: 1,25 cm; metin iki yana yaslanır\nEkler için farklı yazı tipi ve punto kullanılabilir."
+      "• **Yazı tipi:** **Times New Roman 12** punto ya da **Arial 11** punto.\n• **Küçültme:** yazı alanında **9**, iletişim bilgisinde **8** puntoya kadar.\n• **Kenar boşluğu:** üst, sol ve sağdan **1,5 cm**. **Logo** varsa üst boşluk **0,5 cm**.\n• **Paragraf girintisi:** **1,25 cm**; metin **iki yana yaslanır**.\n• **Ekler** için farklı yazı tipi ve punto kullanılabilir."
      ]
     },
     {
-     "id": "q02",
-     "olay": "Bir okul müdürlüğünde logo kullanılmadan hazırlanan bir resmî yazının sayfa düzeni kontrol edilmektedir.",
-     "soru": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre bu yazıda yazı alanının sayfanın üst, sol ve sağ kenarlarından bırakılacak boşluk hangisidir?",
-     "dogru": "1,5 cm",
-     "yanlis": "0,5 cm",
-     "dogruSolda": true,
-     "tabela": "1,5 cm",
-     "aciklama": "Üst, sol ve sağdan 1,5 cm boşluk bırakılır. Logo kullanılırsa üst boşluk 0,5 cm olur.",
-     "yanlisNeden": "0,5 cm logolu yazıda üst boşluktur."
-    },
-    {
-     "id": "q15",
-     "olay": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre resmî yazışmalarda sayfa kenar boşluklarıyla ilgili hangisi doğrudur?",
+     "id": "d2",
+     "olay": "Arial kullanılırsa kaç punto olmalıdır?",
      "soru": "",
-     "dogru": "Üst, sol ve sağdan 1,5 cm boşluk bırakılır",
-     "yanlis": "Üst, sol ve sağdan 2,5 cm boşluk bırakılır",
+     "dogru": "11",
+     "yanlis": "12",
      "dogruSolda": false,
-     "tabela": "Sayfa düzeni",
-     "aciklama": "Ölçü 1,5 cm'dir; 1,25 cm paragraf girintisidir, logo varsa üst boşluk 0,5 cm olur.",
-     "yanlisNeden": "Sayı değiştirildi: 2,5 cm başka belge türlerinden tanıdık bir ölçüdür."
+     "tabela": "11",
+     "aciklama": "Arial 11 puntodur.",
+     "yanlisNeden": "12 Times New Roman içindir."
     },
     {
-     "id": "q26",
-     "olay": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre resmî yazılarda kullanılacak yazı tipi ve boyutu hangisinde doğru olarak verilmiştir?",
+     "id": "d3",
+     "olay": "Gerekirse yazı alanında punto en çok kaça küçültülebilir?",
      "soru": "",
-     "dogru": "Times New Roman 12 punto ya da Arial 11 punto",
-     "yanlis": "Times New Roman 11 punto ya da Arial 12 punto",
+     "dogru": "9",
+     "yanlis": "8",
      "dogruSolda": true,
-     "tabela": "Sayfa düzeni",
-     "aciklama": "Resmî yazılarda Times New Roman 12 ya da Arial 11 punto kullanılır; gerekirse yazı alanında 9, iletişim bilgisinde 8 puntoya kadar küçültülebilir."
+     "tabela": "9",
+     "aciklama": "Yazı alanında 9'a kadar küçülür.",
+     "yanlisNeden": "8 iletişim bilgisi içindir."
     },
     {
-     "id": "q10",
-     "olay": "Bir okul müdürlüğünün resmî yazısının sayı bölümünde \"E-67915368-903.07.02-4752\" ifadesi yer almaktadır.",
-     "soru": "Bu ifadedeki \"E\" harfi hangisini gösterir?",
-     "dogru": "Belgenin elektronik ortamda hazırlandığını",
-     "yanlis": "Belgenin eğitim kurumuna ait olduğunu",
+     "id": "d4",
+     "olay": "Kenar boşlukları kaç cm'dir?",
+     "soru": "",
+     "dogru": "1,5 cm",
+     "yanlis": "2,5 cm",
+     "dogruSolda": false,
+     "tabela": "1,5 cm",
+     "aciklama": "Üst, sol ve sağdan 1,5 cm'dir.",
+     "yanlisNeden": "2,5 cm yanlıştır."
+    },
+    {
+     "id": "d5",
+     "olay": "Logo varsa üst boşluk kaç cm olur?",
+     "soru": "",
+     "dogru": "0,5 cm",
+     "yanlis": "1 cm",
      "dogruSolda": true,
-     "tabela": "Belgenin bölümleri",
-     "aciklama": "E elektronik ortamda hazırlanan, Z zorunlu hâlde hazırlanan, O olağanüstü durumda hazırlanan belgeyi gösterir.",
-     "yanlisNeden": "\"E\" eğitim kurumu anlamına gelmez.",
-     "anlat": [
-      "**Belgenin bölümleri, yukarıdan aşağıya**\n\n1. **Başlık**: İlk satırda \"T.C.\", ikinci satırda idarenin adı büyük harfle, üçüncü satırda birim adı. Ortalanır.\n2. **Sayı**: \"Sayı:\" ibaresinden sonra hazırlanma biçimini gösteren harf (elektronik için E, zorunlu hâl için Z, olağanüstü durum için O), kurumun DETSİS numarası, standart dosya planı kodu ve kayıt numarası kısa çizgiyle ayrılarak yazılır. Örnek: E-67915368-903.07.02-4752"
-     ]
+     "tabela": "0,5 cm",
+     "aciklama": "Logo varsa 0,5 cm'dir.",
+     "yanlisNeden": "1 cm yanlıştır."
+    },
+    {
+     "id": "d6",
+     "olay": "Paragraf girintisi kaç cm'dir?",
+     "soru": "",
+     "dogru": "1,25 cm",
+     "yanlis": "1,5 cm",
+     "dogruSolda": false,
+     "tabela": "1,25 cm",
+     "aciklama": "Girinti 1,25 cm'dir.",
+     "yanlisNeden": "1,5 cm kenar boşluğudur."
+    },
+    {
+     "id": "d7",
+     "olay": "Resmî yazıda metin nasıl hizalanır?",
+     "soru": "",
+     "dogru": "İki yana yaslanır",
+     "yanlis": "Sola yaslanır",
+     "dogruSolda": true,
+     "tabela": "İki yana yaslanır",
+     "aciklama": "Metin iki yana yaslanır.",
+     "yanlisNeden": "Sola yaslamak yanlıştır."
+    },
+    {
+     "id": "d8",
+     "olay": "Eklerde farklı yazı tipi kullanılabilir mi?",
+     "soru": "",
+     "dogru": "Evet",
+     "yanlis": "Hayır",
+     "dogruSolda": false,
+     "tabela": "Evet",
+     "aciklama": "Ekler için farklı yazı tipi ve punto olabilir.",
+     "yanlisNeden": "Yasak değildir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Belgenin bölümleri, yukarıdan aşağıya",
-   "alt": "Metnin son cümlesi",
+   "id": "bolum",
+   "ad": "Belgenin bölümleri yolu",
+   "alt": "Başlıktan dağıtıma",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q06",
-     "olay": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre resmî yazışmalarda tarihin yazılış biçimi hangisinde doğru olarak verilmiştir?",
+     "id": "b1",
+     "olay": "Sayı bölümünde \"E\" harfi neyi gösterir?",
      "soru": "",
-     "dogru": "01.09.2026",
-     "yanlis": "2026-09-01",
-     "dogruSolda": false,
-     "tabela": "01.09.2026",
-     "aciklama": "Tarih gün.ay.yıl biçiminde rakamla, gün ve ay iki hane, yıl dört hane yazılır. Ay harfle yazılırsa araya işaret konmaz.",
-     "yanlisNeden": "Yıl başta yazılmaz.",
+     "dogru": "Elektronik hazırlanan belge",
+     "yanlis": "Evrak kayıt türünü",
+     "dogruSolda": true,
+     "tabela": "Elektronik hazırlanan belge",
+     "aciklama": "E elektronik belgedir.",
+     "yanlisNeden": "Kayıt türü değildir.",
      "anlat": [
-      "**Belgenin bölümleri, yukarıdan aşağıya**\n\n3. **Tarih**: Sayı ile aynı satırda, en sağda; gün.ay.yıl biçiminde rakamla yazılır (01.09.2026). Ay adı harfle yazılırsa araya işaret konmaz (1 Eylül 2026). Elektronik belgede tarih, son imzanın zaman damgasındaki tarihtir.\n4. **Konu**: Sayının bir alt satırında; kelimelerin ilk harfleri büyük, sonunda nokta yok."
+      "1. **Başlık:** \"**T.C.**\", idarenin adı **büyük harfle**, birim adı; **ortalanır**.\n2. **Sayı:** hazırlanma harfi (**E** elektronik, **Z** zorunlu hâl, **O** olağanüstü), **DETSİS** numarası, **standart dosya planı** kodu ve **kayıt numarası**, kısa çizgiyle. Örnek: E-67915368-903.07.02-4752\n3. **Tarih:** sayı ile **aynı satırda, en sağda**; **gün.ay.yıl** rakamla (01.09.2026). Ay harfle yazılırsa araya işaret konmaz (1 Eylül 2026). Elektronik belgede tarih **son imzanın zaman damgasındaki** tarihtir.\n4. **Konu:** sayının bir alt satırı; kelimelerin **ilk harfleri büyük**, **sonunda nokta yok**.",
+      "5. **Muhatap:** konudan **iki satır** aşağıda, **ortalanarak**, **büyük harfle** ve **yönelme ekiyle** (MİLLÎ EĞİTİM MÜDÜRLÜĞÜNE). Gerçek kişiye \"**Sayın**\" sonra adın ilk harfi büyük, soyadı tamamen büyük. Birden çok yere gidiyorsa \"**DAĞITIM YERLERİNE**\".\n6. **İlgi:** bağlantılı belge; birden çoksa **eskiden yeniye**, \"a)\", \"b)\" ile.\n7. **Metin**\n8. **İmza:** metnin bitiminden **iki ila dört satır** aşağıda, **en sağda**; ad ilk harfi büyük, **soyadı büyük**, altında **unvan**.\n9. **Ek** ve **Dağıtım**",
+      "**Sayılar ve ekler:**\n• Dört ve daha fazla haneli sayılar sondan **üçerli** gruplara **nokta** ile ayrılır (25.126); ondalık ayırıcı **virgüldür** (10.545,72).\n• Birden çok ek numaralanır; her ekin **sağ üst** köşesine \"**EK-1**\", \"**EK-2**\".\n• Çok sayfalı yazıda **sayı, tarih, konu, muhatap ve ilgi yalnız ilk** sayfada; **imza, ek ve dağıtım yalnız son** sayfada."
      ]
     },
     {
-     "id": "q07",
-     "olay": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre resmî yazının konu bölümüyle ilgili hangisi doğrudur?",
+     "id": "b2",
+     "olay": "Sayı bölümünde \"Z\" harfi neyi gösterir?",
      "soru": "",
-     "dogru": "Kelimelerin ilk harfleri büyük yazılır, sonunda noktalama işareti bulunmaz.",
-     "yanlis": "Yalnız ilk kelimenin ilk harfi büyük yazılır ve sonuna nokta konur.",
-     "dogruSolda": true,
-     "tabela": "Belgenin bölümleri",
-     "aciklama": "Konu, kelimelerin ilk harfleri büyük ve sonunda noktalama işareti olmadan, \"Sayı\" satırının bir alt satırına yazılır.",
-     "yanlisNeden": "Yalnız ilk harf büyük yazılmaz."
-    },
-    {
-     "id": "q18",
-     "olay": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre rakamla yazılan bir tarihin doğru biçimi hangisidir?",
-     "soru": "",
-     "dogru": "01.09.2026",
-     "yanlis": "2026.09.01",
+     "dogru": "Zorunlu hâl",
+     "yanlis": "Zimmet",
      "dogruSolda": false,
-     "tabela": "01.09.2026",
-     "aciklama": "Tarih gün.ay.yıl sırasıyla ve nokta ile yazılır; ay adı harfle yazılırsa araya işaret konmaz (1 Eylül 2026).",
-     "yanlisNeden": "Sıra ters çevrildi: Yıl başa alınmış."
+     "tabela": "Zorunlu hâl",
+     "aciklama": "Z zorunlu hâldir.",
+     "yanlisNeden": "Zimmet değildir."
     },
     {
-     "id": "q17",
-     "olay": "Bir ilçe millî eğitim müdürlüğü, aynı yazıyı ilçedeki bütün okul müdürlüklerine gönderecektir.",
-     "soru": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre belge birden çok yere gönderiliyorsa muhatap bölümüne hangisi yazılır?",
+     "id": "b3",
+     "olay": "Sayı bölümünde \"O\" harfi neyi gösterir?",
+     "soru": "",
+     "dogru": "Olağanüstü durum",
+     "yanlis": "Onay",
+     "dogruSolda": true,
+     "tabela": "Olağanüstü durum",
+     "aciklama": "O olağanüstü durumdur.",
+     "yanlisNeden": "Onay değildir."
+    },
+    {
+     "id": "b4",
+     "olay": "Sayı bölümünde kurum kodu olarak hangi numara kullanılır?",
+     "soru": "",
+     "dogru": "DETSİS numarası",
+     "yanlis": "MERNİS numarası",
+     "dogruSolda": false,
+     "tabela": "DETSİS numarası",
+     "aciklama": "Kurum kodu DETSİS'tir.",
+     "yanlisNeden": "MERNİS kişi kaydıdır."
+    },
+    {
+     "id": "b5",
+     "olay": "Tarih nereye yazılır?",
+     "soru": "",
+     "dogru": "Sayı ile aynı satırda, en sağa",
+     "yanlis": "Konunun altına",
+     "dogruSolda": true,
+     "tabela": "Sayı ile aynı satırda, en",
+     "aciklama": "Tarih sayının hizasında en sağdadır.",
+     "yanlisNeden": "Konu altına yazılmaz."
+    },
+    {
+     "id": "b6",
+     "olay": "Elektronik belgede tarih nedir?",
+     "soru": "",
+     "dogru": "Son imzanın zaman damgasındaki tarih",
+     "yanlis": "Belgenin hazırlanmaya başladığı tarih",
+     "dogruSolda": false,
+     "tabela": "Son imzanın zaman",
+     "aciklama": "Tarih son imza zamanıdır.",
+     "yanlisNeden": "Hazırlık tarihi değildir."
+    },
+    {
+     "id": "b7",
+     "olay": "Konu satırının yazımı nasıldır?",
+     "soru": "",
+     "dogru": "Kelimelerin ilk harfi büyük, sonunda nokta yok",
+     "yanlis": "Tamamen büyük harf, sonunda nokta",
+     "dogruSolda": true,
+     "tabela": "Kelimelerin ilk harfi",
+     "aciklama": "Konu ilk harfleri büyük, noktasızdır.",
+     "yanlisNeden": "Tamamen büyük harf muhataptır."
+    },
+    {
+     "id": "b8",
+     "olay": "Muhatap nasıl yazılır?",
+     "soru": "",
+     "dogru": "Ortalanarak, büyük harfle, yönelme ekiyle",
+     "yanlis": "Sola yaslı, küçük harfle",
+     "dogruSolda": false,
+     "tabela": "Ortalanarak, büyük harfle",
+     "aciklama": "Muhatap büyük harf ve yönelme eklidir.",
+     "yanlisNeden": "Küçük harf yanlıştır."
+    },
+    {
+     "id": "b9",
+     "olay": "Muhatap konudan kaç satır aşağıya yazılır?",
+     "soru": "",
+     "dogru": "İki satır",
+     "yanlis": "Dört satır",
+     "dogruSolda": true,
+     "tabela": "İki satır",
+     "aciklama": "Muhatap konudan iki satır aşağıdadır.",
+     "yanlisNeden": "Dört satır imza için üst sınırdır."
+    },
+    {
+     "id": "b10",
+     "olay": "Belge birden çok yere gidiyorsa muhatap yerine ne yazılır?",
+     "soru": "",
      "dogru": "DAĞITIM YERLERİNE",
-     "yanlis": "DAĞITIMA",
+     "yanlis": "İLGİLİ MAKAMLARA",
      "dogruSolda": true,
      "tabela": "DAĞITIM YERLERİNE",
-     "aciklama": "Muhataplar tek tek başa yazılmaz; muhatap yerine \"DAĞITIM YERLERİNE\" yazılır, liste dağıtım bölümünde verilir.",
-     "yanlisNeden": "Tek kelime kısaltıldı: \"Dağıtım yerlerine\" yerine \"Dağıtıma\" yazılmış.",
-     "anlat": [
-      "**Belgenin bölümleri, yukarıdan aşağıya**\n\n5. **Muhatap**: Konudan iki satır aşağıda, ortalanarak, büyük harfle ve yönelme ekiyle yazılır (MİLLÎ EĞİTİM MÜDÜRLÜĞÜNE). Gerçek kişiye yazılırken \"Sayın\" ibaresinden sonra adın ilk harfi büyük, soyadı tamamen büyük yazılır. Belge birden çok yere gidiyorsa muhatap yerine \"DAĞITIM YERLERİNE\" yazılır."
-     ]
+     "aciklama": "Muhatap \"DAĞITIM YERLERİNE\" olur.",
+     "yanlisNeden": "Diğer ifade yönetmelikte yok."
     },
     {
-     "id": "q08",
-     "olay": "Bir müdür yardımcısı, hazırladığı resmî yazıda daha önce gelen birden fazla yazıya ilgi vermektedir.",
-     "soru": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre birden fazla ilginin sıralanış biçimi hangisidir?",
-     "dogru": "Eskiden yeniye, harflerle",
-     "yanlis": "Yeniden eskiye, rakamlarla",
-     "dogruSolda": true,
-     "tabela": "Eskiden yeniye, harflerle",
-     "aciklama": "Birden çok ilgi tarih sırasına göre eskiden yeniye sıralanır ve a), b) gibi harflerle numaralanır.",
-     "yanlisNeden": "Yeniden eskiye değil, eskiden yeniye sıralanır.",
-     "anlat": [
-      "**Belgenin bölümleri, yukarıdan aşağıya**\n\n6. **İlgi**: Bağlantılı belgeyi gösterir. Birden çok ilgi varsa **eskiden yeniye** sıralanır ve \"a)\", \"b)\" gibi harflerle numaralanır.\n7. **Metin**\n8. **İmza**: Metnin bitiminden iki ila dört satır aşağıda, en sağda; ad ilk harfi büyük, soyadı büyük harfle, altında unvan.\n9. **Ek** ve **Dağıtım**"
-     ]
-    },
-    {
-     "id": "q21",
-     "olay": "Bir resmî yazıda 3 Mart, 15 Mart ve 1 Nisan tarihli üç belgeye ilgi verilecektir.",
-     "soru": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre bu ilgilerin sıralanış biçimi hangisidir?",
-     "dogru": "Eskiden yeniye; \"a)\", \"b)\", \"c)\" harfleriyle numaralanır",
-     "yanlis": "Eskiden yeniye; rakamla numaralanır",
-     "dogruSolda": false,
-     "tabela": "Belgenin bölümleri",
-     "aciklama": "En güncel belgenin başa yazılacağı sanılır. Birden çok ilgi eskiden yeniye sıralanır ve harflerle numaralanır.",
-     "yanlisNeden": "Numaralama yanlış."
-    },
-    {
-     "id": "q03",
-     "olay": "Bir okul müdürü, öğretmen norm kadrosuyla ilgili bir konuda il millî eğitim müdürlüğüne resmî yazı göndermektedir.",
-     "soru": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre bu yazının son cümlesi hangisiyle bitmelidir?",
-     "dogru": "... arz ederim",
-     "yanlis": "... rica ederim",
-     "dogruSolda": true,
-     "tabela": "... arz ederim",
-     "aciklama": "Üst makama giden yazılar \"arz ederim\" ile biter.",
-     "yanlisNeden": "Rica ederim alt makama yazılır.",
-     "anlat": [
-      "**Metnin son cümlesi**\n\n• **Alt makama**: ... rica ederim.\n• **Üst ve aynı düzey makama**: ... arz ederim.\n• **Hem üst hem alt makama**: ... arz ve rica ederim. (ya da ... arz/rica ederim.)\nSakın düşme: Aynı düzeydeki makama da \"arz ederim\" yazılır, \"rica ederim\" değil. \"Rica ederim\" yalnız alt makamlara yazılır."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Metnin son cümlesi",
-   "alt": "İmzada yetki devri ve vekâlet",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q04",
-     "olay": "Bir ilçe millî eğitim müdürlüğü, hazırladığı bir yazıyı hem üst makamlara hem de bağlı okullara dağıtımlı olarak göndermektedir.",
-     "soru": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre bu yazı hangisiyle bitirilir?",
-     "dogru": "... arz ve rica ederim",
-     "yanlis": "... rica ederim",
-     "dogruSolda": true,
-     "tabela": "... arz ve rica ederim",
-     "aciklama": "Hem üst hem alt makamlara giden yazılarda \"arz ve rica ederim\" kullanılır.",
-     "yanlisNeden": "Yalnız alt makama gidiyor olsaydı."
-    },
-    {
-     "id": "q05",
-     "olay": "Bir okul müdürlüğü, aynı ilçedeki başka bir okul müdürlüğüne ortak bir etkinlikle ilgili resmî yazı göndermektedir.",
-     "soru": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre aynı düzeydeki bir makama gönderilen bu yazının son cümlesi hangisi olmalıdır?",
-     "dogru": "... arz ederim",
-     "yanlis": "... arz ve rica ederim",
-     "dogruSolda": true,
-     "tabela": "... arz ederim",
-     "aciklama": "Üst ve aynı düzey makamlara \"arz ederim\" yazılır. \"Rica ederim\" yalnız alt makamlar içindir.",
-     "yanlisNeden": "Arz ve rica hem üst hem alta dağıtımda kullanılır."
-    },
-    {
-     "id": "q19",
-     "olay": "Bir okul müdürü, okulun bina onarım ihtiyacını ilçe millî eğitim müdürlüğüne resmî yazıyla bildirmektedir.",
-     "soru": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre bu yazı aşağıdaki ifadelerden hangisiyle bitirilmelidir?",
-     "dogru": "... arz ederim",
-     "yanlis": "... arz ve rica ederim",
-     "dogruSolda": false,
-     "tabela": "... arz ederim",
-     "aciklama": "Kurumlar arası yazışmada \"rica ederim\" yeterli sanılır. Üst makama yazılan yazı \"arz ederim\" ile biter.",
-     "yanlisNeden": "Karma kalıp: Hem üst hem alt makama gidiyorsa kullanılır."
-    },
-    {
-     "id": "q22",
-     "olay": "Bir il millî eğitim müdürlüğü, aynı yazıyı dağıtımlı olarak hem valiliğe hem de ilçe millî eğitim müdürlüklerine gönderecektir.",
-     "soru": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre bu yazının bitiş ifadesi hangisi olmalıdır?",
-     "dogru": "\"... arz ve rica ederim.\"",
-     "yanlis": "\"... rica ederim.\"",
-     "dogruSolda": true,
-     "tabela": "\"... arz ve rica ederim.\"",
-     "aciklama": "Üst ve alt makama birlikte giden dağıtımlı yazı \"arz ve rica ederim\" ile biter."
-    },
-    {
-     "id": "q23",
-     "olay": "Resmî yazışmada aynı düzeydeki bir makama yazılan yazının bitiş ifadesi hangisidir?",
+     "id": "b11",
+     "olay": "Gerçek kişiye yazarken muhatap nasıl yazılır?",
      "soru": "",
-     "dogru": "\"... arz ederim.\"",
-     "yanlis": "\"... arz ve rica ederim.\"",
+     "dogru": "\"Sayın\" + adın ilk harfi büyük, soyadı tamamen büyük",
+     "yanlis": "Adı ve soyadı tamamen küçük",
+     "dogruSolda": false,
+     "tabela": "\"Sayın\" + adın ilk harfi",
+     "aciklama": "Sayın Ali YILMAZ biçimindedir.",
+     "yanlisNeden": "Küçük harf yanlıştır."
+    },
+    {
+     "id": "b12",
+     "olay": "Birden çok ilgi nasıl sıralanır?",
+     "soru": "",
+     "dogru": "Eskiden yeniye, a), b) ile",
+     "yanlis": "Yeniden eskiye, 1), 2) ile",
      "dogruSolda": true,
-     "tabela": "\"... arz ederim.\"",
-     "aciklama": "Aynı düzeydeki makama da \"arz ederim\" yazılır; \"rica ederim\" yalnız alt makamadır."
+     "tabela": "Eskiden yeniye, a), b) ile",
+     "aciklama": "İlgiler eskiden yeniye harflerle sıralanır.",
+     "yanlisNeden": "Yeniden eskiye tuzaktır."
     },
     {
-     "id": "q09",
-     "olay": "Bir valilikte, valinin yetki devrettiği bir vali yardımcısı resmî bir yazıyı imzalayacaktır.",
-     "soru": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre bu yazının imza bölümünün ikinci satırına hangisi yazılır?",
-     "dogru": "Vali a",
-     "yanlis": "Vali V",
+     "id": "b13",
+     "olay": "İmza metnin bitiminden kaç satır aşağıya atılır?",
+     "soru": "",
+     "dogru": "İki ila dört satır",
+     "yanlis": "Bir satır",
      "dogruSolda": false,
-     "tabela": "Vali a",
-     "aciklama": "Yetki devrinde ikinci satıra yetkiyi devreden makam \"a.\" ile yazılır: \"Vali a.\" Üçüncü satırda imzalayanın unvanı yer alır.",
-     "yanlisNeden": "\"V.\" vekâlette kullanılır.",
-     "anlat": [
-      "**İmzada yetki devri ve vekâlet**\n\n• **Yetki devri**: İkinci satırda yetkiyi devreden makam \"a.\" ile yazılır: \"Vali a.\", \"Bakan a.\". Üçüncü satıra imzalayanın kendi unvanı gelir.\n• **Vekâlet**: İkinci satıra \"Genel Müdür V.\" gibi vekâlet edilen makam yazılır.\n• Belgede iki imza varsa üst unvanlı kişi **sağda** yer alır.\n• Zorunlu hâllerde el yazısıyla atılan imza **mavi** kalemle atılır."
-     ]
+     "tabela": "İki ila dört satır",
+     "aciklama": "İmza 2-4 satır aşağıdadır.",
+     "yanlisNeden": "Bir satır yanlıştır."
     },
     {
-     "id": "q13",
-     "olay": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre\nI. Gerçek kişiye yazılan yazıda muhatap \"Sayın\" ibaresiyle yazılır ve soyadı büyük harfle yazılır.\nII. İki imzalı belgede üst unvanlı kişinin imzası solda yer alır.\nIII. Birden çok muhatabı olan belgede muhatap bölümüne \"DAĞITIM YERLERİNE\" yazılır.",
-     "soru": "ifadelerinden hangileri doğrudur?",
-     "dogru": "I ve III",
-     "yanlis": "II ve III",
+     "id": "b14",
+     "olay": "25126 sayısı resmî yazıda nasıl yazılır?",
+     "soru": "",
+     "dogru": "25.126",
+     "yanlis": "25,126",
+     "dogruSolda": true,
+     "tabela": "25.126",
+     "aciklama": "Binlik ayırıcı noktadır.",
+     "yanlisNeden": "Virgül ondalık ayırıcıdır."
+    },
+    {
+     "id": "b15",
+     "olay": "Ondalık ayırıcı nedir?",
+     "soru": "",
+     "dogru": "Virgül",
+     "yanlis": "Nokta",
      "dogruSolda": false,
-     "tabela": "İmzada yetki devri",
-     "aciklama": "II yanlıştır: İki imza varsa üst unvanlı kişi sağda yer alır.",
-     "yanlisNeden": "II yanlıştır."
+     "tabela": "Virgül",
+     "aciklama": "Ondalık ayırıcı virgüldür (10.545,72).",
+     "yanlisNeden": "Nokta binlik ayırıcıdır."
+    },
+    {
+     "id": "b16",
+     "olay": "Ek numarası belgenin neresine yazılır?",
+     "soru": "",
+     "dogru": "Her ekin sağ üst köşesine",
+     "yanlis": "Her ekin alt ortasına",
+     "dogruSolda": true,
+     "tabela": "Her ekin sağ üst köşesine",
+     "aciklama": "EK-1 sağ üst köşededir.",
+     "yanlisNeden": "Alt orta yanlıştır."
+    },
+    {
+     "id": "b17",
+     "olay": "Çok sayfalı yazıda imza, ek ve dağıtım nerede bulunur?",
+     "soru": "",
+     "dogru": "Yalnız son sayfada",
+     "yanlis": "Her sayfada",
+     "dogruSolda": false,
+     "tabela": "Yalnız son sayfada",
+     "aciklama": "İmza, ek ve dağıtım son sayfadadır.",
+     "yanlisNeden": "Her sayfada değildir."
+    },
+    {
+     "id": "b18",
+     "olay": "Çok sayfalı yazıda sayı, tarih, konu, muhatap ve ilgi nerede bulunur?",
+     "soru": "",
+     "dogru": "Yalnız ilk sayfada",
+     "yanlis": "Her sayfada",
+     "dogruSolda": true,
+     "tabela": "Yalnız ilk sayfada",
+     "aciklama": "Bunlar yalnız ilk sayfadadır.",
+     "yanlisNeden": "Her sayfa yanlıştır."
+    },
+    {
+     "id": "b19",
+     "olay": "Başlığın ilk satırında ne yazar?",
+     "soru": "",
+     "dogru": "T.C.",
+     "yanlis": "İdarenin adı",
+     "dogruSolda": false,
+     "tabela": "T.C",
+     "aciklama": "İlk satır \"T.C.\"dir.",
+     "yanlisNeden": "İdare adı ikinci satırdır."
+    },
+    {
+     "id": "b20",
+     "olay": "Ay adı harfle yazılırsa tarih nasıl olur?",
+     "soru": "",
+     "dogru": "1 Eylül 2026 (araya işaret konmaz)",
+     "yanlis": "1.Eylül.2026",
+     "dogruSolda": false,
+     "tabela": "1 Eylül 2026 (araya işaret",
+     "aciklama": "Harfle yazılan ayda işaret konmaz.",
+     "yanlisNeden": "Nokta konmaz."
+    },
+    {
+     "id": "b21",
+     "olay": "Sayı bölümünde DETSİS'ten sonra ne gelir?",
+     "soru": "",
+     "dogru": "Standart dosya planı kodu ve kayıt numarası",
+     "yanlis": "Muhatap kodu",
+     "dogruSolda": true,
+     "tabela": "Standart dosya planı kodu",
+     "aciklama": "Sırada dosya planı kodu ve kayıt numarası var.",
+     "yanlisNeden": "Muhatap kodu yoktur."
     }
    ]
   },
   {
-   "id": "y4",
-   "ad": "4. İmzada yetki devri ve vekâlet",
-   "alt": "Sayıların ve eklerin yazımı, Gizlilik dereceleri, ivedilik ve paraf",
+   "id": "son",
+   "ad": "Metnin son cümlesi ve imza yolu",
+   "alt": "Arz, rica; a. ve V.",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q20",
-     "olay": "Okul müdürü yıllık izindeyken, müdürlüğe vekâlet eden müdür yardımcısı bir resmî yazıyı imzalayacaktır.",
-     "soru": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre imza bölümünün ikinci satırına hangisi yazılmalıdır?",
-     "dogru": "Müdür V",
-     "yanlis": "Müdür a",
+     "id": "s1",
+     "olay": "Alt makama yazılan yazı nasıl biter?",
+     "soru": "",
+     "dogru": "Rica ederim",
+     "yanlis": "Arz ederim",
      "dogruSolda": false,
-     "tabela": "Müdür V",
-     "aciklama": "\"a.\" ile \"V.\" karıştırılır. Asıl yetkili yokken yerine imza atmak vekâlettir; ikinci satıra vekâlet edilen makam \"Müdür V.\" olarak yazılır. \"a.\" yetki devrinde kullanılır.",
-     "yanlisNeden": "Kısaltma karıştırıldı: \"a.\" yetki devridir.",
+     "tabela": "Rica ederim",
+     "aciklama": "Alt makama \"rica ederim\" yazılır.",
+     "yanlisNeden": "Arz üst ve aynı düzeyedir.",
      "anlat": [
-      "**İmzada yetki devri ve vekâlet**\n\nBak hocam: \"a.\" adına demektir, yetki devrinde kullanılır. \"V.\" vekâlettir; asıl yetkili yokken onun yerine imza atılır. İkisini karıştıran şık yanlıştır."
+      "• **Alt makama:** \"... **rica ederim**.\"\n• **Üst ve aynı düzey makama:** \"... **arz ederim**.\"\n• **Hem üst hem alt makama:** \"... **arz ve rica ederim**.\" (ya da \"arz/rica ederim\")\n\nSakın düşme: **aynı düzeydeki** makama da \"**arz ederim**\" yazılır.",
+      "• **Yetki devri:** ikinci satıra devreden makam \"**a.**\" ile (\"Vali a.\", \"Bakan a.\"); üçüncü satıra imzalayanın kendi unvanı.\n• **Vekâlet:** ikinci satıra vekâlet edilen makam \"**V.**\" ile (\"Genel Müdür V.\").\n• İki imza varsa **üst unvanlı kişi sağda**.\n• Zorunlu hâllerde el yazısıyla imza **mavi** kalemle.\n\n\"**a.**\" adına demektir, **yetki devridir**; \"**V.**\" **vekâlettir**, asıl yetkili yokken onun yerine imza."
      ]
     },
     {
-     "id": "q24",
-     "olay": "Bir resmî yazının imza bölümünde \"Vali a.\" ifadesi yer almaktadır.",
-     "soru": "Bu ifadenin anlamı hangisidir?",
-     "dogru": "Yetki devriyle valinin adına imza atıldığını",
-     "yanlis": "Valinin onayının beklendiğini",
-     "dogruSolda": false,
-     "tabela": "İmzada yetki devri",
-     "aciklama": "\"a.\" adına demektir, yetki devrinde kullanılır; \"V.\" vekâlettir."
-    },
-    {
-     "id": "q12",
-     "olay": "Bir okul müdürlüğü, okul-aile birliği bütçesine ilişkin bir resmî yazıda \"on bin beş yüz kırk beş virgül yetmiş iki\" sayısını rakamla yazacaktır.",
-     "soru": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'e göre bu sayı hangisi gibi yazılır?",
-     "dogru": "10.545,72",
-     "yanlis": "10 545,72",
-     "dogruSolda": false,
-     "tabela": "10.545,72",
-     "aciklama": "Binlik ayırıcı nokta, ondalık ayırıcı virgüldür: 10.545,72.",
-     "yanlisNeden": "Boşlukla ayırma kullanılmaz.",
-     "anlat": [
-      "**Sayıların ve eklerin yazımı**\n\n• Dört ve daha fazla haneli sayılar sondan üçerli gruplara nokta ile ayrılır (25.126); ondalık ayırıcı virgüldür (10.545,72).\n• Birden çok ek varsa ekler numaralanır; her ekin sağ üst köşesine \"EK-1\", \"EK-2\" yazılır.\n• Çok sayfalı yazıda sayı, tarih, konu, muhatap ve ilgi yalnız ilk sayfada; imza, ek ve dağıtım yalnız son sayfada bulunur."
-     ]
-    },
-    {
-     "id": "q25",
-     "olay": "I. Kenar boşlukları üst, sol ve sağdan 1,5 cm'dir.\nII. Konu satırının sonuna nokta konur.\nIII. Birden çok ilgi eskiden yeniye doğru sıralanır.",
-     "soru": "Resmî yazışma kurallarıyla ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "I ve III",
-     "yanlis": "II ve III",
+     "id": "s2",
+     "olay": "Aynı düzeydeki makama yazılan yazı nasıl biter?",
+     "soru": "",
+     "dogru": "Arz ederim",
+     "yanlis": "Rica ederim",
      "dogruSolda": true,
-     "tabela": "Sayıların ve eklerin yazımı",
-     "aciklama": "Konu satırının sonuna nokta konmaz.",
-     "anlat": [
-      "**Sayıların ve eklerin yazımı**\n\nBurada çok kişi yanılıyor: Konu satırının sonuna nokta konmaz ve kelimelerin yalnız ilk harfleri büyük yazılır. Muhatap ise tamamen büyük harfle yazılır."
-     ]
+     "tabela": "Arz ederim",
+     "aciklama": "Aynı düzeye de \"arz ederim\" yazılır.",
+     "yanlisNeden": "En sık yapılan hata \"rica\"dır."
     },
     {
-     "id": "q30",
-     "olay": "Yetkisiz açıklanması hâlinde Devlete son derece büyük zarar verecek bilgiler taşıyan belgelere hangi gizlilik derecesi verilir?",
+     "id": "s3",
+     "olay": "Hem üst hem alt makama giden yazı nasıl biter?",
+     "soru": "",
+     "dogru": "Arz ve rica ederim",
+     "yanlis": "Saygılarımla",
+     "dogruSolda": false,
+     "tabela": "Arz ve rica ederim",
+     "aciklama": "İkisine birden \"arz ve rica ederim\".",
+     "yanlisNeden": "\"Saygılarımla\" resmî bitiş değildir."
+    },
+    {
+     "id": "s4",
+     "olay": "Üst makama yazılan yazı nasıl biter?",
+     "soru": "",
+     "dogru": "Arz ederim",
+     "yanlis": "Rica ederim",
+     "dogruSolda": true,
+     "tabela": "Arz ederim",
+     "aciklama": "Üst makama \"arz ederim\".",
+     "yanlisNeden": "Rica alt makama."
+    },
+    {
+     "id": "s5",
+     "olay": "İmzada \"Vali a.\" ne anlama gelir?",
+     "soru": "",
+     "dogru": "Vali adına (yetki devri)",
+     "yanlis": "Vali vekili",
+     "dogruSolda": false,
+     "tabela": "Vali adına (yetki devri)",
+     "aciklama": "\"a.\" adına demektir, yetki devridir.",
+     "yanlisNeden": "Vekâlet \"V.\" ile gösterilir."
+    },
+    {
+     "id": "s6",
+     "olay": "İmzada \"Genel Müdür V.\" ne anlama gelir?",
+     "soru": "",
+     "dogru": "Vekâlet",
+     "yanlis": "Yetki devri",
+     "dogruSolda": true,
+     "tabela": "Vekâlet",
+     "aciklama": "\"V.\" vekâlettir.",
+     "yanlisNeden": "Yetki devri \"a.\" ile gösterilir."
+    },
+    {
+     "id": "s7",
+     "olay": "Yetki devrinde üçüncü satıra ne yazılır?",
+     "soru": "",
+     "dogru": "İmzalayanın kendi unvanı",
+     "yanlis": "Devreden makamın adı",
+     "dogruSolda": false,
+     "tabela": "İmzalayanın kendi unvanı",
+     "aciklama": "Üçüncü satır imzalayanın unvanıdır.",
+     "yanlisNeden": "Devreden makam ikinci satırdadır."
+    },
+    {
+     "id": "s8",
+     "olay": "Belgede iki imza varsa üst unvanlı kişi nerede yer alır?",
+     "soru": "",
+     "dogru": "Sağda",
+     "yanlis": "Solda",
+     "dogruSolda": true,
+     "tabela": "Sağda",
+     "aciklama": "Üst unvanlı sağdadır.",
+     "yanlisNeden": "Sol yanlıştır."
+    },
+    {
+     "id": "s9",
+     "olay": "Zorunlu hâllerde el yazısıyla imza hangi renk kalemle atılır?",
+     "soru": "",
+     "dogru": "Mavi",
+     "yanlis": "Siyah",
+     "dogruSolda": false,
+     "tabela": "Mavi",
+     "aciklama": "İmza mavi kalemle atılır.",
+     "yanlisNeden": "Siyah yanlıştır."
+    }
+   ]
+  },
+  {
+   "id": "gizli",
+   "ad": "Gizlilik, ivedilik, paraf yolu",
+   "alt": "Çok gizliden hizmete özele",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "g1",
+     "olay": "En yüksek gizlilik derecesi hangisidir?",
      "soru": "",
      "dogru": "Çok gizli",
      "yanlis": "Gizli",
-     "dogruSolda": true,
-     "tabela": "Çok gizli",
-     "aciklama": "En yüksek gizlilik derecesi çok gizlidir; yetkisiz açıklanması Devlete son derece büyük zarar verecek bilgiler için kullanılır.",
-     "anlat": [
-      "**Gizlilik dereceleri, ivedilik ve paraf**\n\n**Gizlilik dereceleri** (en yüksekten en düşüğe):\n1. **Çok gizli:** Yetkisiz açıklanması Devlete **son derece büyük** zarar verecek bilgiler.\n2. **Gizli:** Devletin güvenliğine, prestijine ve çıkarlarına **ciddi** zarar verecek bilgiler.\n3. **Özel:** Kurumun çıkarlarına ya da kişilerin hak ve itibarına **zarar verebilecek** bilgiler."
-     ]
-    },
-    {
-     "id": "q28",
-     "olay": "Resmî yazışmalarda \"ACELE\" ve \"GÜNLÜ\" ifadeleri belgenin hangi özelliğini gösterir?",
-     "soru": "",
-     "dogru": "İvedilik durumunu",
-     "yanlis": "Gizlilik derecesini",
      "dogruSolda": false,
-     "tabela": "İvedilik durumunu",
-     "aciklama": "ACELE ve GÜNLÜ ivedilik ifadeleridir; günlü belgede cevap verilmesi gereken tarih belirtilir.",
-     "yanlisNeden": "Gizlilik derecesi ayrı ifadelerle gösterilir.",
+     "tabela": "Çok gizli",
+     "aciklama": "En yüksek çok gizlidir.",
+     "yanlisNeden": "Gizli ikinci sıradadır.",
      "anlat": [
-      "**Gizlilik dereceleri, ivedilik ve paraf**\n\n4. **Hizmete özel:** Ancak **görevle ilgili kişilerin** bilmesi gereken, yetkisiz açıklanması istenmeyen bilgiler.\n• Gizlilik derecesi belgenin **üst ve alt** kısmına yazılır; gizlilik dereceli belgeler kapalı ve gizlilik derecesine uygun yöntemlerle gönderilir.\n• Gizlilik derecesi, belgeyi hazırlayan birimce **içeriğe göre** belirlenir; gereğinden yüksek ya da düşük derece verilmez.",
-      "**Gizlilik dereceleri, ivedilik ve paraf**\n\n**İvedilik:** Belgenin işleme konulma önceliğini gösterir; **\"ACELE\"** ya da **\"GÜNLÜ\"** ifadesi kullanılır. Günlü belgede cevabın verilmesi gereken **tarih** belirtilir.\n**Paraf:** Belgeyi **hazırlayan ve kontrol eden** görevlilerin, imza yetkilisinden önce belge üzerinde (elektronik ortamda e-imzayla) attığı onaydır. Paraf, belgenin hazırlanmasında **sorumluluk** taşıyanları gösterir."
+      "**Gizlilik dereceleri** (en yüksekten en düşüğe):\n1. **Çok gizli:** Devlete **son derece büyük** zarar.\n2. **Gizli:** Devletin güvenliğine, prestijine ve çıkarlarına **ciddi** zarar.\n3. **Özel:** kurumun çıkarlarına ya da kişilerin **hak ve itibarına** zarar verebilecek.\n4. **Hizmete özel:** ancak **görevle ilgili kişilerin** bilmesi gereken bilgiler.\n\n• Gizlilik derecesi belgenin **üst ve alt** kısmına yazılır; **kapalı** gönderilir.\n• Derece belgeyi hazırlayan birimce **içeriğe göre** belirlenir; gereğinden yüksek ya da düşük verilmez.",
+      "• **İvedilik:** işleme konulma önceliği; \"**ACELE**\" ya da \"**GÜNLÜ**\". Günlü belgede cevap **tarihi** belirtilir.\n• **Paraf:** belgeyi **hazırlayan ve kontrol eden** görevlilerin, imza yetkilisinden **önce** attığı onay; **sorumluluk** taşıyanları gösterir.\n• **Koordinasyon:** başka birimlerin görüşü gerekiyorsa o birim yetkilileri **koordinasyon** bölümünde imzalar.\n\nSakın düşme: sıra **Çok gizli > Gizli > Özel > Hizmete özel**; en düşük **hizmete özel**dir. ACELE/GÜNLÜ gizlilik değil **ivediliktir**."
      ]
     },
     {
-     "id": "q29",
-     "olay": "Resmî yazışmada belgeyi hazırlayan ve kontrol eden görevlilerin imza yetkilisinden önce attığı onaya ne ad verilir?",
-     "soru": "",
-     "dogru": "Paraf",
-     "yanlis": "Onay",
-     "dogruSolda": true,
-     "tabela": "Paraf",
-     "aciklama": "Koordinasyon başka birimlerin görüşüdür; hazırlayan ve kontrol edenin onayı paraftır.",
-     "yanlisNeden": "Kavram karıştırıldı: Onay, üst makamın işlemi uygun bulmasıdır."
-    },
-    {
-     "id": "q27",
-     "olay": "Resmî yazışmalarda kullanılan gizlilik derecelerinden en düşük olanı hangisidir?",
+     "id": "g2",
+     "olay": "En düşük gizlilik derecesi hangisidir?",
      "soru": "",
      "dogru": "Hizmete özel",
-     "yanlis": "Kişiye özel",
+     "yanlis": "Özel",
      "dogruSolda": true,
      "tabela": "Hizmete özel",
-     "aciklama": "Gizlilik dereceleri yüksekten düşüğe çok gizli, gizli, özel ve hizmete özeldir.",
-     "yanlisNeden": "Kişiye özel gizlilik derecesi sayılmaz.",
-     "anlat": [
-      "**Gizlilik dereceleri, ivedilik ve paraf**\n\n**Koordinasyon:** Belge, başka birimlerin görüşünü gerektiriyorsa ilgili birim yetkilileri **koordinasyon** bölümünde imzalar.\nSakın düşme: Gizlilik derecelerinin sırası **Çok gizli > Gizli > Özel > Hizmete özel**. \"Özel\" ile \"Hizmete özel\" yer değiştirilerek sorulur; en düşük derece **hizmete özel**dir. \"ACELE/GÜNLÜ\" gizlilik değil **ivedilik** ifadesidir."
-     ]
+     "aciklama": "En düşük hizmete özeldir.",
+     "yanlisNeden": "Özel üçüncü sıradadır."
+    },
+    {
+     "id": "g3",
+     "olay": "Devletin güvenliğine ve prestijine ciddi zarar verecek bilgi hangi derecedir?",
+     "soru": "",
+     "dogru": "Gizli",
+     "yanlis": "Çok gizli",
+     "dogruSolda": false,
+     "tabela": "Gizli",
+     "aciklama": "Ciddi zarar gizlidir.",
+     "yanlisNeden": "Son derece büyük zarar çok gizlidir."
+    },
+    {
+     "id": "g4",
+     "olay": "Kişilerin hak ve itibarına zarar verebilecek bilgi hangi derecedir?",
+     "soru": "",
+     "dogru": "Özel",
+     "yanlis": "Hizmete özel",
+     "dogruSolda": true,
+     "tabela": "Özel",
+     "aciklama": "Hak ve itibar özeldir.",
+     "yanlisNeden": "Hizmete özel görevlilerin bilmesi gerekendir."
+    },
+    {
+     "id": "g5",
+     "olay": "Yalnız görevle ilgili kişilerin bilmesi gereken bilgi hangi derecedir?",
+     "soru": "",
+     "dogru": "Hizmete özel",
+     "yanlis": "Özel",
+     "dogruSolda": false,
+     "tabela": "Hizmete özel",
+     "aciklama": "Görevlilerin bilmesi gereken hizmete özeldir.",
+     "yanlisNeden": "Özel itibarla ilgilidir."
+    },
+    {
+     "id": "g6",
+     "olay": "Gizlilik derecesi belgenin neresine yazılır?",
+     "soru": "",
+     "dogru": "Üst ve alt kısmına",
+     "yanlis": "Yalnız konu satırına",
+     "dogruSolda": true,
+     "tabela": "Üst ve alt kısmına",
+     "aciklama": "Derece üstte ve altta yazılır.",
+     "yanlisNeden": "Konu satırı değildir."
+    },
+    {
+     "id": "g7",
+     "olay": "Gizlilik derecesini kim belirler?",
+     "soru": "",
+     "dogru": "Belgeyi hazırlayan birim, içeriğe göre",
+     "yanlis": "Muhatap kurum",
+     "dogruSolda": false,
+     "tabela": "Belgeyi hazırlayan birim",
+     "aciklama": "Hazırlayan birim içeriğe göre belirler.",
+     "yanlisNeden": "Muhatap belirlemez."
+    },
+    {
+     "id": "g8",
+     "olay": "\"ACELE\" ve \"GÜNLÜ\" ifadeleri neyi gösterir?",
+     "soru": "",
+     "dogru": "İvediliği",
+     "yanlis": "Gizlilik derecesini",
+     "dogruSolda": true,
+     "tabela": "İvediliği",
+     "aciklama": "Bunlar ivedilik ifadeleridir.",
+     "yanlisNeden": "Gizlilik değildir."
+    },
+    {
+     "id": "g9",
+     "olay": "Günlü belgede ne belirtilir?",
+     "soru": "",
+     "dogru": "Cevabın verilmesi gereken tarih",
+     "yanlis": "Belgenin gizlilik derecesi",
+     "dogruSolda": false,
+     "tabela": "Cevabın verilmesi gereken",
+     "aciklama": "Günlü belgede cevap tarihi yazar.",
+     "yanlisNeden": "Gizlilik ayrı konudur."
+    },
+    {
+     "id": "g10",
+     "olay": "Paraf nedir?",
+     "soru": "",
+     "dogru": "Hazırlayan ve kontrol edenlerin imzadan önce attığı onay",
+     "yanlis": "İmza yetkilisinin son imzası",
+     "dogruSolda": false,
+     "tabela": "Hazırlayan ve kontrol",
+     "aciklama": "Paraf hazırlayanların onayıdır.",
+     "yanlisNeden": "Son imza yetkilinindir."
+    },
+    {
+     "id": "g11",
+     "olay": "Paraf neyi gösterir?",
+     "soru": "",
+     "dogru": "Belgenin hazırlanmasında sorumluluk taşıyanları",
+     "yanlis": "Belgenin gizlilik derecesini",
+     "dogruSolda": true,
+     "tabela": "Belgenin hazırlanmasında",
+     "aciklama": "Paraf sorumluluğu gösterir.",
+     "yanlisNeden": "Gizlilik değildir."
+    },
+    {
+     "id": "g12",
+     "olay": "Başka birimlerin görüşü gereken belgede o birimler nerede imza atar?",
+     "soru": "",
+     "dogru": "Koordinasyon bölümünde",
+     "yanlis": "Dağıtım bölümünde",
+     "dogruSolda": false,
+     "tabela": "Koordinasyon bölümünde",
+     "aciklama": "Görüş koordinasyon bölümündedir.",
+     "yanlisNeden": "Dağıtım alıcı listesidir."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Okul müdürü ilçe millî eğitim müdürlüğüne bir yazı hazırlıyor.",
+   "soru": "Yazı nasıl bitmeli?",
+   "dogru": "Arz ederim",
+   "yanlis": "Rica ederim",
+   "dogruSolda": true,
+   "tabela": "Arz ederim",
+   "aciklama": "İlçe MEM üst makamdır; arz ederim.",
+   "yanlisNeden": "Rica alt makamadır."
+  },
+  {
+   "id": "x2",
+   "olay": "Okul müdürü öğretmenlerine bir duyuru yazısı hazırlıyor.",
+   "soru": "Yazı nasıl bitmeli?",
+   "dogru": "Rica ederim",
+   "yanlis": "Arz ederim",
+   "dogruSolda": false,
+   "tabela": "Rica ederim",
+   "aciklama": "Öğretmenler alt makamdır.",
+   "yanlisNeden": "Arz üst makamadır."
+  },
+  {
+   "id": "x3",
+   "olay": "Bir memur konu satırına \"ÖĞRETMEN NÖBET ÇİZELGESİ.\" yazdı.",
+   "soru": "Hata nedir?",
+   "dogru": "Konu ilk harfleri büyük ve noktasız yazılır",
+   "yanlis": "Hata yok",
+   "dogruSolda": true,
+   "tabela": "Konu ilk harfleri büyük",
+   "aciklama": "Doğrusu \"Öğretmen Nöbet Çizelgesi\"dir.",
+   "yanlisNeden": "Tamamen büyük harf muhatap içindir."
+  },
+  {
+   "id": "x4",
+   "olay": "Müdür izindeyken müdür yardımcısı müdürlük görevini vekâleten yürütüp yazıyı imzaladı.",
+   "soru": "İmzanın ikinci satırına ne yazılır?",
+   "dogru": "Müdür V.",
+   "yanlis": "Müdür a.",
+   "dogruSolda": false,
+   "tabela": "Müdür V",
+   "aciklama": "Vekâlet \"V.\" ile gösterilir.",
+   "yanlisNeden": "\"a.\" yetki devridir."
+  },
+  {
+   "id": "x5",
+   "olay": "Öğrenci sağlık raporlarını içeren bir yazı hazırlanıyor.",
+   "soru": "En uygun gizlilik derecesi hangisidir?",
+   "dogru": "Özel",
+   "yanlis": "Çok gizli",
+   "dogruSolda": true,
+   "tabela": "Özel",
+   "aciklama": "Kişilerin hak ve itibarı özel derecedir.",
+   "yanlisNeden": "Çok gizli devlete büyük zarardır."
+  },
   {
    "id": "e-1jghrmp",
    "olay": "E-imzalı bir resmî yazının çıktısı alındı. Çıktı ayrıca elle imzalanır mı?",

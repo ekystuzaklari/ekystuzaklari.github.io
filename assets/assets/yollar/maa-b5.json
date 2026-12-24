@@ -1,659 +1,738 @@
 {
  "konu": "maa-b5",
  "ad": "Okuryazarlık Becerileri ve Sistem Düşüncesi",
- "alt": "19 anlatım, 51 çatal.",
+ "alt": "Okuryazarlık becerileri ve sistem düşüncesi: dokuz okuryazarlık, üç düzey, her okuryazarlığın düzey becerileri.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Dokuz Okuryazarlık Becerisi",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kisa",
+   "ad": "Kısa yol: dokuz okuryazarlık, üç düzey",
+   "alt": "Farkındalıktan eylemselliğe",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "Seviye: evet\nTürkiye Yüzyılı Maarif Modeli'nde okuryazarlık becerileri, programlar arası bileşenlerden biri olarak bütün öğretim programlarına yayılmaktadır.",
-     "soru": "Hangisi modelde tanımlanan okuryazarlık becerilerinden biri değildir?",
-     "dogru": "Medya okuryazarlığı",
-     "yanlis": "Sürdürülebilirlik okuryazarlığı",
-     "dogruSolda": true,
-     "tabela": "Medya okuryazarlığı",
-     "aciklama": "Modeldeki dokuz okuryazarlık: bilgi, dijital, finansal, görsel, kültür, vatandaşlık, veri, sürdürülebilirlik ve sanat okuryazarlığı.",
-     "yanlisNeden": "Sürdürülebilirlik OB8'dir.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Dokuz okuryazarlık, sistem düşüncesiyle birlikte farkındalıktan eylemselliğe doğru kazandırılır.",
-      "**Dokuz Okuryazarlık Becerisi**\n\nOkuryazarlık becerileri, programlar arası bileşenlerdendir. Modelde **9** okuryazarlık becerisi vardır ve her biri **farkındalık, işlevsellik, eylemsellik** düzeylerinde ele alınır.\n• **OB1**: Okuryazarlık: **Bilgi okuryazarlığı**; Kısa açıklama: Bilgiye ulaşma, değerlendirme, etik kullanma\n• **OB2**: Okuryazarlık: **Dijital okuryazarlık**; Kısa açıklama: Dijital araçları güvenli, etik ve etkili kullanma"
-     ]
-    },
-    {
-     "id": "q10",
-     "olay": "Bir okul müdürü, Türkiye Yüzyılı Maarif Modeli'ndeki okuryazarlık becerilerini tanıtmak için okul panosunda her biri için ayrı bir bölüm hazırlatmıştır.",
-     "soru": "Panoda yer alması gereken okuryazarlık becerisi sayısı hangisidir?",
+     "id": "k1",
+     "olay": "Modelde kaç okuryazarlık becerisi vardır?",
+     "soru": "",
      "dogru": "9",
-     "yanlis": "10",
-     "dogruSolda": false,
-     "tabela": "9",
-     "aciklama": "OB1'den OB9'a kadar dokuz okuryazarlık becerisi vardır.",
-     "yanlisNeden": "10 alan becerilerinin ders alanı sayısıdır."
-    },
-    {
-     "id": "q25",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde okuryazarlık becerileri, programlar arası bileşenler arasında yer almaktadır.",
-     "soru": "Modelde tanımlanan okuryazarlık becerisi sayısı hangisidir?",
-     "dogru": "9",
-     "yanlis": "6",
+     "yanlis": "7",
      "dogruSolda": true,
      "tabela": "9",
-     "aciklama": "20 bütünleşik beceri sayısıdır; okuryazarlık becerileri OB1-OB9, yani 9 tanedir.",
-     "yanlisNeden": "Başka sayı: 6 bilişim alan becerisi sayısıdır."
-    },
-    {
-     "id": "q06",
-     "olay": "Bir öğretmen öğrencilerinden aile bütçesini inceleyip harcamaları önceliklendiren bir plan hazırlamalarını istemiştir.",
-     "soru": "Bu etkinlik en çok aşağıdaki okuryazarlık becerilerinden hangisiyle ilgilidir?",
-     "dogru": "Finansal okuryazarlık",
-     "yanlis": "Kültür okuryazarlığı",
-     "dogruSolda": false,
-     "tabela": "Finansal okuryazarlık",
-     "aciklama": "Bütçe ve harcama planlaması finansal okuryazarlığın (OB3) konusudur.",
-     "yanlisNeden": "Kültür okuryazarlığı kültürü tanımayla ilgilidir.",
+     "aciklama": "Modelde 9 okuryazarlık vardır.",
+     "yanlisNeden": "7 yanlıştır.",
      "anlat": [
-      "**Dokuz Okuryazarlık Becerisi**\n\n• **OB3**: Okuryazarlık: **Finansal okuryazarlık**; Kısa açıklama: Para, bütçe, tasarruf ve tüketim kararları\n• **OB4**: Okuryazarlık: **Görsel okuryazarlık**; Kısa açıklama: Görsel iletileri okuma, yorumlama ve üretme\n• **OB5**: Okuryazarlık: **Kültür okuryazarlığı**; Kısa açıklama: Kendi kültürünü ve diğer kültürleri tanıma"
+      "**Dokuz okuryazarlık**, **sistem düşüncesiyle** birlikte **farkındalıktan eylemselliğe** doğru kazandırılır.\n\n• Okuryazarlık becerileri **programlar arası bileşenlerdendir**.\n• **Öğrenme çıktılarında vurgulanmayan, örtük** bir yapıdadır; süreç bileşenleri sınıf içi ve dışı etkinliklere **nüfuz ettirilir**.\n• **Okul öncesinden başlayarak sarmal** kazandırılır.\n• Sistem düşüncesiyle okuryazarlık kazandırarak **hayat boyu öğrenme yeterliklerini** güçlendirmek modelin **öncelikli** amaçlarındandır."
      ]
     },
     {
-     "id": "q19",
-     "olay": "Bir öğretmen, öğrencilerinden bir trafik güvenliği afişindeki renk, simge ve görsel öğelerin verdiği mesajı çözümlemelerini istemiştir.",
-     "soru": "Bu etkinlik en çok aşağıdaki okuryazarlık becerilerinden hangisiyle ilgilidir?",
-     "dogru": "Görsel okuryazarlık",
-     "yanlis": "Veri okuryazarlığı",
-     "dogruSolda": true,
-     "tabela": "Görsel okuryazarlık",
-     "aciklama": "Görsel mesajları okuma ve yorumlama görsel okuryazarlıkla ilgilidir.",
-     "yanlisNeden": "Veri değil; veri görselleştirme veri okuryazarlığıdır, görsel mesaj çözümleme değil."
-    },
-    {
-     "id": "q47",
-     "olay": "\"Görsel iletileri okuma, yorumlama ve üretme\" aşağıdaki okuryazarlık becerilerinden hangisinin kapsamındadır?",
+     "id": "k2",
+     "olay": "Okuryazarlık becerileri öğrenme çıktılarında nasıl yer alır?",
      "soru": "",
-     "dogru": "Görsel okuryazarlık (OB4)",
-     "yanlis": "Bilgi okuryazarlığı (OB1)",
-     "dogruSolda": true,
-     "tabela": "Görsel okuryazarlık (OB4)",
-     "aciklama": "Görsel okuryazarlık OB4'tür; sanat alan becerisi olan \"görsel mesajı okuma\" ile karıştırma."
+     "dogru": "Vurgulanmadan, örtük olarak",
+     "yanlis": "Her çıktıda açıkça yazılarak",
+     "dogruSolda": false,
+     "tabela": "Vurgulanmadan, örtük olarak",
+     "aciklama": "Okuryazarlık örtüktür.",
+     "yanlisNeden": "Açıkça yazılmaz."
     },
     {
-     "id": "q50",
-     "olay": "Bir öğretmen, öğrencilerinden bir aylık harçlıklarıyla bütçe hazırlamalarını, harcamalarını kaydetmelerini ve düzenli tasarruf planı yapmalarını istemektedir.",
-     "soru": "Bu etkinlik aşağıdaki okuryazarlık becerilerinden hangisini geliştirmeye yöneliktir?",
-     "dogru": "Finansal okuryazarlık",
-     "yanlis": "Dijital okuryazarlık",
+     "id": "k3",
+     "olay": "Okuryazarlık becerileri hangi yapıda kazandırılır?",
+     "soru": "",
+     "dogru": "Okul öncesinden başlayan sarmal yapıda",
+     "yanlis": "Yalnız ortaöğretimde",
+     "dogruSolda": true,
+     "tabela": "Okul öncesinden başlayan",
+     "aciklama": "Sarmal yapı okul öncesinden başlar.",
+     "yanlisNeden": "Yalnız ortaöğretim tuzaktır."
+    },
+    {
+     "id": "k4",
+     "olay": "Sistem düşüncesiyle okuryazarlık kazandırmanın öncelikli amacı nedir?",
+     "soru": "",
+     "dogru": "Hayat boyu öğrenme yeterliklerini güçlendirmek",
+     "yanlis": "Sınav başarısını artırmak",
      "dogruSolda": false,
-     "tabela": "Finansal okuryazarlık",
-     "aciklama": "Para, bütçe, tasarruf ve tüketim kararları finansal okuryazarlığın (OB3) konusudur."
+     "tabela": "Hayat boyu öğrenme",
+     "aciklama": "Amaç hayat boyu öğrenmedir.",
+     "yanlisNeden": "Sınav odaklılık yoktur."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Dokuz Okuryazarlık Becerisi (2)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "liste",
+   "ad": "Dokuz okuryazarlık yolu",
+   "alt": "OB1-OB9",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q12",
-     "olay": "Bir öğretmen, öğrencilerinden nüfus artışına ilişkin grafik ve tablolardaki verileri okuyup yorumlayarak sonuç çıkarmalarını istemiştir.",
-     "soru": "Bu etkinlik en çok aşağıdaki okuryazarlık becerilerinden hangisiyle ilgilidir?",
-     "dogru": "Veri okuryazarlığı",
-     "yanlis": "Sanat okuryazarlığı",
-     "dogruSolda": true,
-     "tabela": "Veri okuryazarlığı",
-     "aciklama": "Veriyi okuma, yorumlama ve ondan sonuç çıkarma veri okuryazarlığıdır (OB7).",
-     "yanlisNeden": "Sanat okuryazarlığı değil.",
-     "anlat": [
-      "**Dokuz Okuryazarlık Becerisi**\n\n• **OB6**: Okuryazarlık: **Vatandaşlık okuryazarlığı**; Kısa açıklama: Hak, sorumluluk ve demokratik katılım\n• **OB7**: Okuryazarlık: **Veri okuryazarlığı**; Kısa açıklama: Veri toplama, düzenleme, görselleştirme, yorumlama\n• **OB8**: Okuryazarlık: **Sürdürülebilirlik okuryazarlığı**; Kısa açıklama: Çevre, ekonomi ve toplum dengesini gözetme"
-     ]
-    },
-    {
-     "id": "q27",
-     "olay": "Bir öğretmen, öğrencilerinden okuldaki öğrencilerin kitap okuma alışkanlıklarına ilişkin bir anket uygulamalarını, verileri toplamalarını ve sonuçları grafiğe dökmelerini istemiştir.",
-     "soru": "Bu etkinlikte öğrencilerin en çok geliştirdiği okuryazarlık becerisi hangisidir?",
-     "dogru": "Veri okuryazarlığı",
-     "yanlis": "Görsel okuryazarlık",
-     "dogruSolda": false,
-     "tabela": "Veri okuryazarlığı",
-     "aciklama": "Grafik görsel okuryazarlığı çağrıştırır; merkezde veri toplama ve işleme varsa veri okuryazarlığıdır.",
-     "yanlisNeden": "Ürün tuzağı: Grafik görselliği çağrıştırır."
-    },
-    {
-     "id": "q36",
-     "olay": "Öğrenciler, sınıf arkadaşlarının okula geliş sürelerini toplayıp bir tabloya dönüştürmüş, grafiğini çizmiş ve sonuçları yorumlamıştır.",
-     "soru": "Bu etkinlikte öne çıkan okuryazarlık becerisi hangisidir?",
-     "dogru": "Veri okuryazarlığı",
-     "yanlis": "Bilgi okuryazarlığı",
-     "dogruSolda": true,
-     "tabela": "Veri okuryazarlığı",
-     "aciklama": "Grafik bir görsel olduğu için görsel okuryazarlık seçilir. Veri toplama, düzenleme, görselleştirme ve yorumlama veri okuryazarlığıdır.",
-     "yanlisNeden": "Yakın kavram: Bilgi okuryazarlığı bilgiye ulaşma ve değerlendirmedir."
-    },
-    {
-     "id": "q14",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde dokuz okuryazarlık becerisi tanımlanmıştır.",
-     "soru": "Hangisi bu okuryazarlık becerilerinden biri değildir?",
-     "dogru": "Sağlık okuryazarlığı",
-     "yanlis": "Kültür okuryazarlığı",
-     "dogruSolda": false,
-     "tabela": "Sağlık okuryazarlığı",
-     "aciklama": "Dokuz okuryazarlık: bilgi, dijital, finansal, görsel, kültür, vatandaşlık, veri, sürdürülebilirlik ve sanat okuryazarlığı. Sağlık okuryazarlığı bu listede yoktur.",
-     "yanlisNeden": "Kültür okuryazarlığı listededir.",
-     "anlat": [
-      "**Dokuz Okuryazarlık Becerisi**\n\n• **OB9**: Okuryazarlık: **Sanat okuryazarlığı**; Kısa açıklama: Sanat eserlerini anlama, değerlendirme, üretme\n**Listede olmayanlar** **Medya okuryazarlığı** ve **sağlık okuryazarlığı** bu listede ayrı bir madde olarak **yoktur**. Sınavda en çok bu iki kavram çeldirici olarak kullanılır."
-     ]
-    },
-    {
-     "id": "q17",
-     "olay": "Bir öğretmen, öğrencilerinden bir resim eserini renk, kompozisyon ve anlatım açısından inceleyip yorumlamalarını istemiştir.",
-     "soru": "Bu etkinlik en çok aşağıdaki okuryazarlık becerilerinden hangisiyle ilgilidir?",
-     "dogru": "Sanat okuryazarlığı",
-     "yanlis": "Dijital okuryazarlık",
-     "dogruSolda": false,
-     "tabela": "Sanat okuryazarlığı",
-     "aciklama": "Sanat eserlerini anlama ve yorumlama sanat okuryazarlığıyla ilgilidir.",
-     "yanlisNeden": "Dijital okuryazarlık değil."
-    },
-    {
-     "id": "q24",
-     "olay": "Bir okul müdürü, velilere Türkiye Yüzyılı Maarif Modeli'ndeki okuryazarlık becerilerini tanıtmaktadır.",
-     "soru": "Hangisi modeldeki okuryazarlık becerilerinden biri değildir?",
-     "dogru": "Medya okuryazarlığı",
-     "yanlis": "Veri okuryazarlığı",
-     "dogruSolda": false,
-     "tabela": "Medya okuryazarlığı",
-     "aciklama": "Medya okuryazarlığı yaygın bir kavram olduğu için listede sanılır; modelde ayrı bir madde olarak yoktur.",
-     "yanlisNeden": "Doğru bilgi: Veri okuryazarlığı listededir."
-    },
-    {
-     "id": "q38",
-     "olay": "Bir okul müdürü, okulda bir \"Medya Okuryazarlığı Kulübü\" kurmuş ve bu kulübü velilere \"Maarif Modeli'ndeki dokuz okuryazarlık becerisinden biri\" olarak tanıtmıştır.",
-     "soru": "Müdürün bu tanıtımıyla ilgili hangisi doğrudur?",
-     "dogru": "Yanlıştır; medya okuryazarlığı dokuz okuryazarlık becerisi arasında ayrı bir madde olarak yer almaz.",
-     "yanlis": "Yanlıştır; okuryazarlık becerileri yalnız Türkçe dersinde işlenir.",
-     "dogruSolda": false,
-     "tabela": "Dokuz Okuryazarlık Becerisi",
-     "aciklama": "Medya okuryazarlığı çok bilinen bir kavram olduğu için listede sanılır. Dokuz okuryazarlık arasında medya ve sağlık okuryazarlığı ayrı madde olarak yoktur; kulüp kurulabilir ama bu tanıtım yanlıştır.",
-     "yanlisNeden": "Daraltma: Okuryazarlıklar bütün programlara nüfuz eder."
-    },
-    {
-     "id": "q39",
-     "olay": "I. Medya okuryazarlığı\nII. Finansal okuryazarlık\nIII. Sağlık okuryazarlığı\nIV. Sürdürülebilirlik okuryazarlığı",
-     "soru": "Yukarıdakilerden hangileri Türkiye Yüzyılı Maarif Modeli'ndeki dokuz okuryazarlık becerisi arasında yer alır?",
-     "dogru": "II ve IV",
-     "yanlis": "I ve III",
-     "dogruSolda": true,
-     "tabela": "Dokuz Okuryazarlık Becerisi",
-     "aciklama": "Medya okuryazarlığı ve sağlık okuryazarlığı listede ayrı madde olarak yoktur; sınavın en sevdiği iki çeldiricidir."
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Dokuz Okuryazarlık Becerisi (3)",
-   "alt": "Üç Düzey, Sistem Düşüncesi",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q49",
-     "olay": "Hangisi Maarif Modeli'ndeki dokuz okuryazarlık becerisi arasında ayrı bir madde olarak yer almaz?",
+     "id": "l1",
+     "olay": "OB1 hangisidir?",
      "soru": "",
-     "dogru": "Medya okuryazarlığı",
-     "yanlis": "Sanat okuryazarlığı",
-     "dogruSolda": false,
-     "tabela": "Medya okuryazarlığı",
-     "aciklama": "Medya okuryazarlığı ve sağlık okuryazarlığı listede ayrı madde olarak yoktur."
-    },
-    {
-     "id": "q15",
-     "olay": "Bir öğretmen, okuryazarlık becerilerini kazandırırken öğrencilerin önce konunun varlığını ve önemini fark etmelerini sağlamaktadır.",
-     "soru": "Okuryazarlık becerilerinin üç düzeyinden ilki hangisidir?",
-     "dogru": "Farkındalık",
-     "yanlis": "Yaratıcılık",
-     "dogruSolda": true,
-     "tabela": "Farkındalık",
-     "aciklama": "Okuryazarlık farkındalık, işlevsellik ve eylemsellik düzeylerinde sarmal ilerler; ilk düzey farkındalıktır.",
-     "yanlisNeden": "Yaratıcılık bir düzey değildir.",
-     "anlat": [
-      "**Üç Düzey**\n\n• **Farkındalık:** Öğrenci kavramın varlığını ve önemini fark eder.\n• **İşlevsellik:** Öğrenci beceriyi bir görevde kullanır.\n• **Eylemsellik:** Öğrenci beceriyi gerçek hayatta, kendiliğinden ve sorumlulukla uygular."
-     ]
-    },
-    {
-     "id": "q16",
-     "olay": "Bir öğrenci, sürdürülebilirlik konusunda öğrendiklerini kendiliğinden günlük hayatına taşımış ve çevresinde bir değişim başlatmıştır.",
-     "soru": "Öğrencinin öğrendiğini harekete geçirdiği bu son okuryazarlık düzeyi hangisidir?",
-     "dogru": "Eylemsellik",
-     "yanlis": "İşlevsellik",
-     "dogruSolda": false,
-     "tabela": "Eylemsellik",
-     "aciklama": "Öğrenci önce fark eder, sonra kullanır, en sonunda harekete geçer: son düzey eylemselliktir.",
-     "yanlisNeden": "İşlevsellik ikinci düzeydir."
-    },
-    {
-     "id": "q37",
-     "olay": "Bir öğrenci önce atıkların çevreye zararını fark etmiş, sonra derste atık türlerini sınıflandırmıştır. Dönemin sonunda ise kendiliğinden okulda bir ayrıştırma kampanyası başlatmış ve bu alışkanlığı evinde de sürdürmüştür.",
-     "soru": "Öğrencinin kampanya başlattığı aşama aşağıdaki okuryazarlık düzeylerinden hangisine karşılık gelir?",
-     "dogru": "Eylemsellik",
-     "yanlis": "Farkındalık",
-     "dogruSolda": true,
-     "tabela": "Eylemsellik",
-     "aciklama": "Sınıflandırma görevi işlevsellikti; soru son aşamayı soruyor. Bilgiyi gerçek hayatta, kendiliğinden ve sorumlulukla uygulamak eylemselliktir.",
-     "yanlisNeden": "Aşama kaydırıldı: Zararı fark etmek farkındalıktır."
-    },
-    {
-     "id": "q43",
-     "olay": "Bir okulda öğrenciler, okulun atık yönetimini parçaları ve parçalar arasındaki ilişkileriyle inceleyip geliştirdikleri çözümü uygulamaya koyuyor.",
-     "soru": "Bu çalışma en çok hangisini yansıtır?",
-     "dogru": "Sistem düşüncesi",
-     "yanlis": "Görsel okuryazarlık",
-     "dogruSolda": false,
-     "tabela": "Sistem düşüncesi",
-     "aciklama": "Bir yapıyı bütün olarak, parçaları ve ilişkileriyle inceleyip sürdürülebilir çözümü eyleme dönüştürmek sistem düşüncesidir.",
-     "anlat": [
-      "**Sistem Düşüncesi**\n\nSistem düşüncesi; sistemin parçalarını belirleme, çözümleme, yapılandırma, sistem davranışını tahmin eden araçları kullanma, sistemdeki problemleri çözme ve **sürdürülebilirlik** için çözümleri eyleme dönüştürme becerilerini kapsar. Bir okulun su tüketimini, ulaşımını ya da atık yönetimini bir bütün olarak inceleyen proje, sistem düşüncesine iyi bir örnektir."
-     ]
-    },
-    {
-     "id": "q56",
-     "olay": "Okulun su tüketimini, ulaşımını ve atık yönetimini bir bütün olarak inceleyen öğrenci projesi en çok hangisine örnektir?",
-     "soru": "",
-     "dogru": "Sistem düşüncesi",
-     "yanlis": "Benlik eğilimleri",
-     "dogruSolda": true,
-     "tabela": "Sistem düşüncesi",
-     "aciklama": "Parçaları, ilişkileri ve sürdürülebilirlik çözümlerini bütün olarak ele almak sistem düşüncesidir."
-    },
-    {
-     "id": "q28",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde okuryazarlık becerilerinin öğretim programlarında nasıl ele alındığı açıklanmaktadır.",
-     "soru": "Bu açıklama hangisinde doğru olarak verilmiştir?",
-     "dogru": "Öğrenme çıktılarında vurgulanmayan örtük bir yapıda",
-     "yanlis": "Öğrenme çıktılarında açıkça vurgulanan, sarmal bir yapıda",
-     "dogruSolda": false,
-     "tabela": "Okuryazarlık Becerilerinin",
-     "aciklama": "Ortak Metin okuryazarlık becerilerinin öğrenme çıktılarında vurgulanmayan örtük bir yapıda ele alındığını ve okul öncesinden başlayarak sarmal yapıda kazandırılmasının amaçlandığını belirtir.",
-     "yanlisNeden": "Yarısı ters çevrildi: Sarmal doğru, \"açıkça vurgulanan\" yanlış.",
-     "anlat": [
-      "**Okuryazarlık Becerilerinin Genel Özellikleri (Ortak Metin 1.4.4.3)**\n\n• Okuryazarlık becerileri **öğrenme çıktılarında vurgulanmayan, örtük** bir yapıda ele alınır; süreç bileşenleri sınıf içi ve dışı etkinliklere **nüfuz ettirilir**.\n• **Okul öncesinden başlayarak sarmal** bir yapıda kazandırılır.\n• Sistem düşüncesiyle okuryazarlık kazandırılarak öğrencilerin **hayat boyu öğrenme yeterliklerinin** güçlendirilmesi modelin öncelikli amaçlarındandır."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "y4",
-   "ad": "4. Okuryazarlık Becerilerinin Genel Özellikleri (Ortak Metin 1.4.4.3)",
-   "alt": "Sistem Düşüncesinin Ayrıntısı",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q42",
-     "olay": "I. Öğrenme çıktılarında açıkça vurgulanır.\nII. Okul öncesinden başlayarak sarmal bir yapıda kazandırılır.\nIII. Süreç farkındalıkla başlar; bazen işlevsellikte kalıp daha geniş bir farkındalığa dönüşebilir.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'ndeki okuryazarlık becerileriyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "II ve III",
-     "yanlis": "I ve III",
-     "dogruSolda": true,
-     "tabela": "Okuryazarlık Becerilerinin",
-     "aciklama": "Okuryazarlık becerileri öğrenme çıktılarında vurgulanmaz, örtük bir yapıda ele alınır."
-    },
-    {
-     "id": "q53",
-     "olay": "Maarif Modeli'nde okuryazarlık becerilerinin genel özellikleriyle ilgili hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Her okuryazarlık için ayrı bir ders açılır",
-     "yanlis": "Okul öncesinden başlayarak sarmal bir yapıda kazandırılır",
-     "dogruSolda": false,
-     "tabela": "Okuryazarlık Becerilerinin",
-     "aciklama": "Okuryazarlık becerileri ayrı ders olarak değil, programlara nüfuz ettirilerek örtük biçimde kazandırılır."
-    },
-    {
-     "id": "q57",
-     "olay": "Maarif Modeli'ne göre okuryazarlık becerilerinin öğrenme çıktılarındaki yeri için hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Öğrenme çıktılarında vurgulanmayan, örtük bir yapıda ele alınır.",
-     "yanlis": "Her öğrenme çıktısında açıkça yazılır",
-     "dogruSolda": false,
-     "tabela": "Okuryazarlık Becerilerinin",
-     "aciklama": "Okuryazarlık becerileri öğrenme çıktılarında örtük bir yapıda ele alınır ve etkinliklere nüfuz ettirilir."
-    },
-    {
-     "id": "q29",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'ne göre sistem okuryazarlığı ile geliştirilmek istenen sistem düşüncesi dört temel durumu amaçlamaktadır.",
-     "soru": "Hangisi bu temel durumlar arasında yer almaz?",
-     "dogru": "Sistemi tek bir parçasına indirgeyerek açıklamak",
-     "yanlis": "Sistemin amacını ve işlevini anlamak",
-     "dogruSolda": false,
-     "tabela": "Sistem Düşüncesinin",
-     "aciklama": "Dört temel durum sistemin farkında olunması, parçalarının bilinmesi, parçalar arası ilişkilerin belirlenmesi ve sistemin amacının ve işlevinin anlaşılmasıdır. İndirgemecilik sistem düşüncesine aykırıdır.",
-     "yanlisNeden": "Doğru bilgi: Temel durumdur.",
-     "anlat": [
-      "**Sistem Düşüncesinin Ayrıntısı**\n\n**Dört temel durum:** sistemin **farkında olmak**, sistemi oluşturan **parçaları bilmek**, parçalar arasındaki **ilişkileri belirlemek**, sistemin **amacını ve işlevini** anlamak.\n**Sistem okuryazarlığının dört bütünleşik becerisi:**\n1. Sistemin parçalarını belirleme\n2. Sistemi ve bileşenlerini çözümleme, sistemi yapılandırma"
-     ]
-    },
-    {
-     "id": "q46",
-     "olay": "Ortak Metin'de sistem düşüncesinin dört temel durumu arasında yer almayan hangisidir?",
-     "soru": "",
-     "dogru": "Sistemi tamamen değiştirmek",
-     "yanlis": "Sistemin farkında olmak",
-     "dogruSolda": true,
-     "tabela": "Sistemi tamamen değiştirmek",
-     "aciklama": "Dört temel durum farkında olmak, parçaları bilmek, ilişkileri belirlemek, amaç ve işlevi anlamaktır."
-    },
-    {
-     "id": "q54",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'ne göre hangisi sistem düşüncesinin dört temel durumundan biri değildir?",
-     "soru": "",
-     "dogru": "Sistemin maliyetini hesaplamak",
-     "yanlis": "Sistemin farkında olmak",
-     "dogruSolda": false,
-     "tabela": "Sistem Düşüncesinin",
-     "aciklama": "Dört temel durum farkında olmak, parçaları bilmek, ilişkileri belirlemek ve amaç-işlevi anlamaktır. Maliyet hesabı bunlardan biri değildir."
-    },
-    {
-     "id": "q30",
-     "olay": "Bir okulda öğrenciler, okulun su tüketimini etkileyen unsurları belirlemiş, bu unsurlar arasındaki ilişkileri çözümlemiş, bir hesap tablosuyla gelecek ayın tüketimini tahmin etmiş ve sonunda geliştirdikleri tasarruf önerisini uygulamaya koymuştur.",
-     "soru": "Öğrencilerin tahmin aşamasında kullandıkları bütünleşik beceri hangisidir?",
-     "dogru": "Sistem davranışlarını tahmin eden araçları oluşturma/seçme/kullanma",
-     "yanlis": "Sistemdeki problemleri çözme, çözüm önerilerini eyleme dönüştürme",
-     "dogruSolda": false,
-     "tabela": "Sistem Düşüncesinin",
-     "aciklama": "Hesaplama, modelleme ve simülasyonla sistemin davranışını tahmin etmek sistem okuryazarlığının \"sistem davranışlarını tahmin eden araçları oluşturma/seçme/kullanma\" becerisidir. Gözleme dayalı tahmin bir kavramsal beceridir (KB2).",
-     "yanlisNeden": "Senaryonun başka aşaması: Eyleme dönüştürme son adımdır.",
-     "anlat": [
-      "**Sistem Düşüncesinin Ayrıntısı**\n\n3. Sistem davranışlarını tahmin eden araçları oluşturma/seçme/kullanma (hesaplama, **modelleme/simülasyon**)\n4. Sistemdeki problemleri çözme, sistemlerin sürdürülebilirliği için geliştirdiği çözüm önerilerini **eyleme dönüştürme**"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "y5",
-   "ad": "5. Sistem Düşüncesinin Ayrıntısı",
-   "alt": "Düzeylerin Tanımı ve Akışı, Her Okuryazarlığın Düzeylere Göre Becerileri",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q03",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde okuryazarlık becerileri; olguları parçalar yerine bütün ve ilişkiler içinde görmeyi sağlayan bir düşünce biçimi etrafında kurgulanmıştır.",
-     "soru": "Bu düşünce biçimi hangisidir?",
-     "dogru": "Sistem düşüncesi",
-     "yanlis": "Doğrusal düşünce",
-     "dogruSolda": true,
-     "tabela": "Sistem düşüncesi",
-     "aciklama": "Okuryazarlık becerileri sistem düşüncesi etrafında kurgulanmıştır.",
-     "yanlisNeden": "Doğrusal düşünce sistem düşüncesinin tersidir.",
-     "anlat": [
-      "**Sistem Düşüncesinin Ayrıntısı**\n\nDokuz okuryazarlığın bütünleşik becerileri, sistem düşüncesinin bu becerileriyle ilişkilendirilerek kurulmuştur. Örnek: bilgi okuryazarlığındaki **\"bilgi ihtiyacını fark etme\"**, sistem okuryazarlığındaki **\"sistemi ve bileşenlerini çözümleme\"** ile ilişkilendirilmiştir."
-     ]
-    },
-    {
-     "id": "q35",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde okuryazarlık becerileri sistem okuryazarlığıyla ilişkilendirilmiştir.",
-     "soru": "Bu ilişkilendirmede bilgi okuryazarlığının \"bilgi ihtiyacını fark etme\" bütünleşik becerisi, sistem okuryazarlığının aşağıdaki bütünleşik becerilerinden hangisiyle ilişkilendirilmiştir?",
-     "dogru": "Sistemi ve bileşenlerini çözümleme",
-     "yanlis": "Sistemin parçalarını belirleme",
-     "dogruSolda": false,
-     "tabela": "Sistem Düşüncesinin",
-     "aciklama": "Ortak Metin örnek olarak bilgi okuryazarlığının \"bilgi ihtiyacını fark etme\" becerisinin sistem okuryazarlığının \"sistemi ve bileşenlerini çözümleme\" becerisiyle ilişkilendirilerek yapılandırıldığını verir.",
-     "yanlisNeden": "Komşu beceri: Parçaları belirleme bir önceki adımdır."
-    },
-    {
-     "id": "q51",
-     "olay": "Maarif Modeli'nde dokuz okuryazarlığın bütünleşik becerileri sistem düşüncesinin becerileriyle ilişkilendirilmiştir.",
-     "soru": "Buna göre bilgi okuryazarlığındaki \"bilgi ihtiyacını fark etme\" becerisi, sistem okuryazarlığındaki aşağıdaki becerilerden hangisiyle ilişkilendirilmiştir?",
-     "dogru": "Sistemi ve bileşenlerini çözümleme",
-     "yanlis": "Sistemdeki problemleri çözme",
-     "dogruSolda": true,
-     "tabela": "Sistem Düşüncesinin",
-     "aciklama": "Ortak Metin'deki örnekte \"bilgi ihtiyacını fark etme\", \"sistemi ve bileşenlerini çözümleme\" ile ilişkilendirilmiştir."
-    },
-    {
-     "id": "q34",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde okuryazarlık düzeylerinin işleyişi açıklanmaktadır.",
-     "soru": "Okuryazarlık düzeyleriyle ilgili hangisi doğrudur?",
-     "dogru": "Farkındalıkla başlayan süreç bazen eylemselliğe ulaşmadan işlevsellikte kalabilir.",
-     "yanlis": "Farkındalık okul öncesinde, işlevsellik ilkokulda, eylemsellik ortaöğretimde kazanılır.",
-     "dogruSolda": true,
-     "tabela": "Düzeylerin Tanımı ve Akışı",
-     "aciklama": "Düzeyler gelişime uygun ve sarmaldır; sürecin farkındalıkla başlayıp eylemsellikle tamamlanması beklenir. Ancak süreç işlevsellikte kalabilir ve daha geniş bir farkındalığa dönüşerek devam edebilir.",
-     "yanlisNeden": "Kademe eşlemesi uyduruldu: Düzeyler kademelere bağlanmaz.",
-     "anlat": [
-      "**Düzeylerin Tanımı ve Akışı**\n\n• **Farkındalık:** temel bilgi, terim, kavram ve olguları tanımlama, anlama, **farkında olma ve duyarlılık** gösterme.\n• **İşlevsellik:** bu bilgiler arasındaki **bütüncül ilişkiyi fark etme**.\n• **Eylemsellik:** edinilen bilgilerle **eyleme geçme**.\n• Süreç **farkındalıkla başlayıp eylemsellikle tamamlanır**; ama bazen **işlevsellikte kalabilir** ve daha geniş bir farkındalığa dönüşerek devam edebilir."
-     ]
-    },
-    {
-     "id": "q20",
-     "olay": "Bir öğrenci, araştırma ödevi için internetteki kaynakların güvenilirliğini değerlendirmiş, güvenilir kaynakları ayırt ederek ihtiyaç duyduğu bilgiye erişmiştir.",
-     "soru": "Öğrencinin kullandığı okuryazarlık becerisi hangisidir?",
      "dogru": "Bilgi okuryazarlığı",
-     "yanlis": "Sanat okuryazarlığı",
+     "yanlis": "Dijital okuryazarlık",
      "dogruSolda": false,
      "tabela": "Bilgi okuryazarlığı",
-     "aciklama": "Bilgiye erişme, kaynakların güvenilirliğini değerlendirme ve bilgiyi kullanma bilgi okuryazarlığıyla ilgilidir.",
-     "yanlisNeden": "Sanat okuryazarlığı değil.",
+     "aciklama": "OB1 bilgidir.",
+     "yanlisNeden": "OB2 dijitaldir.",
      "anlat": [
-      "**Her Okuryazarlığın Düzeylere Göre Becerileri**\n\n• **Bilgi**: Farkındalık: Bilgi ihtiyacını fark etme; İşlevsellik: Bilgiyi toplama, özetleme; Eylemsellik: Bilgiyi kullanarak eleştirel düşünme, sentezleme"
+      "• **OB1 Bilgi:** bilgiye ulaşma, değerlendirme, etik kullanma\n• **OB2 Dijital:** dijital araçları güvenli, etik, etkili kullanma\n• **OB3 Finansal:** para, bütçe, tasarruf, tüketim kararları\n• **OB4 Görsel:** görsel iletileri okuma, yorumlama, üretme\n• **OB5 Kültür:** kendi kültürünü ve diğer kültürleri tanıma\n• **OB6 Vatandaşlık:** hak, sorumluluk, demokratik katılım\n• **OB7 Veri:** veri toplama, düzenleme, görselleştirme, yorumlama\n• **OB8 Sürdürülebilirlik:** çevre, ekonomi, toplum dengesi\n• **OB9 Sanat:** sanat eserlerini anlama, değerlendirme, üretme\n\n**Listede olmayanlar:** **medya okuryazarlığı** ve **sağlık okuryazarlığı**. Sınavda en çok bu ikisi çeldiricidir."
      ]
     },
     {
-     "id": "q32",
-     "olay": "Bir öğrenci, sunumunda kullandığı fotoğraf ve müziklerin kaynaklarını belirtmiş ve telif hakkı olan içerikleri izinsiz kullanmamıştır.",
-     "soru": "Ortak Metin'e göre \"fikrî mülkiyet haklarına uygun davranma\" aşağıdaki okuryazarlık becerilerinden hangisinin bütünleşik becerisidir?",
-     "dogru": "Dijital okuryazarlık",
-     "yanlis": "Kültür okuryazarlığı",
+     "id": "l2",
+     "olay": "Dijital araçları güvenli, etik ve etkili kullanma hangi okuryazarlıktır?",
+     "soru": "",
+     "dogru": "Dijital (OB2)",
+     "yanlis": "Bilgi (OB1)",
      "dogruSolda": true,
-     "tabela": "Dijital okuryazarlık",
-     "aciklama": "Fikrî mülkiyet haklarına uygun davranma, dijital okuryazarlığın işlevsellik düzeyindeki bütünleşik becerileri arasındadır.",
-     "yanlisNeden": "Eser çağrışımı: Kültürel ürün telifi çağrıştırır.",
+     "tabela": "Dijital (OB2)",
+     "aciklama": "Dijital araç OB2'dir.",
+     "yanlisNeden": "Bilgi OB1'dir."
+    },
+    {
+     "id": "l3",
+     "olay": "Para, bütçe ve tasarruf kararları hangi okuryazarlıktır?",
+     "soru": "",
+     "dogru": "Finansal (OB3)",
+     "yanlis": "Veri (OB7)",
+     "dogruSolda": false,
+     "tabela": "Finansal (OB3)",
+     "aciklama": "Para ve bütçe finansaldır.",
+     "yanlisNeden": "Veri değildir."
+    },
+    {
+     "id": "l4",
+     "olay": "Görsel iletileri okuma, yorumlama ve üretme hangi okuryazarlıktır?",
+     "soru": "",
+     "dogru": "Görsel (OB4)",
+     "yanlis": "Sanat (OB9)",
+     "dogruSolda": true,
+     "tabela": "Görsel (OB4)",
+     "aciklama": "Görsel ileti OB4'tür.",
+     "yanlisNeden": "Sanat eserleri OB9'dur."
+    },
+    {
+     "id": "l5",
+     "olay": "Kendi kültürünü ve diğer kültürleri tanıma hangi okuryazarlıktır?",
+     "soru": "",
+     "dogru": "Kültür (OB5)",
+     "yanlis": "Vatandaşlık (OB6)",
+     "dogruSolda": false,
+     "tabela": "Kültür (OB5)",
+     "aciklama": "Kültür OB5'tir.",
+     "yanlisNeden": "Vatandaşlık hak ve sorumluluktur."
+    },
+    {
+     "id": "l6",
+     "olay": "Hak, sorumluluk ve demokratik katılım hangi okuryazarlıktır?",
+     "soru": "",
+     "dogru": "Vatandaşlık (OB6)",
+     "yanlis": "Kültür (OB5)",
+     "dogruSolda": true,
+     "tabela": "Vatandaşlık (OB6)",
+     "aciklama": "Hak ve katılım OB6'dır.",
+     "yanlisNeden": "Kültür OB5'tir."
+    },
+    {
+     "id": "l7",
+     "olay": "Veri toplama, düzenleme, görselleştirme ve yorumlama hangi okuryazarlıktır?",
+     "soru": "",
+     "dogru": "Veri (OB7)",
+     "yanlis": "Bilgi (OB1)",
+     "dogruSolda": false,
+     "tabela": "Veri (OB7)",
+     "aciklama": "Veri işlemleri OB7'dir.",
+     "yanlisNeden": "Bilgi OB1'dir."
+    },
+    {
+     "id": "l8",
+     "olay": "Çevre, ekonomi ve toplum dengesini gözetme hangi okuryazarlıktır?",
+     "soru": "",
+     "dogru": "Sürdürülebilirlik (OB8)",
+     "yanlis": "Finansal (OB3)",
+     "dogruSolda": true,
+     "tabela": "Sürdürülebilirlik (OB8)",
+     "aciklama": "Üç denge sürdürülebilirliktir.",
+     "yanlisNeden": "Finansal yalnız paradır."
+    },
+    {
+     "id": "l9",
+     "olay": "Sanat eserlerini anlama, değerlendirme ve üretme hangi okuryazarlıktır?",
+     "soru": "",
+     "dogru": "Sanat (OB9)",
+     "yanlis": "Görsel (OB4)",
+     "dogruSolda": false,
+     "tabela": "Sanat (OB9)",
+     "aciklama": "Sanat eserleri OB9'dur.",
+     "yanlisNeden": "Görsel ileti OB4'tür."
+    },
+    {
+     "id": "l10",
+     "olay": "Hangisi modeldeki dokuz okuryazarlıktan biri değildir?",
+     "soru": "",
+     "dogru": "Medya okuryazarlığı",
+     "yanlis": "Görsel okuryazarlık",
+     "dogruSolda": false,
+     "tabela": "Medya okuryazarlığı",
+     "aciklama": "Medya okuryazarlığı listede yok.",
+     "yanlisNeden": "Görsel OB4'tür."
+    },
+    {
+     "id": "l11",
+     "olay": "Hangisi modeldeki dokuz okuryazarlıktan biri değildir?",
+     "soru": "",
+     "dogru": "Sağlık okuryazarlığı",
+     "yanlis": "Sürdürülebilirlik okuryazarlığı",
+     "dogruSolda": true,
+     "tabela": "Sağlık okuryazarlığı",
+     "aciklama": "Sağlık okuryazarlığı listede yok.",
+     "yanlisNeden": "Sürdürülebilirlik OB8'dir."
+    }
+   ]
+  },
+  {
+   "id": "duzey",
+   "ad": "Üç düzey yolu",
+   "alt": "Farkındalık, işlevsellik, eylemsellik",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "d1",
+     "olay": "Öğrencinin kavramın varlığını ve önemini fark etmesi hangi düzeydir?",
+     "soru": "",
+     "dogru": "Farkındalık",
+     "yanlis": "İşlevsellik",
+     "dogruSolda": false,
+     "tabela": "Farkındalık",
+     "aciklama": "Fark etmek farkındalıktır.",
+     "yanlisNeden": "İşlevsellik görevde kullanmadır.",
      "anlat": [
-      "**Her Okuryazarlığın Düzeylere Göre Becerileri**\n\n• **Dijital**: Farkındalık: Dijital bilgiye ulaşma ve tanıma, dijital iletişimi anlama; İşlevsellik: **Fikrî mülkiyet haklarına uygun davranma**, dijital bilgiyi anlamlandırma, içerik oluşturma ve paylaşma; Eylemsellik: İletişim kurma ve paylaşma, dijital araçlarla iş görme, **e-güvenlik önlemleri alma**, eleştirel düşünme"
+      "• **Farkındalık:** temel bilgi, terim, kavram ve olguları tanımlama, anlama, **farkında olma ve duyarlılık** gösterme; kavramın varlığını ve önemini fark etme.\n• **İşlevsellik:** bu bilgiler arasındaki **bütüncül ilişkiyi fark etme**; beceriyi bir **görevde** kullanma.\n• **Eylemsellik:** edinilen bilgilerle **eyleme geçme**; beceriyi **gerçek hayatta, kendiliğinden ve sorumlulukla** uygulama.\n\nSüreç **farkındalıkla başlar, eylemsellikle tamamlanır**; ama bazen **işlevsellikte kalabilir** ve daha geniş bir farkındalığa dönüşerek devam edebilir."
      ]
     },
     {
-     "id": "q44",
-     "olay": "Dijital okuryazarlıkta \"fikrî mülkiyet haklarına uygun davranma\" aşağıdaki düzeylerden hangisinde yer alır?",
+     "id": "d2",
+     "olay": "Öğrencinin beceriyi bir görevde kullanması hangi düzeydir?",
+     "soru": "",
+     "dogru": "İşlevsellik",
+     "yanlis": "Eylemsellik",
+     "dogruSolda": true,
+     "tabela": "İşlevsellik",
+     "aciklama": "Görevde kullanmak işlevselliktir.",
+     "yanlisNeden": "Eylemsellik gerçek hayattadır."
+    },
+    {
+     "id": "d3",
+     "olay": "Öğrencinin beceriyi gerçek hayatta, kendiliğinden uygulaması hangi düzeydir?",
+     "soru": "",
+     "dogru": "Eylemsellik",
+     "yanlis": "İşlevsellik",
+     "dogruSolda": false,
+     "tabela": "Eylemsellik",
+     "aciklama": "Kendiliğinden uygulamak eylemselliktir.",
+     "yanlisNeden": "İşlevsellik görev içindedir."
+    },
+    {
+     "id": "d4",
+     "olay": "Bilgiler arasındaki bütüncül ilişkiyi fark etmek hangi düzeydir?",
      "soru": "",
      "dogru": "İşlevsellik",
      "yanlis": "Farkındalık",
-     "dogruSolda": false,
+     "dogruSolda": true,
      "tabela": "İşlevsellik",
-     "aciklama": "Fikrî mülkiyete uygun davranma işlevsellikte; e-güvenlik önlemleri alma ise eylemsellikte yer alır."
+     "aciklama": "Bütüncül ilişki işlevselliktir.",
+     "yanlisNeden": "Farkındalık temel tanımadır."
+    },
+    {
+     "id": "d5",
+     "olay": "Süreç her zaman eylemsellikle mi biter?",
+     "soru": "",
+     "dogru": "Hayır, bazen işlevsellikte kalıp geniş farkındalığa dönüşebilir",
+     "yanlis": "Evet, her zaman",
+     "dogruSolda": false,
+     "tabela": "Hayır, bazen işlevsellikte",
+     "aciklama": "Süreç işlevsellikte kalabilir.",
+     "yanlisNeden": "\"Her zaman\" tuzaktır."
     }
    ]
   },
   {
-   "id": "y6",
-   "ad": "6. Her Okuryazarlığın Düzeylere Göre Becerileri",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "sistem",
+   "ad": "Sistem düşüncesi yolu",
+   "alt": "Parça, ilişki, amaç, sürdürülebilirlik",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q45",
-     "olay": "Finansal okuryazarlıkta \"düzenli tasarruf ve yatırımları yönetme\" aşağıdaki düzeylerden hangisinde yer alır?",
+     "id": "s1",
+     "olay": "Hangisi sistem düşüncesinin dört temel durumundan biri değildir?",
+     "soru": "",
+     "dogru": "Sistemi ezberlemek",
+     "yanlis": "Parçalar arası ilişkileri belirlemek",
+     "dogruSolda": true,
+     "tabela": "Sistemi ezberlemek",
+     "aciklama": "Ezber temel durum değildir.",
+     "yanlisNeden": "İlişkileri belirlemek temel durumdur.",
+     "anlat": [
+      "**Dört temel durum:** sistemin **farkında olmak** · sistemi oluşturan **parçaları bilmek** · parçalar arası **ilişkileri belirlemek** · sistemin **amacını ve işlevini** anlamak.\n\n**Sistem okuryazarlığının dört bütünleşik becerisi:**\n1. Sistemin **parçalarını belirleme**\n2. Sistemi ve bileşenlerini **çözümleme**, sistemi **yapılandırma**\n3. Sistem davranışlarını **tahmin eden araçları** oluşturma/seçme/kullanma (hesaplama, **modelleme/simülasyon**)\n4. Problemleri çözme, **sürdürülebilirlik** için çözüm önerilerini **eyleme dönüştürme**",
+      "Dokuz okuryazarlığın bütünleşik becerileri, sistem düşüncesinin becerileriyle **ilişkilendirilerek** kuruldu. Örnek: bilgi okuryazarlığındaki \"**bilgi ihtiyacını fark etme**\", sistem okuryazarlığındaki \"**sistemi ve bileşenlerini çözümleme**\" ile ilişkilendirildi.\n\nÖrnek uygulama: okulun **su tüketimini, ulaşımını ya da atık yönetimini** bir bütün olarak inceleyen proje."
+     ]
+    },
+    {
+     "id": "s2",
+     "olay": "Sistemin amacını ve işlevini anlamak nedir?",
+     "soru": "",
+     "dogru": "Sistem düşüncesinin temel durumlarından biri",
+     "yanlis": "Bir okuryazarlık türü",
+     "dogruSolda": false,
+     "tabela": "Sistem düşüncesinin temel",
+     "aciklama": "Amaç ve işlev temel durumdur.",
+     "yanlisNeden": "Okuryazarlık türü değildir."
+    },
+    {
+     "id": "s3",
+     "olay": "Modelleme/simülasyon sistem okuryazarlığının hangi becerisindedir?",
+     "soru": "",
+     "dogru": "Sistem davranışlarını tahmin eden araçları kullanma",
+     "yanlis": "Sistemin parçalarını belirleme",
+     "dogruSolda": true,
+     "tabela": "Sistem davranışlarını",
+     "aciklama": "Simülasyon tahmin aracıdır.",
+     "yanlisNeden": "Parça belirleme ilk beceridir."
+    },
+    {
+     "id": "s4",
+     "olay": "Sistem okuryazarlığının son becerisi nedir?",
+     "soru": "",
+     "dogru": "Sürdürülebilirlik için çözüm önerilerini eyleme dönüştürme",
+     "yanlis": "Sistemin parçalarını belirleme",
+     "dogruSolda": false,
+     "tabela": "Sürdürülebilirlik için",
+     "aciklama": "Son beceri eyleme dönüştürmedir.",
+     "yanlisNeden": "Parça belirleme ilk beceridir."
+    },
+    {
+     "id": "s5",
+     "olay": "Bilgi okuryazarlığındaki \"bilgi ihtiyacını fark etme\" hangi sistem becerisiyle ilişkilendirildi?",
+     "soru": "",
+     "dogru": "Sistemi ve bileşenlerini çözümleme",
+     "yanlis": "Problemleri çözme",
+     "dogruSolda": true,
+     "tabela": "Sistemi ve bileşenlerini",
+     "aciklama": "Örnek ilişki çözümlemedir.",
+     "yanlisNeden": "Problem çözme son beceridir."
+    },
+    {
+     "id": "s6",
+     "olay": "Okulun atık yönetimini bütün olarak inceleyen proje neye örnektir?",
+     "soru": "",
+     "dogru": "Sistem düşüncesine",
+     "yanlis": "Finansal okuryazarlığa",
+     "dogruSolda": false,
+     "tabela": "Sistem düşüncesine",
+     "aciklama": "Bütün olarak incelemek sistem düşüncesidir.",
+     "yanlisNeden": "Finansal okuryazarlık paradır."
+    },
+    {
+     "id": "s7",
+     "olay": "Sistemi çözümleme ve yapılandırma kaçıncı bütünleşik beceridir?",
+     "soru": "",
+     "dogru": "İkinci",
+     "yanlis": "Dördüncü",
+     "dogruSolda": true,
+     "tabela": "İkinci",
+     "aciklama": "Çözümleme ve yapılandırma ikinci beceridir.",
+     "yanlisNeden": "Dördüncüsü eyleme dönüştürmedir."
+    }
+   ]
+  },
+  {
+   "id": "tablo1",
+   "ad": "Bilgi, dijital, finansal, görsel yolu",
+   "alt": "Düzey düzey beceriler",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "t1",
+     "olay": "Bilgi okuryazarlığında farkındalık düzeyi becerisi nedir?",
+     "soru": "",
+     "dogru": "Bilgi ihtiyacını fark etme",
+     "yanlis": "Bilgiyi özetleme",
+     "dogruSolda": false,
+     "tabela": "Bilgi ihtiyacını fark etme",
+     "aciklama": "Farkındalık ihtiyacı fark etmektir.",
+     "yanlisNeden": "Özetleme işlevselliktir.",
+     "anlat": [
+      "• **Bilgi:** farkındalık **bilgi ihtiyacını fark etme** · işlevsellik **bilgiyi toplama, özetleme** · eylemsellik **eleştirel düşünme, sentezleme**.\n• **Dijital:** farkındalık **dijital bilgiye ulaşma ve tanıma, dijital iletişimi anlama** · işlevsellik **fikrî mülkiyet haklarına uygun davranma**, dijital bilgiyi anlamlandırma, içerik oluşturma ve paylaşma · eylemsellik iletişim kurma ve paylaşma, dijital araçlarla iş görme, **e-güvenlik önlemleri alma**, eleştirel düşünme.",
+      "• **Finansal:** farkındalık **geliri anlama** · işlevsellik **para yönetimi**, finansal teknolojileri anlamlandırma, bilinçli harcama ve borçlanma · eylemsellik bilinçli harcama ve borçlanma, **düzenli tasarruf ve yatırımları yönetme**.\n• **Görsel:** farkındalık **görseli anlama** · işlevsellik **görseli yorumlama**, görsel iletişim uygulamaları oluşturma · eylemsellik görsel iletişim uygulamaları oluşturma, **görsel hakkında eleştirel düşünme**."
+     ]
+    },
+    {
+     "id": "t2",
+     "olay": "Bilgi okuryazarlığında işlevsellik düzeyi becerisi nedir?",
+     "soru": "",
+     "dogru": "Bilgiyi toplama, özetleme",
+     "yanlis": "Bilgiyle sentez yapma",
+     "dogruSolda": true,
+     "tabela": "Bilgiyi toplama, özetleme",
+     "aciklama": "İşlevsellik toplama ve özetlemedir.",
+     "yanlisNeden": "Sentez eylemselliktir."
+    },
+    {
+     "id": "t3",
+     "olay": "Bilgi okuryazarlığında eylemsellik düzeyi becerisi nedir?",
+     "soru": "",
+     "dogru": "Bilgiyi kullanarak eleştirel düşünme, sentezleme",
+     "yanlis": "Bilgi ihtiyacını fark etme",
+     "dogruSolda": false,
+     "tabela": "Bilgiyi kullanarak",
+     "aciklama": "Eylemsellik sentezdir.",
+     "yanlisNeden": "İhtiyacı fark etmek farkındalıktır."
+    },
+    {
+     "id": "t4",
+     "olay": "Fikrî mülkiyet haklarına uygun davranma dijital okuryazarlığın hangi düzeyidir?",
+     "soru": "",
+     "dogru": "İşlevsellik",
+     "yanlis": "Eylemsellik",
+     "dogruSolda": true,
+     "tabela": "İşlevsellik",
+     "aciklama": "Fikrî mülkiyet işlevselliktedir.",
+     "yanlisNeden": "Eylemsellik sanılır."
+    },
+    {
+     "id": "t5",
+     "olay": "E-güvenlik önlemleri alma dijital okuryazarlığın hangi düzeyidir?",
      "soru": "",
      "dogru": "Eylemsellik",
-     "yanlis": "Farkındalık",
-     "dogruSolda": true,
+     "yanlis": "İşlevsellik",
+     "dogruSolda": false,
      "tabela": "Eylemsellik",
-     "aciklama": "Geliri anlama farkındalık, para yönetimi işlevsellik, tasarruf ve yatırım yönetimi eylemselliktir.",
-     "anlat": [
-      "**Her Okuryazarlığın Düzeylere Göre Becerileri**\n\n• **Finansal**: Farkındalık: Geliri anlama; İşlevsellik: Para yönetimi, finansal teknolojileri anlamlandırma, bilinçli harcama ve borçlanma; Eylemsellik: Bilinçli harcama ve borçlanma, **düzenli tasarruf ve yatırımları yönetme**\n• **Görsel**: Farkındalık: Görseli anlama; İşlevsellik: Görseli yorumlama, görsel iletişim uygulamaları oluşturma; Eylemsellik: Görsel iletişim uygulamaları oluşturma, görsel hakkında eleştirel düşünme"
-     ]
+     "aciklama": "E-güvenlik eylemselliktedir.",
+     "yanlisNeden": "İşlevsellik değildir."
     },
     {
-     "id": "q02",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde okuryazarlık becerileri, öğrencinin bir konuyu fark etmesinden başlayıp öğrendiklerini harekete geçirmesine kadar uzanan düzeylerde sarmal bir yapıda ilerlemektedir.",
-     "soru": "Bu düzeyler hangisinde doğru olarak verilmiştir?",
-     "dogru": "Farkındalık, işlevsellik, eylemsellik",
-     "yanlis": "Başlangıç, gelişim, ustalık",
+     "id": "t6",
+     "olay": "Dijital bilgiye ulaşma ve dijital iletişimi anlama hangi düzeydir?",
+     "soru": "",
+     "dogru": "Farkındalık",
+     "yanlis": "İşlevsellik",
      "dogruSolda": true,
-     "tabela": "Her Okuryazarlığın Düzeylere",
-     "aciklama": "Okuryazarlık becerileri farkındalık, işlevsellik ve eylemsellik düzeylerinde sarmal ilerler.",
-     "yanlisNeden": "Başlangıç-gelişim-ustalık bu modelin düzeyleri değildir.",
-     "anlat": [
-      "**Her Okuryazarlığın Düzeylere Göre Becerileri**\n\n• **Kültür**: Farkındalık: Kültürü kavrama; İşlevsellik: Kültürel etkileşim; Eylemsellik: **Kültürü sürdürme**\n• **Vatandaşlık**: Farkındalık: Vatandaşlığı anlama; İşlevsellik: Hak ve sorumlulukları **sorgulama**; Eylemsellik: Hak ve sorumlulukları **kullanma**, **hak arama**"
-     ]
+     "tabela": "Farkındalık",
+     "aciklama": "Ulaşma ve tanıma farkındalıktır.",
+     "yanlisNeden": "İşlevsellik anlamlandırmadır."
     },
     {
-     "id": "q11",
-     "olay": "Bir öğretmen, öğrencilerin seçimlerde oy kullanmanın önemini ve vatandaşlık hak ve sorumluluklarını tartıştığı bir etkinlik düzenlemiştir.",
-     "soru": "Bu etkinlik en çok aşağıdaki okuryazarlık becerilerinden hangisiyle ilişkilidir?",
-     "dogru": "Vatandaşlık okuryazarlığı",
-     "yanlis": "Dijital okuryazarlık",
-     "dogruSolda": true,
-     "tabela": "Vatandaşlık okuryazarlığı",
-     "aciklama": "Hak, sorumluluk ve katılım vatandaşlık okuryazarlığının (OB6) konusudur.",
-     "yanlisNeden": "Dijital okuryazarlık dijital araçlarla ilgilidir."
-    },
-    {
-     "id": "q18",
-     "olay": "Bir öğretmen, öğrencilerinden yaşadıkları yörenin geleneklerini, el sanatlarını ve kültürel mirasını araştırmalarını istemiştir.",
-     "soru": "Bu etkinlik en çok aşağıdaki okuryazarlık becerilerinden hangisiyle ilişkilidir?",
-     "dogru": "Kültür okuryazarlığı",
-     "yanlis": "Bilgi okuryazarlığı",
-     "dogruSolda": true,
-     "tabela": "Kültür okuryazarlığı",
-     "aciklama": "Kültürel mirası ve gelenekleri tanıma kültür okuryazarlığıyla ilgilidir.",
-     "yanlisNeden": "Bilgi okuryazarlığı bilgiye ulaşmayla ilgilidir."
-    },
-    {
-     "id": "q22",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde okuryazarlık becerileri bir sınıf düzeyinde tamamlanıp bırakılmamakta, sonraki sınıf düzeylerinde yeniden ele alınarak derinleştirilmektedir.",
-     "soru": "Okuryazarlık becerilerinin ilerleyiş yapısı hangisidir?",
-     "dogru": "Sarmal",
-     "yanlis": "Yalnız ortaöğretimde",
+     "id": "t7",
+     "olay": "Finansal okuryazarlıkta farkındalık düzeyi becerisi nedir?",
+     "soru": "",
+     "dogru": "Geliri anlama",
+     "yanlis": "Para yönetimi",
      "dogruSolda": false,
-     "tabela": "Sarmal",
-     "aciklama": "Okuryazarlık becerileri farkındalık, işlevsellik ve eylemsellik düzeylerinde sarmal bir yapıda ilerler.",
-     "yanlisNeden": "Yalnız ortaöğretimde değildir."
+     "tabela": "Geliri anlama",
+     "aciklama": "Farkındalık geliri anlamaktır.",
+     "yanlisNeden": "Para yönetimi işlevselliktir."
     },
     {
-     "id": "q23",
-     "olay": "Bir okulda öğrenciler, atıkların ayrıştırılması ve su ile enerji kaynaklarının korunmasına yönelik bir proje yürütmektedir.",
-     "soru": "Bu proje en çok aşağıdaki okuryazarlık becerilerinden hangisiyle ilgilidir?",
-     "dogru": "Sürdürülebilirlik okuryazarlığı",
-     "yanlis": "Vatandaşlık okuryazarlığı",
+     "id": "t8",
+     "olay": "Para yönetimi ve finansal teknolojileri anlamlandırma hangi düzeydir?",
+     "soru": "",
+     "dogru": "İşlevsellik",
+     "yanlis": "Eylemsellik",
      "dogruSolda": true,
-     "tabela": "Her Okuryazarlığın Düzeylere",
-     "aciklama": "Kaynakların korunması, döngüler ve çevre ile ilgili çalışmalar sürdürülebilirlik okuryazarlığıyla ilgilidir.",
-     "yanlisNeden": "Vatandaşlık okuryazarlığı değil."
+     "tabela": "İşlevsellik",
+     "aciklama": "Bunlar işlevselliktir.",
+     "yanlisNeden": "Eylemsellik tasarruf ve yatırımdır."
     },
     {
-     "id": "q26",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde okuryazarlık becerileri sarmal bir yapıda, belirli düzeylerde ele alınmaktadır.",
-     "soru": "Bu düzeyler hangisinde doğru sırayla verilmiştir?",
-     "dogru": "Farkındalık, işlevsellik, eylemsellik",
-     "yanlis": "Farkındalık, eylemsellik, işlevsellik",
+     "id": "t9",
+     "olay": "Düzenli tasarruf ve yatırımları yönetme hangi düzeydir?",
+     "soru": "",
+     "dogru": "Eylemsellik",
+     "yanlis": "İşlevsellik",
      "dogruSolda": false,
-     "tabela": "Her Okuryazarlığın Düzeylere",
-     "aciklama": "Bloom basamakları çeldiricidir; okuryazarlık düzeyleri farkındalık, işlevsellik ve eylemselliktir.",
-     "yanlisNeden": "Sıra değiştirildi: Son iki düzey yer değiştirmiş."
+     "tabela": "Eylemsellik",
+     "aciklama": "Tasarruf ve yatırım eylemselliktir.",
+     "yanlisNeden": "İşlevsellik para yönetimidir."
     },
     {
-     "id": "q31",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde her okuryazarlık becerisi, farklı düzeylerde yer alan bütünleşik becerilere ayrılmıştır.",
-     "soru": "Buna göre \"hak arama\" becerisi, aşağıdaki okuryazarlık becerisi - düzey eşleştirmelerinden hangisinde yer alır?",
-     "dogru": "Vatandaşlık okuryazarlığı, eylemsellik",
-     "yanlis": "Vatandaşlık okuryazarlığı, işlevsellik",
-     "dogruSolda": true,
-     "tabela": "Her Okuryazarlığın Düzeylere",
-     "aciklama": "Vatandaşlık okuryazarlığında farkındalık düzeyi vatandaşlığı anlama, işlevsellik düzeyi hak ve sorumlulukları sorgulama, eylemsellik düzeyi hak ve sorumlulukları kullanma ve hak aramadır.",
-     "yanlisNeden": "Düzey kaydırıldı: İşlevsellik hak ve sorumlulukları sorgulamadır; en çok düşülen şık budur."
-    }
-   ]
-  },
-  {
-   "id": "y7",
-   "ad": "7. Her Okuryazarlığın Düzeylere Göre Becerileri (2)",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q33",
-     "olay": "Bir öğrenci, yöresine ait unutulmaya yüz tutmuş bir el sanatını öğrenmiş ve bu sanatı yaşatmak için okulda bir atölye başlatmıştır.",
-     "soru": "Kültür okuryazarlığının eylemsellik düzeyindeki bu bütünleşik beceri hangisidir?",
-     "dogru": "Kültürü sürdürme",
-     "yanlis": "Kültürü kavrama",
+     "id": "t10",
+     "olay": "Görsel okuryazarlıkta farkındalık düzeyi becerisi nedir?",
+     "soru": "",
+     "dogru": "Görseli anlama",
+     "yanlis": "Görseli yorumlama",
      "dogruSolda": false,
-     "tabela": "Kültürü sürdürme",
-     "aciklama": "Kültür okuryazarlığı farkındalıkta kültürü kavrama, işlevsellikte kültürel etkileşim, eylemsellikte kültürü sürdürme becerileriyle yapılandırılmıştır. Sanatsal pratik geliştirme sanat okuryazarlığının eylemsellik düzeyidir.",
-     "yanlisNeden": "Düzey kaydırıldı: Kültürü kavrama farkındalıktır."
+     "tabela": "Görseli anlama",
+     "aciklama": "Farkındalık anlamaktır.",
+     "yanlisNeden": "Yorumlama işlevselliktir."
     },
     {
-     "id": "q40",
-     "olay": "Öğrenciler, yörelerine ait bir el sanatının unutulmaması için ustasıyla birlikte okulda atölye kurup ürün üretmekte ve bu ürünleri sergilemektedir.",
-     "soru": "Bu çalışma kültür okuryazarlığının aşağıdaki düzeylerinden hangisine örnektir?",
+     "id": "t11",
+     "olay": "Görsel hakkında eleştirel düşünme hangi düzeydir?",
+     "soru": "",
      "dogru": "Eylemsellik",
      "yanlis": "İşlevsellik",
      "dogruSolda": true,
      "tabela": "Eylemsellik",
-     "aciklama": "Kültürde merdiven kavrama, etkileşim, sürdürmedir. Kültürü yaşatmak ve sürdürmek eylemselliktir."
+     "aciklama": "Eleştirel düşünme eylemselliktir.",
+     "yanlisNeden": "İşlevsellik yorumlamadır."
     },
     {
-     "id": "q48",
-     "olay": "Vatandaşlık okuryazarlığında öğrencinin hak ve sorumluluklarını sorgulaması aşağıdaki düzeylerden hangisine karşılık gelir?",
+     "id": "t12",
+     "olay": "Görseli yorumlama hangi düzeydir?",
+     "soru": "",
+     "dogru": "İşlevsellik",
+     "yanlis": "Farkındalık",
+     "dogruSolda": false,
+     "tabela": "İşlevsellik",
+     "aciklama": "Yorumlama işlevselliktir.",
+     "yanlisNeden": "Farkındalık anlamaktır."
+    }
+   ]
+  },
+  {
+   "id": "tablo2",
+   "ad": "Kültür, vatandaşlık, veri, sürdürülebilirlik, sanat yolu",
+   "alt": "Merdivenler",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "v1",
+     "olay": "Kültür okuryazarlığında eylemsellik düzeyi nedir?",
+     "soru": "",
+     "dogru": "Kültürü sürdürme",
+     "yanlis": "Kültürel etkileşim",
+     "dogruSolda": false,
+     "tabela": "Kültürü sürdürme",
+     "aciklama": "Eylemsellik sürdürmedir.",
+     "yanlisNeden": "Etkileşim işlevselliktir.",
+     "anlat": [
+      "• **Kültür:** **kavrama → etkileşim → sürdürme**.\n• **Vatandaşlık:** **anlama → hak ve sorumlulukları sorgulama → kullanma ve hak arama**.\n• **Veri:** farkındalık **soru sorma ve olası sonuçları düşünme** · işlevsellik veri oluşturma, sayısallaştırma ve ölçme, düzenleme ve işleme, **görselleştirme** · eylemsellik basitleştirme ve dönüştürme, örüntüleri betimleme ve analiz, **veriyi yorumlama**, yeni bilgiyi kullanma.",
+      "• **Sürdürülebilirlik:** farkındalık sürdürülebilirliği ve sürdürülebilir kalkınmayı, **sürdürülebilir olan ve olmayan sistemleri anlama** · işlevsellik bileşenleri çözümleme, sistemleri yapılandırma, **sorunları tartışma** · eylemsellik tahmin araçları, problemleri çözme, **çözüm önerilerini eyleme dönüştürme**.\n• **Sanat:** farkındalık **sanat türlerini ve tekniklerini anlama** · işlevsellik **sanat eseri inceleme**, sanatı kültürel-tarihî-sosyal bağlamda anlama · eylemsellik **sanatsal pratik geliştirme**."
+     ]
+    },
+    {
+     "id": "v2",
+     "olay": "Kültürel etkileşim hangi düzeydir?",
      "soru": "",
      "dogru": "İşlevsellik",
      "yanlis": "Farkındalık",
      "dogruSolda": true,
      "tabela": "İşlevsellik",
-     "aciklama": "Anlama farkındalık, sorgulama işlevsellik, kullanma ve hak arama eylemselliktir."
+     "aciklama": "Etkileşim işlevselliktir.",
+     "yanlisNeden": "Farkındalık kavramadır."
     },
     {
-     "id": "q52",
-     "olay": "Bir öğrenci, okul meclisinde öğrencilerin hak ve sorumluluklarını sorgulayan bir sunum hazırlamıştır.",
-     "soru": "Bu çalışma öncelikle aşağıdaki okuryazarlık becerilerinden hangisiyle ilişkilidir?",
-     "dogru": "Vatandaşlık okuryazarlığı",
-     "yanlis": "Finansal okuryazarlık",
-     "dogruSolda": true,
-     "tabela": "Vatandaşlık okuryazarlığı",
-     "aciklama": "Hak, sorumluluk ve demokratik katılım vatandaşlık okuryazarlığının (OB6) konusudur."
-    },
-    {
-     "id": "q55",
-     "olay": "Okuryazarlık becerilerinin ele alındığı düzeyler hangisinde doğru sırayla verilmiştir?",
+     "id": "v3",
+     "olay": "Kültürü kavrama hangi düzeydir?",
      "soru": "",
-     "dogru": "Farkındalık – işlevsellik – eylemsellik",
-     "yanlis": "İşlevsellik – farkındalık – eylemsellik",
+     "dogru": "Farkındalık",
+     "yanlis": "İşlevsellik",
      "dogruSolda": false,
-     "tabela": "Her Okuryazarlığın Düzeylere",
-     "aciklama": "Okuryazarlıklar farkındalık, işlevsellik ve eylemsellik düzeylerinde ele alınır."
+     "tabela": "Farkındalık",
+     "aciklama": "Kavrama farkındalıktır.",
+     "yanlisNeden": "İşlevsellik etkileşimdir."
     },
     {
-     "id": "q41",
-     "olay": "Öğrenciler, okul kantininden topladıkları satış verilerini düzenleyip grafikle görselleştirmektedir.",
-     "soru": "Bu çalışma veri okuryazarlığının aşağıdaki düzeylerinden hangisine karşılık gelir?",
+     "id": "v4",
+     "olay": "Vatandaşlıkta hak ve sorumlulukları sorgulama hangi düzeydir?",
+     "soru": "",
      "dogru": "İşlevsellik",
-     "yanlis": "Farkındalık",
+     "yanlis": "Eylemsellik",
      "dogruSolda": true,
      "tabela": "İşlevsellik",
-     "aciklama": "Veri oluşturma, düzenleme ve görselleştirme işlevsellik düzeyindedir. Örüntüleri analiz etme, yorumlama ve yeni bilgiyi kullanma eylemselliktir.",
-     "anlat": [
-      "**Her Okuryazarlığın Düzeylere Göre Becerileri**\n\n• **Veri**: Farkındalık: Soru sorma ve olası sonuçları düşünme; İşlevsellik: Veri oluşturma, sayısallaştırma ve ölçme, düzenleme ve işleme, **görselleştirme**; Eylemsellik: Basitleştirme ve dönüştürme, örüntüleri betimleme ve analiz, veriyi yorumlama, yeni bilgiyi kullanma"
-     ]
+     "aciklama": "Sorgulama işlevselliktir.",
+     "yanlisNeden": "Eylemsellik kullanma ve hak aramadır."
     },
     {
-     "id": "q05",
-     "olay": "Bir öğretmen, öğrencilerinden bir göl ekosistemindeki canlılar arasındaki ilişkileri ve madde döngülerini inceleyerek gelecek nesillerin bu kaynaktan nasıl yararlanabileceğini tartışmalarını istemiştir.",
-     "soru": "Ekosistem, döngüler ve sistem yapılandırma gibi sistem düşüncesi öğeleriyle en güçlü bağlantılı okuryazarlık hangisidir?",
-     "dogru": "Sürdürülebilirlik okuryazarlığı",
-     "yanlis": "Finansal okuryazarlık",
+     "id": "v5",
+     "olay": "Hak arama vatandaşlık okuryazarlığının hangi düzeyidir?",
+     "soru": "",
+     "dogru": "Eylemsellik",
+     "yanlis": "İşlevsellik",
      "dogruSolda": false,
-     "tabela": "Her Okuryazarlığın Düzeylere",
-     "aciklama": "Sürdürülebilirlik okuryazarlığı (OB8) sistem düşüncesiyle en güçlü bağlantılı türdür.",
-     "yanlisNeden": "Finansal okuryazarlık para ve bütçeyle ilgilidir.",
-     "anlat": [
-      "**Her Okuryazarlığın Düzeylere Göre Becerileri**\n\n• **Sürdürülebilirlik**: Farkındalık: Sürdürülebilirliği ve sürdürülebilir kalkınmayı anlama; sürdürülebilir olan ve olmayan sistemleri anlama; İşlevsellik: Bileşenleri çözümleme, sistemleri yapılandırma, sorunları tartışma; Eylemsellik: Tahmin araçları, problemleri çözme, çözüm önerilerini eyleme dönüştürme",
-      "**Her Okuryazarlığın Düzeylere Göre Becerileri**\n\n• **Sanat**: Farkındalık: Sanat türlerini ve tekniklerini anlama; İşlevsellik: Sanat eseri inceleme, sanatı kültürel-tarihî-sosyal bağlamda anlama; Eylemsellik: **Sanatsal pratik geliştirme**\nBak hocam: Vatandaşlıkta merdiven nettir: **anlama → sorgulama → kullanma ve hak arama**. Kültürde: **kavrama → etkileşim → sürdürme**."
-     ]
+     "tabela": "Eylemsellik",
+     "aciklama": "Hak arama eylemselliktir.",
+     "yanlisNeden": "Sorgulama işlevselliktir."
+    },
+    {
+     "id": "v6",
+     "olay": "Vatandaşlığı anlama hangi düzeydir?",
+     "soru": "",
+     "dogru": "Farkındalık",
+     "yanlis": "İşlevsellik",
+     "dogruSolda": true,
+     "tabela": "Farkındalık",
+     "aciklama": "Anlama farkındalıktır.",
+     "yanlisNeden": "Sorgulama işlevselliktir."
+    },
+    {
+     "id": "v7",
+     "olay": "Veri okuryazarlığında farkındalık düzeyi nedir?",
+     "soru": "",
+     "dogru": "Soru sorma ve olası sonuçları düşünme",
+     "yanlis": "Veriyi görselleştirme",
+     "dogruSolda": false,
+     "tabela": "Soru sorma ve olası",
+     "aciklama": "Farkındalık soru sormaktır.",
+     "yanlisNeden": "Görselleştirme işlevselliktir."
+    },
+    {
+     "id": "v8",
+     "olay": "Veriyi görselleştirme hangi düzeydir?",
+     "soru": "",
+     "dogru": "İşlevsellik",
+     "yanlis": "Eylemsellik",
+     "dogruSolda": true,
+     "tabela": "İşlevsellik",
+     "aciklama": "Görselleştirme işlevselliktir.",
+     "yanlisNeden": "Eylemsellik sanılır."
+    },
+    {
+     "id": "v9",
+     "olay": "Veriyi yorumlama ve örüntüleri analiz etme hangi düzeydir?",
+     "soru": "",
+     "dogru": "Eylemsellik",
+     "yanlis": "İşlevsellik",
+     "dogruSolda": false,
+     "tabela": "Eylemsellik",
+     "aciklama": "Yorumlama eylemselliktir.",
+     "yanlisNeden": "İşlevsellik düzenleme ve görselleştirmedir."
+    },
+    {
+     "id": "v10",
+     "olay": "Sürdürülebilir olan ve olmayan sistemleri anlama hangi düzeydir?",
+     "soru": "",
+     "dogru": "Farkındalık",
+     "yanlis": "İşlevsellik",
+     "dogruSolda": false,
+     "tabela": "Farkındalık",
+     "aciklama": "Anlama farkındalıktır.",
+     "yanlisNeden": "İşlevsellik çözümleme ve tartışmadır."
+    },
+    {
+     "id": "v11",
+     "olay": "Sürdürülebilirlik sorunlarını tartışma hangi düzeydir?",
+     "soru": "",
+     "dogru": "İşlevsellik",
+     "yanlis": "Eylemsellik",
+     "dogruSolda": true,
+     "tabela": "İşlevsellik",
+     "aciklama": "Tartışma işlevselliktir.",
+     "yanlisNeden": "Eylemsellik eyleme dönüştürmedir."
+    },
+    {
+     "id": "v12",
+     "olay": "Sürdürülebilirlik için çözüm önerilerini eyleme dönüştürme hangi düzeydir?",
+     "soru": "",
+     "dogru": "Eylemsellik",
+     "yanlis": "İşlevsellik",
+     "dogruSolda": false,
+     "tabela": "Eylemsellik",
+     "aciklama": "Eyleme dönüştürme eylemselliktir.",
+     "yanlisNeden": "İşlevsellik tartışmadır."
+    },
+    {
+     "id": "v13",
+     "olay": "Sanat okuryazarlığında eylemsellik düzeyi nedir?",
+     "soru": "",
+     "dogru": "Sanatsal pratik geliştirme",
+     "yanlis": "Sanat eseri inceleme",
+     "dogruSolda": true,
+     "tabela": "Sanatsal pratik geliştirme",
+     "aciklama": "Eylemsellik pratik geliştirmedir.",
+     "yanlisNeden": "İnceleme işlevselliktir."
+    },
+    {
+     "id": "v14",
+     "olay": "Sanat eseri inceleme hangi düzeydir?",
+     "soru": "",
+     "dogru": "İşlevsellik",
+     "yanlis": "Farkındalık",
+     "dogruSolda": false,
+     "tabela": "İşlevsellik",
+     "aciklama": "İnceleme işlevselliktir.",
+     "yanlisNeden": "Farkındalık türleri anlamaktır."
+    },
+    {
+     "id": "v15",
+     "olay": "Sanat türlerini ve tekniklerini anlama hangi düzeydir?",
+     "soru": "",
+     "dogru": "Farkındalık",
+     "yanlis": "İşlevsellik",
+     "dogruSolda": true,
+     "tabela": "Farkındalık",
+     "aciklama": "Türleri anlamak farkındalıktır.",
+     "yanlisNeden": "İnceleme işlevselliktir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Bir öğretmen planına \"OB10: medya okuryazarlığı\" yazdı.",
+   "soru": "Hata nedir?",
+   "dogru": "Medya okuryazarlığı dokuz okuryazarlık listesinde yok",
+   "yanlis": "Hata yok",
+   "dogruSolda": true,
+   "tabela": "Medya okuryazarlığı dokuz",
+   "aciklama": "Listede 9 okuryazarlık var, medya yok.",
+   "yanlisNeden": "Medya en sık çeldiricidir."
+  },
+  {
+   "id": "e2",
+   "olay": "Öğrenciler okul seçiminde oy kullandı, haklarını aradı.",
+   "soru": "Vatandaşlık okuryazarlığının hangi düzeyidir?",
+   "dogru": "Eylemsellik",
+   "yanlis": "İşlevsellik",
+   "dogruSolda": false,
+   "tabela": "Eylemsellik",
+   "aciklama": "Hak kullanmak ve aramak eylemselliktir.",
+   "yanlisNeden": "Sorgulama işlevselliktir."
+  },
+  {
+   "id": "e3",
+   "olay": "Öğrenci bir sitedeki resmi izin almadan kullanmadı, kaynak gösterdi.",
+   "soru": "Dijital okuryazarlığın hangi düzeyidir?",
+   "dogru": "İşlevsellik (fikrî mülkiyet)",
+   "yanlis": "Farkındalık",
+   "dogruSolda": true,
+   "tabela": "İşlevsellik (fikrî mülkiyet)",
+   "aciklama": "Fikrî mülkiyete uygun davranmak işlevselliktir.",
+   "yanlisNeden": "Farkındalık ulaşma ve tanımadır."
+  },
+  {
+   "id": "e4",
+   "olay": "Öğrenciler sınıf anketinin sonuçlarını sütun grafiğe döktü.",
+   "soru": "Veri okuryazarlığının hangi düzeyidir?",
+   "dogru": "İşlevsellik",
+   "yanlis": "Eylemsellik",
+   "dogruSolda": false,
+   "tabela": "İşlevsellik",
+   "aciklama": "Görselleştirme işlevselliktir.",
+   "yanlisNeden": "Yorumlama eylemselliktir."
+  },
+  {
+   "id": "e5",
+   "olay": "Hangi eşleştirme yanlıştır?",
+   "soru": "",
+   "dogru": "OB4 - Sanat okuryazarlığı",
+   "yanlis": "OB7 - Veri okuryazarlığı",
+   "dogruSolda": true,
+   "tabela": "OB4 - Sanat okuryazarlığı",
+   "aciklama": "OB4 görseldir, sanat OB9'dur.",
+   "yanlisNeden": "OB7 veridir, doğrudur."
+  },
+  {
+   "id": "e6",
+   "olay": "Öğrenci harçlığının bir kısmını her ay düzenli biriktirdi.",
+   "soru": "Finansal okuryazarlığın hangi düzeyidir?",
+   "dogru": "Eylemsellik",
+   "yanlis": "Farkındalık",
+   "dogruSolda": false,
+   "tabela": "Eylemsellik",
+   "aciklama": "Düzenli tasarruf eylemselliktir.",
+   "yanlisNeden": "Farkındalık geliri anlamaktır."
+  }
+ ]
 }

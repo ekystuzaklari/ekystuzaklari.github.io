@@ -1,720 +1,617 @@
 {
  "konu": "maa-b7",
  "ad": "Öğretim Programlarının Yapısı ve Temel Kavramlar",
- "alt": "19 anlatım, 56 çatal.",
+ "alt": "Öğrenme çıktısı ve süreç bileşenleri, içerik çerçevesi ve bilgi türleri, programın bölümleri, yazım kuralları, üç program yapısı.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Öğrenme Çıktısı ve Süreç Bileşenleri",
-   "alt": "İçerik Çerçevesi ve Bilgi Kümeleri",
+   "id": "kisa",
+   "ad": "Kısa yol: bilgi kümesi + beceri",
+   "alt": "Program öğrenme çıktıları etrafında kurulur",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q06",
-     "olay": "Bir öğretmen, öğrencilerinin bir deney düzeneğini kurarken izlemeleri gereken adımları sırasıyla öğrenmelerini ve bir işin nasıl yapıldığını kavramalarını amaçlamaktadır.",
-     "soru": "Bir hedefe ulaşmak için atılan eylem adımlarını anlamayı sağlayan bilgi türü hangisidir?",
-     "dogru": "İşlemsel bilgi",
-     "yanlis": "Epistemik bilgi",
-     "dogruSolda": false,
-     "tabela": "İşlemsel bilgi",
-     "aciklama": "İşlemsel bilgi, bir şeyin yapılma sürecini ve hedefe ulaşmak için gerçekleştirilen eylem adımlarını anlamayı sağlar.",
-     "yanlisNeden": "Epistemik bilgi bilginin nasıl üretildiğidir.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Öğrenme çıktısı, bilgi kümesi ile becerinin birleşmesidir; program bu çıktılar etrafında kurulur.",
-      "**Öğrenme Çıktısı ve Süreç Bileşenleri**\n\n• **Öğrenme çıktısı = bilgi kümesi + alan becerisi veya kavramsal beceri.** Öğrencinin bir öğrenme sürecinin sonunda neyi bilip neyi yapabileceğini ifade eder.\n• **Süreç bileşenleri:** Öğrenme çıktısının **gözlenebilir ve ölçülebilir** eylemlere ayrılmış hâlidir. Öğretmen, öğrencinin çıktıya ulaşıp ulaşmadığını bu bileşenler üzerinden izler."
-     ]
-    },
-    {
-     "id": "q19",
-     "olay": "Bir öğretmen, öğrenme çıktısı olarak \"Öğrenciler vatanseverliği hisseder.\" ifadesini yazmıştır. Zümre başkanı bu ifadenin modelin yazım kurallarına uymadığını belirtmiştir.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'nde öğrenme çıktıları hangisi olarak ifade edilir?",
-     "dogru": "Gözlenebilir ve ölçülebilir eylemler olarak",
-     "yanlis": "Soyut ve genel amaçlar olarak",
-     "dogruSolda": true,
-     "tabela": "Öğrenme Çıktısı ve Süreç",
-     "aciklama": "Öğrenme çıktıları gözlenebilir ve ölçülebilir eylemler olarak ifade edilmiştir.",
-     "yanlisNeden": "Soyut ve genel amaç olarak yazılmaz."
-    },
-    {
-     "id": "q46",
-     "olay": "Bir öğretmen, \"Öğrenciler ekosistemdeki madde döngülerini karşılaştırabilecektir.\" öğrenme çıktısını incelemektedir.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'nde öğrenme çıktısının oluşturulma biçimi hangisinde doğru olarak verilmiştir?",
-     "dogru": "Bilgi kümesi + alan becerisi veya kavramsal beceri",
-     "yanlis": "Alan becerisi + kavramsal beceri",
-     "dogruSolda": true,
-     "tabela": "Öğrenme Çıktısı ve Süreç",
-     "aciklama": "Değer ve eğilim çeldiricidir; öğrenme çıktısı bilgi kümesi ile becerinin birleşimidir.",
-     "yanlisNeden": "Bilgi silindi: İki beceri türü birleştirilmiş, bilgi kümesi atılmış."
-    },
-    {
-     "id": "q67",
-     "olay": "Maarif Modeli'nde öğrenme çıktısının gözlenebilir ve ölçülebilir eylemlere ayrılmış hâli hangisidir?",
+     "id": "k1",
+     "olay": "Öğrenme çıktısı neyin birleşimidir?",
      "soru": "",
-     "dogru": "Süreç bileşeni",
-     "yanlis": "Öğrenme kanıtı",
-     "dogruSolda": false,
-     "tabela": "Süreç bileşeni",
-     "aciklama": "Süreç bileşenleri öğrenme çıktısının gözlenebilir ve ölçülebilir eylemlere ayrılmış hâlidir; öğretmen öğrenciyi bunlar üzerinden izler."
-    },
-    {
-     "id": "q52",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde öğrenme çıktılarının yazımına ilişkin ilkeler belirlenmiştir.",
-     "soru": "Öğrenme çıktısı yazımıyla ilgili hangisi yanlıştır?",
-     "dogru": "Kavramsal beceriden çıktı yazılırken süreç bileşenlerine yeni bileşen eklenebilir.",
-     "yanlis": "Temel becerilerle oluşturulan çıktılara süreç bileşeni yazılmaz.",
-     "dogruSolda": false,
-     "tabela": "Öğrenme Çıktısı ve Süreç",
-     "aciklama": "Ortak Metin'e göre kavramsal beceriden öğrenme çıktısı üretilirken modeldeki süreç bileşenleri kullanılır; yeni bileşen eklenmez, var olan çıkarılmaz.",
-     "yanlisNeden": "Doğru bilgi: Temel becerilerde süreç bileşeni yazılmaz.",
+     "dogru": "Bilgi kümesi ile alan veya kavramsal beceri",
+     "yanlis": "Bilgi kümesi ile değer",
+     "dogruSolda": true,
+     "tabela": "Bilgi kümesi ile alan",
+     "aciklama": "Çıktı bilgi ve becerinin birleşimidir.",
+     "yanlisNeden": "Değer çıktıya eklenmez.",
      "anlat": [
-      "**Öğrenme Çıktısı ve Süreç Bileşenleri**\n\n• Öğrenme çıktıları ders, sınıf, tema/ünite ve sıra numarasıyla kodlanır (ör. bir dersin 5. sınıf 1. ünitesindeki ilk çıktı)."
+      "**Öğrenme çıktısı = bilgi kümesi + alan becerisi veya kavramsal beceri.** Öğrencinin sürecin sonunda **neyi bilip neyi yapabileceğini** ifade eder.\n\n**Süreç bileşenleri:** öğrenme çıktısının **gözlenebilir ve ölçülebilir** eylemlere ayrılmış hâli. Öğretmen çıktıya ulaşılıp ulaşılmadığını bunlarla izler.\n\nÇıktılar **ders, sınıf, tema/ünite ve sıra numarasıyla** kodlanır."
      ]
     },
     {
-     "id": "q73",
-     "olay": "Türkiye Yüzyılı Maarif Modeli öğretim programlarında öğrenme çıktılarının kodlanmasında hangisi kullanılmaz?",
+     "id": "k2",
+     "olay": "Öğrenme çıktısının gözlenebilir eylemlere ayrılmış hâli nedir?",
      "soru": "",
-     "dogru": "Okul türü",
-     "yanlis": "Tema/ünite",
+     "dogru": "Süreç bileşenleri",
+     "yanlis": "Bilgi kümeleri",
      "dogruSolda": false,
-     "tabela": "Okul türü",
-     "aciklama": "Öğrenme çıktıları ders, sınıf, tema/ünite ve sıra numarasıyla kodlanır; okul türü kodda yer almaz."
+     "tabela": "Süreç bileşenleri",
+     "aciklama": "Süreç bileşenleri gözlenebilir eylemlerdir.",
+     "yanlisNeden": "Bilgi kümeleri içeriktir."
     },
     {
-     "id": "q04",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğretim programının her bileşeni belirli bir soruya yanıt vermektedir.",
-     "soru": "Modelde \"Öğrenci ne bilmeli?\" sorusuna yanıt veren program bileşeni hangisidir?",
-     "dogru": "İçerik çerçevesi",
-     "yanlis": "Öğrenme kanıtları",
+     "id": "k3",
+     "olay": "Öğrenme çıktıları nasıl kodlanır?",
+     "soru": "",
+     "dogru": "Ders, sınıf, tema/ünite ve sıra numarasıyla",
+     "yanlis": "Öğretmen adına göre",
+     "dogruSolda": true,
+     "tabela": "Ders, sınıf, tema/ünite",
+     "aciklama": "Kod ders-sınıf-ünite-sıradır.",
+     "yanlisNeden": "Öğretmen adı ilgisizdir."
+    },
+    {
+     "id": "k4",
+     "olay": "Öğretmen öğrencinin çıktıya ulaşıp ulaşmadığını neyle izler?",
+     "soru": "",
+     "dogru": "Süreç bileşenleriyle",
+     "yanlis": "Yalnız dönem sonu sınavıyla",
      "dogruSolda": false,
-     "tabela": "İçerik çerçevesi",
-     "aciklama": "İçerik çerçevesi öğrenme sürecinde ele alınan bilgi kümesini temsil eder ve \"Öğrenci ne bilmeli?\" sorusuna cevap verir.",
-     "yanlisNeden": "Öğrenme kanıtları ölçme-değerlendirmedir.",
-     "anlat": [
-      "**İçerik Çerçevesi ve Bilgi Kümeleri**\n\n**İçerik çerçevesi**, \"**Öğrenci ne bilmeli?**\" sorusunu yanıtlar. Bilgi kümeleri dört türdür:\n• **Disipline özgü bilgi**: Dersin kendi kavram, olgu ve ilkeleri\n• **Disiplinler arası bilgi**: Birden fazla dersi ilgilendiren, bağlantı kuran bilgi\n• **Epistemik bilgi**: Bilginin nasıl üretildiğine, doğrulandığına ilişkin bilgi (\"bilgi hakkında bilgi\")\n• **İşlemsel bilgi**: Bir işin nasıl yapılacağına ilişkin adım ve yöntem bilgisi"
-     ]
+     "tabela": "Süreç bileşenleriyle",
+     "aciklama": "İzleme süreç bileşenleriyledir.",
+     "yanlisNeden": "Yalnız sınav eksiktir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. İçerik Çerçevesi ve Bilgi Kümeleri",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "icerik",
+   "ad": "İçerik çerçevesi yolu",
+   "alt": "\"Öğrenci ne bilmeli?\"",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q05",
-     "olay": "Bir fen bilimleri öğretmeni, öğrencilerinin bilim insanlarının hipotezleri nasıl test ettiğini, kanıtları nasıl değerlendirdiğini ve bilimsel bilginin nasıl üretildiğini anlamalarını amaçlamaktadır.",
-     "soru": "Alan uzmanlarının nasıl çalıştığını ve düşündüğünü anlamaya yardım eden bu bilgi türü hangisidir?",
-     "dogru": "Epistemik bilgi",
-     "yanlis": "İşlemsel bilgi",
-     "dogruSolda": true,
-     "tabela": "Epistemik bilgi",
-     "aciklama": "Epistemik bilgi, alan uzmanlarının nasıl çalıştığını ve düşündüğünü anlamaya yardımcı olan bilgi kümesidir.",
-     "yanlisNeden": "İşlemsel bilgi bir işin adımlarıdır."
-    },
-    {
-     "id": "q47",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğretim programının her bileşeni belirli bir soruya yanıt vermektedir.",
-     "soru": "\"Öğrenci ne bilmeli?\" sorusunu yanıtlayan bileşen hangisidir?",
-     "dogru": "İçerik çerçevesi",
-     "yanlis": "Öğrenme çıktısı",
-     "dogruSolda": false,
-     "tabela": "İçerik çerçevesi",
-     "aciklama": "Profil \"kim\" sorusunu, çıktı \"ne bilip ne yapabilmeli\" sorusunu yanıtlar; \"ne bilmeli\" içerik çerçevesidir.",
-     "yanlisNeden": "Yakın soru: Çıktı \"ne bilip ne yapabilmeli\"dir; en çok düşülen şık budur."
-    },
-    {
-     "id": "q48",
-     "olay": "Bir tarih öğretmeni, öğrencilerinin tarihçilerin farklı kaynakları nasıl karşılaştırdığını ve tarihsel bilginin nasıl üretilip doğrulandığını anlamalarını amaçlamaktadır.",
-     "soru": "Bilginin nasıl üretildiği ve doğrulandığına ilişkin bu bilgi türü hangisidir?",
-     "dogru": "Epistemik bilgi",
-     "yanlis": "Kavramsal bilgi",
-     "dogruSolda": false,
-     "tabela": "Epistemik bilgi",
-     "aciklama": "İşlemsel bilgi \"nasıl yapılır\" sorusudur; bilginin nasıl bilgi olduğu epistemik bilgidir.",
-     "yanlisNeden": "Benzer tür: Kavramsal bilgi kavramlar ve ilişkilerdir."
-    },
-    {
-     "id": "q56",
-     "olay": "I. Disipline özgü bilgi\nII. Epistemik bilgi\nIII. İşlemsel bilgi\nIV. Duyuşsal bilgi",
-     "soru": "Yukarıdakilerden hangileri içerik çerçevesindeki bilgi kümesi türleri arasında yer alır?",
-     "dogru": "I, II ve III",
-     "yanlis": "II, III ve IV",
-     "dogruSolda": true,
-     "tabela": "İçerik Çerçevesi ve Bilgi",
-     "aciklama": "Dört bilgi türü disipline özgü, disiplinler arası, epistemik ve işlemsel bilgidir. \"Duyuşsal bilgi\" yoktur."
-    },
-    {
-     "id": "q57",
-     "olay": "Bir fen öğretmeni öğrencilerine bilimsel bir bilginin nasıl üretildiğini, hangi kanıtlarla doğrulandığını ve neden değişebildiğini tartıştırıyor.",
-     "soru": "Öğretmenin odaklandığı bilgi türü hangisidir?",
-     "dogru": "Epistemik bilgi",
-     "yanlis": "Duyuşsal bilgi",
-     "dogruSolda": false,
-     "tabela": "Epistemik bilgi",
-     "aciklama": "\"Bilgi hakkında bilgi\", yani bilginin nasıl üretilip doğrulandığı epistemik bilgidir. İşlemsel bilgi bir işin nasıl yapılacağına ilişkindir."
-    },
-    {
-     "id": "q61",
-     "olay": "Bir işin nasıl yapılacağına ilişkin adım ve yöntem bilgisi, içerik çerçevesindeki bilgi türlerinden hangisidir?",
+     "id": "c1",
+     "olay": "İçerik çerçevesi hangi soruyu yanıtlar?",
      "soru": "",
-     "dogru": "İşlemsel bilgi",
-     "yanlis": "Epistemik bilgi",
-     "dogruSolda": false,
-     "tabela": "İşlemsel bilgi",
-     "aciklama": "Nasıl yapılır bilgisi işlemsel, bilginin nasıl üretildiği epistemiktir."
+     "dogru": "Öğrenci ne bilmeli?",
+     "yanlis": "Öğrenci nasıl değerlendirilmeli?",
+     "dogruSolda": true,
+     "tabela": "Öğrenci ne bilmeli?",
+     "aciklama": "İçerik çerçevesi bilinecek olanı yanıtlar.",
+     "yanlisNeden": "Değerlendirme öğrenme kanıtlarıdır.",
+     "anlat": [
+      "**İçerik çerçevesi** \"**Öğrenci ne bilmeli?**\" sorusunu yanıtlar. Dört bilgi türü:\n• **Disipline özgü:** dersin kendi kavram, olgu ve ilkeleri\n• **Disiplinler arası:** birden fazla dersi ilgilendiren, bağlantı kuran bilgi\n• **Epistemik:** bilginin **nasıl üretildiği, doğrulandığı**; \"**bilgi hakkında bilgi**\"\n• **İşlemsel:** bir işin **nasıl yapılacağına** ilişkin adım ve yöntem bilgisi",
+      "**Nitelikleri:**\n• Bir **bilgi kataloğu değil**; **sağlam, güvenilir, dayanıklı ve geçerli** bilgi. Bir disiplindeki **genellemeleri, ilkeleri, anahtar kavramları ve sembolleri** ifade eder.\n• **Yatay boyut:** farklı konu alanları arası ilişki. **Dikey boyut:** bir konunun farklı sınıf düzeylerindeki seviyesi.\n• Bilgi ile beceri **etkileşimlidir**: aynı beceri farklı konularla, aynı konu farklı becerilerle ele alınabilir.\n• Bilgi kümeleri programlarda **ayrı başlık altında verilmez**; kuramsal temellere göre yapılandırılır."
+     ]
     },
     {
-     "id": "q68",
-     "olay": "Bir öğretmen, fen bilimleri dersinde işlenen enerji kavramını sosyal bilgilerdeki kaynak kullanımı ve matematikteki oran konusuyla birlikte ele alan bilgileri bir araya getirmiştir.",
-     "soru": "Bu bilgiler içerik çerçevesindeki aşağıdaki bilgi türlerinden hangisine örnektir?",
-     "dogru": "Disiplinler arası bilgi",
-     "yanlis": "Disipline özgü bilgi",
-     "dogruSolda": false,
-     "tabela": "Disiplinler arası bilgi",
-     "aciklama": "Birden fazla dersi ilgilendiren ve aralarında bağlantı kuran bilgi disiplinler arası bilgidir."
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. İçerik Çerçevesi ve Bilgi Kümeleri (2)",
-   "alt": "Bir Öğretim Programının Bölümleri",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q71",
-     "olay": "\"Bilginin nasıl üretildiğine ve doğrulandığına ilişkin bilgi\" Maarif Modeli'nde hangi bilgi türüdür?",
+     "id": "c2",
+     "olay": "\"Bilgi hakkında bilgi\" hangi bilgi türüdür?",
      "soru": "",
      "dogru": "Epistemik bilgi",
      "yanlis": "İşlemsel bilgi",
      "dogruSolda": false,
      "tabela": "Epistemik bilgi",
-     "aciklama": "Bilgi hakkında bilgi epistemik bilgidir."
+     "aciklama": "Bilginin nasıl üretildiği epistemiktir.",
+     "yanlisNeden": "İşlemsel bir işin nasıl yapılacağıdır."
     },
     {
-     "id": "q17",
-     "olay": "Bir öğretmen, eski öğretim programlarında kullandığı \"kazanım\" kavramının yeni programlarda yer almadığını fark etmiştir.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli programlarında \"kazanım\" kavramının yerini alan kavram hangisidir?",
-     "dogru": "Öğrenme çıktısı",
-     "yanlis": "Süreç bileşeni",
+     "id": "c3",
+     "olay": "Bir işin nasıl yapılacağına ilişkin adım bilgisi hangi türdür?",
+     "soru": "",
+     "dogru": "İşlemsel bilgi",
+     "yanlis": "Epistemik bilgi",
+     "dogruSolda": true,
+     "tabela": "İşlemsel bilgi",
+     "aciklama": "Adım ve yöntem işlemseldir.",
+     "yanlisNeden": "Epistemik bilginin doğrulanmasıdır."
+    },
+    {
+     "id": "c4",
+     "olay": "Dersin kendi kavram, olgu ve ilkeleri hangi bilgi türüdür?",
+     "soru": "",
+     "dogru": "Disipline özgü",
+     "yanlis": "Disiplinler arası",
      "dogruSolda": false,
-     "tabela": "Öğrenme çıktısı",
-     "aciklama": "Dersin hedefleri Maarif Modeli'ne göre hazırlanan programlarda öğrenme çıktıları olarak ifade edilir.",
-     "yanlisNeden": "Süreç bileşeni çıktının alt adımıdır.",
+     "tabela": "Disipline özgü",
+     "aciklama": "Dersin kendisine ait olan disipline özgüdür.",
+     "yanlisNeden": "Disiplinler arası birden çok derstir."
+    },
+    {
+     "id": "c5",
+     "olay": "Birden fazla dersi ilgilendiren bağlantı bilgisi hangi türdür?",
+     "soru": "",
+     "dogru": "Disiplinler arası",
+     "yanlis": "Epistemik",
+     "dogruSolda": true,
+     "tabela": "Disiplinler arası",
+     "aciklama": "Birden çok ders disiplinler arasıdır.",
+     "yanlisNeden": "Epistemik bilginin üretimidir."
+    },
+    {
+     "id": "c6",
+     "olay": "İçerik çerçevesi bir bilgi kataloğu mudur?",
+     "soru": "",
+     "dogru": "Hayır; sağlam, güvenilir, dayanıklı ve geçerli bilgidir",
+     "yanlis": "Evet, bütün bilgilerin listesidir",
+     "dogruSolda": false,
+     "tabela": "Hayır; sağlam, güvenilir",
+     "aciklama": "İçerik çerçevesi katalog değildir.",
+     "yanlisNeden": "Katalog sanmak tuzaktır."
+    },
+    {
+     "id": "c7",
+     "olay": "İçerik çerçevesi bir disiplinde neleri ifade eder?",
+     "soru": "",
+     "dogru": "Genellemeleri, ilkeleri, anahtar kavramları ve sembolleri",
+     "yanlis": "Yalnız tarihleri ve adları",
+     "dogruSolda": true,
+     "tabela": "Genellemeleri, ilkeleri",
+     "aciklama": "Bu dört öğeyi ifade eder.",
+     "yanlisNeden": "Ad ve tarih listesi değildir."
+    },
+    {
+     "id": "c8",
+     "olay": "İçerik çerçevesinin dikey boyutu neyi gösterir?",
+     "soru": "",
+     "dogru": "Bir konunun farklı sınıf düzeylerindeki seviyesini",
+     "yanlis": "Farklı konu alanları arası ilişkiyi",
+     "dogruSolda": false,
+     "tabela": "Bir konunun farklı sınıf",
+     "aciklama": "Dikey boyut sınıf düzeyleridir.",
+     "yanlisNeden": "Alanlar arası ilişki yatay boyuttur."
+    },
+    {
+     "id": "c9",
+     "olay": "İçerik çerçevesinin yatay boyutu neyi gösterir?",
+     "soru": "",
+     "dogru": "Farklı konu alanları arası ilişkiyi",
+     "yanlis": "Sınıf düzeylerini",
+     "dogruSolda": true,
+     "tabela": "Farklı konu alanları arası",
+     "aciklama": "Yatay boyut alanlar arasıdır.",
+     "yanlisNeden": "Sınıf düzeyi dikeydir."
+    },
+    {
+     "id": "c10",
+     "olay": "Bilgi ile beceri arasındaki ilişki nedir?",
+     "soru": "",
+     "dogru": "Etkileşimlidir; aynı beceri farklı konularla ele alınabilir",
+     "yanlis": "Her beceri tek bir konuya bağlıdır",
+     "dogruSolda": true,
+     "tabela": "Etkileşimlidir; aynı beceri",
+     "aciklama": "Bilgi ve beceri etkileşimlidir.",
+     "yanlisNeden": "Tek konuya bağlılık yanlıştır."
+    },
+    {
+     "id": "c11",
+     "olay": "Bilgi kümeleri programda nasıl verilir?",
+     "soru": "",
+     "dogru": "Ayrı bir başlık altında verilmez",
+     "yanlis": "Ayrı bir başlık altında listelenir",
+     "dogruSolda": false,
+     "tabela": "Ayrı bir başlık altında",
+     "aciklama": "Bilgi kümeleri ayrı başlıkta değildir.",
+     "yanlisNeden": "Ayrı başlık tuzaktır."
+    }
+   ]
+  },
+  {
+   "id": "bolum",
+   "ad": "Programın bölümleri yolu",
+   "alt": "Amaçtan öğretmen yansıtmasına",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "p1",
+     "olay": "Ölçme ve değerlendirme programın hangi bölümündedir?",
+     "soru": "",
+     "dogru": "Öğrenme kanıtları",
+     "yanlis": "Öğretmen yansıtmaları",
+     "dogruSolda": false,
+     "tabela": "Öğrenme kanıtları",
+     "aciklama": "Ölçme öğrenme kanıtlarıdır.",
+     "yanlisNeden": "Yansıtma öğretmenin değerlendirmesidir.",
      "anlat": [
-      "**Bir Öğretim Programının Bölümleri**\n\nOrtak metne göre her öğretim programı ve her tema/ünite benzer bir yapıda düzenlenir:\n• **Dersin amaç ve özellikleri**\n• **Öğrenme çıktıları ve süreç bileşenleri**\n• **İçerik çerçevesi** (bilgi kümeleri, anahtar kavramlar)\n• **Öğrenme kanıtları** (ölçme ve değerlendirme)\n• **Öğrenme-öğretme yaşantıları** (temel kabuller, ön değerlendirme süreci, köprü kurma, öğrenme-öğretme uygulamaları)"
+      "• Dersin **amaç ve özellikleri**\n• **Öğrenme çıktıları ve süreç bileşenleri**\n• **İçerik çerçevesi** (bilgi kümeleri, anahtar kavramlar)\n• **Öğrenme kanıtları** (ölçme ve değerlendirme)\n• **Öğrenme-öğretme yaşantıları** (temel kabuller, ön değerlendirme, köprü kurma, uygulamalar)\n• **Farklılaştırma** (zenginleştirme ve destekleme)\n• **Öğretmen yansıtmaları**",
+      "**Çerçevelerin adresleri:**\n• **Beceriler çerçevesi** ve **eğilimler çerçevesi:** **TYMM-2**\n• **Programlar arası bileşenler:** **TYMM-1 ve TYMM-2**\n• **Öğrenme-öğretme, ölçme, farklılaştırma, okul temelli planlama:** **TYMM-3**"
      ]
     },
     {
-     "id": "q26",
-     "olay": "Bir öğretmen, ünitenin sonunda hangi etkinliklerin işe yaradığını, nerede zorlandığını ve programın hangi bölümlerinin geliştirilmesi gerektiğini düşünerek notlar almıştır.",
-     "soru": "Öğretmenin kendisini ve öğretim programını bu şekilde değerlendirmesi aşağıdaki kavramlardan hangisiyle ifade edilir?",
-     "dogru": "Öğretmen yansıtmaları",
+     "id": "p2",
+     "olay": "Zenginleştirme ve destekleme programın hangi bölümündedir?",
+     "soru": "",
+     "dogru": "Farklılaştırma",
+     "yanlis": "Öğrenme-öğretme yaşantıları",
+     "dogruSolda": true,
+     "tabela": "Farklılaştırma",
+     "aciklama": "Bunlar farklılaştırmadır.",
+     "yanlisNeden": "Yaşantılar dört aşamadır."
+    },
+    {
+     "id": "p3",
+     "olay": "Bilgi kümeleri ve anahtar kavramlar hangi bölümdedir?",
+     "soru": "",
+     "dogru": "İçerik çerçevesi",
      "yanlis": "Öğrenme kanıtları",
-     "dogruSolda": true,
-     "tabela": "Öğretmen yansıtmaları",
-     "aciklama": "Öğretmen yansıtmaları, öğretmenin ve programın güçlü ve iyileştirilmesi gereken yönlerinin öğretmenin kendisi tarafından değerlendirilmesidir.",
-     "yanlisNeden": "Öğrenme kanıtları öğrenci ürünleridir.",
-     "anlat": [
-      "**Bir Öğretim Programının Bölümleri**\n\n• **Farklılaştırma** (zenginleştirme ve destekleme)\n• **Öğretmen yansıtmaları**"
-     ]
+     "dogruSolda": false,
+     "tabela": "İçerik çerçevesi",
+     "aciklama": "Bilgi kümeleri içerik çerçevesindedir.",
+     "yanlisNeden": "Kanıtlar ölçmedir."
     },
     {
-     "id": "q31",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde süreç detaylı öğretim programlarında \"öğrenme-öğretme yaşantıları\" bölümü belirli alt başlıklardan oluşmaktadır.",
-     "soru": "Hangisi bu bölümün alt başlıkları arasında yer almaz?",
-     "dogru": "Zenginleştirme",
-     "yanlis": "Temel kabuller",
+     "id": "p4",
+     "olay": "Temel kabuller ve köprü kurma hangi bölümdedir?",
+     "soru": "",
+     "dogru": "Öğrenme-öğretme yaşantıları",
+     "yanlis": "Farklılaştırma",
      "dogruSolda": true,
-     "tabela": "Zenginleştirme",
-     "aciklama": "Öğrenme-öğretme yaşantıları temel kabuller, ön değerlendirme süreci, köprü kurma ve öğrenme-öğretme uygulamalarından oluşur. Zenginleştirme ise farklılaştırma bölümünün alt başlığıdır.",
-     "yanlisNeden": "Temel kabuller bu bölümdedir."
+     "tabela": "Öğrenme-öğretme yaşantıları",
+     "aciklama": "Bunlar yaşantılardadır.",
+     "yanlisNeden": "Farklılaştırma zenginleştirme-desteklemedir."
     },
     {
-     "id": "q37",
-     "olay": "Bir öğretmen, süreç detaylı öğretim programındaki \"farklılaştırma\" bölümünü inceleyerek hem öğrenme çıktılarına hızla ulaşan hem de desteğe ihtiyaç duyan öğrenciler için etkinlikler planlamaktadır.",
-     "soru": "Bu bölümün iki alt başlığı hangisidir?",
-     "dogru": "Zenginleştirme ve destekleme",
-     "yanlis": "Ön değerlendirme ve uygulama",
-     "dogruSolda": true,
-     "tabela": "Zenginleştirme ve destekleme",
-     "aciklama": "Farklılaştırma bölümü zenginleştirme ve destekleme olmak üzere iki alt başlıktan oluşur.",
-     "yanlisNeden": "Ön değerlendirme öğrenme-öğretme yaşantılarındadır."
+     "id": "p5",
+     "olay": "Hangisi program bölümlerinden biri değildir?",
+     "soru": "",
+     "dogru": "Öğrenci disiplin kayıtları",
+     "yanlis": "Öğretmen yansıtmaları",
+     "dogruSolda": false,
+     "tabela": "Öğrenci disiplin kayıtları",
+     "aciklama": "Disiplin kayıtları programda yer almaz.",
+     "yanlisNeden": "Öğretmen yansıtmaları bir bölümdür."
     },
     {
-     "id": "q49",
-     "olay": "Bir öğretmen, ünite sonunda kendi öğretim uygulamalarının etkililiğini ve öğretim programının uygulanabilirliğini değerlendirerek kayıt altına almıştır.",
-     "soru": "Öğretmenin kendi uygulamasını ve programı değerlendirdiği bu bölüm hangisidir?",
-     "dogru": "Öğretmen yansıtmaları",
-     "yanlis": "Öğrenme-öğretme uygulamaları",
+     "id": "p6",
+     "olay": "Beceriler ve eğilimler çerçevesi hangi belgededir?",
+     "soru": "",
+     "dogru": "TYMM-2",
+     "yanlis": "TYMM-3",
      "dogruSolda": true,
-     "tabela": "Öğretmen yansıtmaları",
-     "aciklama": "Öğrenme kanıtları öğrenciyle ilgilidir; öğretmenin kendini ve programı değerlendirdiği bölüm öğretmen yansıtmalarıdır.",
-     "yanlisNeden": "Süreç bölümü: Uygulamalar öğrenme etkinlikleridir."
+     "tabela": "TYMM-2",
+     "aciklama": "İki çerçeve TYMM-2'dedir.",
+     "yanlisNeden": "TYMM-3 öğrenme-öğretme ve ölçmedir."
     },
     {
-     "id": "q38",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğretim programlarının yapısında \"programlar arası bileşenler\" adlı bir bölüm yer almaktadır.",
-     "soru": "Bu bölümün içerdiği unsurlar hangisinde birlikte verilmiştir?",
-     "dogru": "Sosyal-duygusal öğrenme becerileri, değerler ve okuryazarlık becerileri",
-     "yanlis": "Alan becerileri ve kavramsal beceriler",
+     "id": "p7",
+     "olay": "Okul temelli planlama ve farklılaştırma hangi belgededir?",
+     "soru": "",
+     "dogru": "TYMM-3",
+     "yanlis": "TYMM-1",
+     "dogruSolda": false,
+     "tabela": "TYMM-3",
+     "aciklama": "Bunlar TYMM-3'tedir.",
+     "yanlisNeden": "TYMM-1 programlar arası bileşenlerin bir kısmıdır."
+    },
+    {
+     "id": "p8",
+     "olay": "Programlar arası bileşenler hangi belgelerdedir?",
+     "soru": "",
+     "dogru": "TYMM-1 ve TYMM-2",
+     "yanlis": "Yalnız TYMM-3",
      "dogruSolda": true,
-     "tabela": "Bir Öğretim Programının",
-     "aciklama": "Programlar arası bileşenler bölümü sosyal-duygusal öğrenme becerilerini, değerleri ve okuryazarlık becerilerini içerir.",
-     "yanlisNeden": "Alan ve kavramsal beceriler öğrenme çıktıları çerçevesindedir.",
-     "anlat": [
-      "**Bir Öğretim Programının Bölümleri**\n\n**Çerçevelerin adresleri** **Beceriler çerçevesi:** kavramsal beceriler, alan becerileri, fiziksel beceriler (TYMM-2). **Eğilimler çerçevesi:** benlik, sosyal, entelektüel eğilimler (TYMM-2). **Programlar arası bileşenler:** sosyal-duygusal öğrenme becerileri, Erdem-Değer-Eylem çerçevesi, okuryazarlık becerileri; ayrıca sistem düşüncesi (TYMM-1 ve TYMM-2). **Öğrenme-öğretme, ölçme, farklılaştırma, okul temelli planlama** (TYMM-3)."
-     ]
+     "tabela": "TYMM-1 ve TYMM-2",
+     "aciklama": "Bileşenler TYMM-1 ve TYMM-2'dedir.",
+     "yanlisNeden": "TYMM-3 değildir."
+    },
+    {
+     "id": "p9",
+     "olay": "Dersin amaç ve özellikleri program bölümlerinden biri midir?",
+     "soru": "",
+     "dogru": "Evet, ilk bölümdür",
+     "yanlis": "Hayır, yalnız Ortak Metin'de yer alır",
+     "dogruSolda": false,
+     "tabela": "Evet, ilk bölümdür",
+     "aciklama": "Amaç ve özellikler programın ilk bölümüdür.",
+     "yanlisNeden": "Programda da yer alır."
     }
    ]
   },
   {
-   "id": "y4",
-   "ad": "4. Bir Öğretim Programının Bölümleri",
-   "alt": "Öğrenme Çıktısı Yazım Kuralları (Ortak Metin 1.4.2)",
+   "id": "yazim",
+   "ad": "Yazım kuralları yolu",
+   "alt": "Ekleme yok, KB1'e bileşen yok",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q41",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde bazı bileşenler tek bir derse ait olmayıp bütün öğretim programlarına yayılmaktadır.",
-     "soru": "Hangisi bu programlar arası bileşenlerden biri değildir?",
-     "dogru": "Matematik alan becerileri",
-     "yanlis": "Okuryazarlık becerileri",
-     "dogruSolda": false,
-     "tabela": "Matematik alan becerileri",
-     "aciklama": "Matematik alan becerileri derse özgüdür. Programlar arası bileşenler SDB, Erdem-Değer-Eylem çerçevesi ve okuryazarlık becerileridir.",
-     "yanlisNeden": "Okuryazarlık programlar arası bileşendir."
-    },
-    {
-     "id": "q44",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'ndeki okuryazarlık becerileriyle ilgili\nI. Sistem düşüncesi etrafında kurgulanmıştır.\nII. Yalnızca Türkçe dersinde işlenir.\nIII. Programlar arası bileşenlerdendir.",
-     "soru": "ifadelerinden hangileri doğrudur?",
-     "dogru": "I ve III",
-     "yanlis": "II ve III",
+     "id": "w1",
+     "olay": "Kavramsal becerinin süreç bileşenlerine ekleme yapılabilir mi?",
+     "soru": "",
+     "dogru": "Hayır, ekleme ya da çıkarma yapılmaz",
+     "yanlis": "Evet, öğretmen ekleyebilir",
      "dogruSolda": true,
-     "tabela": "Bir Öğretim Programının",
-     "aciklama": "II yanlıştır: Okuryazarlık becerileri programlar arası bileşen olduğu için bütün derslerde işlenir.",
-     "yanlisNeden": "II yanlıştır."
-    },
-    {
-     "id": "q45",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde bazı bileşenler bütün öğretim programlarına yayılan programlar arası bileşenler olarak tanımlanmıştır.",
-     "soru": "Modeldeki programlar arası bileşen sayısı hangisidir?",
-     "dogru": "3",
-     "yanlis": "2",
-     "dogruSolda": true,
-     "tabela": "3",
-     "aciklama": "Programlar arası bileşenler üçtür: sosyal-duygusal öğrenme becerileri, Erdem-Değer-Eylem çerçevesi ve okuryazarlık becerileri.",
-     "yanlisNeden": "İki değil."
-    },
-    {
-     "id": "q02",
-     "olay": "Bir zümre öğretmenler kurulunda, Türkiye Yüzyılı Maarif Modeli'ne göre öğrenme çıktılarının nasıl yapılandırıldığı tartışılmaktadır.",
-     "soru": "Modele göre öğrenme çıktıları hangisiyle oluşturulur?",
-     "dogru": "Bilgi kümesinin alan becerileri veya kavramsal becerilerle birleştirilmesiyle",
-     "yanlis": "Sınav sorularından geriye doğru çalışılarak",
-     "dogruSolda": false,
-     "tabela": "Öğrenme Çıktısı Yazım",
-     "aciklama": "Öğrenme çıktıları, ünite/tema kapsamındaki bilgi kümesinin ilişkili alan becerileri ya da kavramsal becerilerle birleştirilmesiyle oluşturulur.",
-     "yanlisNeden": "Sınav sorularından geriye çalışılmaz.",
+     "tabela": "Hayır, ekleme ya da çıkarma",
+     "aciklama": "Kavramsal becerinin bileşenleri değiştirilmez.",
+     "yanlisNeden": "Öğretmen eklemesi tuzaktır.",
      "anlat": [
-      "**Öğrenme Çıktısı Yazım Kuralları (Ortak Metin 1.4.2)**\n\n• Öğrenme çıktısı, bilgi kümesinin **alan becerileri ya da kavramsal becerilerle birleştirilmesiyle** oluşur.\n• Kavramsal becerinin süreç bileşenlerine **ekleme ya da çıkarma yapılmaz**.\n• **Temel becerilerle (KB1)** oluşturulan öğrenme çıktılarına **süreç bileşeni yazılmaz**; takip edilmesi gereken süreçler varsa öğrenme-öğretme uygulamalarında verilir."
+      "• Öğrenme çıktısı, bilgi kümesinin **alan becerileri ya da kavramsal becerilerle** birleşmesiyle oluşur.\n• Kavramsal becerinin süreç bileşenlerine **ekleme ya da çıkarma yapılmaz**.\n• **Temel becerilerle (KB1)** oluşturulan çıktılara **süreç bileşeni yazılmaz**; izlenecek süreçler varsa **öğrenme-öğretme uygulamalarında** verilir.\n• Bir alan becerisi (**çatı beceri**) çıktı yapıldığında, onun **bütünleşik becerileri** çıktının süreç bileşenleri olur; bunların süreç bileşenlerinin tamamı uygulamalarda işe koşulur.",
+      "• Çıktılar **dikey ve yatay** olarak düzeye uygunluk, **ön koşulluluk** ve karmaşıklık açısından bağlantılıdır; **gözlenebilir ve ölçülebilir** eylemlerle yazılır.\n• Program geliştirme kesin ve değişmez değil; tasarlama, uyarlama ve yeniden yapılandırmanın etkileşimde olduğu **dinamik** bir süreçtir."
      ]
     },
     {
-     "id": "q03",
-     "olay": "Bir öğretmen, ders planını hazırlarken öğrenme çıktılarının yazımına ilişkin Türkiye Yüzyılı Maarif Modeli'nin kurallarını incelemektedir.",
-     "soru": "Öğrenme çıktılarının yazımıyla ilgili hangisi doğrudur?",
-     "dogru": "Temel becerilerle oluşturulan öğrenme çıktılarına süreç bileşeni yazılmaz.",
-     "yanlis": "Temel becerilerle yazılan öğrenme çıktılarına süreç bileşeni yazılmalıdır.",
+     "id": "w2",
+     "olay": "KB1 temel becerilerle yazılan çıktıya süreç bileşeni yazılır mı?",
+     "soru": "",
+     "dogru": "Hayır; gerekirse süreç uygulamalarda verilir",
+     "yanlis": "Evet, en az üç bileşen yazılır",
      "dogruSolda": false,
-     "tabela": "Öğrenme Çıktısı Yazım",
-     "aciklama": "Temel becerilerle oluşturulan öğrenme çıktılarına süreç bileşeni yazılmaz. Kavramsal beceriden çıktı yazılırken süreç bileşenlerine ekleme veya çıkarma yapılmaz; çıktılar gözlenebilir ve ölçülebilir ifade edilir.",
-     "yanlisNeden": "Temel becerili çıktıya süreç bileşeni yazılmaz."
+     "tabela": "Hayır; gerekirse süreç",
+     "aciklama": "KB1 çıktılarına süreç bileşeni yazılmaz.",
+     "yanlisNeden": "Zorunlu bileşen tuzaktır."
     },
     {
-     "id": "q55",
-     "olay": "Bir zümre, yeni bir öğrenme çıktısı yazarken Ortak Metin'deki tanıma uymak istemektedir.",
-     "soru": "Ortak Metin'e göre öğrenme çıktısını oluşturan unsurlar hangisinde doğru olarak verilmiştir?",
-     "dogru": "Bilgi kümesi ile alan becerisi ya da kavramsal becerinin",
-     "yanlis": "Süreç bileşeni ile öğrenme kanıtının",
-     "dogruSolda": true,
-     "tabela": "Öğrenme Çıktısı Yazım",
-     "aciklama": "Öğrenme çıktısı = bilgi kümesi + beceri. Değer ve eğilim programlar arası bileşen ve eğilimler çerçevesindedir."
-    },
-    {
-     "id": "q58",
-     "olay": "I. Temel becerilerle (KB1) oluşturulan öğrenme çıktılarına süreç bileşeni yazılmaz.\nII. Kavramsal becerinin süreç bileşenlerine ihtiyaca göre ekleme yapılabilir.\nIII. Bir alan becerisi öğrenme çıktısı yapıldığında, o becerinin bütünleşik becerileri çıktının süreç bileşenleri olur.",
-     "soru": "Öğrenme çıktısı yazım kurallarıyla ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "I ve III",
-     "yanlis": "II ve III",
-     "dogruSolda": true,
-     "tabela": "Öğrenme Çıktısı Yazım",
-     "aciklama": "Kavramsal becerinin süreç bileşenlerine ekleme ya da çıkarma yapılmaz."
-    }
-   ]
-  },
-  {
-   "id": "y5",
-   "ad": "5. Öğrenme Çıktısı Yazım Kuralları (Ortak Metin 1.4.2)",
-   "alt": "İçerik Çerçevesinin Nitelikleri (1.4.3)",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q65",
-     "olay": "Maarif Modeli'ne göre yalnız KB1 temel becerileriyle oluşturulan bir öğrenme çıktısı ile ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Süreç bileşeni yazılmaz; takip edilecek süreçler varsa öğrenme-öğretme uygulamalarında verilir.",
-     "yanlis": "Süreç bileşenleri öğretmen tarafından serbestçe belirlenir",
-     "dogruSolda": true,
-     "tabela": "Öğrenme Çıktısı Yazım",
-     "aciklama": "Temel becerilerle (KB1) oluşturulan öğrenme çıktılarına süreç bileşeni yazılmaz."
-    },
-    {
-     "id": "q66",
-     "olay": "Öğrenme çıktısı yazım kurallarıyla ilgili hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Kavramsal becerinin süreç bileşenlerine gerektiğinde ekleme ya da çıkarma yapılabilir.",
-     "yanlis": "Öğrenme çıktısı, bilgi kümesinin alan veya kavramsal becerilerle birleştirilmesiyle oluşur.",
-     "dogruSolda": true,
-     "tabela": "Öğrenme Çıktısı Yazım",
-     "aciklama": "Kavramsal becerinin süreç bileşenlerine ekleme ya da çıkarma yapılmaz."
-    },
-    {
-     "id": "q70",
-     "olay": "Maarif Modeli'ne göre öğrenme çıktısı aşağıdakilerin birleşmesiyle oluşur?",
-     "soru": "",
-     "dogru": "Bilgi kümesi ve beceri",
-     "yanlis": "Ölçme aracı ve puan",
-     "dogruSolda": false,
-     "tabela": "Bilgi kümesi ve beceri",
-     "aciklama": "Öğrenme çıktısı, bilgi kümesinin alan becerisi ya da kavramsal beceriyle birleşmesidir."
-    },
-    {
-     "id": "q72",
-     "olay": "Maarif Modeli'ne göre temel becerilerle (KB1) oluşturulan öğrenme çıktıları için hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Süreç bileşeni yazılmaz",
-     "yanlis": "En az üç süreç bileşeni yazılır",
-     "dogruSolda": true,
-     "tabela": "Süreç bileşeni yazılmaz",
-     "aciklama": "Temel becerilerle oluşturulan öğrenme çıktılarına süreç bileşeni yazılmaz."
-    },
-    {
-     "id": "q18",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğrenme çıktıları, programın konuları kapsamında belirli ölçütler bakımından birbirine bağlıdır.",
-     "soru": "Bu ölçütler hangisinde birlikte verilmiştir?",
-     "dogru": "Düzeye uygunluk, ön koşulluluk ve karmaşıklık",
-     "yanlis": "Ders saati, sınav sayısı ve not ortalaması",
-     "dogruSolda": true,
-     "tabela": "Öğrenme Çıktısı Yazım",
-     "aciklama": "Öğrenme çıktılarının dikey ve yatay olarak düzeye uygunluk, ön koşulluluk ve karmaşıklık bakımından bağlantılı olmasına önem verilmiştir.",
-     "yanlisNeden": "Ders saati ve not ortalaması ölçüt değildir.",
-     "anlat": [
-      "**Öğrenme Çıktısı Yazım Kuralları (Ortak Metin 1.4.2)**\n\n• Bir alan becerisi (**çatı beceri**) öğrenme çıktısı yapıldığında, o alan becerisinin **bütünleşik becerileri** çıktının süreç bileşenleri olur; bunların süreç bileşenlerinin tamamı öğrenme-öğretme uygulamalarında işe koşulur.\n• Öğrenme çıktıları **dikey ve yatay** olarak düzeye uygunluk, **ön koşulluluk** ve karmaşıklık açısından bağlantılıdır; **gözlenebilir ve ölçülebilir** eylemlerle yazılır."
-     ]
-    },
-    {
-     "id": "q69",
-     "olay": "Bir alan becerisi (çatı beceri) öğrenme çıktısı yapıldığında süreç bileşenleri hangisi olur?",
+     "id": "w3",
+     "olay": "Bir alan becerisi çatı beceri olarak çıktı yapılınca süreç bileşenleri ne olur?",
      "soru": "",
      "dogru": "O alan becerisinin bütünleşik becerileri",
      "yanlis": "KB1 temel becerileri",
      "dogruSolda": true,
-     "tabela": "Öğrenme Çıktısı Yazım",
-     "aciklama": "Çatı beceri çıktı yapıldığında o alan becerisinin bütünleşik becerileri çıktının süreç bileşenleri olur."
+     "tabela": "O alan becerisinin",
+     "aciklama": "Bütünleşik beceriler süreç bileşeni olur.",
+     "yanlisNeden": "KB1 değildir."
     },
     {
-     "id": "q13",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde içerik çerçevesi dikey ve yatay olmak üzere iki boyutta ele alınmaktadır.",
-     "soru": "İçeriğin \"dikey boyutu\" hangisini ifade eder?",
-     "dogru": "Bir konu alanının farklı sınıf düzeylerine göre seviyesini",
-     "yanlis": "Öğrencilerin ilgi alanlarını",
+     "id": "w4",
+     "olay": "Öğrenme çıktıları hangi eylemlerle yazılır?",
+     "soru": "",
+     "dogru": "Gözlenebilir ve ölçülebilir",
+     "yanlis": "Soyut ve genel",
+     "dogruSolda": false,
+     "tabela": "Gözlenebilir ve ölçülebilir",
+     "aciklama": "Çıktılar gözlenebilir eylemlerle yazılır.",
+     "yanlisNeden": "Soyut ifade eski anlayıştır."
+    },
+    {
+     "id": "w5",
+     "olay": "Öğrenme çıktıları arasında hangi bağlantılar gözetilir?",
+     "soru": "",
+     "dogru": "Düzeye uygunluk, ön koşulluluk, karmaşıklık",
+     "yanlis": "Yalnız alfabetik sıra",
      "dogruSolda": true,
-     "tabela": "İçerik Çerçevesinin",
-     "aciklama": "Yatay boyut farklı konu alanları arasındaki ilişkiyi, dikey boyut ise bir konu alanının farklı sınıf düzeylerine göre seviyesini ifade eder.",
-     "yanlisNeden": "İlgi alanları boyut değildir.",
-     "anlat": [
-      "**Öğrenme Çıktısı Yazım Kuralları (Ortak Metin 1.4.2)**\n\n• Program geliştirme kesin ve değişmez değil; tasarlama, uyarlama ve yeniden yapılandırmanın etkileşimde olduğu **dinamik** bir süreçtir.",
-      "**İçerik Çerçevesinin Nitelikleri (1.4.3)**\n\n• İçerik çerçevesi bir **bilgi kataloğu değil**; **sağlam, güvenilir, dayanıklı ve geçerli** bilgiye karşılık gelir. Bir disiplindeki **genellemeleri, ilkeleri, anahtar kavramları ve sembolleri** ifade eder.\n• **Yatay boyut** farklı konu alanları arasındaki ilişkiyi, **dikey boyut** bir konunun farklı sınıf düzeylerindeki seviyesini gösterir."
-     ]
+     "tabela": "Düzeye uygunluk, ön",
+     "aciklama": "Üç bağlantı gözetilir.",
+     "yanlisNeden": "Alfabetik sıra ilgisizdir."
+    },
+    {
+     "id": "w6",
+     "olay": "Program geliştirme nasıl bir süreçtir?",
+     "soru": "",
+     "dogru": "Dinamik; tasarlama, uyarlama ve yeniden yapılandırma etkileşimde",
+     "yanlis": "Kesin ve değişmez",
+     "dogruSolda": false,
+     "tabela": "Dinamik; tasarlama",
+     "aciklama": "Program geliştirme dinamiktir.",
+     "yanlisNeden": "Değişmezlik tuzaktır."
+    },
+    {
+     "id": "w7",
+     "olay": "KB1 çıktısında izlenmesi gereken süreçler varsa nerede verilir?",
+     "soru": "",
+     "dogru": "Öğrenme-öğretme uygulamalarında",
+     "yanlis": "Öğrenme kanıtlarında",
+     "dogruSolda": true,
+     "tabela": "Öğrenme-öğretme",
+     "aciklama": "Süreçler uygulamalarda verilir.",
+     "yanlisNeden": "Kanıtlar ölçmedir."
     }
    ]
   },
   {
-   "id": "y6",
-   "ad": "6. İçerik Çerçevesinin Nitelikleri (1.4.3)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "iliski",
+   "ad": "Disiplinler ve beceriler arası ilişki yolu",
+   "alt": "Yapay bağdan kaçın",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q20",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde her disiplinin içerik çerçevesi, öğrencilerin o disiplinde öğrenmesi gereken bilgileri belirlemektedir.",
-     "soru": "İçerik çerçevesi bir disiplinde hangisini ifade eder?",
-     "dogru": "Genellemeleri, ilkeleri, anahtar kavramları ve sembolleri",
-     "yanlis": "Yalnız ders kitabı sayfalarını",
-     "dogruSolda": false,
-     "tabela": "İçerik Çerçevesinin",
-     "aciklama": "İçerik çerçevesi, belirli bir disiplinde önemli olan genellemeleri, ilkeleri, anahtar kavramları ve sembolleri ifade eder.",
-     "yanlisNeden": "Ders kitabı sayfaları değildir."
-    },
-    {
-     "id": "q21",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde içerik çerçevesi farklı bilgi türlerini kapsamaktadır. Bu bilgi türlerinden biri, diğerlerinin öğrenilmesi için sağlam bir zemin oluşturmaktadır.",
-     "soru": "Diğer bilgi türlerinin öğrenilmesi için zemin sunan bu bilgi türü hangisidir?",
-     "dogru": "Disipline özgü bilgi",
-     "yanlis": "Disiplinler arası bilgi",
-     "dogruSolda": false,
-     "tabela": "Disipline özgü bilgi",
-     "aciklama": "Disipline özgü bilgi; genelleme, ilke, anahtar kavram ve sembollere yönelik derin bir anlayışı kapsar ve diğer bilgi türlerinin öğrenilmesi için zemin sunar.",
-     "yanlisNeden": "Disiplinler arası bilgi dersler arası bağlantıdır."
-    },
-    {
-     "id": "q51",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde içerik çerçevesi dikey ve yatay boyutlarıyla ele alınmaktadır.",
-     "soru": "İçerik çerçevesinin dikey boyutu hangisini ifade eder?",
-     "dogru": "Bir konu alanının farklı sınıf düzeylerine göre seviyesini",
-     "yanlis": "Bir konu alanının aynı sınıf düzeyindeki diğer derslerle ilişkisini",
-     "dogruSolda": true,
-     "tabela": "İçerik Çerçevesinin",
-     "aciklama": "Yatay boyut farklı konu alanları arasındaki ilişkiyi, dikey boyut bir konu alanının farklı sınıf düzeylerine göre seviyesini gösterir.",
-     "yanlisNeden": "Boyutlar yer değiştirdi: Aynı sınıf düzeyinde derslerle ilişki de yatay boyuttur."
-    },
-    {
-     "id": "q54",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde içerik çerçevesinin niteliği açıklanmaktadır.",
-     "soru": "İçerik çerçevesiyle ilgili hangisi doğrudur?",
-     "dogru": "Sağlam, güvenilir, dayanıklı ve geçerli bilgiye karşılık gelir; bir bilgi kataloğu değildir.",
-     "yanlis": "Öğrenilmesi amaç olan ayrıntılı bir bilgi kataloğudur",
-     "dogruSolda": false,
-     "tabela": "İçerik Çerçevesinin",
-     "aciklama": "Ortak Metin içerik çerçevesinin öğrenilmesi amaç olan bir bilgi kataloğu değil, sağlam, güvenilir, dayanıklı ve geçerli bilgi olduğunu; bilgi kümelerinin ayrı başlık altında verilmediğini belirtir.",
-     "yanlisNeden": "Tersine çevrildi: \"Katalog değildir\" ifadesi ters çevrilmiş."
-    },
-    {
-     "id": "q60",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde içerik çerçevesinin \"dikey boyutu\" hangisini gösterir?",
-     "soru": "",
-     "dogru": "Bir konunun farklı sınıf düzeylerindeki seviyesini",
-     "yanlis": "Farklı konu alanları arasındaki ilişkiyi",
-     "dogruSolda": false,
-     "tabela": "İçerik Çerçevesinin",
-     "aciklama": "Yatay boyut farklı konu alanları arasındaki ilişkiyi, dikey boyut bir konunun sınıf düzeyleri boyunca seviyesini gösterir."
-    },
-    {
-     "id": "q62",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde içerik çerçevesinin \"yatay boyutu\" hangisini gösterir?",
-     "soru": "",
-     "dogru": "Farklı konu alanları arasındaki ilişkiyi",
-     "yanlis": "Bir konunun farklı sınıf düzeylerindeki seviyesini",
-     "dogruSolda": false,
-     "tabela": "İçerik Çerçevesinin",
-     "aciklama": "Yatay farklı alanlar arası ilişki, dikey sınıf düzeyleri boyunca seviyedir."
-    },
-    {
-     "id": "q64",
-     "olay": "İçerik çerçevesi için Ortak Metin'e göre hangisi söylenemez?",
-     "soru": "",
-     "dogru": "Bir bilgi kataloğudur",
-     "yanlis": "Bilgi ile beceri etkileşimlidir",
-     "dogruSolda": true,
-     "tabela": "Bir bilgi kataloğudur",
-     "aciklama": "İçerik çerçevesi bir bilgi kataloğu değildir."
-    }
-   ]
-  },
-  {
-   "id": "y7",
-   "ad": "7. İçerik Çerçevesinin Nitelikleri (1.4.3) (2)",
-   "alt": "Disiplinler ve Beceriler Arası İlişkiler (1.4.5-1.4.6), Üç Program Yapısı (Ortak Metin)",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q22",
-     "olay": "Bir okul müdürü, öğretmenlerin her derste diğer bütün derslerle zorlama bağlantılar kurmaya çalıştığını gözlemlemiştir.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre disiplinler arası ilişkilerin nasıl kurulması gerektiği hangisinde doğru olarak verilmiştir?",
-     "dogru": "Yapay ilişkilendirme yerine anlamlı bir bütünlük içinde",
-     "yanlis": "Her konuda zorunlu olarak ve yapay biçimde",
-     "dogruSolda": false,
-     "tabela": "Disiplinler ve Beceriler",
-     "aciklama": "Disiplinler arası ilişki kurulurken yapay ilişkilendirme yerine farklı disiplinlerin anlamlı bir bütünlük içinde kullanılması amaçlanır.",
-     "yanlisNeden": "Zorunlu ve yapay ilişki kurulmaz.",
-     "anlat": [
-      "**İçerik Çerçevesinin Nitelikleri (1.4.3)**\n\n• Bilgi ile beceri **etkileşimlidir**: aynı beceri farklı konularla, aynı konu farklı becerilerle ele alınabilir.\n• Bilgi kümeleri programlarda **ayrı bir başlık altında verilmez**; kuramsal temellere göre yapılandırılır.",
-      "**Disiplinler ve Beceriler Arası İlişkiler (1.4.5-1.4.6)**\n\n• **Disiplinler arası ilişki** kurulurken **yapay ilişkilendirmeden kaçınılır**; ilişkiler öğrenme-öğretme uygulamaları ve/veya farklılaştırma bölümlerinde somut yaşantılara dönüştürülür."
-     ]
-    },
-    {
-     "id": "q53",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde disiplinler arası ilişkilerin kurulmasına ilişkin ilkeler açıklanmaktadır.",
-     "soru": "Ortak Metin'e göre disiplinler arası ilişki kurulurken hangisine dikkat edilir?",
-     "dogru": "Yapay ilişkilendirme yerine farklı disiplinlerin anlamlı bir bütünlük içinde kullanılmasına",
-     "yanlis": "Disiplinler arası ilişkinin öğrenme çıktılarına ayrı madde olarak yazılmasına",
-     "dogruSolda": false,
-     "tabela": "Disiplinler ve Beceriler",
-     "aciklama": "Ortak Metin disiplinler arası ilişkide yapay ilişkilendirmeden kaçınılmasını, ilişkilerin öğrenme-öğretme uygulamaları ve/veya farklılaştırma bölümlerinde somut yaşantılara dönüştürülmesini ister.",
-     "yanlisNeden": "Yer karıştırıldı: İlişkiler uygulamalarda ve farklılaştırmada somutlaşır."
-    },
-    {
-     "id": "q63",
-     "olay": "Ortak Metin'e göre disiplinler arası ilişki kurulurken kaçınılması gereken durum hangisidir?",
+     "id": "r1",
+     "olay": "Disiplinler arası ilişki kurarken neden kaçınılır?",
      "soru": "",
      "dogru": "Yapay ilişkilendirmeden",
-     "yanlis": "Bütün ilişkilendirmelerden",
-     "dogruSolda": true,
+     "yanlis": "Somut yaşantılardan",
+     "dogruSolda": false,
      "tabela": "Yapay ilişkilendirmeden",
-     "aciklama": "Yapay ilişkilendirmeden kaçınılır; ilişkiler somut yaşantılara dönüştürülür."
-    },
-    {
-     "id": "q50",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde bir kavram, \"öğrenme çıktılarında kullanılmayan ancak öğrenme-öğretme uygulamalarında, öğrenme çıktılarında odağa alınan becerilerle ilişkilendirilerek kullanılan kavramsal beceriler ve alan becerileri\" olarak tanımlanmaktadır.",
-     "soru": "Bu tanım aşağıdaki kavramlardan hangisine aittir?",
-     "dogru": "Beceriler arası ilişkiler",
-     "yanlis": "Disiplinler arası ilişkiler",
-     "dogruSolda": true,
-     "tabela": "Beceriler arası ilişkiler",
-     "aciklama": "Bu tanım beceriler arası ilişkilere aittir. Disiplinler arası ilişkiler farklı disiplinlerin konu ve kavramlarının anlamlı bütünlük içinde ilişkilendirilmesidir.",
-     "yanlisNeden": "\"Arası\" tuzağı: Disiplinler arası konu ve kavramları ilişkilendirir.",
+     "aciklama": "Yapay bağ kurulmaz.",
+     "yanlisNeden": "Somut yaşantı istenendir.",
      "anlat": [
-      "**Disiplinler ve Beceriler Arası İlişkiler (1.4.5-1.4.6)**\n\n• **Beceriler arası ilişkiler:** öğrenme çıktılarında **kullanılmayan** ama öğrenme-öğretme uygulamalarında, çıktıda odağa alınan becerilerle **ilişkilendirilerek kullanılan** kavramsal ve alan becerileridir. Böylece **bütünleşik becerilerden en az ikisini içeren** üst düzey düşünme becerileri de desteklenir."
+      "• **Disiplinler arası ilişki** kurulurken **yapay ilişkilendirmeden kaçınılır**; ilişkiler **öğrenme-öğretme uygulamaları ve/veya farklılaştırma** bölümlerinde somut yaşantılara dönüştürülür.\n• **Beceriler arası ilişkiler:** çıktılarda **kullanılmayan** ama uygulamalarda, çıktıdaki becerilerle **ilişkilendirilerek kullanılan** kavramsal ve alan becerileri. Böylece **bütünleşik becerilerden en az ikisini içeren** üst düzey düşünme becerileri desteklenir.\n\nSakın düşme: çıktıda geçmeyen ama etkinlikte kullanılan beceri **beceriler arası ilişkidir**; disiplinler arası ilişki farklı **derslerin** bağlantısıdır."
      ]
     },
     {
-     "id": "q07",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde bazı beceriler öğrenme çıktılarında yer almamakta, ancak öğrenme-öğretme uygulamalarında odaktaki becerilerle ilişkilendirilerek kullanılmaktadır.",
-     "soru": "Bu beceriler aşağıdaki kavramlardan hangisiyle ifade edilir?",
-     "dogru": "Beceriler arası ilişkiler",
-     "yanlis": "Disiplinler arası ilişkiler",
+     "id": "r2",
+     "olay": "Disiplinler arası ilişkiler hangi bölümlerde somutlaştırılır?",
+     "soru": "",
+     "dogru": "Öğrenme-öğretme uygulamaları ve/veya farklılaştırma",
+     "yanlis": "Öğrenme kanıtları",
      "dogruSolda": true,
-     "tabela": "Beceriler arası ilişkiler",
-     "aciklama": "Beceriler arası ilişkiler, öğrenme çıktılarında yer almayan ama uygulamada odaktaki becerilerle ilişkilendirilen kavramsal beceri ve alan becerilerini ifade eder.",
-     "yanlisNeden": "Disiplinler arası ilişki dersler arasıdır.",
-     "anlat": [
-      "**Disiplinler ve Beceriler Arası İlişkiler (1.4.5-1.4.6)**\n\nSakın düşme: Öğrenme çıktısında geçmeyen ama etkinlikte kullanılan beceri, **beceriler arası ilişkidir**; disiplinler arası ilişki farklı **derslerin** bağlantısıdır."
-     ]
+     "tabela": "Öğrenme-öğretme",
+     "aciklama": "İlişkiler uygulama ve farklılaştırmadadır.",
+     "yanlisNeden": "Kanıtlar ölçmedir."
     },
     {
-     "id": "q59",
-     "olay": "Bir matematik öğretmeninin öğrenme çıktısında \"sınıflandırma\" becerisi geçmiyor, ama öğretmen etkinlikte öğrencilere şekilleri sınıflandırtarak çıktıdaki beceriyi destekliyor.",
-     "soru": "Bu durum hangisine örnektir?",
+     "id": "r3",
+     "olay": "Çıktıda geçmeyen ama etkinlikte kullanılan beceri ne olarak adlandırılır?",
+     "soru": "",
      "dogru": "Beceriler arası ilişki",
      "yanlis": "Disiplinler arası ilişki",
-     "dogruSolda": true,
+     "dogruSolda": false,
      "tabela": "Beceriler arası ilişki",
-     "aciklama": "Çıktıda geçmeyen ama etkinlikte kullanılan beceri beceriler arası ilişkidir. Disiplinler arası ilişki farklı derslerin bağlantısıdır."
+     "aciklama": "Bu beceriler arası ilişkidir.",
+     "yanlisNeden": "Disiplinler arası derslerin bağıdır."
     },
     {
-     "id": "q27",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde farklı derslerin ihtiyaçlarına göre farklı öğretim programı yapıları kullanılmaktadır.",
-     "soru": "Tutarlılığın ve uygulama birliğinin kritik olduğu dersler için kullanılan öğretim programı yapısı hangisidir?",
-     "dogru": "Süreç detaylı öğretim programı",
-     "yanlis": "Çerçeve öğretim programı",
+     "id": "r4",
+     "olay": "Beceriler arası ilişki hangi becerileri destekler?",
+     "soru": "",
+     "dogru": "Bütünleşik becerilerden en az ikisini içeren üst düzey düşünme",
+     "yanlis": "Yalnız temel becerileri",
      "dogruSolda": true,
-     "tabela": "Üç Program Yapısı (Ortak",
-     "aciklama": "Tutarlılığın ve uygulama birliğinin kritik olduğu dersler için öğrenme-öğretme süreçlerini ve ölçme-değerlendirmeyi de tanımlayan süreç detaylı öğretim programı kullanılır.",
-     "yanlisNeden": "Çerçeve program mesleki ve teknik eğitimde kullanılır.",
-     "anlat": [
-      "**Üç Program Yapısı (Ortak Metin)**\n\nModel, derslerin ihtiyacına göre üç farklı program yapısı kullanır:\n• **Süreç detaylı öğretim programı**: Ne belirler?: Öğrenme çıktıları, içerik, öğrenme-öğretme süreçleri ve ölçme-değerlendirme dahil **bütün süreci** tanımlar; Hangi derste?: **Tutarlılığın ve uygulama birliğinin kritik olduğu** dersler"
-     ]
+     "tabela": "Bütünleşik becerilerden en",
+     "aciklama": "Üst düzey düşünme desteklenir.",
+     "yanlisNeden": "Yalnız KB1 değildir."
     }
    ]
   },
   {
-   "id": "y8",
-   "ad": "8. Üç Program Yapısı (Ortak Metin)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "yapi",
+   "ad": "Üç program yapısı yolu",
+   "alt": "Süreç detaylı, esnek, çerçeve",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q35",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde bazı dersler için süreç detaylı öğretim programları hazırlanmıştır.",
-     "soru": "Süreç detaylı öğretim programının tanımladığı unsurlar hangisidir?",
-     "dogru": "Öğrenme çıktılarından ölçmeye bütün süreci",
-     "yanlis": "Yalnız öğrenme çıktılarını",
+     "id": "y1",
+     "olay": "Uygulama birliğinin kritik olduğu dersler için hangi yapı kullanılır?",
+     "soru": "",
+     "dogru": "Süreç detaylı öğretim programı",
+     "yanlis": "Esnek tasarıma dayalı program",
      "dogruSolda": true,
-     "tabela": "Üç Program Yapısı (Ortak",
-     "aciklama": "Süreç detaylı program; belirli öğrenme çıktıları, içerik, öğrenme-öğretme süreçleri, ölçme-değerlendirme yaklaşım ve yöntemleriyle bütün sürece rehberlik eder.",
-     "yanlisNeden": "Yalnız çıktılarla sınırlı değildir."
-    },
-    {
-     "id": "q28",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde bazı dersler için esnek tasarıma dayalı öğretim programları hazırlanmıştır.",
-     "soru": "Esnek tasarıma dayalı öğretim programlarıyla ilgili hangisi doğrudur?",
-     "dogru": "Öğrenme yaşantılarını öğretmen kurgular",
-     "yanlis": "Öğretmene hiçbir hareket alanı bırakmaz",
-     "dogruSolda": false,
-     "tabela": "Üç Program Yapısı (Ortak",
-     "aciklama": "Esnek tasarımlı programlar temel unsurları belirler ve öğretmene öğrenme yaşantılarını kurgulama alanı tanır; bu süreçte eğilimler ve programlar arası bileşenler dikkate alınmak zorundadır.",
-     "yanlisNeden": "Öğretmene hareket alanı bırakır.",
+     "tabela": "Süreç detaylı öğretim",
+     "aciklama": "Uygulama birliği süreç detaylıdır.",
+     "yanlisNeden": "Esnek tasarım öğretmene alan tanır.",
      "anlat": [
-      "**Üç Program Yapısı (Ortak Metin)**\n\n• **Esnek tasarıma dayalı öğretim programı**: Ne belirler?: Öğrenme çıktılarını, içerik çerçevesini ve programlar arası bileşenleri belirler; **yaşantıları öğretmen kurgular** ama eğilimleri ve programlar arası bileşenleri dikkate almak **zorundadır**; Hangi derste?: Öğretmene geniş hareket alanı tanınan dersler"
+      "• **Süreç detaylı:** çıktılar, içerik, süreçler ve ölçme dahil **bütün süreci** tanımlar; **tutarlılığın ve uygulama birliğinin kritik** olduğu derslerde.\n• **Esnek tasarıma dayalı:** çıktılar, içerik çerçevesi ve programlar arası bileşenleri belirler; **yaşantıları öğretmen kurgular** ama eğilimleri ve bileşenleri dikkate almak **zorundadır**; öğretmene **geniş hareket alanı**.\n• **Çerçeve öğretim programı:** **ulusal meslek standartları** başta olmak üzere referans belgelere uygun, **sektörle iş birliği** içinde; ayrıntılar **ders bilgi formlarında**; **mesleki ve teknik eğitim**.\n\n**Öğretmen yansıtmaları** hem süreç detaylı hem esnek tasarımlı programda yer alır."
      ]
     },
     {
-     "id": "q36",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde esnek tasarıma dayalı öğretim programları, öğretmene öğrenme yaşantılarını kurgulama esnekliği tanımaktadır; ancak bazı temel unsurlar program tarafından belirlenmektedir.",
-     "soru": "Bu programın belirlediği temel unsurlar hangisidir?",
-     "dogru": "Öğrenme çıktıları, içerik çerçevesi ve programlar arası bileşenler",
-     "yanlis": "Bütün etkinlikleri ayrıntılı olarak",
+     "id": "y2",
+     "olay": "Yaşantıları öğretmenin kurguladığı yapı hangisidir?",
+     "soru": "",
+     "dogru": "Esnek tasarıma dayalı",
+     "yanlis": "Süreç detaylı",
+     "dogruSolda": false,
+     "tabela": "Esnek tasarıma dayalı",
+     "aciklama": "Esnek yapıda yaşantıyı öğretmen kurgular.",
+     "yanlisNeden": "Süreç detaylıda süreç tanımlıdır."
+    },
+    {
+     "id": "y3",
+     "olay": "Esnek tasarımlı programda öğretmen neyi dikkate almak zorundadır?",
+     "soru": "",
+     "dogru": "Eğilimleri ve programlar arası bileşenleri",
+     "yanlis": "Yalnız ders kitabını",
      "dogruSolda": true,
-     "tabela": "Üç Program Yapısı (Ortak",
-     "aciklama": "Esnek tasarımlı program öğrenme çıktıları, içerik çerçevesi ve her öğrenme çıktısıyla ilişkilendirilecek programlar arası bileşenleri belirler; yaşantıları öğretmen kurgular.",
-     "yanlisNeden": "Etkinlikleri ayrıntılı vermez; bu süreç detaylı programın özelliğidir."
+     "tabela": "Eğilimleri ve programlar",
+     "aciklama": "Eğilim ve bileşenler zorunludur.",
+     "yanlisNeden": "Ders kitabı ölçüt değildir."
     },
     {
-     "id": "q30",
-     "olay": "Bir meslek lisesi müdürü, okulunda uygulanacak öğretim programlarının yapısını öğretmenlere açıklamaktadır.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre mesleki ve teknik eğitimde uygulanan öğretim programları hangisidir?",
-     "dogru": "Sektörle iş birliğiyle geliştirilen çerçeve öğretim programları",
-     "yanlis": "Süreç detaylı öğretim programları",
+     "id": "y4",
+     "olay": "Mesleki ve teknik eğitimde hangi yapı kullanılır?",
+     "soru": "",
+     "dogru": "Çerçeve öğretim programı",
+     "yanlis": "Süreç detaylı program",
      "dogruSolda": false,
-     "tabela": "Üç Program Yapısı (Ortak",
-     "aciklama": "Mesleki ve teknik eğitimde ulusal meslek standartlarına uygun, sektörle iş birliği içinde geliştirilen çerçeve öğretim programları uygulanır; ayrıntılar ders bilgi formlarında yer alır.",
-     "yanlisNeden": "Süreç detaylı program uygulama birliği gereken dersler içindir.",
-     "anlat": [
-      "**Üç Program Yapısı (Ortak Metin)**\n\n• **Çerçeve öğretim programı**: Ne belirler?: **Ulusal meslek standartları** başta olmak üzere referans belgelere uygun, **sektörle iş birliği** içinde geliştirilir; ayrıntılar **ders bilgi formlarında**; Hangi derste?: **Mesleki ve teknik eğitim**\n• **Öğretmen yansıtmaları** bölümü hem süreç detaylı hem esnek tasarımlı program şemasında yer alır."
-     ]
+     "tabela": "Çerçeve öğretim programı",
+     "aciklama": "Mesleki eğitim çerçeve programdır.",
+     "yanlisNeden": "Süreç detaylı genel derslerdedir."
     },
     {
-     "id": "q32",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğretim programları belirli bölümlerden oluşan ortak bir yapıya sahiptir.",
-     "soru": "Bu yapıda ünitenin ya da temanın işleneceği süreyi ifade eden bölüm hangisidir?",
-     "dogru": "Ders saati",
-     "yanlis": "Farklılaştırma",
-     "dogruSolda": false,
-     "tabela": "Ders saati",
-     "aciklama": "Programın yapısında \"ders saati\" ünitenin, temanın veya öğrenme alanının işleneceği süreyi ifade eder.",
-     "yanlisNeden": "Farklılaştırma zenginleştirme ve desteklemedir."
+     "id": "y5",
+     "olay": "Çerçeve programın ayrıntıları nerededir?",
+     "soru": "",
+     "dogru": "Ders bilgi formlarında",
+     "yanlis": "Ortak Metin'in eklerinde",
+     "dogruSolda": true,
+     "tabela": "Ders bilgi formlarında",
+     "aciklama": "Ayrıntılar ders bilgi formlarındadır.",
+     "yanlisNeden": "Ortak Metin ekleri başka tablolardır."
     },
     {
-     "id": "q39",
-     "olay": "Bir meslek lisesinde uygulanacak çerçeve öğretim programlarının nasıl geliştirildiği öğretmenler kurulunda açıklanmaktadır.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre mesleki ve teknik eğitimin çerçeve öğretim programları hangisine göre geliştirilir?",
-     "dogru": "Ulusal meslek standartlarına göre, sektörle iş birliğiyle",
-     "yanlis": "Yalnız ders kitabı yazarlarının önerilerine göre",
+     "id": "y6",
+     "olay": "Çerçeve program hangi belgelere dayanır?",
+     "soru": "",
+     "dogru": "Ulusal meslek standartları",
+     "yanlis": "Uluslararası sınav çerçeveleri",
      "dogruSolda": false,
-     "tabela": "Üç Program Yapısı (Ortak",
-     "aciklama": "Çerçeve öğretim programları ulusal meslek standartları başta olmak üzere meslekle ilgili referans belgelere uygun olarak sektörle iş birliği içinde geliştirilir.",
-     "yanlisNeden": "Kitap yazarları ölçüt değildir."
+     "tabela": "Ulusal meslek standartları",
+     "aciklama": "Dayanak meslek standartlarıdır.",
+     "yanlisNeden": "Uluslararası sınavlar değildir."
     },
     {
-     "id": "q40",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde süreç detaylı ve esnek tasarıma dayalı olmak üzere farklı öğretim programı yapıları bulunmaktadır.",
-     "soru": "\"Öğretmen yansıtmaları\" bölümünün hangi öğretim programı yapısında yer aldığı hangisinde doğru olarak verilmiştir?",
-     "dogru": "Hem süreç detaylı hem esnek tasarımlı programda",
-     "yanlis": "Yalnız esnek tasarımlı programda",
+     "id": "y7",
+     "olay": "Öğretmen yansıtmaları hangi programlarda yer alır?",
+     "soru": "",
+     "dogru": "Süreç detaylı ve esnek tasarımlı",
+     "yanlis": "Yalnız çerçeve programda",
+     "dogruSolda": true,
+     "tabela": "Süreç detaylı ve esnek",
+     "aciklama": "İki yapıda da vardır.",
+     "yanlisNeden": "Yalnız çerçeve değildir."
+    },
+    {
+     "id": "y8",
+     "olay": "Çerçeve program kiminle iş birliği içinde geliştirilir?",
+     "soru": "",
+     "dogru": "Sektörle",
+     "yanlis": "Yalnız üniversitelerle",
      "dogruSolda": false,
-     "tabela": "Üç Program Yapısı (Ortak",
-     "aciklama": "Ortak Metin'deki her iki program yapısı şemasında da öğretmen yansıtmaları bölümü yer alır.",
-     "yanlisNeden": "Yalnız esnek tasarımlı programda değildir.",
-     "anlat": [
-      "**Üç Program Yapısı (Ortak Metin)**\n\nSakın düşme: \"Uygulama birliği kritik\" → **süreç detaylı**. \"Öğretmene en geniş hareket alanı\" → **esnek tasarımlı**. \"Sektör, meslek standardı\" → **çerçeve program**."
-     ]
+     "tabela": "Sektörle",
+     "aciklama": "Sektörle iş birliği esastır.",
+     "yanlisNeden": "Yalnız üniversite eksiktir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Bir öğretmen KB1 ile yazılmış bir çıktıya dört süreç bileşeni ekledi.",
+   "soru": "Hata nedir?",
+   "dogru": "KB1 çıktılarına süreç bileşeni yazılmaz",
+   "yanlis": "Hata yok",
+   "dogruSolda": true,
+   "tabela": "KB1 çıktılarına süreç",
+   "aciklama": "KB1 çıktısına bileşen yazılmaz.",
+   "yanlisNeden": "Bileşen eklemek kurala aykırıdır."
+  },
+  {
+   "id": "e2",
+   "olay": "Fen dersinde öğrenciler deneyin sonuçlarını Türkçe dersinde rapora dönüştürdü.",
+   "soru": "Bu hangi ilişkidir?",
+   "dogru": "Disiplinler arası ilişki",
+   "yanlis": "Beceriler arası ilişki",
+   "dogruSolda": false,
+   "tabela": "Disiplinler arası ilişki",
+   "aciklama": "İki ders arası bağ disiplinler arasıdır.",
+   "yanlisNeden": "Beceriler arası aynı derste çıktı dışı beceridir."
+  },
+  {
+   "id": "e3",
+   "olay": "Öğrenciler bilim insanlarının bir bulguyu nasıl doğruladığını inceledi.",
+   "soru": "Hangi bilgi türüdür?",
+   "dogru": "Epistemik",
+   "yanlis": "İşlemsel",
+   "dogruSolda": true,
+   "tabela": "Epistemik",
+   "aciklama": "Bilginin doğrulanması epistemiktir.",
+   "yanlisNeden": "İşlemsel iş adımıdır."
+  },
+  {
+   "id": "e4",
+   "olay": "Bir meslek lisesi bölüm şefi \"Bizim program sektörle hazırlanıyor\" dedi.",
+   "soru": "Hangi program yapısıdır?",
+   "dogru": "Çerçeve öğretim programı",
+   "yanlis": "Esnek tasarıma dayalı",
+   "dogruSolda": false,
+   "tabela": "Çerçeve öğretim programı",
+   "aciklama": "Sektör iş birliği çerçeve programdır.",
+   "yanlisNeden": "Esnek tasarım genel derslerdedir."
+  },
+  {
+   "id": "e5",
+   "olay": "Hangisi öğrenme çıktısı yazım kuralına aykırıdır?",
+   "soru": "",
+   "dogru": "Kavramsal becerinin süreç bileşenini değiştirmek",
+   "yanlis": "Gözlenebilir eylem kullanmak",
+   "dogruSolda": true,
+   "tabela": "Kavramsal becerinin süreç",
+   "aciklama": "Kavramsal bileşen değiştirilmez.",
+   "yanlisNeden": "Gözlenebilir eylem kuraldır."
+  },
+  {
+   "id": "e6",
+   "olay": "Bir konunun 5. ve 6. sınıftaki derinlik farkı içerik çerçevesinin hangi boyutudur?",
+   "soru": "",
+   "dogru": "Dikey boyut",
+   "yanlis": "Yatay boyut",
+   "dogruSolda": false,
+   "tabela": "Dikey boyut",
+   "aciklama": "Sınıf düzeyi farkı dikeydir.",
+   "yanlisNeden": "Yatay alanlar arasıdır."
+  }
+ ]
 }

@@ -1,221 +1,363 @@
 {
  "konu": "mev-b36",
  "ad": "Mevzuat Haritası: Hangi Kanun Neyi Düzenler?",
- "alt": "8 anlatım, 16 çatal.",
+ "alt": "Mevzuat haritası: norm hiyerarşisi, okulda hangi olay hangi kanun, kanunların tek cümlelik özeti.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Bu bölüm neden var?",
-   "alt": "Önce hiyerarşi, Bir müdürün bir günü: hangi olay hangi kanun?",
+   "id": "kisa",
+   "ad": "Kısa yol: olay hangi kanuna girer?",
+   "alt": "Mevzuat haritası",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q06",
-     "olay": "1982 Anayasası'na göre Cumhurbaşkanlığı kararnamesi ile kanunlarda aynı konuda farklı hükümler bulunması hâlinde hangisi uygulanır?",
-     "soru": "",
-     "dogru": "Kanun hükümleri",
-     "yanlis": "Cumhurbaşkanlığı kararnamesi hükümleri",
-     "dogruSolda": false,
-     "tabela": "Kanun hükümleri",
-     "aciklama": "Anayasa md. 104'e göre kanunlarda Cumhurbaşkanlığı kararnamesiyle farklı hükümler bulunması hâlinde kanun hükümleri uygulanır.",
-     "yanlisNeden": "Tersine çevrildi: Yürütme işlemi kanunun önüne geçirilmiş.",
-     "anlat": [
-      "**Bu bölüm neden var?**\n\nMevzuat'ta zorluk, **bir olayın hangi kanuna girdiğini** bilmemektir. Veli dilekçe verir, öğretmen geç gelir, okulda harcama yapılır; her biri ayrı bir kanunun konusudur. Bu bölüm 12 kanun ve düzenlemeyi tek haritada gösterir.",
-      "**Önce hiyerarşi**\n\n• **Anayasa**: En üst norm; hiçbir kural ona aykırı olamaz\n• **Kanun ve CBK**: 657, 1739, 222, 3071, 4982, 4483, 4688, 5018, 5442, 7528; 1 sayılı CBK\n• **Yönetmelik**: Resmî Yazışma Yönetmeliği, okul yönetmelikleri\nSakın düşme: **Cumhurbaşkanlığı kararnamesi** ile kanun arasında farklı hüküm varsa **kanun uygulanır** (Anayasa md. 104)."
-     ]
-    },
-    {
-     "id": "q09",
-     "olay": "Millî Eğitim Bakanlığının merkez teşkilatını ve görevlerini düzenleyen temel düzenleme hangisidir?",
-     "soru": "",
-     "dogru": "1 sayılı Cumhurbaşkanlığı Kararnamesi",
-     "yanlis": "3 sayılı Cumhurbaşkanlığı Kararnamesi",
-     "dogruSolda": false,
-     "tabela": "Önce hiyerarşi",
-     "aciklama": "2018'den beri bakanlıkların teşkilat ve görevleri 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi ile düzenlenir.",
-     "yanlisNeden": "Numara değiştirildi: 3 sayılı CBK atama usullerine ilişkindir."
-    },
-    {
-     "id": "q12",
-     "olay": "Türk hukukunda normlar hiyerarşisinde en üstte yer alan düzenleme hangisidir?",
+     "id": "k1",
+     "olay": "Norm hiyerarşisinde en üstte ne vardır?",
      "soru": "",
      "dogru": "Anayasa",
      "yanlis": "Kanun",
-     "dogruSolda": true,
+     "dogruSolda": false,
      "tabela": "Anayasa",
-     "aciklama": "Anayasa normlar hiyerarşisinin en üstündedir; kanunlar, Cumhurbaşkanlığı kararnameleri ve yönetmelikler Anayasa'ya aykırı olamaz.",
-     "yanlisNeden": "Bir basamak aşağı: Kanun Anayasa'nın altındadır."
-    },
-    {
-     "id": "q01",
-     "olay": "Bir veli, okuldaki kantin fiyatlarının yüksekliğinden şikâyet ederek okul müdürlüğüne dilekçe vermiştir.",
-     "soru": "Bu şikâyet dilekçesi aşağıdaki kanunlardan hangisi kapsamında değerlendirilir?",
-     "dogru": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun",
-     "yanlis": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
-     "dogruSolda": false,
-     "tabela": "Bir müdürün bir günü: hangi",
-     "aciklama": "Kendileriyle ya da kamuyla ilgili dilek ve şikâyetler 3071 sayılı Kanun kapsamındadır ve 30 gün içinde cevaplanır. Bilgi ve belge istemleri 4982 sayılı Kanun kapsamındadır.",
-     "yanlisNeden": "Konu çağrışımı: Şikâyet bir memur hakkındaysa 4483 akla gelir; ama dilekçenin kendisi 3071'e tabidir.",
+     "aciklama": "En üst norm Anayasadır.",
+     "yanlisNeden": "Kanun ikinci basamaktır.",
      "anlat": [
-      "**Bir müdürün bir günü: hangi olay hangi kanun?**\n\n• **Veli bir şikâyet dilekçesi verdi**: **3071** Dilekçe Hakkı\n• **Bir vatandaş okulun bir kararının belgesini istedi**: **4982** Bilgi Edinme\n• **Öğretmen göreve geç geldi, devamsızlık yaptı**: **657** Devlet Memurları (disiplin)\n• **Öğretmen doğum izni, hastalık izni istedi**: **657** (izinler)\n• **Öğretmen hakkında görevle ilgili suç iddiası geldi**: **4483** Memurların Yargılanması"
+      "Mevzuat'ta zorluk, **bir olayın hangi kanuna girdiğini** bilmemektir. Bu bölüm 12 kanun ve düzenlemeyi tek haritada gösterir.\n\n**Hiyerarşi:**\n• **Anayasa:** en üst norm; hiçbir kural ona aykırı olamaz.\n• **Kanun ve CBK:** 657, 1739, 222, 3071, 4982, 4483, 4688, 5018, 5442, 7528; **1 sayılı CBK**.\n• **Yönetmelik:** **Resmî Yazışma Yönetmeliği**, okul yönetmelikleri.\n\nSakın düşme: **CBK** ile kanun arasında farklı hüküm varsa **kanun uygulanır** (**Anayasa md. 104**)."
      ]
     },
     {
-     "id": "q04",
-     "olay": "Bir okul müdürü, derse sürekli geç giren bir öğretmene uyarma cezası vermiştir.",
-     "soru": "Okul müdürünün bu cezayı vermesinin dayanağı olan kanun hangisidir?",
-     "dogru": "657 sayılı Devlet Memurları Kanunu",
-     "yanlis": "7528 sayılı Öğretmenlik Mesleği Kanunu",
+     "id": "k2",
+     "olay": "CBK ile kanun çatışırsa ne olur?",
+     "soru": "",
+     "dogru": "Kanun uygulanır",
+     "yanlis": "CBK uygulanır",
      "dogruSolda": true,
-     "tabela": "Bir müdürün bir günü: hangi",
-     "aciklama": "Disiplin cezaları 657 sayılı Kanun'un 125. ve devamı maddelerinde düzenlenir. 4483 disiplin değil, görev suçlarında soruşturma iznini düzenler.",
-     "yanlisNeden": "Yakın kanun: 7528 öğretmene özgü bazı fiilleri düzenler ama uyarma cezasının genel dayanağı 657'dir."
+     "tabela": "Kanun uygulanır",
+     "aciklama": "Çatışmada kanun üstündür.",
+     "yanlisNeden": "CBK geri planda kalır."
     },
     {
-     "id": "q14",
-     "olay": "Bir vatandaş, okul müdürlüğünden okulun aldığı bir karara ilişkin belgenin örneğini istemiştir.",
-     "soru": "Bu başvuru aşağıdaki kanunlardan hangisine göre değerlendirilir?",
-     "dogru": "4982 sayılı Bilgi Edinme Hakkı Kanunu",
-     "yanlis": "222 sayılı İlköğretim ve Eğitim Kanunu",
-     "dogruSolda": true,
-     "tabela": "Bir müdürün bir günü: hangi",
-     "aciklama": "Kurumdan bilgi veya belge istenmesi 4982 sayılı Bilgi Edinme Hakkı Kanunu'nun konusudur. Şikâyet dilekçesi ise 3071'e girer."
-    },
-    {
-     "id": "q15",
-     "olay": "Bir öğretmen hakkında görevi sebebiyle işlediği iddia edilen bir suçla ilgili ihbar yapılmıştır.",
-     "soru": "Bu öğretmen hakkında ceza soruşturması yapılabilmesi için izin verilmesi aşağıdaki kanunlardan hangisinde düzenlenmiştir?",
-     "dogru": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
-     "yanlis": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+     "id": "k3",
+     "olay": "Resmî Yazışma Yönetmeliği hangi basamaktadır?",
+     "soru": "",
+     "dogru": "Yönetmelik",
+     "yanlis": "Kanun",
      "dogruSolda": false,
-     "tabela": "Bir müdürün bir günü: hangi",
-     "aciklama": "Görev suçu için soruşturma izni 4483 sayılı Kanun'la düzenlenir. Disiplin işlemleri ise 657'ye göredir."
+     "tabela": "Yönetmelik",
+     "aciklama": "Yazışma kuralları yönetmeliktir.",
+     "yanlisNeden": "Kanun değildir."
     },
     {
-     "id": "q08",
-     "olay": "Bir okulda bir öğrencinin uzun süreli devamsızlığı nedeniyle velinin yükümlülükleri gündeme gelmiştir.",
-     "soru": "Bu durum en çok aşağıdaki kanunlardan hangisiyle ilgilidir?",
-     "dogru": "222 sayılı İlköğretim ve Eğitim Kanunu",
-     "yanlis": "1739 sayılı Millî Eğitim Temel Kanunu",
+     "id": "k4",
+     "olay": "CBK ile kanun çatışmasını düzenleyen Anayasa maddesi hangisidir?",
+     "soru": "",
+     "dogru": "Md. 104",
+     "yanlis": "Md. 11",
      "dogruSolda": true,
-     "tabela": "Bir müdürün bir günü: hangi",
-     "aciklama": "İlköğretimin zorunluluğu, kayıt, devam ve veli yükümlülükleri 222 sayılı İlköğretim ve Eğitim Kanunu'nda düzenlenir.",
-     "yanlisNeden": "Üst kanun seçildi: 1739 genel çerçevedir.",
-     "anlat": [
-      "**Bir müdürün bir günü: hangi olay hangi kanun?**\n\n• **Sendika okulda temsilci belirledi**: **4688** Kamu Görevlileri Sendikaları\n• **Okulda harcama ve taşınır işlemi yapıldı**: **5018** Kamu Mali Yönetimi\n• **Kaymakam okulda bir inceleme başlattı**: **5442** İl İdaresi\n• **Öğrenci kaydı ve devam sorunu**: **222** İlköğretim ve Eğitim\n• **Okulun eğitim ilkeleri ve amaçları**: **1739** Millî Eğitim Temel Kanunu"
-     ]
+     "tabela": "Md. 104",
+     "aciklama": "CBK kuralları md. 104'tedir.",
+     "yanlisNeden": "Md. 11 Anayasanın üstünlüğüdür."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Bir müdürün bir günü: hangi olay hangi kanun?",
-   "alt": "Kanunların tek cümlelik özeti, Nasıl çalışmalısın?",
+   "id": "olay",
+   "ad": "Bir müdürün bir günü yolu",
+   "alt": "Olay ve kanun eşleştirmesi",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q07",
-     "olay": "Bir öğretmen, uzman öğretmenlik ve başöğretmenlik kariyer basamaklarıyla ilgili hükümleri incelemek istemektedir.",
-     "soru": "Bu kariyer basamaklarını düzenleyen kanun hangisidir?",
-     "dogru": "7528 sayılı Öğretmenlik Mesleği Kanunu",
-     "yanlis": "222 sayılı İlköğretim ve Eğitim Kanunu",
+     "id": "o1",
+     "olay": "Veli okula şikâyet dilekçesi verdi.",
+     "soru": "Hangi kanun?",
+     "dogru": "3071 Dilekçe Hakkı",
+     "yanlis": "4982 Bilgi Edinme",
      "dogruSolda": false,
-     "tabela": "Bir müdürün bir günü: hangi",
-     "aciklama": "Kariyer basamakları 2024'te çıkarılan 7528 sayılı Öğretmenlik Mesleği Kanunu'nda düzenlenmiştir.",
-     "yanlisNeden": "Alakasız kanun: 222 ilköğretimi düzenler.",
+     "tabela": "3071 Dilekçe Hakkı",
+     "aciklama": "Dilekçe 3071'dir.",
+     "yanlisNeden": "4982 belge istemedir.",
      "anlat": [
-      "**Bir müdürün bir günü: hangi olay hangi kanun?**\n\n• **Öğretmenin uzman öğretmenlik ve kariyeri**: **7528** Öğretmenlik Mesleği\n• **Bakanlığın birimleri ve görevleri**: **1 sayılı CBK**\n• **Resmî yazının biçimi ve imzası**: **Resmî Yazışma Yönetmeliği**"
+      "• Veli şikâyet **dilekçesi** verdi: **3071** Dilekçe Hakkı\n• Vatandaş okulun bir kararının **belgesini** istedi: **4982** Bilgi Edinme\n• Öğretmen **geç geldi, devamsızlık** yaptı: **657** (disiplin)\n• Öğretmen **doğum izni, hastalık izni** istedi: **657** (izinler)\n• Öğretmen hakkında **görevle ilgili suç iddiası**: **4483** Memurların Yargılanması\n• **Sendika** okulda temsilci belirledi: **4688**\n• Okulda **harcama ve taşınır** işlemi: **5018** Kamu Mali Yönetimi",
+      "• **Kaymakam** okulda inceleme başlattı: **5442** İl İdaresi\n• **Öğrenci kaydı ve devam** sorunu: **222** İlköğretim ve Eğitim\n• Okulun **eğitim ilkeleri ve amaçları**: **1739** Millî Eğitim Temel Kanunu\n• Öğretmenin **uzman öğretmenlik ve kariyeri**: **7528** Öğretmenlik Mesleği\n• **Bakanlığın birimleri** ve görevleri: **1 sayılı CBK**\n• **Resmî yazının biçimi** ve imzası: **Resmî Yazışma Yönetmeliği**"
      ]
     },
     {
-     "id": "q10",
-     "olay": "Bir müdür yardımcısı, ilçe millî eğitim müdürlüğüne gönderilecek bir resmî yazıyı hazırlamaktadır.",
-     "soru": "Bu yazıda sayı, tarih, konu ve imza bölümünün yerleşimi aşağıdaki düzenlemelerden hangisine göre belirlenir?",
-     "dogru": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik",
-     "yanlis": "Devlet Arşiv Hizmetleri Hakkında Yönetmelik",
+     "id": "o2",
+     "olay": "Bir vatandaş okulun bir kararının belgesini istedi.",
+     "soru": "Hangi kanun?",
+     "dogru": "4982 Bilgi Edinme",
+     "yanlis": "3071 Dilekçe Hakkı",
      "dogruSolda": true,
-     "tabela": "Bir müdürün bir günü: hangi",
-     "aciklama": "Resmî yazıların biçimi, bölümleri ve imza kuralları 2020 tarihli Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik ile düzenlenir.",
-     "yanlisNeden": "Yakın düzenleme: Arşiv yönetmeliği belgelerin saklanmasıyla ilgilidir."
+     "tabela": "4982 Bilgi Edinme",
+     "aciklama": "Belge istemek bilgi edinmedir.",
+     "yanlisNeden": "3071 dilek ve şikâyettir."
     },
     {
-     "id": "q16",
-     "olay": "Aşağıdaki okul olayı - ilgili düzenleme eşleştirmelerinden hangisi yanlıştır?",
+     "id": "o3",
+     "olay": "Öğretmen derse sürekli geç geliyor.",
+     "soru": "Hangi kanun?",
+     "dogru": "657 (disiplin)",
+     "yanlis": "7528",
+     "dogruSolda": false,
+     "tabela": "657 (disiplin)",
+     "aciklama": "Geç gelme 657 disiplinidir.",
+     "yanlisNeden": "7528 kariyerdir."
+    },
+    {
+     "id": "o4",
+     "olay": "Öğretmen doğum izni istiyor.",
+     "soru": "Hangi kanun?",
+     "dogru": "657 (izinler)",
+     "yanlis": "4688",
+     "dogruSolda": true,
+     "tabela": "657 (izinler)",
+     "aciklama": "İzinler 657'dedir.",
+     "yanlisNeden": "4688 sendikadır."
+    },
+    {
+     "id": "o5",
+     "olay": "Öğretmen hakkında derste öğrenciye kötü muamele iddiasıyla suç duyurusu var.",
+     "soru": "Soruşturma izni hangi kanunla?",
+     "dogru": "4483",
+     "yanlis": "657",
+     "dogruSolda": false,
+     "tabela": "4483",
+     "aciklama": "Görev suçu 4483'tür.",
+     "yanlisNeden": "657 disiplin tarafıdır."
+    },
+    {
+     "id": "o6",
+     "olay": "Okulda sendika işyeri temsilcisi seçildi.",
+     "soru": "Hangi kanun?",
+     "dogru": "4688",
+     "yanlis": "657",
+     "dogruSolda": true,
+     "tabela": "4688",
+     "aciklama": "Sendika 4688'dir.",
+     "yanlisNeden": "657 değildir."
+    },
+    {
+     "id": "o7",
+     "olay": "Okul için bilgisayar alındı ve taşınır kaydı yapıldı.",
+     "soru": "Hangi kanun?",
+     "dogru": "5018 Kamu Mali Yönetimi",
+     "yanlis": "1739",
+     "dogruSolda": false,
+     "tabela": "5018 Kamu Mali Yönetimi",
+     "aciklama": "Harcama ve taşınır 5018'dir.",
+     "yanlisNeden": "1739 eğitim ilkeleridir."
+    },
+    {
+     "id": "o8",
+     "olay": "Kaymakam okulda inceleme başlattı.",
+     "soru": "Hangi kanun yetki verir?",
+     "dogru": "5442 İl İdaresi",
+     "yanlis": "4483",
+     "dogruSolda": true,
+     "tabela": "5442 İl İdaresi",
+     "aciklama": "Kaymakamın yetkisi 5442'dedir.",
+     "yanlisNeden": "4483 soruşturma iznidir."
+    },
+    {
+     "id": "o9",
+     "olay": "Öğrenci okula kayıt yaptırmadı, veli ilgisiz.",
+     "soru": "Hangi kanun?",
+     "dogru": "222 İlköğretim ve Eğitim",
+     "yanlis": "1739",
+     "dogruSolda": false,
+     "tabela": "222 İlköğretim ve Eğitim",
+     "aciklama": "Kayıt ve devam 222'dir.",
+     "yanlisNeden": "1739 genel çerçevedir."
+    },
+    {
+     "id": "o10",
+     "olay": "Okulda karma eğitim ilkesi tartışılıyor.",
+     "soru": "Hangi kanun?",
+     "dogru": "1739",
+     "yanlis": "222",
+     "dogruSolda": false,
+     "tabela": "1739",
+     "aciklama": "Temel ilkeler 1739'dadır.",
+     "yanlisNeden": "222 kayıt ve devamdır."
+    },
+    {
+     "id": "o11",
+     "olay": "Öğretmen uzman öğretmenliğe başvurmak istiyor.",
+     "soru": "Hangi kanun?",
+     "dogru": "7528 Öğretmenlik Mesleği",
+     "yanlis": "657",
+     "dogruSolda": true,
+     "tabela": "7528 Öğretmenlik Mesleği",
+     "aciklama": "Kariyer 7528'dedir.",
+     "yanlisNeden": "657 genel memur kanunudur."
+    },
+    {
+     "id": "o12",
+     "olay": "Bakanlığın genel müdürlüklerinin görevleri soruluyor.",
+     "soru": "Hangi düzenleme?",
+     "dogru": "1 sayılı CBK",
+     "yanlis": "1739",
+     "dogruSolda": false,
+     "tabela": "1 sayılı CBK",
+     "aciklama": "Teşkilat 1 sayılı CBK'dadır.",
+     "yanlisNeden": "1739 teşkilat düzenlemez."
+    },
+    {
+     "id": "o13",
+     "olay": "Resmî yazıda imza ve paraf kuralları soruluyor.",
+     "soru": "Hangi düzenleme?",
+     "dogru": "Resmî Yazışma Yönetmeliği",
+     "yanlis": "5018",
+     "dogruSolda": true,
+     "tabela": "Resmî Yazışma Yönetmeliği",
+     "aciklama": "Yazı biçimi yönetmeliktedir.",
+     "yanlisNeden": "5018 maliyedir."
+    }
+   ]
+  },
+  {
+   "id": "ozet",
+   "ad": "Kanunların tek cümlelik özeti yolu",
+   "alt": "Hangi kanun ne anlatır?",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "z1",
+     "olay": "Hangi kanunun cevap süresi 30 gündür?",
      "soru": "",
-     "dogru": "Bakanlığın birimleri ve görevleri – 1739 sayılı Kanun",
-     "yanlis": "Okulda taşınır işlemi yapılması – 5018 sayılı Kanun",
+     "dogru": "3071",
+     "yanlis": "4982",
      "dogruSolda": true,
-     "tabela": "Bir müdürün bir günü: hangi",
-     "aciklama": "Bakanlığın teşkilatı ve birimleri 1 sayılı Cumhurbaşkanlığı Kararnamesi'nde düzenlenir. 1739 millî eğitimin amaç ve ilkelerini düzenler."
-    },
-    {
-     "id": "q02",
-     "olay": "Bir gazeteci, bir ilçe millî eğitim müdürlüğünden okul servis ihalesine ilişkin belgeleri istemektedir.",
-     "soru": "Bu başvurunun tabi olduğu kanun ve başvurunun cevaplanma süresi hangisinde doğru olarak verilmiştir?",
-     "dogru": "4982 sayılı Kanun; 15 iş günü",
-     "yanlis": "3071 sayılı Kanun; 15 iş günü",
-     "dogruSolda": false,
-     "tabela": "Kanunların tek cümlelik",
-     "aciklama": "Bilgi ve belge istemi 4982 sayılı Bilgi Edinme Hakkı Kanunu kapsamındadır; kurum 15 iş günü içinde cevap verir. 30 gün dilekçeye cevap süresidir.",
-     "yanlisNeden": "Kanun değiştirildi: Süre doğru, kanun yanlış.",
+     "tabela": "3071",
+     "aciklama": "Dilekçe 30 gündür.",
+     "yanlisNeden": "4982 15 iş günüdür.",
      "anlat": [
-      "**Kanunların tek cümlelik özeti**\n\n• **Anayasa**: Devletin temel ilkeleri, haklar, yasama, yürütme, yargı\n• **657**: Memurun girişten emekliliğe bütün hayatı: ödev, yasak, izin, disiplin\n• **1739**: Millî eğitimin genel amaçları, temel ilkeleri ve sistemin yapısı\n• **222**: İlköğretimin zorunluluğu, kayıt, devam ve okul giderleri\n• **3071**: Dilekçe hakkı ve **30 gün** içinde cevap\n• **4982**: Bilgi edinme hakkı ve **15 iş günü** içinde cevap"
+      "• **Anayasa:** temel ilkeler, haklar, yasama, yürütme, yargı\n• **657:** memurun girişten emekliliğe bütün hayatı: **ödev, yasak, izin, disiplin**\n• **1739:** millî eğitimin genel amaçları, **temel ilkeleri** ve sistemin yapısı\n• **222:** ilköğretimin **zorunluluğu, kayıt, devam** ve okul giderleri\n• **3071:** dilekçe hakkı ve **30 gün** içinde cevap\n• **4982:** bilgi edinme hakkı ve **15 iş günü** içinde cevap\n• **4483:** memurun görev suçu için **soruşturma izni**\n• **4688:** **sendika, temsilci, toplu sözleşme**\n• **5018:** kamu parası: **bütçe, harcama yetkilisi, iç kontrol**\n• **5442:** il ve ilçe idaresi: **vali ve kaymakam**\n• **7528:** öğretmenlik kariyeri: **aday, uzman, başöğretmen**; **yönetici görevlendirme**\n• **1 sayılı CBK:** Millî Eğitim Bakanlığının **teşkilatı**\n\n**Nasıl çalışmalı?** Haritayı bir kez oku; her kanunda \"okulda nerede karşıma çıkar?\" diye düşün; sonunda **Süreler, Sayılar ve Makamlar** bölümünü çalış."
      ]
     },
     {
-     "id": "q03",
-     "olay": "Bir ilçedeki okulda görev yapan bir öğretmen hakkında, görevi sebebiyle suç işlediği iddiasıyla şikâyette bulunulmuştur.",
-     "soru": "4483 sayılı Kanun'a göre bu öğretmen hakkında soruşturma izni vermeye yetkili merci hangisidir?",
-     "dogru": "Kaymakam",
-     "yanlis": "Okul müdürü",
-     "dogruSolda": true,
-     "tabela": "Kaymakam",
-     "aciklama": "4483 sayılı Kanun'a göre ilçede görevli memurlar ve kamu görevlileri hakkında soruşturma izni kaymakam tarafından verilir. İl merkezindekiler ve kaymakamlar için yetkili vali, merkezde görevliler için kurumun en üst amiridir.",
-     "yanlisNeden": "Disiplin amiri seçildi: Okul müdürü disiplin amiridir; izin mercii değildir.",
-     "anlat": [
-      "**Kanunların tek cümlelik özeti**\n\n• **4483**: Memurun görev suçu için **soruşturma izni**\n• **4688**: Sendika, temsilci, toplu sözleşme\n• **5018**: Kamu parası: bütçe, harcama yetkilisi, iç kontrol\n• **5442**: İl ve ilçe idaresi: vali ve kaymakam\n• **7528**: Öğretmenlik kariyeri: aday, uzman, başöğretmen; yönetici görevlendirme\n• **1 sayılı CBK**: Millî Eğitim Bakanlığının teşkilatı"
-     ]
-    },
-    {
-     "id": "q05",
-     "olay": "Eğitim mevzuatında her kanun belirli bir alanı düzenlemektedir.",
-     "soru": "Aşağıdaki kanun - düzenlediği konu eşleştirmelerinden hangisi yanlıştır?",
-     "dogru": "4688 - Bütçe ve harcama yetkilisi",
-     "yanlis": "5442 - Vali ve kaymakamın yetkileri",
+     "id": "z2",
+     "olay": "Hangi kanunun cevap süresi 15 iş günüdür?",
+     "soru": "",
+     "dogru": "4982",
+     "yanlis": "3071",
      "dogruSolda": false,
-     "tabela": "Kanunların tek cümlelik",
-     "aciklama": "Bütçe, harcama yetkilisi ve iç kontrol 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'nun konusudur. 4688 sendikalar ve toplu sözleşmeyi düzenler.",
-     "yanlisNeden": "Doğru bilgi: 5442 vali ve kaymakamın yetkilerini düzenler."
+     "tabela": "4982",
+     "aciklama": "Bilgi edinme 15 iş günüdür.",
+     "yanlisNeden": "3071 30 gündür."
     },
     {
-     "id": "q11",
-     "olay": "Bir öğretmen hakkında aynı olay nedeniyle hem disiplin soruşturması hem de görev suçu iddiası bulunmaktadır.",
-     "soru": "Bu durumla ilgili hangisi doğrudur?",
-     "dogru": "Disiplin süreci 657'ye, ceza soruşturması izni 4483'e göre yürür.",
-     "yanlis": "Disiplin süreci 4483'e, ceza soruşturması izni 657'ye göre yürür.",
-     "dogruSolda": false,
-     "tabela": "Kanunların tek cümlelik",
-     "aciklama": "Disiplin ve ceza süreçleri birbirinden bağımsızdır. Disiplin cezası 657'ye göre verilir; görev suçu nedeniyle ceza soruşturması için 4483'e göre izin alınır.",
-     "yanlisNeden": "Kanunların yeri değiştirildi: İki doğru kanun ters eşleştirilmiş."
-    },
-    {
-     "id": "q13",
-     "olay": "Bir okul bütçesinden yapılacak harcamada harcama yetkilisi, gerçekleştirme görevlisi ve ön mali kontrol kavramları gündeme gelmektedir.",
-     "soru": "Bu kavramlar aşağıdaki kanunlardan hangisinde düzenlenir?",
-     "dogru": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu",
-     "yanlis": "4688 sayılı Kamu Görevlileri Sendikaları Kanunu",
+     "id": "z3",
+     "olay": "Yönetici görevlendirme hangi kanundadır?",
+     "soru": "",
+     "dogru": "7528",
+     "yanlis": "5442",
      "dogruSolda": true,
-     "tabela": "Kanunların tek cümlelik",
-     "aciklama": "Harcama yetkilisi, gerçekleştirme görevlisi, iç kontrol ve ön mali kontrol 5018 sayılı Kanun'un konusudur.",
-     "yanlisNeden": "Numara benzerliği: 4688 sendikalar kanunudur.",
-     "anlat": [
-      "**Nasıl çalışmalısın?**\n\n1. Bu haritayı bir kez oku, sesli dersi dinle.\n2. Her kanunun bölümüne girerken \"bu kanun okulda nerede karşıma çıkar?\" diye düşün.\n3. Bütün bölümleri bitirince en sondaki **Süreler, Sayılar ve Makamlar** bölümünü çalış; sınavın en çok karıştırdığı rakamlar orada yan yana durur."
-     ]
+     "tabela": "7528",
+     "aciklama": "Yönetici görevlendirme 7528 md. 21'dedir.",
+     "yanlisNeden": "5442 vali ve kaymakamdır."
+    },
+    {
+     "id": "z4",
+     "olay": "Memurun ödev, yasak, izin ve disiplini hangi kanundadır?",
+     "soru": "",
+     "dogru": "657",
+     "yanlis": "4483",
+     "dogruSolda": false,
+     "tabela": "657",
+     "aciklama": "Memurun bütün hayatı 657'dedir.",
+     "yanlisNeden": "4483 yalnız soruşturma iznidir."
+    },
+    {
+     "id": "z5",
+     "olay": "Harcama yetkilisi ve iç kontrol hangi kanunun konusudur?",
+     "soru": "",
+     "dogru": "5018",
+     "yanlis": "4688",
+     "dogruSolda": true,
+     "tabela": "5018",
+     "aciklama": "Kamu maliyesi 5018'dir.",
+     "yanlisNeden": "4688 sendikadır."
+    },
+    {
+     "id": "z6",
+     "olay": "Toplu sözleşme hangi kanunun konusudur?",
+     "soru": "",
+     "dogru": "4688",
+     "yanlis": "657",
+     "dogruSolda": false,
+     "tabela": "4688",
+     "aciklama": "Toplu sözleşme 4688'dedir.",
+     "yanlisNeden": "657 değildir."
+    },
+    {
+     "id": "z7",
+     "olay": "Okul giderleri ve ilköğretimin zorunluluğu hangi kanundadır?",
+     "soru": "",
+     "dogru": "222",
+     "yanlis": "1739",
+     "dogruSolda": true,
+     "tabela": "222",
+     "aciklama": "Zorunluluk ve giderler 222'dedir.",
+     "yanlisNeden": "1739 genel yapıdır."
+    },
+    {
+     "id": "z8",
+     "olay": "Vali ve kaymakamın görevleri hangi kanundadır?",
+     "soru": "",
+     "dogru": "5442",
+     "yanlis": "5018",
+     "dogruSolda": false,
+     "tabela": "5442",
+     "aciklama": "İl idaresi 5442'dir.",
+     "yanlisNeden": "5018 maliyedir."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Bir veli \"Çocuğumun öğretmeninin uzman öğretmen olup olmadığını öğrenmek istiyorum\" diye okula başvurdu.",
+   "soru": "Başvuru hangi kanuna göre değerlendirilir?",
+   "dogru": "4982 Bilgi Edinme",
+   "yanlis": "7528 Öğretmenlik Mesleği",
+   "dogruSolda": true,
+   "tabela": "4982 Bilgi Edinme",
+   "aciklama": "Bilgi istemek 4982'dir.",
+   "yanlisNeden": "7528 kariyerin kendisidir."
+  },
+  {
+   "id": "x2",
+   "olay": "Okul müdürü, sendika üyesi öğretmenlere farklı nöbet yazdı.",
+   "soru": "Hangi kanuna aykırıdır?",
+   "dogru": "4688",
+   "yanlis": "5018",
+   "dogruSolda": false,
+   "tabela": "4688",
+   "aciklama": "Sendika ayrımcılığı 4688'e aykırıdır.",
+   "yanlisNeden": "5018 maliyedir."
+  },
+  {
+   "id": "x3",
+   "olay": "Okulda kırtasiye alımında rayiçten pahalı alım yapıldı.",
+   "soru": "Hangi kanun?",
+   "dogru": "5018 (kamu zararı)",
+   "yanlis": "657",
+   "dogruSolda": true,
+   "tabela": "5018 (kamu zararı)",
+   "aciklama": "Kamu zararı 5018'dedir.",
+   "yanlisNeden": "657 disiplin tarafıdır."
+  },
+  {
+   "id": "x4",
+   "olay": "Bir müdür \"Yönetmelik kanundan üstündür\" dedi.",
+   "soru": "Doğru mu?",
+   "dogru": "Hayır, yönetmelik kanunun altındadır",
+   "yanlis": "Evet",
+   "dogruSolda": false,
+   "tabela": "Hayır, yönetmelik kanunun",
+   "aciklama": "Hiyerarşi Anayasa, kanun, yönetmeliktir.",
+   "yanlisNeden": "Yönetmelik alttadır."
+  },
   {
    "id": "e-s9jq4c",
    "olay": "Veli öğretmeni şikâyet eden bir dilekçe verdi. Hangi kanun uygulanır?",

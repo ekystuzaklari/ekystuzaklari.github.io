@@ -1,250 +1,363 @@
 {
  "konu": "mev-b26",
  "ad": "Hastalık, Refakat ve Aylıksız İzin",
- "alt": "8 anlatım, 18 çatal.",
+ "alt": "657'de hastalık izni, refakat izni, aylıksız izin (md. 105, 108).",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Hastalık İzni (md. 105)",
-   "alt": "Refakat İzni (md. 105)",
+   "id": "kisa",
+   "ad": "Kısa yol: 12, 18, 3+3, 10 gün",
+   "alt": "Hastalık, refakat, aylıksız",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q06",
-     "olay": "657 sayılı Devlet Memurları Kanunu'na göre kanser tedavisi gören bir memura verilebilecek en uzun hastalık izni süresi hangisidir?",
+     "id": "k1",
+     "olay": "Memurun kendisi hasta olduğunda hangi izin verilir?",
      "soru": "",
-     "dogru": "18 aya kadar",
-     "yanlis": "12 aya kadar",
-     "dogruSolda": false,
-     "tabela": "18 aya kadar",
-     "aciklama": "Diğer hastalıklarda sınır 12 aydır; kanser, verem, akıl hastalığı gibi uzun tedavi gerektiren hastalıklarda 18 aya kadar izin verilir.",
-     "yanlisNeden": "Genel kural konuldu: 12 ay diğer hastalıkların sınırıdır.",
+     "dogru": "Hastalık izni",
+     "yanlis": "Refakat izni",
+     "dogruSolda": true,
+     "tabela": "Hastalık izni",
+     "aciklama": "Kendisi hastaysa hastalık iznidir.",
+     "yanlisNeden": "Refakat yakın içindir.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Hastalık izni 12 ya da 18 aya, refakat izni 3+3 aya kadar; aylıksız izin bitince 10 günde dönülmezse çekilmiş sayılır.",
-      "**Hastalık İzni (md. 105)**\n\n• Memurlara, verilecek **raporlarda** gösterilecek lüzum üzerine hastalık izni verilir.\n• **Diğer hastalıklar**: **12 aya kadar**\n• **Kanser, verem, akıl hastalığı** gibi uzun süreli tedavi gerektiren hastalıklar: **18 aya kadar**\n• **Süre sonunda iyileşmezse**: Sağlık kurulu raporuyla **bir katına kadar** uzatılabilir"
+      "**Hastalık izni** **12 ya da 18 aya**, **refakat izni** **3+3 aya** kadar; **aylıksız izin bitince 10 günde dönülmezse çekilmiş sayılır**.\n\n**Hastalık ile refakat farkı:** **hastalık izni** memurun **kendisi** hasta; **refakat izni** memurun **yakını** hasta."
      ]
     },
     {
-     "id": "q15",
-     "olay": "Kanser gibi uzun süreli tedavi gerektiren bir hastalığı olan bir öğretmen hastalık izni kullanacaktır.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu öğretmene verilebilecek en uzun hastalık izni süresi hangisidir?",
+     "id": "k2",
+     "olay": "Memurun çocuğu ağır hasta olduğunda hangi izin verilir?",
+     "soru": "",
+     "dogru": "Refakat izni",
+     "yanlis": "Hastalık izni",
+     "dogruSolda": false,
+     "tabela": "Refakat izni",
+     "aciklama": "Yakının hastalığı refakattir.",
+     "yanlisNeden": "Hastalık izni memurun kendisi içindir."
+    },
+    {
+     "id": "k3",
+     "olay": "Aylıksız izin bitiminde kaç gün içinde dönmeyen memur çekilmiş sayılır?",
+     "soru": "",
+     "dogru": "10 gün",
+     "yanlis": "15 gün",
+     "dogruSolda": true,
+     "tabela": "10 gün",
+     "aciklama": "Dönüş süresi 10 gündür.",
+     "yanlisNeden": "15 gün yanlıştır."
+    }
+   ]
+  },
+  {
+   "id": "hastalik",
+   "ad": "Hastalık ve refakat izni yolu",
+   "alt": "Md. 105",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "h1",
+     "olay": "Normal bir hastalıkta en çok kaç ay hastalık izni verilir?",
+     "soru": "",
+     "dogru": "12 ay",
+     "yanlis": "18 ay",
+     "dogruSolda": false,
+     "tabela": "12 ay",
+     "aciklama": "Diğer hastalıklar 12 aydır.",
+     "yanlisNeden": "18 ay kanser, verem gibi hastalıklardır.",
+     "anlat": [
+      "• Hastalık izni **raporlarda** gösterilen lüzum üzerine verilir.\n• **Diğer hastalıklar:** **12 aya kadar**.\n• **Kanser, verem, akıl hastalığı** gibi uzun tedavi gerektirenler: **18 aya kadar**.\n• Süre sonunda iyileşmezse **sağlık kurulu raporuyla bir katına kadar** uzatılabilir.\n• **Görev sırasında veya görevinden dolayı kaza** ya da **meslek hastalığında** **iyileşinceye kadar** izin.\n• Hastalık izni süresince **aylık ve özlük hakları korunur**.",
+      "**Refakat izni:** bakmakla yükümlü olduğu **ana, baba, eş ve çocukları** ile **kardeşlerinden birinin** **ağır kaza** ya da **ağır hastalığı** hâlinde, **sağlık kurulu raporuyla**, **3 aya kadar aylıklı**; gerektiğinde **bir katına (toplam 6 aya)** kadar uzatılır."
+     ]
+    },
+    {
+     "id": "h2",
+     "olay": "Kanser tedavisi gören memura en çok kaç ay hastalık izni verilir?",
+     "soru": "",
+     "dogru": "18 ay",
+     "yanlis": "12 ay",
+     "dogruSolda": true,
+     "tabela": "18 ay",
+     "aciklama": "Uzun tedavili hastalıklar 18 aydır.",
+     "yanlisNeden": "12 diğer hastalıklardır."
+    },
+    {
+     "id": "h3",
+     "olay": "Süre sonunda iyileşmeyen memurun izni ne kadar uzatılabilir?",
+     "soru": "",
+     "dogru": "Bir katına kadar",
+     "yanlis": "Yarısı kadar",
+     "dogruSolda": false,
+     "tabela": "Bir katına kadar",
+     "aciklama": "Uzatma bir katına kadardır.",
+     "yanlisNeden": "Yarısı yanlıştır."
+    },
+    {
+     "id": "h4",
+     "olay": "Uzatma için hangi rapor gerekir?",
+     "soru": "",
+     "dogru": "Sağlık kurulu raporu",
+     "yanlis": "Tek hekim raporu",
+     "dogruSolda": true,
+     "tabela": "Sağlık kurulu raporu",
+     "aciklama": "Uzatma sağlık kurulu raporuyladır.",
+     "yanlisNeden": "Tek hekim yetmez."
+    },
+    {
+     "id": "h5",
+     "olay": "Görevi sırasında kaza geçiren memura ne kadar izin verilir?",
+     "soru": "",
+     "dogru": "İyileşinceye kadar",
+     "yanlis": "12 aya kadar",
+     "dogruSolda": false,
+     "tabela": "İyileşinceye kadar",
+     "aciklama": "Görev kazasında süre sınırı yoktur.",
+     "yanlisNeden": "12 ay diğer hastalıklardır."
+    },
+    {
+     "id": "h6",
+     "olay": "Hastalık izninde memurun aylığı ne olur?",
+     "soru": "",
+     "dogru": "Aylık ve özlük hakları korunur",
+     "yanlis": "Aylığı yarıya iner",
+     "dogruSolda": true,
+     "tabela": "Aylık ve özlük hakları",
+     "aciklama": "Haklar korunur.",
+     "yanlisNeden": "Yarıya inmez."
+    },
+    {
+     "id": "h7",
+     "olay": "Refakat izni en çok kaç aydır (uzatmasız)?",
+     "soru": "",
+     "dogru": "3 ay",
+     "yanlis": "6 ay",
+     "dogruSolda": false,
+     "tabela": "3 ay",
+     "aciklama": "Refakat 3 aydır.",
+     "yanlisNeden": "6 ay uzatılmış hâlidir."
+    },
+    {
+     "id": "h8",
+     "olay": "Refakat izni uzatılırsa toplam kaç ay olur?",
+     "soru": "",
+     "dogru": "6 ay",
+     "yanlis": "12 ay",
+     "dogruSolda": true,
+     "tabela": "6 ay",
+     "aciklama": "Bir katına uzatılınca 6 aydır.",
+     "yanlisNeden": "12 yanlıştır."
+    },
+    {
+     "id": "h9",
+     "olay": "Refakat izni aylıklı mıdır?",
+     "soru": "",
+     "dogru": "Evet",
+     "yanlis": "Hayır, aylıksızdır",
+     "dogruSolda": false,
+     "tabela": "Evet",
+     "aciklama": "Refakat izni aylıklıdır.",
+     "yanlisNeden": "Aylıksız değildir."
+    },
+    {
+     "id": "h10",
+     "olay": "Refakat izni kimler için verilebilir?",
+     "soru": "",
+     "dogru": "Ana, baba, eş, çocuklar ve kardeşlerinden biri",
+     "yanlis": "Yalnız eş ve çocuklar",
+     "dogruSolda": false,
+     "tabela": "Ana, baba, eş, çocuklar",
+     "aciklama": "Kardeş de kapsamdadır.",
+     "yanlisNeden": "Yalnız eş-çocuk eksiktir."
+    },
+    {
+     "id": "h11",
+     "olay": "Refakat izni için hangi belge gerekir?",
+     "soru": "",
+     "dogru": "Sağlık kurulu raporu",
+     "yanlis": "Muhtarlık yazısı",
+     "dogruSolda": true,
+     "tabela": "Sağlık kurulu raporu",
+     "aciklama": "Refakat sağlık kurulu raporuyladır.",
+     "yanlisNeden": "Muhtarlık yazısı değildir."
+    },
+    {
+     "id": "h12",
+     "olay": "Meslek hastalığına yakalanan memura ne kadar izin verilir?",
+     "soru": "",
+     "dogru": "İyileşinceye kadar",
+     "yanlis": "18 aya kadar",
+     "dogruSolda": false,
+     "tabela": "İyileşinceye kadar",
+     "aciklama": "Meslek hastalığı iyileşinceye kadardır.",
+     "yanlisNeden": "18 ay uzun tedavili hastalıklardır."
+    }
+   ]
+  },
+  {
+   "id": "aylik",
+   "ad": "Aylıksız izin yolu",
+   "alt": "Md. 108 A-G",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "y1",
+     "olay": "Hastalık ve refakat izni bittikten sonra en çok kaç ay aylıksız izin verilir?",
+     "soru": "",
      "dogru": "18 ay",
      "yanlis": "24 ay",
      "dogruSolda": true,
      "tabela": "18 ay",
-     "aciklama": "Diğer hastalıklarda 12 ay, uzun tedavi gerektirenlerde 18 ay; iyileşmezse bir katına kadar uzatılabilir."
-    },
-    {
-     "id": "q13",
-     "olay": "Bir öğretmen, okulda nöbet görevi sırasında kazaya uğramıştır.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre görevi sırasında veya görevinden dolayı kazaya uğrayan memura verilecek hastalık izniyle ilgili hangisi doğrudur?",
-     "dogru": "İyileşinceye kadar",
-     "yanlis": "En fazla 12 ay",
-     "dogruSolda": false,
-     "tabela": "İyileşinceye kadar",
-     "aciklama": "Genel hastalık izni süreleri burada da uygulanır sanılır. Görev kazası ve meslek hastalığında memura iyileşinceye kadar izin verilir.",
-     "yanlisNeden": "Genel kural tuzağı: Diğer hastalıklar içindir.",
+     "aciklama": "108/A 18 aydır.",
+     "yanlisNeden": "24 ay doğum ve evlat edinmedir.",
      "anlat": [
-      "**Hastalık İzni (md. 105)**\n\n• Görevi sırasında veya görevinden dolayı bir **kazaya uğrayan** ya da **meslek hastalığına** yakalanan memura, iyileşinceye kadar izin verilir.\n• Hastalık izni süresince memurun aylık ve özlük hakları korunur."
+      "• **108/A:** hastalık ve refakat izni bitince, sağlık kurulu raporuyla **18 aya kadar**.\n• **108/B:** doğum yapan memura analık izni bitiminden, eşi doğum yapana doğum tarihinden **24 aya kadar**.\n• **108/C:** **3 yaşını doldurmamış** çocuğu **evlat edinene** **24 aya kadar**.\n• **108/D:** **eşi** yurt içinde/dışında sürekli göreve atanan ya da yurt dışına burslu veya **en az 6 ay** geçici görevle gönderilen memura, **o süre boyunca**.\n• **108/E:** **beş hizmet yılını** tamamlayana, memuriyeti boyunca **en fazla iki defada**, toplam **1 yıla kadar**.\n• **108/F:** izin bitiminde ya da sebep kalkınca **10 gün içinde** dönmeyen **çekilmiş sayılır**.\n• **108/G:** **askerlik** için ayrılan, görev yeri saklı kalarak **aylıksız izinli sayılır**."
      ]
     },
     {
-     "id": "q05",
-     "olay": "Bir öğretmen, bakmakla yükümlü olduğu ağır hasta bir yakınına refakat etmek istemektedir.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu öğretmene aylığı korunarak verilebilecek refakat izninin en uzun süresi hangisidir?",
-     "dogru": "3 ay, gerekirse 3 ay daha",
-     "yanlis": "12 ay",
-     "dogruSolda": false,
-     "tabela": "3 ay, gerekirse 3 ay daha",
-     "aciklama": "Hastalık izniyle (12 ve 18 ay) karıştırılır. Refakat izni 3 aydır, gerektiğinde bir katı kadar, yani 3 ay daha uzatılır.",
-     "yanlisNeden": "12 ay hastalık izniyle ilgili bir süredir.",
-     "anlat": [
-      "**Refakat İzni (md. 105)**\n\n• Memurun bakmakla yükümlü olduğu **ana, baba, eş ve çocukları** ile kardeşlerinden birinin **ağır bir kaza** geçirmesi veya **ağır bir hastalığının** bulunması hâllerinde, bu durumların sağlık kurulu raporuyla belgelendirilmesi şartıyla, **refakat** etmek için **3 aya kadar** aylıklı izin verilebilir.\n• Bu süre gerektiğinde **bir katına (toplam 6 aya)** kadar uzatılabilir."
-     ]
-    },
-    {
-     "id": "q09",
-     "olay": "657 sayılı Devlet Memurları Kanunu'na göre refakat izni aşağıdaki yakınlardan hangileri için verilebilir?",
+     "id": "y2",
+     "olay": "Beş hizmet yılını tamamlayan memura en çok ne kadar aylıksız izin verilir?",
      "soru": "",
-     "dogru": "Bakmakla yükümlü olunan ana, baba, eş, çocuklar ile kardeşlerden biri",
-     "yanlis": "Yalnız ana ve baba",
+     "dogru": "Toplam 1 yıl, en fazla iki defada",
+     "yanlis": "Toplam 2 yıl",
      "dogruSolda": false,
-     "tabela": "Refakat İzni (md. 105)",
-     "aciklama": "\"Yalnız\" kelimesi kapsamı daraltır. Refakat izni ana, baba, eş, çocuklar ile kardeşlerden birinin ağır kaza veya ağır hastalığında, sağlık kurulu raporuyla verilir.",
-     "yanlisNeden": "Daraltma: Eş ve çocuk atılmış."
+     "tabela": "Toplam 1 yıl, en fazla iki",
+     "aciklama": "108/E toplam 1 yıldır.",
+     "yanlisNeden": "2 yıl yanlıştır."
     },
     {
-     "id": "q14",
-     "olay": "Bir öğretmenin annesi ağır bir hastalık geçirmekte ve bakıma muhtaç durumdadır. Öğretmen annesine refakat etmek istemektedir.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu öğretmenle ilgili hangisi doğrudur?",
-     "dogru": "Sağlık kurulu raporuyla 3 aya kadar aylıklı refakat izni verilebilir; gerekirse bir katına kadar uzatılır.",
-     "yanlis": "Kendisi hasta olmadığı için hastalık izni alır; 12 aya kadar.",
+     "id": "y3",
+     "olay": "108/E izni en az kaç hizmet yılından sonra kullanılabilir?",
+     "soru": "",
+     "dogru": "Beş yıl",
+     "yanlis": "On yıl",
      "dogruSolda": true,
-     "tabela": "Refakat İzni (md. 105)",
-     "aciklama": "Refakat izni ile hastalık izni ve mazeret izni karıştırılır. Ana, baba, eş, çocuk ve kardeşlerden birinin ağır hastalığında sağlık kurulu raporuyla 3 aya kadar refakat izni verilir, bir katına kadar uzatılabilir.",
-     "yanlisNeden": "İzin karıştırıldı: Hastalık izni memurun kendisi içindir."
-    }
-   ]
-  },
-  {
-   "id": "y2",
-   "ad": "2. Refakat İzni (md. 105)",
-   "alt": "Aylıksız İzin (md. 108)",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q16",
-     "olay": "Bakmakla yükümlü olduğu annesi ağır hastalanan bir memur refakat izni istemektedir.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu memura verilebilecek refakat izni süresiyle ilgili hangisi doğrudur?",
-     "dogru": "3 ay; gerekirse bir katına kadar uzatılarak toplam 6 ay",
-     "yanlis": "1 ay; bir katına kadar uzatılarak 2 ay",
-     "dogruSolda": true,
-     "tabela": "Refakat İzni (md. 105)",
-     "aciklama": "Refakat 3 + 3 aydır ve aylıklıdır; sağlık kurulu raporu şarttır."
+     "tabela": "Beş yıl",
+     "aciklama": "Şart beş hizmet yılıdır.",
+     "yanlisNeden": "On yıl yanlıştır."
     },
     {
-     "id": "q02",
-     "olay": "Bir öğretmen doğum yapmış ve analık iznini tamamlamıştır.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu öğretmene analık izninin bitiminden itibaren isteği üzerine verilebilecek aylıksız izin süresi hangisidir?",
-     "dogru": "24 aya kadar",
-     "yanlis": "18 aya kadar",
-     "dogruSolda": true,
-     "tabela": "24 aya kadar",
-     "aciklama": "Doğum yapan memura analık izni bitiminden, eşi doğum yapan memura ise doğum tarihinden itibaren istekleri üzerine 24 aya kadar aylıksız izin verilir.",
-     "yanlisNeden": "18 ay refakat ve hastalık sonrası aylıksız izin süresidir.",
-     "anlat": [
-      "**Aylıksız İzin (md. 108)**\n\n• **108/A**: Hastalık ve refakat izni süreleri bittiğinde, sağlık kurulu raporuyla **18 aya kadar**\n• **108/B**: Doğum yapan memura analık izninin bitiminden, eşi doğum yapan memura doğum tarihinden itibaren **24 aya kadar**\n• **108/C**: 3 yaşını doldurmamış çocuğu **evlat edinen** memura **24 aya kadar**"
-     ]
-    },
-    {
-     "id": "q04",
-     "olay": "657 sayılı Devlet Memurları Kanunu'nda düzenlenen aylıksız izinlerin bir kısmı amirin takdirine bağlıdır, bir kısmı ise istek hâlinde verilmek zorundadır.",
-     "soru": "Aşağıdaki aylıksız izinlerden hangisi istek hâlinde amirin takdirine bırakılmadan verilir?",
-     "dogru": "Eşi doğum yapan memura 24 aya kadar aylıksız izin",
-     "yanlis": "Refakat izni bitince 18 aya kadar aylıksız izin",
+     "id": "y4",
+     "olay": "Eşi yurt dışına sürekli göreve atanan memura ne kadar aylıksız izin verilir?",
+     "soru": "",
+     "dogru": "Eşin görev süresi boyunca",
+     "yanlis": "En çok 1 yıl",
      "dogruSolda": false,
-     "tabela": "Aylıksız İzin (md. 108)",
-     "aciklama": "Kanun doğum ve evlat edinme sonrası aylıksız izin için \"verilir\" der; bu izin istek üzerine zorunludur. Diğerlerinde \"verilebilir\" denir, yani takdire bağlıdır.",
-     "yanlisNeden": "Refakat sonrası izin takdire bağlıdır."
+     "tabela": "Eşin görev süresi boyunca",
+     "aciklama": "108/D o süre boyuncadır.",
+     "yanlisNeden": "1 yıl 108/E'dir."
     },
     {
-     "id": "q08",
-     "olay": "657 sayılı Devlet Memurları Kanunu'na göre doğum yapan memura analık izninin bitiminden itibaren verilebilecek en uzun aylıksız izin süresi hangisidir?",
+     "id": "y5",
+     "olay": "Eşi yurt dışına en az kaç ay geçici görevle giden memur aylıksız izin alabilir?",
+     "soru": "",
+     "dogru": "6 ay",
+     "yanlis": "3 ay",
+     "dogruSolda": true,
+     "tabela": "6 ay",
+     "aciklama": "Geçici görevde ölçü 6 aydır.",
+     "yanlisNeden": "3 ay yanlıştır."
+    },
+    {
+     "id": "y6",
+     "olay": "Askerlik için ayrılan memurun durumu nedir?",
+     "soru": "",
+     "dogru": "Görev yeri saklı kalarak aylıksız izinli sayılır",
+     "yanlis": "Memurluğu sona erer",
+     "dogruSolda": false,
+     "tabela": "Görev yeri saklı kalarak",
+     "aciklama": "Askerlik 108/G aylıksız izindir.",
+     "yanlisNeden": "Memurluk bitmez."
+    },
+    {
+     "id": "y7",
+     "olay": "Evlat edinen memura ne kadar aylıksız izin verilir?",
      "soru": "",
      "dogru": "24 aya kadar",
      "yanlis": "12 aya kadar",
-     "dogruSolda": false,
+     "dogruSolda": true,
      "tabela": "24 aya kadar",
-     "aciklama": "Doğum sonrası aylıksız izin 24 aya kadardır; 12 ay sık kullanılan çeldiricidir.",
-     "yanlisNeden": "Sayı değiştirildi: 12 ay en sık düşülen çeldiricidir."
+     "aciklama": "108/C 24 aydır.",
+     "yanlisNeden": "12 ay yanlıştır."
     },
     {
-     "id": "q07",
-     "olay": "Aylıksız iznini tamamlayan bir öğretmen, izin bitiminde göreve dönmemiştir.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu öğretmenle ilgili hangisi doğrudur?",
-     "dogru": "İzin bitiminden itibaren 10 gün içinde göreve başlamazsa çekilmiş sayılır.",
-     "yanlis": "İzin bitiminden itibaren 15 gün içinde göreve başlamazsa çekilmiş sayılır.",
-     "dogruSolda": false,
-     "tabela": "Aylıksız İzin (md. 108)",
-     "aciklama": "Dönmeyen memur için disiplin cezası değil, çekilmiş sayılma hükmü uygulanır.",
-     "yanlisNeden": "Sayı değiştirildi: 10 yerine 15 yazılmış.",
-     "anlat": [
-      "**Aylıksız İzin (md. 108)**\n\n• **108/D**: **Eşi** yurt içinde veya yurt dışında sürekli göreve atanan ya da yurt dışına burslu veya en az 6 ay geçici görevle gönderilen memura, o süre boyunca\n• **108/E**: **Beş hizmet yılını** tamamlayan memura, memuriyeti boyunca en fazla **iki defada**, toplam **1 yıla kadar**\n• **108/F**: İzin bitiminde ya da izin sebebi ortadan kalkınca **10 gün içinde** dönmeyen **çekilmiş sayılır**"
-     ]
-    },
-    {
-     "id": "q10",
-     "olay": "657 sayılı Devlet Memurları Kanunu'nda düzenlenen hastalık izni ile refakat izni arasındaki temel fark hangisidir?",
+     "id": "y8",
+     "olay": "Aylıksız izin bitince dönmeyen memurun durumu hangi bentte düzenlenir?",
      "soru": "",
-     "dogru": "Hastalık izninde memurun kendisi, refakat izninde memurun yakını hastadır.",
-     "yanlis": "Hastalık izni rapor gerektirmez, refakat izni gerektirir",
+     "dogru": "108/F",
+     "yanlis": "108/E",
+     "dogruSolda": false,
+     "tabela": "108/F",
+     "aciklama": "Çekilmiş sayılma 108/F'dir.",
+     "yanlisNeden": "108/E beş yıl iznidir."
+    },
+    {
+     "id": "y9",
+     "olay": "108/E izni memuriyet boyunca en çok kaç defada kullanılabilir?",
+     "soru": "",
+     "dogru": "İki",
+     "yanlis": "Dört",
      "dogruSolda": true,
-     "tabela": "Aylıksız İzin (md. 108)",
-     "aciklama": "Süreler ve aylık durumu karıştırılır. Hastalık izninde hasta olan memurdur; refakat izninde memurun yakınıdır ve süre 3 ay + 3 aydır.",
-     "yanlisNeden": "Tersine çevrildi: Hastalık izni de rapora dayanır.",
-     "anlat": [
-      "**Aylıksız İzin (md. 108)**\n\n• **108/G**: **Askerlik** için ayrılan memur, görev yeri saklı kalarak **aylıksız izinli sayılır**\n• Aylıksız izin süresinin bitiminde ya da izin sebebi ortadan kalkınca **10 gün içinde** görevine dönmeyen memur **çekilmiş sayılır** (108/F).\n**Hastalık ile refakat farkı** **Hastalık izni:** memurun kendisi hasta. **Refakat izni:** memurun yakını hasta; 3 ay + 3 ay."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Aylıksız İzin (md. 108)",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
+     "tabela": "İki",
+     "aciklama": "En fazla iki defadır.",
+     "yanlisNeden": "Dört yanlıştır."
+    },
     {
-     "id": "q12",
-     "olay": "657 sayılı Devlet Memurları Kanunu'na göre askerlik hizmeti için görevinden ayrılan memurun durumu hangisidir?",
+     "id": "y10",
+     "olay": "Eşi doğum yapan memurun aylıksız izni ne zamandan başlar?",
      "soru": "",
-     "dogru": "Aylıksız izinli sayılır",
-     "yanlis": "Aylıklı izinli sayılır",
-     "dogruSolda": false,
-     "tabela": "Aylıksız izinli sayılır",
-     "aciklama": "Uzun süreli ayrılık çekilme sanılır. Askerlik için ayrılan memur aylıksız izinli sayılır (108/G).",
-     "yanlisNeden": "Aylık tuzağı: İzin aylıksızdır."
-    },
-    {
-     "id": "q17",
-     "olay": "657 sayılı Devlet Memurları Kanunu'na göre aylıksız izni biten bir memurun göreve dönmediği takdirde çekilmiş sayılacağı süre hangisidir?",
-     "soru": "",
-     "dogru": "10 gün",
-     "yanlis": "30 gün",
-     "dogruSolda": false,
-     "tabela": "10 gün",
-     "aciklama": "Aylıksız izin bitiminde 10 gün içinde dönmeyen memur çekilmiş sayılır."
-    },
-    {
-     "id": "q18",
-     "olay": "Doğum sonrası aylıksız izin kullanan bir öğretmen, izin süresinin bitiminde göreve başlamamıştır.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu öğretmen, izin bitiminden itibaren kaç gün içinde göreve dönmezse çekilmiş sayılır?",
-     "dogru": "10 gün",
-     "yanlis": "15 gün",
-     "dogruSolda": false,
-     "tabela": "10 gün",
-     "aciklama": "Aylıksız izin bitince 10 gün içinde göreve dönmeyen memur çekilmiş sayılır."
-    },
-    {
-     "id": "q01",
-     "olay": "657 sayılı Devlet Memurları Kanunu'na göre beş hizmet yılını tamamlamış bir Devlet memuruna isteği hâlinde memuriyeti boyunca en fazla kaç defada kullanılmak üzere toplam ne kadar süre aylıksız izin verilebileceği hangisinde doğru olarak verilmiştir?",
-     "soru": "",
-     "dogru": "2 defada - 1 yıl",
-     "yanlis": "2 defada - 2 yıl",
-     "dogruSolda": false,
-     "tabela": "2 defada - 1 yıl",
-     "aciklama": "657 Sayılı Kanun'un 108/E maddesine göre 5 hizmet yılını tamamlayan memura memuriyeti süresince ve en fazla 2 defada kullanılmak üzere toplam 1 yıla kadar aylıksız izin verilebilir.",
-     "yanlisNeden": "Süre değiştirildi: Defa doğru, süre 2 yıl yapılmış.",
-     "anlat": [
-      "**Aylıksız İzin (md. 108)**\n\n**Aylıksız izin (657 md. 108/E):** **Beş hizmet yılını** tamamlayan memura, isteği hâlinde memuriyeti boyunca **en fazla iki defada** kullanılmak üzere **toplam bir yıla** kadar aylıksız izin verilebilir."
-     ]
-    },
-    {
-     "id": "q03",
-     "olay": "Beş hizmet yılını tamamlamış bir öğretmen, aylıksız izin kullanmak istemektedir.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu öğretmene verilebilecek aylıksız izinle ilgili hangisi doğrudur?",
-     "dogru": "Memuriyeti boyunca en çok iki defada, toplam 1 yıla kadar verilebilir.",
-     "yanlis": "Memuriyeti boyunca bir defada 2 yıla kadar verilir",
-     "dogruSolda": false,
-     "tabela": "Aylıksız İzin (md. 108)",
-     "aciklama": "Yıllık izinde esas alınan sürelere göre beş hizmet yılını tamamlayan memura, isteği hâlinde memuriyeti boyunca ve en fazla iki defada kullanılmak üzere toplam bir yıla kadar aylıksız izin verilebilir.",
-     "yanlisNeden": "Toplam süre bir yıldır, iki yıl değil."
-    },
-    {
-     "id": "q11",
-     "olay": "Bir öğretmenin eşi yurt dışında göreve atanmıştır ve öğretmen eşiyle birlikte gitmek için aylıksız izin istemektedir.",
-     "soru": "Bu aylıksız izin, 657 sayılı Devlet Memurları Kanunu'nun 108. maddesinin aşağıdaki bentlerinden hangisinde düzenlenmiştir?",
-     "dogru": "108/D",
-     "yanlis": "108/A",
+     "dogru": "Doğum tarihinden",
+     "yanlis": "Analık izninin bitiminden",
      "dogruSolda": true,
-     "tabela": "108/D",
-     "aciklama": "Bentler sırayla karıştırılır. Eşinin ataması nedeniyle aylıksız izin 108/D'dedir.",
-     "yanlisNeden": "Bent karıştırıldı: Hastalık ve refakat süreleri bitince 18 aya kadar aylıksız izindir."
+     "tabela": "Doğum tarihinden",
+     "aciklama": "Babada başlangıç doğum tarihidir.",
+     "yanlisNeden": "Analık izni bitimi anne içindir."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Öğretmenin annesi ağır bir ameliyat geçirdi; sağlık kurulu raporu var.",
+   "soru": "Hangi izin, ne kadar?",
+   "dogru": "Refakat izni, 3 aya kadar",
+   "yanlis": "Hastalık izni, 12 aya kadar",
+   "dogruSolda": false,
+   "tabela": "Refakat izni, 3 aya kadar",
+   "aciklama": "Yakının hastalığı refakattir.",
+   "yanlisNeden": "Hastalık izni kendisi içindir."
+  },
+  {
+   "id": "x2",
+   "olay": "Altı yıllık bir öğretmen, bir yıl yurt dışında dil kursuna gitmek için aylıksız izin istiyor.",
+   "soru": "Hangi bentle mümkündür?",
+   "dogru": "108/E (beş yılını tamamlamış)",
+   "yanlis": "108/D",
+   "dogruSolda": true,
+   "tabela": "108/E (beş yılını",
+   "aciklama": "Beş yılı dolduran 1 yıla kadar izin alır.",
+   "yanlisNeden": "108/D eşin görevi içindir."
+  },
+  {
+   "id": "x3",
+   "olay": "Aylıksız izni 1 Eylül'de biten öğretmen 15 Eylül'e kadar göreve dönmedi.",
+   "soru": "Ne olur?",
+   "dogru": "Çekilmiş sayılır",
+   "yanlis": "Kınama cezası alır",
+   "dogruSolda": false,
+   "tabela": "Çekilmiş sayılır",
+   "aciklama": "10 gün içinde dönmeyen çekilmiş sayılır.",
+   "yanlisNeden": "Disiplin değildir."
+  },
+  {
+   "id": "x4",
+   "olay": "Görevi sırasında okulda merdivenden düşüp yaralanan öğretmene ne kadar izin verilir?",
+   "soru": "",
+   "dogru": "İyileşinceye kadar",
+   "yanlis": "12 aya kadar",
+   "dogruSolda": true,
+   "tabela": "İyileşinceye kadar",
+   "aciklama": "Görev kazasında iyileşinceye kadar izin verilir.",
+   "yanlisNeden": "12 ay sınırı uygulanmaz."
+  },
   {
    "id": "e-7wrgdv",
    "olay": "Uzun tedavi gerektirmeyen bir hastalıkta memura en çok ne kadar hastalık izni verilir?",

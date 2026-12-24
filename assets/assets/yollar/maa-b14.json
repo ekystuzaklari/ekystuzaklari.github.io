@@ -1,331 +1,384 @@
 {
  "konu": "maa-b14",
  "ad": "Maarif Haritası: Modelin Büyük Resmi",
- "alt": "10 anlatım, 25 çatal.",
+ "alt": "Maarif Modeli haritası: beş soruda bütün model, haritanın ağacı, kodları okuma anahtarı.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Bu bölüm neden var?",
-   "alt": "Beş soruda bütün model",
+   "id": "kisa",
+   "ad": "Kısa yol: aynı kelime, farklı kutu",
+   "alt": "Haritanın neresindeyim?",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğretim programlarındaki öğrenme çıktıları, belirli bileşenlerden oluşan bir çerçeve üzerinden yapılandırılmıştır.",
-     "soru": "Hangisi öğrenme çıktıları çerçevesinin bileşenleri arasında yer almaz?",
-     "dogru": "Erdem-Değer-Eylem Çerçevesi",
-     "yanlis": "Kavramsal beceriler",
-     "dogruSolda": false,
-     "tabela": "Erdem-Değer-Eylem Çerçevesi",
-     "aciklama": "Öğrenme çıktıları çerçevesi kavramsal beceriler, alan becerileri, fiziksel beceriler ve eğilimlerden oluşur. Erdem-Değer-Eylem Çerçevesi programlar arası bileşendir.",
-     "yanlisNeden": "Doğru bilgi: Kavramsal beceriler bileşendir.",
+     "id": "k1",
+     "olay": "Maarif Modeli'ndeki asıl zorluk nedir?",
+     "soru": "",
+     "dogru": "Aynı kelimelerin farklı kutularda geçmesi",
+     "yanlis": "Bilginin çok olması",
+     "dogruSolda": true,
+     "tabela": "Aynı kelimelerin farklı",
+     "aciklama": "Zorluk aynı kelimenin farklı yerde olmasıdır.",
+     "yanlisNeden": "Bilgi çokluğu değildir.",
      "anlat": [
-      "**Bu bölüm neden var?**\n\nMaarif Modeli'nde zorluk bilgi çokluğu değil, **aynı kelimelerin farklı kutularda geçmesidir**. Bu bölüm diğer on iki bölümün hepsini tek haritada gösterir. Her bölüme başlarken \"haritanın neresindeyim?\" diye bu sayfaya dönebilirsin.",
-      "**Beş soruda bütün model**\n\n• **Kimi yetiştiriyoruz?**: Modeldeki karşılığı: Yetkin ve erdemli insan: **öğrenci profili** (10 özellik); Bölüm: Felsefe, Öğrenci Profili\n• **Neyi kazandırıyoruz?**: Modeldeki karşılığı: **Öğrenme çıktıları çerçevesi** (beceriler + eğilimler) ve **programlar arası bileşenler** (SDB, değerler, okuryazarlık); Bölüm: Beceriler, Eğilimler, SDB, Erdem-Değer-Eylem, Okuryazarlık"
+      "Maarif Modeli'nde zorluk bilgi çokluğu değil, **aynı kelimelerin farklı kutularda geçmesidir**. Bu harita bütün bölümleri tek yerde gösterir.\n\n**Nasıl çalışılır?** Haritayı bir kez oku · her bölümün başındaki \"**Tek cümlede / Haritada yeri**\" kutusuna bak · en sonda **Karışan Kavramlar** bölümünü çalış."
      ]
     },
     {
-     "id": "q02",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde bazı bileşenler tek bir derse ait olmayıp bütün öğretim programlarına yayılmaktadır.",
-     "soru": "Hangisi bu programlar arası bileşenlerden biri değildir?",
-     "dogru": "Eğilimler",
-     "yanlis": "Sistem düşüncesi",
+     "id": "k2",
+     "olay": "Bütün bölümler bittikten sonra hangi bölüm çalışılmalıdır?",
+     "soru": "",
+     "dogru": "Karışan Kavramlar",
+     "yanlis": "Öğrenci Profili",
      "dogruSolda": false,
-     "tabela": "Eğilimler",
-     "aciklama": "Eğilimler öğrenme çıktıları çerçevesindedir. Programlar arası bileşenler sosyal-duygusal öğrenme becerileri, Erdem-Değer-Eylem Çerçevesi ile sistem düşüncesi ve okuryazarlık becerileridir.",
-     "yanlisNeden": "Doğru bilgi: Sistem düşüncesi programlar arası bileşendir."
-    },
+     "tabela": "Karışan Kavramlar",
+     "aciklama": "Sonda Karışan Kavramlar çalışılır.",
+     "yanlisNeden": "Profil baştaki bölümlerdendir."
+    }
+   ]
+  },
+  {
+   "id": "bes",
+   "ad": "Beş soruda bütün model yolu",
+   "alt": "Kimi, neyi, nasıl?",
+   "varis": "Okul",
+   "duraklar": [
     {
-     "id": "q04",
-     "olay": "Bir okul müdürü, Türkiye Yüzyılı Maarif Modeli'ni öğretmenlere \"Öğrenci ne bilmeli?\" ve \"Kimi yetiştiriyoruz?\" soruları üzerinden tanıtmaktadır.",
-     "soru": "Bu soruların yanıtı olan bileşenler sırasıyla hangisinde verilmiştir?",
-     "dogru": "İçerik çerçevesi - Öğrenci profili",
-     "yanlis": "Öğrenci profili - İçerik çerçevesi",
-     "dogruSolda": true,
-     "tabela": "Beş soruda bütün model",
-     "aciklama": "İçerik çerçevesi \"Öğrenci ne bilmeli?\" sorusunu, öğrenci profili ise modelin yetiştirmeyi hedeflediği insanı (yetkin ve erdemli insan) tanımlar.",
-     "yanlisNeden": "Sıra ters çevrildi: Doğru iki kavram yer değiştirmiş."
-    },
-    {
-     "id": "q07",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde bileşenler kısaltmalarla kodlanmaktadır.",
-     "soru": "Aşağıdaki kısaltma - anlam eşleştirmelerinden hangisi yanlıştır?",
-     "dogru": "E - Erdem",
-     "yanlis": "KB - Kavramsal beceri",
-     "dogruSolda": true,
-     "tabela": "E - Erdem",
-     "aciklama": "Ortak Metin'de E kodu eğilimleri gösterir (E1 benlik, E2 sosyal, E3 entelektüel). Erdemler ayrı bir kodla verilmez; değerler D ile kodlanır.",
-     "yanlisNeden": "Doğru bilgi: KB kavramsal beceridir."
-    },
-    {
-     "id": "q16",
-     "olay": "Maarif Modeli'nde \"Kimi yetiştiriyoruz?\" sorusunun karşılığı hangisidir?",
+     "id": "b1",
+     "olay": "\"Kimi yetiştiriyoruz?\" sorusunun cevabı hangisidir?",
      "soru": "",
      "dogru": "Öğrenci profili",
-     "yanlis": "Farklılaştırma",
+     "yanlis": "Öğrenme kanıtları",
      "dogruSolda": false,
      "tabela": "Öğrenci profili",
-     "aciklama": "Kimi: profil; neyi: öğrenme çıktıları ve programlar arası bileşenler; nasıl anlıyoruz: öğrenme kanıtları."
+     "aciklama": "Kimi sorusu profildir.",
+     "yanlisNeden": "Kanıtlar ölçmedir.",
+     "anlat": [
+      "• **Kimi yetiştiriyoruz?** Yetkin ve erdemli insan: **öğrenci profili** (10 özellik).\n• **Neyi kazandırıyoruz?** **Öğrenme çıktıları çerçevesi** (beceriler + eğilimler) ve **programlar arası bileşenler** (SDB, değerler, okuryazarlık).\n• **Program nasıl yazılır?** Öğrenme çıktısı = **bilgi kümesi + beceri**; içerik çerçevesi; süreç bileşenleri.\n• **Nasıl öğretiyoruz?** **Öğrenme-öğretme yaşantıları** ve **farklılaştırma**.\n• **Öğrendiğini nasıl anlıyoruz?** **Öğrenme kanıtları**, **öğretmen yansıtmaları**.\n• **Okul ne yapıyor?** **Okul temelli planlama**, **program dışı etkinlikler**, **KGRP**."
+     ]
     },
     {
-     "id": "q23",
-     "olay": "Maarif Modeli'nde aşağıdaki kod - anlam eşleştirmelerinden hangisi yanlıştır?",
+     "id": "b2",
+     "olay": "\"Neyi kazandırıyoruz?\" sorusunun cevabı hangisidir?",
      "soru": "",
-     "dogru": "D – Disiplinler arası beceri",
-     "yanlis": "OB – Okuryazarlık becerisi",
+     "dogru": "Öğrenme çıktıları çerçevesi ve programlar arası bileşenler",
+     "yanlis": "Okul temelli planlama",
      "dogruSolda": true,
-     "tabela": "D – Disiplinler arası beceri",
-     "aciklama": "D kodu değerleri gösterir (D1-D20)."
-    }
-   ]
-  },
-  {
-   "id": "y2",
-   "ad": "2. Beş soruda bütün model",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q25",
-     "olay": "Maarif Modeli'nde \"yetkin ve erdemli insan\" kavramındaki \"yetkinlik\" neyi ifade eder?",
-     "soru": "",
-     "dogru": "Gerekli bilgi ve beceriye sahip olma",
-     "yanlis": "Ahlaken övülen meziyetler",
-     "dogruSolda": true,
-     "tabela": "Beş soruda bütün model",
-     "aciklama": "Yetkinlik belli bir alanda gerekli bilgi ve becerilere sahip olmak; erdem ruhsal olgunluk ve ahlaken övülen meziyetlerdir."
+     "tabela": "Öğrenme çıktıları çerçevesi",
+     "aciklama": "Kazandırılanlar çerçeve ve bileşenlerdir.",
+     "yanlisNeden": "Okul temelli planlama okulun işidir."
     },
     {
-     "id": "q05",
-     "olay": "Bir öğretmenin ünite planı sırasıyla temel kabuller, ön değerlendirme, köprü kurma ve öğrenme-öğretme uygulamaları başlıklarından oluşmaktadır.",
-     "soru": "Bu plan Türkiye Yüzyılı Maarif Modeli'nin aşağıdaki bölümlerinden hangisine aittir?",
-     "dogru": "Öğrenme-öğretme yaşantıları",
-     "yanlis": "Öğrenme kanıtları",
-     "dogruSolda": true,
+     "id": "b3",
+     "olay": "\"Nasıl öğretiyoruz?\" sorusunun cevabı hangisidir?",
+     "soru": "",
+     "dogru": "Öğrenme-öğretme yaşantıları ve farklılaştırma",
+     "yanlis": "Öğrenci profili",
+     "dogruSolda": false,
      "tabela": "Öğrenme-öğretme yaşantıları",
-     "aciklama": "Temel kabuller, ön değerlendirme süreci, köprü kurma ve öğrenme-öğretme uygulamaları öğrenme-öğretme yaşantılarının dört bileşenidir.",
-     "yanlisNeden": "\"Değerlendirme\" tuzağı: Ön değerlendirme kelimesi kanıtları çağrıştırır.",
-     "anlat": [
-      "**Beş soruda bütün model**\n\n• **Program nasıl yazılır?**: Modeldeki karşılığı: Öğrenme çıktısı = **bilgi kümesi + beceri**; içerik çerçevesi; süreç bileşenleri; Bölüm: Programların Yapısı\n• **Nasıl öğretiyoruz?**: Modeldeki karşılığı: **Öğrenme-öğretme yaşantıları** (temel kabuller, ön değerlendirme, köprü kurma, uygulamalar) ve **farklılaştırma** (zenginleştirme, destekleme); Bölüm: Yaşantılar, Farklılaştırma"
-     ]
+     "aciklama": "Nasıl sorusu yaşantı ve farklılaştırmadır.",
+     "yanlisNeden": "Profil kimi sorusudur."
     },
     {
-     "id": "q10",
-     "olay": "Bir öğretmen, öğrenme çıktılarına hızla ulaşan öğrenciler için konuyu derinleştiren etkinlikler, desteğe ihtiyaç duyan öğrenciler için ise ek zaman ve farklı sunumlar planlamıştır.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'nde zenginleştirme ve destekleme aşağıdaki başlıklardan hangisinin iki yönüdür?",
-     "dogru": "Farklılaştırma",
-     "yanlis": "Köprü kurma",
-     "dogruSolda": false,
-     "tabela": "Farklılaştırma",
-     "aciklama": "Farklılaştırma iki yönlüdür: ileri düzeydeki öğrenciler için zenginleştirme, daha fazla zaman ve tekrara ihtiyaç duyanlar için destekleme.",
-     "yanlisNeden": "Bölüm karıştırıldı: Köprü kurma yaşantı bileşenidir."
-    },
-    {
-     "id": "q11",
-     "olay": "Bir öğretmen, \"Öğrenciler ekosistemdeki madde döngülerini karşılaştırabilecektir.\" ifadesini öğrenme çıktısı olarak yazmıştır.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre öğrenme çıktısının oluşum formülü hangisinde doğru olarak verilmiştir?",
-     "dogru": "Bilgi kümesi + kavramsal beceri veya alan becerisi",
-     "yanlis": "Kavramsal beceri + alan becerisi",
-     "dogruSolda": true,
-     "tabela": "Beş soruda bütün model",
-     "aciklama": "Öğrenme çıktısı, ünitedeki bilgi kümesinin alan becerileri ya da kavramsal becerilerle birleştirilmesiyle oluşur.",
-     "yanlisNeden": "Bilgi silindi: İki beceri birleştirilmiş."
-    },
-    {
-     "id": "q06",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde öğretim programlarında öğrencinin öğrenmesini ve öğretmenin öğretim uygulamalarını değerlendirmeye yönelik ayrı bölümler bulunmaktadır.",
-     "soru": "Öğrenciyi ve öğretmeni değerlendirmeye yönelik bu bölümler sırasıyla hangisinde verilmiştir?",
-     "dogru": "Öğrenme kanıtları - Öğretmen yansıtmaları",
-     "yanlis": "Öğretmen yansıtmaları - Öğrenme kanıtları",
-     "dogruSolda": false,
-     "tabela": "Beş soruda bütün model",
-     "aciklama": "Öğrenme kanıtları öğrencinin öğrenmesini gösterir; öğretmen yansıtmaları öğretmenin kendisinin ve programın güçlü ve gelişmesi gereken yönlerini değerlendirmesidir.",
-     "yanlisNeden": "Sıra ters çevrildi.",
-     "anlat": [
-      "**Beş soruda bütün model**\n\n• **Öğrendiğini nasıl anlıyoruz?**: Modeldeki karşılığı: **Öğrenme kanıtları** (ölçme-değerlendirme), **öğretmen yansıtmaları**; Bölüm: Ölçme, Okul Temelli Planlama\n• **Okul ne yapıyor?**: Modeldeki karşılığı: **Okul temelli planlama**, **program dışı etkinlikler**, **KGRP**; Bölüm: Okul Temelli Planlama"
-     ]
-    },
-    {
-     "id": "q17",
-     "olay": "Maarif Modeli'nde \"Öğrendiğini nasıl anlıyoruz?\" sorusunun karşılığı hangisidir?",
+     "id": "b4",
+     "olay": "\"Öğrendiğini nasıl anlıyoruz?\" sorusunun cevabı hangisidir?",
      "soru": "",
      "dogru": "Öğrenme kanıtları ve öğretmen yansıtmaları",
-     "yanlis": "Erdem-Değer-Eylem Çerçevesi",
+     "yanlis": "Beceriler çerçevesi",
+     "dogruSolda": true,
+     "tabela": "Öğrenme kanıtları",
+     "aciklama": "Anlama sorusu kanıt ve yansıtmadır.",
+     "yanlisNeden": "Beceriler kazandırılandır."
+    },
+    {
+     "id": "b5",
+     "olay": "\"Okul ne yapıyor?\" sorusunun cevabı hangisidir?",
+     "soru": "",
+     "dogru": "Okul temelli planlama, program dışı etkinlikler, KGRP",
+     "yanlis": "İçerik çerçevesi",
      "dogruSolda": false,
-     "tabela": "Beş soruda bütün model",
-     "aciklama": "Ölçme tarafında öğrenme kanıtı öğrenciyi, yansıtma öğretmeni anlatır."
+     "tabela": "Okul temelli planlama",
+     "aciklama": "Okulun işi bu üçüdür.",
+     "yanlisNeden": "İçerik çerçevesi programın parçasıdır."
+    },
+    {
+     "id": "b6",
+     "olay": "\"Program nasıl yazılır?\" sorusunun cevabı hangisidir?",
+     "soru": "",
+     "dogru": "Öğrenme çıktısı = bilgi kümesi + beceri",
+     "yanlis": "Öğrenme çıktısı = değer + eğilim",
+     "dogruSolda": true,
+     "tabela": "Öğrenme çıktısı = bilgi",
+     "aciklama": "Program çıktılarla yazılır.",
+     "yanlisNeden": "Değer ve eğilim çıktıya yazılmaz."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Haritanın ağacı",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "agac",
+   "ad": "Haritanın ağacı yolu",
+   "alt": "Temel, çerçeve, bileşenler, süreç, okul",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q12",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'ndeki öğrenci profili, birbirini tamamlayan bütünlük ve olgunluk kavramlarına dayanmaktadır.",
-     "soru": "Öğrenci profilinin dayandığı temel kavramlar hangisinde doğru olarak verilmiştir?",
-     "dogru": "Ontolojik, epistemolojik ve zamansal bütünlük ile aksiyolojik olgunluk",
-     "yanlis": "Ontolojik ve epistemolojik bütünlük ile zamansal ve aksiyolojik olgunluk",
+     "id": "a1",
+     "olay": "Öğrenme çıktıları çerçevesinin kaç bileşeni vardır?",
+     "soru": "",
+     "dogru": "Dört",
+     "yanlis": "Üç",
      "dogruSolda": true,
-     "tabela": "Haritanın ağacı",
-     "aciklama": "Profilin temeli üç bütünlük ve bir olgunluktur. Dördüncüsü \"aksiyolojik bütünlük\" değil, aksiyolojik olgunluktur.",
-     "yanlisNeden": "Kalıp kaydırıldı: Zamansal da \"olgunluk\" yapılmış.",
+     "tabela": "Dört",
+     "aciklama": "Kavramsal, alan, fiziksel beceriler ve eğilimler: dört.",
+     "yanlisNeden": "Üç yanlıştır.",
      "anlat": [
-      "**Haritanın ağacı**\n\n**1. Temel:** Yetkin ve erdemli insan. Beş denge (madde-mana, akıl-duygu, nefis-vicdan, insan-toplum, zaman-mekân). Profilin temeli: ontolojik, epistemolojik, zamansal **bütünlük** ve aksiyolojik **olgunluk**.\n**2. Öğrenme çıktıları çerçevesi** (Ortak Metin 1.4.1: dört bileşen):\n• **Kavramsal beceriler**: Kod: **KB1, KB2, KB3**; İçinde ne var?: Temel (KB1), 20 bütünleşik (KB2), 3 üst düzey düşünme (KB3: karar verme, problem çözme, eleştirel düşünme)"
+      "**1. Temel:** yetkin ve erdemli insan; **beş denge**; profilin temeli **ontolojik, epistemolojik, zamansal bütünlük** ve **aksiyolojik olgunluk**.\n\n**2. Öğrenme çıktıları çerçevesi** (Ortak Metin 1.4.1, **dört bileşen**):\n• Kavramsal beceriler **KB1, KB2, KB3**\n• Alan becerileri (MAB, FBAB, SBAB, SAB...)\n• Fiziksel beceriler\n• **Eğilimler E1, E2, E3** (6 + 5 + 10 = **21**)",
+      "**3. Programlar arası bileşenler** (öğrenme çıktısı yazılmaz, bütün derslere **nüfuz eder**):\n• Sosyal-duygusal beceriler **SDB1, SDB2, SDB3**\n• Erdem-Değer-Eylem Çerçevesi **D1-D20** (3 çatı + 17 değer)\n• Okuryazarlık ve sistem düşüncesi **OB1-OB9**\n\n**4. Süreç:** yaşantılar → farklılaştırma → öğrenme kanıtları → öğretmen yansıtmaları.\n\n**5. Okul:** okul temelli planlama (zümre + yıllık plan), program dışı etkinlikler (sosyal sorumluluk + hayat boyu öğrenme), KGRP.\n\nSakın düşme: **eğilimler** öğrenme çıktıları çerçevesindedir; **SDB, değerler, okuryazarlık** programlar arası bileşendir."
      ]
     },
     {
-     "id": "q21",
-     "olay": "Maarif Modeli'nde \"sorumlu karar verme\" ile \"karar verme\" becerilerinin yer aldığı gruplar hangisinde sırasıyla verilmiştir?",
+     "id": "a2",
+     "olay": "Eğilimler haritada nerededir?",
      "soru": "",
-     "dogru": "SDB3 - KB3",
-     "yanlis": "KB3 - SDB3",
-     "dogruSolda": true,
-     "tabela": "SDB3 - KB3",
-     "aciklama": "\"Sorumlu\" sıfatı varsa sosyal-duygusal beceri (SDB3), yalın \"karar verme\" ise üst düzey düşünme becerisidir (KB3)."
-    },
-    {
-     "id": "q09",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde bazı beceriler öğrenme çıktılarına yazılırken bazıları öğrenme çıktısı olarak yazılmaz.",
-     "soru": "Hangisi öğrenme çıktısı olarak yazılmayıp bütün derslere nüfuz edecek şekilde ele alınır?",
-     "dogru": "Sosyal-duygusal öğrenme becerileri",
-     "yanlis": "Harita becerisi",
+     "dogru": "Öğrenme çıktıları çerçevesinde",
+     "yanlis": "Programlar arası bileşenlerde",
      "dogruSolda": false,
-     "tabela": "Haritanın ağacı",
-     "aciklama": "Programlar arası bileşenler (sosyal-duygusal beceriler, değerler, okuryazarlık) ayrı öğrenme çıktısı olarak yazılmaz, programlara nüfuz eder. Diğer seçenekler alan ya da kavramsal becerilerdir ve öğrenme çıktısına dönüşebilir.",
-     "yanlisNeden": "Alan becerisi: Öğrenme çıktısına dönüşebilir.",
-     "anlat": [
-      "**Haritanın ağacı**\n\n• **Alan becerileri**: Kod: MAB, FBAB, SBAB, SAB...; İçinde ne var?: Her dersin kendi becerileri\n• **Fiziksel beceriler**: İçinde ne var?: Hareketle ilgili beceriler\n• **Eğilimler**: Kod: **E1, E2, E3**; İçinde ne var?: Benlik (6), sosyal (5), entelektüel (10) = 21\n**3. Programlar arası bileşenler** (öğrenme çıktısı yazılmaz, bütün derslere **nüfuz eder**):\n• **Sosyal-duygusal öğrenme becerileri**: Kod: **SDB1, SDB2, SDB3**; İçinde ne var?: Benlik, sosyal yaşam, ortak/birleşik"
-     ]
+     "tabela": "Öğrenme çıktıları",
+     "aciklama": "Eğilimler çıktı çerçevesindedir.",
+     "yanlisNeden": "Bileşen sanmak en yaygın hatadır."
     },
     {
-     "id": "q19",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde programlar arası bileşenlerle ilgili hangisi doğrudur?",
+     "id": "a3",
+     "olay": "Hangisi programlar arası bileşenlerden değildir?",
      "soru": "",
-     "dogru": "Öğrenme çıktısı yazılmaz; bütün derslere nüfuz eder",
-     "yanlis": "Her biri için ayrı öğrenme çıktısı yazılır",
+     "dogru": "Eğilimler",
+     "yanlis": "Okuryazarlık becerileri",
      "dogruSolda": true,
-     "tabela": "Haritanın ağacı",
-     "aciklama": "Sosyal-duygusal beceriler, Erdem-Değer-Eylem Çerçevesi ve okuryazarlık becerileri için öğrenme çıktısı yazılmaz; bütün derslere nüfuz eder."
+     "tabela": "Eğilimler",
+     "aciklama": "Eğilimler çıktı çerçevesindedir.",
+     "yanlisNeden": "Okuryazarlık bileşendir."
     },
     {
-     "id": "q20",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde eğilimlerin toplam sayısı ve grupları hangisinde doğru olarak verilmiştir?",
+     "id": "a4",
+     "olay": "Hangisi programlar arası bileşenlerden değildir?",
      "soru": "",
-     "dogru": "21 eğilim: benlik, sosyal, entelektüel",
-     "yanlis": "10 eğilim: benlik, sosyal, entelektüel",
+     "dogru": "Kavramsal beceriler",
+     "yanlis": "Sosyal-duygusal beceriler",
      "dogruSolda": false,
-     "tabela": "Haritanın ağacı",
-     "aciklama": "Eğilimler benlik (6), sosyal (5) ve entelektüel (10) olmak üzere 21'dir."
+     "tabela": "Kavramsal beceriler",
+     "aciklama": "Kavramsal beceriler çıktı çerçevesindedir.",
+     "yanlisNeden": "SDB bileşendir."
     },
     {
-     "id": "q18",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde çatı değerler dışında kalan değer sayısı hangisidir?",
+     "id": "a5",
+     "olay": "Programlar arası bileşenler için öğrenme çıktısı yazılır mı?",
      "soru": "",
-     "dogru": "17",
-     "yanlis": "10",
-     "dogruSolda": false,
-     "tabela": "17",
-     "aciklama": "Çerçevede D1-D20 kodlu 20 değer vardır: 3 çatı değer (saygı, sorumluluk, adalet) ve 17 değer.",
-     "anlat": [
-      "**Haritanın ağacı**\n\n• **Erdem-Değer-Eylem Çerçevesi**: Kod: **D1-D20**; İçinde ne var?: 3 çatı değer (saygı, sorumluluk, adalet) + 17 değer\n• **Okuryazarlık becerileri ve sistem düşüncesi**: Kod: **OB1-OB9**; İçinde ne var?: 9 okuryazarlık; farkındalık, işlevsellik, eylemsellik\n**4. Süreç:** Yaşantılar → farklılaştırma → öğrenme kanıtları → öğretmen yansıtmaları."
-     ]
-    },
-    {
-     "id": "q08",
-     "olay": "Bir okul müdürü, Türkiye Yüzyılı Maarif Modeli'nin okul düzeyindeki uygulamalarını yakından izlemektedir.",
-     "soru": "Hangisi okul yöneticisinin doğrudan izlediği okul düzeyi uygulamalar arasında yer almaz?",
-     "dogru": "Kavramsal becerilerin süreç bileşenlerini yeniden yazmak",
-     "yanlis": "Kapsamlı Gelişimsel Rehberlik Programı",
+     "dogru": "Hayır, bütün derslere nüfuz eder",
+     "yanlis": "Evet, her biri için ayrı çıktı",
      "dogruSolda": true,
-     "tabela": "Haritanın ağacı",
-     "aciklama": "Okul temelli planlama, program dışı etkinlikler (sosyal sorumluluk ve hayat boyu öğrenme) ve KGRP okul düzeyinde yürütülür. Kavramsal becerilerin süreç bileşenleri Ortak Metin'de tanımlıdır ve değiştirilmez.",
-     "yanlisNeden": "Doğru bilgi: KGRP okul düzeyidir.",
-     "anlat": [
-      "**Haritanın ağacı**\n\n**5. Okul:** Okul temelli planlama (zümre + yıllık plan), program dışı etkinlikler (sosyal sorumluluk + hayat boyu öğrenme), KGRP.\nSakın düşme: **Eğilimler** öğrenme çıktıları çerçevesindedir; **sosyal-duygusal beceriler, değerler ve okuryazarlık** ise programlar arası bileşendir. \"Programlar arası bileşenlerden biri değildir\" sorusunda cevap çoğunlukla **kavramsal beceriler** ya da **eğilimlerdir**."
-     ]
+     "tabela": "Hayır, bütün derslere nüfuz",
+     "aciklama": "Bileşenlere çıktı yazılmaz.",
+     "yanlisNeden": "Ayrı çıktı tuzaktır."
+    },
+    {
+     "id": "a6",
+     "olay": "Erdem-Değer-Eylem çerçevesinin kodu nedir?",
+     "soru": "",
+     "dogru": "D1-D20",
+     "yanlis": "OB1-OB9",
+     "dogruSolda": false,
+     "tabela": "D1-D20",
+     "aciklama": "Değerler D ile kodlanır.",
+     "yanlisNeden": "OB okuryazarlıktır."
+    },
+    {
+     "id": "a7",
+     "olay": "Süreç ayağının sırası nasıldır?",
+     "soru": "",
+     "dogru": "Yaşantılar, farklılaştırma, öğrenme kanıtları, öğretmen yansıtmaları",
+     "yanlis": "Öğrenme kanıtları, yaşantılar, yansıtmalar, farklılaştırma",
+     "dogruSolda": true,
+     "tabela": "Yaşantılar, farklılaştırma",
+     "aciklama": "Süreç yaşantıdan yansıtmaya gider.",
+     "yanlisNeden": "Kanıtı başa almak yanlıştır."
+    },
+    {
+     "id": "a8",
+     "olay": "Fiziksel beceriler haritada nerededir?",
+     "soru": "",
+     "dogru": "Öğrenme çıktıları çerçevesinde",
+     "yanlis": "Programlar arası bileşenlerde",
+     "dogruSolda": false,
+     "tabela": "Öğrenme çıktıları",
+     "aciklama": "Fiziksel beceriler çıktı çerçevesindedir.",
+     "yanlisNeden": "Bileşen değildir."
+    },
+    {
+     "id": "a9",
+     "olay": "Program dışı etkinliklerin iki ayağı nedir?",
+     "soru": "",
+     "dogru": "Sosyal sorumluluk ve hayat boyu öğrenme",
+     "yanlis": "Kulüp ve tören",
+     "dogruSolda": true,
+     "tabela": "Sosyal sorumluluk ve hayat",
+     "aciklama": "İki ayak bunlardır.",
+     "yanlisNeden": "Kulüp ve tören değildir."
     }
    ]
   },
   {
-   "id": "y4",
-   "ad": "4. Haritanın ağacı (2)",
-   "alt": "Kodları okuma anahtarı, Nasıl çalışmalısın?",
+   "id": "kod",
+   "ad": "Kodları okuma anahtarı yolu",
+   "alt": "KB, E, SDB, OB, D",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q14",
-     "olay": "Bir okul müdürü, zümre toplantısında bütün derslere nüfuz eden ve ayrı bir öğrenme çıktısı olarak yazılmayan bileşenlerin planlara nasıl yansıtılacağını tartışmaya açıyor.",
-     "soru": "Hangisi müdürün sözünü ettiği bu bileşenlerden biri değildir?",
-     "dogru": "Eğilimler",
-     "yanlis": "Sistem düşüncesi",
-     "dogruSolda": false,
-     "tabela": "Eğilimler",
-     "aciklama": "Sosyal-duygusal beceriler, değerler ve okuryazarlık programlar arası bileşendir. Eğilimler öğrenme çıktıları çerçevesinin içindedir."
-    },
-    {
-     "id": "q24",
-     "olay": "Maarif Modeli'nde \"programlar arası bileşenler\" arasında hangisi yer almaz?",
+     "id": "c1",
+     "olay": "\"E\" kodu neyi gösterir?",
      "soru": "",
-     "dogru": "Eğilimler",
-     "yanlis": "Sistem düşüncesi",
-     "dogruSolda": false,
-     "tabela": "Eğilimler",
-     "aciklama": "Eğilimler programlar arası bileşen değildir; öğrenme çıktıları çerçevesinde becerilerin yanındadır."
-    },
-    {
-     "id": "q03",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde becerileri ve diğer bileşenleri kodlamak için çeşitli kısaltmalar kullanılmaktadır. Örneğin öz farkındalık SDB1.1, iletişim SDB2.1 koduyla gösterilmektedir.",
-     "soru": "Bu kodlamada yer alan \"SDB\" kısaltması hangisini ifade eder?",
-     "dogru": "Sosyal-duygusal öğrenme becerileri",
-     "yanlis": "Sosyal bilimler alan becerileri",
+     "dogru": "Eğilim",
+     "yanlis": "Erdem",
      "dogruSolda": true,
-     "tabela": "Kodları okuma anahtarı",
-     "aciklama": "SDB sosyal-duygusal öğrenme becerilerinin kısaltmasıdır. Sosyal bilimler alan becerileri SBAB ile gösterilir.",
-     "yanlisNeden": "Harf eşleştirme tuzağı: Sosyal bilimler SBAB ile gösterilir.",
+     "tabela": "Eğilim",
+     "aciklama": "E eğilimdir.",
+     "yanlisNeden": "Erdem kodlanmaz; değerler D'dir.",
      "anlat": [
-      "**Kodları okuma anahtarı**\n\n• **KB** = kavramsal beceri, **E** = eğilim, **SDB** = sosyal-duygusal beceri, **OB** = okuryazarlık becerisi, **D** = değer.\n• Ölçme tarafında **öğrenme kanıtı** öğrenciyi, **yansıtma** öğretmeni anlatır.\n• Planlama tarafında **zümre karar verir**, **yıllık planda** gösterilir."
+      "• **KB** = kavramsal beceri · **E** = eğilim · **SDB** = sosyal-duygusal beceri · **OB** = okuryazarlık becerisi · **D** = değer.\n• Ölçme tarafında **öğrenme kanıtı öğrenciyi**, **yansıtma öğretmeni** anlatır.\n• Planlama tarafında **zümre karar verir**, **yıllık planda** gösterilir."
      ]
     },
     {
-     "id": "q13",
-     "olay": "Bir okulda öğretmenler, yerel bir araştırma çalışması için derslerden süre ayırmak istemektedir.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'nde okul temelli planlamaya ayrılan süreye kimin karar verdiği ve bu sürenin nerede gösterildiği hangisinde doğru olarak verilmiştir?",
-     "dogru": "Zümre öğretmenler kurulu karar verir; yıllık planda gösterilir.",
-     "yanlis": "Öğretmenler kurulu karar verir; yıllık planda gösterilir",
+     "id": "c2",
+     "olay": "\"KB\" kodu neyi gösterir?",
+     "soru": "",
+     "dogru": "Kavramsal beceri",
+     "yanlis": "Kültür becerisi",
      "dogruSolda": false,
-     "tabela": "Kodları okuma anahtarı",
-     "aciklama": "Okul temelli planlama çalışmalarına zümre öğretmenler kurulu karar verir; süre programın süre tablosunda yer alır ve yıllık planda gösterilir.",
-     "yanlisNeden": "Karar makamı değiştirildi: Öğretmenler kurulu en sık çeldiricidir."
+     "tabela": "Kavramsal beceri",
+     "aciklama": "KB kavramsal beceridir.",
+     "yanlisNeden": "Kültür okuryazarlığı OB5'tir."
     },
     {
-     "id": "q15",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'ndeki beceri kodlarında yer alan \"OB\" kısaltmasının anlamı hangisidir?",
+     "id": "c3",
+     "olay": "\"OB\" kodu neyi gösterir?",
      "soru": "",
      "dogru": "Okuryazarlık becerisi",
-     "yanlis": "Öğrenci becerisi",
+     "yanlis": "Okul becerisi",
      "dogruSolda": true,
      "tabela": "Okuryazarlık becerisi",
-     "aciklama": "KB kavramsal beceri, E eğilim, SDB sosyal-duygusal beceri, OB okuryazarlık becerisi, D değer."
+     "aciklama": "OB okuryazarlıktır.",
+     "yanlisNeden": "Okul becerisi diye kod yok."
     },
     {
-     "id": "q22",
-     "olay": "Maarif Modeli'nde okul düzeyindeki planlamada karar ile kaydın yeri hangisinde doğru olarak eşleştirilmiştir?",
+     "id": "c4",
+     "olay": "\"SDB\" kodu neyi gösterir?",
      "soru": "",
-     "dogru": "Zümre karar verir – yıllık planda gösterilir",
-     "yanlis": "Öğretmenler kurulu karar verir – e-Okulda gösterilir",
+     "dogru": "Sosyal-duygusal beceri",
+     "yanlis": "Sosyal bilimler becerisi",
      "dogruSolda": false,
-     "tabela": "Kodları okuma anahtarı",
-     "aciklama": "Planlama tarafında zümre karar verir, yıllık planda gösterilir.",
-     "anlat": [
-      "**Nasıl çalışmalısın?**\n\n1. Bu haritayı bir kez oku ve sesli dersi dinle.\n2. Her bölümün başındaki **\"Tek cümlede / Haritada yeri\"** kutusuna bak.\n3. Bütün bölümleri bitirince en sondaki **Karışan Kavramlar** bölümünü çalış; sınavın en sevdiği tuzaklar orada toplanır."
-     ]
+     "tabela": "Sosyal-duygusal beceri",
+     "aciklama": "SDB sosyal-duygusal beceridir.",
+     "yanlisNeden": "Sosyal bilimler SBAB'dir."
+    },
+    {
+     "id": "c5",
+     "olay": "\"D\" kodu neyi gösterir?",
+     "soru": "",
+     "dogru": "Değer",
+     "yanlis": "Disiplin",
+     "dogruSolda": true,
+     "tabela": "Değer",
+     "aciklama": "D değerdir.",
+     "yanlisNeden": "Disiplin kodu yoktur."
+    },
+    {
+     "id": "c6",
+     "olay": "Öğrenme kanıtı ile yansıtma kimi anlatır?",
+     "soru": "",
+     "dogru": "Kanıt öğrenciyi, yansıtma öğretmeni",
+     "yanlis": "Kanıt öğretmeni, yansıtma öğrenciyi",
+     "dogruSolda": false,
+     "tabela": "Kanıt öğrenciyi, yansıtma",
+     "aciklama": "Kanıt öğrenciye, yansıtma öğretmene dönüktür.",
+     "yanlisNeden": "Ters eşleşme tuzaktır."
+    },
+    {
+     "id": "c7",
+     "olay": "Okul temelli planlamada kim karar verir, nerede gösterilir?",
+     "soru": "",
+     "dogru": "Zümre karar verir, yıllık planda gösterilir",
+     "yanlis": "Müdür karar verir, karnede gösterilir",
+     "dogruSolda": true,
+     "tabela": "Zümre karar verir, yıllık",
+     "aciklama": "Zümre ve yıllık plan doğrudur.",
+     "yanlisNeden": "Müdür ve karne yanlıştır."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Bir soru \"Programlar arası bileşenlerden biri değildir?\" diye soruyor.",
+   "soru": "En olası cevap hangisidir?",
+   "dogru": "Eğilimler",
+   "yanlis": "Okuryazarlık becerileri",
+   "dogruSolda": true,
+   "tabela": "Eğilimler",
+   "aciklama": "Eğilimler çıktı çerçevesindedir.",
+   "yanlisNeden": "Okuryazarlık bileşendir."
+  },
+  {
+   "id": "e2",
+   "olay": "Hangi eşleştirme yanlıştır?",
+   "soru": "",
+   "dogru": "OB - Öğrenme becerisi",
+   "yanlis": "KB - Kavramsal beceri",
+   "dogruSolda": false,
+   "tabela": "OB - Öğrenme becerisi",
+   "aciklama": "OB okuryazarlık becerisidir.",
+   "yanlisNeden": "KB doğrudur."
+  },
+  {
+   "id": "e3",
+   "olay": "Öğretmen \"Merak eğilimini programlar arası bileşen olarak planladım\" dedi.",
+   "soru": "Hata nedir?",
+   "dogru": "Eğilimler öğrenme çıktıları çerçevesindedir",
+   "yanlis": "Hata yok",
+   "dogruSolda": true,
+   "tabela": "Eğilimler öğrenme çıktıları",
+   "aciklama": "Merak E1'dir, çıktı çerçevesindedir.",
+   "yanlisNeden": "Bileşen değildir."
+  },
+  {
+   "id": "e4",
+   "olay": "Hangisi \"Okul ne yapıyor?\" sorusunun cevabı değildir?",
+   "soru": "",
+   "dogru": "Öğrenci profili",
+   "yanlis": "KGRP",
+   "dogruSolda": false,
+   "tabela": "Öğrenci profili",
+   "aciklama": "Profil kimi sorusudur.",
+   "yanlisNeden": "KGRP okulun işidir."
+  },
+  {
+   "id": "e5",
+   "olay": "Hangisi öğrenme çıktıları çerçevesinin bileşeni değildir?",
+   "soru": "",
+   "dogru": "Değerler",
+   "yanlis": "Eğilimler",
+   "dogruSolda": true,
+   "tabela": "Değerler",
+   "aciklama": "Değerler programlar arası bileşendir.",
+   "yanlisNeden": "Eğilimler çerçevededir."
+  },
+  {
+   "id": "e6",
+   "olay": "Profilin temelindeki dört kavram hangileridir?",
+   "soru": "",
+   "dogru": "Ontolojik, epistemolojik, zamansal bütünlük ve aksiyolojik olgunluk",
+   "yanlis": "Dört ayrı bütünlük",
+   "dogruSolda": false,
+   "tabela": "Ontolojik, epistemolojik",
+   "aciklama": "Üç bütünlük bir olgunluktur.",
+   "yanlisNeden": "Dört bütünlük yanlıştır."
+  }
+ ]
 }

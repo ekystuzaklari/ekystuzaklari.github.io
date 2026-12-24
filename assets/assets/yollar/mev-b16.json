@@ -1,308 +1,374 @@
 {
  "konu": "mev-b16",
  "ad": "1 Sayılı CBK: Millî Eğitim Bakanlığının Görevleri ve Teşkilatı",
- "alt": "10 anlatım, 23 çatal.",
+ "alt": "Millî Eğitim Bakanlığı teşkilatı: 1 sayılı Cumhurbaşkanlığı Kararnamesi, görevler, kurullar, hizmet birimleri, taşra, eski bilgi tuzakları.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Bakanlığın Görevleri",
-   "alt": "Başlıca Kurullar, Başlıca Hizmet Birimleri",
+   "id": "kisa",
+   "ad": "Kısa yol: 1 sayılı Kararname",
+   "alt": "MEB teşkilatı",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q14",
-     "olay": "Millî Eğitim Bakanlığının teşkilat yapısı ve görevleri zaman içinde farklı düzenlemelerle belirlenmiştir.",
-     "soru": "Bakanlığın teşkilat ve görevleri bugün aşağıdaki düzenlemelerden hangisiyle belirlenmektedir?",
-     "dogru": "1 Sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
-     "yanlis": "3797 sayılı Millî Eğitim Bakanlığının Teşkilat ve Görevleri Hakkında Kanun",
-     "dogruSolda": true,
-     "tabela": "Bakanlığın Görevleri",
-     "aciklama": "3797 ve 652 eski düzenlemelerdir; Bakanlığın teşkilatı bugün 1 Sayılı Cumhurbaşkanlığı Kararnamesi ile düzenlenir.",
-     "yanlisNeden": "Eski mevzuat: 3797 eski teşkilat kanunudur; adı birebir doğru göründüğü için seçilir.",
+     "id": "k1",
+     "olay": "MEB'in teşkilat ve görevleri hangi düzenlemeyle belirlenir?",
+     "soru": "",
+     "dogru": "1 Sayılı Cumhurbaşkanlığı Kararnamesi",
+     "yanlis": "3797 sayılı Kanun",
+     "dogruSolda": false,
+     "tabela": "1 Sayılı Cumhurbaşkanlığı",
+     "aciklama": "Bugün 1 sayılı Kararname esastır.",
+     "yanlisNeden": "3797 eski teşkilat kanunudur.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Millî Eğitim Bakanlığının görevleri ve merkez teşkilatı 1 sayılı Cumhurbaşkanlığı Kararnamesiyle düzenlenir.",
-      "**Bakanlığın Görevleri**\n\n2018 tarihli **1 Sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi** ile bakanlıkların teşkilat ve görevleri düzenlenmiştir. Millî Eğitim Bakanlığının başlıca görevleri:\n• Eğitim ve öğretim hizmetlerini **Türk millî eğitiminin amaç ve ilkelerine** uygun olarak planlamak, programlamak, uygulamak ve denetlemek.\n• Öğretim programlarını hazırlamak, geliştirmek ve onaylamak; **ders kitaplarını** belirlemek."
+      "Millî Eğitim Bakanlığının görevleri ve merkez teşkilatı **2018** tarihli **1 Sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi** ile düzenlenir.\n\n• **Teşkilat üç parçadır (md. 302):** **merkez, taşra, yurt dışı**.\n• **Taşra teşkilatı:** **il ve ilçe millî eğitim müdürlükleri**. Okullar taşraya bağlı **eğitim kurumlarıdır**; okul müdürü okulun **en üst yöneticisidir**."
      ]
     },
     {
-     "id": "q04",
-     "olay": "1 sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Bakanlığının bilimsel danışma ve inceleme organı hangisidir?",
+     "id": "k2",
+     "olay": "MEB teşkilatı hangi üç parçadan oluşur?",
      "soru": "",
-     "dogru": "Talim ve Terbiye Kurulu Başkanlığı",
-     "yanlis": "Teftiş Kurulu Başkanlığı",
+     "dogru": "Merkez, taşra, yurt dışı",
+     "yanlis": "Merkez, il, okul",
      "dogruSolda": true,
-     "tabela": "Başlıca Kurullar",
-     "aciklama": "Talim ve Terbiye Kurulu Başkanlığı, Bakanlığın bilimsel danışma ve inceleme organıdır.",
-     "yanlisNeden": "Teftiş Kurulu denetim birimidir.",
-     "anlat": [
-      "**Bakanlığın Görevleri**\n\n• Okul öncesi, ilköğretim, ortaöğretim, özel eğitim, hayat boyu öğrenme ve özel öğretim hizmetlerini yürütmek.\n• Öğretmen ihtiyacını belirlemek, öğretmenlerin **mesleki gelişimini** sağlamak.\n• Yükseköğretimde yurt içi ve yurt dışı burs ve kredi işlemleri ile yurt dışındaki vatandaşların eğitimine ilişkin hizmetleri yürütmek.",
-      "**Başlıca Kurullar**\n\n• **Talim ve Terbiye Kurulu**: Bakanlığın **bilimsel danışma ve inceleme organı** (md. 319); öğretim programlarını ve ders kitaplarını hazırlatır, inceler, **görüşünü Bakana sunar**. Başkanlık olarak örgütlenmiştir\n• **Millî Eğitim Şûrası**: Bakanlığın **en yüksek danışma kurulu**; eğitim sistemini geliştirmek için tavsiye kararları alır. Kararları **tavsiye niteliğindedir**; Bakan onayıyla uygulanabilir"
-     ]
+     "tabela": "Merkez, taşra, yurt dışı",
+     "aciklama": "Teşkilat merkez, taşra ve yurt dışıdır.",
+     "yanlisNeden": "Okul ayrı parça değildir."
     },
     {
-     "id": "q15",
-     "olay": "Millî Eğitim Şûrası, Türk millî eğitim sistemini geliştirmek ve niteliğini yükseltmek amacıyla eğitim ve öğretimle ilgili konuları inceleyerek tavsiyelerde bulunur.",
-     "soru": "Millî Eğitim Şûrası kararlarının niteliği hangisidir?",
-     "dogru": "Tavsiye niteliğindedir; Bakan onayıyla uygulanabilir",
-     "yanlis": "Tavsiye niteliğindedir; TBMM onayıyla kanunlaşır",
-     "dogruSolda": true,
-     "tabela": "Başlıca Kurullar",
-     "aciklama": "Şûra en yüksek danışma kuruludur ama kararları bağlayıcı değildir, tavsiye niteliğindedir; Bakan onayıyla uygulanabilir.",
-     "yanlisNeden": "Makam uyduruldu: Şûra kararları TBMM'ye gitmez."
-    },
-    {
-     "id": "q16",
-     "olay": "1 sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Bakanlığının bilimsel danışma ve inceleme organı hangisidir?",
-     "soru": "",
-     "dogru": "Talim ve Terbiye Kurulu",
-     "yanlis": "Teftiş Kurulu",
-     "dogruSolda": true,
-     "tabela": "Talim ve Terbiye Kurulu",
-     "aciklama": "Şûra danışma kuruludur; Bakanlığın bilimsel danışma ve inceleme organı Talim ve Terbiye Kuruludur.",
-     "yanlisNeden": "Rol karıştırıldı: Teftiş Kurulu denetim birimidir."
-    },
-    {
-     "id": "q18",
-     "olay": "Millî Eğitim Bakanlığının en yüksek danışma kurulu hangisidir?",
-     "soru": "",
-     "dogru": "Millî Eğitim Şûrası",
-     "yanlis": "Yükseköğretim Kurulu",
-     "dogruSolda": true,
-     "tabela": "Millî Eğitim Şûrası",
-     "aciklama": "Şûra en yüksek danışma kuruludur, kararları tavsiye niteliğindedir. Talim ve Terbiye Kurulu bilimsel danışma ve inceleme organıdır."
-    },
-    {
-     "id": "q22",
-     "olay": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Şûrası'nın kararlarının niteliği hangisidir?",
-     "soru": "",
-     "dogru": "Tavsiye niteliğindedir",
-     "yanlis": "Yargı kararı niteliğindedir",
-     "dogruSolda": true,
-     "tabela": "Tavsiye niteliğindedir",
-     "aciklama": "Millî Eğitim Şûrası Bakanlığın en yüksek danışma kuruludur; kararları tavsiye niteliğindedir."
-    },
-    {
-     "id": "q02",
-     "olay": "1 sayılı Cumhurbaşkanlığı Kararnamesi'ne göre rehberlik ve araştırma merkezlerinin yönetimine yönelik çalışmalar Millî Eğitim Bakanlığının aşağıdaki birimlerinden hangisinin görevidir?",
-     "soru": "",
-     "dogru": "Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü",
-     "yanlis": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü",
-     "dogruSolda": true,
-     "tabela": "Başlıca Hizmet Birimleri",
-     "aciklama": "Özel eğitim sınıfları, özel eğitim okulları ve rehberlik ve araştırma merkezlerinin yönetimi Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğünün görevidir.",
-     "yanlisNeden": "ÖDSHGM sınavlarla ilgilenir.",
-     "anlat": [
-      "**Başlıca Hizmet Birimleri**\n\n• **Temel Eğitim Genel Müdürlüğü** (okul öncesi ve ilköğretim), **Ortaöğretim Genel Müdürlüğü**, **Mesleki ve Teknik Eğitim Genel Müdürlüğü**, **Din Öğretimi Genel Müdürlüğü**, **Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü**, **Hayat Boyu Öğrenme Genel Müdürlüğü**, **Özel Öğretim Kurumları Genel Müdürlüğü**, **Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü**, **Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü**, **Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü**, **Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü**."
-     ]
-    },
-    {
-     "id": "q03",
-     "olay": "Bir ilçede yetişkinlere yönelik kursların açılması ve açık öğretim hizmetlerinin planlanması söz konusudur.",
-     "soru": "1 sayılı Cumhurbaşkanlığı Kararnamesi'ne göre yaygın eğitim ve açık öğretim hizmetlerini Millî Eğitim Bakanlığının aşağıdaki birimlerinden hangisi yürütür?",
-     "dogru": "Hayat Boyu Öğrenme Genel Müdürlüğü",
-     "yanlis": "Ortaöğretim Genel Müdürlüğü",
-     "dogruSolda": false,
-     "tabela": "Başlıca Hizmet Birimleri",
-     "aciklama": "Yaygın eğitim ve öğretim ile açık öğretim hizmetlerini Hayat Boyu Öğrenme Genel Müdürlüğü yürütür.",
-     "yanlisNeden": "Ortaöğretim liselerle ilgilenir."
-    }
-   ]
-  },
-  {
-   "id": "y2",
-   "ad": "2. Başlıca Hizmet Birimleri",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q05",
-     "olay": "1 sayılı Cumhurbaşkanlığı Kararnamesi'ne göre imam hatip ortaokulları ve liselerinde hafızlık eğitimine yönelik çalışmalar Millî Eğitim Bakanlığının aşağıdaki birimlerinden hangisinin görevidir?",
-     "soru": "",
-     "dogru": "Din Öğretimi Genel Müdürlüğü",
-     "yanlis": "Özel Öğretim Kurumları Genel Müdürlüğü",
-     "dogruSolda": false,
-     "tabela": "Din Öğretimi Genel Müdürlüğü",
-     "aciklama": "İmam hatip okullarının yönetimi, programları ve hafızlık eğitimine yönelik çalışmalar Din Öğretimi Genel Müdürlüğünün görevidir.",
-     "yanlisNeden": "Özel Öğretim Kurumları özel okullarla ilgilenir."
-    },
-    {
-     "id": "q12",
-     "olay": "1 sayılı Cumhurbaşkanlığı Kararnamesi'ne göre eğitimde yapay zekâ projeleri geliştirmek ve siber güvenlik konusunda strateji oluşturmak Millî Eğitim Bakanlığının aşağıdaki birimlerinden hangisinin görevidir?",
-     "soru": "",
-     "dogru": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü",
-     "yanlis": "Temel Eğitim Genel Müdürlüğü",
-     "dogruSolda": true,
-     "tabela": "Başlıca Hizmet Birimleri",
-     "aciklama": "2024 değişikliğiyle Yenilik ve Eğitim Teknolojileri Genel Müdürlüğüne yapay zekâ projeleri, veriye dayalı analiz sistemleri ve siber güvenlik görevleri verilmiştir.",
-     "yanlisNeden": "Temel Eğitim okul yönetimiyle ilgilenir."
-    },
-    {
-     "id": "q17",
-     "olay": "1 sayılı Cumhurbaşkanlığı Kararnamesi'ne göre okul öncesi eğitim hizmetleri Millî Eğitim Bakanlığının aşağıdaki genel müdürlüklerinden hangisinin görev alanındadır?",
-     "soru": "",
-     "dogru": "Temel Eğitim Genel Müdürlüğü",
-     "yanlis": "Okul Öncesi ve Temel Eğitim Genel Müdürlüğü",
-     "dogruSolda": false,
-     "tabela": "Temel Eğitim Genel Müdürlüğü",
-     "aciklama": "Ayrı bir okul öncesi genel müdürlüğü yoktur; okul öncesi eğitim Temel Eğitim Genel Müdürlüğünün görev alanındadır.",
-     "yanlisNeden": "Ad uyduruldu: Doğru adın başına \"Okul Öncesi\" eklenmiş; böyle bir birim yoktur."
-    },
-    {
-     "id": "q20",
-     "olay": "Halk eğitimi merkezlerindeki yaygın eğitim hizmetlerini yürüten Millî Eğitim Bakanlığı birimi hangisidir?",
-     "soru": "",
-     "dogru": "Hayat Boyu Öğrenme Genel Müdürlüğü",
-     "yanlis": "Ortaöğretim Genel Müdürlüğü",
-     "dogruSolda": true,
-     "tabela": "Başlıca Hizmet Birimleri",
-     "aciklama": "Kurslarda meslek öğretildiği için Mesleki ve Teknik seçilir. Yaygın eğitim, Hayat Boyu Öğrenme Genel Müdürlüğünün alanıdır."
-    },
-    {
-     "id": "q06",
-     "olay": "1 sayılı Cumhurbaşkanlığı Kararnamesi'ne göre öğretmen adaylarının Millî Eğitim Akademisinde hazırlık eğitimine alınmak üzere belirlenmesine yönelik iş ve işlemleri Millî Eğitim Bakanlığının aşağıdaki birimlerinden hangisi yürütür?",
-     "soru": "",
-     "dogru": "Personel Genel Müdürlüğü",
-     "yanlis": "Hayat Boyu Öğrenme Genel Müdürlüğü",
-     "dogruSolda": false,
-     "tabela": "Personel Genel Müdürlüğü",
-     "aciklama": "Bu görev Personel Genel Müdürlüğüne aittir. Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü 2024'te kaldırılmıştır.",
-     "yanlisNeden": "Hayat Boyu Öğrenme yaygın eğitimle ilgilenir.",
-     "anlat": [
-      "**Başlıca Hizmet Birimleri**\n\n• **Danışma ve denetim birimleri:** **Teftiş Kurulu Başkanlığı** (Bakanlık müfettişleri), **Strateji Geliştirme Başkanlığı**, **Hukuk Hizmetleri Genel Müdürlüğü**.\n• **Yardımcı birimler:** **Personel Genel Müdürlüğü**, **Destek Hizmetleri Genel Müdürlüğü**, **İnşaat ve Emlak Genel Müdürlüğü**, **Bilgi İşlem Genel Müdürlüğü**, Basın ve Halkla İlişkiler Müşavirliği, Özel Kalem."
-     ]
-    },
-    {
-     "id": "q08",
-     "olay": "1 sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Bakanlığına yapılan bilgi edinme başvurularının sonuçlandırılması için gerekli tedbirleri almak aşağıdaki birimlerden hangisinin görevidir?",
-     "soru": "",
-     "dogru": "Basın ve Halkla İlişkiler Müşavirliği",
-     "yanlis": "Hukuk Hizmetleri Genel Müdürlüğü",
-     "dogruSolda": true,
-     "tabela": "Başlıca Hizmet Birimleri",
-     "aciklama": "4982 sayılı Kanun'a göre yapılacak bilgi edinme başvurularını sonuçlandırmak üzere tedbir almak Basın ve Halkla İlişkiler Müşavirliğinin görevidir.",
-     "yanlisNeden": "Hukuk Hizmetleri dava ve hukuki görüş işlerini yürütür."
-    },
-    {
-     "id": "q09",
-     "olay": "1 sayılı Cumhurbaşkanlığı Kararnamesi'ne göre ders kitaplarını, ders ve laboratuvar araç-gereçlerini temin etmek Millî Eğitim Bakanlığının aşağıdaki birimlerinden hangisinin görevidir?",
-     "soru": "",
-     "dogru": "Destek Hizmetleri Genel Müdürlüğü",
-     "yanlis": "İnşaat ve Emlak Genel Müdürlüğü",
-     "dogruSolda": true,
-     "tabela": "Başlıca Hizmet Birimleri",
-     "aciklama": "Ders kitaplarını, kaynak ve yardımcı eğitim dokümanlarını, ders ve laboratuvar araç-gereçlerini temin etmek Destek Hizmetleri Genel Müdürlüğünün görevidir.",
-     "yanlisNeden": "İnşaat ve Emlak okul binalarıyla ilgilenir."
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Başlıca Hizmet Birimleri (2)",
-   "alt": "Eski Bilgi Tuzakları",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q10",
-     "olay": "Emekliliğe hak kazanan bir öğretmen, eğitim-öğretimin aksamaması için emeklilik işlemlerinin belirli aylarda yapıldığını öğrenmiştir.",
-     "soru": "Öğretmenlerin emeklilik işlemleri esas olarak aşağıdaki aylardan hangilerinde yapılır?",
-     "dogru": "Haziran ve Temmuz",
-     "yanlis": "Yılın her ayında",
-     "dogruSolda": false,
-     "tabela": "Haziran ve Temmuz",
-     "aciklama": "Öğretmenlerin emeklilik işlemleri Haziran ve Temmuz ayları içinde yapılır. Diğer aylarda emeklilik, ilde o branşta öğretmen fazlası olmasına ve Bakanlığın uygun görmesine bağlıdır.",
-     "yanlisNeden": "Her ay serbest değildir.",
-     "anlat": [
-      "**Başlıca Hizmet Birimleri**\n\n**Taşra teşkilatı** Bakanlığın taşra teşkilatı **il ve ilçe millî eğitim müdürlükleri**nden oluşur. Okullar, taşra teşkilatına bağlı **eğitim kurumları**dır; okul müdürü okulun **en üst yöneticisi**dir.\n• Öğretmenlerin **emeklilik işlemleri** esas olarak **Haziran ve Temmuz** aylarında yapılır."
-     ]
-    },
-    {
-     "id": "q11",
-     "olay": "1 sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Bakanlığı taşra teşkilatıyla ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Her ilde ve ilçede bir millî eğitim müdürlüğü kurulur",
-     "yanlis": "Yalnız illerde millî eğitim müdürlüğü kurulur",
-     "dogruSolda": true,
-     "tabela": "Başlıca Hizmet Birimleri",
-     "aciklama": "Her ilde ve ilçede bir millî eğitim müdürlüğü kurulur. İlçe millî eğitim müdürlükleri görevlerini yürütürken il millî eğitim müdürlüklerine karşı da sorumludur.",
-     "yanlisNeden": "İlçelerde de müdürlük kurulur."
-    },
-    {
-     "id": "q21",
-     "olay": "Millî Eğitim Bakanlığının taşra teşkilatı hangisinden oluşur?",
+     "id": "k3",
+     "olay": "MEB'in taşra teşkilatı nelerden oluşur?",
      "soru": "",
      "dogru": "İl ve ilçe millî eğitim müdürlükleri",
      "yanlis": "Bölge müdürlükleri",
      "dogruSolda": false,
-     "tabela": "Başlıca Hizmet Birimleri",
-     "aciklama": "Taşra teşkilatı il ve ilçe millî eğitim müdürlüklerinden oluşur; okullar bunlara bağlı eğitim kurumlarıdır."
+     "tabela": "İl ve ilçe millî eğitim",
+     "aciklama": "Taşra il ve ilçe MEM'lerdir.",
+     "yanlisNeden": "Bölge müdürlüğü yoktur."
     },
     {
-     "id": "q13",
-     "olay": "1 sayılı Cumhurbaşkanlığı Kararnamesi'ne göre hangisi Millî Eğitim Bakanlığının görevlerinden biri değildir?",
+     "id": "k4",
+     "olay": "Okulun en üst yöneticisi kimdir?",
+     "soru": "",
+     "dogru": "Okul müdürü",
+     "yanlis": "İlçe millî eğitim müdürü",
+     "dogruSolda": true,
+     "tabela": "Okul müdürü",
+     "aciklama": "Okulda en üst yönetici müdürdür.",
+     "yanlisNeden": "İlçe MEM taşra yöneticisidir."
+    }
+   ]
+  },
+  {
+   "id": "gorev",
+   "ad": "Bakanlığın görevleri yolu",
+   "alt": "Planla, programla, uygula, denetle",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "g1",
+     "olay": "Hangisi MEB'in görevlerinden değildir?",
      "soru": "",
      "dogru": "Üniversite kurmak ve rektör atamak",
-     "yanlis": "Öğretmenlerin mesleki gelişimini sağlamak",
-     "dogruSolda": true,
-     "tabela": "Başlıca Hizmet Birimleri",
-     "aciklama": "MEB yükseköğretim kurumları dışındaki eğitim kurumlarını açar ve denetler. Üniversite kurmak ve rektör atamak Bakanlığın görevi değildir.",
-     "yanlisNeden": "Öğretmenlerin mesleki gelişimi görevidir.",
-     "anlat": [
-      "**Başlıca Hizmet Birimleri**\n\n• MEB yükseköğretim kurumları **dışındaki** eğitim kurumlarını açar ve denetler; **üniversite kurmak ve rektör atamak** Bakanlığın görevi değildir."
-     ]
-    },
-    {
-     "id": "q01",
-     "olay": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Bakanlığı aşağıdaki teşkilatlardan hangilerinden oluşur?",
-     "soru": "",
-     "dogru": "Merkez, taşra ve yurt dışı",
-     "yanlis": "Merkez ve taşra",
-     "dogruSolda": true,
-     "tabela": "Merkez, taşra ve yurt dışı",
-     "aciklama": "Millî Eğitim Bakanlığı merkez, taşra ve yurt dışı teşkilatından oluşur.",
-     "yanlisNeden": "Yurt dışı teşkilatı eksik.",
-     "anlat": [
-      "**Eski Bilgi Tuzakları**\n\n• **Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü** 28 Aralık 2024'te **kapatıldı**; öğretmen yetiştirme işi **Millî Eğitim Akademisi**ndedir. Eski kaynaklardaki listede hâlâ görünür.\n• Talim ve Terbiye Kurulu eskiden \"danışma ve **karar** organı\" diye geçerdi; bugünkü metin \"danışma ve **inceleme** organı\"dır.\n• **Teşkilat üç parçadır (md. 302):** merkez, taşra, yurt dışı."
-     ]
-    },
-    {
-     "id": "q07",
-     "olay": "1 sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Bakanlığı Teftiş Kurulu Başkanlığıyla ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Bakanın emri veya onayı üzerine görev yapar ve görev merkezi Ankara'dır.",
-     "yanlis": "Yalnız valinin emriyle denetim yapar",
-     "dogruSolda": true,
-     "tabela": "Eski Bilgi Tuzakları",
-     "aciklama": "Teftiş Kurulu Başkanlığı Bakanın emri veya onayı üzerine rehberlik, denetim, inceleme ve soruşturma yapar; görev merkezi Ankara'dır.",
-     "yanlisNeden": "Valinin emriyle çalışmaz; ildeki denetim maarif müfettişleriyle yapılır."
-    },
-    {
-     "id": "q19",
-     "olay": "Öğretim programlarını, ders kitaplarını ve programa ilişkin görüşleri inceleyip Bakana sunan birim hangisidir?",
-     "soru": "",
-     "dogru": "Talim ve Terbiye Kurulu",
-     "yanlis": "Millî Eğitim Şûrası",
-     "dogruSolda": true,
-     "tabela": "Talim ve Terbiye Kurulu",
-     "aciklama": "Program ve kitap incelemesi Talim ve Terbiye Kurulu'nundur; Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü ise 2024'te kapatıldı."
-    },
-    {
-     "id": "q23",
-     "olay": "Hangisi bugün Millî Eğitim Bakanlığının hizmet birimleri arasında yer almaz?",
-     "soru": "",
-     "dogru": "Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü",
-     "yanlis": "Destek Hizmetleri Genel Müdürlüğü",
+     "yanlis": "Ders kitaplarını belirlemek",
      "dogruSolda": false,
-     "tabela": "Eski Bilgi Tuzakları",
-     "aciklama": "Eski kaynaklarda hâlâ yazdığı için var sanılır. Bu genel müdürlük 28 Aralık 2024'te kapatıldı; görevi Millî Eğitim Akademisine geçti.",
-     "yanlisNeden": "Vardır: Ders kitabı temini gibi işler.",
+     "tabela": "Üniversite kurmak ve rektör",
+     "aciklama": "Üniversite ve rektör MEB'in işi değildir.",
+     "yanlisNeden": "Ders kitabı MEB'in görevidir.",
      "anlat": [
-      "**Eski Bilgi Tuzakları**\n\n• **Çalışma grupları (md. 329):** Bakanlık; başka kurumların, sivil toplumun ve uzmanların katılımıyla **geçici** çalışma grupları kurabilir."
+      "• Eğitim ve öğretim hizmetlerini **Türk millî eğitiminin amaç ve ilkelerine** uygun **planlamak, programlamak, uygulamak ve denetlemek**.\n• **Öğretim programlarını** hazırlamak, geliştirmek, onaylamak; **ders kitaplarını** belirlemek.\n• Okul öncesi, ilköğretim, ortaöğretim, özel eğitim, hayat boyu öğrenme ve özel öğretim hizmetlerini yürütmek.\n• Öğretmen ihtiyacını belirlemek, öğretmenlerin **mesleki gelişimini** sağlamak.\n• Yükseköğretimde yurt içi ve yurt dışı **burs ve kredi** işlemleri ile **yurt dışındaki vatandaşların eğitimi**.\n\n• MEB yükseköğretim kurumları **dışındaki** eğitim kurumlarını açar ve denetler; **üniversite kurmak ve rektör atamak** MEB'in görevi **değildir**.\n• Öğretmenlerin **emeklilik işlemleri** esas olarak **Haziran ve Temmuz** aylarında yapılır."
      ]
+    },
+    {
+     "id": "g2",
+     "olay": "Öğretim programlarını onaylamak kimin görevidir?",
+     "soru": "",
+     "dogru": "MEB",
+     "yanlis": "YÖK",
+     "dogruSolda": true,
+     "tabela": "MEB",
+     "aciklama": "Programları MEB onaylar.",
+     "yanlisNeden": "YÖK yükseköğretimdir."
+    },
+    {
+     "id": "g3",
+     "olay": "Yükseköğretimde burs ve kredi işlemleri MEB'in görevleri arasında mıdır?",
+     "soru": "",
+     "dogru": "Evet",
+     "yanlis": "Hayır, YÖK'ündür",
+     "dogruSolda": false,
+     "tabela": "Evet",
+     "aciklama": "Burs ve kredi işlemleri MEB'in görevlerindendir.",
+     "yanlisNeden": "YÖK değildir."
+    },
+    {
+     "id": "g4",
+     "olay": "Öğretmenlerin emeklilik işlemleri esas olarak hangi aylarda yapılır?",
+     "soru": "",
+     "dogru": "Haziran ve Temmuz",
+     "yanlis": "Ocak ve Şubat",
+     "dogruSolda": true,
+     "tabela": "Haziran ve Temmuz",
+     "aciklama": "Emeklilik Haziran-Temmuz'dadır.",
+     "yanlisNeden": "Ocak-Şubat yanlıştır."
+    },
+    {
+     "id": "g5",
+     "olay": "MEB hangi eğitim kurumlarını açar ve denetler?",
+     "soru": "",
+     "dogru": "Yükseköğretim dışındakileri",
+     "yanlis": "Üniversiteler dahil hepsini",
+     "dogruSolda": false,
+     "tabela": "Yükseköğretim dışındakileri",
+     "aciklama": "MEB yükseköğretim dışını açar.",
+     "yanlisNeden": "Üniversite dahil değildir."
+    },
+    {
+     "id": "g6",
+     "olay": "Öğretmenlerin mesleki gelişimini sağlamak kimin görevidir?",
+     "soru": "",
+     "dogru": "MEB",
+     "yanlis": "Sendikalar",
+     "dogruSolda": true,
+     "tabela": "MEB",
+     "aciklama": "Mesleki gelişim MEB'in görevidir.",
+     "yanlisNeden": "Sendika değildir."
+    }
+   ]
+  },
+  {
+   "id": "kurul",
+   "ad": "Kurullar ve birimler yolu",
+   "alt": "Talim ve Terbiye, Şûra",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "r1",
+     "olay": "Talim ve Terbiye Kurulu bugün nasıl tanımlanır?",
+     "soru": "",
+     "dogru": "Bilimsel danışma ve inceleme organı",
+     "yanlis": "Danışma ve karar organı",
+     "dogruSolda": true,
+     "tabela": "Bilimsel danışma",
+     "aciklama": "Bugünkü metin \"inceleme\"dir.",
+     "yanlisNeden": "\"Karar organı\" eski metindir.",
+     "anlat": [
+      "• **Talim ve Terbiye Kurulu:** Bakanlığın **bilimsel danışma ve inceleme organı** (md. 319); öğretim programlarını ve ders kitaplarını hazırlatır, inceler, **görüşünü Bakana sunar**. **Başkanlık** olarak örgütlenmiştir.\n• **Millî Eğitim Şûrası:** Bakanlığın **en yüksek danışma kurulu**; kararları **tavsiye niteliğindedir**, **Bakan onayıyla** uygulanabilir.\n• **Çalışma grupları (md. 329):** başka kurumlar, sivil toplum ve uzmanlarla **geçici** çalışma grupları kurulabilir.",
+      "**Hizmet birimleri:** **Temel Eğitim** (okul öncesi ve ilköğretim), **Ortaöğretim**, **Mesleki ve Teknik Eğitim**, **Din Öğretimi**, **Özel Eğitim ve Rehberlik Hizmetleri**, **Hayat Boyu Öğrenme**, **Özel Öğretim Kurumları**, **Ölçme, Değerlendirme ve Sınav Hizmetleri**, **Yenilik ve Eğitim Teknolojileri**, **Yükseköğretim ve Yurt Dışı Eğitim**, **Avrupa Birliği ve Dış İlişkiler** genel müdürlükleri.\n\n**Danışma ve denetim:** **Teftiş Kurulu Başkanlığı** (Bakanlık müfettişleri), **Strateji Geliştirme Başkanlığı**, **Hukuk Hizmetleri Genel Müdürlüğü**.\n\n**Yardımcı birimler:** **Personel**, **Destek Hizmetleri**, **İnşaat ve Emlak**, **Bilgi İşlem** genel müdürlükleri, Basın ve Halkla İlişkiler Müşavirliği, Özel Kalem."
+     ]
+    },
+    {
+     "id": "r2",
+     "olay": "Bakanlığın en yüksek danışma kurulu hangisidir?",
+     "soru": "",
+     "dogru": "Millî Eğitim Şûrası",
+     "yanlis": "Talim ve Terbiye Kurulu",
+     "dogruSolda": false,
+     "tabela": "Millî Eğitim Şûrası",
+     "aciklama": "En yüksek danışma kurulu Şûra'dır.",
+     "yanlisNeden": "TTK bilimsel danışma ve inceleme organıdır."
+    },
+    {
+     "id": "r3",
+     "olay": "Millî Eğitim Şûrası kararları nasıldır?",
+     "soru": "",
+     "dogru": "Tavsiye niteliğinde, Bakan onayıyla uygulanır",
+     "yanlis": "Bağlayıcıdır",
+     "dogruSolda": true,
+     "tabela": "Tavsiye niteliğinde, Bakan",
+     "aciklama": "Şûra kararları tavsiyedir.",
+     "yanlisNeden": "Bağlayıcı değildir."
+    },
+    {
+     "id": "r4",
+     "olay": "Talim ve Terbiye Kurulu görüşünü kime sunar?",
+     "soru": "",
+     "dogru": "Bakana",
+     "yanlis": "Cumhurbaşkanına",
+     "dogruSolda": false,
+     "tabela": "Bakana",
+     "aciklama": "TTK görüşünü Bakana sunar.",
+     "yanlisNeden": "Cumhurbaşkanına değildir."
+    },
+    {
+     "id": "r5",
+     "olay": "Okul öncesi ve ilköğretim hangi genel müdürlüğe bağlıdır?",
+     "soru": "",
+     "dogru": "Temel Eğitim Genel Müdürlüğü",
+     "yanlis": "Ortaöğretim Genel Müdürlüğü",
+     "dogruSolda": true,
+     "tabela": "Temel Eğitim Genel Müdürlüğü",
+     "aciklama": "Okul öncesi ve ilköğretim Temel Eğitim'dedir.",
+     "yanlisNeden": "Ortaöğretim liselerdir."
+    },
+    {
+     "id": "r6",
+     "olay": "Bakanlık müfettişleri hangi birimdedir?",
+     "soru": "",
+     "dogru": "Teftiş Kurulu Başkanlığı",
+     "yanlis": "Strateji Geliştirme Başkanlığı",
+     "dogruSolda": false,
+     "tabela": "Teftiş Kurulu Başkanlığı",
+     "aciklama": "Müfettişler Teftiş Kurulundadır.",
+     "yanlisNeden": "Strateji bütçe ve plandır."
+    },
+    {
+     "id": "r7",
+     "olay": "Hangisi yardımcı birimdir?",
+     "soru": "",
+     "dogru": "Personel Genel Müdürlüğü",
+     "yanlis": "Ortaöğretim Genel Müdürlüğü",
+     "dogruSolda": true,
+     "tabela": "Personel Genel Müdürlüğü",
+     "aciklama": "Personel yardımcı birimdir.",
+     "yanlisNeden": "Ortaöğretim hizmet birimidir."
+    },
+    {
+     "id": "r8",
+     "olay": "Rehberlik hizmetleri hangi genel müdürlüktedir?",
+     "soru": "",
+     "dogru": "Özel Eğitim ve Rehberlik Hizmetleri",
+     "yanlis": "Hayat Boyu Öğrenme",
+     "dogruSolda": false,
+     "tabela": "Özel Eğitim ve Rehberlik",
+     "aciklama": "Rehberlik Özel Eğitim ve Rehberlik'tedir.",
+     "yanlisNeden": "HBÖ yetişkin eğitimidir."
+    },
+    {
+     "id": "r9",
+     "olay": "Merkezî sınavları hangi genel müdürlük yürütür?",
+     "soru": "",
+     "dogru": "Ölçme, Değerlendirme ve Sınav Hizmetleri",
+     "yanlis": "Yenilik ve Eğitim Teknolojileri",
+     "dogruSolda": true,
+     "tabela": "Ölçme, Değerlendirme",
+     "aciklama": "Sınavlar ÖDSHGM'dedir.",
+     "yanlisNeden": "YEĞİTEK teknolojidir."
+    },
+    {
+     "id": "r10",
+     "olay": "Strateji Geliştirme Başkanlığı hangi gruptadır?",
+     "soru": "",
+     "dogru": "Danışma ve denetim birimleri",
+     "yanlis": "Hizmet birimleri",
+     "dogruSolda": true,
+     "tabela": "Danışma ve denetim birimleri",
+     "aciklama": "Strateji danışma ve denetim birimidir.",
+     "yanlisNeden": "Hizmet birimi değildir."
+    },
+    {
+     "id": "r11",
+     "olay": "MEB başka kurumlarla nasıl çalışma grubu kurabilir?",
+     "soru": "",
+     "dogru": "Geçici çalışma grupları",
+     "yanlis": "Sürekli kurullar",
+     "dogruSolda": false,
+     "tabela": "Geçici çalışma grupları",
+     "aciklama": "Md. 329 geçici çalışma gruplarıdır.",
+     "yanlisNeden": "Sürekli kurul değildir."
+    },
+    {
+     "id": "r12",
+     "olay": "Okul binaları hangi genel müdürlüğün işidir?",
+     "soru": "",
+     "dogru": "İnşaat ve Emlak Genel Müdürlüğü",
+     "yanlis": "Destek Hizmetleri Genel Müdürlüğü",
+     "dogruSolda": true,
+     "tabela": "İnşaat ve Emlak Genel",
+     "aciklama": "Bina İnşaat ve Emlak'tadır.",
+     "yanlisNeden": "Destek Hizmetleri başka işlerdir."
+    },
+    {
+     "id": "r13",
+     "olay": "Yurt dışı eğitim hangi genel müdürlüktedir?",
+     "soru": "",
+     "dogru": "Yükseköğretim ve Yurt Dışı Eğitim",
+     "yanlis": "Avrupa Birliği ve Dış İlişkiler",
+     "dogruSolda": false,
+     "tabela": "Yükseköğretim ve Yurt Dışı",
+     "aciklama": "Yurt dışı eğitim YYEGM'dedir.",
+     "yanlisNeden": "AB ve Dış İlişkiler uluslararası ilişkilerdir."
+    }
+   ]
+  },
+  {
+   "id": "eski",
+   "ad": "Eski bilgi tuzakları yolu",
+   "alt": "Kapatılan genel müdürlük",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "t1",
+     "olay": "Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü bugün var mı?",
+     "soru": "",
+     "dogru": "Hayır, 28 Aralık 2024'te kapatıldı",
+     "yanlis": "Evet",
+     "dogruSolda": true,
+     "tabela": "Hayır, 28 Aralık 2024'te",
+     "aciklama": "Bu genel müdürlük kapatıldı.",
+     "yanlisNeden": "Eski listeler tuzaktır.",
+     "anlat": [
+      "• **Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü** **28 Aralık 2024**'te **kapatıldı**; öğretmen yetiştirme işi **Millî Eğitim Akademisi**'ndedir. Eski kaynaklarda hâlâ görünür.\n• Talim ve Terbiye Kurulu eskiden \"danışma ve **karar** organı\" diye geçerdi; bugün \"danışma ve **inceleme** organı\"."
+     ]
+    },
+    {
+     "id": "t2",
+     "olay": "Öğretmen yetiştirme işi bugün kimdedir?",
+     "soru": "",
+     "dogru": "Millî Eğitim Akademisi",
+     "yanlis": "Personel Genel Müdürlüğü",
+     "dogruSolda": false,
+     "tabela": "Millî Eğitim Akademisi",
+     "aciklama": "Öğretmen yetiştirme Akademidedir.",
+     "yanlisNeden": "Personel GM özlük işleridir."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Bir kaynakta \"Talim ve Terbiye Kurulu, Bakanlığın karar organıdır\" yazıyor.",
+   "soru": "Bu ifade güncel mi?",
+   "dogru": "Hayır, bugün danışma ve inceleme organıdır",
+   "yanlis": "Evet",
+   "dogruSolda": true,
+   "tabela": "Hayır, bugün danışma",
+   "aciklama": "\"Karar organı\" eski metindir.",
+   "yanlisNeden": "Güncel metin \"inceleme\" der."
+  },
+  {
+   "id": "x2",
+   "olay": "Millî Eğitim Şûrası bir karar aldı.",
+   "soru": "Bu karar okullarda hemen uygulanır mı?",
+   "dogru": "Hayır, tavsiye niteliğindedir; Bakan onayıyla uygulanır",
+   "yanlis": "Evet, bağlayıcıdır",
+   "dogruSolda": false,
+   "tabela": "Hayır, tavsiye",
+   "aciklama": "Şûra kararları tavsiyedir.",
+   "yanlisNeden": "Bağlayıcılık yoktur."
+  },
+  {
+   "id": "x3",
+   "olay": "Bir müdür adayı \"Hayat boyu öğrenme kursları Ortaöğretim Genel Müdürlüğüne bağlıdır\" dedi.",
+   "soru": "Doğru mu?",
+   "dogru": "Hayır, Hayat Boyu Öğrenme Genel Müdürlüğüne bağlıdır",
+   "yanlis": "Evet",
+   "dogruSolda": true,
+   "tabela": "Hayır, Hayat Boyu Öğrenme",
+   "aciklama": "Yetişkin eğitimi HBÖ'dedir.",
+   "yanlisNeden": "Ortaöğretim liselerdir."
+  },
+  {
+   "id": "x4",
+   "olay": "Bir il millî eğitim müdürlüğü hangi teşkilattadır?",
+   "soru": "",
+   "dogru": "Taşra teşkilatı",
+   "yanlis": "Merkez teşkilatı",
+   "dogruSolda": false,
+   "tabela": "Taşra teşkilatı",
+   "aciklama": "İl MEM taşradadır.",
+   "yanlisNeden": "Merkez Ankara'daki birimlerdir."
+  },
   {
    "id": "e-udor8q",
    "olay": "MEB'in görev ve teşkilatı bugün hangi düzenlemededir?",

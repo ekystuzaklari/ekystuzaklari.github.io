@@ -1,324 +1,539 @@
 {
  "konu": "mev-b9",
  "ad": "Öğretmenlik Mesleği Kanunu (7528)",
- "alt": "14 anlatım, 24 çatal.",
+ "alt": "7528 sayılı Öğretmenlik Mesleği Kanunu: Akademi, öğretmen olma yolu, kariyer basamakları, yönetici görevlendirme, disiplin, şiddet.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Kanunun yeri",
-   "alt": "Öğretmen olma yolu, Kariyer basamakları (md. 20)",
+   "id": "kisa",
+   "ad": "Kısa yol: dört basamak, dört yıl",
+   "alt": "7528",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q11",
-     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre öğretmen adaylarına verilecek hazırlık eğitimi aşağıdaki kurumlardan hangisi tarafından verilir?",
+     "id": "k1",
+     "olay": "7528 sayılı Kanun hangi tarihte Resmî Gazete'de yayımlandı?",
+     "soru": "",
+     "dogru": "18 Ekim 2024",
+     "yanlis": "10 Ekim 2024",
+     "dogruSolda": false,
+     "tabela": "18 Ekim 2024",
+     "aciklama": "Yayım 18 Ekim 2024'tür.",
+     "yanlisNeden": "10 Ekim kabul tarihidir.",
+     "anlat": [
+      "Öğretmenlik kariyeri **aday, öğretmen, uzman öğretmen ve başöğretmen** basamaklarından oluşur; yönetici görev süresi **4 ders yılı**dır.\n\n**7528 sayılı Öğretmenlik Mesleği Kanunu** 10 Ekim 2024'te kabul edildi, **18 Ekim 2024** Resmî Gazete'de yayımlandı. Öğretmenlerin **seçilmesi, yetiştirilmesi, kariyeri**, **yönetici görevlendirme** ve **Millî Eğitim Akademisi**'ni düzenler.\n\n1739'un öğretmenlikle ilgili **43. ve 45.** maddeleri 2022'de kaldırılmıştı; 2022 tarihli **7354** sayılı Öğretmenlik Meslek Kanunu da bu kanunla yürürlükten kalktı."
+     ]
+    },
+    {
+     "id": "k2",
+     "olay": "7528 ile yürürlükten kalkan kanun hangisidir?",
+     "soru": "",
+     "dogru": "7354 sayılı Öğretmenlik Meslek Kanunu",
+     "yanlis": "1739 sayılı Kanun",
+     "dogruSolda": true,
+     "tabela": "7354 sayılı Öğretmenlik",
+     "aciklama": "7354 kalktı.",
+     "yanlisNeden": "1739 yürürlüktedir."
+    },
+    {
+     "id": "k3",
+     "olay": "Yönetici görev süresi kaç ders yılıdır?",
+     "soru": "",
+     "dogru": "4 ders yılı",
+     "yanlis": "8 ders yılı",
+     "dogruSolda": false,
+     "tabela": "4 ders yılı",
+     "aciklama": "Görev süresi 4 ders yılıdır.",
+     "yanlisNeden": "8 aynı okulda üst sınırdır."
+    },
+    {
+     "id": "k4",
+     "olay": "1739'un öğretmenlikle ilgili hangi maddeleri 2022'de kaldırılmıştı?",
+     "soru": "",
+     "dogru": "43. ve 45. maddeler",
+     "yanlis": "2. ve 3. maddeler",
+     "dogruSolda": true,
+     "tabela": "43. ve 45. maddeler",
+     "aciklama": "Öğretmenlik maddeleri 43 ve 45'tir.",
+     "yanlisNeden": "2 ve 3 amaçlardır."
+    }
+   ]
+  },
+  {
+   "id": "yol",
+   "ad": "Öğretmen olma yolu",
+   "alt": "Akademiden kadroya",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "o1",
+     "olay": "7528'e göre öğretmenlik nasıl bir meslektir?",
+     "soru": "",
+     "dogru": "Özel bir ihtisas mesleği",
+     "yanlis": "Genel idari hizmet",
+     "dogruSolda": false,
+     "tabela": "Özel bir ihtisas mesleği",
+     "aciklama": "Öğretmenlik özel ihtisas mesleğidir.",
+     "yanlisNeden": "Genel idari hizmet değildir.",
+     "anlat": [
+      "**Öğretmenlik (md. 7):** **genel kültür, özel alan eğitimi ve öğretmenlik meslek bilgisi** bakımından hazırlık gerektiren **özel bir ihtisas mesleği**.\n\n• **Hazırlık eğitimi (md. 8):** **Millî Eğitim Akademisi** verir; **4 dönem** (mezun olunan programa göre **3 dönem** olabilir).\n• **Başarı (md. 10):** her teorik dersten **100 üzerinden 60** ve üzeri.\n• **Sözleşmeli öğretmenlik (md. 15):** hazırlık eğitimini başaranlar **657 md. 4/B** kapsamında sözleşmeli öğretmen olur.\n• **Kadroya geçiş (md. 16):** **3 yıllık** çalışmayı tamamlayan, isterse görev yaptığı yerde kadroya atanır.\n• Kadroya atanan **1 yıl** yer değiştiremez (mazeret hariç).\n\nSakın düşme: hazırlık eğitimini üniversite ya da il MEM değil, **Millî Eğitim Akademisi** verir; Akademi **Bakanlığa bağlıdır**."
+     ]
+    },
+    {
+     "id": "o2",
+     "olay": "Öğretmenlik hangi üç hazırlığı gerektirir?",
+     "soru": "",
+     "dogru": "Genel kültür, özel alan eğitimi, öğretmenlik meslek bilgisi",
+     "yanlis": "Genel kültür, yabancı dil, bilişim",
+     "dogruSolda": true,
+     "tabela": "Genel kültür, özel alan",
+     "aciklama": "Üç hazırlık bunlardır.",
+     "yanlisNeden": "Yabancı dil ve bilişim sayılmaz."
+    },
+    {
+     "id": "o3",
+     "olay": "Hazırlık eğitimini kim verir?",
      "soru": "",
      "dogru": "Millî Eğitim Akademisi",
-     "yanlis": "İl millî eğitim müdürlükleri",
+     "yanlis": "Eğitim fakülteleri",
      "dogruSolda": false,
      "tabela": "Millî Eğitim Akademisi",
-     "aciklama": "Hazırlık eğitimini Bakanlığa bağlı Millî Eğitim Akademisi verir. Süresi 4 dönemdir; mezun olunan programa göre 3 dönem olabilir.",
-     "yanlisNeden": "İl müdürlükleri hazırlık eğitimi vermez.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Öğretmenlik kariyeri aday, öğretmen, uzman öğretmen ve başöğretmen basamaklarından oluşur; yönetici görev süresi 4 ders yılıdır.",
-      "**Kanunun yeri**\n\n7528 sayılı Öğretmenlik Mesleği Kanunu 10 Ekim 2024'te kabul edildi, **18 Ekim 2024** tarihli Resmî Gazete'de yayımlandı. Öğretmenlerin seçilmesini, yetiştirilmesini, kariyerini, yönetici görevlendirmeyi ve **Millî Eğitim Akademisini** düzenler. 1739'un öğretmenlikle ilgili 43. ve 45. maddeleri 2022'de kaldırılmıştı; 2022 tarihli 7354 sayılı Öğretmenlik Meslek Kanunu da bu kanunla yürürlükten kalktı.",
-      "**Kanunun yeri**\n\nÖğretmenlik (md. 7); **genel kültür, özel alan eğitimi ve öğretmenlik meslek bilgisi** bakımından hazırlığı gerektiren **özel bir ihtisas mesleğidir**.",
-      "**Öğretmen olma yolu**\n\n• **Hazırlık eğitimi (md. 8)**: **Millî Eğitim Akademisi** verir; süresi **4 dönem** (mezun olunan programa göre 3 dönem olabilir)\n• **Başarı (md. 10)**: Her teorik dersten not ortalaması **100 üzerinden 60** ve üzeri\n• **Sözleşmeli öğretmenlik (md. 15)**: Hazırlık eğitimini başaranlar 657 md. 4/B kapsamında sözleşmeli öğretmen olur"
-     ]
+     "aciklama": "Hazırlığı Akademi verir.",
+     "yanlisNeden": "Fakülte tuzaktır."
     },
     {
-     "id": "q10",
-     "olay": "Sözleşmeli olarak göreve başlayan bir öğretmen, kadroya geçmek istemektedir.",
-     "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre sözleşmeli öğretmenlerin, talepleri hâlinde öğretmen kadrolarına atanabilmesi için tamamlamaları gereken çalışma süresi hangisidir?",
-     "dogru": "3",
-     "yanlis": "1",
+     "id": "o4",
+     "olay": "Hazırlık eğitimi kaç dönemdir?",
+     "soru": "",
+     "dogru": "4 dönem (programa göre 3 olabilir)",
+     "yanlis": "2 dönem",
      "dogruSolda": true,
-     "tabela": "3",
-     "aciklama": "Üç yıllık çalışma süresini tamamlayan sözleşmeli öğretmenler, talep ederse görev yaptıkları yerde kadroya atanır. Kadroya geçenler mazeret dışında 1 yıl yer değiştiremez.",
-     "yanlisNeden": "1 yıl değil.",
-     "anlat": [
-      "**Öğretmen olma yolu**\n\n• **Kadroya geçiş (md. 16)**: **3 yıllık** çalışmayı tamamlayan sözleşmeli öğretmen, isterse görev yaptığı yerde kadroya atanır\n• **Kadro sonrası**: Kadroya atanan **1 yıl** yer değiştiremez (mazeret hariç)\nSakın düşme: Hazırlık eğitimini üniversite ya da il millî eğitim müdürlüğü değil, **Millî Eğitim Akademisi** verir. Akademi Bakanlığa bağlıdır."
-     ]
+     "tabela": "4 dönem (programa göre 3",
+     "aciklama": "Hazırlık 4 dönemdir.",
+     "yanlisNeden": "2 dönem yanlıştır."
     },
     {
-     "id": "q14",
-     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre sözleşmeli öğretmenin talebi hâlinde kadroya atanabilmesi için tamamlaması gereken çalışma süresi hangisidir?",
+     "id": "o5",
+     "olay": "Hazırlık eğitiminde başarı için her teorik dersten en az kaç alınmalıdır?",
+     "soru": "",
+     "dogru": "100 üzerinden 60",
+     "yanlis": "100 üzerinden 70",
+     "dogruSolda": false,
+     "tabela": "100 üzerinden 60",
+     "aciklama": "Başarı 60'tır.",
+     "yanlisNeden": "70 yanlıştır."
+    },
+    {
+     "id": "o6",
+     "olay": "Hazırlık eğitimini başaranlar hangi statüde öğretmen olur?",
+     "soru": "",
+     "dogru": "4/B sözleşmeli",
+     "yanlis": "4/A kadrolu",
+     "dogruSolda": true,
+     "tabela": "4/B sözleşmeli",
+     "aciklama": "İlk statü sözleşmelidir.",
+     "yanlisNeden": "Kadro 3 yıl sonradır."
+    },
+    {
+     "id": "o7",
+     "olay": "Sözleşmeli öğretmen kaç yıl sonra kadroya geçebilir?",
      "soru": "",
      "dogru": "3 yıl",
-     "yanlis": "2 yıl",
-     "dogruSolda": true,
+     "yanlis": "4 yıl",
+     "dogruSolda": false,
      "tabela": "3 yıl",
-     "aciklama": "Kadroya geçiş 3 yıl sonradır; kadroya geçen 1 yıl yer değiştiremez. İki sayı birbirine karıştırılır.",
-     "yanlisNeden": "Sayı değiştirildi: 3 yerine 2 yazılmış."
+     "aciklama": "Kadro 3 yıllık çalışmadan sonradır.",
+     "yanlisNeden": "4 yıl yanlıştır."
     },
     {
-     "id": "q23",
-     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre sözleşmeli öğretmenlikten kadroya geçen bir öğretmenin yer değiştirme talebinde bulunamayacağı süre hangisidir?",
+     "id": "o8",
+     "olay": "Kadroya atanan öğretmen kaç yıl yer değiştiremez?",
      "soru": "",
      "dogru": "1 yıl",
-     "yanlis": "2 yıl",
-     "dogruSolda": false,
+     "yanlis": "3 yıl",
+     "dogruSolda": true,
      "tabela": "1 yıl",
-     "aciklama": "Sözleşmeliden kadroya geçiş 3 yıl çalışma ile olur; kadroya geçen öğretmen 1 yıl yer değiştiremez."
+     "aciklama": "Kadro sonrası 1 yıl yer değiştiremez.",
+     "yanlisNeden": "3 yıl yanlıştır."
     },
     {
-     "id": "q01",
-     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre öğretmenlik mesleği, aday öğretmenlik döneminden sonra kariyer basamaklarına ayrılmıştır.",
-     "soru": "Bu kariyer basamakları hangisinde doğru olarak verilmiştir?",
-     "dogru": "Öğretmen, uzman öğretmen, başöğretmen",
-     "yanlis": "Aday öğretmen, öğretmen, uzman öğretmen",
-     "dogruSolda": true,
-     "tabela": "Kariyer basamakları (md. 20)",
-     "aciklama": "7528 md. 20: öğretmenlik mesleği öğretmen, uzman öğretmen ve başöğretmen olmak üzere üç kariyer basamağından oluşur.",
-     "yanlisNeden": "Aday öğretmenlik basamak sayılmaz; başöğretmen eksiktir.",
-     "anlat": [
-      "**Kariyer basamakları (md. 20)**\n\n• **Öğretmen**: Göreve atanma\n• **Uzman öğretmen**: Öğretmenlikte **en az 10 yıl** + **kademe ilerlemesinin durdurulması cezası olmamak** + Akademinin uzman öğretmenlik eğitimini tamamlamak\n• **Başöğretmen**: **Uzman öğretmenlikte** en az 10 yıl + kademe durdurma cezası olmamak + Akademinin başöğretmenlik eğitimini tamamlamak\n• Kademe durdurma cezası alan, ceza **özlük dosyasından silindikten sonra** başvurabilir."
-     ]
-    },
-    {
-     "id": "q03",
-     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre başöğretmen unvanı almak için aranan hizmet şartı hangisidir?",
+     "id": "o9",
+     "olay": "Millî Eğitim Akademisi neye bağlıdır?",
      "soru": "",
-     "dogru": "Uzman öğretmenlikte en az 10 yıl",
-     "yanlis": "Öğretmenlikte toplam en az 10 yıl",
-     "dogruSolda": true,
-     "tabela": "Kariyer basamakları (md. 20)",
-     "aciklama": "Başöğretmenlik için uzman öğretmenlikte en az 10 yıl hizmet, kademe durdurma cezası olmaması ve Akademinin başöğretmenlik eğitimini tamamlamak gerekir.",
-     "yanlisNeden": "Toplam öğretmenlik süresi uzman öğretmenlik içindir."
-    },
-    {
-     "id": "q13",
-     "olay": "Kademe ilerlemesinin durdurulması cezası almış bir öğretmen, uzman öğretmenlik için başvuruda bulunmak istemektedir.",
-     "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre bu öğretmenin uzman öğretmenlik için başvurabileceği zaman hangisidir?",
-     "dogru": "Ceza özlük dosyasından silindikten sonra",
-     "yanlis": "Hiçbir zaman başvuramaz",
+     "dogru": "Millî Eğitim Bakanlığına",
+     "yanlis": "YÖK'e",
      "dogruSolda": false,
-     "tabela": "Kariyer basamakları (md. 20)",
-     "aciklama": "7528 md. 20/4: kademe ilerlemesinin durdurulması cezası alanlar, cezaları özlük dosyasından silindikten sonra uzman öğretmen veya başöğretmen unvanı için başvurabilir.",
-     "yanlisNeden": "Ceza silinince başvurabilir."
-    },
-    {
-     "id": "q24",
-     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre öğretmenlik kariyer basamakları hangisidir?",
-     "soru": "",
-     "dogru": "Aday öğretmen, öğretmen, uzman öğretmen, başöğretmen",
-     "yanlis": "Öğretmen, uzman, profesör",
-     "dogruSolda": true,
-     "tabela": "Kariyer basamakları (md. 20)",
-     "aciklama": "Kariyer basamakları aday öğretmen, öğretmen, uzman öğretmen ve başöğretmendir."
+     "tabela": "Millî Eğitim Bakanlığına",
+     "aciklama": "Akademi Bakanlığa bağlıdır.",
+     "yanlisNeden": "YÖK değildir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Kariyer basamakları (md. 20)",
-   "alt": "Yönetici görevlendirme (md. 21)",
+   "id": "kariyer",
+   "ad": "Kariyer basamakları yolu",
+   "alt": "Madde 20",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q20",
-     "olay": "Bir uzman öğretmen başöğretmenliğe başvurmak istemektedir.",
-     "soru": "7528 sayılı Öğretmenlik Meslek Kanunu'na göre bu başvuru için aranan süre şartı hangisidir?",
-     "dogru": "Uzman öğretmenlikte en az 10 yıl",
-     "yanlis": "Öğretmenlikte en az 10 yıl",
+     "id": "r1",
+     "olay": "Uzman öğretmen olmak için öğretmenlikte en az kaç yıl gerekir?",
+     "soru": "",
+     "dogru": "10 yıl",
+     "yanlis": "8 yıl",
      "dogruSolda": true,
-     "tabela": "Kariyer basamakları (md. 20)",
-     "aciklama": "Başöğretmen için 10 yıl, toplam öğretmenlik değil uzman öğretmenlikte geçen süredir.",
+     "tabela": "10 yıl",
+     "aciklama": "Uzman öğretmenlik için 10 yıl gerekir.",
+     "yanlisNeden": "8 yıl yanlıştır.",
      "anlat": [
-      "**Kariyer basamakları (md. 20)**\n\n• Uzman öğretmen ve başöğretmen unvanı alanlara, her unvan için ayrı ayrı **bir derece** verilir.\nBurada çok kişi yanılıyor: Başöğretmen için gereken 10 yıl, toplam öğretmenlik süresi değil, **uzman öğretmenlikte** geçen süredir. Engel olan ceza da yalnızca **kademe ilerlemesinin durdurulmasıdır**; uyarma ya da kınama engel sayılmaz."
+      "• **Öğretmen:** göreve atanma.\n• **Uzman öğretmen:** öğretmenlikte **en az 10 yıl** + **kademe ilerlemesinin durdurulması cezası olmamak** + Akademinin **uzman öğretmenlik eğitimini** tamamlamak.\n• **Başöğretmen:** **uzman öğretmenlikte en az 10 yıl** + kademe durdurma cezası olmamak + Akademinin **başöğretmenlik eğitimini** tamamlamak.\n\n• Kademe durdurma cezası alan, ceza **özlük dosyasından silindikten sonra** başvurabilir.\n• Uzman öğretmen ve başöğretmen unvanı alanlara her unvan için ayrı ayrı **bir derece** verilir.\n\nBurada çok kişi yanılıyor: başöğretmen için 10 yıl, toplam öğretmenlik değil **uzman öğretmenlikte** geçen süredir. Engel yalnız **kademe ilerlemesinin durdurulmasıdır**; **uyarma ya da kınama engel değildir**."
      ]
     },
     {
-     "id": "q22",
-     "olay": "I. Öğretmenlikte en az 10 yıl çalışmış olmak\nII. Kademe ilerlemesinin durdurulması cezası almamış olmak\nIII. Hiç uyarma cezası almamış olmak\nIV. Millî Eğitim Akademisinin uzman öğretmenlik eğitimini tamamlamak",
-     "soru": "7528 sayılı Öğretmenlik Meslek Kanunu'na göre yukarıdakilerden hangileri uzman öğretmenlik için aranan şartlardandır?",
-     "dogru": "I, II ve IV",
-     "yanlis": "I, III ve IV",
+     "id": "r2",
+     "olay": "Başöğretmen için gereken 10 yıl nerede geçmiş olmalıdır?",
+     "soru": "",
+     "dogru": "Uzman öğretmenlikte",
+     "yanlis": "Toplam öğretmenlikte",
      "dogruSolda": false,
-     "tabela": "Kariyer basamakları (md. 20)",
-     "aciklama": "Engel olan ceza yalnız kademe ilerlemesinin durdurulmasıdır; uyarma ve kınama engel değildir."
+     "tabela": "Uzman öğretmenlikte",
+     "aciklama": "10 yıl uzman öğretmenlikte geçmelidir.",
+     "yanlisNeden": "Toplam süre tuzaktır."
     },
     {
-     "id": "q06",
-     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre ilk kez yönetici olacak adaylar için yazılı ve sözlü sınav birlikte yapıldığında başarı puanı hangisine göre belirlenir?",
+     "id": "r3",
+     "olay": "Uzman öğretmenliğe engel olan ceza hangisidir?",
      "soru": "",
-     "dogru": "Yazılı ve sözlü sınav puanlarının aritmetik ortalaması alınır.",
-     "yanlis": "Yazılı puanın %70'i, sözlü puanın %30'u alınır",
-     "dogruSolda": false,
-     "tabela": "Yönetici görevlendirme (md.",
-     "aciklama": "7528 md. 21: yazılı ve sözlü sınav birlikte yapılırsa başarı puanı iki puanın aritmetik ortalamasıdır. Programa 60 ve üzeri alanlar puan üstünlüğüne göre alınır.",
-     "yanlisNeden": "Yüzde 70-30 ağırlık yoktur.",
-     "anlat": [
-      "**Yönetici görevlendirme (md. 21)**\n\nBu madde doğrudan sizin sınavınızı ilgilendirir.\n• **Programa giriş**: İlk kez müdür veya müdür yardımcısı olacak adaylar **yazılı ve/veya sözlü** sınava girer; **60 ve üzeri** alanlar puan üstünlüğüne göre **yönetici yetiştirme programına** alınır\n• **İki sınav birlikteyse**: Başarı puanı, yazılı ve sözlü puanın **aritmetik ortalamasıdır**"
-     ]
-    },
-    {
-     "id": "q15",
-     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre yönetici yetiştirme programına girişte hem yazılı hem sözlü sınav yapılması hâlinde başarı puanının hesaplanma biçimi hangisidir?",
-     "soru": "",
-     "dogru": "Yazılı ve sözlü sınav puanlarının aritmetik ortalaması",
-     "yanlis": "Yalnız yazılı sınav puanı; sözlü sınav yeterlik için yapılır",
-     "dogruSolda": false,
-     "tabela": "Yönetici görevlendirme (md.",
-     "aciklama": "Ağırlıklı puan çeldiricidir; iki sınav birlikteyse başarı puanı ikisinin aritmetik ortalamasıdır.",
-     "yanlisNeden": "Biri silindi: Sözlü sınav puana katılır."
-    },
-    {
-     "id": "q04",
-     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre eğitim kurumlarına okul müdürü ve müdür yardımcısı olarak yapılan görevlendirmenin süresi hangisidir?",
-     "soru": "",
-     "dogru": "4",
-     "yanlis": "8",
+     "dogru": "Kademe ilerlemesinin durdurulması",
+     "yanlis": "Kınama",
      "dogruSolda": true,
-     "tabela": "4",
-     "aciklama": "Yöneticiler 4 ders yılı için görevlendirilir. 8 ders yılı, aynı kurumda aynı unvanla görev yapılabilecek üst sınırdır.",
-     "yanlisNeden": "8 yıl aynı kurumdaki üst sınırdır.",
+     "tabela": "Kademe ilerlemesinin",
+     "aciklama": "Engel yalnız kademe durdurmadır.",
+     "yanlisNeden": "Kınama engel değildir."
+    },
+    {
+     "id": "r4",
+     "olay": "Kademe durdurma cezası alan öğretmen ne zaman başvurabilir?",
+     "soru": "",
+     "dogru": "Ceza özlük dosyasından silindikten sonra",
+     "yanlis": "Hiçbir zaman",
+     "dogruSolda": false,
+     "tabela": "Ceza özlük dosyasından",
+     "aciklama": "Ceza silinince başvurabilir.",
+     "yanlisNeden": "Süresiz yasak yoktur."
+    },
+    {
+     "id": "r5",
+     "olay": "Uzman öğretmen unvanı alana ne verilir?",
+     "soru": "",
+     "dogru": "Bir derece",
+     "yanlis": "İki kademe",
+     "dogruSolda": true,
+     "tabela": "Bir derece",
+     "aciklama": "Her unvan için bir derece verilir.",
+     "yanlisNeden": "Kademe değildir."
+    },
+    {
+     "id": "r6",
+     "olay": "Uzman öğretmenlik için hangi eğitim tamamlanmalıdır?",
+     "soru": "",
+     "dogru": "Akademinin uzman öğretmenlik eğitimi",
+     "yanlis": "Yüksek lisans",
+     "dogruSolda": false,
+     "tabela": "Akademinin uzman",
+     "aciklama": "Akademi eğitimi şarttır.",
+     "yanlisNeden": "Yüksek lisans şart değildir."
+    },
+    {
+     "id": "r7",
+     "olay": "Uyarma cezası almış öğretmen uzman öğretmenliğe başvurabilir mi?",
+     "soru": "",
+     "dogru": "Evet, uyarma engel değildir",
+     "yanlis": "Hayır",
+     "dogruSolda": true,
+     "tabela": "Evet, uyarma engel değildir",
+     "aciklama": "Yalnız kademe durdurma engeldir.",
+     "yanlisNeden": "Uyarma engel sayılmaz."
+    }
+   ]
+  },
+  {
+   "id": "yonetici",
+   "ad": "Yönetici görevlendirme yolu",
+   "alt": "Madde 21",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "g1",
+     "olay": "Yönetici yetiştirme programına girmek için sınavdan en az kaç alınmalıdır?",
+     "soru": "",
+     "dogru": "60",
+     "yanlis": "70",
+     "dogruSolda": false,
+     "tabela": "60",
+     "aciklama": "Programa giriş 60 ve üzeridir.",
+     "yanlisNeden": "70 yanlıştır.",
      "anlat": [
-      "**Yönetici görevlendirme (md. 21)**\n\n• **Program sonu**: Programın sonundaki **yazılı sınavda 60** ve üzeri alanlar başarılı sayılır\n• **Görevlendirme**: Tercihler ve yazılı sınav puan üstünlüğüne göre **vali onayıyla**\n• **Görev süresi**: **4 ders yılı**\n• **Üst sınır**: Aynı eğitim kurumunda aynı unvanla **en fazla 8 ders yılı**"
+      "• **Programa giriş:** ilk kez müdür veya müdür yardımcısı olacaklar **yazılı ve/veya sözlü** sınava girer; **60 ve üzeri** alanlar puan üstünlüğüne göre **yönetici yetiştirme programına** alınır.\n• İki sınav birlikteyse başarı puanı **yazılı ve sözlünün aritmetik ortalamasıdır**.\n• **Program sonu:** sondaki **yazılı sınavda 60** ve üzeri alanlar başarılı.\n• **Görevlendirme:** tercihler ve yazılı sınav puan üstünlüğüne göre **vali onayıyla**; süreci **il millî eğitim müdürlüğü** yürütür.\n• **Görev süresi:** **4 ders yılı**.\n• **Üst sınır:** aynı kurumda aynı unvanla **en fazla 8 ders yılı**.\n• Yeniden görevlendirmede Bakanlığın **başarı ölçütleri** dikkate alınır.\n• Yönetici görevlendirmeleri özlük, atama ve terfi yönünden **kazanılmış hak doğurmaz**."
      ]
     },
     {
-     "id": "q05",
-     "olay": "Bir okul müdürü, aynı okulda müdür olarak görev yapmaya devam etmek istemektedir.",
-     "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre bir müdürün aynı eğitim kurumunda aynı unvanla görev yapabileceği en uzun süre hangisidir?",
-     "dogru": "8",
-     "yanlis": "4",
-     "dogruSolda": false,
-     "tabela": "8",
-     "aciklama": "Yöneticiler aynı eğitim kurumunda aynı unvanla en fazla 8 ders yılı görev yapabilir.",
-     "yanlisNeden": "4 yıl tek görevlendirme süresidir."
+     "id": "g2",
+     "olay": "Yazılı ve sözlü sınav birlikte yapılırsa başarı puanı nasıl bulunur?",
+     "soru": "",
+     "dogru": "Aritmetik ortalama",
+     "yanlis": "Yalnız yazılı puan",
+     "dogruSolda": true,
+     "tabela": "Aritmetik ortalama",
+     "aciklama": "Başarı puanı iki sınavın ortalamasıdır.",
+     "yanlisNeden": "Yalnız yazılı eksiktir."
     },
     {
-     "id": "q07",
-     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre yönetici yetiştirme programını tamamlayıp program sonundaki yazılı sınavda başarılı olanlar hangisinin onayıyla yönetici olarak görevlendirilir?",
+     "id": "g3",
+     "olay": "Program sonunda başarılı sayılmak için hangi sınavdan kaç alınmalıdır?",
+     "soru": "",
+     "dogru": "Yazılı sınavdan 60",
+     "yanlis": "Sözlü sınavdan 70",
+     "dogruSolda": false,
+     "tabela": "Yazılı sınavdan 60",
+     "aciklama": "Program sonu yazılı sınavda 60'tır.",
+     "yanlisNeden": "Sözlü değildir."
+    },
+    {
+     "id": "g4",
+     "olay": "Okul yöneticisi görevlendirmesi kimin onayıyla yapılır?",
      "soru": "",
      "dogru": "Vali",
-     "yanlis": "İl millî eğitim müdürü",
+     "yanlis": "Kaymakam",
      "dogruSolda": true,
      "tabela": "Vali",
-     "aciklama": "Program sonundaki yazılı sınavda 60 ve üzeri alanlar, tercihleri de dikkate alınarak puan üstünlüğüne göre vali onayıyla görevlendirilir.",
-     "yanlisNeden": "İl millî eğitim müdürü onaylamaz."
+     "aciklama": "Görevlendirme vali onayıyladır.",
+     "yanlisNeden": "Kaymakam değildir."
     },
     {
-     "id": "q19",
-     "olay": "7528 sayılı Öğretmenlik Meslek Kanunu'na göre müdür olarak görevlendirilen bir yöneticinin görev süresi hangisidir?",
+     "id": "g5",
+     "olay": "Aynı okulda aynı unvanla en fazla kaç ders yılı görev yapılabilir?",
      "soru": "",
-     "dogru": "4",
-     "yanlis": "8",
+     "dogru": "8 ders yılı",
+     "yanlis": "4 ders yılı",
      "dogruSolda": false,
-     "tabela": "4",
-     "aciklama": "Görev süresi 4 ders yılı; aynı okulda aynı unvanla üst sınır 8 ders yılıdır."
+     "tabela": "8 ders yılı",
+     "aciklama": "Üst sınır 8'dir.",
+     "yanlisNeden": "4 görev süresidir."
+    },
+    {
+     "id": "g6",
+     "olay": "Yeniden görevlendirmede ne dikkate alınır?",
+     "soru": "",
+     "dogru": "Bakanlığın belirlediği başarı ölçütleri",
+     "yanlis": "Kıdem sırası",
+     "dogruSolda": true,
+     "tabela": "Bakanlığın belirlediği",
+     "aciklama": "Başarı ölçütleri dikkate alınır.",
+     "yanlisNeden": "Yalnız kıdem değildir."
+    },
+    {
+     "id": "g7",
+     "olay": "Yönetici görevlendirmesi kazanılmış hak doğurur mu?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet, özlük hakları yönünden",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Kazanılmış hak doğurmaz.",
+     "yanlisNeden": "Özlük hakkı tuzaktır."
+    },
+    {
+     "id": "g8",
+     "olay": "Yönetici görevlendirme sürecini kim yürütür?",
+     "soru": "",
+     "dogru": "İl millî eğitim müdürlüğü",
+     "yanlis": "Okul aile birliği",
+     "dogruSolda": true,
+     "tabela": "İl millî eğitim müdürlüğü",
+     "aciklama": "Süreci il MEM yürütür.",
+     "yanlisNeden": "Okul aile birliği değildir."
+    },
+    {
+     "id": "g9",
+     "olay": "Yönetici görevlendirmede sıralama neye göredir?",
+     "soru": "",
+     "dogru": "Tercihler ve yazılı sınav puan üstünlüğü",
+     "yanlis": "Hizmet puanı",
+     "dogruSolda": false,
+     "tabela": "Tercihler ve yazılı sınav",
+     "aciklama": "Sıralama tercih ve yazılı puandır.",
+     "yanlisNeden": "Hizmet puanı ölçüt değildir."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Yönetici görevlendirme (md. 21)",
-   "alt": "Öğretmene özel disiplin hükümleri (md. 24), Eğitim çalışanlarına şiddet (md. 33)",
+   "id": "disiplin",
+   "ad": "Disiplin ve şiddet yolu",
+   "alt": "Madde 24, 25, 33",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q08",
-     "olay": "Bir öğretmenin, sınıfta çektiği öğrencilere ait görüntüleri mevzuatta belirlenen usuller dışında sosyal medyada paylaştığı tespit edilmiştir.",
-     "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre bu öğretmene verilecek disiplin cezası hangisidir?",
+     "id": "d1",
+     "olay": "Öğrenci görüntülerini usulüne aykırı paylaşan öğretmene hangi ceza verilir?",
+     "soru": "",
      "dogru": "Kınama",
      "yanlis": "Aylıktan kesme",
-     "dogruSolda": false,
+     "dogruSolda": true,
      "tabela": "Kınama",
-     "aciklama": "7528 md. 24/a: usulsüz ses veya görüntü paylaşımının cezası kınamadır.",
-     "yanlisNeden": "Aylıktan kesme özel ders için öngörülür.",
+     "aciklama": "Görüntü paylaşımı kınamadır.",
+     "yanlisNeden": "Aylıktan kesme diğer fiiller içindir.",
      "anlat": [
-      "**Yönetici görevlendirme (md. 21)**\n\nYeniden görevlendirmede Bakanlığın belirlediği **başarı ölçütleri** dikkate alınır. Yönetici görevlendirmeleri özlük hakları, atama ve terfi yönünden **kazanılmış hak doğurmaz**.\nBak hocam: Görev süresi 4 ders yılıdır, 8 yıl ise aynı okulda aynı unvanla çalışılabilecek **üst sınırdır**. Sorular bu iki sayıyı yer değiştirerek sorar.",
-      "**Öğretmene özel disiplin hükümleri (md. 24)**\n\nÖğretmen ve yöneticilere 657'nin disiplin hükümleri uygulanır. Kanun ayrıca şu fiiller için ceza belirler:\n• **Öğrencilere ve eğitim süreçlerine ait ses ya da görüntüleri usulüne aykırı paylaşmak**: **Kınama**\n• **Mevzuat dışında, menfaat karşılığı öğrenciye özel ders vermek ya da özel derse yönlendirmek**: **Aylıktan kesme**\n• **Öğrencilere olumsuz örnek olacak söz, davranış ve hareketler**: **Aylıktan kesme**"
+      "Öğretmen ve yöneticilere **657'nin disiplin hükümleri** uygulanır; 7528 ayrıca:\n• Öğrencilere ve eğitim süreçlerine ait **ses ya da görüntüleri usulüne aykırı paylaşmak:** **kınama**\n• Mevzuat dışında, **menfaat karşılığı özel ders** vermek ya da özel derse yönlendirmek: **aylıktan kesme**\n• Öğrencilere **olumsuz örnek** olacak söz, davranış, hareketler: **aylıktan kesme**\n• Ders başarısını değerlendirirken **taraflı** davranmak: **aylıktan kesme**\n• Onaylı **öğretim programının amaç ve hedeflerine aykırı** faaliyet: **aylıktan kesme**",
+      "**Md. 25:** uyuşturucu, hayasızca hareketler, müstehcenlik, fuhuş ve cinsel dokunulmazlığa karşı suçlardan mahkûm olanların **öğretmenliği sona erer**.\n\n**Md. 33 eğitim çalışanlarına şiddet:** öğretmen ve yöneticilere **görevleri sebebiyle** işlenen kasten yaralama, tehdit, hakaret, görevi yaptırmamak için direnme suçlarında:\n• ceza **yarı oranında artırılır**\n• hapis cezası **ertelenemez**"
      ]
     },
     {
-     "id": "q09",
-     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'nda öğretmenlere özgü bazı disiplin cezaları düzenlenmiştir.",
-     "soru": "Aşağıdaki fiillerden hangisinin karşılığı bu Kanun'a göre aylıktan kesme cezasıdır?",
-     "dogru": "Mevzuat dışında, menfaat karşılığı öğrencilere özel ders vermek",
-     "yanlis": "Öğrencilere ait görüntüleri usulsüz paylaşmak",
+     "id": "d2",
+     "olay": "Menfaat karşılığı öğrenciye özel ders veren öğretmene hangi ceza verilir?",
+     "soru": "",
+     "dogru": "Aylıktan kesme",
+     "yanlis": "Kınama",
      "dogruSolda": false,
-     "tabela": "Öğretmene özel disiplin",
-     "aciklama": "Menfaat karşılığı özel ders vermek veya özel derse yönlendirmek aylıktan kesme gerektirir. Görüntü paylaşmanın cezası kınamadır.",
-     "yanlisNeden": "Görüntü paylaşmanın cezası kınamadır."
+     "tabela": "Aylıktan kesme",
+     "aciklama": "Özel ders aylıktan kesmedir.",
+     "yanlisNeden": "Kınama görüntü paylaşımıdır."
     },
     {
-     "id": "q17",
-     "olay": "Bir öğretmenin, menfaat karşılığında mevzuat dışında kendi öğrencilerine özel ders verdiği tespit edilmiştir.",
-     "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre bu öğretmene verilecek disiplin cezası hangisidir?",
+     "id": "d3",
+     "olay": "Not verirken taraflı davranan öğretmene hangi ceza verilir?",
+     "soru": "",
      "dogru": "Aylıktan kesme",
      "yanlis": "Uyarma",
      "dogruSolda": true,
      "tabela": "Aylıktan kesme",
-     "aciklama": "Kınama ses ve görüntüyü usulsüz paylaşmanın cezasıdır; menfaat karşılığı özel ders aylıktan kesmedir.",
-     "yanlisNeden": "İki basamak aşağı kaydırıldı: Uyarma bu fiil için çok hafiftir."
+     "aciklama": "Taraflılık aylıktan kesmedir.",
+     "yanlisNeden": "Uyarma yanlıştır."
     },
     {
-     "id": "q21",
-     "olay": "Bir öğretmen, öğrencilerine ait sınıf içi görüntüleri usulüne aykırı olarak sosyal medyada paylaşıyor.",
-     "soru": "7528 sayılı Kanun'a göre bu fiilin cezası hangisidir?",
-     "dogru": "Kınama",
-     "yanlis": "Uyarma",
-     "dogruSolda": true,
-     "tabela": "Kınama",
-     "aciklama": "Ses ve görüntü paylaşımı kınama; menfaat karşılığı özel ders, olumsuz örnek olma ve taraflı not aylıktan kesmedir."
-    },
-    {
-     "id": "q02",
-     "olay": "Bir öğretmen, uzman öğretmen unvanı almak için gerekli şartları taşıyıp taşımadığını öğrenmek istemektedir.",
-     "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre hangisi uzman öğretmen unvanı almanın şartlarından biri değildir?",
-     "dogru": "Hiç kınama cezası almamış olmak",
-     "yanlis": "Kademe ilerlemesinin durdurulması cezası bulunmamak",
-     "dogruSolda": false,
-     "tabela": "Eğitim çalışanlarına şiddet",
-     "aciklama": "Kanun engel olarak yalnız kademe ilerlemesinin durdurulması cezasını sayar. Kınama cezası uzman öğretmenliğe engel değildir.",
-     "yanlisNeden": "Kademe durdurma cezası olmaması şarttır.",
-     "anlat": [
-      "**Öğretmene özel disiplin hükümleri (md. 24)**\n\n• **Öğrencilerin ders başarısını değerlendirirken taraflı davranmak**: **Aylıktan kesme**\n• **Onaylı öğretim programının amaç ve hedeflerine aykırı faaliyet**: **Aylıktan kesme**\nUyuşturucu, hayasızca hareketler, müstehcenlik, fuhuş ve cinsel dokunulmazlığa karşı suçlardan mahkûm olanların **öğretmenliği sona erer** (md. 25).",
-      "**Eğitim çalışanlarına şiddet (md. 33)**\n\nÖğretmen ve yöneticilere **görevleri sebebiyle** işlenen kasten yaralama, tehdit, hakaret ve görevi yaptırmamak için direnme suçlarında:\n• Verilecek ceza **yarı oranında artırılır**.\n• Hapis cezası **ertelenemez**.\n• **Uzman öğretmenlik engeli:** Kanun engel olarak yalnız **kademe ilerlemesinin durdurulması** cezasını sayar; **kınama** cezası engel değildir."
-     ]
-    },
-    {
-     "id": "q12",
-     "olay": "Bir veli, notundan memnun olmadığı için öğretmene görevi sebebiyle hakaret etmiştir.",
-     "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre bu kişi hakkında hangisi doğrudur?",
-     "dogru": "Ceza yarı oranında artırılır ve hapis cezası ertelenmez",
-     "yanlis": "Ceza üçte bir oranında artırılır, erteleme uygulanabilir",
-     "dogruSolda": true,
-     "tabela": "Eğitim çalışanlarına şiddet",
-     "aciklama": "7528 md. 33: kasten yaralama, tehdit, hakaret ve görevi yaptırmamak için direnmede ceza yarı oranında artırılır ve hapis cezasının ertelenmesi hükümleri uygulanmaz.",
-     "yanlisNeden": "Üçte bir değil; erteleme de uygulanmaz."
-    },
-    {
-     "id": "q16",
-     "olay": "Bir öğretmen, görevi sebebiyle bir kişi tarafından kasten yaralanmıştır.",
-     "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre bu suçu işleyene verilecek cezayla ilgili hangisi doğrudur?",
-     "dogru": "Ceza yarı oranında artırılır ve hapis cezası ertelenemez",
-     "yanlis": "Ceza yarı oranında artırılır; hapis cezası ertelenebilir",
-     "dogruSolda": false,
-     "tabela": "Eğitim çalışanlarına şiddet",
-     "aciklama": "Artış yarı oranındadır, iki kat değil; hapis cezası da ertelenemez.",
-     "yanlisNeden": "İkinci yarı tersine çevrildi: Erteleme yasağı kaldırılmış."
-    },
-    {
-     "id": "q18",
-     "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre okul yöneticilerinin görevlendirmesi hangisinin onayıyla yapılır?",
+     "id": "d4",
+     "olay": "Öğrencilere olumsuz örnek olacak söz ve davranış hangi cezayı gerektirir?",
      "soru": "",
-     "dogru": "Valinin",
-     "yanlis": "Bakanın",
+     "dogru": "Aylıktan kesme",
+     "yanlis": "Kınama",
+     "dogruSolda": false,
+     "tabela": "Aylıktan kesme",
+     "aciklama": "Olumsuz örnek aylıktan kesmedir.",
+     "yanlisNeden": "Kınama değildir."
+    },
+    {
+     "id": "d5",
+     "olay": "Öğretim programının amaçlarına aykırı faaliyet hangi cezayı gerektirir?",
+     "soru": "",
+     "dogru": "Aylıktan kesme",
+     "yanlis": "Kademe durdurma",
      "dogruSolda": true,
-     "tabela": "Valinin",
-     "aciklama": "Süreci il millî eğitim müdürlüğü yürütür ama görevlendirme vali onayıyla yapılır.",
-     "yanlisNeden": "Makam yukarı kaydırıldı: Bakan bu görevlendirmeyi onaylamaz.",
-     "anlat": [
-      "**Eğitim çalışanlarına şiddet (md. 33)**\n\n• **Okul yöneticilerinin görevlendirmesi:** Süreci il millî eğitim müdürlüğü yürütür; görevlendirme **valinin onayıyla** yapılır."
-     ]
+     "tabela": "Aylıktan kesme",
+     "aciklama": "Programa aykırılık aylıktan kesmedir.",
+     "yanlisNeden": "Kademe durdurma değildir."
+    },
+    {
+     "id": "d6",
+     "olay": "Öğretmenlere hangi kanunun disiplin hükümleri uygulanır?",
+     "soru": "",
+     "dogru": "657",
+     "yanlis": "4483",
+     "dogruSolda": false,
+     "tabela": "657",
+     "aciklama": "Disiplin 657'ye göredir.",
+     "yanlisNeden": "4483 soruşturma iznidir."
+    },
+    {
+     "id": "d7",
+     "olay": "Hangi suçtan mahkûm olanın öğretmenliği sona erer?",
+     "soru": "",
+     "dogru": "Cinsel dokunulmazlığa karşı suçlar",
+     "yanlis": "Trafik kabahati",
+     "dogruSolda": true,
+     "tabela": "Cinsel dokunulmazlığa karşı",
+     "aciklama": "Bu suçlar öğretmenliği bitirir.",
+     "yanlisNeden": "Trafik kabahati sayılmaz."
+    },
+    {
+     "id": "d8",
+     "olay": "Öğretmene görevi sebebiyle hakaret edene verilecek ceza nasıl değişir?",
+     "soru": "",
+     "dogru": "Yarı oranında artırılır",
+     "yanlis": "Üçte bir azaltılır",
+     "dogruSolda": false,
+     "tabela": "Yarı oranında artırılır",
+     "aciklama": "Ceza yarı oranında artar.",
+     "yanlisNeden": "Azaltma yoktur."
+    },
+    {
+     "id": "d9",
+     "olay": "Öğretmene görevi sebebiyle şiddet uygulayana verilen hapis cezası ertelenebilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
+     "dogruSolda": true,
+     "tabela": "Hayır",
+     "aciklama": "Hapis cezası ertelenemez.",
+     "yanlisNeden": "Erteleme yoktur."
+    },
+    {
+     "id": "d10",
+     "olay": "Uyuşturucu suçundan mahkûm olan öğretmenin durumu nedir?",
+     "soru": "",
+     "dogru": "Öğretmenliği sona erer",
+     "yanlis": "Kınama cezası alır",
+     "dogruSolda": true,
+     "tabela": "Öğretmenliği sona erer",
+     "aciklama": "Uyuşturucu öğretmenliği bitirir.",
+     "yanlisNeden": "Kınama değildir."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Bir öğretmen 12 yıllık hizmetinin 8 yılında uzman öğretmen olarak çalıştı.",
+   "soru": "Başöğretmenliğe başvurabilir mi?",
+   "dogru": "Hayır, uzman öğretmenlikte 10 yıl gerekir",
+   "yanlis": "Evet, toplam 12 yılı var",
+   "dogruSolda": true,
+   "tabela": "Hayır, uzman öğretmenlikte",
+   "aciklama": "Süre uzman öğretmenlikte sayılır.",
+   "yanlisNeden": "Toplam hizmet tuzaktır."
+  },
+  {
+   "id": "x2",
+   "olay": "Bir müdür aynı okulda 4 yıllık görevini bitirdi; yeniden görevlendirilmek istiyor.",
+   "soru": "Aynı okulda en fazla kaç yıl daha çalışabilir?",
+   "dogru": "4 ders yılı daha (toplam 8)",
+   "yanlis": "Hiç",
+   "dogruSolda": false,
+   "tabela": "4 ders yılı daha (toplam 8)",
+   "aciklama": "Üst sınır 8 ders yılıdır.",
+   "yanlisNeden": "Yeniden görevlendirme mümkündür."
+  },
+  {
+   "id": "x3",
+   "olay": "Bir öğretmen, okul gezisindeki öğrenci fotoğraflarını izinsiz sosyal medyada paylaştı.",
+   "soru": "Hangi ceza verilir?",
+   "dogru": "Kınama",
+   "yanlis": "Aylıktan kesme",
+   "dogruSolda": true,
+   "tabela": "Kınama",
+   "aciklama": "Görüntü paylaşımı kınamadır.",
+   "yanlisNeden": "Aylıktan kesme özel ders gibi fiillerdir."
+  },
+  {
+   "id": "x4",
+   "olay": "Bir öğretmen kınama cezası almış, 11 yıllık hizmeti var.",
+   "soru": "Uzman öğretmenliğe başvurabilir mi?",
+   "dogru": "Evet, kınama engel değildir",
+   "yanlis": "Hayır",
+   "dogruSolda": false,
+   "tabela": "Evet, kınama engel değildir",
+   "aciklama": "Yalnız kademe durdurma engeldir.",
+   "yanlisNeden": "Kınama engel sayılmaz."
+  },
   {
    "id": "e-ijyq2b",
    "olay": "7528 sayılı Öğretmenlik Mesleği Kanunu ne zaman Resmî Gazete'de yayımlandı?",

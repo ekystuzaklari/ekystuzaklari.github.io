@@ -1,352 +1,617 @@
 {
  "konu": "mev-b42",
  "ad": "657: Amirler, Sorumluluk, Vekâlet, İkinci Görev ve Çalışma Saatleri",
- "alt": "23 anlatım, 24 çatal.",
+ "alt": "657'de okul yöneticisinin her gün uyguladığı maddeler: davranış, amirlik, emre itaat, kamu malı, sorumluluk, basın, vekâlet, ikinci görev, ek ders, çalışma saatleri, gece nöbeti.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Davranış ve amirlik (md. 8-10)",
-   "alt": "Emre itaat ve kanunsuz emir (md. 11), Kamu malı ve kişisel sorumluluk (md. 12-13)",
+   "id": "kisa",
+   "ad": "Kısa yol: müdürün günlük 657'si",
+   "alt": "Uygulama maddeleri",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q13",
-     "olay": "657 sayılı Kanun'a göre hangisi amirlerin görevlerinden biri değildir?",
+     "id": "k1",
+     "olay": "Memurların haftalık çalışma süresi genel olarak kaç saattir?",
      "soru": "",
-     "dogru": "Maiyetindeki memurların aylıklarını belirlemek",
-     "yanlis": "Maiyetindeki memurları yetiştirmek",
-     "dogruSolda": false,
-     "tabela": "Davranış ve amirlik (md.",
-     "aciklama": "md. 10: Amirler maiyetindeki memurları yetiştirmek, yönetmek ve denetlemekle yükümlüdür; aylıklar kanunla belirlenir.",
-     "yanlisNeden": "Yetiştirmek amirin görevidir.",
+     "dogru": "40 saat",
+     "yanlis": "45 saat",
+     "dogruSolda": true,
+     "tabela": "40 saat",
+     "aciklama": "Haftalık süre 40 saattir.",
+     "yanlisNeden": "45 yanlıştır.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** 657'nin bu maddeleri okul yöneticisinin her gün uyguladığı kuralları verir: memurun davranışı, amirin sorumluluğu, emre itaat, kamu malı, kişisel sorumluluk, basına demeç, vekâlet, ikinci görev, ek ders, çalışma saatleri ve gece nöbeti.",
-      "**Davranış ve amirlik (md. 8-10)**\n\n• **md. 8 – Davranış ve işbirliği:** Devlet memurları, resmî sıfatlarının gerektirdiği **itibar ve güvene layık** olduklarını **hizmet içinde ve dışında** tutum ve davranışlarıyla göstermek zorundadır. Memurlar arasında **işbirliği** esastır.\n• **md. 9 – Yurt dışında davranış:** Sürekli veya geçici görevle yurt dışında bulunan memurlar, Devletin itibarını veya görevin haysiyetini zedeleyecek davranışlarda bulunamaz.",
-      "**Davranış ve amirlik (md. 8-10)**\n\n• **md. 10 – Amirlerin görev ve sorumlulukları:** Amirler, **maiyetindeki memurları yetiştirmek, yönetmek ve denetlemekle** yükümlüdür. Görevlerin kanunlara uygun yürütülmesinden ve maiyetindekilerin davranışlarından sorumludur. Maiyetine karşı **adil** davranır, **kanunlara aykırı emir veremez**."
+      "657'nin bu maddeleri **okul yöneticisinin her gün uyguladığı** kuralları verir.\n\n**Zihin kodları:**\n• \"**Suç emri yazılı da gelse yapılmaz.**\"\n• \"**Veli memura değil kuruma dava açar, kurum rücu eder.**\"\n• \"**40 saat, merkezde Cumhurbaşkanı, ilde vali.**\"\n• \"**Müdürlük md. 88: ikinci görev.**\"\n• \"**Vekâlet aylıksız; üç aydan sonrası bazı kadrolarda aylıklı.**\""
      ]
     },
     {
-     "id": "q14",
-     "olay": "657 sayılı Kanun'a göre amirinden aldığı emri yönetmeliğe aykırı gören memur ilk olarak ne yapar?",
+     "id": "k2",
+     "olay": "Okul müdürlüğü 657'ye göre nasıl bir görevdir?",
      "soru": "",
-     "dogru": "Emri yerine getirmez ve aykırılığı emri verene bildirir",
-     "yanlis": "Emri görmezden gelir, kimseye bildirmez",
+     "dogru": "Md. 88'e göre ikinci görev",
+     "yanlis": "Ayrı bir asli kadro",
      "dogruSolda": false,
-     "tabela": "Emre itaat ve kanunsuz emir",
-     "aciklama": "Önce yerine getirmek ya da sessiz kalmak yanlıştır; memur yerine getirmez ve aykırılığı bildirir.",
-     "yanlisNeden": "Eksik işlem: Bildirim yükümlülüğü vardır.",
+     "tabela": "Md. 88'e göre ikinci görev",
+     "aciklama": "Müdürlük ikinci görev olarak yaptırılır.",
+     "yanlisNeden": "Asıl kadro öğretmenliktir."
+    },
+    {
+     "id": "k3",
+     "olay": "Vekâlet kural olarak nasıl yürütülür?",
+     "soru": "",
+     "dogru": "Aylıksız",
+     "yanlis": "Aylıklı",
+     "dogruSolda": true,
+     "tabela": "Aylıksız",
+     "aciklama": "Vekâlet kural olarak aylıksızdır.",
+     "yanlisNeden": "Aylık istisnadır."
+    }
+   ]
+  },
+  {
+   "id": "davranis",
+   "ad": "Davranış, amirlik ve emre itaat yolu",
+   "alt": "Md. 8-11",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "d1",
+     "olay": "Memurun itibar ve güvene layık davranma zorunluluğu nerede geçerlidir?",
+     "soru": "",
+     "dogru": "Hizmet içinde ve dışında",
+     "yanlis": "Yalnız mesai saatlerinde",
+     "dogruSolda": false,
+     "tabela": "Hizmet içinde ve dışında",
+     "aciklama": "Md. 8 hizmet içi ve dışını kapsar.",
+     "yanlisNeden": "Yalnız mesai eksiktir.",
      "anlat": [
-      "**Emre itaat ve kanunsuz emir (md. 11)**\n\nMemur, amirinin verdiği emirleri yerine getirmekle yükümlüdür. Ancak:\n1. Memur, emri **Anayasa, kanun, Cumhurbaşkanlığı kararnamesi ve yönetmelik** hükümlerine aykırı görürse **yerine getirmez** ve aykırılığı emri verene **bildirir**.\n2. Amir emrinde **ısrar eder** ve emri **yazıyla yenilerse** memur emri yerine getirir; **sorumluluk emri verene** aittir."
+      "• **Md. 8:** memur **itibar ve güvene layık** olduğunu **hizmet içinde ve dışında** göstermek zorundadır; memurlar arasında **işbirliği** esastır.\n• **Md. 9:** **yurt dışında** Devletin itibarını zedeleyecek davranışta bulunamaz.\n• **Md. 10 amirler:** maiyetini **yetiştirmek, yönetmek ve denetlemekle** yükümlüdür; maiyetinin davranışlarından **sorumludur**; **adil** davranır, **kanuna aykırı emir veremez**.",
+      "**Md. 11 emre itaat:**\n1. Emri **Anayasa, kanun, CBK ve yönetmeliğe** aykırı gören memur **yerine getirmez**, aykırılığı emri verene **bildirir**.\n2. Amir **ısrar edip yazıyla yenilerse** memur yerine getirir; **sorumluluk emri verene** aittir.\n3. **Konusu suç teşkil eden emir hiçbir suretle yerine getirilmez**; yapan sorumluluktan kurtulamaz.\n\nSakın düşme: \"yazıyla yenilenirse memur her emri yapar\" **değildir**. Suç oluşturan emir yazılı da gelse yapılmaz."
      ]
     },
     {
-     "id": "q21",
-     "olay": "Bir memur, amirinden aldığı emri mevzuata aykırı görmüş ve bunu amirine bildirmiştir. Amir emrinde ısrar ederek emri yazıyla yenilemiştir. Emrin konusu suç teşkil etmemektedir.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu durumla ilgili hangisi doğrudur?",
-     "dogru": "Memur emri yerine getirir; sorumluluk emri verene aittir",
-     "yanlis": "Memur emri yerine getirir; sorumluluğu amiriyle birlikte taşır.",
+     "id": "d2",
+     "olay": "Maiyetini yetiştirmek ve denetlemek kimin görevidir?",
+     "soru": "",
+     "dogru": "Amirin",
+     "yanlis": "İnsan kaynakları biriminin",
      "dogruSolda": true,
-     "tabela": "Emre itaat ve kanunsuz emir",
-     "aciklama": "Yazıyla yenilenen ve konusu suç olmayan emir yerine getirilir; bu durumda emri yerine getiren sorumlu olmaz.",
-     "yanlisNeden": "Sorumluluk paylaşılmaz; yazılı emirle yapan memur sorumlu olmaz, sorumluluk emri verene aittir."
+     "tabela": "Amirin",
+     "aciklama": "Md. 10 amire yükler.",
+     "yanlisNeden": "İK birimi değildir."
     },
     {
-     "id": "q22",
-     "olay": "Bir öğretmen, okul müdürünün verdiği bir emri mevzuata aykırı bulmaktadır.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre öğretmenin izlemesi gereken yol hangisidir?",
-     "dogru": "Aykırılığı bildirir; müdür yazılı olarak ısrar ederse emri yerine getirir.",
-     "yanlis": "Emri hiç yerine getirmez ve konuyu kimseye bildirmez",
+     "id": "d3",
+     "olay": "Mevzuata aykırı gördüğü emri alan memur ilk olarak ne yapar?",
+     "soru": "",
+     "dogru": "Yerine getirmez, aykırılığı emri verene bildirir",
+     "yanlis": "Hemen yerine getirir",
      "dogruSolda": false,
-     "tabela": "Emre itaat ve kanunsuz emir",
-     "aciklama": "Kanuna aykırı emir ile konusu suç olan emir karıştırılır. Mevzuata aykırı emirde amire bildirilir; amir yazılı ısrar ederse emir yapılır ve sorumluluk amire ait olur.",
-     "yanlisNeden": "Suç emri karıştırıldı: Hiç yapmama yalnız konusu suç olan emirdedir; burada da bildirmemek yanlıştır."
+     "tabela": "Yerine getirmez, aykırılığı",
+     "aciklama": "Önce bildirir.",
+     "yanlisNeden": "Hemen uygulamak yanlıştır."
     },
     {
-     "id": "q01",
-     "olay": "657 sayılı Kanun'a göre konusu suç teşkil eden bir emir, amir tarafından yazıyla yenilenmiştir.",
-     "soru": "Bu durumda memur için hangisi doğrudur?",
-     "dogru": "Emri hiçbir suretle yerine getirmez",
-     "yanlis": "Emri yalnız sözlü olarak tekrarlanırsa yerine getirmez",
+     "id": "d4",
+     "olay": "Amir aykırı emri yazıyla yenilerse ne olur?",
+     "soru": "",
+     "dogru": "Memur yapar, sorumluluk amire geçer",
+     "yanlis": "Memur yine yapmaz",
      "dogruSolda": true,
-     "tabela": "Emre itaat ve kanunsuz emir",
-     "aciklama": "md. 11: Konusu suç teşkil eden emir hiçbir suretle yerine getirilmez; yerine getiren kimse sorumluluktan kurtulamaz.",
-     "yanlisNeden": "Sözlü tekrar emri meşru kılmaz.",
+     "tabela": "Memur yapar, sorumluluk",
+     "aciklama": "Yazılı yenilemede emir uygulanır.",
+     "yanlisNeden": "Suç değilse yapılır."
+    },
+    {
+     "id": "d5",
+     "olay": "Konusu suç olan emir yazılı gelirse memur yapar mı?",
+     "soru": "",
+     "dogru": "Hayır, hiçbir suretle yapmaz",
+     "yanlis": "Evet, sorumluluk amire geçer",
+     "dogruSolda": false,
+     "tabela": "Hayır, hiçbir suretle yapmaz",
+     "aciklama": "Suç emri yazılı da yapılmaz.",
+     "yanlisNeden": "Sorumluluk geçişi yalnız suç olmayan emirdedir."
+    },
+    {
+     "id": "d6",
+     "olay": "Suç olan emri yerine getiren memur sorumluluktan kurtulur mu?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet, amir sorumludur",
+     "dogruSolda": true,
+     "tabela": "Hayır",
+     "aciklama": "Yapan da sorumludur.",
+     "yanlisNeden": "Kurtulamaz."
+    },
+    {
+     "id": "d7",
+     "olay": "Yurt dışında geçici görevdeki memurun davranışı hangi maddede düzenlenir?",
+     "soru": "",
+     "dogru": "Md. 9",
+     "yanlis": "Md. 8",
+     "dogruSolda": false,
+     "tabela": "Md. 9",
+     "aciklama": "Yurt dışı davranış md. 9'dur.",
+     "yanlisNeden": "Md. 8 genel davranıştır."
+    },
+    {
+     "id": "d8",
+     "olay": "Amir maiyetine nasıl davranır?",
+     "soru": "",
+     "dogru": "Adil",
+     "yanlis": "Takdirine göre farklı",
+     "dogruSolda": true,
+     "tabela": "Adil",
+     "aciklama": "Md. 10 adil davranmayı ister.",
+     "yanlisNeden": "Farklı davranış yasaktır."
+    },
+    {
+     "id": "d9",
+     "olay": "Memurlar arasında hangi ilke esastır (md. 8)?",
+     "soru": "",
+     "dogru": "İşbirliği",
+     "yanlis": "Rekabet",
+     "dogruSolda": false,
+     "tabela": "İşbirliği",
+     "aciklama": "Md. 8 işbirliğini esas alır.",
+     "yanlisNeden": "Rekabet esas değildir."
+    }
+   ]
+  },
+  {
+   "id": "mal",
+   "ad": "Kamu malı, sorumluluk, basın ve menfaat yolu",
+   "alt": "Md. 12-31",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "m1",
+     "olay": "Okulun projeksiyon cihazını evde kişisel işler için kullanmak hangi maddeye aykırıdır?",
+     "soru": "",
+     "dogru": "Md. 12 (kamu malları)",
+     "yanlis": "Md. 15 (basın)",
+     "dogruSolda": true,
+     "tabela": "Md. 12 (kamu malları)",
+     "aciklama": "Kamu malı hizmet dışında kullanılamaz.",
+     "yanlisNeden": "Md. 15 basındır.",
      "anlat": [
-      "**Emre itaat ve kanunsuz emir (md. 11)**\n\n3. **Konusu suç teşkil eden emir hiçbir suretle yerine getirilmez**; yerine getiren kimse sorumluluktan kurtulamaz.\nSakın düşme: \"Amir yazıyla yenilerse memur her emri yapar\" değildir. **Suç oluşturan emir yazılı da gelse yapılmaz.** Yazılı yenileme yalnız **suç teşkil etmeyen** ama mevzuata aykırı emirde sorumluluğu amire geçirir."
+      "• **Md. 12 kamu malları:** korumak ve **hizmete hazır** tutmak; **kamu hizmeti dışında kullanılamaz**. **Kasıt, kusur, ihmal veya tedbirsizlik** sonucu zarar **rayiç bedel** üzerinden memura ödettirilir.\n• **Md. 13:** kamu hizmetinden doğan zarar için **memur aleyhine değil, kurum aleyhine** dava açılır; kurumun memura **rücu hakkı** saklıdır.\n• **Md. 15:** memurlar kamu hizmetleriyle ilgili konularda **basına, ajanslara, radyo ve televizyona** bilgi veya demeç **veremez**; yetkililer mevzuatta belirtilir.\n• **Md. 31:** gizli bilgileri **görevden ayrılmış olsalar bile** yetkili **bakanın yazılı izni** olmadan açıklayamaz.\n• **Md. 30:** denetimindeki veya kurumla ilişkili teşebbüsten **menfaat sağlayamaz**.\n• **Md. 20:** memurluktan **çekilebilir** (md. 94: yerine atanan gelinceye kadar, en çok bir ay)."
      ]
     },
     {
-     "id": "q07",
-     "olay": "657 sayılı Kanun'a göre memurun kasıt, kusur, ihmal veya tedbirsizliği sonucu kamu malına verilen zarar nasıl ödettirilir?",
+     "id": "m2",
+     "olay": "İhmalle kamu malına verilen zarar nasıl ödettirilir?",
      "soru": "",
      "dogru": "Rayiç bedel üzerinden",
-     "yanlis": "Hurda değeri üzerinden",
+     "yanlis": "Alış bedeli üzerinden",
      "dogruSolda": false,
      "tabela": "Rayiç bedel üzerinden",
-     "aciklama": "md. 12: Kamu malına verilen zarar rayiç bedel üzerinden ilgili memura ödettirilir.",
-     "yanlisNeden": "Hurda değeri esas alınmaz.",
-     "anlat": [
-      "**Kamu malı ve kişisel sorumluluk (md. 12-13)**\n\n• **md. 12 – Kamu malları:** Memurlar kamu mallarının korunması ve her an hizmete hazır bulundurulması için gereken tedbirleri almakla yükümlüdür. Bu mallar **kamu hizmeti dışında kullanılamaz**. **Kasıt, kusur, ihmal veya tedbirsizlik** sonucu kamu malına verilen zarar, **rayiç bedel** üzerinden ilgili memura ödettirilir."
-     ]
+     "aciklama": "Zarar rayiç bedeldir.",
+     "yanlisNeden": "Alış bedeli değildir."
     },
     {
-     "id": "q02",
-     "olay": "Okulda bir öğretmenin görevini yaparken verdiği zarar nedeniyle veli tazminat davası açmak istemektedir.",
-     "soru": "657 sayılı Kanun'a göre dava kime karşı açılır?",
-     "dogru": "İlgili kuruma",
-     "yanlis": "Okul müdürüne",
-     "dogruSolda": false,
-     "tabela": "İlgili kuruma",
-     "aciklama": "md. 13: Kişiler, kamu hizmetinin yürütülmesinden doğan zararlar için memur aleyhine değil, ilgili kurum aleyhine dava açar; kurumun memura rücu hakkı saklıdır.",
-     "yanlisNeden": "Okul müdürüne dava açılamaz.",
-     "anlat": [
-      "**Kamu malı ve kişisel sorumluluk (md. 12-13)**\n\n• **md. 13 – Kişisel sorumluluk ve tazmin:** Kişiler, kamu hizmetinin yürütülmesinden doğan zararlar için **memur aleyhine değil, ilgili kurum aleyhine** dava açar. Kurumun, sorumlu memura **rücu hakkı** saklıdır.\nBak hocam: Veli öğretmene değil, **Bakanlığa (kuruma)** dava açar. Anayasa md. 129 ve md. 40'taki \"Devlet tazmin eder, rücu eder\" kuralıyla aynı mantık."
-     ]
-    },
-    {
-     "id": "q10",
-     "olay": "657 sayılı Kanun'a göre görevden ayrılmış bir memur, görevi sırasında öğrendiği gizli bilgileri kimin izniyle açıklayabilir?",
+     "id": "m3",
+     "olay": "Öğretmenin hatasından zarar gören veli kime dava açar?",
      "soru": "",
-     "dogru": "Yetkili bakanın yazılı izniyle",
-     "yanlis": "Eski amirinin sözlü izniyle",
+     "dogru": "Kuruma (Bakanlığa)",
+     "yanlis": "Doğrudan öğretmene",
      "dogruSolda": true,
-     "tabela": "Basına bilgi ve gizlilik",
-     "aciklama": "md. 31: Memurlar kamu hizmetleriyle ilgili gizli bilgileri, görevden ayrılmış olsalar bile, yetkili bakanın yazılı izni olmadıkça açıklayamaz.",
-     "yanlisNeden": "Eski amirin sözlü izni yetmez.",
-     "anlat": [
-      "**Basına bilgi ve gizlilik (md. 15, 31)**\n\n• **md. 15 – Basına bilgi veya demeç verme:** Memurlar kamu hizmetleriyle ilgili konularda **basına, haber ajanslarına veya radyo ve televizyon kurumlarına** bilgi veya demeç **veremez**. Bu konuda yetkili olanlar mevzuatta belirtilir.\n• **md. 31 – Gizli bilgileri açıklama yasağı:** Memurlar kamu hizmetleriyle ilgili gizli bilgileri, görevlerinden **ayrılmış olsalar bile**, yetkili **bakanın yazılı izni** olmadıkça açıklayamaz."
-     ]
+     "tabela": "Kuruma (Bakanlığa)",
+     "aciklama": "Md. 13 kurum aleyhine dava ister.",
+     "yanlisNeden": "Memur aleyhine açılmaz."
+    },
+    {
+     "id": "m4",
+     "olay": "Kurum, zararı ödedikten sonra ne yapabilir?",
+     "soru": "",
+     "dogru": "Sorumlu memura rücu eder",
+     "yanlis": "Hiçbir şey yapamaz",
+     "dogruSolda": false,
+     "tabela": "Sorumlu memura rücu eder",
+     "aciklama": "Kurumun rücu hakkı vardır.",
+     "yanlisNeden": "Rücu saklıdır."
+    },
+    {
+     "id": "m5",
+     "olay": "Öğretmen okuldaki bir olay hakkında televizyona demeç verebilir mi?",
+     "soru": "",
+     "dogru": "Hayır, yetkili değilse veremez",
+     "yanlis": "Evet, ifade özgürlüğü",
+     "dogruSolda": true,
+     "tabela": "Hayır, yetkili değilse",
+     "aciklama": "Md. 15 demeç yasağı koyar.",
+     "yanlisNeden": "Yetki mevzuattadır."
+    },
+    {
+     "id": "m6",
+     "olay": "Görevden ayrılan memur gizli bilgiyi açıklayabilir mi?",
+     "soru": "",
+     "dogru": "Hayır, bakanın yazılı izni olmadıkça",
+     "yanlis": "Evet, ayrıldıktan sonra serbesttir",
+     "dogruSolda": false,
+     "tabela": "Hayır, bakanın yazılı izni",
+     "aciklama": "Yasak ayrıldıktan sonra da sürer.",
+     "yanlisNeden": "Serbest değildir."
+    },
+    {
+     "id": "m7",
+     "olay": "Memur denetimindeki bir şirketten menfaat sağlayabilir mi?",
+     "soru": "",
+     "dogru": "Hayır (md. 30)",
+     "yanlis": "Evet, yazılı izinle",
+     "dogruSolda": true,
+     "tabela": "Hayır (md. 30)",
+     "aciklama": "Menfaat yasaktır.",
+     "yanlisNeden": "İzin de olmaz."
+    },
+    {
+     "id": "m8",
+     "olay": "Hangisi kamu malına zarar sebebi olarak sayılmaz?",
+     "soru": "",
+     "dogru": "Doğal yıpranma",
+     "yanlis": "Tedbirsizlik",
+     "dogruSolda": false,
+     "tabela": "Doğal yıpranma",
+     "aciklama": "Kanun kasıt, kusur, ihmal, tedbirsizlik sayar.",
+     "yanlisNeden": "Tedbirsizlik sayılır."
+    },
+    {
+     "id": "m9",
+     "olay": "Memurun çekilme hakkı hangi maddededir?",
+     "soru": "",
+     "dogru": "Md. 20",
+     "yanlis": "Md. 30",
+     "dogruSolda": true,
+     "tabela": "Md. 20",
+     "aciklama": "Çekilme md. 20'dir.",
+     "yanlisNeden": "Md. 30 menfaattir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Basına bilgi ve gizlilik (md. 15, 31)",
-   "alt": "Menfaat sağlama ve çekilme (md. 20, 30), Görev yeri değişikliği (md. 76)",
+   "id": "vekalet",
+   "ad": "Yer değiştirme, vekâlet, ikinci görev ve ek ders yolu",
+   "alt": "Md. 73-91",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q11",
-     "olay": "657 sayılı Kanun'a göre memurların kamu hizmetleriyle ilgili konularda basına bilgi veya demeç vermesiyle ilgili hangisi doğrudur?",
+     "id": "v1",
+     "olay": "Memur isteğiyle en çok kaç derece aşağı kadroya atanabilir?",
      "soru": "",
-     "dogru": "Veremez; bu konuda yetkili olanlar mevzuatta belirtilir",
-     "yanlis": "Amirine haber vermek şartıyla verebilir",
+     "dogru": "Üç derece",
+     "yanlis": "Beş derece",
      "dogruSolda": false,
-     "tabela": "Basına bilgi ve gizlilik",
-     "aciklama": "md. 15: Memurlar kamu hizmetleriyle ilgili konularda basına, haber ajanslarına veya radyo ve televizyon kurumlarına bilgi veya demeç veremez.",
-     "yanlisNeden": "Amirine haber vermek yetmez."
+     "tabela": "Üç derece",
+     "aciklama": "Sınır üç derecedir.",
+     "yanlisNeden": "Beş yanlıştır.",
+     "anlat": [
+      "• **Md. 76 görev yeri değişikliği:** kazanılmış hak derecesine **eşit veya üst** kadroya, **aynı veya başka yerlere** naklen atama. İsteğiyle **en çok üç derece altı** kadroya; eski derecesine **süre şartı aranmadan** dönebilir.\n• **Md. 73 becayiş:** aynı kurumun **başka yerlerdeki**, **aynı sınıftaki** memurları karşılıklı yer değiştirmeyi isteyebilir; atamaya yetkili amirin **uygun bulmasına** bağlıdır, kendiliğinden hak değildir.\n• **Md. 91:** kadrosu kaldırılan memur **en geç 6 ay** içinde uygun kadroya atanır; **açıkta bırakılmaz**.",
+      "• **Md. 86 vekâlet:** **kanuni izin, geçici görev, disiplin cezası** veya **görevden uzaklaştırma** nedeniyle ayrılan memurun yerine **kurum içinden, diğer kurumlardan veya açıktan** vekil. **Kural aylıksız.** **İlkokul öğretmenliği** (yaz tatili hariç), tabip, eczacı, hemşire, mühendis, din hizmetleri gibi kadrolara **açıktan vekil**; **üç aydan fazla** süren kısımda **vekâlet aylığı**.\n• **Md. 87 ikinci görev yasağı:** kurumlar, Devlete ait iktisadi kurumlar ve sermayesinin **yarısından fazlası** Devlete ait bankalarda ikinci görev verilmez; **hakemlik, bilirkişilik** gibi istisnalar var.\n• **Md. 88:** **okul ve enstitü müdürlüğü, başyardımcılık, müdür yardımcılığı** gibi eğitim yönetimi görevleri **ikinci görev** olarak yaptırılabilir.\n• **Md. 89 ders görevi:** öğretmen yoksa **ücretle ek ders görevi**; ders saatleri **Cumhurbaşkanı kararıyla**."
+     ]
     },
     {
-     "id": "q19",
-     "olay": "657 sayılı Kanun'a göre memurun denetimi altında bulunan bir teşebbüsten doğrudan veya dolaylı yarar sağlaması hangi yasak kapsamındadır?",
+     "id": "v2",
+     "olay": "İsteğiyle alt dereceye geçen memur eski derecesine nasıl döner?",
      "soru": "",
-     "dogru": "Menfaat sağlama yasağı",
-     "yanlis": "Basına demeç yasağı",
+     "dogru": "Süre şartı aranmadan",
+     "yanlis": "Üç yıl bekleyerek",
+     "dogruSolda": true,
+     "tabela": "Süre şartı aranmadan",
+     "aciklama": "Dönüşte süre şartı yoktur.",
+     "yanlisNeden": "Bekleme yoktur."
+    },
+    {
+     "id": "v3",
+     "olay": "Becayiş kendiliğinden bir hak mıdır?",
+     "soru": "",
+     "dogru": "Hayır, atamaya yetkili amirin uygun bulmasına bağlıdır",
+     "yanlis": "Evet",
      "dogruSolda": false,
-     "tabela": "Menfaat sağlama yasağı",
-     "aciklama": "md. 30: Memurlar denetimleri altındaki veya kurumlarıyla ilişkili teşebbüslerden doğrudan veya dolaylı menfaat sağlayamaz.",
-     "anlat": [
-      "**Menfaat sağlama ve çekilme (md. 20, 30)**\n\n• **md. 30 – Menfaat sağlama yasağı:** Memurlar, denetimleri altında bulunan veya kurumlarıyla ilişkisi olan bir teşebbüsten doğrudan veya dolaylı olarak **menfaat sağlayamaz**.\n• **md. 20 – Çekilme hakkı:** Devlet memurları kanunda belirtilen esaslara göre memurluktan **çekilebilir** (ayrıntı md. 94: yerine atanan gelinceye kadar, en çok bir ay görevini sürdürür)."
-     ]
+     "tabela": "Hayır, atamaya yetkili",
+     "aciklama": "Becayiş amirin onayına bağlıdır.",
+     "yanlisNeden": "Kendiliğinden hak değildir."
     },
     {
-     "id": "q09",
-     "olay": "657 sayılı Kanun'a göre memur kendi isteğiyle kazanılmış hak derecesinin en çok kaç derece altındaki kadroya atanabilir?",
+     "id": "v4",
+     "olay": "Becayiş için memurlar hangi şartı taşımalıdır?",
      "soru": "",
-     "dogru": "3",
-     "yanlis": "1",
-     "dogruSolda": false,
-     "tabela": "3",
-     "aciklama": "md. 76: Memurlar isteğiyle kazanılmış hak derecelerinin en çok üç derece altındaki kadrolara atanabilir.",
-     "yanlisNeden": "Bir derece değil.",
-     "anlat": [
-      "**Görev yeri değişikliği (md. 76)**\n\nKurumlar, memurları **kazanılmış hak aylık derecelerine eşit veya daha üst** kadro derecelerine, kurum içinde **aynı veya başka yerlerdeki** kadrolara naklen atayabilir. Memurlar **isteğiyle**, kazanılmış hak derecelerinin **en çok üç derece altındaki** kadrolara atanabilir; bunlar daha sonra eski derecelerine **süre şartı aranmadan** dönebilir."
-     ]
-    },
-    {
-     "id": "q20",
-     "olay": "657 sayılı Kanun'a göre\nI. Haftalık çalışma süresi genel olarak 40 saattir.\nII. Engelli memura isteği dışında gece nöbeti verilemez.\nIII. Memur kendi isteğiyle kazanılmış hak derecesinin en çok beş derece altına atanabilir.",
-     "soru": "ifadelerinden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
+     "dogru": "Aynı kurumun başka yerlerindeki aynı sınıftaki memurlar olmak",
+     "yanlis": "Farklı kurumlarda olmak",
      "dogruSolda": true,
-     "tabela": "Görev yeri değişikliği (md.",
-     "aciklama": "III yanlıştır: md. 76'ya göre en çok üç derece altındaki kadrolara atanabilir. I md. 99, II md. 101'dedir."
+     "tabela": "Aynı kurumun başka",
+     "aciklama": "Becayiş aynı kurum, aynı sınıftır.",
+     "yanlisNeden": "Farklı kurum olmaz."
     },
     {
-     "id": "q08",
-     "olay": "657 sayılı Kanun'a göre vekâletle ilgili hangisi doğrudur?",
+     "id": "v5",
+     "olay": "Kadrosu kaldırılan memur en geç ne kadar sürede atanır?",
      "soru": "",
-     "dogru": "Vekâlet kural olarak aylıksız yürütülür",
-     "yanlis": "Vekâlet her zaman aylıklı yürütülür",
-     "dogruSolda": true,
-     "tabela": "Vekâlet (md. 86)",
-     "aciklama": "md. 86: Vekâlet kural olarak aylıksızdır; ilkokul öğretmenliği (yaz tatili hariç), sağlık ve teknik meslekler gibi kadrolara açıktan vekil atanabilir.",
-     "yanlisNeden": "Her zaman aylıklı değildir.",
-     "anlat": [
-      "**Vekâlet (md. 86)**\n\n• Memurun **kanuni izin, geçici görev, disiplin cezası** uygulaması veya **görevden uzaklaştırma** nedeniyle görevinden ayrılması hâlinde, yerine **kurum içinden, diğer kurumlardan veya açıktan** vekil atanabilir.\n• **Vekâlet kural olarak aylıksız yürütülür.**"
-     ]
-    },
-    {
-     "id": "q12",
-     "olay": "657 sayılı Kanun'a göre ücretli ders görevinde ders saatlerinin sayısı ve ders görevi alacakların nitelikleri nasıl belirlenir?",
-     "soru": "",
-     "dogru": "Cumhurbaşkanı kararıyla",
-     "yanlis": "Valilik kararıyla",
-     "dogruSolda": false,
-     "tabela": "Cumhurbaşkanı kararıyla",
-     "aciklama": "md. 89: Ücretli ders saatlerinin sayısı, ders görevi alacakların nitelikleri ve diğer hususlar Cumhurbaşkanı kararıyla belirlenir.",
-     "yanlisNeden": "Valilik belirlemez.",
-     "anlat": [
-      "**Vekâlet (md. 86)**\n\n• **İlkokul öğretmenliği** (yaz tatili hariç), tabiplik, diş tabipliği, eczacılık, ebelik, hemşirelik, mühendislik, mimarlık, veterinerlik ve din hizmetleri gibi kadrolara **açıktan vekil** atanabilir.\n• Vekâlet görevinin **üç aydan fazla süren** kısmında, bu gruplara vekâleten atananlara vekâlet aylığı ödenir.",
-      "**İkinci görev ve ek ders (md. 87-89)**\n\n• **md. 87 – İkinci görev yasağı:** Memura, kanun kapsamındaki kurumlarda, sermayesinin tamamı Devlete ait iktisadi kurumlarda ve sermayesinin **yarısından fazlası** Devlete ait bankalarda **ikinci bir görev verilemez**; bu kurumlardan ayrıca para ödenmez ve yarar sağlanamaz. Hakemlik, bilirkişilik, tasfiye memurluğu, bazı kurul ve komisyon üyelikleri istisnadır.",
-      "**İkinci görev ve ek ders (md. 87-89)**\n\n• **md. 88 – İkinci görev verilebilecekler:** Sürekli hizmetler, özel kanunlar veya Cumhurbaşkanlığı kararnameleriyle öngörülen görevler ikinci görev olarak verilebilir. Tabip, diş tabibi, eczacı, avukat gibi meslek mensupları atamaya yetkili amirin onayıyla ikinci görev alabilir. **Okul ve enstitü müdürlüğü, başyardımcılık ve müdür yardımcılığı gibi eğitim yönetimi görevleri** de ikinci görev olarak yaptırılabilir.",
-      "**İkinci görev ve ek ders (md. 87-89)**\n\n• **md. 89 – Ders görevi:** Eğitim ve öğretim kurumlarında öğretmen veya öğretim üyesi bulunmaması hâlinde, öğretmenlere, öğretim üyelerine, diğer memurlara veya açıktan atanacaklara **ücretle ek ders görevi** verilebilir. Ücretli ders saatlerinin sayısı ve diğer hususlar **Cumhurbaşkanı kararıyla** belirlenir."
-     ]
-    },
-    {
-     "id": "q04",
-     "olay": "657 sayılı Kanun'a göre hangisi ikinci görev olarak yaptırılabilecek eğitim yönetimi görevlerindendir?",
-     "soru": "",
-     "dogru": "Okul müdür yardımcılığı",
-     "yanlis": "Belediye başkanlığı",
-     "dogruSolda": true,
-     "tabela": "Okul müdür yardımcılığı",
-     "aciklama": "md. 88: Okul ve enstitü müdürlüğü, başyardımcılık ve müdür yardımcılığı gibi eğitim yönetimi görevleri ikinci görev olarak yaptırılabilir.",
-     "yanlisNeden": "Belediye başkanlığı ikinci görev olamaz.",
-     "anlat": [
-      "**İkinci görev ve ek ders (md. 87-89)**\n\nBurada çok kişi yanılıyor: **Okul müdürlüğü ve müdür yardımcılığı 657 md. 88'e göre \"ikinci görev\" olarak yaptırılabilen eğitim yönetimi görevleridir.** Öğretmen kadrosu üzerinde yöneticilik yapan kişinin asıl kadrosu öğretmenliktir."
-     ]
-    },
-    {
-     "id": "q16",
-     "olay": "657 sayılı Kanun'a göre okul müdürlüğü görevinin niteliğiyle ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "md. 88'e göre ikinci görev olarak yaptırılabilen eğitim yönetimi görevlerindendir.",
-     "yanlis": "İkinci görev yasağı kapsamında olduğundan yaptırılamaz",
-     "dogruSolda": true,
-     "tabela": "İkinci görev ve ek ders (md.",
-     "aciklama": "md. 87 yasağı ile md. 88 istisnası karıştırılır; okul müdürlüğü md. 88'de sayılır.",
-     "yanlisNeden": "Madde karıştırıldı: md. 87 yasaktır ama md. 88 bu görevleri istisna sayar."
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Çalışma saatleri ve gece nöbeti (md. 99-101)",
-   "alt": "Disiplin cezalarının amacı (md. 124), Yer değiştirme, kadro ve fazla çalışma (md. 73, 91, 178)",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q05",
-     "olay": "657 sayılı Kanun'a göre memurların haftalık çalışma süresi genel olarak kaç saattir?",
-     "soru": "",
-     "dogru": "40",
-     "yanlis": "45",
-     "dogruSolda": true,
-     "tabela": "40",
-     "aciklama": "md. 99: Haftalık çalışma süresi genel olarak 40 saattir; Cumartesi ve Pazar tatildir.",
-     "yanlisNeden": "45 saat İş Kanunu'ndaki üst sınırdır.",
-     "anlat": [
-      "**Çalışma saatleri ve gece nöbeti (md. 99-101)**\n\n• **md. 99 – Çalışma saatleri**: Haftalık çalışma süresi genel olarak **40 saattir**; **Cumartesi ve Pazar tatil**. Kanunlar, kurum ve hizmetlerin özelliğine göre farklı çalışma süreleri belirleyebilir."
-     ]
-    },
-    {
-     "id": "q03",
-     "olay": "657 sayılı Kanun'a göre illerde günlük çalışmanın başlama ve bitiş saatleri ile öğle dinlenme süresini kim belirler?",
-     "soru": "",
-     "dogru": "Valiler",
-     "yanlis": "İl millî eğitim müdürü",
-     "dogruSolda": false,
-     "tabela": "Valiler",
-     "aciklama": "md. 100: Günlük çalışma saatleri merkezde Cumhurbaşkanınca, illerde valilerce belirlenir.",
-     "yanlisNeden": "İl millî eğitim müdürü belirlemez.",
-     "anlat": [
-      "**Çalışma saatleri ve gece nöbeti (md. 99-101)**\n\n• **md. 100 – Günlük çalışma saatleri**: Günlük başlama ve bitiş saatleri ile öğle dinlenme süresi **merkezde Cumhurbaşkanınca, illerde valilerce** belirlenir. Engelliler için merkezde üst yöneticiler, taşrada mülki amirler farklı saat belirleyebilir."
-     ]
-    },
-    {
-     "id": "q15",
-     "olay": "657 sayılı Kanun'a göre günlük çalışma saatleriyle ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Merkezde Cumhurbaşkanınca, illerde valilerce belirlenir",
-     "yanlis": "Merkezde Bakanlıkça, illerde il müdürlerince belirlenir",
-     "dogruSolda": true,
-     "tabela": "Çalışma saatleri ve gece",
-     "aciklama": "İl millî eğitim müdürü veya bakanlık çeldiricidir; yetki merkezde Cumhurbaşkanında, illerde validedir.",
-     "yanlisNeden": "Makam değiştirildi: Bakanlık ve il müdürü yetkili değildir."
-    },
-    {
-     "id": "q06",
-     "olay": "Doğum yapan kadın memura 657 sayılı Kanun'a göre doğumdan sonra ne kadar süreyle gece nöbeti verilemez?",
-     "soru": "",
-     "dogru": "2 yıl",
+     "dogru": "6 ay",
      "yanlis": "1 yıl",
      "dogruSolda": false,
-     "tabela": "2 yıl",
-     "aciklama": "md. 101: Kadın memura hamileliğin 24. haftasından itibaren ve doğumdan sonraki iki yıl süreyle gece nöbeti ve gece vardiyası verilemez.",
-     "yanlisNeden": "1 yıl değil.",
+     "tabela": "6 ay",
+     "aciklama": "Atama 6 ay içindedir.",
+     "yanlisNeden": "1 yıl yanlıştır."
+    },
+    {
+     "id": "v6",
+     "olay": "Vekâlet hangi durumda verilir?",
+     "soru": "",
+     "dogru": "Kanuni izin, geçici görev, disiplin cezası, görevden uzaklaştırma",
+     "yanlis": "Yalnız emeklilikte",
+     "dogruSolda": true,
+     "tabela": "Kanuni izin, geçici görev",
+     "aciklama": "Md. 86 bu dört durumu sayar.",
+     "yanlisNeden": "Emeklilik kadro boşalmasıdır."
+    },
+    {
+     "id": "v7",
+     "olay": "İlkokul öğretmenliğine açıktan vekil atanabilir mi?",
+     "soru": "",
+     "dogru": "Evet (yaz tatili hariç)",
+     "yanlis": "Hayır",
+     "dogruSolda": false,
+     "tabela": "Evet (yaz tatili hariç)",
+     "aciklama": "İlkokul öğretmenliği sayılan kadrolardandır.",
+     "yanlisNeden": "Atanabilir."
+    },
+    {
+     "id": "v8",
+     "olay": "Vekâlet aylığı hangi kısımda ödenir?",
+     "soru": "",
+     "dogru": "Üç aydan fazla süren kısımda",
+     "yanlis": "İlk günden itibaren",
+     "dogruSolda": true,
+     "tabela": "Üç aydan fazla süren kısımda",
+     "aciklama": "Aylık üç aydan sonrası içindir.",
+     "yanlisNeden": "İlk gün yanlıştır."
+    },
+    {
+     "id": "v9",
+     "olay": "Okul müdür yardımcılığı 657'nin hangi maddesine göre yaptırılır?",
+     "soru": "",
+     "dogru": "Md. 88 (ikinci görev)",
+     "yanlis": "Md. 86 (vekâlet)",
+     "dogruSolda": false,
+     "tabela": "Md. 88 (ikinci görev)",
+     "aciklama": "Eğitim yönetimi md. 88 ikinci görevdir.",
+     "yanlisNeden": "Vekâlet geçici yerine bakmadır."
+    },
+    {
+     "id": "v10",
+     "olay": "Hangisi ikinci görev yasağının istisnasıdır?",
+     "soru": "",
+     "dogru": "Bilirkişilik",
+     "yanlis": "Başka bakanlıkta memurluk",
+     "dogruSolda": false,
+     "tabela": "Bilirkişilik",
+     "aciklama": "Bilirkişilik ve hakemlik istisnadır.",
+     "yanlisNeden": "İkinci memurluk yasaktır."
+    },
+    {
+     "id": "v11",
+     "olay": "Öğretmen bulunmayan okulda ders kim tarafından verilebilir?",
+     "soru": "",
+     "dogru": "Öğretmenlere, memurlara veya açıktan atananlara ücretle ek ders",
+     "yanlis": "Yalnız müdür tarafından",
+     "dogruSolda": true,
+     "tabela": "Öğretmenlere, memurlara",
+     "aciklama": "Md. 89 ek ders görevi verir.",
+     "yanlisNeden": "Yalnız müdür yanlıştır."
+    },
+    {
+     "id": "v12",
+     "olay": "Ücretli ders saatlerinin sayısı nasıl belirlenir?",
+     "soru": "",
+     "dogru": "Cumhurbaşkanı kararıyla",
+     "yanlis": "Okul müdürünün kararıyla",
+     "dogruSolda": false,
+     "tabela": "Cumhurbaşkanı kararıyla",
+     "aciklama": "Ek ders saatleri Cumhurbaşkanı kararıdır.",
+     "yanlisNeden": "Müdür kararı değildir."
+    },
+    {
+     "id": "v13",
+     "olay": "Sermayesinin yarısından fazlası Devlete ait bankada memura ikinci görev verilebilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
+     "dogruSolda": true,
+     "tabela": "Hayır",
+     "aciklama": "Md. 87 bunu yasaklar.",
+     "yanlisNeden": "Verilemez."
+    },
+    {
+     "id": "v14",
+     "olay": "Vekil kimlerden atanabilir?",
+     "soru": "",
+     "dogru": "Kurum içinden, diğer kurumlardan veya açıktan",
+     "yanlis": "Yalnız aynı okuldan",
+     "dogruSolda": false,
+     "tabela": "Kurum içinden, diğer",
+     "aciklama": "Md. 86 üç kaynak sayar.",
+     "yanlisNeden": "Yalnız okul eksiktir."
+    }
+   ]
+  },
+  {
+   "id": "saat",
+   "ad": "Çalışma saatleri, gece nöbeti, fazla çalışma yolu",
+   "alt": "Md. 99-101, 124, 178, 208",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "s1",
+     "olay": "İllerde günlük mesai başlama ve bitiş saatlerini kim belirler?",
+     "soru": "",
+     "dogru": "Vali",
+     "yanlis": "İl millî eğitim müdürü",
+     "dogruSolda": true,
+     "tabela": "Vali",
+     "aciklama": "İllerde valilerce belirlenir.",
+     "yanlisNeden": "İl MEM değildir.",
      "anlat": [
-      "**Çalışma saatleri ve gece nöbeti (md. 99-101)**\n\n• **md. 101 – 24 saat süren hizmetler**: Çalışma saat ve usulünü kurumlar düzenler. Kadın memura, tabip raporunda belirtilmesi hâlinde **hamileliğin 24. haftasından önce**, her hâlde **24. haftasından itibaren** ve **doğumdan sonra iki yıl** süreyle **gece nöbeti ve gece vardiyası verilemez**. **Engelli memura** isteği dışında gece nöbeti verilemez."
+      "• **Md. 99:** haftalık **40 saat**; **Cumartesi ve Pazar tatil**; kanunlar farklı süre belirleyebilir.\n• **Md. 100:** günlük başlama-bitiş ve öğle dinlenmesi **merkezde Cumhurbaşkanınca, illerde valilerce**; engelliler için merkezde üst yönetici, taşrada **mülki amir** farklı saat belirleyebilir.\n• **Md. 101:** 24 saat süren hizmetlerde usulü kurumlar düzenler. Kadın memura, tabip raporu varsa **hamileliğin 24. haftasından önce**, her hâlde **24. haftasından itibaren** ve **doğumdan sonra iki yıl** **gece nöbeti verilemez**. **Engelli memura** isteği dışında gece nöbeti verilemez.\n• **Md. 124 disiplin cezalarının amacı:** **kamu hizmetlerinin gereği gibi yürütülmesini sağlamak**; ödevini yapmayan, emredileni yapmayan, yasaklananı yapana **md. 125'teki** cezalardan biri.\n• **Md. 178 fazla çalışma:** ücret verilmeyen fazla çalışmanın karşılığı izin: **her 8 saat için 1 gün**.\n• **Md. 208 ölüm yardımı:** memurun **eşi ya da çocuğu** ölünce memura, **memur ölünce ailesine**."
      ]
     },
     {
-     "id": "q17",
-     "olay": "657 sayılı Kanun'a göre kadın memura gece nöbeti verilemeyecek durumlarla ilgili hangisi doğrudur?",
+     "id": "s2",
+     "olay": "Merkezde günlük çalışma saatlerini kim belirler?",
      "soru": "",
-     "dogru": "Hamileliğin 24. haftasından itibaren ve doğumdan sonra iki yıl verilemez.",
-     "yanlis": "Doğumdan sonra bir yıl verilemez",
+     "dogru": "Cumhurbaşkanı",
+     "yanlis": "İçişleri Bakanı",
      "dogruSolda": false,
-     "tabela": "Çalışma saatleri ve gece",
-     "aciklama": "Bir yıl ve altı ay çeldiricidir; doğru süre doğumdan sonra iki yıldır.",
-     "yanlisNeden": "Süre kısaltıldı: Doğumdan sonra iki yıldır."
+     "tabela": "Cumhurbaşkanı",
+     "aciklama": "Merkezde Cumhurbaşkanınca belirlenir.",
+     "yanlisNeden": "Bakan değildir."
     },
     {
-     "id": "q18",
-     "olay": "657 sayılı Kanun'a göre disiplin cezalarının amacı hangisidir?",
+     "id": "s3",
+     "olay": "Hamile memura hangi haftadan itibaren her hâlde gece nöbeti verilemez?",
+     "soru": "",
+     "dogru": "24. hafta",
+     "yanlis": "20. hafta",
+     "dogruSolda": true,
+     "tabela": "24. hafta",
+     "aciklama": "Her hâlde 24. haftadan itibaren verilmez.",
+     "yanlisNeden": "20 yanlıştır."
+    },
+    {
+     "id": "s4",
+     "olay": "Doğumdan sonra kaç yıl kadın memura gece nöbeti verilemez?",
+     "soru": "",
+     "dogru": "İki yıl",
+     "yanlis": "Bir yıl",
+     "dogruSolda": false,
+     "tabela": "İki yıl",
+     "aciklama": "Süre iki yıldır.",
+     "yanlisNeden": "Bir yıl yanlıştır."
+    },
+    {
+     "id": "s5",
+     "olay": "Engelli memura gece nöbeti verilebilir mi?",
+     "soru": "",
+     "dogru": "Yalnız isteğiyle",
+     "yanlis": "Her zaman",
+     "dogruSolda": true,
+     "tabela": "Yalnız isteğiyle",
+     "aciklama": "İsteği dışında verilemez.",
+     "yanlisNeden": "Her zaman yanlıştır."
+    },
+    {
+     "id": "s6",
+     "olay": "Ücret verilmeyen fazla çalışmanın karşılığı nedir?",
+     "soru": "",
+     "dogru": "Her 8 saat için 1 gün izin",
+     "yanlis": "Her 4 saat için 1 gün izin",
+     "dogruSolda": false,
+     "tabela": "Her 8 saat için 1 gün izin",
+     "aciklama": "Fazla çalışmada 8 saat bir gündür.",
+     "yanlisNeden": "4 saat yanlıştır."
+    },
+    {
+     "id": "s7",
+     "olay": "Memurun eşi öldüğünde ölüm yardımı kime ödenir?",
+     "soru": "",
+     "dogru": "Memura",
+     "yanlis": "Memurun ailesine",
+     "dogruSolda": true,
+     "tabela": "Memura",
+     "aciklama": "Eş veya çocuk ölümünde memura ödenir.",
+     "yanlisNeden": "Aileye memur ölünce ödenir."
+    },
+    {
+     "id": "s8",
+     "olay": "Disiplin cezalarının amacı nedir (md. 124)?",
      "soru": "",
      "dogru": "Kamu hizmetlerinin gereği gibi yürütülmesini sağlamak",
-     "yanlis": "Memuru cezalandırarak caydırmak",
-     "dogruSolda": true,
-     "tabela": "Disiplin cezalarının amacı",
-     "aciklama": "md. 124: Disiplin cezaları kamu hizmetlerinin gereği gibi yürütülmesini sağlamak amacıyla verilir.",
-     "anlat": [
-      "**Disiplin cezalarının amacı (md. 124)**\n\n**Kamu hizmetlerinin gereği gibi yürütülmesini sağlamak amacıyla**; kanunlar, Cumhurbaşkanlığı kararnameleri ve yönetmeliklerle yüklenen ödevleri yerine getirmeyenlere, emredilen işleri yapmayanlara veya yasaklanan işleri yapanlara, durumun niteliğine ve ağırlık derecesine göre **md. 125'teki** disiplin cezalarından biri verilir.\nZihin kodu: **\"Suç emri yazılı da gelse yapılmaz.\"**"
-     ]
+     "yanlis": "Memuru cezalandırıp caydırmak",
+     "dogruSolda": false,
+     "tabela": "Kamu hizmetlerinin gereği",
+     "aciklama": "Md. 124 hizmetin yürütülmesini esas alır.",
+     "yanlisNeden": "Caydırma amaç olarak yazılmaz."
     },
     {
-     "id": "q24",
-     "olay": "657 sayılı Kanun'a göre memurların karşılıklı yer değiştirmesiyle ilgili hangisi doğrudur?",
+     "id": "s9",
+     "olay": "Engelli memurlar için taşrada farklı çalışma saatini kim belirleyebilir?",
      "soru": "",
-     "dogru": "Yetkili amirin uygun bulmasına bağlıdır",
-     "yanlis": "İki memurun yazılı isteğiyle kesinleşir",
+     "dogru": "Mülki amir",
+     "yanlis": "Okul müdürü",
      "dogruSolda": true,
-     "tabela": "Yer değiştirme, kadro",
-     "aciklama": "İki tarafın anlaşması yeterli sanılır. Md. 73: aynı kurumun aynı sınıftan memurları isteyebilir, yetkili amir uygun bulursa yapılır.",
-     "yanlisNeden": "Takdir unutuldu: İstek tek başına yetmez.",
-     "anlat": [
-      "**Disiplin cezalarının amacı (md. 124)**\n\n**\"Veli memura değil kuruma dava açar, kurum rücu eder.\"**\n**\"40 saat, merkezde Cumhurbaşkanı, ilde vali.\"**\n**\"Müdürlük md. 88: ikinci görev.\"**\n**\"Vekâlet aylıksız; üç aydan sonrası bazı kadrolarda aylıklı.\"**",
-      "**Yer değiştirme, kadro ve fazla çalışma (md. 73, 91, 178)**\n\n• **md. 73 – Karşılıklı yer değiştirme (becayiş):** Aynı kurumun **başka yerlerde** bulunan, **aynı sınıftaki** memurları karşılıklı yer değiştirmeyi isteyebilir. Olması, atamaya yetkili amirin **uygun bulmasına** bağlıdır; kendiliğinden bir hak değildir."
-     ]
+     "tabela": "Mülki amir",
+     "aciklama": "Taşrada mülki amir belirler.",
+     "yanlisNeden": "Okul müdürü değildir."
     },
     {
-     "id": "q23",
-     "olay": "Çalıştığı kurumda kadrosu kaldırılan bir memurla ilgili 657 sayılı Kanun'a göre hangisi doğrudur?",
+     "id": "s10",
+     "olay": "Memurlar için haftalık tatil günleri hangileridir?",
      "soru": "",
-     "dogru": "En geç 6 ay içinde uygun bir kadroya atanır",
-     "yanlis": "Memurluğu kendiliğinden sona erer",
+     "dogru": "Cumartesi ve Pazar",
+     "yanlis": "Yalnız Pazar",
      "dogruSolda": true,
-     "tabela": "Yer değiştirme, kadro",
-     "aciklama": "Kadro kalkınca memurluğun da bittiği sanılır. Md. 91: en geç altı ay içinde kendi kurumunda, olmazsa başka kurumda uygun kadroya atanır.",
-     "yanlisNeden": "Sonuç abartıldı: Kadro kalkar, memurluk sürer.",
-     "anlat": [
-      "**Yer değiştirme, kadro ve fazla çalışma (md. 73, 91, 178)**\n\n• **md. 91 – Kadrosu kaldırılan memur:** En geç **6 ay** içinde kendi kurumunda niteliğine uygun bir kadroya atanır. Kurumda yer yoksa başka bir kuruma atanır; açıkta bırakılmaz.\n• **md. 178 – Fazla çalışma:** Ücret verilmeyen fazla çalışmanın karşılığı izindir: **her 8 saat için 1 gün**.\n• **md. 208 – Ölüm yardımı:** Memurun eşi ya da çocuğu öldüğünde memura, memur öldüğünde ailesine ödenir."
-     ]
+     "tabela": "Cumartesi ve Pazar",
+     "aciklama": "Md. 99 Cumartesi ve Pazar der.",
+     "yanlisNeden": "Yalnız Pazar eksiktir."
+    },
+    {
+     "id": "s11",
+     "olay": "Tabip raporu varsa hamile memura hangi haftadan önce de gece nöbeti verilmez?",
+     "soru": "",
+     "dogru": "24. haftadan önce",
+     "yanlis": "12. haftadan önce",
+     "dogruSolda": false,
+     "tabela": "24. haftadan önce",
+     "aciklama": "Raporla 24. haftadan önce de verilmez.",
+     "yanlisNeden": "12 yanlıştır."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Müdür, bir öğretmene yazılı talimatla nöbet çizelgesini mevzuata aykırı biçimde düzenlemesini emretti; emir suç oluşturmuyor.",
+   "soru": "Öğretmen ne yapar?",
+   "dogru": "Önce bildirir; yazılı ısrarda yapar, sorumluluk müdürde olur",
+   "yanlis": "Hiçbir durumda yapmaz",
+   "dogruSolda": false,
+   "tabela": "Önce bildirir; yazılı",
+   "aciklama": "Suç olmayan aykırı emir yazılı ısrarla yapılır.",
+   "yanlisNeden": "Mutlak ret suç emri içindir."
+  },
+  {
+   "id": "x2",
+   "olay": "Bir veli, beden eğitimi dersinde yaralanan çocuğu için öğretmen aleyhine tazminat davası açtı.",
+   "soru": "Dava doğru kişiye mi açılmış?",
+   "dogru": "Hayır, kurum aleyhine açılmalı",
+   "yanlis": "Evet",
+   "dogruSolda": true,
+   "tabela": "Hayır, kurum aleyhine",
+   "aciklama": "Md. 13 kurum aleyhine dava ister.",
+   "yanlisNeden": "Memur aleyhine açılmaz."
+  },
+  {
+   "id": "x3",
+   "olay": "Okulda 6 ay doğum sonrası olan bir öğretmene müdür gece etkinliği nöbeti yazdı.",
+   "soru": "Hukuka uygun mu?",
+   "dogru": "Hayır, doğumdan sonra iki yıl gece nöbeti verilemez",
+   "yanlis": "Evet, okul nöbetidir",
+   "dogruSolda": false,
+   "tabela": "Hayır, doğumdan sonra iki",
+   "aciklama": "Md. 101 iki yıl yasağı koyar.",
+   "yanlisNeden": "Okul nöbeti istisnası yoktur."
+  },
+  {
+   "id": "x4",
+   "olay": "Bir öğretmen 24 saat ücretsiz fazla çalıştı.",
+   "soru": "Kaç gün izin hakkı doğar?",
+   "dogru": "3 gün",
+   "yanlis": "2 gün",
+   "dogruSolda": true,
+   "tabela": "3 gün",
+   "aciklama": "Her 8 saat 1 gündür.",
+   "yanlisNeden": "24/8=3'tür."
+  },
   {
    "id": "e-1wbraf6",
    "olay": "Memurun itibar ve güvene layık davranma ödevi hangi zaman için geçerlidir?",

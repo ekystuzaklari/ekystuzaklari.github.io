@@ -1,247 +1,308 @@
 {
  "konu": "mev-b5",
  "ad": "3071 Sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun",
- "alt": "7 anlatım, 18 çatal.",
+ "alt": "3071 sayılı Dilekçe Hakkı Kanunu: hak sahipleri, dilekçenin unsurları, incelenmeyecek dilekçeler, cevap süreleri.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Dilekçe Hakkının Sahipleri",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kisa",
+   "ad": "Kısa yol: herkese açık, 30 gün",
+   "alt": "Dilekçe hakkı",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q07",
-     "olay": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre dilekçe hakkı hangisini kapsar?",
-     "soru": "",
-     "dogru": "Kendisiyle veya kamuyla ilgili dilek ve şikâyetleri yetkili makamlara yazıyla bildirmek",
-     "yanlis": "Kurumda var olan bir belgenin örneğini istemek",
-     "dogruSolda": true,
-     "tabela": "Dilekçe Hakkının Sahipleri",
-     "aciklama": "Dilekçe hakkı, dilek ve şikâyetlerin yetkili makamlara yazıyla bildirilmesidir. Belge istemek bilgi edinme hakkıdır.",
-     "yanlisNeden": "Belge örneği istemek bilgi edinme hakkıdır.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Dilekçe hakkı herkese açıktır; dilekçeye en geç 30 gün içinde yazılı cevap verilir.",
-      "**Dilekçe Hakkının Sahipleri**\n\n• **Türk vatandaşları** ve **Türkiye'de ikamet eden yabancılar** (karşılıklılık esasına uyulmak ve **Türkçe** yazılmak kaydıyla) kendileriyle veya kamu ile ilgili dilek ve şikâyetleri hakkında **TBMM'ye ve yetkili makamlara** yazı ile başvurabilir (Anayasa md. 74, 3071 md. 1).\n• Dilekçe hakkı **yazılı** olarak kullanılır; elektronik ortamda yapılan başvurular da (CİMER, e-Devlet) bu kapsamdadır."
-     ]
-    },
-    {
-     "id": "q10",
-     "olay": "Türkiye'de ikamet eden yabancı uyruklu bir veli, çocuğunun okuluyla ilgili bir şikâyetini ilçe millî eğitim müdürlüğüne iletmek istemektedir.",
-     "soru": "3071 sayılı Kanun'a göre bu velinin dilekçe hakkını kullanma koşulu hangisidir?",
-     "dogru": "Karşılıklılık esasına göre ve Türkçe yazarak",
-     "yanlis": "Kendi dillerinde yazarak",
-     "dogruSolda": true,
-     "tabela": "Dilekçe Hakkının Sahipleri",
-     "aciklama": "Yabancılar karşılıklılık esasına göre ve dilekçelerini Türkçe yazmak koşuluyla bu hakkı kullanır.",
-     "yanlisNeden": "Kendi dillerinde yazamazlar."
-    },
-    {
-     "id": "q11",
-     "olay": "Türkiye'de faaliyet gösteren yabancı bir eğitim kuruluşunun temsilcisi, Bakanlıktan bilgi edinmek istemektedir.",
-     "soru": "4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre yabancıların bilgi edinme hakkıyla ilgili hangisi doğrudur?",
-     "dogru": "Yabancılar karşılıklılık esasına göre, kendileriyle veya faaliyet alanlarıyla ilgili bilgi isteyebilir.",
-     "yanlis": "Yabancılar yalnızca vatandaşlık işlemleriyle ilgili bilgi isteyebilir.",
-     "dogruSolda": true,
-     "tabela": "Dilekçe Hakkının Sahipleri",
-     "aciklama": "Türkiye'de ikamet eden yabancılar, karşılıklılık esasına göre ve kendileriyle ya da faaliyet alanlarıyla ilgili konularda başvurabilir.",
-     "yanlisNeden": "Vatandaşlık işlemleriyle sınırlı değildir."
-    },
-    {
-     "id": "q16",
-     "olay": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre yabancıların dilekçe hakkıyla ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Türkiye'de ikamet eden yabancılar, karşılıklılık esasına göre ve Türkçe yazmak kaydıyla kullanabilir.",
-     "yanlis": "Türkiye'de ikamet eden yabancılar, karşılıklılık esasına göre ve kendi dillerinde yazarak kullanabilir.",
-     "dogruSolda": true,
-     "tabela": "Dilekçe Hakkının Sahipleri",
-     "aciklama": "Dilekçe hakkı yalnız vatandaşa ait sanılır; Türkiye'de ikamet eden yabancılar da karşılıklılık ve Türkçe şartıyla kullanabilir.",
-     "yanlisNeden": "Şart değiştirildi: Türkçe şartı \"kendi dilleri\" yapılmış."
-    },
-    {
-     "id": "q19",
-     "olay": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre dilekçe hakkı aşağıdaki makamlardan hangisine karşı kullanılabilir?",
-     "soru": "",
-     "dogru": "TBMM'ye ve yetkili makamlara",
-     "yanlis": "Yalnız mahkemelere",
-     "dogruSolda": true,
-     "tabela": "TBMM'ye ve yetkili makamlara",
-     "aciklama": "\"Yalnız\" kelimesi kapsamı daraltır. Dilekçe hakkı, kişinin kendisi veya kamu ile ilgili dilek ve şikâyetleri hakkında TBMM'ye ve yetkili makamlara yazılı başvurudur.",
-     "yanlisNeden": "Kapsam karıştırıldı: Yargı yetkisine giren konular dilekçeyle incelenmez."
-    },
-    {
-     "id": "q21",
-     "olay": "Bir veli, okul yönetimiyle ilgili şikâyetini Cumhurbaşkanlığı İletişim Merkezi (CİMER) üzerinden iletmiştir.",
-     "soru": "CİMER veya e-Devlet üzerinden yapılan başvurularla ilgili hangisi doğrudur?",
-     "dogru": "Dilekçe hakkı kapsamında değerlendirilir",
-     "yanlis": "Yalnız bilgi edinme hakkı kapsamında değerlendirilir",
-     "dogruSolda": true,
-     "tabela": "Dilekçe Hakkının Sahipleri",
-     "aciklama": "Islak imza olmadığı için elektronik başvuru geçersiz sanılır. Elektronik ortamdaki başvurular da dilekçe hakkı kapsamındadır.",
-     "yanlisNeden": "Hak karıştırıldı: Konusuna göre dilekçe de olabilir."
-    }
-   ]
-  },
-  {
-   "id": "y2",
-   "ad": "2. Dilekçe Hakkının Sahipleri (2)",
-   "alt": "Dilekçede Bulunması Gerekenler, İncelenmeyecek Dilekçeler (md. 6)",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q25",
-     "olay": "I. Türkiye'de ikamet eden yabancılar karşılıklılık esasına uyulmak ve Türkçe yazılmak kaydıyla başvurabilir.\nII. Yargı mercilerinin görevine giren konulardaki dilekçeler incelenmez.\nIII. Cevap süresi 15 iş günüdür.",
-     "soru": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": false,
-     "tabela": "Dilekçe Hakkının Sahipleri",
-     "aciklama": "Dilekçeye cevap süresi 30 gündür; 15 iş günü bilgi edinme süresidir."
-    },
-    {
-     "id": "q08",
-     "olay": "Bir okul müdürlüğüne, dilekçe sahibinin adı, soyadı ve adresi yazılı olan ancak imzası bulunmayan bir dilekçe ulaşmıştır.",
-     "soru": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre bu dilekçeyle ilgili hangisi doğrudur?",
-     "dogru": "İşleme konulmaz",
-     "yanlis": "Muhtarlık onayıyla işleme konulur",
-     "dogruSolda": false,
-     "tabela": "İşleme konulmaz",
-     "aciklama": "Dilekçede ad, soyad, imza ve iş ya da ikametgâh adresinin bulunması gerekir. Bunlardan biri eksik olan dilekçe işleme konulmaz.",
-     "yanlisNeden": "Muhtar onayı diye bir usul yoktur.",
-     "anlat": [
-      "**Dilekçede Bulunması Gerekenler**\n\n• Dilekçe sahibinin **adı, soyadı** ve **imzası**, **iş veya yerleşim yeri adresi** bulunmalıdır."
-     ]
-    },
-    {
-     "id": "q18",
-     "olay": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre aşağıdaki dilekçelerden hangisi incelenmez?",
-     "soru": "",
-     "dogru": "Adı, soyadı, imzası ya da adresi bulunmayan dilekçe",
-     "yanlis": "Elektronik ortamda verilen, adı, soyadı, imzası ve adresi bulunan dilekçe",
-     "dogruSolda": true,
-     "tabela": "Dilekçede Bulunması",
-     "aciklama": "Şikâyet içeren dilekçe de incelenir; kimlik, imza ya da adres bilgisi olmayan dilekçeler incelenmez.",
-     "yanlisNeden": "Doğru bilgi: Elektronik dilekçe şartları taşıyorsa incelenir."
-    },
-    {
-     "id": "q09",
-     "olay": "Bir il millî eğitim müdürlüğüne çeşitli dilekçeler verilmiştir.",
-     "soru": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre aşağıdaki dilekçelerden hangisi işleme konulmaz?",
-     "dogru": "Devam eden bir davanın konusu hakkında yazılmış dilekçe",
-     "yanlis": "Okul bahçesinin düzenlenmesini isteyen imzalı dilekçe",
-     "dogruSolda": false,
-     "tabela": "İncelenmeyecek Dilekçeler",
-     "aciklama": "Yargı mercilerinin görevine giren konulardaki dilekçeler işleme konulmaz.",
-     "yanlisNeden": "İmzalı dilekçe işleme konulur.",
-     "anlat": [
-      "**İncelenmeyecek Dilekçeler (md. 6)**\n\n**Durum** **Yargı mercilerinin** görevine giren konular Konusu **yargı kararına bağlanmış** veya yargı yolu açık olan işler (yargı merciine başvurulmuş konular) Dilekçe sahibinin **adı, soyadı, imzası veya iş ya da yerleşim yeri adresi** bulunmayan dilekçeler Konusu belli olmayan dilekçeler"
-     ]
-    },
-    {
-     "id": "q14",
-     "olay": "Bir veli, okul servisinin güvenliğiyle ilgili şikâyetini dilekçeyle ilçe millî eğitim müdürlüğüne iletmiştir.",
-     "soru": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre bu başvuruya gerekçeli cevap verilmesi gereken en geç süre hangisidir?",
-     "dogru": "30 gün",
-     "yanlis": "60 gün",
-     "dogruSolda": true,
-     "tabela": "30 gün",
-     "aciklama": "Dilekçe sahibine en geç 30 gün içinde gerekçeli cevap verilir. 15 iş günü bilgi edinme süresidir; 60 gün TBMM Dilekçe Komisyonunun süresidir.",
-     "yanlisNeden": "60 gün TBMM Dilekçe Komisyonunun süresidir.",
-     "anlat": [
-      "**Cevap Süresi (md. 7)**\n\n• Vatandaşlara dilekçeleri hakkında yapılan işlemin sonucu veya yapılan inceleme ve işlemin safhası **en geç 30 gün** içinde gerekçeli olarak **yazılı** bildirilir.\n• Dilekçe yetkili olmayan bir makama verilmişse, o makam dilekçeyi **yetkili makama gönderir** ve durumu dilekçe sahibine bildirir."
-     ]
-    },
-    {
-     "id": "q15",
-     "olay": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre yetkili makamlara yapılan dilekçe başvurularına cevap verilmesi gereken en geç süre hangisidir?",
+     "id": "k1",
+     "olay": "Dilekçeye en geç kaç gün içinde cevap verilir?",
      "soru": "",
      "dogru": "30 gün",
      "yanlis": "15 gün",
      "dogruSolda": false,
      "tabela": "30 gün",
-     "aciklama": "15 iş günü bilgi edinme başvurusu süresidir; dilekçelere en geç 30 gün içinde cevap verilir.",
-     "yanlisNeden": "Sayı ve kanun karıştırıldı: Bilgi edinme süresinden \"iş\" kelimesi atılmış."
+     "aciklama": "İdare 30 gün içinde cevap verir.",
+     "yanlisNeden": "15 gün yanlıştır.",
+     "anlat": [
+      "**Dilekçe hakkı** herkese açıktır; dilekçeye **en geç 30 gün** içinde **yazılı** cevap verilir.\n\nDilekçe hakkı **yazılı** kullanılır; **elektronik** başvurular da (**CİMER, e-Devlet**) bu kapsamdadır."
+     ]
+    },
+    {
+     "id": "k2",
+     "olay": "CİMER üzerinden yapılan başvuru dilekçe hakkı kapsamında mıdır?",
+     "soru": "",
+     "dogru": "Evet, elektronik başvurular da kapsamdadır",
+     "yanlis": "Hayır, yalnız ıslak imzalı dilekçe",
+     "dogruSolda": true,
+     "tabela": "Evet, elektronik başvurular",
+     "aciklama": "Elektronik başvurular kapsamdadır.",
+     "yanlisNeden": "Yalnız kâğıt tuzaktır."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Cevap Süresi (md. 7)",
-   "alt": "TBMM'ye Verilen Dilekçeler (md. 8)",
+   "id": "sahip",
+   "ad": "Hak sahipleri ve dilekçenin unsurları yolu",
+   "alt": "Anayasa md. 74, 3071 md. 1",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q17",
-     "olay": "Bir veli, ilçe millî eğitim müdürlüğünün yetkisinde olan bir konudaki dilekçesini yanlışlıkla belediyeye vermiştir.",
-     "soru": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre yetkisiz bir makama verilen bu dilekçe için yapılması gereken işlem hangisidir?",
-     "dogru": "Dilekçe yetkili makama gönderilir ve dilekçe sahibine bilgi verilir.",
-     "yanlis": "Dilekçe yetkili makama gönderilir; dilekçe sahibine bilgi verilmez.",
-     "dogruSolda": false,
-     "tabela": "Cevap Süresi (md. 7)",
-     "aciklama": "İade ve işlemden kaldırma çeldiricidir; dilekçe yetkili makama gönderilir ve sahibine bilgi verilir.",
-     "yanlisNeden": "Adımlardan biri silindi: Gönderme doğru, ama \"bilgi verilmez\" yanlış."
-    },
-    {
-     "id": "q20",
-     "olay": "Bir öğretmen, atamasıyla ilgili bir konuda Bakanlığa dilekçe vermiştir.",
-     "soru": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre bu dilekçeye verilecek cevapla ilgili hangisi doğrudur?",
-     "dogru": "Yapılan işlemin sonucu veya safhası en geç 30 gün içinde gerekçeli olarak yazılı bildirilir.",
-     "yanlis": "Cevap yalnız olumlu sonuçlanan dilekçelere verilir",
-     "dogruSolda": false,
-     "tabela": "Cevap Süresi (md. 7)",
-     "aciklama": "Bilgi edinmedeki 15 iş günü süresi karıştırılır. Dilekçeye en geç 30 gün içinde gerekçeli ve yazılı cevap verilir; işlem bitmediyse safhası bildirilir.",
-     "yanlisNeden": "Daraltma: Olumsuz sonuç da bildirilir."
-    },
-    {
-     "id": "q24",
-     "olay": "Bir veli, okulun yetkisinde olmayan bir konuda okul müdürlüğüne dilekçe vermiştir.",
-     "soru": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre okul müdürünün yapması gereken hangisidir?",
-     "dogru": "Dilekçeyi yetkili makama gönderip dilekçe sahibine bildirmelidir.",
-     "yanlis": "Dilekçeyi Cumhurbaşkanlığı İletişim Merkezi'ne yönlendirmelidir.",
-     "dogruSolda": true,
-     "tabela": "Cevap Süresi (md. 7)",
-     "aciklama": "Yetkisiz makam dilekçeyi yetkili makama gönderir ve durumu dilekçe sahibine bildirir."
-    },
-    {
-     "id": "q26",
-     "olay": "3071 sayılı Kanun'a göre dilekçe sahibine en geç kaç gün içinde cevap verilmesi gerekir?",
+     "id": "s1",
+     "olay": "Türkiye'de ikamet eden yabancı dilekçe hakkını hangi şartla kullanır?",
      "soru": "",
-     "dogru": "30",
-     "yanlis": "15",
+     "dogru": "Karşılıklılık esası ve Türkçe yazılması",
+     "yanlis": "Vatandaşlık başvurusu yapmış olması",
      "dogruSolda": false,
-     "tabela": "30",
-     "aciklama": "3071 sayılı Kanun'a göre dilekçelere en geç 30 gün içinde gerekçeli cevap verilir."
-    },
-    {
-     "id": "q22",
-     "olay": "Bir okula gelen imzasız ve adressiz bir dilekçede, bir öğrencinin servis şoförü tarafından tehlikeli biçimde taşındığı iddia edilmektedir.",
-     "soru": "Bu durumda okul müdürünün en doğru tutumu hangisidir?",
-     "dogru": "Dilekçe 3071'e göre işleme konmaz; ancak öğrenci güvenliğini ilgilendiren ciddi iddia için gerekli tedbirleri alır.",
-     "yanlis": "Dilekçeyi yetkili makama gönderir ve dilekçe sahibine bilgi verir.",
-     "dogruSolda": false,
-     "tabela": "Cevap Süresi (md. 7)",
-     "aciklama": "\"İmzasız dilekçe incelenmez\" kuralı hiçbir şey yapılmaz diye anlaşılır. İmzasız ve adressiz dilekçe işleme konmaz; ama çocuk güvenliğini ilgilendiren ciddi bir iddiada yönetici tedbir almaktan kaçınmamalıdır.",
-     "yanlisNeden": "Durum karıştırıldı: Yetkisiz makama verilen dilekçe içindir; burada adres de yoktur.",
+     "tabela": "Karşılıklılık esası",
+     "aciklama": "Yabancılar karşılıklılık ve Türkçe şartıyla başvurur.",
+     "yanlisNeden": "Vatandaşlık başvurusu şart değildir.",
      "anlat": [
-      "**Cevap Süresi (md. 7)**\n\n**Okul müdürü için** Veliden gelen dilekçe kayda alınır ve **30 gün** içinde yazılı cevap verilir. Okulun yetkisinde olmayan konudaki dilekçe **yetkili makama gönderilir**, veliye de bilgi verilir. İmzasız veya adressiz dilekçe **işleme konmaz** (ama kamu güvenliğini, çocuk güvenliğini ilgilendiren ciddi bir iddia varsa yönetici gerekli tedbiri almaktan kaçınmamalıdır)."
+      "• **Türk vatandaşları** ve **Türkiye'de ikamet eden yabancılar** (**karşılıklılık** esası ve **Türkçe** yazılmak kaydıyla), kendileri veya kamu ile ilgili dilek ve şikâyetleri hakkında **TBMM'ye ve yetkili makamlara** yazıyla başvurabilir (**Anayasa md. 74**, **3071 md. 1**).\n• Dilekçede **adı, soyadı, imzası** ve **iş veya yerleşim yeri adresi** bulunmalıdır."
      ]
     },
     {
-     "id": "q23",
-     "olay": "Bir veli okul müdürlüğüne imzasız ve adressiz bir dilekçe veriyor.",
-     "soru": "3071 sayılı Kanun'a göre bu dilekçe için hangisi doğrudur?",
-     "dogru": "İncelenmez, işleme konmaz",
-     "yanlis": "Yetkili makama gönderilir",
+     "id": "s2",
+     "olay": "Dilekçe hakkı Anayasa'nın hangi maddesindedir?",
+     "soru": "",
+     "dogru": "Madde 74",
+     "yanlis": "Madde 42",
+     "dogruSolda": true,
+     "tabela": "Madde 74",
+     "aciklama": "Dilekçe hakkı Anayasa md. 74'tedir.",
+     "yanlisNeden": "Md. 42 eğitim hakkıdır."
+    },
+    {
+     "id": "s3",
+     "olay": "Hangisi dilekçede bulunması gereken unsurlardan biri değildir?",
+     "soru": "",
+     "dogru": "T.C. kimlik numarası",
+     "yanlis": "İmza",
      "dogruSolda": false,
-     "tabela": "İncelenmez, işleme konmaz",
-     "aciklama": "Ad, soyad, imza ve adres yoksa dilekçe işleme konmaz.",
+     "tabela": "T.C. kimlik numarası",
+     "aciklama": "Kanun ad-soyad, imza ve adres sayar.",
+     "yanlisNeden": "İmza zorunludur."
+    },
+    {
+     "id": "s4",
+     "olay": "Dilekçe kimlere verilebilir?",
+     "soru": "",
+     "dogru": "TBMM'ye ve yetkili makamlara",
+     "yanlis": "Yalnız valiliğe",
+     "dogruSolda": true,
+     "tabela": "TBMM'ye ve yetkili makamlara",
+     "aciklama": "TBMM ve yetkili makamlar sayılır.",
+     "yanlisNeden": "Yalnız valilik eksiktir."
+    },
+    {
+     "id": "s5",
+     "olay": "Dilekçe hakkı kimlerle ilgili konularda kullanılır?",
+     "soru": "",
+     "dogru": "Kendileri veya kamu ile ilgili",
+     "yanlis": "Yalnız kendileriyle ilgili",
+     "dogruSolda": false,
+     "tabela": "Kendileri veya kamu",
+     "aciklama": "Kamu ile ilgili konular da dahildir.",
+     "yanlisNeden": "Yalnız kendisi eksiktir."
+    }
+   ]
+  },
+  {
+   "id": "inceleme",
+   "ad": "İncelenmeyecek dilekçeler yolu",
+   "alt": "Madde 6",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "n1",
+     "olay": "Konusu yargı kararına bağlanmış bir işle ilgili dilekçe ne olur?",
+     "soru": "",
+     "dogru": "İncelenmez",
+     "yanlis": "30 gün içinde cevaplanır",
+     "dogruSolda": true,
+     "tabela": "İncelenmez",
+     "aciklama": "Yargı kararı olan konu incelenmez.",
+     "yanlisNeden": "Cevap verilmez.",
      "anlat": [
-      "**TBMM'ye Verilen Dilekçeler (md. 8)**\n\n• TBMM'ye gönderilen dilekçeler **Dilekçe Komisyonunda** incelenir ve en geç **60 gün** içinde karara bağlanır.\n• İlgili kamu kurumları, Komisyonun istediği bilgi ve belgeleri **30 gün** içinde gönderir.\n• İki süreyi ayır: **idare 30 gün**, **TBMM 60 gün**."
+      "• **Yargı mercilerinin** görevine giren konular\n• Konusu **yargı kararına bağlanmış** veya yargı merciine başvurulmuş işler\n• **Ad, soyad, imza veya iş ya da yerleşim yeri adresi** bulunmayan dilekçeler\n• **Konusu belli olmayan** dilekçeler"
      ]
+    },
+    {
+     "id": "n2",
+     "olay": "İmzasız dilekçe ne olur?",
+     "soru": "",
+     "dogru": "İncelenmez",
+     "yanlis": "Veliye telefonla dönülür",
+     "dogruSolda": false,
+     "tabela": "İncelenmez",
+     "aciklama": "İmzasız dilekçe incelenmez.",
+     "yanlisNeden": "Telefonla dönmek usul değildir."
+    },
+    {
+     "id": "n3",
+     "olay": "Konusu belli olmayan dilekçe ne olur?",
+     "soru": "",
+     "dogru": "İncelenmez",
+     "yanlis": "Komisyona gönderilir",
+     "dogruSolda": true,
+     "tabela": "İncelenmez",
+     "aciklama": "Belirsiz konu incelenmez.",
+     "yanlisNeden": "Komisyon TBMM içindir."
+    },
+    {
+     "id": "n4",
+     "olay": "Yargı mercilerinin görevine giren konudaki dilekçe ne olur?",
+     "soru": "",
+     "dogru": "İncelenmez",
+     "yanlis": "İdare karar verir",
+     "dogruSolda": false,
+     "tabela": "İncelenmez",
+     "aciklama": "Yargı konusu incelenmez.",
+     "yanlisNeden": "İdare yargının yerine geçmez."
+    },
+    {
+     "id": "n5",
+     "olay": "İncelenmeyecek dilekçeler hangi maddededir?",
+     "soru": "",
+     "dogru": "Madde 6",
+     "yanlis": "Madde 7",
+     "dogruSolda": true,
+     "tabela": "Madde 6",
+     "aciklama": "İncelenmeyecekler md. 6'dadır.",
+     "yanlisNeden": "Md. 7 cevap süresidir."
+    }
+   ]
+  },
+  {
+   "id": "cevap",
+   "ad": "Cevap süreleri yolu",
+   "alt": "İdare 30, TBMM 60",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "c1",
+     "olay": "Dilekçenin cevabı nasıl verilir?",
+     "soru": "",
+     "dogru": "Gerekçeli ve yazılı",
+     "yanlis": "Sözlü",
+     "dogruSolda": false,
+     "tabela": "Gerekçeli ve yazılı",
+     "aciklama": "Cevap gerekçeli ve yazılıdır.",
+     "yanlisNeden": "Sözlü cevap yetmez.",
+     "anlat": [
+      "**Madde 7:** işlemin sonucu veya inceleme safhası **en geç 30 gün** içinde **gerekçeli** ve **yazılı** bildirilir.\n• Dilekçe **yetkili olmayan** makama verilmişse, o makam dilekçeyi **yetkili makama gönderir** ve dilekçe sahibine bildirir.\n\n**Okul müdürü için:** veli dilekçesi kayda alınır, **30 gün** içinde yazılı cevap verilir; okulun yetkisinde olmayan konu **yetkili makama gönderilir**, veliye bilgi verilir. İmzasız veya adressiz dilekçe **işleme konmaz**; ama **kamu güvenliği, çocuk güvenliği** ile ilgili ciddi iddia varsa yönetici gerekli **tedbiri almaktan kaçınmamalı**.",
+      "**TBMM'ye verilen dilekçeler (md. 8):** **Dilekçe Komisyonunda** incelenir, en geç **60 gün** içinde karara bağlanır. Kurumlar istenen bilgi ve belgeleri **30 gün** içinde gönderir.\n\nİki süreyi ayır: **idare 30 gün**, **TBMM 60 gün**."
+     ]
+    },
+    {
+     "id": "c2",
+     "olay": "Yetkisiz makama verilen dilekçe ne olur?",
+     "soru": "",
+     "dogru": "Yetkili makama gönderilir, sahibine bildirilir",
+     "yanlis": "Reddedilir",
+     "dogruSolda": true,
+     "tabela": "Yetkili makama gönderilir",
+     "aciklama": "Dilekçe yetkili makama gönderilir.",
+     "yanlisNeden": "Ret tuzaktır."
+    },
+    {
+     "id": "c3",
+     "olay": "TBMM'ye verilen dilekçeler nerede incelenir?",
+     "soru": "",
+     "dogru": "Dilekçe Komisyonunda",
+     "yanlis": "İnsan Hakları Komisyonunda",
+     "dogruSolda": false,
+     "tabela": "Dilekçe Komisyonunda",
+     "aciklama": "TBMM'de Dilekçe Komisyonu inceler.",
+     "yanlisNeden": "İnsan Hakları Komisyonu değildir."
+    },
+    {
+     "id": "c4",
+     "olay": "TBMM dilekçeleri en geç kaç günde karara bağlar?",
+     "soru": "",
+     "dogru": "60 gün",
+     "yanlis": "30 gün",
+     "dogruSolda": true,
+     "tabela": "60 gün",
+     "aciklama": "TBMM 60 gündür.",
+     "yanlisNeden": "30 gün idarenin süresidir."
+    },
+    {
+     "id": "c5",
+     "olay": "Kurumlar Dilekçe Komisyonunun istediği belgeleri kaç günde gönderir?",
+     "soru": "",
+     "dogru": "30 gün",
+     "yanlis": "15 gün",
+     "dogruSolda": false,
+     "tabela": "30 gün",
+     "aciklama": "Belgeler 30 günde gönderilir.",
+     "yanlisNeden": "15 gün yanlıştır."
+    },
+    {
+     "id": "c6",
+     "olay": "İmzasız ama çocuk güvenliğiyle ilgili ciddi iddia içeren dilekçede müdür ne yapmalı?",
+     "soru": "",
+     "dogru": "Dilekçe işleme konmasa da gerekli tedbiri almalı",
+     "yanlis": "Hiçbir şey yapmamalı",
+     "dogruSolda": true,
+     "tabela": "Dilekçe işleme konmasa da",
+     "aciklama": "Ciddi güvenlik iddiasında tedbir alınır.",
+     "yanlisNeden": "Hiçbir şey yapmamak tuzaktır."
+    },
+    {
+     "id": "c7",
+     "olay": "Cevap süresi hangi maddededir?",
+     "soru": "",
+     "dogru": "Madde 7",
+     "yanlis": "Madde 8",
+     "dogruSolda": false,
+     "tabela": "Madde 7",
+     "aciklama": "Cevap süresi md. 7'dedir.",
+     "yanlisNeden": "Md. 8 TBMM dilekçeleridir."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Bir veli, öğretmen atamasıyla ilgili şikâyetini okula verdi.",
+   "soru": "Müdür ne yapmalı?",
+   "dogru": "Dilekçeyi yetkili makama gönderip veliye bilgi vermeli",
+   "yanlis": "Dilekçeyi reddetmeli",
+   "dogruSolda": true,
+   "tabela": "Dilekçeyi yetkili makama",
+   "aciklama": "Yetkisiz makam dilekçeyi yetkiliye gönderir.",
+   "yanlisNeden": "Ret yanlıştır."
+  },
+  {
+   "id": "x2",
+   "olay": "Bir veli, mahkemede görülen boşanma davasındaki velayet konusunda okula dilekçe verdi.",
+   "soru": "Dilekçe ne olur?",
+   "dogru": "İncelenmez (yargı konusu)",
+   "yanlis": "30 günde cevaplanır",
+   "dogruSolda": false,
+   "tabela": "İncelenmez (yargı konusu)",
+   "aciklama": "Yargı konusu dilekçe incelenmez.",
+   "yanlisNeden": "İdare karar veremez."
+  },
+  {
+   "id": "x3",
+   "olay": "Bir dilekçe TBMM'ye verildi.",
+   "soru": "Kaç günde karara bağlanmalı?",
+   "dogru": "60 gün",
+   "yanlis": "30 gün",
+   "dogruSolda": true,
+   "tabela": "60 gün",
+   "aciklama": "TBMM süresi 60 gündür.",
+   "yanlisNeden": "30 gün idaredir."
+  },
+  {
+   "id": "x4",
+   "olay": "Türkiye'de oturan bir yabancı, İngilizce yazdığı dilekçeyle okula başvurdu.",
+   "soru": "Dilekçe hakkının şartı karşılandı mı?",
+   "dogru": "Hayır, dilekçe Türkçe yazılmalı",
+   "yanlis": "Evet",
+   "dogruSolda": false,
+   "tabela": "Hayır, dilekçe Türkçe",
+   "aciklama": "Yabancılar için Türkçe şartı vardır.",
+   "yanlisNeden": "İngilizce yetmez."
+  },
   {
    "id": "e-1ebzus0",
    "olay": "Dilekçe hakkını kimler kullanabilir?",

@@ -1,679 +1,593 @@
 {
  "konu": "maa-b2",
  "ad": "Erdem-Değer-Eylem Çerçevesi",
- "alt": "11 anlatım, 54 çatal.",
+ "alt": "Erdem-Değer-Eylem çerçevesi: mantığı, çatı değerler ve 20 değer, alanlara dağılım, okulda uygulama.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Çerçevenin Mantığı",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kisa",
+   "ad": "Kısa yol: eylem, değer, erdem",
+   "alt": "Değer davranışta görünür",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q03",
-     "olay": "Bir okul müdürü, Türkiye Yüzyılı Maarif Modeli'nde değerler eğitiminin nasıl yürütüleceğine ilişkin öğretmenleri bilgilendirmektedir.",
-     "soru": "Değerlerin öğretim programlarına yerleştirilme biçimiyle ilgili hangisi doğrudur?",
-     "dogru": "Değerler bütün programlara kaynaşık olarak ve birikimli biçimde işlenir.",
-     "yanlis": "Değerler hiyerarşik bir sırayla, en üstteki değerden başlanarak öğretilir.",
+     "id": "k1",
+     "olay": "Erdem-Değer-Eylem çerçevesinde akış nasıldır?",
+     "soru": "",
+     "dogru": "Eylemlerden değerlere, değerlerden erdemli insana",
+     "yanlis": "Erdemden değere, değerden eyleme",
      "dogruSolda": false,
-     "tabela": "Çerçevenin Mantığı",
-     "aciklama": "Değerler ayrı ders konusu değildir; programlara kaynaşık işlenir ve hiyerarşik değil birikimli desteklenir.",
-     "yanlisNeden": "Hiyerarşik değil, birikimlidir.",
+     "tabela": "Eylemlerden değerlere",
+     "aciklama": "Akış eylemden başlar, erdemli insana varır.",
+     "yanlisNeden": "Ters sıra tuzaktır.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Değerler eylemlerle görünür, değerler kişiyi erdeme taşır; üç çatı değer saygı, sorumluluk, adalettir.",
-      "**Çerçevenin Mantığı**\n\nErdem-Değer-Eylem çerçevesi, değerlerin öğrencinin hayatında **eyleme dönüşmesini** amaçlar. Değerler tanımı ezberlenen bilgiler olarak değil, **davranışta görünen** ilkeler olarak ele alınır. Çerçeve, **programlar arası bileşenlerden** biridir; yani ayrı bir ders olarak değil, bütün derslere kaynaşık biçimde işlenir.\n**Akış:** Eylemlerden değerlere → değerlerden erdemli insana → erdemli insandan nihai hedefe."
+      "**Değerler eylemlerle görünür**, değerler kişiyi **erdeme** taşır. Üç **çatı değer**: **saygı, sorumluluk, adalet**.\n\n**Akış:** eylemlerden değerlere → değerlerden erdemli insana → erdemli insandan **nihai hedefe**.\n\n**Nihai hedefler:** \"**Huzurlu Aile ve Toplum**\" ile \"**Yaşanabilir Çevrede Huzurlu İnsan**\"."
      ]
     },
     {
-     "id": "q04",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'ne göre öğrencinin gözlenebilir davranışları, değerlerin kazanılmasına; kazanılan değerler de erdemli insan olmaya ulaştırır.",
-     "soru": "Buna göre bu çerçevenin işleyiş yönü hangisidir?",
-     "dogru": "Eylemden değere, değerden erdeme",
-     "yanlis": "Değerden kurala",
-     "dogruSolda": true,
-     "tabela": "Çerçevenin Mantığı",
-     "aciklama": "Çerçeve eylemlerden değerlere, değerlerden erdemli insana ulaşmayı hedefler.",
-     "yanlisNeden": "Kurallar çerçevenin unsuru değildir."
-    },
-    {
-     "id": "q21",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde her değer, öğrencide gözlenebilecek davranışlara ayrılmıştır. Örneğin \"sabır\" değeri, sırasını beklemek gibi somut davranışlar üzerinden izlenebilmektedir.",
-     "soru": "Her değerin ayrıldığı bu gözlenebilir eylemler hangisiyle adlandırılır?",
-     "dogru": "Süreç bileşenleri",
-     "yanlis": "Öğrenme kanıtları",
-     "dogruSolda": false,
-     "tabela": "Süreç bileşenleri",
-     "aciklama": "Her değer alt değerlere ve süreç bileşenlerine, yani gözlenebilir eylemlere ayrılır.",
-     "yanlisNeden": "Öğrenme kanıtları değerlendirme ürünleridir."
-    },
-    {
-     "id": "q26",
-     "olay": "Erdem-Değer-Eylem Çerçevesi; öğrencinin gözlenebilir davranışlarından başlayarak modelin nihai hedefine ulaşan aşamalı bir yapıya sahiptir.",
-     "soru": "Bu çerçevenin işleyiş sırası hangisinde doğru olarak verilmiştir?",
-     "dogru": "Eylem → değer → erdemli insan → nihai hedef",
-     "yanlis": "Erdem → değer → eylem → nihai hedef",
-     "dogruSolda": true,
-     "tabela": "Çerçevenin Mantığı",
-     "aciklama": "Çerçevenin adı tersten okunur: eylemden başlanır, değer ve erdemli insana ulaşılır.",
-     "yanlisNeden": "Ad sırası tuzağı: Çerçevenin adındaki sıra işleyiş sırası sanılmış."
-    },
-    {
-     "id": "q27",
-     "olay": "Bir öğretmen, değerler eğitiminin yalnızca din kültürü ve ahlak bilgisi dersinin görevi olduğunu düşünmektedir.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre değerlerin öğretimiyle ilgili hangisi doğrudur?",
-     "dogru": "Değerler programlar arası bileşendir; bütün derslere kaynaşık işlenir.",
-     "yanlis": "Değerler programlar arası bileşendir; ayrı bir değerler eğitimi dersinde işlenir.",
-     "dogruSolda": true,
-     "tabela": "Çerçevenin Mantığı",
-     "aciklama": "Değerler tek bir dersin konusu sanılır; programlar arası bileşen olarak her derse kaynaşık işlenir.",
-     "yanlisNeden": "İlk yarı doğru, ikinci yarı bozuk: Ayrı ders yoktur."
-    },
-    {
-     "id": "q12",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde değerler üç alanda gruplandırılmış ve her alan modelin hedeflerinden birine yöneltilmiştir.",
-     "soru": "Bu çerçevedeki aile ve sosyal çevre alanı aşağıdaki hedeflerden hangisine yöneliktir?",
+     "id": "k2",
+     "olay": "Çerçevenin nihai hedeflerinden biri hangisidir?",
+     "soru": "",
      "dogru": "Huzurlu Aile ve Toplum",
-     "yanlis": "Huzurlu İnsan",
+     "yanlis": "Başarılı Birey ve Okul",
      "dogruSolda": true,
      "tabela": "Huzurlu Aile ve Toplum",
-     "aciklama": "Aile ve sosyal çevre alanı \"Huzurlu Aile ve Toplum\" hedefine yöneliktir.",
-     "yanlisNeden": "Huzurlu İnsan insan alanının hedefidir.",
-     "anlat": [
-      "**Çerçevenin Mantığı**\n\n• **Nihai hedefler:** **\"Huzurlu Aile ve Toplum\"** ile **\"Yaşanabilir Çevrede Huzurlu İnsan\"**."
-     ]
+     "aciklama": "Nihai hedef \"Huzurlu Aile ve Toplum\"dur.",
+     "yanlisNeden": "\"Başarılı Birey ve Okul\" çerçevede yok."
     },
     {
-     "id": "q16",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde her değer, en çok katkı sağladığı alanda gruplandırılmıştır.",
-     "soru": "Buna göre \"mahremiyet\" değeri aşağıdaki alanlardan hangisinde yer alır?",
-     "dogru": "İnsan (Huzurlu İnsan)",
-     "yanlis": "Bütün alanların dışında",
-     "dogruSolda": false,
-     "tabela": "İnsan (Huzurlu İnsan)",
-     "aciklama": "Mahremiyet; çalışkanlık, mütevazılık, sabır, sağlıklı yaşam ve tasarrufla birlikte insan alanında (Huzurlu İnsan) yer alır.",
-     "yanlisNeden": "Her değer bir alanda yer alır."
-    }
-   ]
-  },
-  {
-   "id": "y2",
-   "ad": "2. Çerçevenin Mantığı (2)",
-   "alt": "Çatı Değerler ve 20 Değer",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q23",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde her değer, en çok katkı sağladığı alanda gruplandırılmıştır.",
-     "soru": "Buna göre \"tasarruf\" değeri aşağıdaki alanlardan hangisinde yer alır?",
-     "dogru": "İnsan (Huzurlu İnsan)",
-     "yanlis": "Bütün alanların dışında",
-     "dogruSolda": false,
-     "tabela": "İnsan (Huzurlu İnsan)",
-     "aciklama": "Tasarruf insan alanındaki (Huzurlu İnsan) değerlerdendir.",
-     "yanlisNeden": "Her değer bir alanda yer alır."
-    },
-    {
-     "id": "q40",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nin nihai hedeflerinden biri hangisidir?",
+     "id": "k3",
+     "olay": "Çerçevenin diğer nihai hedefi hangisidir?",
      "soru": "",
      "dogru": "Yaşanabilir Çevrede Huzurlu İnsan",
-     "yanlis": "Medeniyet Kurucusu Nesil",
+     "yanlis": "Sürdürülebilir Kalkınma",
      "dogruSolda": false,
-     "tabela": "Çerçevenin Mantığı",
-     "aciklama": "Nihai hedefler \"Huzurlu Aile ve Toplum\" ile \"Yaşanabilir Çevrede Huzurlu İnsan\"dır. Diğerleri modelin dilinden alınmış gibi duran uydurma ifadelerdir."
-    },
-    {
-     "id": "q52",
-     "olay": "Erdem-Değer-Eylem çerçevesinin nihai hedeflerinden biri hangisidir?",
-     "soru": "",
-     "dogru": "Huzurlu Aile ve Toplum",
-     "yanlis": "Yüksek akademik başarı",
-     "dogruSolda": true,
-     "tabela": "Huzurlu Aile ve Toplum",
-     "aciklama": "Çerçevenin nihai hedefleri \"Huzurlu Aile ve Toplum\" ile \"Yaşanabilir Çevrede Huzurlu İnsan\"dır."
-    },
-    {
-     "id": "q54",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'ne göre yetkin ve erdemli insan yetiştirme hedefi iki temel amaca bağlanmaktadır.",
-     "soru": "Bu amaçlar hangisinde birlikte verilmiştir?",
-     "dogru": "Huzurlu Aile ve Toplum ile Yaşanabilir Çevrede Huzurlu İnsan",
-     "yanlis": "Ulusal sınav başarısı ve uluslararası rekabet",
-     "dogruSolda": true,
-     "tabela": "Çerçevenin Mantığı",
-     "aciklama": "Model yetkin ve erdemli insanı \"Huzurlu Aile ve Toplum\" ile \"Yaşanabilir Çevrede Huzurlu İnsan\" hedeflerine bağlar.",
-     "yanlisNeden": "Sınav ve rekabet bu iki amaç değildir."
-    },
-    {
-     "id": "q01",
-     "olay": "Seviye: evet\nTürkiye Yüzyılı Maarif Modeli'nin Erdem-Değer-Eylem Çerçevesi'nde, öğretim programlarında kazandırılması hedeflenen kök değerler belirlenmiştir.",
-     "soru": "Bu çerçevede tanımlanan kök değer sayısı hangisidir?",
-     "dogru": "20",
-     "yanlis": "10",
-     "dogruSolda": false,
-     "tabela": "20",
-     "aciklama": "Erdem-Değer-Eylem çerçevesinde D1 Adalet'ten D20 Yardımseverlik'e kadar 20 kök değer vardır.",
-     "yanlisNeden": "10 önceki programlardaki sayıdır.",
-     "anlat": [
-      "**Çatı Değerler ve 20 Değer**\n\nÇerçevede toplam **20 değer** vardır. Bunlardan üçü bütün değerleri kuşatan **çatı değer**lerdir: **adalet, saygı, sorumluluk**.\n**Değerler (alfabetik)** **Adalet** (çatı) • Aile bütünlüğü • Çalışkanlık • Dostluk • Dürüstlük • Duyarlılık • Estetik • Mahremiyet • Merhamet • Mütevazılık Özgürlük • Sabır • Sağlıklı yaşam • **Saygı** (çatı) • Sevgi • **Sorumluluk** (çatı) • Tasarruf • Temizlik • Vatanseverlik • Yardımseverlik"
-     ]
-    },
-    {
-     "id": "q02",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde bazı değerler, diğer bütün değerlerle yoğun kesişim noktalarına sahip oldukları için çatı değer olarak kabul edilmiştir.",
-     "soru": "Bu çatı değerler hangisinde birlikte verilmiştir?",
-     "dogru": "Saygı, Sorumluluk, Adalet",
-     "yanlis": "Sorumluluk, Sabır, Merhamet",
-     "dogruSolda": false,
-     "tabela": "Saygı, Sorumluluk, Adalet",
-     "aciklama": "Çatı değerler Saygı, Sorumluluk ve Adalet'tir.",
-     "yanlisNeden": "Sabır insan, merhamet fiziksel çevre alanındadır."
-    },
-    {
-     "id": "q05",
-     "olay": "Bir öğretmen, öğrencilerinden bir ay boyunca harçlıklarını planlı harcamalarını, gereksiz alışverişten ve israftan kaçınmalarını istemiştir.",
-     "soru": "Öğretmenin hedeflediği \"bilinçli tüketici olmak\" ve \"israftan kaçınmak\" alt değerleri aşağıdaki kök değerlerden hangisine aittir?",
-     "dogru": "Tasarruf",
-     "yanlis": "Temizlik",
-     "dogruSolda": true,
-     "tabela": "Tasarruf",
-     "aciklama": "Bunlar D17 Tasarruf kök değerinin alt değerleridir.",
-     "yanlisNeden": "Temizlik kişisel ve çevresel temizlikle ilgilidir."
+     "tabela": "Yaşanabilir Çevrede Huzurlu",
+     "aciklama": "İkinci hedef \"Yaşanabilir Çevrede Huzurlu İnsan\"dır.",
+     "yanlisNeden": "Sürdürülebilir kalkınma ayrı bir kavramdır."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Çatı Değerler ve 20 Değer",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "mantik",
+   "ad": "Çerçevenin mantığı yolu",
+   "alt": "Ezber değil davranış",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q08",
-     "olay": "Bir okulda öğrenciler, deprem bölgesindeki okullar için gönüllü olarak kitap toplamış ve kendi harçlıklarından ayırdıkları parayla kırtasiye malzemesi göndermiştir.",
-     "soru": "Öğrencilerin sergilediği \"gönüllü olmak\" ve \"cömert olmak\" alt değerleri aşağıdaki kök değerlerden hangisine aittir?",
-     "dogru": "Yardımseverlik",
-     "yanlis": "Merhamet",
+     "id": "m1",
+     "olay": "Çerçevede değerler nasıl ele alınır?",
+     "soru": "",
+     "dogru": "Davranışta görünen ilkeler olarak",
+     "yanlis": "Tanımı ezberlenen bilgiler olarak",
+     "dogruSolda": false,
+     "tabela": "Davranışta görünen ilkeler",
+     "aciklama": "Değerler davranışta görünür.",
+     "yanlisNeden": "Ezber çerçevenin reddettiği anlayıştır.",
+     "anlat": [
+      "Çerçeve, değerlerin öğrencinin hayatında **eyleme dönüşmesini** amaçlar. Değerler tanımı ezberlenen bilgi değil, **davranışta görünen** ilkelerdir.\n\nÇerçeve **programlar arası bileşenlerden** biridir: **ayrı bir ders değil**, bütün derslere **kaynaşık** işlenir.\n\n• **Erdemler:** eğitim sonucunda kazandırılması hedeflenen **kişiliğin güçlü yanları**. Kişi erdemlere **değerler aracılığıyla** ulaşır; değerler **eylemlerde** görünür.\n• Temel dayanak **millî ve manevi değerlerimiz**; **evrensel boyut** da göz ardı edilmedi.",
+      "Çerçeve üç nitelikle tasarlandı:\n• **Sade:** mutlaka yer alması gereken değerleri içerir.\n• **Tutarlı:** alanlar ve ilişkiler bakımından.\n• **Kullanılabilir:** kolay uygulanır.\n\nDeğerler programın **dikey düzleminde hiyerarşik değil birikimli** desteklenir. Erdem, değer ve eylem listesi Ortak Metin'in **Ek-12**'sindedir."
+     ]
+    },
+    {
+     "id": "m2",
+     "olay": "Erdem-Değer-Eylem çerçevesi nasıl işlenir?",
+     "soru": "",
+     "dogru": "Programlar arası bileşen olarak bütün derslere kaynaşık",
+     "yanlis": "Ayrı bir ders olarak",
      "dogruSolda": true,
-     "tabela": "Yardımseverlik",
-     "aciklama": "Bunlar D20 Yardımseverlik'in alt değerleridir.",
-     "yanlisNeden": "Merhamet şefkat ve acımayla ilgilidir, fiziksel çevre alanındadır."
+     "tabela": "Programlar arası bileşen",
+     "aciklama": "Çerçeve bütün derslere kaynaşıktır.",
+     "yanlisNeden": "Ayrı ders değildir."
     },
     {
-     "id": "q10",
-     "olay": "Bir sosyal bilgiler öğretmeni, öğrencilerin millî kimliklerini tanımalarını ve ülkenin bağımsızlığını korumanın önemini kavramalarını amaçlayan etkinlikler planlamıştır.",
-     "soru": "Öğretmenin hedeflediği alt değerler aşağıdaki kök değerlerden hangisine aittir?",
-     "dogru": "Vatanseverlik",
-     "yanlis": "Aile Bütünlüğü",
+     "id": "m3",
+     "olay": "Erdem nedir?",
+     "soru": "",
+     "dogru": "Kazandırılması hedeflenen kişiliğin güçlü yanları",
+     "yanlis": "Öğrencinin gösterdiği tek bir davranış",
      "dogruSolda": false,
-     "tabela": "Vatanseverlik",
-     "aciklama": "Bunlar D19 Vatanseverlik'in alt değerleridir.",
-     "yanlisNeden": "Aile bütünlüğü aileyle ilgilidir."
+     "tabela": "Kazandırılması hedeflenen",
+     "aciklama": "Erdem kişiliğin güçlü yanıdır.",
+     "yanlisNeden": "Tek davranış eylemdir."
     },
     {
-     "id": "q11",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nin Erdem-Değer-Eylem Çerçevesi'nde yirmi kök değer tanımlanmıştır.",
-     "soru": "Hangisi bu kök değerlerden biri değildir?",
-     "dogru": "Rekabet",
-     "yanlis": "Tasarruf",
+     "id": "m4",
+     "olay": "Kişi erdeme neyin aracılığıyla ulaşır?",
+     "soru": "",
+     "dogru": "Değerler",
+     "yanlis": "Notlar",
+     "dogruSolda": true,
+     "tabela": "Değerler",
+     "aciklama": "Erdeme değerlerle ulaşılır.",
+     "yanlisNeden": "Not ilgisizdir."
+    },
+    {
+     "id": "m5",
+     "olay": "Değerlerin temel dayanağı nedir?",
+     "soru": "",
+     "dogru": "Millî ve manevi değerlerimiz",
+     "yanlis": "Yalnız evrensel insan hakları",
      "dogruSolda": false,
-     "tabela": "Rekabet",
-     "aciklama": "Rekabet kök değerler arasında yoktur. Mahremiyet, Tasarruf ve Mütevazılık kök değerlerdendir.",
-     "yanlisNeden": "Tasarruf kök değerdir."
+     "tabela": "Millî ve manevi değerlerimiz",
+     "aciklama": "Dayanak millî ve manevi değerlerdir; evrensel boyut da var.",
+     "yanlisNeden": "\"Yalnız evrensel\" eksiktir."
     },
     {
-     "id": "q15",
-     "olay": "Bir okul müdürü, öğretmenlerle yaptığı toplantıda Türkiye Yüzyılı Maarif Modeli'nin Erdem-Değer-Eylem Çerçevesi'ni tanıtmaktadır.",
-     "soru": "Bu çerçevede tanımlanan kök değer sayısı hangisidir?",
+     "id": "m6",
+     "olay": "Çerçevenin \"sade\" olması ne demektir?",
+     "soru": "",
+     "dogru": "Mutlaka yer alması gereken değerleri içermesi",
+     "yanlis": "Az sayıda dersle işlenmesi",
+     "dogruSolda": true,
+     "tabela": "Mutlaka yer alması gereken",
+     "aciklama": "Sade, gerekli değerleri içermektir.",
+     "yanlisNeden": "Ders sayısıyla ilgisi yoktur."
+    },
+    {
+     "id": "m7",
+     "olay": "Çerçevenin \"tutarlı\" olması neyle ilgilidir?",
+     "soru": "",
+     "dogru": "Alanlar ve ilişkiler",
+     "yanlis": "Kolay uygulanma",
+     "dogruSolda": false,
+     "tabela": "Alanlar ve ilişkiler",
+     "aciklama": "Tutarlılık alan ve ilişkilerdedir.",
+     "yanlisNeden": "Kolay uygulanma kullanılabilirliktir."
+    },
+    {
+     "id": "m8",
+     "olay": "Çerçevenin \"kullanılabilir\" olması ne demektir?",
+     "soru": "",
+     "dogru": "Kolay uygulanabilmesi",
+     "yanlis": "Bütün değerleri içermesi",
+     "dogruSolda": true,
+     "tabela": "Kolay uygulanabilmesi",
+     "aciklama": "Kullanılabilir kolay uygulanır demektir.",
+     "yanlisNeden": "Bütün değerleri içermek sadeliğe aykırıdır."
+    },
+    {
+     "id": "m9",
+     "olay": "Değerler programın dikey düzleminde nasıl desteklenir?",
+     "soru": "",
+     "dogru": "Birikimli",
+     "yanlis": "Hiyerarşik",
+     "dogruSolda": false,
+     "tabela": "Birikimli",
+     "aciklama": "Yapı birikimlidir, hiyerarşik değildir.",
+     "yanlisNeden": "Hiyerarşik tuzaktır."
+    },
+    {
+     "id": "m10",
+     "olay": "Erdem, değer ve eylem listesi Ortak Metin'in hangi ekindedir?",
+     "soru": "",
+     "dogru": "Ek-12",
+     "yanlis": "Ek-1",
+     "dogruSolda": false,
+     "tabela": "Ek-12",
+     "aciklama": "Liste Ek-12'dedir.",
+     "yanlisNeden": "Ek-1 yanlıştır."
+    }
+   ]
+  },
+  {
+   "id": "cati",
+   "ad": "Çatı değerler yolu",
+   "alt": "Saygı, sorumluluk, adalet",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "c1",
+     "olay": "Çerçevede toplam kaç değer vardır?",
+     "soru": "",
      "dogru": "20",
      "yanlis": "10",
      "dogruSolda": false,
      "tabela": "20",
-     "aciklama": "Modelde 20 kök değer vardır. Önceki programlarda 10 kök değer bulunuyordu.",
-     "yanlisNeden": "10 önceki programlardaki sayıdır."
+     "aciklama": "Çerçevede 20 değer vardır.",
+     "yanlisNeden": "10 eski değerler eğitimi listesidir.",
+     "anlat": [
+      "Çerçevede **20 değer** var. Üçü bütün değerleri kuşatan **çatı değerler**dir: **adalet, saygı, sorumluluk**.\n\n**Çatı değerler**, diğer bütün değerlerle **yoğun kesişim noktaları** olan değer yapılarıdır."
+     ]
     },
     {
-     "id": "q24",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde bazı değerler, diğer bütün değerlerle yoğun kesişim noktalarına sahip oldukları için ayrı bir konumda ele alınmıştır.",
-     "soru": "Hangisi bu çatı değerlerden biridir?",
-     "dogru": "Sorumluluk",
+     "id": "c2",
+     "olay": "Hangisi çatı değerdir?",
+     "soru": "",
+     "dogru": "Adalet",
      "yanlis": "Dürüstlük",
+     "dogruSolda": true,
+     "tabela": "Adalet",
+     "aciklama": "Adalet çatı değerdir.",
+     "yanlisNeden": "Dürüstlük aile ve sosyal çevre alanındadır."
+    },
+    {
+     "id": "c3",
+     "olay": "Hangisi çatı değerdir?",
+     "soru": "",
+     "dogru": "Saygı",
+     "yanlis": "Sevgi",
+     "dogruSolda": false,
+     "tabela": "Saygı",
+     "aciklama": "Saygı çatı değerdir.",
+     "yanlisNeden": "Sevgi aile ve sosyal çevre alanındadır."
+    },
+    {
+     "id": "c4",
+     "olay": "Hangisi çatı değerdir?",
+     "soru": "",
+     "dogru": "Sorumluluk",
+     "yanlis": "Çalışkanlık",
      "dogruSolda": true,
      "tabela": "Sorumluluk",
-     "aciklama": "Sevgi ve dürüstlük kök değerlerdendir; çatı değerler adalet, saygı ve sorumluluktur.",
-     "yanlisNeden": "Eski kök değer: Dürüstlük eski programın kök değeridir."
+     "aciklama": "Sorumluluk çatı değerdir.",
+     "yanlisNeden": "Çalışkanlık insan alanındadır."
     },
     {
-     "id": "q25",
-     "olay": "Bir okul müdürü, Erdem-Değer-Eylem Çerçevesi'ni tanıtmak için okul panosuna çerçevedeki bütün kök değerlerin listesini astırmıştır.",
-     "soru": "Bu listede yer alan kök değer sayısı hangisidir?",
-     "dogru": "20",
-     "yanlis": "10",
-     "dogruSolda": true,
-     "tabela": "20",
-     "aciklama": "3 çatı değer sayısıdır, 10 eski programlardaki kök değer sayısıdır; çerçevede 20 değer vardır.",
-     "yanlisNeden": "Eski mevzuat: 10 eski programın kök değer sayısıdır."
-    }
-   ]
-  },
-  {
-   "id": "y4",
-   "ad": "4. Çatı Değerler ve 20 Değer (2)",
-   "alt": "Değerlerin Okulda Uygulanması",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q45",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'ndeki çatı değerler hangisinde birlikte verilmiştir?",
+     "id": "c5",
+     "olay": "Çatı değerleri ötekilerden ayıran nedir?",
      "soru": "",
-     "dogru": "Saygı, sorumluluk, adalet",
-     "yanlis": "Sevgi, saygı, sorumluluk",
+     "dogru": "Diğer bütün değerlerle yoğun kesişim noktaları olması",
+     "yanlis": "En önemli değerler olmaları",
      "dogruSolda": false,
-     "tabela": "Saygı, sorumluluk, adalet",
-     "aciklama": "Çatı değerler saygı, sorumluluk ve adalettir; diğer bütün değerlerle yoğun kesişim noktaları vardır."
-    },
+     "tabela": "Diğer bütün değerlerle",
+     "aciklama": "Çatı değer kesişim yoğunluğudur.",
+     "yanlisNeden": "\"En önemli\" hiyerarşi demektir, çerçeve hiyerarşik değildir."
+    }
+   ]
+  },
+  {
+   "id": "alan",
+   "ad": "Değerlerin alanları yolu",
+   "alt": "İnsan, aile ve sosyal çevre, fiziksel çevre",
+   "varis": "Okul",
+   "duraklar": [
     {
-     "id": "q50",
-     "olay": "Erdem-Değer-Eylem çerçevesinde toplam kaç değer yer alır?",
+     "id": "a1",
+     "olay": "Tasarruf hangi alandadır?",
      "soru": "",
-     "dogru": "20",
-     "yanlis": "10",
-     "dogruSolda": true,
-     "tabela": "20",
-     "aciklama": "Çerçevede 20 değer vardır; bunlardan saygı, sorumluluk ve adalet çatı değerdir."
-    },
-    {
-     "id": "q09",
-     "olay": "Bir öğretmen, öğrencilerinden okulun bahçesindeki ağaçları korumak için bir çalışma başlatmalarını ve sınıfın atık kâğıtlarını geri dönüşüme ayırmalarını istemiştir.",
-     "soru": "Bu etkinlik, Erdem-Değer-Eylem Çerçevesi'nin aşağıdaki alanlarından hangisinin değerleriyle en çok ilişkilidir?",
-     "dogru": "Fiziksel çevre alanı (Yaşanabilir Çevre)",
-     "yanlis": "Aile ve sosyal çevre alanı",
-     "dogruSolda": true,
-     "tabela": "Çatı Değerler ve 20 Değer",
-     "aciklama": "Çevreye duyarlılık ve çevresel temizlik fiziksel çevre alanının (Duyarlılık, Temizlik) değerleridir.",
-     "yanlisNeden": "Aile ve sosyal çevre insan ilişkileriyle ilgilidir.",
+     "dogru": "İnsan",
+     "yanlis": "Fiziksel çevre",
+     "dogruSolda": false,
+     "tabela": "İnsan",
+     "aciklama": "Tasarruf insan alanındadır.",
+     "yanlisNeden": "Çevreyle ilgili sanılır ama tabloda insandadır.",
      "anlat": [
-      "**Çatı Değerler ve 20 Değer**\n\n**Değerlerin ele alındığı alanlar** Değerler **insan**, **aile ve sosyal çevre** ve **fiziksel çevre** alanlarında ilişkilendirilir. Örneğin temizlik ve duyarlılık fiziksel çevreyle, aile bütünlüğü ve vatanseverlik aile ve sosyal çevreyle, sabır ve mütevazılık bireyin kendisiyle ilişkilendirilir. Her değer, ilgili **eylem ifadeleri** (öğrencinin gösterebileceği davranışlar) ile tanımlanır."
+      "Değerler üç alanda ilişkilendirilir; karar verilirken değerin **daha çok katkı sağladığı alan** dikkate alındı.\n\n• **İnsan** (kişisel hayat): **tasarruf, sabır, mahremiyet, mütevazılık, sağlıklı yaşam, çalışkanlık**\n• **Aile ve sosyal çevre:** **sevgi, dostluk, özgürlük, dürüstlük, vatanseverlik, yardımseverlik, aile bütünlüğü**\n• **Fiziksel çevre:** **temizlik, duyarlılık, estetik, merhamet**\n\nHer değer, öğrencinin gösterebileceği davranışlar olan **eylem ifadeleri** ile tanımlanır.\n\nSakın düşme: **merhamet fiziksel çevre**, **özgürlük aile ve sosyal çevre** alanındadır. Sezgiyle değil tabloyla cevap ver."
      ]
     },
     {
-     "id": "q19",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde saygı, sorumluluk ve adalet çatı değerler olarak belirlenmiştir.",
-     "soru": "Çatı değerlerle ilgili hangisi doğrudur?",
-     "dogru": "Üç alanın hepsini kapsar",
-     "yanlis": "Yalnız insan alanını kapsar",
+     "id": "a2",
+     "olay": "Sabır hangi alandadır?",
+     "soru": "",
+     "dogru": "İnsan",
+     "yanlis": "Aile ve sosyal çevre",
      "dogruSolda": true,
-     "tabela": "Üç alanın hepsini kapsar",
-     "aciklama": "Çatı değerler insan, aile ve sosyal çevre ile fiziksel çevre alanlarının hepsini kapsar.",
-     "yanlisNeden": "Yalnız insan alanıyla sınırlı değildir."
+     "tabela": "İnsan",
+     "aciklama": "Sabır bireyin kendisiyle ilgilidir.",
+     "yanlisNeden": "Aile ve sosyal çevre yanlıştır."
     },
     {
-     "id": "q36",
-     "olay": "Bir öğretmen, \"saygı\" değerini tanımlatmak yerine öğrencilerinden bir hafta boyunca saygıyı gösteren davranışlarını uygulayıp günlüğe yazmalarını istemektedir.",
-     "soru": "Öğretmenin bu uygulaması Erdem-Değer-Eylem Çerçevesi'nin aşağıdaki temel anlayışlarından hangisini yansıtır?",
-     "dogru": "Değerlerin eylemle görünür hâle gelmesi",
-     "yanlis": "Değerlerin çatı değerlere göre sıralanması",
-     "dogruSolda": true,
-     "tabela": "Değerlerin Okulda",
-     "aciklama": "Çerçevede değerler ezberlenen tanımlar değil, davranışta görünen ilkelerdir. Değerler nota dönüştürülmez ve bütün derslerde yaşatılır.",
-     "anlat": [
-      "**Değerlerin Okulda Uygulanması**\n\n• Değerler **bütün derslerde** ve okul kültüründe yaşatılır; yalnızca din kültürü ya da sosyal bilgiler dersine bırakılmaz.\n• Öğretmen, değeri tanımlatmak yerine değerin **eylemle görüldüğü yaşantılar** kurar (ör. bir hafta boyunca saygıyı gösteren davranışları uygulayıp günlüğe yazmak).\n• Okul yöneticisi; tören, kulüp, sosyal sorumluluk ve rehberlik çalışmalarını değer temelli planlar; **rol model** olur."
-     ]
-    },
-    {
-     "id": "q44",
-     "olay": "Bir öğretmen değerleri yalnız din kültürü dersinde işlemesi gerektiğini düşünüyor.",
-     "soru": "Erdem-Değer-Eylem Çerçevesi'ne göre bu görüş için hangisi söylenebilir?",
-     "dogru": "Yanlıştır; değerler bütün derslerde ve okul kültüründe yaşatılır.",
-     "yanlis": "Yanlıştır; değerler yalnız okul öncesinde kazandırılır",
-     "dogruSolda": true,
-     "tabela": "Değerlerin Okulda",
-     "aciklama": "Değerler programlar arası bileşendir; bütün derslere nüfuz eder."
-    },
-    {
-     "id": "q34",
-     "olay": "Bir öğretmen \"saygı\" değerini işlerken öğrencilerinden bir hafta boyunca sırasını bekleme, arkadaşının sözünü kesmeme gibi davranışları uygulamalarını ve bu deneyimlerini günlüklerine yazmalarını istemiştir.",
-     "soru": "Bu uygulama, Erdem-Değer-Eylem Çerçevesi'nin aşağıdaki anlayışlarından hangisini yansıtmaktadır?",
-     "dogru": "Değerin eylemle görünür kılınmasını ve yansıtmayla izlenmesini",
-     "yanlis": "Değerlerin hiyerarşik bir sırayla öğretilmesini",
-     "dogruSolda": false,
-     "tabela": "Değerlerin Okulda",
-     "aciklama": "Günlük bir ürün olduğu için notlanır sanılır. Çerçevede değerler eylemde görünür; kazanım gözlem, öz değerlendirme ve yansıtmayla izlenir, nota dönüştürülmez.",
-     "yanlisNeden": "Yapı karıştırıldı: Değerler hiyerarşik değil birikimli desteklenir.",
-     "anlat": [
-      "**Değerlerin Okulda Uygulanması**\n\n• Değerlerin kazanılması **gözlem, öz değerlendirme ve yansıtma** yoluyla izlenir; değerler not hesaplamasına dönüştürülmez."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "y5",
-   "ad": "5. Değerlerin Okulda Uygulanması",
-   "alt": "Değerlerin Alanlara Dağılımı (Ortak Metin 1.4.4.2)",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q48",
-     "olay": "Bir okulda değerlerin kazanılıp kazanılmadığı izlenmek istenmektedir.",
-     "soru": "Maarif Modeli'ne göre bu izleme ile ilgili hangisi doğrudur?",
-     "dogru": "Değerler gözlem, öz değerlendirme ve yansıtma yoluyla izlenir; not hesaplamasına dönüştürülmez.",
-     "yanlis": "Değerler yazılı sınavla ölçülüp nota dönüştürülür",
-     "dogruSolda": false,
-     "tabela": "Değerlerin Okulda",
-     "aciklama": "Değerlerin kazanılması gözlem, öz değerlendirme ve yansıtma yoluyla izlenir; değerler not hesaplamasına dönüştürülmez."
-    },
-    {
-     "id": "q06",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde kök değerler; insan, aile ve sosyal çevre ile fiziksel çevre olmak üzere üç alanda gruplandırılmıştır.",
-     "soru": "Aşağıdaki değerlerden hangisi fiziksel çevre (Yaşanabilir Çevre) alanında yer alır?",
-     "dogru": "Temizlik",
-     "yanlis": "Dürüstlük",
-     "dogruSolda": false,
-     "tabela": "Temizlik",
-     "aciklama": "Fiziksel çevre alanının değerleri Duyarlılık, Estetik, Merhamet ve Temizlik'tir.",
-     "yanlisNeden": "Dürüstlük aile ve sosyal çevre alanındadır.",
-     "anlat": [
-      "**Değerlerin Alanlara Dağılımı (Ortak Metin 1.4.4.2)**\n\n• **Çatı değerler**: **Saygı, sorumluluk, adalet**\n• **İnsan** (kişisel hayat): Tasarruf, sabır, mahremiyet, mütevazılık, sağlıklı yaşam, çalışkanlık\n• **Aile ve sosyal çevre**: Sevgi, dostluk, **özgürlük**, dürüstlük, vatanseverlik, yardımseverlik, aile bütünlüğü\n• **Fiziksel çevre**: Temizlik, duyarlılık, estetik, **merhamet**"
-     ]
-    },
-    {
-     "id": "q07",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde bazı değerler, kişinin kendi iç dünyasına ve kişisel hayatına daha çok katkı sağladığı için insan alanında gruplandırılmıştır.",
-     "soru": "Aşağıdaki değerlerden hangisi insan (Huzurlu İnsan) alanında yer alır?",
-     "dogru": "Mütevazılık",
-     "yanlis": "Vatanseverlik",
-     "dogruSolda": false,
-     "tabela": "Mütevazılık",
-     "aciklama": "İnsan alanının değerleri Çalışkanlık, Mahremiyet, Mütevazılık, Sabır, Sağlıklı Yaşam ve Tasarruf'tur.",
-     "yanlisNeden": "Vatanseverlik aile ve sosyal çevre alanındadır."
-    },
-    {
-     "id": "q13",
-     "olay": "I. Sabır - İnsan alanı\nII. Dostluk - Aile ve sosyal çevre alanı\nIII. Merhamet - İnsan alanı",
-     "soru": "Erdem-Değer-Eylem Çerçevesi'ne göre yukarıdaki değer - alan eşleştirmelerinden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": false,
-     "tabela": "Değerlerin Alanlara Dağılımı",
-     "aciklama": "III yanlıştır: Merhamet fiziksel çevre (Yaşanabilir Çevre) alanında yer alır.",
-     "yanlisNeden": "II de doğrudur."
-    },
-    {
-     "id": "q17",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde her değer, en çok katkı sağladığı alanda gruplandırılmıştır.",
-     "soru": "Buna göre \"dostluk\" değeri aşağıdaki alanlardan hangisinde yer alır?",
-     "dogru": "Aile ve sosyal çevre",
-     "yanlis": "Bütün alanların dışında",
-     "dogruSolda": false,
-     "tabela": "Aile ve sosyal çevre",
-     "aciklama": "Dostluk; aile bütünlüğü, dürüstlük, özgürlük, sevgi, vatanseverlik ve yardımseverlikle birlikte aile ve sosyal çevre alanındadır.",
-     "yanlisNeden": "Her değer bir alanda yer alır."
-    },
-    {
-     "id": "q18",
-     "olay": "Bir okulda \"Temiz Okul, Temiz Çevre\" projesi kapsamında öğrencilerin hem kişisel bakımlarına özen göstermeleri hem de okul çevresini temiz tutarak sürdürülebilirliğe katkı sağlamaları hedeflenmiştir.",
-     "soru": "Projede öne çıkan \"kişisel temizlik ve bakım\" ile \"çevresel temizlik ve sürdürülebilirlik\" alt değerleri aşağıdaki kök değerlerden hangisine aittir?",
-     "dogru": "Temizlik",
-     "yanlis": "Tasarruf",
-     "dogruSolda": true,
-     "tabela": "Temizlik",
-     "aciklama": "Bu alt değerler D18 Temizlik kök değerine aittir.",
-     "yanlisNeden": "Tasarruf israftan kaçınmakla ilgilidir."
-    },
-    {
-     "id": "q20",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde yer alan\nI. estetik,\nII. merhamet,\nIII. temizlik",
-     "soru": "değerlerinden hangileri fiziksel çevre alanında yer alır?",
-     "dogru": "I, II ve III",
-     "yanlis": "II ve III",
-     "dogruSolda": false,
-     "tabela": "Değerlerin Alanlara Dağılımı",
-     "aciklama": "Merhamet duygusal göründüğü için insan alanına konur. Oysa çerçevede merhamet, estetik ve temizlik fiziksel çevre (Yaşanabilir Çevre) alanındadır; her değer en çok katkı sağladığı alana yerleştirilmiştir.",
-     "yanlisNeden": "Eksik: Estetik de fiziksel çevre alanındadır."
-    }
-   ]
-  },
-  {
-   "id": "y6",
-   "ad": "6. Değerlerin Alanlara Dağılımı (Ortak Metin 1.4.4.2)",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q22",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde yer alan\nI. özgürlük,\nII. dostluk,\nIII. mahremiyet",
-     "soru": "değerlerinden hangileri aile ve sosyal çevre alanında yer alır?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": true,
-     "tabela": "Değerlerin Alanlara Dağılımı",
-     "aciklama": "Mahremiyet aile hayatıyla ilişkilendirilip aile ve sosyal çevre alanına konur. Oysa mahremiyet insan (Huzurlu İnsan) alanındadır; özgürlük ve dostluk ise aile ve sosyal çevre alanındadır.",
-     "yanlisNeden": "Eksik: Dostluk da aile ve sosyal çevre alanındadır."
-    },
-    {
-     "id": "q28",
-     "olay": "Bir okulda öğrenciler, sokak hayvanlarına yönelik bir koruma projesi yürütmektedir. Öğretmen, bu projenin hangi değer alanıyla ilişkili olduğunu öğrencilere açıklamaktadır.",
-     "soru": "Erdem-Değer-Eylem Çerçevesi'ne göre aşağıdaki değerlerden hangisi fiziksel çevre alanında yer alır?",
-     "dogru": "Merhamet",
-     "yanlis": "Özgürlük",
-     "dogruSolda": false,
-     "tabela": "Merhamet",
-     "aciklama": "Fiziksel çevre alanındaki değerler temizlik, duyarlılık, estetik ve merhamettir. Özgürlük ve dostluk aile ve sosyal çevre, sabır ve çalışkanlık insan alanındadır.",
-     "yanlisNeden": "Alan kaydırıldı: Özgürlük aile ve sosyal çevre alanındadır."
-    },
-    {
-     "id": "q29",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde bazı değerler, kişinin kendi iç dünyasına ve kişisel hayatına daha çok katkı sağladığı için insan alanında gruplandırılmıştır.",
-     "soru": "İnsan alanında yer alan değerler hangisinde birlikte verilmiştir?",
-     "dogru": "Tasarruf, sabır, mahremiyet",
-     "yanlis": "Tasarruf, sabır, merhamet",
-     "dogruSolda": true,
-     "tabela": "Tasarruf, sabır, mahremiyet",
-     "aciklama": "İnsan alanı tasarruf, sabır, mahremiyet, mütevazılık, sağlıklı yaşam ve çalışkanlıktır. Saygı, sorumluluk ve adalet çatı değerlerdir.",
-     "yanlisNeden": "Tek öğe değiştirildi: Merhamet fiziksel çevre alanındadır."
-    },
-    {
-     "id": "q37",
-     "olay": "I. Saygı\nII. Sorumluluk\nIII. Adalet\nIV. Merhamet",
-     "soru": "Yukarıdakilerden hangileri Erdem-Değer-Eylem Çerçevesi'ndeki çatı değerler arasında yer alır?",
-     "dogru": "I, II ve III",
-     "yanlis": "II, III ve IV",
-     "dogruSolda": false,
-     "tabela": "Değerlerin Alanlara Dağılımı",
-     "aciklama": "Üç çatı değer saygı, sorumluluk ve adalettir. Merhamet değerdir ama çatı değer değildir; fiziksel çevre alanındadır."
-    },
-    {
-     "id": "q38",
-     "olay": "Bir okul, \"merhamet\" değerini sokak hayvanları için başlattığı bir projeyle işlemektedir.",
-     "soru": "Ortak Metin'de merhamet değerinin yer aldığı alan hangisidir?",
-     "dogru": "Fiziksel çevre",
+     "id": "a3",
+     "olay": "Mahremiyet hangi alandadır?",
+     "soru": "",
+     "dogru": "İnsan",
      "yanlis": "Aile ve sosyal çevre",
      "dogruSolda": false,
-     "tabela": "Fiziksel çevre",
-     "aciklama": "Merhamet kişisel ya da sosyal bir değer gibi görünse de Ortak Metin'de fiziksel çevre alanında (temizlik, duyarlılık, estetik ile birlikte) yer alır."
+     "tabela": "İnsan",
+     "aciklama": "Mahremiyet insan alanındadır.",
+     "yanlisNeden": "Aileyle ilgili sanılır."
     },
     {
-     "id": "q41",
-     "olay": "I. Özgürlük\nII. Vatanseverlik\nIII. Sabır",
-     "soru": "Yukarıdakilerden hangileri Ortak Metin'de \"aile ve sosyal çevre\" alanında yer alan değerlerdendir?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": false,
-     "tabela": "Değerlerin Alanlara Dağılımı",
-     "aciklama": "Özgürlük kişisel bir değer gibi görünür ama aile ve sosyal çevre alanındadır. Sabır ise insan (kişisel hayat) alanındadır."
-    }
-   ]
-  },
-  {
-   "id": "y7",
-   "ad": "7. Değerlerin Alanlara Dağılımı (Ortak Metin 1.4.4.2) (2)",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q42",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde \"insan (kişisel hayat)\" alanında yer alan değer hangisidir?",
+     "id": "a4",
+     "olay": "Mütevazılık hangi alandadır?",
      "soru": "",
-     "dogru": "Mahremiyet",
-     "yanlis": "Temizlik",
-     "dogruSolda": false,
-     "tabela": "Mahremiyet",
-     "aciklama": "İnsan alanı: tasarruf, sabır, mahremiyet, mütevazılık, sağlıklı yaşam, çalışkanlık."
-    },
-    {
-     "id": "q46",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde aşağıdaki değer - alan eşleştirmelerinden hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Özgürlük – Aile ve sosyal çevre",
-     "yanlis": "Temizlik – Aile ve sosyal çevre",
+     "dogru": "İnsan",
+     "yanlis": "Aile ve sosyal çevre",
      "dogruSolda": true,
-     "tabela": "Değerlerin Alanlara Dağılımı",
-     "aciklama": "Özgürlük aile ve sosyal çevre alanındadır. Merhamet ve temizlik fiziksel çevre, sabır insan, vatanseverlik aile ve sosyal çevre alanındadır."
+     "tabela": "İnsan",
+     "aciklama": "Mütevazılık bireyin kendisiyle ilgilidir.",
+     "yanlisNeden": "Sosyal sanılır ama insan alanındadır."
     },
     {
-     "id": "q51",
-     "olay": "Erdem-Değer-Eylem çerçevesine göre aşağıdaki değerlerden hangisi \"fiziksel çevre\" alanında yer alır?",
+     "id": "a5",
+     "olay": "Sağlıklı yaşam hangi alandadır?",
      "soru": "",
-     "dogru": "Merhamet",
-     "yanlis": "Dürüstlük",
+     "dogru": "İnsan",
+     "yanlis": "Fiziksel çevre",
      "dogruSolda": false,
-     "tabela": "Merhamet",
-     "aciklama": "Fiziksel çevre alanında temizlik, duyarlılık, estetik ve merhamet vardır."
+     "tabela": "İnsan",
+     "aciklama": "Sağlıklı yaşam insan alanındadır.",
+     "yanlisNeden": "Fiziksel çevre yanlıştır."
     },
     {
-     "id": "q53",
-     "olay": "Erdem-Değer-Eylem çerçevesine göre \"özgürlük\" değeri hangi alanda yer alır?",
+     "id": "a6",
+     "olay": "Çalışkanlık hangi alandadır?",
+     "soru": "",
+     "dogru": "İnsan",
+     "yanlis": "Aile ve sosyal çevre",
+     "dogruSolda": true,
+     "tabela": "İnsan",
+     "aciklama": "Çalışkanlık insan alanındadır.",
+     "yanlisNeden": "Aile ve sosyal çevre yanlıştır."
+    },
+    {
+     "id": "a7",
+     "olay": "Sevgi hangi alandadır?",
+     "soru": "",
+     "dogru": "Aile ve sosyal çevre",
+     "yanlis": "İnsan",
+     "dogruSolda": false,
+     "tabela": "Aile ve sosyal çevre",
+     "aciklama": "Sevgi aile ve sosyal çevrededir.",
+     "yanlisNeden": "İnsan yanlıştır."
+    },
+    {
+     "id": "a8",
+     "olay": "Dostluk hangi alandadır?",
      "soru": "",
      "dogru": "Aile ve sosyal çevre",
      "yanlis": "Fiziksel çevre",
      "dogruSolda": true,
      "tabela": "Aile ve sosyal çevre",
-     "aciklama": "Özgürlük; sevgi, dostluk, dürüstlük, vatanseverlik, yardımseverlik ve aile bütünlüğüyle birlikte aile ve sosyal çevre alanındadır."
+     "aciklama": "Dostluk sosyal çevrededir.",
+     "yanlisNeden": "Fiziksel çevre yanlıştır."
     },
     {
-     "id": "q30",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde bir değer birden fazla alanla ilişkili olsa da yalnızca bir alanda gruplandırılmıştır.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'ne göre bir değerin hangi alanda yer alacağına karar verilirken hangisi esas alınmıştır?",
-     "dogru": "Değerin daha çok katkı sağladığı alana",
-     "yanlis": "Değerin çatı değerlerle ilişkisine",
-     "dogruSolda": true,
-     "tabela": "Değerlerin Alanlara Dağılımı",
-     "aciklama": "Ortak Metin değerlerin ilgili olduğu alana karar verilirken daha çok katkı sağladığı alanın dikkate alındığını belirtir.",
-     "yanlisNeden": "Yakın kavram: Çatı değerler bütün değerlerle kesişir; alan ölçütü değildir.",
-     "anlat": [
-      "**Değerlerin Alanlara Dağılımı (Ortak Metin 1.4.4.2)**\n\n• Bir değerin hangi alana konacağına karar verilirken **daha çok katkı sağladığı alan** dikkate alınmıştır.\n• **Çatı değerler**, diğer bütün değerlerle **yoğun kesişim noktaları** olan değer yapılarıdır.\n• **Erdemler**, eğitim sonucunda kazandırılması hedeflenen **kişiliğin güçlü yanlarıdır**. Kişi erdemlere **değerler aracılığıyla** ulaşır; değerler ise **eylemlerde** görünür."
-     ]
-    },
-    {
-     "id": "q32",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde bir kavram \"diğer bütün değerler ile yoğun kesişim noktaları olan değer yapıları\" olarak tanımlanmaktadır.",
-     "soru": "Bu tanım aşağıdaki kavramlardan hangisine aittir?",
-     "dogru": "Çatı değerler",
-     "yanlis": "Kök değerler",
-     "dogruSolda": false,
-     "tabela": "Çatı değerler",
-     "aciklama": "Çatı değerler diğer bütün değerlerle yoğun kesişim noktaları olan değer yapılarıdır: saygı, sorumluluk ve adalet. Erdemler kişiliğin güçlü yanlarıdır.",
-     "yanlisNeden": "Eski mevzuat: Kök değerler eski programın kavramıdır."
-    },
-    {
-     "id": "q33",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde erdemlerin ne olduğu ve kişinin erdemlere nasıl ulaştığı açıklanmaktadır.",
-     "soru": "Bu açıklama hangisinde doğru olarak verilmiştir?",
-     "dogru": "Kişiliğin güçlü yanlarını ifade eder; kişi erdemlere yaşantılarıyla geliştirdiği değerler aracılığıyla ulaşır.",
-     "yanlis": "Kişiliğin güçlü yanlarını ifade eder; kişi erdemlere doğrudan eylemlerle, değerlere uğramadan ulaşır.",
-     "dogruSolda": false,
-     "tabela": "Değerlerin Alanlara Dağılımı",
-     "aciklama": "Erdemler eğitim sonucunda kazandırılması hedeflenen kişiliğin güçlü yanlarıdır; kişi bunlara yaşantıları sonucunda geliştirdiği değerler aracılığıyla ulaşır ve değerler eylemlerde kendini gösterir.",
-     "yanlisNeden": "İkinci yarı bozuk: Değer basamağı atlanmış."
-    }
-   ]
-  },
-  {
-   "id": "y8",
-   "ad": "8. Değerlerin Alanlara Dağılımı (Ortak Metin 1.4.4.2) (3)",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q47",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde bir değerin hangi alana yerleştirileceğine karar verilirken dikkate alınan ölçüt hangisidir?",
+     "id": "a9",
+     "olay": "Özgürlük hangi alandadır?",
      "soru": "",
-     "dogru": "Değerin daha çok katkı sağladığı alan",
-     "yanlis": "Değerin öğrencinin yaşına uygunluğu",
-     "dogruSolda": true,
-     "tabela": "Değerlerin Alanlara Dağılımı",
-     "aciklama": "Bir değerin hangi alana konacağına karar verilirken daha çok katkı sağladığı alan dikkate alınmıştır."
-    },
-    {
-     "id": "q49",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'ne göre erdem, değer ve eylem arasındaki ilişki hangisinde doğru olarak verilmiştir?",
-     "soru": "",
-     "dogru": "Kişi erdemlere değerler aracılığıyla ulaşır; değerler eylemlerde görünür.",
-     "yanlis": "Değerler erdemlerden doğar; eylemle ilişkisi yoktur",
-     "dogruSolda": true,
-     "tabela": "Değerlerin Alanlara Dağılımı",
-     "aciklama": "Erdemler kişiliğin güçlü yanlarıdır; kişi erdemlere değerler aracılığıyla ulaşır, değerler eylemlerde görünür. Değerler hiyerarşik değil birikimlidir."
-    },
-    {
-     "id": "q31",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde Erdem-Değer-Eylem Çerçevesi'nin tasarımında bazı niteliklerin gözetildiği belirtilmektedir.",
-     "soru": "Bu nitelikler hangisinde doğru olarak verilmiştir?",
-     "dogru": "Sade, tutarlı, kullanılabilir",
-     "yanlis": "Sade, hiyerarşik, kullanılabilir",
-     "dogruSolda": true,
-     "tabela": "Değerlerin Alanlara Dağılımı",
-     "aciklama": "Çerçeve, mutlaka yer alması gereken değerleri içermesi açısından sade, alanlar ve ilişkiler açısından tutarlı, kolay uygulanabilir olması açısından kullanılabilir olarak tasarlanmıştır.",
-     "yanlisNeden": "Tek öğe değiştirildi: \"Tutarlı\" yerine \"hiyerarşik\".",
-     "anlat": [
-      "**Değerlerin Alanlara Dağılımı (Ortak Metin 1.4.4.2)**\n\n• Değerlerin temel dayanağı **millî ve manevi değerlerimizdir**; **evrensel boyut** da göz ardı edilmemiştir.\n• Çerçeve üç nitelikle tasarlanmıştır: mutlaka yer alması gereken değerleri içerdiği için **sade**, alanlar ve ilişkiler açısından **tutarlı**, kolay uygulanabildiği için **kullanılabilir**."
-     ]
-    },
-    {
-     "id": "q43",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nin tasarlanmasında gözetilen üç nitelik hangisinde doğru verilmiştir?",
-     "soru": "",
-     "dogru": "Sade, tutarlı, kullanılabilir",
-     "yanlis": "Kapsamlı, hiyerarşik, ölçülebilir",
-     "dogruSolda": true,
-     "tabela": "Değerlerin Alanlara Dağılımı",
-     "aciklama": "Çerçeve sade, tutarlı ve kullanılabilir olarak tasarlanmıştır."
-    },
-    {
-     "id": "q14",
-     "olay": "Erdem-Değer-Eylem Çerçevesi'nde değerler, bir sınıf düzeyinde kazanılıp bırakılmamakta; sonraki sınıf düzeylerinde de önceki kazanımların üzerine eklenerek desteklenmektedir.",
-     "soru": "Bu çerçevede değerlerin desteklenme biçimi hangisiyle ifade edilir?",
-     "dogru": "Birikimli",
-     "yanlis": "Yalnız sınıf düzeyine göre sıralı",
+     "dogru": "Aile ve sosyal çevre",
+     "yanlis": "İnsan",
      "dogruSolda": false,
-     "tabela": "Birikimli",
-     "aciklama": "Modelde değerler hiyerarşik değil, birikimli biçimde desteklenir.",
-     "yanlisNeden": "Yalnız sınıf düzeyine göre sıralanmaz.",
-     "anlat": [
-      "**Değerlerin Alanlara Dağılımı (Ortak Metin 1.4.4.2)**\n\n• Değerler programın **dikey düzleminde hiyerarşik değil birikimli** bir yapıda desteklenir. Erdem, değer ve eylemlerin listesi Ortak Metin'in **Ek-12**'sindedir.\nSakın düşme: **Merhamet fiziksel çevre** alanındadır; **özgürlük aile ve sosyal çevre** alanındadır. Sezgiyle değil tabloyla cevap ver."
-     ]
+     "tabela": "Aile ve sosyal çevre",
+     "aciklama": "Özgürlük aile ve sosyal çevrededir.",
+     "yanlisNeden": "Bireysel sanılır, en çok karışan budur."
     },
     {
-     "id": "q35",
-     "olay": "Bir okulda öğrencilerle birlikte sokak hayvanları için mama ve su kabı kampanyası düzenlenmiştir.",
-     "soru": "Bu kampanyanın öne çıkardığı merhamet değeri, Erdem-Değer-Eylem Çerçevesi'nde aşağıdaki alanlardan hangisinde yer alır?",
+     "id": "a10",
+     "olay": "Dürüstlük hangi alandadır?",
+     "soru": "",
+     "dogru": "Aile ve sosyal çevre",
+     "yanlis": "İnsan",
+     "dogruSolda": false,
+     "tabela": "Aile ve sosyal çevre",
+     "aciklama": "Dürüstlük aile ve sosyal çevrededir.",
+     "yanlisNeden": "İnsan yanlıştır."
+    },
+    {
+     "id": "a11",
+     "olay": "Vatanseverlik hangi alandadır?",
+     "soru": "",
+     "dogru": "Aile ve sosyal çevre",
+     "yanlis": "Fiziksel çevre",
+     "dogruSolda": true,
+     "tabela": "Aile ve sosyal çevre",
+     "aciklama": "Vatanseverlik aile ve sosyal çevrededir.",
+     "yanlisNeden": "\"Vatan toprağı\" diye fiziksel sanılır."
+    },
+    {
+     "id": "a12",
+     "olay": "Yardımseverlik hangi alandadır?",
+     "soru": "",
+     "dogru": "Aile ve sosyal çevre",
+     "yanlis": "Fiziksel çevre",
+     "dogruSolda": false,
+     "tabela": "Aile ve sosyal çevre",
+     "aciklama": "Yardımseverlik sosyal çevrededir.",
+     "yanlisNeden": "Fiziksel çevre yanlıştır."
+    },
+    {
+     "id": "a13",
+     "olay": "Aile bütünlüğü hangi alandadır?",
+     "soru": "",
+     "dogru": "Aile ve sosyal çevre",
+     "yanlis": "İnsan",
+     "dogruSolda": true,
+     "tabela": "Aile ve sosyal çevre",
+     "aciklama": "Aile bütünlüğü aile ve sosyal çevrededir.",
+     "yanlisNeden": "İnsan yanlıştır."
+    },
+    {
+     "id": "a14",
+     "olay": "Temizlik hangi alandadır?",
+     "soru": "",
+     "dogru": "Fiziksel çevre",
+     "yanlis": "İnsan",
+     "dogruSolda": false,
+     "tabela": "Fiziksel çevre",
+     "aciklama": "Temizlik fiziksel çevrededir.",
+     "yanlisNeden": "Kişisel temizlik diye insan sanılır."
+    },
+    {
+     "id": "a15",
+     "olay": "Duyarlılık hangi alandadır?",
+     "soru": "",
      "dogru": "Fiziksel çevre",
      "yanlis": "Aile ve sosyal çevre",
      "dogruSolda": true,
      "tabela": "Fiziksel çevre",
-     "aciklama": "Merhamet insanlar arası bir duygu gibi göründüğü için aile ve sosyal çevreye konur. Ortak Metin tablosunda merhamet fiziksel çevre alanındadır.",
-     "yanlisNeden": "Sezgi tuzağı: En çok düşülen şıktır; burada sevgi, dostluk, özgürlük vardır."
+     "aciklama": "Duyarlılık fiziksel çevrededir.",
+     "yanlisNeden": "Sosyal sanılır."
     },
     {
-     "id": "q39",
-     "olay": "I. Değerler programın dikey düzleminde hiyerarşik bir yapıda desteklenir.\nII. Kişi erdemlere değerler aracılığıyla ulaşır.\nIII. Değerlerin kazanılması not hesaplamasına dönüştürülmez.",
-     "soru": "Erdem-Değer-Eylem Çerçevesi ile ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "II ve III",
-     "yanlis": "I, II ve III",
+     "id": "a16",
+     "olay": "Estetik hangi alandadır?",
+     "soru": "",
+     "dogru": "Fiziksel çevre",
+     "yanlis": "İnsan",
+     "dogruSolda": false,
+     "tabela": "Fiziksel çevre",
+     "aciklama": "Estetik fiziksel çevrededir.",
+     "yanlisNeden": "İnsan yanlıştır."
+    },
+    {
+     "id": "a17",
+     "olay": "Merhamet hangi alandadır?",
+     "soru": "",
+     "dogru": "Fiziksel çevre",
+     "yanlis": "Aile ve sosyal çevre",
      "dogruSolda": true,
-     "tabela": "Değerlerin Alanlara Dağılımı",
-     "aciklama": "Değerler dikey düzlemde hiyerarşik değil, birikimli bir yapıda desteklenir."
+     "tabela": "Fiziksel çevre",
+     "aciklama": "Merhamet fiziksel çevrededir.",
+     "yanlisNeden": "Sosyal sanılır, en çok karışan budur."
+    },
+    {
+     "id": "a18",
+     "olay": "Bir değerin alanı belirlenirken neye bakıldı?",
+     "soru": "",
+     "dogru": "Daha çok katkı sağladığı alana",
+     "yanlis": "Alfabetik sıraya",
+     "dogruSolda": false,
+     "tabela": "Daha çok katkı sağladığı",
+     "aciklama": "Daha çok katkı sağladığı alan esas alındı.",
+     "yanlisNeden": "Alfabe ilgisizdir."
+    },
+    {
+     "id": "a19",
+     "olay": "Bir değer çerçevede nasıl tanımlanır?",
+     "soru": "",
+     "dogru": "Eylem ifadeleriyle",
+     "yanlis": "Sözlük tanımıyla",
+     "dogruSolda": true,
+     "tabela": "Eylem ifadeleriyle",
+     "aciklama": "Her değer eylem ifadeleriyle tanımlanır.",
+     "yanlisNeden": "Sözlük tanımı ezberdir."
+    }
+   ]
+  },
+  {
+   "id": "okul",
+   "ad": "Okulda uygulama yolu",
+   "alt": "Yaşantı, rol model, gözlem",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "u1",
+     "olay": "Değerler hangi derslerde yaşatılır?",
+     "soru": "",
+     "dogru": "Bütün derslerde ve okul kültüründe",
+     "yanlis": "Din kültürü ve sosyal bilgilerde",
+     "dogruSolda": false,
+     "tabela": "Bütün derslerde ve okul",
+     "aciklama": "Değerler bütün derslerdedir.",
+     "yanlisNeden": "İki derse bırakmak tuzaktır.",
+     "anlat": [
+      "• Değerler **bütün derslerde** ve **okul kültüründe** yaşatılır; yalnız din kültürü ya da sosyal bilgilere bırakılmaz.\n• Öğretmen, değeri tanımlatmak yerine değerin **eylemle görüldüğü yaşantılar** kurar (ör. bir hafta saygıyı gösteren davranışları uygulayıp **günlüğe** yazmak).\n• Okul yöneticisi **tören, kulüp, sosyal sorumluluk ve rehberlik** çalışmalarını değer temelli planlar; **rol model** olur.\n• Kazanım **gözlem, öz değerlendirme ve yansıtma** ile izlenir; değerler **not hesaplamasına dönüştürülmez**."
+     ]
+    },
+    {
+     "id": "u2",
+     "olay": "Öğretmen değeri nasıl öğretir?",
+     "soru": "",
+     "dogru": "Değerin eylemle görüldüğü yaşantılar kurarak",
+     "yanlis": "Değerin tanımını yazdırarak",
+     "dogruSolda": true,
+     "tabela": "Değerin eylemle görüldüğü",
+     "aciklama": "Yaşantı esastır.",
+     "yanlisNeden": "Tanım yazdırmak ezberdir."
+    },
+    {
+     "id": "u3",
+     "olay": "Okul yöneticisinin değerler eğitimindeki rolü nedir?",
+     "soru": "",
+     "dogru": "Etkinlikleri değer temelli planlamak ve rol model olmak",
+     "yanlis": "Değer sınavı yapmak",
+     "dogruSolda": false,
+     "tabela": "Etkinlikleri değer temelli",
+     "aciklama": "Yönetici planlar ve rol model olur.",
+     "yanlisNeden": "Değer sınavı yoktur."
+    },
+    {
+     "id": "u4",
+     "olay": "Değerlerin kazanılması nasıl izlenir?",
+     "soru": "",
+     "dogru": "Gözlem, öz değerlendirme ve yansıtmayla",
+     "yanlis": "Yazılı sınavla",
+     "dogruSolda": true,
+     "tabela": "Gözlem, öz değerlendirme",
+     "aciklama": "Değerler gözlem ve yansıtmayla izlenir.",
+     "yanlisNeden": "Yazılı sınav uygun değildir."
+    },
+    {
+     "id": "u5",
+     "olay": "Değerler not hesaplamasına katılır mı?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet, davranış notu olarak",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Değerler nota dönüştürülmez.",
+     "yanlisNeden": "Davranış notu tuzaktır."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Bir öğretmen öğrencilerine \"merhamet\" değerini sosyal çevre başlığında anlattı.",
+   "soru": "Doğru alan hangisidir?",
+   "dogru": "Fiziksel çevre",
+   "yanlis": "Aile ve sosyal çevre",
+   "dogruSolda": false,
+   "tabela": "Fiziksel çevre",
+   "aciklama": "Merhamet tabloda fiziksel çevrededir.",
+   "yanlisNeden": "Sezgi sosyal çevre der, tablo öyle demez."
+  },
+  {
+   "id": "e2",
+   "olay": "Bir müdür \"Bu dönem değerler notunu karneye ekleyelim\" dedi.",
+   "soru": "Bu öneri çerçeveye uygun mu?",
+   "dogru": "Hayır, değerler nota dönüştürülmez",
+   "yanlis": "Evet, ölçülmeyen gelişmez",
+   "dogruSolda": true,
+   "tabela": "Hayır, değerler nota",
+   "aciklama": "Değerler gözlem ve yansıtmayla izlenir.",
+   "yanlisNeden": "Not hesaplaması çerçeveye aykırıdır."
+  },
+  {
+   "id": "e3",
+   "olay": "Hangisi aynı alandaki iki değeri gösterir?",
+   "soru": "",
+   "dogru": "Sabır ve tasarruf",
+   "yanlis": "Sevgi ve temizlik",
+   "dogruSolda": false,
+   "tabela": "Sabır ve tasarruf",
+   "aciklama": "Sabır ve tasarruf insan alanındadır.",
+   "yanlisNeden": "Sevgi sosyal, temizlik fizikseldir."
+  },
+  {
+   "id": "e4",
+   "olay": "Hangi eşleştirme yanlıştır?",
+   "soru": "",
+   "dogru": "Özgürlük - insan",
+   "yanlis": "Estetik - fiziksel çevre",
+   "dogruSolda": true,
+   "tabela": "Özgürlük - insan",
+   "aciklama": "Özgürlük aile ve sosyal çevrededir.",
+   "yanlisNeden": "Estetik fiziksel çevrededir, doğrudur."
+  },
+  {
+   "id": "e5",
+   "olay": "Bir öğrenci bir hafta boyunca sorumluluk davranışlarını günlüğe yazdı.",
+   "soru": "Bu uygulama neyi gösterir?",
+   "dogru": "Değerin eylemle görüldüğü yaşantıyı",
+   "yanlis": "Değerin tanımını ezberlemeyi",
+   "dogruSolda": false,
+   "tabela": "Değerin eylemle görüldüğü",
+   "aciklama": "Günlük uygulaması eyleme dönüşmedir.",
+   "yanlisNeden": "Ezber değildir."
+  },
+  {
+   "id": "e6",
+   "olay": "Hangisi çatı değerlerin ortak özelliğidir?",
+   "soru": "",
+   "dogru": "Diğer değerlerle yoğun kesişim",
+   "yanlis": "Fiziksel çevre alanında olmaları",
+   "dogruSolda": true,
+   "tabela": "Diğer değerlerle yoğun",
+   "aciklama": "Çatı değerler bütün değerlerle kesişir.",
+   "yanlisNeden": "Bir alana ait değildirler."
+  }
+ ]
 }

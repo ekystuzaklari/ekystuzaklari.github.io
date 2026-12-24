@@ -1,263 +1,507 @@
 {
  "konu": "mev-b22",
  "ad": "Yargı ve Anayasa Değişikliği",
- "alt": "10 anlatım, 19 çatal.",
+ "alt": "1982 Anayasası yargı ve değişiklik: yüksek mahkemeler ve kurullar, Anayasa değişikliği, önemli değişiklikler, Anayasa'daki kurumlar.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Yüksek Mahkemeler ve Kurullar",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kisa",
+   "ad": "Kısa yol: 200 teklif, 360 kabul",
+   "alt": "Yargı ve değişiklik",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "1982 Anayasası'na göre Anayasa Mahkemesinin üye sayısı ve bu üyelerden Türkiye Büyük Millet Meclisince seçilenlerin sayısı hangisinde doğru olarak verilmiştir?",
+     "id": "k1",
+     "olay": "Anayasa değişikliği en az kaç milletvekiliyle teklif edilir?",
      "soru": "",
-     "dogru": "15 üye; 3'ünü TBMM",
-     "yanlis": "11 üye; 3'ünü TBMM",
-     "dogruSolda": false,
-     "tabela": "15 üye; 3'ünü TBMM",
-     "aciklama": "Anayasa Mahkemesi on beş üyeden kurulur; üç üyeyi TBMM, on iki üyeyi Cumhurbaşkanı seçer.",
-     "yanlisNeden": "11 üye 2010 öncesi asıl üye sayısıdır.",
+     "dogru": "200 (üçte bir)",
+     "yanlis": "120 (beşte bir)",
+     "dogruSolda": true,
+     "tabela": "200 (üçte bir)",
+     "aciklama": "Teklif 200'dür.",
+     "yanlisNeden": "120 Meclisi tatilde toplamaktır.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Yargı bağımsız mahkemelerce kullanılır; Anayasa değişikliği 200 teklif, 360 kabul ister.",
-      "**Yüksek Mahkemeler ve Kurullar**\n\n• **Anayasa Mahkemesi**: **15 üye**; görev süresi **12 yıl**, bir kişi iki defa seçilemez. Kanunların, CBK'ların ve TBMM İçtüzüğünün Anayasaya uygunluğunu denetler. **Bireysel başvuru**: herkes, Anayasada güvence altına alınmış ve **Avrupa İnsan Hakları Sözleşmesi** kapsamındaki temel hak ve özgürlüklerinin kamu gücü tarafından ihlal edildiği iddiasıyla, **olağan kanun yollarını tükettikten sonra** başvurabilir (2010 değişikliği; **23 Eylül 2012**'den itibaren)"
+      "Yargı **bağımsız mahkemelerce** kullanılır; **Anayasa değişikliği 200 teklif, 360 kabul** ister."
      ]
     },
     {
-     "id": "q02",
-     "olay": "1982 Anayasası'na göre Anayasa Mahkemesinin denetimiyle ilgili hangisi doğrudur?",
+     "id": "k2",
+     "olay": "Anayasa değişikliğinin kabulü için en az kaç oy gerekir?",
      "soru": "",
-     "dogru": "Anayasa değişikliklerini yalnız şekil bakımından denetler",
-     "yanlis": "Anayasa değişikliklerini esas bakımından denetler",
-     "dogruSolda": true,
-     "tabela": "Yüksek Mahkemeler",
-     "aciklama": "Anayasa Mahkemesi kanunları, CBK'leri ve TBMM İçtüzüğünü şekil ve esas bakımından denetler; Anayasa değişikliklerini ise yalnız şekil bakımından inceler. Olağanüstü hâl ve savaşta çıkarılan CBK'ler için dava açılamaz.",
-     "yanlisNeden": "Anayasa değişikliği esastan denetlenmez."
-    },
-    {
-     "id": "q13",
-     "olay": "Bir öğretmen, Anayasa'da güvence altına alınan temel hak ve özgürlüklerinden birinin kamu gücü tarafından ihlal edildiğini ileri sürmektedir.",
-     "soru": "1982 Anayasası'na göre bu öğretmen, olağan kanun yollarını tükettikten sonra aşağıdaki yollardan hangisine başvurabilir?",
-     "dogru": "Anayasa Mahkemesine bireysel başvuru",
-     "yanlis": "İl idare kuruluna itiraz",
-     "dogruSolda": true,
-     "tabela": "Yüksek Mahkemeler",
-     "aciklama": "Herkes, Anayasa'da güvence altına alınmış ve Avrupa İnsan Hakları Sözleşmesi kapsamındaki temel haklarından birinin kamu gücü tarafından ihlal edildiği iddiasıyla Anayasa Mahkemesine bireysel başvuruda bulunabilir.",
-     "yanlisNeden": "İl idare kurulu bu konuda yetkili değildir."
-    },
-    {
-     "id": "q15",
-     "olay": "1982 Anayasası'na göre Anayasa Mahkemesine bireysel başvuru yapılabilmesi için aranan temel şart hangisidir?",
-     "soru": "",
-     "dogru": "Olağan kanun yollarının tüketilmesi",
-     "yanlis": "Olağan ve olağanüstü bütün kanun yollarının tüketilmesi",
-     "dogruSolda": true,
-     "tabela": "Yüksek Mahkemeler",
-     "aciklama": "İlk derece kararı yetmez; bireysel başvuru için olağan kanun yollarının tüketilmiş olması gerekir.",
-     "yanlisNeden": "Kural genelleştirildi: Olağanüstü kanun yollarının tüketilmesi aranmaz."
-    },
-    {
-     "id": "q21",
-     "olay": "2010 Anayasa değişikliğiyle getirilen Anayasa Mahkemesine bireysel başvuru hakkı, aşağıdaki tarihlerin hangisinden itibaren kullanılmaya başlanmıştır?",
-     "soru": "",
-     "dogru": "23 Eylül 2012",
-     "yanlis": "12 Eylül 2010",
+     "dogru": "360 (beşte üç)",
+     "yanlis": "301 (salt çoğunluk)",
      "dogruSolda": false,
-     "tabela": "23 Eylül 2012",
-     "aciklama": "Bireysel başvuru 2010 değişikliğiyle geldi ama 23 Eylül 2012'den itibaren kullanılıyor."
-    },
-    {
-     "id": "q22",
-     "olay": "Anayasa Mahkemesi'nin üye sayısı ve üyelerin görev süresi hangisinde doğru verilmiştir?",
-     "soru": "",
-     "dogru": "15 üye, 12 yıl",
-     "yanlis": "17 üye, 12 yıl",
-     "dogruSolda": true,
-     "tabela": "15 üye, 12 yıl",
-     "aciklama": "AYM 15 üye, 12 yıl; HSK 13 üyedir."
+     "tabela": "360 (beşte üç)",
+     "aciklama": "Kabul 360'tır.",
+     "yanlisNeden": "301 yetmez."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Yüksek Mahkemeler ve Kurullar (2)",
-   "alt": "Anayasa Değişikliği (md. 175)",
+   "id": "mahkeme",
+   "ad": "Yüksek mahkemeler ve kurullar yolu",
+   "alt": "AYM, Danıştay, Yargıtay, HSK",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q03",
-     "olay": "Bir öğretmen, hakkında verilen disiplin cezasının iptali için idare mahkemesinde dava açmış ve mahkeme kararını vermiştir.",
-     "soru": "1982 Anayasası'na göre idari mahkemelerce verilen kararların son inceleme mercii hangisidir?",
-     "dogru": "Danıştay",
-     "yanlis": "Sayıştay",
-     "dogruSolda": false,
-     "tabela": "Danıştay",
-     "aciklama": "Danıştay, idari mahkemelerce verilen ve kanunun başka bir idari yargı merciine bırakmadığı karar ve hükümlerin son inceleme merciidir.",
-     "yanlisNeden": "Sayıştay mali denetim yapar.",
+     "id": "m1",
+     "olay": "Anayasa Mahkemesi kaç üyedir?",
+     "soru": "",
+     "dogru": "15",
+     "yanlis": "17",
+     "dogruSolda": true,
+     "tabela": "15",
+     "aciklama": "AYM 15 üyedir.",
+     "yanlisNeden": "17 eski sayıdır.",
      "anlat": [
-      "**Yüksek Mahkemeler ve Kurullar**\n\n• **Danıştay**: **İdari yargının** en yüksek mercii; idare mahkemeleri ve vergi mahkemelerinin kararlarının son inceleme mercii; ayrıca danışma ve inceleme mercii\n• **Yargıtay**: Adli yargının son inceleme mercii\n• **Uyuşmazlık Mahkemesi**: Adli ve idari yargı mercileri arasındaki **görev ve hüküm uyuşmazlıklarını** çözer"
+      "• **Anayasa Mahkemesi:** **15 üye**; görev süresi **12 yıl**, iki defa seçilemez. **Kanunların, CBK'ların ve TBMM İçtüzüğünün** Anayasaya uygunluğunu denetler.\n• **Bireysel başvuru:** Anayasa'da güvence altına alınmış ve **Avrupa İnsan Hakları Sözleşmesi** kapsamındaki hakları **kamu gücü** tarafından ihlal edilen herkes, **olağan kanun yollarını tükettikten sonra** başvurabilir (2010 değişikliği; **23 Eylül 2012**'den itibaren).",
+      "• **Danıştay:** **idari yargının** en yüksek mercii; idare ve vergi mahkemelerinin son inceleme mercii; ayrıca **danışma ve inceleme** mercii.\n• **Yargıtay:** **adli yargının** son inceleme mercii.\n• **Uyuşmazlık Mahkemesi:** adli ve idari yargı arasındaki **görev ve hüküm uyuşmazlıklarını** çözer.\n• **Hâkimler ve Savcılar Kurulu (HSK):** **13 üye**; başkanı **Adalet Bakanı**; hâkim ve savcıların atama, nakil, disiplin işleri.\n• **Sayıştay:** kamu idarelerinin gelir, gider ve mallarını **TBMM adına** denetler."
      ]
     },
     {
-     "id": "q08",
-     "olay": "1982 Anayasası'na göre adliye mahkemelerince verilen ve kanunun başka bir adli yargı merciine bırakmadığı karar ve hükümlerin son inceleme mercii hangisidir?",
+     "id": "m2",
+     "olay": "Anayasa Mahkemesi üyelerinin görev süresi nedir?",
      "soru": "",
-     "dogru": "Yargıtay",
-     "yanlis": "Danıştay",
-     "dogruSolda": true,
-     "tabela": "Yargıtay",
-     "aciklama": "Yargıtay, adliye mahkemelerince verilen ve kanunun başka bir adli yargı merciine bırakmadığı karar ve hükümlerin son inceleme merciidir.",
-     "yanlisNeden": "Danıştay idari yargının son merciidir."
+     "dogru": "12 yıl",
+     "yanlis": "10 yıl",
+     "dogruSolda": false,
+     "tabela": "12 yıl",
+     "aciklama": "Görev 12 yıldır.",
+     "yanlisNeden": "10 yıl yanlıştır."
     },
     {
-     "id": "q16",
-     "olay": "1982 Anayasası'na göre idari yargının en yüksek mercii hangisidir?",
+     "id": "m3",
+     "olay": "Bireysel başvuru hangi tarihten itibaren yapılabilir?",
+     "soru": "",
+     "dogru": "23 Eylül 2012",
+     "yanlis": "12 Eylül 2010",
+     "dogruSolda": true,
+     "tabela": "23 Eylül 2012",
+     "aciklama": "Başvuru 23 Eylül 2012'den beri.",
+     "yanlisNeden": "2010 değişikliğin halkoylaması yılıdır."
+    },
+    {
+     "id": "m4",
+     "olay": "Bireysel başvuru için önce ne yapılmalıdır?",
+     "soru": "",
+     "dogru": "Olağan kanun yolları tüketilmeli",
+     "yanlis": "Doğrudan başvurulur",
+     "dogruSolda": false,
+     "tabela": "Olağan kanun yolları",
+     "aciklama": "Önce olağan yollar tüketilir.",
+     "yanlisNeden": "Doğrudan başvuru yoktur."
+    },
+    {
+     "id": "m5",
+     "olay": "Bireysel başvuru hangi haklar için yapılır?",
+     "soru": "",
+     "dogru": "Anayasa'da güvence altında ve AİHS kapsamındaki haklar",
+     "yanlis": "Yalnız mülkiyet hakkı",
+     "dogruSolda": true,
+     "tabela": "Anayasa'da güvence altında",
+     "aciklama": "Kapsam Anayasa ve AİHS'teki ortak haklardır.",
+     "yanlisNeden": "Yalnız mülkiyet eksiktir."
+    },
+    {
+     "id": "m6",
+     "olay": "İdari yargının en yüksek mercii hangisidir?",
      "soru": "",
      "dogru": "Danıştay",
      "yanlis": "Yargıtay",
      "dogruSolda": false,
      "tabela": "Danıştay",
-     "aciklama": "Yargıtay adli yargının en yüksek mahkemesidir; idari yargının en yüksek mercii Danıştay'dır.",
-     "yanlisNeden": "Kol karıştırıldı: Yargıtay adli yargının en yüksek mahkemesidir."
+     "aciklama": "İdari yargı Danıştay'dadır.",
+     "yanlisNeden": "Yargıtay adli yargıdır."
     },
     {
-     "id": "q04",
-     "olay": "1982 Anayasası'na göre Hâkimler ve Savcılar Kurulunun başkanı hangisidir?",
+     "id": "m7",
+     "olay": "Adli yargının son inceleme mercii hangisidir?",
      "soru": "",
-     "dogru": "Adalet Bakanı",
-     "yanlis": "Cumhurbaşkanı",
-     "dogruSolda": false,
-     "tabela": "Adalet Bakanı",
-     "aciklama": "Hâkimler ve Savcılar Kurulu on üç üyeden oluşur ve iki daire hâlinde çalışır; Kurulun Başkanı Adalet Bakanıdır.",
-     "yanlisNeden": "Cumhurbaşkanı HSK başkanı değildir.",
-     "anlat": [
-      "**Yüksek Mahkemeler ve Kurullar**\n\n• **Hâkimler ve Savcılar Kurulu (HSK)**: **13 üye**; başkanı **Adalet Bakanı**; hâkim ve savcıların atama, nakil, disiplin işleri\n• **Sayıştay**: Kamu idarelerinin gelir, gider ve mallarını **TBMM adına** denetler"
-     ]
+     "dogru": "Yargıtay",
+     "yanlis": "Danıştay",
+     "dogruSolda": true,
+     "tabela": "Yargıtay",
+     "aciklama": "Adli yargı Yargıtay'dadır.",
+     "yanlisNeden": "Danıştay idari yargıdır."
     },
     {
-     "id": "q09",
-     "olay": "1982 Anayasası'na göre Hâkimler ve Savcılar Kurulunun üye sayısı hangisidir?",
+     "id": "m8",
+     "olay": "Adli ve idari yargı arasındaki görev uyuşmazlığını kim çözer?",
+     "soru": "",
+     "dogru": "Uyuşmazlık Mahkemesi",
+     "yanlis": "Anayasa Mahkemesi",
+     "dogruSolda": false,
+     "tabela": "Uyuşmazlık Mahkemesi",
+     "aciklama": "Görev uyuşmazlığı Uyuşmazlık Mahkemesindedir.",
+     "yanlisNeden": "AYM norm denetimidir."
+    },
+    {
+     "id": "m9",
+     "olay": "HSK kaç üyedir?",
      "soru": "",
      "dogru": "13",
-     "yanlis": "7",
+     "yanlis": "15",
      "dogruSolda": true,
      "tabela": "13",
-     "aciklama": "Hâkimler ve Savcılar Kurulu on üç üyeden oluşur ve iki daire hâlinde çalışır; Kurulun Başkanı Adalet Bakanıdır.",
-     "yanlisNeden": "7 TBMM'nin seçtiği üye sayısıdır."
+     "aciklama": "HSK 13 üyedir.",
+     "yanlisNeden": "15 AYM'dir."
     },
     {
-     "id": "q14",
-     "olay": "1982 Anayasası'na göre bir Anayasa değişikliği teklifinin halkoylamasına gitmeden doğrudan kabul edilebilmesi için TBMM'de gereken en az oy sayısı hangisidir?",
+     "id": "m10",
+     "olay": "HSK'nın başkanı kimdir?",
      "soru": "",
-     "dogru": "400",
-     "yanlis": "360",
+     "dogru": "Adalet Bakanı",
+     "yanlis": "Yargıtay Başkanı",
      "dogruSolda": true,
-     "tabela": "400",
-     "aciklama": "360-399 oy alan teklif halkoylamasına sunulabilir; doğrudan kabul için üçte iki, yani 400 oy gerekir.",
-     "yanlisNeden": "Başka eşik alındı: 360 (beşte üç) halkoylaması eşiğidir.",
-     "anlat": [
-      "**Anayasa Değişikliği (md. 175)**\n\n• **Teklif:** TBMM üye tamsayısının **en az üçte biri (200)** tarafından yazıyla teklif edilebilir.\n• **Kabul:** Gizli oyla **beşte üç (360)** çoğunluk gerekir.\n• **360–399 oy:** Cumhurbaşkanı kanunu TBMM'ye geri gönderebilir ya da **halkoyuna sunar**.\n• **400 ve üzeri (üçte iki):** Cumhurbaşkanı **doğrudan yayımlayabilir** veya geri gönderebilir ya da **halkoyuna sunabilir**."
-     ]
+     "tabela": "Adalet Bakanı",
+     "aciklama": "HSK'ya Adalet Bakanı başkanlık eder.",
+     "yanlisNeden": "Yargıtay Başkanı değildir."
     },
     {
-     "id": "q20",
-     "olay": "TBMM'de bir Anayasa değişikliği teklifi gizli oylamada 380 oyla kabul edilmiştir.\nI. Değişikliği doğrudan yayımlamak\nII. Değişikliği TBMM'ye geri göndermek\nIII. Değişikliği halkoyuna sunmak",
-     "soru": "Anayasa'ya göre Cumhurbaşkanı bu durumda yukarıdakilerden hangilerini yapabilir?",
-     "dogru": "II ve III",
-     "yanlis": "I ve III",
+     "id": "m11",
+     "olay": "Kamu idarelerinin gelir ve giderlerini TBMM adına kim denetler?",
+     "soru": "",
+     "dogru": "Sayıştay",
+     "yanlis": "Danıştay",
      "dogruSolda": false,
-     "tabela": "Anayasa Değişikliği (md.",
-     "aciklama": "360-399 oyda doğrudan yayım yoktur; doğrudan yayım için 400 ve üzeri gerekir."
+     "tabela": "Sayıştay",
+     "aciklama": "Mali denetim Sayıştay'ındır.",
+     "yanlisNeden": "Danıştay yargıdır."
+    },
+    {
+     "id": "m12",
+     "olay": "Danıştay yargı dışında hangi görevi de yapar?",
+     "soru": "",
+     "dogru": "Danışma ve inceleme",
+     "yanlis": "Seçimlerin yönetimi",
+     "dogruSolda": true,
+     "tabela": "Danışma ve inceleme",
+     "aciklama": "Danıştay danışma ve inceleme merciidir.",
+     "yanlisNeden": "Seçim YSK'nındır."
+    },
+    {
+     "id": "m13",
+     "olay": "Anayasa Mahkemesi neyin Anayasaya uygunluğunu denetler?",
+     "soru": "",
+     "dogru": "Kanunlar, CBK'lar ve TBMM İçtüzüğü",
+     "yanlis": "Yönetmelikler",
+     "dogruSolda": false,
+     "tabela": "Kanunlar, CBK'lar ve TBMM",
+     "aciklama": "AYM kanun, CBK ve İçtüzüğü denetler.",
+     "yanlisNeden": "Yönetmelik Danıştay'dadır."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Anayasa Değişikliği (md. 175)",
-   "alt": "Önemli Anayasa Değişiklikleri, Anayasa'da Düzenlenen Kurumlar",
+   "id": "degisiklik",
+   "ad": "Anayasa değişikliği yolu",
+   "alt": "Md. 175",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q23",
-     "olay": "Bir Anayasa değişikliği teklifi TBMM'de 380 oyla kabul edilmiş, Cumhurbaşkanı teklifi yeniden görüşülmek üzere geri göndermemiştir.",
-     "soru": "1982 Anayasası'na göre bu teklifle ilgili hangisi doğrudur?",
-     "dogru": "Halkoylamasına sunulur",
-     "yanlis": "Doğrudan yayımlanır; halkoylamasına sunulamaz",
+     "id": "d1",
+     "olay": "Anayasa değişikliğinde oylama nasıl yapılır?",
+     "soru": "",
+     "dogru": "Gizli oyla",
+     "yanlis": "Açık oyla",
      "dogruSolda": false,
-     "tabela": "Halkoylamasına sunulur",
-     "aciklama": "360-399 arası oyla kabul edilen değişiklik halkoylamasına sunulur. 400 ve üzeri oyla kabul edilirse Cumhurbaşkanı doğrudan yayımlayabilir."
+     "tabela": "Gizli oyla",
+     "aciklama": "Anayasa değişikliği gizli oyladır.",
+     "yanlisNeden": "Açık oy yanlıştır.",
+     "anlat": [
+      "• **Teklif:** üye tamsayısının **en az üçte biri (200)** **yazıyla**.\n• **Kabul:** **gizli oyla** **beşte üç (360)**.\n• **360–399 oy:** Cumhurbaşkanı geri gönderebilir ya da **halkoyuna sunar**.\n• **400 ve üzeri (üçte iki):** Cumhurbaşkanı **doğrudan yayımlayabilir**, geri gönderebilir ya da halkoyuna sunabilir.\n• **Halkoylaması:** **kullanılan geçerli oyların yarısından fazlası**.",
+      "**Önemli değişiklikler:**\n• **2004:** temel hak sözleşmeleri ile kanun çatışırsa **milletlerarası antlaşma esas alınır** (md. 90).\n• **2007:** Cumhurbaşkanının **halk tarafından** seçilmesi.\n• **2010:** **bireysel başvuru**, **kamu denetçiliği**, **disiplin kararlarının tamamının yargı denetimine** açılması, memurlara **toplu sözleşme hakkı**.\n• **2017:** **Cumhurbaşkanlığı hükümet sistemi**; **Bakanlar Kurulu** kalktı; milletvekili **600**, seçilme yaşı **18**; **HSYK yerine HSK**."
+     ]
     },
     {
-     "id": "q24",
-     "olay": "Türkiye Büyük Millet Meclisinde bir Anayasa değişikliği teklifi 380 oyla kabul edilmiş ve Cumhurbaşkanınca Meclise geri gönderilmemiştir.",
-     "soru": "1982 Anayasası'na göre bu değişiklikle ilgili hangisi doğrudur?",
-     "dogru": "Halkoyuna sunulmak üzere Resmî Gazete'de yayımlanır",
-     "yanlis": "Anayasa Mahkemesine gönderilir",
+     "id": "d2",
+     "olay": "370 oyla kabul edilen Anayasa değişikliğini Cumhurbaşkanı ne yapar?",
+     "soru": "",
+     "dogru": "Geri gönderir ya da halkoyuna sunar",
+     "yanlis": "Doğrudan yayımlar",
      "dogruSolda": true,
-     "tabela": "Anayasa Değişikliği (md.",
-     "aciklama": "Beşte üç (360) ile üçte iki (400) arasında oyla kabul edilen değişiklik, Cumhurbaşkanınca iade edilmezse halkoyuna sunulmak üzere Resmî Gazete'de yayımlanır.",
-     "yanlisNeden": "AYM'ye kendiliğinden gönderilmez."
+     "tabela": "Geri gönderir ya da",
+     "aciklama": "360-399 arası doğrudan yayım yoktur.",
+     "yanlisNeden": "Doğrudan yayım 400 ve üzeridir."
     },
     {
-     "id": "q17",
-     "olay": "Memurlara ve diğer kamu görevlilerine toplu sözleşme hakkı, 1982 Anayasası'nda yapılan bir değişiklikle tanınmıştır.",
-     "soru": "Bu hak aşağıdaki yıllardan hangisinde yapılan Anayasa değişikliğiyle tanınmıştır?",
-     "dogru": "2010",
+     "id": "d3",
+     "olay": "Kaç oy ve üzerinde Cumhurbaşkanı değişikliği doğrudan yayımlayabilir?",
+     "soru": "",
+     "dogru": "400 (üçte iki)",
+     "yanlis": "360 (beşte üç)",
+     "dogruSolda": false,
+     "tabela": "400 (üçte iki)",
+     "aciklama": "Doğrudan yayım 400'dür.",
+     "yanlisNeden": "360 kabul eşiğidir."
+    },
+    {
+     "id": "d4",
+     "olay": "Halkoylamasında kabul için ne gerekir?",
+     "soru": "",
+     "dogru": "Kullanılan geçerli oyların yarısından fazlası",
+     "yanlis": "Seçmenlerin üçte ikisi",
+     "dogruSolda": true,
+     "tabela": "Kullanılan geçerli oyların",
+     "aciklama": "Halkoylaması geçerli oyların salt çoğunluğudur.",
+     "yanlisNeden": "Üçte iki yanlıştır."
+    },
+    {
+     "id": "d5",
+     "olay": "Milletlerarası temel hak antlaşmasının kanuna üstünlüğü hangi yıl geldi?",
+     "soru": "",
+     "dogru": "2004",
+     "yanlis": "2010",
+     "dogruSolda": false,
+     "tabela": "2004",
+     "aciklama": "Md. 90 değişikliği 2004'tür.",
+     "yanlisNeden": "2010 bireysel başvurudur."
+    },
+    {
+     "id": "d6",
+     "olay": "Cumhurbaşkanının halk tarafından seçilmesi hangi yıl kabul edildi?",
+     "soru": "",
+     "dogru": "2007",
      "yanlis": "2017",
+     "dogruSolda": true,
+     "tabela": "2007",
+     "aciklama": "Halkın seçmesi 2007'dir.",
+     "yanlisNeden": "2017 hükümet sistemidir."
+    },
+    {
+     "id": "d7",
+     "olay": "Memurlara toplu sözleşme hakkı hangi yıl geldi?",
+     "soru": "",
+     "dogru": "2010",
+     "yanlis": "2004",
      "dogruSolda": false,
      "tabela": "2010",
-     "aciklama": "2017 hükûmet sistemi değişikliğidir; memurlara toplu sözleşme hakkı 2010 değişikliğiyle tanındı.",
-     "yanlisNeden": "Yakın tarih: 2017 hükûmet sistemi değişikliğidir.",
-     "anlat": [
-      "**Anayasa Değişikliği (md. 175)**\n\n• Halkoylamasında kabul için **kullanılan geçerli oyların yarısından fazlası** gerekir.",
-      "**Önemli Anayasa Değişiklikleri**\n\n• **2004**: Uluslararası temel hak sözleşmeleri ile kanunların çatışmasında **milletlerarası antlaşma hükümleri esas alınır** (md. 90)\n• **2007**: Cumhurbaşkanının **halk tarafından** seçilmesi\n• **2010**: **Bireysel başvuru**, kamu denetçiliği, **disiplin kararlarının tamamının yargı denetimine** açılması, memurlara **toplu sözleşme hakkı**"
-     ]
+     "aciklama": "Toplu sözleşme 2010'dur.",
+     "yanlisNeden": "2004 md. 90'dır."
     },
     {
-     "id": "q18",
-     "olay": "Aşağıdaki kurumlardan hangisi 1982 Anayasası'nda düzenlenmiştir?",
+     "id": "d8",
+     "olay": "Disiplin kararlarının tamamı hangi yıl yargı denetimine açıldı?",
      "soru": "",
-     "dogru": "Radyo ve Televizyon Üst Kurulu",
-     "yanlis": "Sermaye Piyasası Kurulu",
-     "dogruSolda": false,
-     "tabela": "Anayasa'da Düzenlenen",
-     "aciklama": "KVKK, Kamu İhale Kurumu ve SPK kendi kanunlarıyla kurulmuştur; RTÜK Anayasa'nın 133. maddesinde düzenlenir.",
-     "yanlisNeden": "Benzer kurum: SPK kendi kanunuyla kurulmuştur.",
-     "anlat": [
-      "**Önemli Anayasa Değişiklikleri**\n\n• **2017**: **Cumhurbaşkanlığı hükümet sistemi**; Bakanlar Kurulu kaldırıldı; milletvekili sayısı 600, seçilme yaşı 18; HSYK yerine HSK",
-      "**Anayasa'da Düzenlenen Kurumlar**\n\n• **Kamu Denetçiliği Kurumu**: md. 74\n• **Yüksek Seçim Kurulu**: md. 79\n• **Devlet Denetleme Kurulu**: md. 108\n• **Millî Güvenlik Kurulu**: md. 118\n• **Yükseköğretim Kurulu (YÖK)**: md. 131\n• **Radyo ve Televizyon Üst Kurulu (RTÜK)**: md. 133\n• **Atatürk Kültür, Dil ve Tarih Yüksek Kurumu**: md. 134"
-     ]
-    },
-    {
-     "id": "q19",
-     "olay": "1982 Anayasası'nda Yükseköğretim Kurulu, yükseköğretimin planlanması, düzenlenmesi, yönetimi ve denetimiyle görevli bir kurul olarak düzenlenmiştir.",
-     "soru": "Yükseköğretim Kurulu Anayasa'nın aşağıdaki maddelerinden hangisinde düzenlenmiştir?",
-     "dogru": "131",
-     "yanlis": "108",
-     "dogruSolda": false,
-     "tabela": "131",
-     "aciklama": "74 Kamu Denetçiliği, 108 Devlet Denetleme Kurulu, 133 RTÜK maddesidir; YÖK 131. maddededir.",
-     "yanlisNeden": "Başka kurumun maddesi: 108, Devlet Denetleme Kurulunun maddesidir."
-    },
-    {
-     "id": "q07",
-     "olay": "1982 Anayasası'na göre Cumhurbaşkanının bütçe kanunu teklifini TBMM'ye sunması gereken zaman hangisidir?",
-     "soru": "",
-     "dogru": "Mali yılbaşından en az 75 gün önce",
-     "yanlis": "Mali yılbaşından en az 55 gün önce",
+     "dogru": "2010",
+     "yanlis": "2017",
      "dogruSolda": true,
-     "tabela": "Anayasa'da Düzenlenen",
-     "aciklama": "Cumhurbaşkanı bütçe kanun teklifini mali yılbaşından en az yetmiş beş gün önce TBMM'ye sunar; Bütçe Komisyonu teklifi elli beş gün içinde görüşür.",
-     "yanlisNeden": "55 gün Bütçe Komisyonunun görüşme süresidir.",
+     "tabela": "2010",
+     "aciklama": "Bu 2010 değişikliğidir.",
+     "yanlisNeden": "2017 değildir."
+    },
+    {
+     "id": "d9",
+     "olay": "Bakanlar Kurulu hangi değişiklikle kaldırıldı?",
+     "soru": "",
+     "dogru": "2017",
+     "yanlis": "2007",
+     "dogruSolda": false,
+     "tabela": "2017",
+     "aciklama": "Bakanlar Kurulu 2017'de kalktı.",
+     "yanlisNeden": "2007 Cumhurbaşkanı seçimidir."
+    },
+    {
+     "id": "d10",
+     "olay": "HSYK'nın adı hangi değişiklikle HSK oldu?",
+     "soru": "",
+     "dogru": "2017",
+     "yanlis": "2010",
+     "dogruSolda": false,
+     "tabela": "2017",
+     "aciklama": "HSK 2017'dedir.",
+     "yanlisNeden": "2010 HSYK'yı yeniden düzenledi ama ad 2017'de değişti."
+    },
+    {
+     "id": "d11",
+     "olay": "Kamu denetçiliği hangi yıl Anayasa'ya girdi?",
+     "soru": "",
+     "dogru": "2010",
+     "yanlis": "2004",
+     "dogruSolda": true,
+     "tabela": "2010",
+     "aciklama": "Kamu denetçiliği 2010'dur.",
+     "yanlisNeden": "2004 md. 90'dır."
+    }
+   ]
+  },
+  {
+   "id": "kurum",
+   "ad": "Anayasa'daki kurumlar yolu",
+   "alt": "Madde numaraları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "r1",
+     "olay": "Kamu Denetçiliği Kurumu Anayasa'nın hangi maddesindedir?",
+     "soru": "",
+     "dogru": "Md. 74",
+     "yanlis": "Md. 108",
+     "dogruSolda": false,
+     "tabela": "Md. 74",
+     "aciklama": "Kamu Denetçiliği md. 74'tedir.",
+     "yanlisNeden": "Md. 108 DDK'dır.",
      "anlat": [
-      "**Anayasa'da Düzenlenen Kurumlar**\n\nSakın düşme: Düzenleyici ve denetleyici kurumlardan Anayasa'da adı geçen **RTÜK**'tür. **Kişisel Verileri Koruma Kurumu, Kamu İhale Kurumu, Sermaye Piyasası Kurulu, BTK, Rekabet Kurumu** Anayasa'da değil, kendi kanunlarında düzenlenir.\n**Bütçe takvimi:** Cumhurbaşkanı bütçe kanun teklifini mali yılbaşından **en az 75 gün** önce TBMM'ye sunar; **Bütçe Komisyonu** teklifi **55 gün** içinde görüşür."
+      "• **Kamu Denetçiliği Kurumu:** md. 74\n• **Yüksek Seçim Kurulu:** md. 79\n• **Devlet Denetleme Kurulu:** md. 108\n• **Millî Güvenlik Kurulu:** md. 118\n• **Yükseköğretim Kurulu (YÖK):** md. 131\n• **Radyo ve Televizyon Üst Kurulu (RTÜK):** md. 133\n• **Atatürk Kültür, Dil ve Tarih Yüksek Kurumu:** md. 134\n\nSakın düşme: düzenleyici ve denetleyici kurumlardan Anayasa'da adı geçen **RTÜK**'tür. **Kişisel Verileri Koruma Kurumu, Kamu İhale Kurumu, Sermaye Piyasası Kurulu, BTK, Rekabet Kurumu** kendi kanunlarındadır.\n\n**Bütçe takvimi:** Cumhurbaşkanı bütçe teklifini yıl başından **en az 75 gün** önce sunar; **Bütçe Komisyonu** **55 gün** içinde görüşür."
      ]
+    },
+    {
+     "id": "r2",
+     "olay": "Yüksek Seçim Kurulu hangi maddededir?",
+     "soru": "",
+     "dogru": "Md. 79",
+     "yanlis": "Md. 118",
+     "dogruSolda": true,
+     "tabela": "Md. 79",
+     "aciklama": "YSK md. 79'dadır.",
+     "yanlisNeden": "Md. 118 MGK'dır."
+    },
+    {
+     "id": "r3",
+     "olay": "Devlet Denetleme Kurulu hangi maddededir?",
+     "soru": "",
+     "dogru": "Md. 108",
+     "yanlis": "Md. 74",
+     "dogruSolda": false,
+     "tabela": "Md. 108",
+     "aciklama": "DDK md. 108'dedir.",
+     "yanlisNeden": "Md. 74 Kamu Denetçiliğidir."
+    },
+    {
+     "id": "r4",
+     "olay": "Millî Güvenlik Kurulu hangi maddededir?",
+     "soru": "",
+     "dogru": "Md. 118",
+     "yanlis": "Md. 131",
+     "dogruSolda": true,
+     "tabela": "Md. 118",
+     "aciklama": "MGK md. 118'dedir.",
+     "yanlisNeden": "Md. 131 YÖK'tür."
+    },
+    {
+     "id": "r5",
+     "olay": "YÖK hangi maddededir?",
+     "soru": "",
+     "dogru": "Md. 131",
+     "yanlis": "Md. 133",
+     "dogruSolda": false,
+     "tabela": "Md. 131",
+     "aciklama": "YÖK md. 131'dedir.",
+     "yanlisNeden": "Md. 133 RTÜK'tür."
+    },
+    {
+     "id": "r6",
+     "olay": "RTÜK hangi maddededir?",
+     "soru": "",
+     "dogru": "Md. 133",
+     "yanlis": "Md. 134",
+     "dogruSolda": true,
+     "tabela": "Md. 133",
+     "aciklama": "RTÜK md. 133'tedir.",
+     "yanlisNeden": "Md. 134 Atatürk Yüksek Kurumudur."
+    },
+    {
+     "id": "r7",
+     "olay": "Atatürk Kültür, Dil ve Tarih Yüksek Kurumu hangi maddededir?",
+     "soru": "",
+     "dogru": "Md. 134",
+     "yanlis": "Md. 131",
+     "dogruSolda": false,
+     "tabela": "Md. 134",
+     "aciklama": "Yüksek Kurum md. 134'tedir.",
+     "yanlisNeden": "Md. 131 YÖK'tür."
+    },
+    {
+     "id": "r8",
+     "olay": "Hangi düzenleyici kurum Anayasa'da düzenlenmiştir?",
+     "soru": "",
+     "dogru": "RTÜK",
+     "yanlis": "Rekabet Kurumu",
+     "dogruSolda": true,
+     "tabela": "RTÜK",
+     "aciklama": "Anayasa'da adı geçen RTÜK'tür.",
+     "yanlisNeden": "Rekabet Kurumu kendi kanunundadır."
+    },
+    {
+     "id": "r9",
+     "olay": "Kişisel Verileri Koruma Kurumu Anayasa'da düzenlenmiş midir?",
+     "soru": "",
+     "dogru": "Hayır, kendi kanunundadır",
+     "yanlis": "Evet",
+     "dogruSolda": false,
+     "tabela": "Hayır, kendi kanunundadır",
+     "aciklama": "KVKK Anayasa'da yoktur.",
+     "yanlisNeden": "Tuzaktır."
+    },
+    {
+     "id": "r10",
+     "olay": "Bütçe Komisyonu bütçe teklifini kaç gün içinde görüşür?",
+     "soru": "",
+     "dogru": "55 gün",
+     "yanlis": "75 gün",
+     "dogruSolda": false,
+     "tabela": "55 gün",
+     "aciklama": "Komisyon 55 gündür.",
+     "yanlisNeden": "75 gün teklif süresidir."
+    },
+    {
+     "id": "r11",
+     "olay": "Kamu İhale Kurumu Anayasa'da düzenlenmiş midir?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet, md. 133'te",
+     "dogruSolda": true,
+     "tabela": "Hayır",
+     "aciklama": "KİK kendi kanunundadır.",
+     "yanlisNeden": "Md. 133 RTÜK'tür."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Bir öğretmen, aldığı disiplin cezasının hak ihlali olduğunu düşünüyor; idare mahkemesine gitmeden Anayasa Mahkemesine başvurdu.",
+   "soru": "Başvuru kabul edilir mi?",
+   "dogru": "Hayır, önce olağan kanun yolları tüketilmeli",
+   "yanlis": "Evet",
+   "dogruSolda": false,
+   "tabela": "Hayır, önce olağan kanun",
+   "aciklama": "Bireysel başvuru olağan yollardan sonradır.",
+   "yanlisNeden": "Doğrudan başvuru yoktur."
+  },
+  {
+   "id": "x2",
+   "olay": "Bir Anayasa değişikliği TBMM'de 410 oyla kabul edildi.",
+   "soru": "Cumhurbaşkanı ne yapabilir?",
+   "dogru": "Doğrudan yayımlayabilir, geri gönderebilir ya da halkoyuna sunabilir",
+   "yanlis": "Mutlaka halkoyuna sunar",
+   "dogruSolda": true,
+   "tabela": "Doğrudan yayımlayabilir",
+   "aciklama": "400 ve üzeri doğrudan yayıma izin verir.",
+   "yanlisNeden": "Zorunlu halkoylaması 360-399'dadır."
+  },
+  {
+   "id": "x3",
+   "olay": "Öğretmenin atamasına karşı açtığı dava hangi yargı kolundadır?",
+   "soru": "",
+   "dogru": "İdari yargı (son merci Danıştay)",
+   "yanlis": "Adli yargı (son merci Yargıtay)",
+   "dogruSolda": false,
+   "tabela": "İdari yargı (son merci",
+   "aciklama": "İdari işlem idari yargıdadır.",
+   "yanlisNeden": "Yargıtay adli yargıdır."
+  },
+  {
+   "id": "x4",
+   "olay": "Bir şıkta \"Sermaye Piyasası Kurulu Anayasa'da düzenlenmiştir\" yazıyor.",
+   "soru": "Doğru mu?",
+   "dogru": "Hayır, yalnız RTÜK Anayasa'dadır",
+   "yanlis": "Evet",
+   "dogruSolda": true,
+   "tabela": "Hayır, yalnız RTÜK",
+   "aciklama": "SPK kendi kanunundadır.",
+   "yanlisNeden": "Düzenleyicilerden yalnız RTÜK Anayasa'dadır."
+  },
   {
    "id": "e-1v9sxmm",
    "olay": "Kanunların Anayasaya uygunluğunu hangi kurum denetler?",

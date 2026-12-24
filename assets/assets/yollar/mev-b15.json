@@ -1,587 +1,530 @@
 {
  "konu": "mev-b15",
  "ad": "5442: İl ve İlçe İdaresi (Vali ve Kaymakam)",
- "alt": "16 anlatım, 45 çatal.",
+ "alt": "5442 sayılı İl İdaresi Kanunu: il idaresinin esasları, vali, il idare kurulu, valinin yetkileri, şube başkanlarıyla ilişki.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. İl İdaresinin Esasları",
+   "id": "kisa",
+   "ad": "Kısa yol: Cumhurbaşkanının temsilcisi",
    "alt": "Vali",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre illerin idaresi aşağıdaki esaslardan hangisine dayanır?",
+     "id": "k1",
+     "olay": "5442 md. 9'a göre vali nedir?",
+     "soru": "",
+     "dogru": "İlde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtası",
+     "yanlis": "Devletin ve Hükümetin temsilcisi, idari ve siyasi yürütme vasıtası",
+     "dogruSolda": true,
+     "tabela": "İlde Cumhurbaşkanının",
+     "aciklama": "Bugünkü metin Cumhurbaşkanının temsilcisidir.",
+     "yanlisNeden": "Hükümet ve siyasi ifadeleri 2018 öncesidir.",
+     "anlat": [
+      "**Vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır**; ilde bütün kamu hizmetlerini yönetir ve denetler.\n\nSakın düşme: eski kitaplarda vali \"**Devletin ve Hükümetin temsilcisi, her bakanlığın temsilcisi, idari ve siyasi yürütme vasıtası**\" diye geçer. **2018'de md. 9 değişti.** Bugünkü metin tek cümle: **ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtası**. \"**Hükümet**\" ya da \"**siyasi**\" geçen şık eski metindir."
+     ]
+    },
+    {
+     "id": "k2",
+     "olay": "Vali tanımı hangi yıl değişti?",
+     "soru": "",
+     "dogru": "2018",
+     "yanlis": "2010",
+     "dogruSolda": false,
+     "tabela": "2018",
+     "aciklama": "Md. 9 2018'de değişti.",
+     "yanlisNeden": "2010 yanlıştır."
+    },
+    {
+     "id": "k3",
+     "olay": "Şıkta \"siyasi yürütme vasıtası\" geçiyorsa bu ne demektir?",
+     "soru": "",
+     "dogru": "Eski metindir, yanlıştır",
+     "yanlis": "Güncel metindir",
+     "dogruSolda": true,
+     "tabela": "Eski metindir, yanlıştır",
+     "aciklama": "\"Siyasi\" eski metinde kalmıştır.",
+     "yanlisNeden": "Güncel metinde yalnız \"idari\" vardır."
+    }
+   ]
+  },
+  {
+   "id": "esas",
+   "ad": "İl idaresinin esasları yolu",
+   "alt": "1949, yetki genişliği",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "e1",
+     "olay": "5442 sayılı Kanun hangi yıldandır?",
+     "soru": "",
+     "dogru": "1949",
+     "yanlis": "1961",
+     "dogruSolda": true,
+     "tabela": "1949",
+     "aciklama": "5442, 1949'dandır.",
+     "yanlisNeden": "1961 222'dir.",
+     "anlat": [
+      "• **5442 sayılı İl İdaresi Kanunu (1949)**: Türkiye'nin **coğrafya durumu, ekonomik şartlar ve kamu hizmetleri** bakımından illere, illerin ilçelere, ilçelerin bucaklara ayrılmasını ve idaresini düzenler.\n• İllerin idaresi **yetki genişliği** esasına dayanır (**Anayasa md. 126**).\n• **Yetki genişliği:** merkezî idarenin bazı yetkilerini **taşradaki temsilcilerine** (vali, kaymakam) devretmesi; **yerinden yönetim değil**, merkezden yönetimin bir uygulamasıdır.",
+      "• **İl ve ilçe kurmak, kaldırmak, adını değiştirmek:** **kanunla** (md. 2).\n• **Bucak kurmak, il ve ilçe sınırını değiştirmek, köyü başka ilçeye bağlamak:** **Cumhurbaşkanı onayıyla** (md. 2)."
+     ]
+    },
+    {
+     "id": "e2",
+     "olay": "İllerin idaresi hangi esasa dayanır?",
      "soru": "",
      "dogru": "Yetki genişliği",
      "yanlis": "Yerinden yönetim",
      "dogruSolda": false,
      "tabela": "Yetki genişliği",
-     "aciklama": "İllerin idaresi yetki genişliği esasına dayanır.",
-     "yanlisNeden": "Yerinden yönetim mahallî idarelerin esasıdır.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır; ilde bütün kamu hizmetlerini yönetir ve denetler.",
-      "**İl İdaresinin Esasları**\n\n• **5442 sayılı İl İdaresi Kanunu (1949)**; Türkiye'nin **coğrafya durumu, ekonomik şartlar ve kamu hizmetleri** bakımından illere, illerin ilçelere, ilçelerin de bucaklara ayrılmasını ve bunların idaresini düzenler.",
-      "**İl İdaresinin Esasları**\n\n• İllerin idaresi **yetki genişliği** esasına dayanır (Anayasa md. 126). Yetki genişliği, merkezî idarenin bazı yetkilerini **taşradaki temsilcilerine** (vali, kaymakam) devretmesidir; **yerinden yönetim değil**, merkezden yönetimin bir uygulamasıdır."
-     ]
+     "aciklama": "İl idaresi yetki genişliğidir.",
+     "yanlisNeden": "Yerinden yönetim belediye gibi kuruluşlardır."
     },
     {
-     "id": "q14",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre Türkiye, coğrafya durumu, ekonomik şartlar ve kamu hizmetlerinin gerekleri bakımından illere bölünmüştür.",
-     "soru": "İllerin idaresi aşağıdaki esaslardan hangisine dayanır?",
-     "dogru": "Yetki genişliği",
-     "yanlis": "Yetki devri",
+     "id": "e3",
+     "olay": "Yetki genişliği nedir?",
+     "soru": "",
+     "dogru": "Merkezin bazı yetkilerini taşradaki temsilcilerine devretmesi",
+     "yanlis": "Yerel halkın kendi yöneticisini seçmesi",
      "dogruSolda": true,
-     "tabela": "Yetki genişliği",
-     "aciklama": "Yerinden yönetim belediye ve il özel idaresi gibi yerel yönetimler içindir; illerin idaresi yetki genişliği esasına dayanır.",
-     "yanlisNeden": "Benzer kavram: Yetki devri, yetki genişliğine çok benzeyen ama farklı bir kavramdır."
+     "tabela": "Merkezin bazı yetkilerini",
+     "aciklama": "Yetki genişliği merkezden yönetimin uygulamasıdır.",
+     "yanlisNeden": "Seçimle yönetim yerinden yönetimdir."
     },
     {
-     "id": "q18",
-     "olay": "Anayasa'ya göre il özel idaresi, belediye ve köyün kuruluşunda esas alınan ilke hangisidir?",
+     "id": "e4",
+     "olay": "Yetki genişliği Anayasa'nın hangi maddesindedir?",
      "soru": "",
-     "dogru": "Yerinden yönetim",
-     "yanlis": "Merkezden yönetim",
+     "dogru": "Madde 126",
+     "yanlis": "Madde 127",
      "dogruSolda": false,
-     "tabela": "Yerinden yönetim",
-     "aciklama": "Yetki genişliği illerin (valiliklerin) idaresinin dayanağıdır. Mahallî idareler yerinden yönetim ilkesine dayanır."
+     "tabela": "Madde 126",
+     "aciklama": "Md. 126 merkezî idare ve yetki genişliğidir.",
+     "yanlisNeden": "Md. 127 mahallî idarelerdir."
     },
     {
-     "id": "q25",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre kaymakam hangisinin emri altında görev yapar?",
+     "id": "e5",
+     "olay": "Yeni bir il nasıl kurulur?",
      "soru": "",
-     "dogru": "Valinin",
-     "yanlis": "Cumhurbaşkanının",
-     "dogruSolda": false,
-     "tabela": "Valinin",
-     "aciklama": "Kaymakam ilçe genel idaresinin başıdır ama valinin emirlerini yürütür; hiyerarşi ilçe → il → merkezdir.",
-     "yanlisNeden": "Makam yukarı kaydırıldı: Kaymakam Cumhurbaşkanının doğrudan emrinde değildir."
+     "dogru": "Kanunla",
+     "yanlis": "Cumhurbaşkanı onayıyla",
+     "dogruSolda": true,
+     "tabela": "Kanunla",
+     "aciklama": "İl ve ilçe kanunla kurulur.",
+     "yanlisNeden": "Cumhurbaşkanı onayı bucak ve sınır içindir."
     },
     {
-     "id": "q28",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre ilçe idaresinin başı hangisidir?",
+     "id": "e6",
+     "olay": "Bir köyü başka ilçeye bağlamak nasıl olur?",
      "soru": "",
-     "dogru": "Kaymakam",
-     "yanlis": "Vali",
+     "dogru": "Cumhurbaşkanı onayıyla",
+     "yanlis": "Kanunla",
      "dogruSolda": false,
-     "tabela": "Kaymakam",
-     "aciklama": "Belediye başkanı yerel yönetimin başıdır; ilçe idaresinin (merkezî idarenin) başı kaymakamdır.",
-     "yanlisNeden": "Makam yukarı kaydırıldı: Vali ilin başıdır."
+     "tabela": "Cumhurbaşkanı onayıyla",
+     "aciklama": "Köy bağlama Cumhurbaşkanı onayıdır.",
+     "yanlisNeden": "Kanun il ve ilçe kurmak içindir."
     },
     {
-     "id": "q03",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre vali, ilin genel idaresinden hangisine karşı sorumludur?",
+     "id": "e7",
+     "olay": "Bucak kurmak nasıl olur?",
+     "soru": "",
+     "dogru": "Cumhurbaşkanı onayıyla",
+     "yanlis": "Valinin kararıyla",
+     "dogruSolda": true,
+     "tabela": "Cumhurbaşkanı onayıyla",
+     "aciklama": "Bucak Cumhurbaşkanı onayıyla kurulur.",
+     "yanlisNeden": "Vali kuramaz."
+    },
+    {
+     "id": "e8",
+     "olay": "5442'ye göre ülke hangi bakımlardan illere ayrılır?",
+     "soru": "",
+     "dogru": "Coğrafya durumu, ekonomik şartlar, kamu hizmetleri",
+     "yanlis": "Nüfus, dil, din",
+     "dogruSolda": false,
+     "tabela": "Coğrafya durumu, ekonomik",
+     "aciklama": "Kanundaki üç ölçüt bunlardır.",
+     "yanlisNeden": "Dil ve din ölçüt değildir."
+    }
+   ]
+  },
+  {
+   "id": "vali",
+   "ad": "Vali yolu",
+   "alt": "Md. 4, 5, 9",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "v1",
+     "olay": "Vali ilin genel idaresinden kime karşı sorumludur?",
      "soru": "",
      "dogru": "Cumhurbaşkanına",
      "yanlis": "İçişleri Bakanına",
      "dogruSolda": false,
      "tabela": "Cumhurbaşkanına",
-     "aciklama": "Vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır; ilin genel idaresinden Cumhurbaşkanına karşı sorumludur.",
-     "yanlisNeden": "Bakanlara karşı sorumluluk bakanlık işleri içindir.",
+     "aciklama": "Vali Cumhurbaşkanına karşı sorumludur.",
+     "yanlisNeden": "Bakan talimat verir ama sorumluluk Cumhurbaşkanınadır.",
      "anlat": [
-      "**Vali**\n\n• Vali, **ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır** (md. 9). İlin genel idaresinden **Cumhurbaşkanına karşı** sorumludur. Cumhurbaşkanı yardımcıları ve bakanlar, kendi işleri için valiye doğrudan emir ve talimat verir.\n• Vali **il genel idaresinin başı ve merciidir** (md. 4).\n• Vali, **Cumhurbaşkanı kararıyla** atanır."
+      "• Vali ilin genel idaresinden **Cumhurbaşkanına karşı** sorumludur. **Cumhurbaşkanı yardımcıları ve bakanlar** kendi işleri için valiye **doğrudan** emir ve talimat verir.\n• Vali **il genel idaresinin başı ve merciidir** (md. 4); **Cumhurbaşkanı kararıyla** atanır.\n• Bakanlıkların ildeki teşkilatı **valinin emri altındadır**; vali il idare şube başkanlarına (ör. **il millî eğitim müdürü**) emir ve talimat verir.\n• Mevzuatın uygulanmasını sağlar; **kamu düzeni ve güvenliğini** korur.\n• İl sınırları içindeki **Devlet daire, müessese ve işletmelerini** denetler; **adli ve askerî** teşkilat dışındakiler kapsamdadır.\n• **İl idare şube başkanları** valiye karşı sorumludur.",
+      "• **Vali yardımcısı (md. 5):** valinin verdiği işlerde yardımcı, vali yokken **vekil**; valiliğin **yazı işlerinden** sorumlu.\n• **Bakanlıklarla yazışma (md. 9/B):** bakanlıklar il işlerini **doğrudan valiliğe** yazar; valilik de **doğrudan bakanlığa**.\n• **\"Vali adına\" imza:** vali, **hesap ve teknik** işlerde şube başkanlarına vali adına imza yetkisi verebilir.\n• **Genel emir (md. 9/Ç):** mevzuatın verdiği yetkiyi kullanmak için genel emir çıkarır ve **ilan eder**.\n• **Teşkilatı olmayan iş (md. 9/F):** işle yakın ilgili bir şube başkanına verilebilir; yapılması **mecburidir**."
      ]
     },
     {
-     "id": "q16",
-     "olay": "Valilerin atanma usulü hangisidir?",
+     "id": "v2",
+     "olay": "Vali nasıl atanır?",
      "soru": "",
      "dogru": "Cumhurbaşkanı kararıyla",
-     "yanlis": "İçişleri Bakanının teklifi ve TBMM kararıyla",
+     "yanlis": "İçişleri Bakanının onayıyla",
      "dogruSolda": true,
      "tabela": "Cumhurbaşkanı kararıyla",
-     "aciklama": "Valiler İçişleri Bakanlığına bağlı olsa da atama Cumhurbaşkanı kararıyla yapılır.",
-     "yanlisNeden": "Makam uyduruldu: TBMM vali atamaz."
+     "aciklama": "Vali Cumhurbaşkanı kararıyla atanır.",
+     "yanlisNeden": "Bakan onayı değildir."
     },
     {
-     "id": "q20",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre valinin hukuki konumuyla ilgili hangisi doğrudur?",
+     "id": "v3",
+     "olay": "Bakanlıkların ildeki teşkilatı kimin emri altındadır?",
      "soru": "",
-     "dogru": "İlde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır.",
-     "yanlis": "İlde yalnız İçişleri Bakanlığının temsilcisidir",
+     "dogru": "Valinin",
+     "yanlis": "Bakanlık genel müdürlerinin",
      "dogruSolda": false,
-     "tabela": "Vali",
-     "aciklama": "Vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır (md. 9); bakanlıkların ildeki teşkilatı onun emri altındadır."
-    }
-   ]
-  },
-  {
-   "id": "y2",
-   "ad": "2. Vali",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
+     "tabela": "Valinin",
+     "aciklama": "İldeki teşkilat valinin emrindedir.",
+     "yanlisNeden": "Genel müdürler doğrudan emir vermez."
+    },
     {
-     "id": "q22",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtası hangisidir?",
+     "id": "v4",
+     "olay": "Valinin denetimi dışında kalan teşkilat hangisidir?",
      "soru": "",
-     "dogru": "Vali",
-     "yanlis": "Kaymakam",
-     "dogruSolda": true,
-     "tabela": "Vali",
-     "aciklama": "Vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır (md. 9)."
-    },
-    {
-     "id": "q23",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre ilçe genel idaresinin başı ve mercii hangisidir?",
-     "soru": "",
-     "dogru": "Kaymakam",
-     "yanlis": "Belediye başkanı",
-     "dogruSolda": false,
-     "tabela": "Kaymakam",
-     "aciklama": "İlçe genel idaresinin başı ve mercii kaymakamdır; ilçenin genel idaresinden kaymakam sorumludur.",
-     "yanlisNeden": "Belediye başkanı mahallî idarenin başıdır."
-    },
-    {
-     "id": "q29",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre ilçe genel idaresinin başı olan ve ilçede Cumhurbaşkanının idari yürütme vasıtası sayılan makam hangisidir?",
-     "soru": "",
-     "dogru": "Kaymakam",
-     "yanlis": "Kaymakam ve belediye başkanı birlikte",
-     "dogruSolda": false,
-     "tabela": "Kaymakam",
-     "aciklama": "Belediye başkanı seçilmiş yerel yönetim başıdır; ilçe genel idaresinin başı ve Cumhurbaşkanının idari yürütme vasıtası kaymakamdır (md. 27).",
-     "yanlisNeden": "Yetki paylaştırıldı: Belediye başkanı genel idarede yer almaz."
-    },
-    {
-     "id": "q31",
-     "olay": "Kaymakamların atanma usulü hangisidir?",
-     "soru": "",
-     "dogru": "Cumhurbaşkanı kararıyla",
-     "yanlis": "İlçe halkının seçimiyle",
-     "dogruSolda": false,
-     "tabela": "Cumhurbaşkanı kararıyla",
-     "aciklama": "Kaymakam valinin emri altında olduğu için vali atar sanılır. Kaymakam Cumhurbaşkanı kararıyla atanır.",
-     "yanlisNeden": "Seçim tuzağı: Belediye başkanı seçilir, kaymakam atanır."
-    },
-    {
-     "id": "q36",
-     "olay": "Olağanüstü bir durumda bakanlıkla doğrudan yazışan bir kaymakam, 5442 sayılı Kanun'a göre ayrıca ne yapmalıdır?",
-     "soru": "",
-     "dogru": "Valiye bilgi vermelidir",
-     "yanlis": "İl idare kurulundan onay almalıdır",
-     "dogruSolda": true,
-     "tabela": "Valiye bilgi vermelidir",
-     "aciklama": "Kaymakam olağan hâlde valiyle yazışır; olağanüstü hâlde bakanlıkla yazışabilir, ama valiye bilgi verir."
-    },
-    {
-     "id": "q42",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre kaymakamların yazışma usulüyle ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Kaymakam olağanüstü hâllerde İçişleri ve diğer bakanlıklarla doğrudan yazışabilir; valiye bilgi verir.",
-     "yanlis": "Vali, ilçeye ait işleri ilçe şube başkanlarına doğrudan yazar; kaymakama yalnız bilgi verir.",
-     "dogruSolda": true,
-     "tabela": "Vali",
-     "aciklama": "Olağan hâlde kaymakam valiyle yazışır; olağanüstü hâllerde bakanlıklarla doğrudan yazışır ve valiye bilgi verir.",
-     "yanlisNeden": "Yol değiştirildi: Valinin talimatları şube başkanlarına kaymakam yoluyla gider."
-    },
-    {
-     "id": "q04",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre il millî eğitim müdürü aşağıdaki sıfatlardan hangisini taşır?",
-     "soru": "",
-     "dogru": "İl idare şube başkanı",
-     "yanlis": "İl idare kurulu başkanı",
-     "dogruSolda": false,
-     "tabela": "İl idare şube başkanı",
-     "aciklama": "Bakanlıkların il teşkilatının başında bulunanlar il idare şube başkanlarıdır ve valinin emri altındadır.",
-     "yanlisNeden": "İl idare kurulunun başkanı validir.",
-     "anlat": [
-      "**Vali**\n\n• Bakanlıkların ildeki teşkilatı **valinin emri altındadır** (md. 4); vali bu teşkilatın amiri ve başıdır. Bu sıfatla il idare şube başkanlarına (ör. **il millî eğitim müdürü**) emir ve talimat verir.\n• Vali; kanun, Cumhurbaşkanlığı kararnamesi ve diğer mevzuatın uygulanmasını sağlar; **kamu düzeni ve güvenliğini** korur; gerekli tedbirleri alır."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Vali (2)",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q13",
-     "olay": "Bir kaymakam, görevini aksattığını tespit ettiği ilçe millî eğitim müdürünü işten el çektirmek istemektedir.",
-     "soru": "5442 sayılı İl İdaresi Kanunu'na göre kaymakam bu yetkiyi hangisiyle kullanabilir?",
-     "dogru": "Valinin muvafakatiyle",
-     "yanlis": "Re'sen, kimseye bildirmeden",
-     "dogruSolda": true,
-     "tabela": "Valinin muvafakatiyle",
-     "aciklama": "Kaymakam ilçe idare şube başkanlarını valinin muvafakatiyle, diğer memur ve müstahdemleri ise re'sen sorumluluğu altında işten el çektirebilir.",
-     "yanlisNeden": "Re'sen yetki diğer memurlar içindir."
-    },
-    {
-     "id": "q26",
-     "olay": "Bir okul müdürü, ilçe millî eğitim müdürünün idari hiyerarşideki yerini öğretmenlere açıklamaktadır.",
-     "soru": "5442 sayılı İl İdaresi Kanunu'na göre ilçe millî eğitim müdürünün ilçedeki amiri hangisidir?",
-     "dogru": "Kaymakam",
-     "yanlis": "Kaymakam yardımcısı",
-     "dogruSolda": true,
-     "tabela": "Kaymakam",
-     "aciklama": "İl millî eğitim müdürü meslek amiri gibi görünür; ilçedeki bakanlık teşkilatının amiri kaymakamdır.",
-     "yanlisNeden": "Makam aşağı kaydırıldı: İlçede amir kaymakamın kendisidir."
-    },
-    {
-     "id": "q35",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre kaymakamın ilçedeki konumuyla ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Bakanlıkların ilçedeki teşkilatı onun emri altındadır ve ilçe idare şube başkanlarının amiridir.",
-     "yanlis": "Yalnız İçişleri Bakanlığının ilçedeki birimlerinin amiridir.",
-     "dogruSolda": false,
-     "tabela": "Vali",
-     "aciklama": "Kaymakam yalnız İçişleri'ne ait birimlerin amiri sanılır. md. 27'ye göre bakanlıkların ilçedeki teşkilatı kaymakamın emri altındadır; ilçe millî eğitim müdürü gibi şube başkanlarının amiridir.",
-     "yanlisNeden": "Daraltma: Kaymakamın kadrosu İçişleri'ndedir ama ilçedeki bütün bakanlık teşkilatı onun emrindedir."
-    },
-    {
-     "id": "q37",
-     "olay": "Bir ilçe millî eğitim müdürünün bağlı olduğu ilçedeki amiri hangisidir?",
-     "soru": "",
-     "dogru": "Kaymakam",
-     "yanlis": "Vali yardımcısı",
-     "dogruSolda": false,
-     "tabela": "Kaymakam",
-     "aciklama": "Bakanlıkların ilçedeki teşkilatı kaymakamın emrinde olduğundan kaymakam ilçe idare şube başkanlarının (ilçe millî eğitim müdürü dahil) amiridir."
-    },
-    {
-     "id": "q17",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre vali, ildeki Devlet daire ve müesseselerini denetleme yetkisine sahiptir.",
-     "soru": "Hangisi valinin denetim yetkisinin dışında kalan kuruluşlardır?",
      "dogru": "Adli ve askerî teşkilat",
-     "yanlis": "Adli teşkilat; askerî teşkilat valinin denetimindedir",
-     "dogruSolda": false,
+     "yanlis": "İl millî eğitim müdürlüğü",
+     "dogruSolda": true,
      "tabela": "Adli ve askerî teşkilat",
-     "aciklama": "Okullar valinin denetimindedir; adli ve askerî teşkilat valinin denetim yetkisinin dışındadır.",
-     "yanlisNeden": "Öğe silindi: Askerî teşkilat da dışarıdadır.",
-     "anlat": [
-      "**Vali**\n\n• Vali, il sınırları içindeki **Devlet daire, müessese ve işletmelerini** denetler; adli ve askerî teşkilat dışındaki kuruluşlar bu kapsamdadır.\n• **İl idare şube başkanları**, valiye karşı sorumludur; işlerini valinin emri ve denetimi altında yürütür."
-     ]
+     "aciklama": "Adli ve askerî teşkilat dışarıdadır.",
+     "yanlisNeden": "İl MEM valinin denetimindedir."
     },
     {
-     "id": "q19",
-     "olay": "Vali ile ilgili hangisi yanlıştır?",
+     "id": "v5",
+     "olay": "Vali yokken ona kim vekâlet eder?",
      "soru": "",
-     "dogru": "Adli ve askerî teşkilat dahil ildeki bütün kuruluşları denetler.",
-     "yanlis": "Bakanlıkların ildeki teşkilatı valinin emri altındadır",
-     "dogruSolda": false,
-     "tabela": "Vali",
-     "aciklama": "Vali adli ve askerî teşkilat dışındaki kuruluşları denetler."
-    },
-    {
-     "id": "q21",
-     "olay": "Bir il millî eğitim müdürü, ildeki eğitim hizmetlerini yürütürken hangisinin emri ve denetimi altında çalışır?",
-     "soru": "",
-     "dogru": "Vali",
-     "yanlis": "Kaymakam",
-     "dogruSolda": true,
-     "tabela": "Vali",
-     "aciklama": "İl idare şube başkanları (il millî eğitim müdürü dahil) valiye karşı sorumludur ve işlerini valinin emri ve denetimi altında yürütür."
-    }
-   ]
-  },
-  {
-   "id": "y4",
-   "ad": "4. Vali (3)",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q32",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre kaymakam, ilçedeki Devlet daire ve müesseselerini denetleme yetkisine sahiptir.",
-     "soru": "Hangisi kaymakamın denetim yetkisinin dışında kalan teşkilatlardır?",
-     "dogru": "Adli ve askerî teşkilat",
-     "yanlis": "Millî eğitim ve sağlık teşkilatı",
-     "dogruSolda": false,
-     "tabela": "Adli ve askerî teşkilat",
-     "aciklama": "Kolluk birimleri denetim dışı sanılır. Kaymakam ilçedeki Devlet daire ve kuruluşlarını denetler; adli ve askerî teşkilat bunun dışındadır.",
-     "yanlisNeden": "Ters örnek: Millî eğitim ve sağlık birimleri kaymakamın denetimindedir."
-    },
-    {
-     "id": "q38",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre kaymakamla ilgili hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Adli ve askerî teşkilat dahil ilçedeki bütün kuruluşları denetler.",
-     "yanlis": "İlçede kamu düzeni ve güvenliğini sağlar",
-     "dogruSolda": true,
-     "tabela": "Vali",
-     "aciklama": "Kaymakam ilçedeki Devlet daire ve kuruluşlarını denetler; ancak adli ve askerî teşkilat bunun dışındadır."
-    },
-    {
-     "id": "q40",
-     "olay": "Kaymakamla ilgili aşağıdaki ifadeler veriliyor:\nI. Valinin emri altında ilçenin genel idaresinden sorumludur.\nII. İlçedeki adli teşkilatı denetler.\nIII. İlçe idare kurulu kaymakamın başkanlığında ilçe müdürlerinden oluşur.\nIV. İçişleri Bakanının onayıyla atanır.",
-     "soru": "Bu ifadelerden hangileri doğrudur?",
-     "dogru": "I ve III",
-     "yanlis": "II ve III",
-     "dogruSolda": false,
-     "tabela": "Vali",
-     "aciklama": "Kaymakam adli ve askerî teşkilatı denetleyemez; Cumhurbaşkanı kararıyla atanır. I ve III doğrudur.",
-     "yanlisNeden": "II yanlıştır."
-    },
-    {
-     "id": "q11",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre il idare kuruluna hangisi başkanlık eder?",
-     "soru": "",
-     "dogru": "Vali",
-     "yanlis": "İl emniyet müdürü",
-     "dogruSolda": false,
-     "tabela": "Vali",
-     "aciklama": "İl idare kurulu valinin başkanlığında toplanır. Vali kurula başkanlık etmek üzere vali yardımcısını görevlendirebilir.",
-     "yanlisNeden": "Emniyet müdürü başkan değildir.",
-     "anlat": [
-      "**Vali**\n\n**İl idare kurulu** Valinin başkanlığında hukuk işleri müdürü, defterdar ve millî eğitim, sağlık, tarım gibi il müdürlerinden oluşur (md. 57). Vali, kurula başkanlık etmesi için **vali yardımcısını** görevlendirebilir. Kanunlarla verilen görevleri yerine getirir (ör. 4483 sayılı Kanun öncesinde memurların yargılanmasına ilişkin bazı görevler)."
-     ]
-    },
-    {
-     "id": "q33",
-     "olay": "Bir ilçedeki ilkokulda görevli bir öğretmen hakkında, görevi sebebiyle suç işlediği iddiasıyla şikâyette bulunulmuştur.",
-     "soru": "4483 sayılı Kanun'a göre bu öğretmen hakkında soruşturma izni vermeye yetkili merci hangisidir?",
-     "dogru": "Kaymakam",
-     "yanlis": "Vali",
-     "dogruSolda": false,
-     "tabela": "Kaymakam",
-     "aciklama": "Öğretmenin amiri olduğu için ilçe millî eğitim müdürü seçilir. İlçede görevli memurlar için soruşturma izni kaymakamındır; il ve merkez ilçede validir.",
-     "yanlisNeden": "Yer karıştırıldı: Vali il ve merkez ilçede yetkilidir."
-    },
-    {
-     "id": "q34",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre ilçe idare kurulunun başkanı hangisidir?",
-     "soru": "",
-     "dogru": "Kaymakam",
-     "yanlis": "Vali",
-     "dogruSolda": false,
-     "tabela": "Kaymakam",
-     "aciklama": "Belediye başkanı ilçenin seçilmiş yöneticisi olduğu için seçilir. İlçe idare kurulu kaymakamın başkanlığında ilçe müdürlerinden oluşur.",
-     "yanlisNeden": "Kademe karıştırıldı: Vali il idare kurulunun başkanıdır."
-    },
-    {
-     "id": "q39",
-     "olay": "İl merkezindeki bir okulda görevli öğretmen A ile bağlı bir ilçedeki okulda görevli müdür B hakkında görevleri sebebiyle işledikleri iddia edilen suçlar için soruşturma izni verecek makamlar sırasıyla hangisidir?",
-     "soru": "",
-     "dogru": "Vali – Kaymakam",
-     "yanlis": "Kaymakam – Vali",
-     "dogruSolda": false,
-     "tabela": "Vali – Kaymakam",
-     "aciklama": "İl ve merkez ilçede görevliler için vali, ilçede görevliler için kaymakam soruşturma izni verir.",
-     "yanlisNeden": "Sıra tersidir."
-    },
-    {
-     "id": "q07",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre valinin, ildeki hizmetlerin ahenkli yürütülmesini sağlamak için kaymakamları toplantıya çağırma sıklığı hangisidir?",
-     "soru": "",
-     "dogru": "Yılda bir kez",
-     "yanlis": "Yılda iki kez",
-     "dogruSolda": true,
-     "tabela": "Yılda bir kez",
-     "aciklama": "Valiler kaymakamları yılda bir defa toplantıya çağırır; işler programlanır ve bir önceki yılın sonuçları gözden geçirilir.",
-     "yanlisNeden": "Yılda iki değil.",
-     "anlat": [
-      "**Vali**\n\n• Vali kaymakamları **yılda bir defa** toplantıya çağırır; işler programlanır, önceki yılın sonuçları gözden geçirilir.\n• **İl idare kurulu:** Toplantı için üye tam sayısının **yarısından bir fazlası** gerekir; oylar eşitse **başkanın bulunduğu taraf** çoğunluk sayılır."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "y5",
-   "ad": "5. Vali (4)",
-   "alt": "Valinin Yetkileri ve Şube Başkanlarıyla İlişkisi",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q12",
-     "olay": "Bir il idare kurulunda yapılan oylamada oylar eşit çıkmıştır.",
-     "soru": "5442 sayılı İl İdaresi Kanunu'na göre bu durumda hangisi gerçekleşir?",
-     "dogru": "Başkanın bulunduğu taraf çoğunluk sayılır",
-     "yanlis": "Karar alınmamış sayılır",
-     "dogruSolda": true,
-     "tabela": "Vali",
-     "aciklama": "İdare kurullarında toplantı için üye tam sayısının yarısından bir fazlası gerekir; oyların eşitliği hâlinde başkanın bulunduğu taraf çokluk sayılır.",
-     "yanlisNeden": "Karar alınmış sayılır; başkanın tarafı kazanır."
-    },
-    {
-     "id": "q27",
-     "olay": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre mülki idare amirlerinin sendika üyeliğiyle ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Sendika kuramaz ve sendikaya üye olamazlar",
-     "yanlis": "Sendikaya üye olabilir, sendika kuramazlar",
-     "dogruSolda": false,
-     "tabela": "Vali",
-     "aciklama": "4688'e göre mülki idare amirleri sendika kuramaz ve sendikaya üye olamaz.",
-     "yanlisNeden": "Yarısı tersine çevrildi: Üyelik de yasaktır."
-    },
-    {
-     "id": "q45",
-     "olay": "Kaymakam, okul servislerinin güvenliğini görüşmek üzere ilçe idare şube başkanlarını, belediye başkanını ve ticaret odası başkanını toplantıya çağırmıştır.",
-     "soru": "5442 sayılı İl İdaresi Kanunu'na göre bu toplantıyla ilgili hangisi doğrudur?",
-     "dogru": "Çağrıya gelmemek vazifeden kaçınma sayılır",
-     "yanlis": "Belediye başkanı bu toplantıya çağrılamaz",
-     "dogruSolda": false,
-     "tabela": "Vali",
-     "aciklama": "Kaymakamın toplantı çağrısına gelmemek vazifeden kaçınma sayılır; kararlar valiye bildirilir.",
-     "yanlisNeden": "Kapsam daraltıldı: Belediye başkanı da çağrılır."
-    },
-    {
-     "id": "q47",
-     "olay": "Bir ilçede idare kurulunun toplantısında oylar eşit çıkmıştır.",
-     "soru": "5442 sayılı Kanun'a göre karar hangisine göre belirlenir?",
-     "dogru": "Kaymakamın bulunduğu tarafa göre",
-     "yanlis": "İl idare kurulunun görüşüne göre",
-     "dogruSolda": false,
-     "tabela": "Vali",
-     "aciklama": "Eşitlikte üst makama gidileceği sanılır. Kurulun başkanı kaymakamdır ve eşitlikte başkanın tarafı çoğunluk sayılır.",
-     "yanlisNeden": "Üst kurul çeldiricisi: Eşitlik için il kuruluna gidilmez."
-    },
-    {
-     "id": "q02",
-     "olay": "Bir ilde nüfus artışı nedeniyle yeni bir ilçe kurulması gündeme gelmiştir.",
-     "soru": "5442 sayılı İl İdaresi Kanunu'na göre yeni bir ilçenin kurulması hangisiyle yapılır?",
-     "dogru": "Kanunla",
-     "yanlis": "İçişleri Bakanlığı kararıyla",
-     "dogruSolda": false,
-     "tabela": "Kanunla",
-     "aciklama": "İl ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi ve adlarının değiştirilmesi kanunla yapılır.",
-     "yanlisNeden": "Bakanlık kararıyla kurulmaz.",
-     "anlat": [
-      "**Valinin Yetkileri ve Şube Başkanlarıyla İlişkisi**\n\n• **İl ve ilçe kurmak, kaldırmak, adını değiştirmek**: **Kanunla** (md. 2)\n• **Bucak kurmak, il ve ilçe sınırını değiştirmek, köyü başka ilçeye bağlamak**: **Cumhurbaşkanı onayıyla** (md. 2)\n• **Vali yardımcısı**: Valinin verdiği işlerde yardımcısı, vali yokken **vekili**; valiliğin **yazı işlerinden** sorumlu (md. 5)"
-     ]
-    },
-    {
-     "id": "q05",
-     "olay": "Vali, yıllık iznini kullanmak üzere ilden ayrılmıştır.",
-     "soru": "5442 sayılı İl İdaresi Kanunu'na göre valinin bulunmadığı zamanlarda valiye hangisi vekâlet eder?",
      "dogru": "Vali yardımcısı",
-     "yanlis": "İl emniyet müdürü",
+     "yanlis": "İl millî eğitim müdürü",
      "dogruSolda": false,
      "tabela": "Vali yardımcısı",
-     "aciklama": "İllerde valinin verdiği işlerde yardımcılığını ve valinin bulunmadığı zamanlarda vekilliğini yapmak üzere vali yardımcıları bulunur.",
-     "yanlisNeden": "Emniyet müdürü vekâlet etmez."
+     "aciklama": "Vekil vali yardımcısıdır.",
+     "yanlisNeden": "Şube başkanı vekil olmaz."
     },
     {
-     "id": "q44",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre vali yardımcısıyla ilgili hangisi doğrudur?",
+     "id": "v6",
+     "olay": "Valiliğin yazı işlerinden kim sorumludur?",
      "soru": "",
-     "dogru": "Valiliğin yazı işlerinin düzenlenmesinden sorumludur",
-     "yanlis": "İl idare şube başkanlarını yılda en az dört defa toplar",
+     "dogru": "Vali yardımcısı",
+     "yanlis": "Hukuk işleri müdürü",
      "dogruSolda": true,
-     "tabela": "Valinin Yetkileri ve Şube",
-     "aciklama": "Vali yardımcısı valiye yardım eder, vali yokken vekillik yapar ve valiliğin yazı işlerinden sorumludur.",
-     "yanlisNeden": "Görev kaydırıldı: Şube başkanlarını toplayan validir."
+     "tabela": "Vali yardımcısı",
+     "aciklama": "Yazı işleri vali yardımcısınındır.",
+     "yanlisNeden": "Hukuk müdürü değildir."
     },
     {
-     "id": "q06",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre valinin il idare şube başkanlarını toplantıya çağırma sıklığı en az hangisidir?",
+     "id": "v7",
+     "olay": "Bakanlıklar il işleri için kime yazar?",
      "soru": "",
-     "dogru": "4",
-     "yanlis": "1",
+     "dogru": "Doğrudan valiliğe",
+     "yanlis": "İlgili il müdürlüğüne",
+     "dogruSolda": false,
+     "tabela": "Doğrudan valiliğe",
+     "aciklama": "Bakanlıklar doğrudan valiliğe yazar.",
+     "yanlisNeden": "Şubeye doğrudan yazılmaz."
+    },
+    {
+     "id": "v8",
+     "olay": "Vali şube başkanlarına hangi işlerde \"vali adına\" imza yetkisi verebilir?",
+     "soru": "",
+     "dogru": "Hesap ve teknik işler",
+     "yanlis": "Disiplin cezaları",
      "dogruSolda": true,
-     "tabela": "4",
-     "aciklama": "Vali, yılda dört defadan az olmamak üzere idare şube başkanlarını heyet hâlinde toplar; bu toplantıda alınan kararların yürütülmesi bütün idare şubeleri için zorunludur.",
-     "yanlisNeden": "Bir kez kaymakamlar toplantısının sıklığıdır.",
-     "anlat": [
-      "**Valinin Yetkileri ve Şube Başkanlarıyla İlişkisi**\n\n• **Bakanlıklarla yazışma**: Bakanlıklar il işlerini **doğrudan valiliğe** yazar; valilik de doğrudan bakanlığa yazar (md. 9/B)\n• **\"Vali adına\" imza**: Vali, **hesap ve teknik** işlerde şube başkanlarına vali adına imza yetkisi verebilir (md. 9/B)\n• **Genel emir**: Vali, mevzuatın verdiği yetkiyi kullanmak için **genel emir** çıkarır ve ilan eder (md. 9/Ç)",
-      "**Valinin Yetkileri ve Şube Başkanlarıyla İlişkisi**\n\n• **Teşkilatı olmayan iş**: Vali bu işi, işle yakın ilgisi olan bir şube başkanına verebilir; yapılması **mecburidir** (md. 9/F)\n• **İşten el çektirme**: Vali, iş başında kalması sakıncalı memuru **kendi sorumluluğunda** işten el çektirir; durumu ilgili makama **derhal** bildirir (md. 16)\n• **Şube başkanlarıyla toplantı**: **Yılda en az dört defa**; alınan kararlar bütün idare şubeleri için **mecburidir** (md. 24)"
-     ]
+     "tabela": "Hesap ve teknik işler",
+     "aciklama": "Yetki hesap ve teknik işler içindir.",
+     "yanlisNeden": "Disiplin sayılmaz."
+    },
+    {
+     "id": "v9",
+     "olay": "Vali mevzuatın verdiği yetkiyi kullanmak için ne çıkarır?",
+     "soru": "",
+     "dogru": "Genel emir",
+     "yanlis": "Yönetmelik",
+     "dogruSolda": false,
+     "tabela": "Genel emir",
+     "aciklama": "Vali genel emir çıkarıp ilan eder.",
+     "yanlisNeden": "Yönetmelik çıkaramaz."
+    },
+    {
+     "id": "v10",
+     "olay": "İlde teşkilatı olmayan bir işi vali bir şube başkanına verirse ne olur?",
+     "soru": "",
+     "dogru": "Şube başkanı yapmak zorundadır",
+     "yanlis": "Şube başkanı reddedebilir",
+     "dogruSolda": false,
+     "tabela": "Şube başkanı yapmak",
+     "aciklama": "Bu işin yapılması mecburidir.",
+     "yanlisNeden": "Ret hakkı yoktur."
+    },
+    {
+     "id": "v11",
+     "olay": "Vali il genel idaresinde nedir?",
+     "soru": "",
+     "dogru": "Başı ve merciidir",
+     "yanlis": "Danışmanıdır",
+     "dogruSolda": true,
+     "tabela": "Başı ve merciidir",
+     "aciklama": "Vali il genel idaresinin başıdır.",
+     "yanlisNeden": "Danışman değildir."
+    },
+    {
+     "id": "v12",
+     "olay": "Valiye kendi işleri için doğrudan emir verebilenler kimlerdir?",
+     "soru": "",
+     "dogru": "Cumhurbaşkanı yardımcıları ve bakanlar",
+     "yanlis": "Genel müdürler",
+     "dogruSolda": false,
+     "tabela": "Cumhurbaşkanı yardımcıları",
+     "aciklama": "Cumhurbaşkanı yardımcıları ve bakanlar emir verir.",
+     "yanlisNeden": "Genel müdür veremez."
+    },
+    {
+     "id": "v13",
+     "olay": "İl idare şube başkanları kime karşı sorumludur?",
+     "soru": "",
+     "dogru": "Valiye",
+     "yanlis": "Yalnız kendi bakanlığına",
+     "dogruSolda": true,
+     "tabela": "Valiye",
+     "aciklama": "Şube başkanları valiye karşı sorumludur.",
+     "yanlisNeden": "Yalnız bakanlık eksiktir."
+    },
+    {
+     "id": "v14",
+     "olay": "Valinin kamu düzeniyle ilgili görevi nedir?",
+     "soru": "",
+     "dogru": "Kamu düzeni ve güvenliğini korur, tedbir alır",
+     "yanlis": "Yalnız belediyeyi denetler",
+     "dogruSolda": false,
+     "tabela": "Kamu düzeni ve güvenliğini",
+     "aciklama": "Vali kamu düzenini korur.",
+     "yanlisNeden": "Belediye denetimi tek görev değildir."
     }
    ]
   },
   {
-   "id": "y6",
-   "ad": "6. Valinin Yetkileri ve Şube Başkanlarıyla İlişkisi",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kurul",
+   "ad": "Kurul, toplantı ve yetkiler yolu",
+   "alt": "Dört defa, bir defa, el çektirme",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q30",
-     "olay": "Bir kaymakam, ilçede görevli bir öğretmen hakkında görevden uzaklaştırma tedbiri almıştır.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu tedbirin bildirilme zamanı ve bildirileceği yer hangisinde doğru olarak verilmiştir?",
-     "dogru": "Derhal memurun kurumuna",
-     "yanlis": "10 iş günü içinde memurun kurumuna",
-     "dogruSolda": false,
-     "tabela": "Derhal memurun kurumuna",
-     "aciklama": "\"10 gün içinde\" sık kullanılan çeldiricidir; vali ve kaymakamın aldığı tedbir memurun kurumuna derhal bildirilir. 10 iş günü, soruşturmaya başlama süresidir.",
-     "yanlisNeden": "Başka hükümden süre alındı: 10 iş günü soruşturmaya başlama süresidir."
-    },
-    {
-     "id": "q41",
-     "olay": "Bir ilçede denetim yapan kaymakam, ilçe millî eğitim müdürünün görevi başında kalmasını sakıncalı bulmuştur.",
-     "soru": "5442 sayılı İl İdaresi Kanunu'na göre kaymakamın bu müdürü işten el çektirebilmesi için hangisi gereklidir?",
-     "dogru": "Valinin muvafakati",
-     "yanlis": "İçişleri Bakanının onayı",
-     "dogruSolda": false,
-     "tabela": "Valinin muvafakati",
-     "aciklama": "Kaymakam ilçe idare şube başkanlarını valinin muvafakatiyle, diğer memurları kendiliğinden işten el çektirebilir.",
-     "yanlisNeden": "Makam yukarı kaydırıldı: Kanun bakan onayı aramaz."
-    },
-    {
-     "id": "q24",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre kaymakamın her yıl teftiş etmesi gereken köy oranı en az hangisidir?",
+     "id": "i1",
+     "olay": "Vali şube başkanlarını yılda en az kaç kez toplar?",
      "soru": "",
-     "dogru": "Yarısını",
-     "yanlis": "Tamamını",
+     "dogru": "Dört",
+     "yanlis": "Bir",
      "dogruSolda": true,
-     "tabela": "Yarısını",
-     "aciklama": "Kaymakam her yıl ilçenin bütün bucaklarıyla köylerinin en az yarısını ve ilçedeki teşkilatı teftiş eder; sonucu raporla valiye bildirir.",
-     "yanlisNeden": "Köylerin tamamı değil; bucakların tamamıdır.",
+     "tabela": "Dört",
+     "aciklama": "Şube başkanları yılda en az dört kez toplanır.",
+     "yanlisNeden": "Bir kez kaymakamlar içindir.",
      "anlat": [
-      "**Valinin Yetkileri ve Şube Başkanlarıyla İlişkisi**\n\n• **Kaymakamlarla toplantı**: **Yılda bir defa** (md. 25)\n• **Teftiş ve rapor**: Vali her yıl ilçeleri ve bucakları teftiş eder; **yıl sonunda Cumhurbaşkanlığına ve ilgili bakanlıklara** rapor verir (md. 26)"
+      "**İl idare kurulu (md. 57):** valinin başkanlığında **hukuk işleri müdürü, defterdar** ve millî eğitim, sağlık, tarım gibi il müdürleri. Vali başkanlık için **vali yardımcısını** görevlendirebilir.\n• Toplantı için üye tam sayısının **yarısından bir fazlası**; oylar eşitse **başkanın bulunduğu taraf** çoğunluk.\n\n• **Şube başkanlarıyla toplantı (md. 24):** **yılda en az dört defa**; kararlar bütün şubeler için **mecburidir**.\n• **Kaymakamlarla toplantı (md. 25):** **yılda bir defa**; işler programlanır, önceki yıl gözden geçirilir.\n• **Teftiş ve rapor (md. 26):** vali her yıl ilçe ve bucakları teftiş eder; **yıl sonunda Cumhurbaşkanlığına ve ilgili bakanlıklara** rapor verir.\n\nBak hocam: şube başkanları **yılda en az dört**, kaymakamlar **yılda bir** kez.",
+      "• **İşten el çektirme (md. 16):** iş başında kalması sakıncalı memuru vali **kendi sorumluluğunda** işten el çektirir; ilgili makama **derhal** bildirir.\n• **Mevzuata aykırı emir (md. 23):** şube başkanı ya da kaymakam, valinin emrini aykırı bulursa **valiye yazar**. Vali ısrar ederse emri **yazılı** verir, ilgili mercie bildirir; cevap gelene kadar emir **valinin sorumluluğunda** uygulanır.\n• **Valinin kararına uymamak (md. 66):** usulüne göre ilan edilen karara uymayan, **Kabahatler Kanunu md. 32**'ye göre **idari para cezası** alır. Toplumsal olaylarda kamu düzeni kararına aykırılık: **üç aydan bir yıla kadar hapis**."
      ]
     },
     {
-     "id": "q08",
-     "olay": "İl millî eğitim müdürü, valinin re'sen verdiği bir emri mevzuata aykırı bulmuştur.",
-     "soru": "5442 sayılı İl İdaresi Kanunu'na göre bu durumda hangisi gerçekleşir?",
-     "dogru": "Valiye yazar; vali yazılı olarak ısrar ederse emri uygular",
-     "yanlis": "Emri uygular, sorumluluk şube başkanına aittir",
-     "dogruSolda": false,
-     "tabela": "Valinin Yetkileri ve Şube",
-     "aciklama": "Şube başkanı keyfiyeti valiye yazar. Vali ısrar ederse yazılı emir verir ve işi ilgili mercie yazar; cevap gelinceye kadar emir valinin sorumluluğu altında uygulanır.",
-     "yanlisNeden": "Yazılı ısrardan sonra sorumluluk valiye geçer.",
-     "anlat": [
-      "**Valinin Yetkileri ve Şube Başkanlarıyla İlişkisi**\n\n• **Mevzuata aykırı emir (md. 23):** Şube başkanı ya da kaymakam, valinin kendiliğinden verdiği emri mevzuata aykırı bulursa durumu **valiye yazar**. Vali ısrar ederse emri **yazılı** verir ve işi ilgili mercie bildirir; cevap gelene kadar emir **valinin sorumluluğunda** uygulanır."
-     ]
-    },
-    {
-     "id": "q43",
-     "olay": "Bir ilde çıkan toplumsal olaylar üzerine vali, kamu düzenini sağlamak amacıyla bazı toplantı ve gösterileri yasaklamış ve kararı usulüne göre ilan etmiştir.",
-     "soru": "5442 sayılı İl İdaresi Kanunu'na göre bu karara aykırı davranan kişiye verilecek yaptırım hangisidir?",
-     "dogru": "Üç aydan bir yıla kadar hapis cezası",
-     "yanlis": "Bir yıldan üç yıla kadar hapis cezası",
-     "dogruSolda": false,
-     "tabela": "Valinin Yetkileri ve Şube",
-     "aciklama": "Toplumsal olaylarda valinin kamu düzeni için ilan ettiği karara aykırı davranana üç aydan bir yıla kadar hapis verilir.",
-     "yanlisNeden": "Süre büyütüldü.",
-     "anlat": [
-      "**Valinin Yetkileri ve Şube Başkanlarıyla İlişkisi**\n\n• **Valinin kararına uymamak (md. 66):** Mülki amirin ya da idare kurulunun usulüne göre ilan ettiği karara uymayan kişi, Kabahatler Kanunu md. 32'ye göre **idari para cezası** alır. Toplumsal olaylarda valinin kamu düzeni için ilan ettiği karara aykırı davranana ise **üç aydan bir yıla kadar hapis** cezası verilir."
-     ]
-    },
-    {
-     "id": "q15",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre valinin tanımı hangisinde doğru olarak verilmiştir?",
+     "id": "i2",
+     "olay": "Vali kaymakamları yılda kaç kez toplantıya çağırır?",
      "soru": "",
-     "dogru": "İlde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtası",
-     "yanlis": "İlde Hükümetin temsilcisi ve idari ve siyasi yürütme vasıtası",
+     "dogru": "Bir",
+     "yanlis": "Dört",
      "dogruSolda": false,
-     "tabela": "Valinin Yetkileri ve Şube",
-     "aciklama": "Eski kitaplardaki \"Hükümetin temsilcisi, siyasi yürütme vasıtası\" tanımı 2018'de değişti. Bugün md. 9: vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır.",
-     "yanlisNeden": "Eski metin: \"Hükümetin temsilcisi\" ve \"siyasi yürütme\" ifadeleri 2018'de kaldırıldı.",
-     "anlat": [
-      "**Valinin Yetkileri ve Şube Başkanlarıyla İlişkisi**\n\n**Sakın düşme:** Eski kitaplarda vali \"Devletin ve Hükümetin temsilcisi, her bakanlığın temsilcisi, idari ve siyasi yürütme vasıtası\" diye geçer. 2018'de md. 9 değişti. Bugünkü metin tek cümle: **ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtası**. \"Hükümet\" ya da \"siyasi\" kelimesi geçen şık eski metindir."
-     ]
+     "tabela": "Bir",
+     "aciklama": "Kaymakamlar yılda bir kez toplanır.",
+     "yanlisNeden": "Dört şube başkanlarıdır."
     },
     {
-     "id": "q46",
-     "olay": "5442 sayılı İl İdaresi Kanunu'na göre vali ile kaymakamın disiplin yetkisi arasındaki fark hangisidir?",
+     "id": "i3",
+     "olay": "Şube başkanları toplantısında alınan kararlar nasıldır?",
      "soru": "",
-     "dogru": "Vali aylıktan kesme de verebilir, kaymakam veremez",
-     "yanlis": "Vali disiplin cezası veremez, kaymakam verebilir",
+     "dogru": "Bütün idare şubeleri için mecburidir",
+     "yanlis": "Tavsiye niteliğindedir",
+     "dogruSolda": true,
+     "tabela": "Bütün idare şubeleri için",
+     "aciklama": "Kararlar mecburidir.",
+     "yanlisNeden": "Tavsiye değildir."
+    },
+    {
+     "id": "i4",
+     "olay": "İl idare kurulunda oylar eşit çıkarsa ne olur?",
+     "soru": "",
+     "dogru": "Başkanın bulunduğu taraf çoğunluk sayılır",
+     "yanlis": "Oylama tekrarlanır",
      "dogruSolda": false,
-     "tabela": "Valinin Yetkileri ve Şube",
-     "aciklama": "İki makamın yetkisi aynı sanılır. Vali uyarma, kınama ve 5 güne kadar aylıktan kesme; kaymakam uyarma ve kınama verebilir.",
-     "yanlisNeden": "Tersine çevrildi: Valinin de disiplin yetkisi vardır.",
-     "anlat": [
-      "**Valinin Yetkileri ve Şube Başkanlarıyla İlişkisi**\n\n**Bak hocam:** İki toplantıyı karıştırma: vali şube başkanlarını **yılda en az dört**, kaymakamları **yılda bir** kez toplar."
-     ]
+     "tabela": "Başkanın bulunduğu taraf",
+     "aciklama": "Eşitlikte başkanın tarafı çoğunluktur.",
+     "yanlisNeden": "Tekrar yoktur."
+    },
+    {
+     "id": "i5",
+     "olay": "İl idare kurulunun toplanması için kaç üye gerekir?",
+     "soru": "",
+     "dogru": "Tam sayının yarısından bir fazlası",
+     "yanlis": "Üçte ikisi",
+     "dogruSolda": true,
+     "tabela": "Tam sayının yarısından bir",
+     "aciklama": "Toplantı yeter sayısı yarıdan bir fazladır.",
+     "yanlisNeden": "Üçte iki yanlıştır."
+    },
+    {
+     "id": "i6",
+     "olay": "İl idare kurulunda hangisi bulunur?",
+     "soru": "",
+     "dogru": "Defterdar",
+     "yanlis": "Belediye başkanı",
+     "dogruSolda": false,
+     "tabela": "Defterdar",
+     "aciklama": "Defterdar kurulun üyesidir.",
+     "yanlisNeden": "Belediye başkanı değildir."
+    },
+    {
+     "id": "i7",
+     "olay": "Vali kurula başkanlık için kimi görevlendirebilir?",
+     "soru": "",
+     "dogru": "Vali yardımcısını",
+     "yanlis": "İl millî eğitim müdürünü",
+     "dogruSolda": true,
+     "tabela": "Vali yardımcısını",
+     "aciklama": "Başkanlık vali yardımcısına verilebilir.",
+     "yanlisNeden": "İl MEM üyedir."
+    },
+    {
+     "id": "i8",
+     "olay": "Vali yıl sonunda raporu kime verir?",
+     "soru": "",
+     "dogru": "Cumhurbaşkanlığına ve ilgili bakanlıklara",
+     "yanlis": "TBMM'ye",
+     "dogruSolda": false,
+     "tabela": "Cumhurbaşkanlığına",
+     "aciklama": "Rapor Cumhurbaşkanlığı ve bakanlıklaradır.",
+     "yanlisNeden": "TBMM değildir."
+    },
+    {
+     "id": "i9",
+     "olay": "Vali iş başında kalması sakıncalı memuru nasıl işten el çektirir?",
+     "soru": "",
+     "dogru": "Kendi sorumluluğunda, derhal bildirerek",
+     "yanlis": "Bakanlık onayı geldikten sonra",
+     "dogruSolda": true,
+     "tabela": "Kendi sorumluluğunda",
+     "aciklama": "El çektirme valinin sorumluluğundadır.",
+     "yanlisNeden": "Onay beklenmez."
+    },
+    {
+     "id": "i10",
+     "olay": "Şube başkanı valinin emrini mevzuata aykırı bulursa ne yapar?",
+     "soru": "",
+     "dogru": "Durumu valiye yazar",
+     "yanlis": "Emri uygulamaz ve bakanlığa şikâyet eder",
+     "dogruSolda": true,
+     "tabela": "Durumu valiye yazar",
+     "aciklama": "Önce valiye yazılır.",
+     "yanlisNeden": "Doğrudan reddetmek usul değildir."
+    },
+    {
+     "id": "i11",
+     "olay": "Vali aykırı bulunan emrinde ısrar ederse ne olur?",
+     "soru": "",
+     "dogru": "Emri yazılı verir, emir valinin sorumluluğunda uygulanır",
+     "yanlis": "Emir iptal olur",
+     "dogruSolda": false,
+     "tabela": "Emri yazılı verir, emir",
+     "aciklama": "Israrda yazılı emir uygulanır.",
+     "yanlisNeden": "İptal olmaz."
+    },
+    {
+     "id": "i12",
+     "olay": "Valinin ilan ettiği karara uymayan kişiye ne verilir?",
+     "soru": "",
+     "dogru": "İdari para cezası",
+     "yanlis": "Disiplin cezası",
+     "dogruSolda": true,
+     "tabela": "İdari para cezası",
+     "aciklama": "Kabahatler Kanunu md. 32'ye göre para cezası.",
+     "yanlisNeden": "Disiplin memura özgüdür."
+    },
+    {
+     "id": "i13",
+     "olay": "Toplumsal olaylarda valinin kamu düzeni kararına aykırı davranana ne ceza verilir?",
+     "soru": "",
+     "dogru": "Üç aydan bir yıla kadar hapis",
+     "yanlis": "İdari para cezası",
+     "dogruSolda": false,
+     "tabela": "Üç aydan bir yıla kadar",
+     "aciklama": "Toplumsal olaylarda hapis cezası vardır.",
+     "yanlisNeden": "Para cezası genel aykırılıktır."
+    },
+    {
+     "id": "i14",
+     "olay": "Vali ilçe ve bucakları ne sıklıkla teftiş eder?",
+     "soru": "",
+     "dogru": "Her yıl",
+     "yanlis": "Beş yılda bir",
+     "dogruSolda": true,
+     "tabela": "Her yıl",
+     "aciklama": "Teftiş her yıldır.",
+     "yanlisNeden": "Beş yıl yanlıştır."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Bir kitapta \"Vali, Devletin ve Hükümetin temsilcisidir\" yazıyor.",
+   "soru": "Bu ifade güncel mi?",
+   "dogru": "Hayır, 2018'den beri \"Cumhurbaşkanının temsilcisi\"",
+   "yanlis": "Evet",
+   "dogruSolda": false,
+   "tabela": "Hayır, 2018'den beri",
+   "aciklama": "Md. 9 2018'de değişti.",
+   "yanlisNeden": "Hükümet ifadesi eski metindir."
+  },
+  {
+   "id": "x2",
+   "olay": "Vali il millî eğitim müdürüne doğrudan talimat verdi.",
+   "soru": "Yetkisi var mı?",
+   "dogru": "Evet, şube başkanları valinin emri altındadır",
+   "yanlis": "Hayır, yalnız bakanlık talimat verir",
+   "dogruSolda": true,
+   "tabela": "Evet, şube başkanları",
+   "aciklama": "Vali şube başkanlarının amiridir.",
+   "yanlisNeden": "Bakanlık tek amir değildir."
+  },
+  {
+   "id": "x3",
+   "olay": "Hükümet iki ilçeyi birleştirip yeni bir ilçe kurmak istiyor.",
+   "soru": "Nasıl yapılır?",
+   "dogru": "Kanunla",
+   "yanlis": "Cumhurbaşkanı onayıyla",
+   "dogruSolda": false,
+   "tabela": "Kanunla",
+   "aciklama": "İlçe kurmak kanunladır.",
+   "yanlisNeden": "Onay bucak ve sınır içindir."
+  },
+  {
+   "id": "x4",
+   "olay": "Vali bu yıl şube başkanlarıyla yalnız iki toplantı yaptı.",
+   "soru": "Kanuna uygun mu?",
+   "dogru": "Hayır, yılda en az dört defa olmalı",
+   "yanlis": "Evet",
+   "dogruSolda": true,
+   "tabela": "Hayır, yılda en az dört",
+   "aciklama": "Şube başkanları yılda en az dört kez.",
+   "yanlisNeden": "İki yetmez."
+  },
   {
    "id": "e-1d84lk2",
    "olay": "Anayasa md. 126'ya göre il idaresi hangi esasa dayanır?",

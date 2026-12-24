@@ -1,229 +1,297 @@
 {
  "konu": "mev-b11",
  "ad": "Görevden Uzaklaştırma",
- "alt": "7 anlatım, 17 çatal.",
+ "alt": "657'de görevden uzaklaştırma: tanım, yetkililer, süreler, aylık.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Tanım (md. 137)",
-   "alt": "Yetkililer (md. 138), Süre ve İşlemler",
+   "id": "kisa",
+   "ad": "Kısa yol: ceza değil tedbir",
+   "alt": "Görevden uzaklaştırma",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "657 sayılı Devlet Memurları Kanunu'na göre görevden uzaklaştırmanın hukuki niteliği hangisidir?",
+     "id": "k1",
+     "olay": "Görevden uzaklaştırma nedir?",
      "soru": "",
-     "dogru": "İhtiyati bir tedbirdir",
-     "yanlis": "Bir disiplin cezasıdır",
+     "dogru": "İhtiyati (geçici) bir tedbir",
+     "yanlis": "Bir disiplin cezası",
      "dogruSolda": true,
-     "tabela": "İhtiyati bir tedbirdir",
-     "aciklama": "Görevden uzaklaştırma, görevi başında kalması sakıncalı görülen memur hakkında alınan ihtiyati bir tedbirdir; disiplin cezası değildir.",
-     "yanlisNeden": "Burada çok kişi yanılıyor: disiplin cezaları beştir ve görevden uzaklaştırma bunların arasında yoktur.",
+     "tabela": "İhtiyati (geçici) bir tedbir",
+     "aciklama": "Uzaklaştırma tedbirdir.",
+     "yanlisNeden": "Ceza değildir.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Görevden uzaklaştırma ceza değil geçici tedbirdir; disiplin soruşturmasında en çok 3 ay sürer.",
-      "**Tanım (md. 137)**\n\n• **Görevden uzaklaştırma**, kamu hizmetlerinin gerektirdiği hâllerde **görevi başında kalmasında sakınca görülecek** memurlar hakkında alınan **ihtiyati (geçici) bir tedbirdir**.\n• Görevden uzaklaştırma **bir disiplin cezası değildir**; soruşturmanın sağlıklı yürütülmesi ve kamu hizmetinin korunması için alınan **tedbirdir**."
+      "**Görevden uzaklaştırma ceza değil geçici tedbirdir**; disiplin soruşturmasında **en çok 3 ay** sürer.\n\n• **Tanım (md. 137):** kamu hizmetlerinin gerektirdiği hâllerde **görevi başında kalmasında sakınca görülen** memur hakkında alınan **ihtiyati (geçici) tedbir**.\n• **Bir disiplin cezası değildir**; soruşturmanın sağlıklı yürümesi ve hizmetin korunması içindir."
      ]
     },
     {
-     "id": "q19",
-     "olay": "657 sayılı Devlet Memurları Kanunu'na göre görevden uzaklaştırmayla ilgili hangisi doğrudur?",
+     "id": "k2",
+     "olay": "Görevden uzaklaştırma hangi memur hakkında alınır?",
      "soru": "",
-     "dogru": "İhtiyati bir tedbirdir; disiplin cezası değildir",
-     "yanlis": "Bir disiplin cezasıdır; sicile işlenir",
+     "dogru": "Görevi başında kalmasında sakınca görülen",
+     "yanlis": "Her soruşturulan memur",
      "dogruSolda": false,
-     "tabela": "Tanım (md. 137)",
-     "aciklama": "Görevden uzaklaştırma ceza sanılır; kamu hizmetinin gereği olarak alınan ihtiyati bir tedbirdir.",
-     "yanlisNeden": "Kavram yer değiştirdi: Tedbir, ceza gibi sunulmuş."
+     "tabela": "Görevi başında kalmasında",
+     "aciklama": "Sakınca şartı aranır.",
+     "yanlisNeden": "Her soruşturmada alınmaz."
     },
     {
-     "id": "q22",
-     "olay": "Bir kaymakam, ilçede görevli bir öğretmen hakkında görevden uzaklaştırma tedbiri almıştır.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu tedbirle ilgili hangisi doğrudur?",
-     "dogru": "Memurun kurumuna derhal bildirilir",
-     "yanlis": "Memurun kurumuna 10 iş günü içinde bildirilir",
-     "dogruSolda": false,
-     "tabela": "Yetkililer (md. 138)",
-     "aciklama": "Vali ve kaymakamın aldığı tedbir memurun kurumuna derhal bildirilir. 10 iş günü, uzaklaştırmayı izleyen soruşturmaya başlama süresidir.",
-     "yanlisNeden": "Başka hükümden süre alındı: 10 iş günü soruşturmaya başlama süresidir.",
-     "anlat": [
-      "**Yetkililer (md. 138)**\n\n• **Atamaya yetkili amirler**: Kendi personeli hakkında\n• **Valiler**: İlde görevli memurlar hakkında\n• **Kaymakamlar**: İlçede görevli memurlar hakkında; ilçe idare şube başkanları için **valinin muvafakati** şart\n• **Bakanlık ve genel müdürlük müfettişleri**: Soruşturdukları memurlar hakkında\n• Valiler ve kaymakamlar tarafından alınan tedbir, memurun kurumuna **derhal** bildirilir (md. 138)."
-     ]
-    },
-    {
-     "id": "q24",
-     "olay": "Bir okul müdürü, hakkında soruşturma başlatılan bir öğretmeni okulda kalmasının soruşturmayı etkileyeceği gerekçesiyle kendisi görevden uzaklaştırmak istemektedir.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu durumla ilgili hangisi doğrudur?",
-     "dogru": "Okul müdürü bu tedbiri almaya yetkili değildir",
-     "yanlis": "Okul müdürü disiplin amiri olduğu için tedbiri alabilir",
-     "dogruSolda": true,
-     "tabela": "Yetkililer (md. 138)",
-     "aciklama": "Disiplin amiri olmak görevden uzaklaştırma yetkisi sanılır. Bu tedbiri atamaya yetkili amirler, valiler, kaymakamlar ve soruşturmacı müfettişler alabilir.",
-     "yanlisNeden": "Yetki karıştırıldı: Disiplin amirliği ceza verme yetkisidir."
-    },
-    {
-     "id": "q26",
-     "olay": "657 sayılı Devlet Memurları Kanunu'na göre kaymakamın ilçe idare şube başkanları hakkında görevden uzaklaştırma tedbiri alabilmesi için hangisi gerekir?",
+     "id": "k3",
+     "olay": "Görevden uzaklaştırma 657'nin hangi maddesinde tanımlanır?",
      "soru": "",
-     "dogru": "Valinin muvafakati",
-     "yanlis": "Müfettiş raporu",
+     "dogru": "Madde 137",
+     "yanlis": "Madde 125",
      "dogruSolda": true,
-     "tabela": "Valinin muvafakati",
-     "aciklama": "Kaymakamlar ilçede görevli memurlar hakkında tedbir alabilir; ilçe idare şube başkanları için valinin muvafakati şarttır."
-    },
-    {
-     "id": "q03",
-     "olay": "Hakkında disiplin soruşturması gerektiren bir iddia bulunan bir memur görevden uzaklaştırılmıştır.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu memur hakkında soruşturmaya başlanması gereken en geç zaman hangisidir?",
-     "dogru": "Uzaklaştırmayı izleyen 10 iş günü içinde",
-     "yanlis": "Uzaklaştırmayı izleyen 1 ay içinde",
-     "dogruSolda": true,
-     "tabela": "Süre ve İşlemler",
-     "aciklama": "Görevden uzaklaştırılan memur hakkında uzaklaştırmayı izleyen 10 iş günü içinde soruşturmaya başlanması şarttır.",
-     "yanlisNeden": "1 ay, soruşturmaya başlama süresi değildir.",
-     "anlat": [
-      "**Süre ve İşlemler**\n\n• Görevden uzaklaştırılan memur hakkında, uzaklaştırmayı izleyen **10 iş günü** içinde soruşturmaya başlanması şarttır (md. 139). Keyfî davranan amir hukuki, mali ve cezai olarak sorumludur.\n• **Disiplin soruşturması** nedeniyle görevden uzaklaştırmada tedbir süresi **en çok 3 aydır**."
-     ]
-    },
-    {
-     "id": "q04",
-     "olay": "657 sayılı Devlet Memurları Kanunu'na göre bir disiplin kovuşturması nedeniyle yapılan görevden uzaklaştırmanın en uzun süresi hangisidir?",
-     "soru": "",
-     "dogru": "3 ay",
-     "yanlis": "1 ay",
-     "dogruSolda": true,
-     "tabela": "3 ay",
-     "aciklama": "Disiplin kovuşturması nedeniyle görevden uzaklaştırma en çok 3 ay sürer. Bu sürede karar verilmezse memur göreve başlatılır.",
-     "yanlisNeden": "1 ay çok kısa; üst sınır 3 aydır."
-    },
-    {
-     "id": "q15",
-     "olay": "657 sayılı Devlet Memurları Kanunu'na göre disiplin soruşturması nedeniyle görevden uzaklaştırılan memur hakkında soruşturmaya en geç ne zaman başlanması gerektiği ve uzaklaştırmanın en çok ne kadar süreceği sırasıyla hangisinde doğru olarak verilmiştir?",
-     "soru": "",
-     "dogru": "10 iş günü - 3 ay",
-     "yanlis": "10 iş günü - 6 ay",
-     "dogruSolda": true,
-     "tabela": "10 iş günü - 3 ay",
-     "aciklama": "Süreler değiştirilerek sorulur. Uzaklaştırmayı izleyen 10 iş günü içinde soruşturmaya başlanır; disiplin soruşturmasında uzaklaştırma en çok 3 ay sürer.",
-     "yanlisNeden": "Azami süre 6 ay değil, 3 aydır."
+     "tabela": "Madde 137",
+     "aciklama": "Tanım md. 137'dedir.",
+     "yanlisNeden": "Md. 125 disiplin cezalarıdır."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Süre ve İşlemler",
-   "alt": "Aylık (md. 141)",
+   "id": "yetki",
+   "ad": "Yetkililer yolu",
+   "alt": "Madde 138",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q18",
-     "olay": "657 sayılı Devlet Memurları Kanunu'na göre disiplin soruşturması sebebiyle görevden uzaklaştırılan bir Devlet memuruna bu süre içinde aylığının ne kadarının ödeneceği ve bu tedbirin en fazla ne kadar sürebileceği sırasıyla hangisinde doğru olarak verilmiştir?",
+     "id": "y1",
+     "olay": "İlçede görevli öğretmeni kim görevden uzaklaştırabilir?",
      "soru": "",
-     "dogru": "2/3'ü / 3 ay",
-     "yanlis": "2/3'ü / 6 ay",
-     "dogruSolda": false,
-     "tabela": "2/3'ü / 3 ay",
-     "aciklama": "Görevden uzaklaştırılan memura aylığının 2/3'ü ödenir ve disiplin soruşturması sebebiyle görevden uzaklaştırma en fazla 3 ay devam edebilir.",
-     "yanlisNeden": "Süre değiştirildi: 3 ay yerine 6 ay yazılmış."
+     "dogru": "Kaymakam",
+     "yanlis": "Okul müdürü",
+     "dogruSolda": true,
+     "tabela": "Kaymakam",
+     "aciklama": "Kaymakam ilçedeki memurlar için yetkilidir.",
+     "yanlisNeden": "Okul müdürü yetkili sayılmaz.",
+     "anlat": [
+      "• **Atamaya yetkili amirler:** kendi personeli hakkında\n• **Valiler:** ilde görevli memurlar hakkında\n• **Kaymakamlar:** ilçede görevli memurlar hakkında; **ilçe idare şube başkanları** için **valinin muvafakati** şart\n• **Bakanlık ve genel müdürlük müfettişleri:** **soruşturdukları** memurlar hakkında\n\nValiler ve kaymakamlar tarafından alınan tedbir memurun kurumuna **derhal** bildirilir."
+     ]
     },
     {
-     "id": "q20",
-     "olay": "Bir müdür yardımcısı, hakkındaki disiplin soruşturması nedeniyle görevden uzaklaştırılmıştır.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre disiplin soruşturması nedeniyle yapılan görevden uzaklaştırmanın en uzun süresi hangisidir?",
+     "id": "y2",
+     "olay": "Kaymakam ilçe millî eğitim müdürünü görevden uzaklaştırmak için neye ihtiyaç duyar?",
+     "soru": "",
+     "dogru": "Valinin muvafakatine",
+     "yanlis": "Bakanın onayına",
+     "dogruSolda": false,
+     "tabela": "Valinin muvafakatine",
+     "aciklama": "İlçe şube başkanları için vali muvafakati şarttır.",
+     "yanlisNeden": "Bakan onayı aranmaz."
+    },
+    {
+     "id": "y3",
+     "olay": "Müfettiş hangi memurları görevden uzaklaştırabilir?",
+     "soru": "",
+     "dogru": "Soruşturduğu memurları",
+     "yanlis": "Bakanlıktaki tüm memurları",
+     "dogruSolda": true,
+     "tabela": "Soruşturduğu memurları",
+     "aciklama": "Müfettiş yalnız soruşturduklarını uzaklaştırır.",
+     "yanlisNeden": "Tüm memurlar yanlıştır."
+    },
+    {
+     "id": "y4",
+     "olay": "Vali ya da kaymakamın aldığı tedbir ne zaman kuruma bildirilir?",
+     "soru": "",
+     "dogru": "Derhal",
+     "yanlis": "10 iş günü içinde",
+     "dogruSolda": false,
+     "tabela": "Derhal",
+     "aciklama": "Tedbir derhal bildirilir.",
+     "yanlisNeden": "10 gün soruşturma başlama süresidir."
+    },
+    {
+     "id": "y5",
+     "olay": "Atamaya yetkili amir kimi görevden uzaklaştırabilir?",
+     "soru": "",
+     "dogru": "Kendi personelini",
+     "yanlis": "Başka kurum personelini",
+     "dogruSolda": true,
+     "tabela": "Kendi personelini",
+     "aciklama": "Atamaya yetkili kendi personelini uzaklaştırır.",
+     "yanlisNeden": "Başka kurum yanlıştır."
+    },
+    {
+     "id": "y6",
+     "olay": "İlde görevli memur için kim yetkilidir?",
+     "soru": "",
+     "dogru": "Vali",
+     "yanlis": "Belediye başkanı",
+     "dogruSolda": false,
+     "tabela": "Vali",
+     "aciklama": "İlde vali yetkilidir.",
+     "yanlisNeden": "Belediye başkanı sayılmaz."
+    }
+   ]
+  },
+  {
+   "id": "sure",
+   "ad": "Süre ve aylık yolu",
+   "alt": "10 iş günü, 3 ay, üçte iki",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "s1",
+     "olay": "Görevden uzaklaştırmadan sonra soruşturmaya kaç gün içinde başlanmalıdır?",
+     "soru": "",
+     "dogru": "10 iş günü",
+     "yanlis": "30 gün",
+     "dogruSolda": true,
+     "tabela": "10 iş günü",
+     "aciklama": "Soruşturma 10 iş gününde başlar.",
+     "yanlisNeden": "30 gün yanlıştır.",
+     "anlat": [
+      "• Uzaklaştırmayı izleyen **10 iş günü** içinde **soruşturmaya başlanması şarttır** (md. 139). Keyfî davranan amir **hukuki, mali ve cezai** olarak sorumludur.\n• **Disiplin soruşturması** nedeniyle tedbir **en çok 3 ay**.\n• **Ceza kovuşturması** nedeniyle tedbir **kovuşturma süresince** sürebilir; ama devamında yarar olup olmadığı **en geç ikişer aylık** sürelerle incelenir.\n• Gerek kalmayınca tedbir **derhal kaldırılır**.",
+      "**Aylık (md. 141):** tedbir süresince aylığın **üçte ikisi** ödenir.\n• Tedbiri kaldırılan, **beraat eden** veya **disiplin cezası almayan** memurun kesilen aylıkları **geri ödenir**.\n\n**Kınama ile karıştırma:** **kınama** cezasında **aylıktan kesinti yoktur**. **Aylıktan kesme** bir **disiplin cezasıdır**; uzaklaştırmadaki **üçte ikilik ödeme** bir **tedbir** sonucudur."
+     ]
+    },
+    {
+     "id": "s2",
+     "olay": "Disiplin soruşturması nedeniyle uzaklaştırma en çok kaç ay sürer?",
+     "soru": "",
      "dogru": "3 ay",
      "yanlis": "6 ay",
      "dogruSolda": false,
      "tabela": "3 ay",
-     "aciklama": "Ceza kovuşturmasında süre kovuşturma boyuncadır; disiplin soruşturması nedeniyle uzaklaştırma en çok 3 ay sürer.",
-     "yanlisNeden": "Sayı değiştirildi: 6 ay yanlış."
+     "aciklama": "Disiplinde üst sınır 3 aydır.",
+     "yanlisNeden": "6 ay yanlıştır."
     },
     {
-     "id": "q27",
-     "olay": "I. Bir disiplin cezasıdır.\nII. Uzaklaştırmayı izleyen 10 iş günü içinde soruşturmaya başlanması şarttır.\nIII. Vali veya kaymakamın aldığı tedbir memurun kurumuna derhal bildirilir.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre görevden uzaklaştırmayla ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "II ve III",
-     "yanlis": "I ve III",
-     "dogruSolda": true,
-     "tabela": "Süre ve İşlemler",
-     "aciklama": "Görevden uzaklaştırma disiplin cezası değil, ihtiyati tedbirdir."
-    },
-    {
-     "id": "q23",
-     "olay": "Hakkında ceza kovuşturması başlatılan bir memur görevden uzaklaştırılmıştır.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu memurla ilgili hangisi doğrudur?",
-     "dogru": "Tedbir kovuşturma süresince devam edebilir",
-     "yanlis": "Tedbir süresince aylığın tamamı kesilir",
-     "dogruSolda": true,
-     "tabela": "Süre ve İşlemler",
-     "aciklama": "Disiplin soruşturmasındaki 3 aylık sınır kovuşturmaya da uygulanır sanılır. Ceza kovuşturmasında tedbir kovuşturma süresince sürebilir ama en geç ikişer ayda bir gözden geçirilir.",
-     "yanlisNeden": "Aylık tuzağı: Aylığın üçte ikisi ödenir.",
-     "anlat": [
-      "**Süre ve İşlemler**\n\n• **Ceza kovuşturması** nedeniyle görevden uzaklaştırmada tedbir **kovuşturma süresince** devam edebilir; ancak tedbirin devamında yarar olup olmadığı **en geç ikişer aylık** sürelerle incelenir.\n• Tedbire gerek kalmadığı anlaşıldığında tedbir **derhal kaldırılır**."
-     ]
-    },
-    {
-     "id": "q25",
-     "olay": "Hakkında ceza kovuşturması yürütülen bir memur görevden uzaklaştırılmıştır.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre yetkili amir, bu memurun durumunu en geç hangi aralıklarla incelemelidir?",
-     "dogru": "İki ayda bir",
-     "yanlis": "Üç ayda bir",
-     "dogruSolda": false,
-     "tabela": "İki ayda bir",
-     "aciklama": "3 ay, disiplin soruşturmasındaki en uzun süredir. Ceza kovuşturmasında durum iki ayda bir incelenir."
-    },
-    {
-     "id": "q06",
-     "olay": "Bir öğretmen, hakkındaki soruşturma nedeniyle görevden uzaklaştırılmıştır.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu öğretmene görevden uzaklaştırma süresince aylığının ödenecek kısmı hangisidir?",
-     "dogru": "Üçte ikisi",
-     "yanlis": "Dörtte biri",
-     "dogruSolda": false,
-     "tabela": "Üçte ikisi",
-     "aciklama": "Görevden uzaklaştırılan memura aylığının üçte ikisi ödenir; sosyal hak ve yardımlardan yararlanmaya devam eder.",
-     "yanlisNeden": "Dörtte bir yanlış; ödenen kısım üçte ikidir.",
-     "anlat": [
-      "**Aylık (md. 141)**\n\n• Görevden uzaklaştırılan memura, tedbir süresince aylığının **üçte ikisi** ödenir.\n• Hakkında görevden uzaklaştırma tedbiri kaldırılan, **beraat eden** veya **disiplin cezası almayan** memurun kesilen aylıkları **geri ödenir**."
-     ]
-    },
-    {
-     "id": "q14",
-     "olay": "657 sayılı Devlet Memurları Kanunu'na göre görevden uzaklaştırmayla ilgili hangisi doğrudur?",
+     "id": "s3",
+     "olay": "Ceza kovuşturması nedeniyle uzaklaştırma ne kadar sürer?",
      "soru": "",
-     "dogru": "İhtiyati bir tedbirdir ve memura bu sürede aylığının üçte ikisi ödenir.",
-     "yanlis": "Memura bu sürede aylık ödenmez",
-     "dogruSolda": false,
-     "tabela": "Aylık (md. 141)",
-     "aciklama": "Görevden uzaklaştırma ceza sanılır. Ceza değil tedbirdir; memur aylığının üçte ikisini alır ve disiplin soruşturmasında en çok 3 ay sürer.",
-     "yanlisNeden": "Aylık kesilmez; üçte ikisi ödenir."
+     "dogru": "Kovuşturma süresince, ikişer ayda bir incelenerek",
+     "yanlis": "En çok 3 ay",
+     "dogruSolda": true,
+     "tabela": "Kovuşturma süresince",
+     "aciklama": "Ceza kovuşturmasında süre kovuşturma boyuncadır.",
+     "yanlisNeden": "3 ay disiplin içindir."
     },
     {
-     "id": "q16",
-     "olay": "Görevden uzaklaştırılan bir öğretmen, soruşturma sonunda hakkında işlem yapılmasına gerek görülmediği için göreve dönmüştür.",
-     "soru": "657 sayılı Devlet Memurları Kanunu'na göre bu durumda hangisi gerçekleşir?",
-     "dogru": "Kesilen üçte bir kendisine ödenir",
-     "yanlis": "Kesilen aylık ödenmez",
+     "id": "s4",
+     "olay": "Ceza kovuşturmasında tedbirin devamı kaç ayda bir incelenir?",
+     "soru": "",
+     "dogru": "En geç ikişer ayda",
+     "yanlis": "Üçer ayda",
      "dogruSolda": false,
-     "tabela": "Aylık (md. 141)",
-     "aciklama": "Kesilen kısmın yandığı düşünülür. Göreve dönüşü gerektiren bir sonuç çıkarsa kesilen üçte bir ödenir; uzakta geçen süre kademe ilerlemesinde değerlendirilir.",
-     "yanlisNeden": "Kesilen aylık yanmaz; geri ödenir."
+     "tabela": "En geç ikişer ayda",
+     "aciklama": "İnceleme ikişer aylıktır.",
+     "yanlisNeden": "Üçer ay yanlıştır."
     },
     {
-     "id": "q21",
-     "olay": "657 sayılı Devlet Memurları Kanunu'na göre görevden uzaklaştırılan memura tedbir süresince aylığının ödenecek kısmı hangisidir?",
+     "id": "s5",
+     "olay": "Görevden uzaklaştırılan memura aylığının ne kadarı ödenir?",
      "soru": "",
      "dogru": "Üçte ikisi",
-     "yanlis": "Dörtte üçü",
-     "dogruSolda": false,
+     "yanlis": "Yarısı",
+     "dogruSolda": true,
      "tabela": "Üçte ikisi",
-     "aciklama": "Yarısı ya da tamamı çeldiricidir; tedbir süresince aylığın üçte ikisi ödenir.",
-     "yanlisNeden": "Yakın oran: Üçte iki yerine dörtte üç yazılmış.",
-     "anlat": [
-      "**Aylık (md. 141)**\n\n**Cilt 1 ile bağlantı: Kınama ve aylık** **Kınama** cezasında **aylıktan kesinti yoktur**. Aylıktan kesme bir **disiplin cezasıdır**; görevden uzaklaştırmadaki **üçte ikilik ödeme** ise bir **tedbir** sonucudur. Bu ikisini karıştırma!"
-     ]
+     "aciklama": "Tedbir süresince üçte iki ödenir.",
+     "yanlisNeden": "Yarısı yanlıştır."
+    },
+    {
+     "id": "s6",
+     "olay": "Beraat eden memurun kesilen aylıkları ne olur?",
+     "soru": "",
+     "dogru": "Geri ödenir",
+     "yanlis": "Ödenmez",
+     "dogruSolda": false,
+     "tabela": "Geri ödenir",
+     "aciklama": "Kesilen aylıklar geri ödenir.",
+     "yanlisNeden": "Ödenmemek yanlıştır."
+    },
+    {
+     "id": "s7",
+     "olay": "Uzaklaştırmada keyfî davranan amir nasıl sorumlu olur?",
+     "soru": "",
+     "dogru": "Hukuki, mali ve cezai",
+     "yanlis": "Yalnız disiplin yönünden",
+     "dogruSolda": true,
+     "tabela": "Hukuki, mali ve cezai",
+     "aciklama": "Amir üç yönden sorumludur.",
+     "yanlisNeden": "Yalnız disiplin eksiktir."
+    },
+    {
+     "id": "s8",
+     "olay": "Kınama cezası alan memurun aylığından kesinti yapılır mı?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet, üçte bir",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Kınamada aylık kesintisi yoktur.",
+     "yanlisNeden": "Kesinti aylıktan kesme cezasındadır."
+    },
+    {
+     "id": "s9",
+     "olay": "Tedbire gerek kalmadığında ne yapılır?",
+     "soru": "",
+     "dogru": "Derhal kaldırılır",
+     "yanlis": "Süre sonunu bekler",
+     "dogruSolda": true,
+     "tabela": "Derhal kaldırılır",
+     "aciklama": "Tedbir derhal kaldırılır.",
+     "yanlisNeden": "Bekleme yoktur."
+    },
+    {
+     "id": "s10",
+     "olay": "Aylık hükmü hangi maddededir?",
+     "soru": "",
+     "dogru": "Madde 141",
+     "yanlis": "Madde 139",
+     "dogruSolda": true,
+     "tabela": "Madde 141",
+     "aciklama": "Aylık md. 141'dedir.",
+     "yanlisNeden": "Md. 139 soruşturma başlama süresidir."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Bir öğretmen disiplin soruşturması nedeniyle 1 Ekim'de görevden uzaklaştırıldı.",
+   "soru": "Tedbir en geç ne zaman biter?",
+   "dogru": "3 ay sonra (1 Ocak civarı)",
+   "yanlis": "Soruşturma bitene kadar sınırsız",
+   "dogruSolda": false,
+   "tabela": "3 ay sonra (1 Ocak civarı)",
+   "aciklama": "Disiplin soruşturmasında üst sınır 3 aydır.",
+   "yanlisNeden": "Sınırsızlık ceza kovuşturması içindir."
+  },
+  {
+   "id": "x2",
+   "olay": "Görevden uzaklaştırılan memurun aylığı 30.000 TL.",
+   "soru": "Tedbir süresince ne kadar ödenir?",
+   "dogru": "20.000 TL",
+   "yanlis": "15.000 TL",
+   "dogruSolda": true,
+   "tabela": "20.000 TL",
+   "aciklama": "Üçte ikisi ödenir.",
+   "yanlisNeden": "Yarısı yanlıştır."
+  },
+  {
+   "id": "x3",
+   "olay": "Okul müdürü bir öğretmeni \"görevden uzaklaştırdım\" dedi.",
+   "soru": "Yetkisi var mı?",
+   "dogru": "Hayır, ilçede kaymakam yetkilidir",
+   "yanlis": "Evet, disiplin amiridir",
+   "dogruSolda": false,
+   "tabela": "Hayır, ilçede kaymakam",
+   "aciklama": "Okul müdürü md. 138'de yetkili sayılmaz.",
+   "yanlisNeden": "Disiplin amirliği bu yetkiyi vermez."
+  },
+  {
+   "id": "x4",
+   "olay": "Soruşturma sonunda memur hiçbir disiplin cezası almadı.",
+   "soru": "Kesilen aylıklar ne olur?",
+   "dogru": "Geri ödenir",
+   "yanlis": "Ödenmez",
+   "dogruSolda": true,
+   "tabela": "Geri ödenir",
+   "aciklama": "Ceza almayanın kesilen aylıkları ödenir.",
+   "yanlisNeden": "Ödenmemek yanlıştır."
+  },
   {
    "id": "e-55ixjw",
    "olay": "Görevden uzaklaştırma nedir?",

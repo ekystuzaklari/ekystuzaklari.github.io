@@ -1,255 +1,353 @@
 {
  "konu": "mev-b27",
  "ad": "Temel İlkeler",
- "alt": "10 anlatım, 18 çatal.",
+ "alt": "1739'un on dört temel ilkesi: her ilkenin özü, sık sorulan ayrıntılar, listede olmayan.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. On Dört Temel İlke",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kisa",
+   "ad": "Kısa yol: on dört ilke",
+   "alt": "1739 temel ilkeler",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q06",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'nda yer alan \"Eğitim kurumlarında hiçbir kişiye, aileye, zümreye veya sınıfa imtiyaz tanınamaz.\" hükmü aşağıdaki temel ilkelerden hangisinde yer alır?",
+     "id": "k1",
+     "olay": "1739'da kaç temel ilke vardır?",
+     "soru": "",
+     "dogru": "On dört",
+     "yanlis": "On iki",
+     "dogruSolda": false,
+     "tabela": "On dört",
+     "aciklama": "Temel ilkeler on dörttür.",
+     "yanlisNeden": "On iki yanlıştır.",
+     "anlat": [
+      "**1739 sayılı Kanunun on dört temel ilkesi**, eğitimin nasıl yürütüleceğini belirler.\n\n**Temel ilkeler listesinde olmayan:** **merkeziyetçilik** 1739'un temel ilkeleri arasında **yoktur**. **Laiklik (md. 12)**, **bilimsellik (md. 13)**, **planlılık (md. 14)** ilkeler arasındadır."
+     ]
+    },
+    {
+     "id": "k2",
+     "olay": "Hangisi 1739'un temel ilkelerinden değildir?",
+     "soru": "",
+     "dogru": "Merkeziyetçilik",
+     "yanlis": "Planlılık",
+     "dogruSolda": true,
+     "tabela": "Merkeziyetçilik",
+     "aciklama": "Merkeziyetçilik listede yoktur.",
+     "yanlisNeden": "Planlılık md. 14'tedir."
+    },
+    {
+     "id": "k3",
+     "olay": "Laiklik ilkesi 1739'un hangi maddesindedir?",
+     "soru": "",
+     "dogru": "Md. 12",
+     "yanlis": "Md. 14",
+     "dogruSolda": false,
+     "tabela": "Md. 12",
+     "aciklama": "Laiklik md. 12'dedir.",
+     "yanlisNeden": "Md. 14 planlılıktır."
+    },
+    {
+     "id": "k4",
+     "olay": "Bilimsellik ilkesi hangi maddededir?",
+     "soru": "",
+     "dogru": "Md. 13",
+     "yanlis": "Md. 12",
+     "dogruSolda": true,
+     "tabela": "Md. 13",
+     "aciklama": "Bilimsellik md. 13'tedir.",
+     "yanlisNeden": "Md. 12 laikliktir."
+    },
+    {
+     "id": "k5",
+     "olay": "Planlılık ilkesi hangi maddededir?",
+     "soru": "",
+     "dogru": "Md. 14",
+     "yanlis": "Md. 13",
+     "dogruSolda": false,
+     "tabela": "Md. 14",
+     "aciklama": "Planlılık md. 14'tedir.",
+     "yanlisNeden": "Md. 13 bilimselliktir."
+    }
+   ]
+  },
+  {
+   "id": "bir",
+   "ad": "İlkeler yolu (1-7)",
+   "alt": "Genellikten Atatürk milliyetçiliğine",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "b1",
+     "olay": "Eğitimde hiçbir aileye veya zümreye imtiyaz tanınmaması hangi ilkedir?",
      "soru": "",
      "dogru": "Genellik ve eşitlik",
-     "yanlis": "Demokrasi eğitimi",
+     "yanlis": "Fırsat ve imkân eşitliği",
      "dogruSolda": true,
      "tabela": "Genellik ve eşitlik",
-     "aciklama": "Ayrım gözetmeden herkese açık olma ve imtiyaz tanınmaması genellik ve eşitlik ilkesidir.",
-     "yanlisNeden": "Demokrasi eğitimi demokratik bilinç kazandırmaktır.",
+     "aciklama": "İmtiyaz yasağı genellik ve eşitliktir.",
+     "yanlisNeden": "Fırsat eşitliği burs ve destektir.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** 1739 sayılı Kanunun on dört temel ilkesi, eğitimin nasıl yürütüleceğini belirler.",
-      "**On Dört Temel İlke**\n\n• **Genellik ve eşitlik**: Eğitim kurumları **dil, ırk, cinsiyet, engellilik ve din ayırımı gözetilmeksizin** herkese açıktır. Eğitimde **hiçbir kişiye, aileye, zümreye veya sınıfa imtiyaz** tanınamaz\n• **Ferdin ve toplumun ihtiyaçları**: Eğitim hizmetleri bireyin istek ve yetenekleri ile toplumun ihtiyaçlarına göre düzenlenir"
+      "• **Genellik ve eşitlik:** eğitim kurumları **dil, ırk, cinsiyet, engellilik ve din ayırımı gözetilmeksizin** herkese açıktır; **hiçbir kişiye, aileye, zümreye veya sınıfa imtiyaz** tanınamaz.\n• **Ferdin ve toplumun ihtiyaçları:** eğitim, bireyin istek ve yetenekleri ile toplumun ihtiyaçlarına göre düzenlenir.\n• **Yöneltme:** bireyler ilgi, istidat ve kabiliyetleri ölçüsünde programlara veya okullara **yöneltilir**; aracı **rehberlik hizmetleri** ve objektif ölçme-değerlendirmedir.\n• **Eğitim hakkı:** ilköğretim her Türk vatandaşının hakkıdır; sonraki kurumlardan **ilgi, istidat ve kabiliyetleri ölçüsünde** yararlanılır.",
+      "• **Fırsat ve imkân eşitliği:** kadın ve erkek herkese fırsat eşitliği; **maddi imkândan yoksun başarılı öğrencilere** **parasız yatılılık, burs, kredi**; **özel eğitime ve korunmaya muhtaç** çocuklar için özel tedbirler.\n• **Süreklilik:** genel ve meslekî eğitimin **hayat boyu** sürmesi.\n• **Atatürk inkılap ve ilkeleri ve Atatürk milliyetçiliği:** sistem bu ilkeler doğrultusunda; **millî ahlak ve kültürün** korunması ve öğretilmesi."
      ]
     },
     {
-     "id": "q01",
-     "olay": "Bir ortaokulda rehber öğretmen, öğrencileri ilgi, yetenek ve kabiliyetleri ölçüsünde farklı lise türlerine yönlendirmek için çalışmalar yapmaktadır.",
-     "soru": "Bu çalışmalar 1739 sayılı Millî Eğitim Temel Kanunu'nda yer alan temel ilkelerden hangisiyle ilgilidir?",
-     "dogru": "Yöneltme",
-     "yanlis": "Planlılık",
-     "dogruSolda": false,
-     "tabela": "Yöneltme",
-     "aciklama": "Yöneltme ilkesi, öğrencinin ilgi ve yeteneklerine göre programa ve okula yönlendirilmesidir.",
-     "yanlisNeden": "Planlılık eğitimin kalkınma hedeflerine göre planlanmasıdır.",
-     "anlat": [
-      "**On Dört Temel İlke**\n\n• **Yöneltme**: Bireyler ilgi, istidat ve kabiliyetleri ölçüsünde çeşitli programlara veya okullara **yöneltilerek** yetiştirilir; yöneltmede **rehberlik hizmetlerinden** ve objektif ölçme-değerlendirmeden yararlanılır\n• **Eğitim hakkı**: İlköğretim görmek her Türk vatandaşının hakkıdır; ilköğretimden sonraki kurumlardan vatandaşlar **ilgi, istidat ve kabiliyetleri ölçüsünde** yararlanır"
-     ]
-    },
-    {
-     "id": "q14",
-     "olay": "Bireylerin ilgi, istidat ve kabiliyetleri ölçüsünde çeşitli programlara ya da okullara yönlendirilerek yetiştirilmesi, 1739 sayılı Millî Eğitim Temel Kanunu'nda yer alan ilkelerden hangisiyle ilgilidir?",
+     "id": "b2",
+     "olay": "Öğrencilerin rehberlikle ilgi ve yeteneklerine göre programlara yönlendirilmesi hangi ilkedir?",
      "soru": "",
      "dogru": "Yöneltme",
-     "yanlis": "Planlılık",
+     "yanlis": "Eğitim hakkı",
      "dogruSolda": false,
      "tabela": "Yöneltme",
-     "aciklama": "Yöneltmenin aracı rehberlik ve objektif ölçme-değerlendirmedir."
+     "aciklama": "Yönlendirme yöneltmedir.",
+     "yanlisNeden": "Eğitim hakkı ilköğretim hakkıdır."
     },
     {
-     "id": "q02",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'na göre maddi imkânlardan yoksun başarılı öğrencilere parasız yatılılık, burs ve kredi sağlanması aşağıdaki temel ilkelerden hangisinin gereğidir?",
+     "id": "b3",
+     "olay": "Yöneltme ilkesinin aracı nedir?",
      "soru": "",
-     "dogru": "Fırsat ve imkân eşitliği",
-     "yanlis": "Genellik ve eşitlik",
+     "dogru": "Rehberlik ve objektif ölçme-değerlendirme",
+     "yanlis": "Okul-aile birliği",
      "dogruSolda": true,
-     "tabela": "Fırsat ve imkân eşitliği",
-     "aciklama": "Burs, kredi ve parasız yatılılık fırsat ve imkân eşitliği ilkesinde sayılır. Genellik ve eşitlik ise eğitim kurumlarının ayrım gözetmeksizin herkese açık olmasıdır.",
-     "yanlisNeden": "Genellik ve eşitlik herkese açıklıktır.",
-     "anlat": [
-      "**On Dört Temel İlke**\n\n• **Fırsat ve imkân eşitliği**: Kadın ve erkek herkese fırsat ve imkân eşitliği; **maddi imkânlardan yoksun başarılı öğrencilere** parasız yatılılık, burs, kredi; **özel eğitime ve korunmaya muhtaç** çocuklar için özel tedbirler\n• **Süreklilik**: Bireylerin genel ve meslekî eğitimlerinin **hayat boyu** devam etmesi"
-     ]
+     "tabela": "Rehberlik ve objektif",
+     "aciklama": "Yöneltmenin aracı rehberliktir.",
+     "yanlisNeden": "OAB iş birliği aracıdır."
     },
     {
-     "id": "q03",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'nda yer alan \"Fertlerin genel ve meslekî eğitimlerinin hayat boyu devam etmesi esastır.\" hükmü aşağıdaki temel ilkelerden hangisini ifade eder?",
+     "id": "b4",
+     "olay": "Başarılı ama maddi imkânı olmayan öğrencilere burs verilmesi hangi ilkedir?",
      "soru": "",
-     "dogru": "Süreklilik",
-     "yanlis": "Planlılık",
-     "dogruSolda": true,
-     "tabela": "Süreklilik",
-     "aciklama": "Hayat boyu devam etme süreklilik ilkesidir. Her yerde eğitim ilkesi, eğitimin okul dışındaki yerlerde de yapılmasını anlatır.",
-     "yanlisNeden": "Planlılık kalkınma planlarıyla ilgilidir."
-    },
-    {
-     "id": "q09",
-     "olay": "\"Maddi imkânlardan yoksun başarılı öğrencilerin en yüksek eğitim kademelerine kadar öğrenim görmelerini sağlamak amacıyla parasız yatılılık, burs, kredi ve başka yollarla gerekli yardımlar yapılır.\"",
-     "soru": "1739 sayılı Millî Eğitim Temel Kanunu'nda yer alan bu hüküm aşağıdaki ilkelerden hangisinin gereğidir?",
      "dogru": "Fırsat ve imkân eşitliği",
      "yanlis": "Genellik ve eşitlik",
      "dogruSolda": false,
      "tabela": "Fırsat ve imkân eşitliği",
-     "aciklama": "\"Eşitlik\" sözcüğü genellik ve eşitliği çağrıştırır. Ayrım gözetmemek genellik ve eşitliktir; imkânı olmayan başarılıya destek fırsat ve imkân eşitliğidir.",
-     "yanlisNeden": "Ortak kelime tuzağı: \"Eşitlik\" kelimesi ortak; genellik ve eşitlik ayrım gözetmemeyi anlatır."
-    }
-   ]
-  },
-  {
-   "id": "y2",
-   "ad": "2. On Dört Temel İlke (2)",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q10",
-     "olay": "Bir halk eğitim merkezi müdürü, yetişkinlere yönelik meslek edindirme ve kişisel gelişim kurslarının sayısını artırmayı planlamaktadır.",
-     "soru": "Gençlerin eğitimi yanında yetişkinlerin sürekli eğitimini sağlamak için gerekli tedbirlerin alınması, 1739 sayılı Kanun'daki ilkelerden hangisinin kapsamındadır?",
-     "dogru": "Süreklilik",
-     "yanlis": "Planlılık",
-     "dogruSolda": true,
-     "tabela": "Süreklilik",
-     "aciklama": "Yetişkin eğitimi okul dışında da olduğu için her yerde eğitim seçilir. Vurgu zamandadır, hayat boyu eğitimdir; bu süreklilik ilkesidir.",
-     "yanlisNeden": "Yakın kavram: Planlılık kalkınma ve istihdamla ilgilidir."
+     "aciklama": "Burs ve yatılılık fırsat eşitliğidir.",
+     "yanlisNeden": "Genellik herkese açıklıktır."
     },
     {
-     "id": "q17",
-     "olay": "Bir öğrencinin genel ve meslekî eğitiminin hayat boyu devam etmesini öngören 1739 sayılı Kanun ilkesi hangisidir?",
+     "id": "b5",
+     "olay": "Eğitimin hayat boyu sürmesi hangi ilkedir?",
      "soru": "",
      "dogru": "Süreklilik",
-     "yanlis": "Planlılık",
-     "dogruSolda": false,
+     "yanlis": "Her yerde eğitim",
+     "dogruSolda": true,
      "tabela": "Süreklilik",
-     "aciklama": "Bireylerin genel ve meslekî eğitimlerinin hayat boyu devam etmesi süreklilik ilkesidir."
+     "aciklama": "Hayat boyu süreklilik ilkesidir.",
+     "yanlisNeden": "Her yerde eğitim mekânla ilgilidir."
     },
     {
-     "id": "q11",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'ndaki demokrasi eğitimi ilkesine göre eğitim kurumlarında hangisine hiçbir şekilde izin verilmez?",
+     "id": "b6",
+     "olay": "İlköğretim görmenin her Türk vatandaşının hakkı olması hangi ilkedir?",
      "soru": "",
-     "dogru": "Siyasi ve ideolojik telkin yapılmasına ve günlük siyasi olaylarla ilgili tartışmalara karışılmasına",
-     "yanlis": "Demokrasi bilinci kazandırılmasına yönelik etkinliklere",
-     "dogruSolda": true,
-     "tabela": "On Dört Temel İlke",
-     "aciklama": "Demokrasi eğitimi her türlü tartışmaya kapı açıyor sanılır. Kanun demokrasi bilincini ister ama okullarda siyasi ve ideolojik telkini ve günlük siyasi olaylara karışılmasını yasaklar.",
-     "yanlisNeden": "Doğru bilgi: Demokrasi bilinci ilkenin amacıdır.",
-     "anlat": [
-      "**On Dört Temel İlke**\n\n• **Atatürk inkılap ve ilkeleri ve Atatürk milliyetçiliği**: Eğitim sistemi bu ilkeler doğrultusunda düzenlenir; millî ahlak ve kültürün korunması, geliştirilmesi ve öğretilmesine önem verilir\n• **Demokrasi eğitimi**: Güçlü ve istikrarlı, hür ve demokratik toplum düzeni için demokrasi bilinci; ancak eğitim kurumlarında **siyasi ve ideolojik telkinlere** ve günlük siyasi olaylara ve tartışmalara **karışılmasına izin verilmez**"
-     ]
-    },
-    {
-     "id": "q12",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'na göre eğitimin, kalkınma hedeflerine uygun olarak eğitim-insangücü-istihdam ilişkisi gözetilerek ve meslekî ve teknik eğitime ağırlık verilerek düzenlenmesi aşağıdaki ilkelerden hangisidir?",
-     "soru": "",
-     "dogru": "Planlılık",
-     "yanlis": "Yöneltme",
-     "dogruSolda": true,
-     "tabela": "Planlılık",
-     "aciklama": "\"Toplumun ihtiyaçları\" ifadesi yanıltır. Kalkınma, istihdam ve mesleki teknik eğitime ağırlık planlılık ilkesinin tanımıdır.",
-     "yanlisNeden": "Yakın kavram: \"Mesleki eğitim\" yönlendirmeyi çağrıştırır.",
-     "anlat": [
-      "**On Dört Temel İlke**\n\n• **Laiklik**: Türk millî eğitiminde laiklik esastır. **Din kültürü ve ahlak öğretimi** ilk ve ortaöğretimde **zorunlu dersler** arasında yer alır\n• **Bilimsellik**: Ders programları, eğitim metot ve araç-gereçleri **bilimsel ve teknolojik esaslara** dayanarak sürekli geliştirilir\n• **Planlılık**: Eğitim, ekonomik, sosyal ve kültürel kalkınma hedeflerine uygun olarak **planlı** biçimde gerçekleştirilir"
-     ]
-    },
-    {
-     "id": "q13",
-     "olay": "Din kültürü ve ahlak öğretiminin ilköğretim okulları ile lise ve dengi okullarda okutulan zorunlu dersler arasında yer alması, 1739 sayılı Millî Eğitim Temel Kanunu'nda aşağıdaki ilkelerden hangisinin maddesinde düzenlenmiştir?",
-     "soru": "",
-     "dogru": "Laiklik",
-     "yanlis": "Bilimsellik",
+     "dogru": "Eğitim hakkı",
+     "yanlis": "Genellik ve eşitlik",
      "dogruSolda": false,
-     "tabela": "Laiklik",
-     "aciklama": "Zorunlu din dersi laiklikle çelişiyor gibi görünür. Kanun bu hükmü laiklik ilkesinin (md. 12) içinde düzenler.",
-     "yanlisNeden": "Ters çağrışım: Din dersi bilimsellikle karşıt düşünülerek elenir ya da karıştırılır."
+     "tabela": "Eğitim hakkı",
+     "aciklama": "Bu eğitim hakkı ilkesidir.",
+     "yanlisNeden": "Genellik ayrımsızlıktır."
     },
     {
-     "id": "q16",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'na göre ders programları, eğitim metot ve araç-gereçlerinin bilimsel ve teknolojik esaslara dayanarak sürekli geliştirilmesi aşağıdaki ilkelerden hangisinin gereğidir?",
+     "id": "b7",
+     "olay": "Eğitim hizmetlerinin bireyin istekleri ve toplumun ihtiyaçlarına göre düzenlenmesi hangi ilkedir?",
      "soru": "",
-     "dogru": "Bilimsellik",
+     "dogru": "Ferdin ve toplumun ihtiyaçları",
+     "yanlis": "Planlılık",
+     "dogruSolda": true,
+     "tabela": "Ferdin ve toplumun",
+     "aciklama": "Bu ferdin ve toplumun ihtiyaçlarıdır.",
+     "yanlisNeden": "Planlılık kalkınma hedefleridir."
+    },
+    {
+     "id": "b8",
+     "olay": "Korunmaya muhtaç çocuklar için özel tedbirler hangi ilkededir?",
+     "soru": "",
+     "dogru": "Fırsat ve imkân eşitliği",
      "yanlis": "Süreklilik",
      "dogruSolda": false,
-     "tabela": "Bilimsellik",
-     "aciklama": "Bilimsellik programların bilimsel ve teknolojik esaslarla geliştirilmesidir. Planlılık kalkınma hedeflerine uygunluk, süreklilik hayat boyu eğitimdir."
+     "tabela": "Fırsat ve imkân eşitliği",
+     "aciklama": "Bu tedbirler fırsat eşitliğindedir.",
+     "yanlisNeden": "Süreklilik hayat boyu öğrenmedir."
+    },
+    {
+     "id": "b9",
+     "olay": "Millî ahlak ve kültürün korunması hangi ilkenin içindedir?",
+     "soru": "",
+     "dogru": "Atatürk inkılap ve ilkeleri ve Atatürk milliyetçiliği",
+     "yanlis": "Demokrasi eğitimi",
+     "dogruSolda": true,
+     "tabela": "Atatürk inkılap ve ilkeleri",
+     "aciklama": "Millî ahlak bu ilkededir.",
+     "yanlisNeden": "Demokrasi eğitimi hür toplum bilincidir."
+    },
+    {
+     "id": "b10",
+     "olay": "Engellilik nedeniyle okula kabul edilmemek hangi ilkeye aykırıdır?",
+     "soru": "",
+     "dogru": "Genellik ve eşitlik",
+     "yanlis": "Planlılık",
+     "dogruSolda": true,
+     "tabela": "Genellik ve eşitlik",
+     "aciklama": "Ayrımsızlık genellik ve eşitliktir.",
+     "yanlisNeden": "Planlılık değildir."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. On Dört Temel İlke (3)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "iki",
+   "ad": "İlkeler yolu (8-14)",
+   "alt": "Demokrasiden her yerde eğitime",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q05",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'na göre karma eğitim ilkesiyle ilgili hangisi doğrudur?",
+     "id": "i1",
+     "olay": "Okulda öğretmenin siyasi propaganda yapması hangi ilkeye aykırıdır?",
      "soru": "",
-     "dogru": "Bazı okullar yalnız kız veya erkek öğrencilere ayrılabilir",
-     "yanlis": "Karma eğitim yalnız özel okullarda uygulanır",
+     "dogru": "Demokrasi eğitimi",
+     "yanlis": "Laiklik",
      "dogruSolda": false,
-     "tabela": "On Dört Temel İlke",
-     "aciklama": "Kanun karma eğitimi esas alır ama eğitimin türüne, imkân ve zorunluluklara göre istisna tanır.",
-     "yanlisNeden": "Yalnız özel okullara özgü değildir.",
+     "tabela": "Demokrasi eğitimi",
+     "aciklama": "Siyasi telkin yasağı demokrasi eğitimindedir.",
+     "yanlisNeden": "Laiklik din ile devlet ayrımıdır.",
      "anlat": [
-      "**On Dört Temel İlke**\n\n• **Karma eğitim**: Okullarda **kız ve erkek öğrenciler birlikte** eğitim görür; ancak eğitim türü, imkân ve zorunluluklara göre bazı okullar **yalnız kız veya yalnız erkek** öğrencilere ayrılabilir\n• **Okul ile ailenin iş birliği**: Okul ile aile arasında iş birliği sağlanır; bu amaçla okullarda **okul-aile birlikleri** kurulur"
+      "• **Demokrasi eğitimi:** hür ve demokratik toplum için demokrasi bilinci; ama okulda **siyasi ve ideolojik telkinlere** ve günlük siyasi tartışmalara **izin verilmez**.\n• **Laiklik:** esastır. **Din kültürü ve ahlak öğretimi** ilk ve ortaöğretimde **zorunlu derstir**.\n• **Bilimsellik:** programlar, metotlar ve araç-gereçler **bilimsel ve teknolojik esaslara** göre sürekli geliştirilir.\n• **Planlılık:** eğitim ekonomik, sosyal ve kültürel **kalkınma hedeflerine** uygun **planlı** gerçekleştirilir.",
+      "• **Karma eğitim:** **kız ve erkek birlikte**; ama imkân ve zorunluluklara göre bazı okullar **yalnız kız veya yalnız erkek** olabilir.\n• **Okul ile ailenin iş birliği:** bu amaçla okullarda **okul-aile birlikleri** kurulur.\n• **Her yerde eğitim:** amaçlar için **yalnız okullarda değil**, her yerde, her ortamda çalışılır."
      ]
     },
     {
-     "id": "q04",
-     "olay": "\"Millî eğitimin amaçlarının gerçekleşmesi için yalnız okullarda değil, evde, çevrede, iş yerlerinde ve her yerde eğitim yapılır.\"",
-     "soru": "1739 sayılı Millî Eğitim Temel Kanunu'nda yer alan bu ifade aşağıdaki ilkelerden hangisini anlatır?",
+     "id": "i2",
+     "olay": "Din kültürü ve ahlak bilgisi dersinin zorunlu olması hangi ilkede yer alır?",
+     "soru": "",
+     "dogru": "Laiklik",
+     "yanlis": "Demokrasi eğitimi",
+     "dogruSolda": true,
+     "tabela": "Laiklik",
+     "aciklama": "Zorunlu din kültürü laiklik ilkesinde yazılıdır.",
+     "yanlisNeden": "Demokrasi eğitimi değildir."
+    },
+    {
+     "id": "i3",
+     "olay": "Ders programlarının bilimsel ve teknolojik esaslara göre geliştirilmesi hangi ilkedir?",
+     "soru": "",
+     "dogru": "Bilimsellik",
+     "yanlis": "Planlılık",
+     "dogruSolda": false,
+     "tabela": "Bilimsellik",
+     "aciklama": "Bu bilimselliktir.",
+     "yanlisNeden": "Planlılık kalkınmaya uygunluktur."
+    },
+    {
+     "id": "i4",
+     "olay": "Eğitimin kalkınma hedeflerine uygun yapılması hangi ilkedir?",
+     "soru": "",
+     "dogru": "Planlılık",
+     "yanlis": "Bilimsellik",
+     "dogruSolda": true,
+     "tabela": "Planlılık",
+     "aciklama": "Kalkınmaya uygunluk planlılıktır.",
+     "yanlisNeden": "Bilimsellik bilimsel esastır."
+    },
+    {
+     "id": "i5",
+     "olay": "Kız ve erkek öğrencilerin birlikte eğitim görmesi hangi ilkedir?",
+     "soru": "",
+     "dogru": "Karma eğitim",
+     "yanlis": "Genellik ve eşitlik",
+     "dogruSolda": false,
+     "tabela": "Karma eğitim",
+     "aciklama": "Bu karma eğitimdir.",
+     "yanlisNeden": "Genellik ayrımsızlıktır."
+    },
+    {
+     "id": "i6",
+     "olay": "Karma eğitimin istisnası nedir?",
+     "soru": "",
+     "dogru": "Bazı okulların yalnız kız veya yalnız erkek olabilmesi",
+     "yanlis": "İstisnası yoktur",
+     "dogruSolda": true,
+     "tabela": "Bazı okulların yalnız kız",
+     "aciklama": "Tek cinsiyetli okul istisnadır.",
+     "yanlisNeden": "İstisna vardır."
+    },
+    {
+     "id": "i7",
+     "olay": "Okul-aile birlikleri hangi ilkenin kurumsal aracıdır?",
+     "soru": "",
+     "dogru": "Okul ile ailenin iş birliği",
+     "yanlis": "Her yerde eğitim",
+     "dogruSolda": false,
+     "tabela": "Okul ile ailenin iş birliği",
+     "aciklama": "OAB iş birliği ilkesinin aracıdır.",
+     "yanlisNeden": "Her yerde eğitim mekândır."
+    },
+    {
+     "id": "i8",
+     "olay": "Eğitim amaçları için yalnız okullarda değil her ortamda çalışılması hangi ilkedir?",
+     "soru": "",
      "dogru": "Her yerde eğitim",
      "yanlis": "Süreklilik",
      "dogruSolda": true,
      "tabela": "Her yerde eğitim",
-     "aciklama": "Eğitimin mekânla sınırlı olmaması her yerde eğitim ilkesidir.",
-     "yanlisNeden": "Süreklilik zamanı anlatır.",
-     "anlat": [
-      "**On Dört Temel İlke**\n\n• **Her yerde eğitim**: Millî eğitimin amaçlarının gerçekleşmesine **yalnız okullarda değil**, her yerde, her ortamda çalışılır"
-     ]
+     "aciklama": "Bu her yerde eğitimdir.",
+     "yanlisNeden": "Süreklilik zamanla ilgilidir."
     },
     {
-     "id": "q18",
-     "olay": "1739 sayılı Kanun'daki temel ilkeler arasında hangisi yer almaz?",
+     "id": "i9",
+     "olay": "Okulda günlük siyasi tartışmalara karışılması hakkında ne denir?",
      "soru": "",
-     "dogru": "Ücretli eğitim",
-     "yanlis": "Her yerde eğitim",
-     "dogruSolda": true,
-     "tabela": "Ücretli eğitim",
-     "aciklama": "Ücretli eğitim bir temel ilke değildir; genellik ve eşitlik, yöneltme, karma eğitim ve her yerde eğitim temel ilkelerdendir."
-    },
-    {
-     "id": "q08",
-     "olay": "I. Okul ile ailenin iş birliği\nII. Süreklilik\nIII. Yerinden yönetim\nIV. Demokrasi eğitimi",
-     "soru": "Yukarıdakilerden hangileri 1739 sayılı Millî Eğitim Temel Kanunu'nda sayılan temel ilkelerdendir?",
-     "dogru": "I, II ve IV",
-     "yanlis": "II, III ve IV",
-     "dogruSolda": true,
-     "tabela": "On Dört Temel İlke",
-     "aciklama": "Okul ile ailenin işbirliği (md. 16), süreklilik (md. 9) ve demokrasi eğitimi (md. 11) temel ilkelerdendir. Yerinden yönetim bir temel ilke değildir.",
-     "yanlisNeden": "III ilke değildir.",
-     "anlat": [
-      "**On Dört Temel İlke**\n\n**Sık sorulan ayrıntılar** **Yöneltme** ilkesinin aracı **rehberlik** ve objektif ölçme-değerlendirmedir. **Demokrasi eğitimi** ilkesi okulda **siyasi ve ideolojik telkini yasaklar**. **Karma eğitim** kuraldır; istisnası tek cinsiyetli okullardır. **Okul-aile birliği**, \"okul ile ailenin iş birliği\" ilkesinin kurumsal aracıdır."
-     ]
-    },
-    {
-     "id": "q15",
-     "olay": "Okullarda siyasi ve ideolojik telkine izin verilmemesi, 1739 sayılı Millî Eğitim Temel Kanunu'nda yer alan ilkelerden hangisinin kapsamındadır?",
-     "soru": "",
-     "dogru": "Demokrasi eğitimi",
-     "yanlis": "Her yerde eğitim",
+     "dogru": "İzin verilmez",
+     "yanlis": "Demokrasi gereği teşvik edilir",
      "dogruSolda": false,
-     "tabela": "Demokrasi eğitimi",
-     "aciklama": "Siyasi telkin yasağı demokrasi eğitimi ilkesindedir."
-    },
-    {
-     "id": "q07",
-     "olay": "1739 sayılı Millî Eğitim Temel Kanunu'nda Türk millî eğitiminin dayandığı temel ilkeler sayılmıştır.",
-     "soru": "Hangisi bu ilkelerden biri değildir?",
-     "dogru": "Merkeziyetçilik",
-     "yanlis": "Karma eğitim",
-     "dogruSolda": false,
-     "tabela": "Merkeziyetçilik",
-     "aciklama": "Merkeziyetçilik temel ilkeler arasında yoktur. Bilimsellik (md. 13), planlılık (md. 14) ve laiklik (md. 12) ilkeler arasındadır.",
-     "yanlisNeden": "Karma eğitim ilkedir.",
-     "anlat": [
-      "**On Dört Temel İlke**\n\n**Temel ilkeler listesinde olmayan:** **Merkeziyetçilik** 1739'un temel ilkeleri arasında yoktur. Laiklik (md. 12), bilimsellik (md. 13), planlılık (md. 14) ilkeler arasındadır."
-     ]
+     "tabela": "İzin verilmez",
+     "aciklama": "Günlük siyasi tartışmalara izin yoktur.",
+     "yanlisNeden": "Teşvik tuzaktır."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Bir öğrenci, ilgisine göre rehberlik servisinin önerisiyle Anadolu lisesi yerine meslek lisesine yönlendirildi.",
+   "soru": "Hangi ilke uygulanmıştır?",
+   "dogru": "Yöneltme",
+   "yanlis": "Fırsat ve imkân eşitliği",
+   "dogruSolda": true,
+   "tabela": "Yöneltme",
+   "aciklama": "Rehberlikle yönlendirme yöneltmedir.",
+   "yanlisNeden": "Fırsat eşitliği maddi destektir."
+  },
+  {
+   "id": "x2",
+   "olay": "Okul müdürü, akşamları okul spor salonunu mahalle halkının eğitim kurslarına açtı.",
+   "soru": "Hangi ilkeye uygundur?",
+   "dogru": "Her yerde eğitim",
+   "yanlis": "Karma eğitim",
+   "dogruSolda": false,
+   "tabela": "Her yerde eğitim",
+   "aciklama": "Eğitimin okul dışına taşması her yerde eğitimdir.",
+   "yanlisNeden": "Karma eğitim kız-erkek birlikteliğidir."
+  },
+  {
+   "id": "x3",
+   "olay": "Bir okulda veli çocuğunu belediye başkanının yakını olduğu için öncelikli kaydettirmek istiyor.",
+   "soru": "Hangi ilke engeller?",
+   "dogru": "Genellik ve eşitlik (imtiyaz yasağı)",
+   "yanlis": "Süreklilik",
+   "dogruSolda": true,
+   "tabela": "Genellik ve eşitlik",
+   "aciklama": "Kimseye imtiyaz tanınmaz.",
+   "yanlisNeden": "Süreklilik değildir."
+  },
+  {
+   "id": "x4",
+   "olay": "Bir yetişkin 45 yaşında meslek edindirme kursuna başladı.",
+   "soru": "Hangi ilkeye uygundur?",
+   "dogru": "Süreklilik",
+   "yanlis": "Yöneltme",
+   "dogruSolda": false,
+   "tabela": "Süreklilik",
+   "aciklama": "Hayat boyu öğrenme sürekliliktir.",
+   "yanlisNeden": "Yöneltme okul yönlendirmesidir."
+  },
   {
    "id": "e-1dv16mp",
    "olay": "\"Eğitim kurumları dil, ırk, cinsiyet, din ayırımı gözetmeksizin herkese açıktır.\" Hangi ilke?",

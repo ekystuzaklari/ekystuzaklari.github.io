@@ -1,252 +1,539 @@
 {
  "konu": "mev-b19",
  "ad": "Yasama",
- "alt": "11 anlatım, 18 çatal.",
+ "alt": "1982 Anayasası yasama: TBMM'nin yapısı, sayılar, milletvekilliği, görev ve yetkiler, denetim yolları, çalışma düzeni.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. TBMM'nin Yapısı",
-   "alt": "Milletvekilliği, TBMM'nin Görev ve Yetkileri",
+   "id": "kisa",
+   "ad": "Kısa yol: 600, 360, 200, 151",
+   "alt": "TBMM sayıları",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "1982 Anayasası'na göre Türkiye Büyük Millet Meclisinin üye sayısı ve milletvekili seçilme yaşı hangisinde doğru olarak verilmiştir?",
+     "id": "k1",
+     "olay": "TBMM kaç milletvekilinden oluşur?",
      "soru": "",
-     "dogru": "600 üye, 18 yaş",
-     "yanlis": "600 üye, 25 yaş",
+     "dogru": "600",
+     "yanlis": "550",
      "dogruSolda": true,
-     "tabela": "600 üye, 18 yaş",
-     "aciklama": "TBMM 600 milletvekilinden oluşur; on sekiz yaşını dolduran her Türk milletvekili seçilebilir.",
-     "yanlisNeden": "Üye sayısı doğru, yaş yanlış.",
+     "tabela": "600",
+     "aciklama": "TBMM 600 üyedir.",
+     "yanlisNeden": "550 eski sayıdır.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Yasama yetkisi TBMM'ye aittir ve devredilemez; sayılar (200, 151, 360) ve süreler bu bölümden sorulur.",
-      "**TBMM'nin Yapısı**\n\n• **Üye sayısı**: **600** milletvekili\n• **Seçilme yaşı**: **18**; en az **ilköğretim** mezunu olmak\n• **Seçim dönemi**: **Beş yılda bir**; TBMM ve Cumhurbaşkanı seçimleri **aynı gün** yapılır\n• **Seçimlerin yenilenmesi**: TBMM **beşte üç (360)** çoğunlukla karar verebilir; Cumhurbaşkanı da karar verebilir. Her iki durumda da **TBMM ve Cumhurbaşkanı seçimleri birlikte** yenilenir"
+      "**Yasama yetkisi TBMM'ye aittir ve devredilemez**; sayılar (**200, 151, 360**) ve süreler bu bölümden sorulur.\n\n• **Üye sayısı:** **600** milletvekili.\n• **Seçilme yaşı:** **18**; en az **ilköğretim** mezunu.\n• **Seçim:** **beş yılda bir**; TBMM ve Cumhurbaşkanı seçimleri **aynı gün**.\n• **Seçimlerin yenilenmesi:** TBMM **beşte üç (360)** ile; Cumhurbaşkanı da karar verebilir. Her iki durumda **ikisi birlikte** yenilenir.\n• **Toplantı yeter sayısı:** **üçte bir (200)**.\n• **Karar yeter sayısı:** katılanların **salt çoğunluğu**; ama **dörtte birin bir fazlasından (151)** az olamaz."
      ]
     },
     {
-     "id": "q13",
-     "olay": "1982 Anayasası'na göre Cumhurbaşkanlığı makamının herhangi bir nedenle boşalması hâlinde hangisi yapılır?",
+     "id": "k2",
+     "olay": "Milletvekili seçilme yaşı kaçtır?",
      "soru": "",
-     "dogru": "Kırk beş gün içinde Cumhurbaşkanı seçimi yapılır; yenisi seçilene kadar Cumhurbaşkanı yardımcısı vekâlet eder.",
-     "yanlis": "Danıştay Başkanı vekâlet eder ve bir yıl içinde seçim yapılır.",
-     "dogruSolda": true,
-     "tabela": "TBMM'nin Yapısı",
-     "aciklama": "Makam boşalınca kırk beş gün içinde Cumhurbaşkanı seçimi yapılır; yenisi seçilene kadar Cumhurbaşkanı yardımcısı vekâlet eder.",
-     "yanlisNeden": "Danıştay Başkanı vekâlet etmez."
-    },
-    {
-     "id": "q21",
-     "olay": "1982 Anayasası'na göre TBMM'nin seçimlerin yenilenmesine karar verebilmesi için gereken çoğunluk hangisidir?",
-     "soru": "",
-     "dogru": "Üye tam sayısının beşte üçü",
-     "yanlis": "Üye tam sayısının üçte biri",
+     "dogru": "18",
+     "yanlis": "25",
      "dogruSolda": false,
-     "tabela": "Üye tam sayısının beşte üçü",
-     "aciklama": "TBMM beşte üç (360) çoğunlukla seçimlerin yenilenmesine karar verebilir; bu durumda TBMM ve Cumhurbaşkanı seçimleri birlikte yenilenir."
+     "tabela": "18",
+     "aciklama": "Seçilme yaşı 18'dir.",
+     "yanlisNeden": "25 eski düzendir."
     },
     {
-     "id": "q15",
-     "olay": "1982 Anayasası'na göre Türkiye Büyük Millet Meclisinde karar yeter sayısı, hiçbir şekilde üye tam sayısının dörtte birinin bir fazlasından az olamaz.",
-     "soru": "Buna göre TBMM'de karar yeter sayısının alt sınırı hangisidir?",
+     "id": "k3",
+     "olay": "Milletvekili adayı en az hangi öğrenimi bitirmiş olmalıdır?",
+     "soru": "",
+     "dogru": "İlköğretim",
+     "yanlis": "Lise",
+     "dogruSolda": true,
+     "tabela": "İlköğretim",
+     "aciklama": "Şart ilköğretimdir.",
+     "yanlisNeden": "Lise değildir."
+    },
+    {
+     "id": "k4",
+     "olay": "TBMM seçimleri kaç yılda bir yapılır?",
+     "soru": "",
+     "dogru": "Beş",
+     "yanlis": "Dört",
+     "dogruSolda": false,
+     "tabela": "Beş",
+     "aciklama": "Seçim beş yılda birdir.",
+     "yanlisNeden": "Dört eski düzendir."
+    },
+    {
+     "id": "k5",
+     "olay": "TBMM seçimlerin yenilenmesine kaç oyla karar verir?",
+     "soru": "",
+     "dogru": "360 (beşte üç)",
+     "yanlis": "301 (salt çoğunluk)",
+     "dogruSolda": true,
+     "tabela": "360 (beşte üç)",
+     "aciklama": "Yenileme kararı 360'tır.",
+     "yanlisNeden": "301 salt çoğunluktur."
+    },
+    {
+     "id": "k6",
+     "olay": "TBMM toplantı yeter sayısı kaçtır?",
+     "soru": "",
+     "dogru": "200 (üçte bir)",
+     "yanlis": "301",
+     "dogruSolda": false,
+     "tabela": "200 (üçte bir)",
+     "aciklama": "Toplantı yeter sayısı 200'dür.",
+     "yanlisNeden": "301 salt çoğunluktur."
+    },
+    {
+     "id": "k7",
+     "olay": "Karar yeter sayısı en az kaç olmalıdır?",
+     "soru": "",
      "dogru": "151",
      "yanlis": "200",
-     "dogruSolda": false,
+     "dogruSolda": true,
      "tabela": "151",
-     "aciklama": "Karar yeter sayısı katılanların salt çoğunluğudur ama üye tamsayısının dörtte birinin bir fazlasından, yani 151'den az olamaz.",
-     "yanlisNeden": "Başka sayı alındı: 200, toplantı yeter sayısıdır (tamsayının üçte biri).",
-     "anlat": [
-      "**TBMM'nin Yapısı**\n\n• **Toplantı yeter sayısı**: Üye tamsayısının **üçte biri** (200)\n• **Karar yeter sayısı**: Toplantıya katılanların **salt çoğunluğu**; ancak bu sayı üye tamsayısının **dörtte birinin bir fazlasından (151)** az olamaz"
-     ]
+     "aciklama": "Karar sayısı 151'den az olamaz.",
+     "yanlisNeden": "200 toplantı yeter sayısıdır."
     },
     {
-     "id": "q18",
-     "olay": "TBMM'nin toplantı yeter sayısı hangisidir?",
+     "id": "k8",
+     "olay": "Seçimler yenilenirse ne olur?",
      "soru": "",
-     "dogru": "200",
-     "yanlis": "151",
+     "dogru": "TBMM ve Cumhurbaşkanı seçimleri birlikte yenilenir",
+     "yanlis": "Yalnız TBMM seçimi yenilenir",
      "dogruSolda": false,
-     "tabela": "200",
-     "aciklama": "Toplantı yeter sayısı üye tamsayısının üçte biri (200); karar yeter sayısının alt sınırı 151'dir."
-    },
-    {
-     "id": "q12",
-     "olay": "1982 Anayasası'na göre Türkiye Büyük Millet Meclisi genel ve özel af ilanına aşağıdaki çoğunluklardan hangisiyle karar verir?",
-     "soru": "",
-     "dogru": "Üye tam sayısının beşte üçü",
-     "yanlis": "Üye tam sayısının üçte ikisi",
-     "dogruSolda": false,
-     "tabela": "Üye tam sayısının beşte üçü",
-     "aciklama": "TBMM üye tam sayısının beşte üç çoğunluğunun kararı ile genel ve özel af ilanına karar verir.",
-     "yanlisNeden": "Üçte iki gerekmez.",
-     "anlat": [
-      "**Milletvekilliği**\n\n• **Yasama sorumsuzluğu:** Meclis çalışmalarındaki oy ve sözlerinden milletvekili sorumlu tutulamaz.\n• **Yasama dokunulmazlığı:** Seçimden önce veya sonra suç işlediği ileri sürülen milletvekili, Meclisin kararı olmadıkça tutulamaz, sorguya çekilemez, tutuklanamaz ve yargılanamaz; ağır cezayı gerektiren suçüstü hâli ve seçimden önce soruşturmasına başlanmış olmak kaydıyla md. 14 kapsamındaki durumlar saklıdır.",
-      "**TBMM'nin Görev ve Yetkileri**\n\n• **Kanun koymak, değiştirmek ve kaldırmak**; bütçe ve kesin hesap kanun tekliflerini görüşmek ve kabul etmek; para basılmasına ve savaş ilanına karar vermek; milletlerarası antlaşmaların onaylanmasını uygun bulmak; genel ve özel af ilanına (üye tamsayısının **beşte üç** çoğunluğuyla) karar vermek."
-     ]
+     "tabela": "TBMM ve Cumhurbaşkanı",
+     "aciklama": "İkisi birlikte yenilenir.",
+     "yanlisNeden": "Tek başına yenileme yoktur."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. TBMM'nin Görev ve Yetkileri",
-   "alt": "TBMM'nin Bilgi Edinme ve Denetim Yolları",
+   "id": "vekil",
+   "ad": "Milletvekilliği ve görevler yolu",
+   "alt": "Sorumsuzluk, dokunulmazlık, kanun teklifi",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q06",
-     "olay": "1982 Anayasası'na göre Cumhurbaşkanının TBMM'nin kabul ettiği kanunları yayımlama süresi hangisidir?",
+     "id": "v1",
+     "olay": "Milletvekilinin Meclisteki oy ve sözlerinden sorumlu tutulmaması nedir?",
      "soru": "",
-     "dogru": "15",
-     "yanlis": "45",
+     "dogru": "Yasama sorumsuzluğu",
+     "yanlis": "Yasama dokunulmazlığı",
      "dogruSolda": false,
-     "tabela": "15",
-     "aciklama": "Cumhurbaşkanı kanunları on beş gün içinde yayımlar veya gerekçesiyle aynı süre içinde TBMM'ye geri gönderir. Bütçe kanunları geri gönderilemez.",
-     "yanlisNeden": "45 gün Cumhurbaşkanlığı boşaldığında seçim süresidir.",
+     "tabela": "Yasama sorumsuzluğu",
+     "aciklama": "Oy ve söz sorumsuzluktur.",
+     "yanlisNeden": "Dokunulmazlık yargılanmamadır.",
      "anlat": [
-      "**TBMM'nin Görev ve Yetkileri**\n\n• **Kanun teklif etmeye** yalnızca **milletvekilleri** yetkilidir (2017 sonrası \"kanun tasarısı\" kalktı). **Bütçe kanun teklifini** ise **Cumhurbaşkanı** TBMM'ye sunar.\n• **Cumhurbaşkanı**, kanunları TBMM'ce kabulünden itibaren **15 gün** içinde yayımlar veya bir daha görüşülmek üzere geri gönderir. Geri gönderilen kanun aynen kabul edilebilmesi için TBMM'nin **üye tamsayısının salt çoğunluğu** gerekir."
+      "• **Yasama sorumsuzluğu:** Meclis çalışmalarındaki **oy ve sözlerinden** sorumlu tutulamaz.\n• **Yasama dokunulmazlığı:** suç işlediği ileri sürülen milletvekili **Meclis kararı olmadıkça** tutulamaz, sorguya çekilemez, tutuklanamaz, yargılanamaz; **ağır cezalık suçüstü** ve seçimden önce soruşturması başlamış **md. 14** durumları saklıdır.\n• **Md. 81:** milletvekili göreve başlarken **ant içer**.",
+      "**Görev ve yetkiler:** **kanun koymak, değiştirmek, kaldırmak**; **bütçe ve kesin hesap** tekliflerini kabul; **para basılması** ve **savaş ilanı**; **milletlerarası antlaşmaları** uygun bulmak; **genel ve özel af** (**beşte üç** çoğunlukla).\n• **Kanun teklif etmeye** yalnız **milletvekilleri** yetkilidir (2017 sonrası \"kanun tasarısı\" kalktı). **Bütçe kanun teklifini** **Cumhurbaşkanı** sunar.\n• **Cumhurbaşkanı** kanunları kabulden itibaren **15 gün** içinde yayımlar veya **geri gönderir**. Geri gönderilen kanunun aynen kabulü için **üye tamsayısının salt çoğunluğu** gerekir."
      ]
     },
     {
-     "id": "q11",
-     "olay": "Türkiye Büyük Millet Meclisinin kabul ettiği bir kanun, Cumhurbaşkanınca bir daha görüşülmek üzere Meclise geri gönderilmiştir.",
-     "soru": "1982 Anayasası'na göre Meclisin bu kanunu aynen kabul etmesi için gereken çoğunluk hangisidir?",
-     "dogru": "Üye tam sayısının salt çoğunluğu",
-     "yanlis": "Üye tam sayısının beşte üçü",
-     "dogruSolda": true,
-     "tabela": "TBMM'nin Görev ve Yetkileri",
-     "aciklama": "TBMM geri gönderilen kanunu üye tam sayısının salt çoğunluğuyla aynen kabul ederse kanun Cumhurbaşkanınca yayımlanır.",
-     "yanlisNeden": "Beşte üç Anayasa değişikliği ve af için aranır."
-    },
-    {
-     "id": "q14",
-     "olay": "1982 Anayasası'nda 2017 yılında yapılan değişiklikten sonra kanun teklif etmeye yetkili olanlar hangisinde doğru olarak verilmiştir?",
+     "id": "v2",
+     "olay": "Suç işlediği ileri sürülen milletvekilinin Meclis kararı olmadan yargılanamaması nedir?",
      "soru": "",
-     "dogru": "Yalnızca milletvekilleri",
-     "yanlis": "Bakanlar ve milletvekilleri",
+     "dogru": "Yasama dokunulmazlığı",
+     "yanlis": "Yasama sorumsuzluğu",
      "dogruSolda": true,
-     "tabela": "Yalnızca milletvekilleri",
-     "aciklama": "Cumhurbaşkanı yalnızca bütçe kanun teklifini sunar; kanun teklif etme yetkisi yalnız milletvekillerinindir.",
-     "yanlisNeden": "Eski mevzuat: Bakanlar Kurulunun tasarı yetkisi 2017'de kalktı."
+     "tabela": "Yasama dokunulmazlığı",
+     "aciklama": "Yargılanmamak dokunulmazlıktır.",
+     "yanlisNeden": "Sorumsuzluk oy ve sözdür."
     },
     {
-     "id": "q17",
-     "olay": "Türkiye Büyük Millet Meclisi, eğitim alanında yeni düzenlemeler içeren bir kanunu kabul etmiş ve Cumhurbaşkanlığına göndermiştir.",
-     "soru": "1982 Anayasası'na göre Cumhurbaşkanının bu kanunu yayımlama süresi hangisidir?",
+     "id": "v3",
+     "olay": "Dokunulmazlığın uygulanmadığı durum hangisidir?",
+     "soru": "",
+     "dogru": "Ağır cezalık suçüstü",
+     "yanlis": "Her türlü kabahat",
+     "dogruSolda": false,
+     "tabela": "Ağır cezalık suçüstü",
+     "aciklama": "Ağır cezalık suçüstü saklıdır.",
+     "yanlisNeden": "Kabahat istisna değildir."
+    },
+    {
+     "id": "v4",
+     "olay": "Kanun teklif etmeye kim yetkilidir?",
+     "soru": "",
+     "dogru": "Milletvekilleri",
+     "yanlis": "Cumhurbaşkanı",
+     "dogruSolda": true,
+     "tabela": "Milletvekilleri",
+     "aciklama": "Kanun teklifi yalnız milletvekillerinindir.",
+     "yanlisNeden": "Cumhurbaşkanı yalnız bütçe teklifi sunar."
+    },
+    {
+     "id": "v5",
+     "olay": "Bütçe kanun teklifini kim sunar?",
+     "soru": "",
+     "dogru": "Cumhurbaşkanı",
+     "yanlis": "Milletvekilleri",
+     "dogruSolda": false,
+     "tabela": "Cumhurbaşkanı",
+     "aciklama": "Bütçe teklifi Cumhurbaşkanınındır.",
+     "yanlisNeden": "Genel kural istisnasıdır."
+    },
+    {
+     "id": "v6",
+     "olay": "Cumhurbaşkanı kanunları kaç gün içinde yayımlar?",
+     "soru": "",
      "dogru": "15 gün",
-     "yanlis": "10 gün",
+     "yanlis": "30 gün",
      "dogruSolda": true,
      "tabela": "15 gün",
-     "aciklama": "30 gün çeldiricidir; Cumhurbaşkanı kanunları 15 gün içinde yayımlar ya da yeniden görüşülmek üzere geri gönderir.",
-     "yanlisNeden": "Sayı değiştirildi: 10 gün yanlış."
+     "aciklama": "Yayım ya da geri gönderme 15 gündür.",
+     "yanlisNeden": "30 gün yanlıştır."
     },
     {
-     "id": "q19",
-     "olay": "TBMM'nin kabul ettiği bir kanun yayımlanmak üzere Cumhurbaşkanına gönderilmiştir.",
-     "soru": "Anayasa'ya göre Cumhurbaşkanının bu kanunu yayımlaması ya da bir daha görüşülmek üzere TBMM'ye geri göndermesi için öngörülen süre hangisidir?",
+     "id": "v7",
+     "olay": "Geri gönderilen kanunun aynen kabulü için kaç oy gerekir?",
+     "soru": "",
+     "dogru": "Üye tamsayısının salt çoğunluğu (301)",
+     "yanlis": "Katılanların salt çoğunluğu",
+     "dogruSolda": false,
+     "tabela": "Üye tamsayısının salt",
+     "aciklama": "Aynen kabul 301'dir.",
+     "yanlisNeden": "Katılanların çoğunluğu yetmez."
+    },
+    {
+     "id": "v8",
+     "olay": "Genel ve özel af ilanı için gereken çoğunluk nedir?",
+     "soru": "",
+     "dogru": "Beşte üç",
+     "yanlis": "Salt çoğunluk",
+     "dogruSolda": true,
+     "tabela": "Beşte üç",
+     "aciklama": "Af beşte üç çoğunlukla ilan edilir.",
+     "yanlisNeden": "Salt çoğunluk yetmez."
+    },
+    {
+     "id": "v9",
+     "olay": "Hangisi TBMM'nin görevlerinden biridir?",
+     "soru": "",
+     "dogru": "Savaş ilanına karar vermek",
+     "yanlis": "Bakan atamak",
+     "dogruSolda": false,
+     "tabela": "Savaş ilanına karar vermek",
+     "aciklama": "Savaş ilanı TBMM'nindir.",
+     "yanlisNeden": "Bakanı Cumhurbaşkanı atar."
+    },
+    {
+     "id": "v10",
+     "olay": "2017 sonrası hangisi kalktı?",
+     "soru": "",
+     "dogru": "Kanun tasarısı",
+     "yanlis": "Kanun teklifi",
+     "dogruSolda": false,
+     "tabela": "Kanun tasarısı",
+     "aciklama": "Kanun tasarısı kalktı.",
+     "yanlisNeden": "Teklif sürüyor."
+    },
+    {
+     "id": "v11",
+     "olay": "Milletvekili göreve başlarken ne yapar?",
+     "soru": "",
+     "dogru": "Ant içer (md. 81)",
+     "yanlis": "Mal bildirimi verir ve onaylatır",
+     "dogruSolda": true,
+     "tabela": "Ant içer (md. 81)",
+     "aciklama": "Milletvekili ant içer.",
+     "yanlisNeden": "Bu madde anttır."
+    },
+    {
+     "id": "v12",
+     "olay": "Milletlerarası antlaşmaların onaylanmasını uygun bulmak kimin yetkisidir?",
+     "soru": "",
+     "dogru": "TBMM",
+     "yanlis": "Dışişleri Bakanlığı",
+     "dogruSolda": false,
+     "tabela": "TBMM",
+     "aciklama": "Uygun bulma kanunu TBMM'nindir.",
+     "yanlisNeden": "Bakanlık değildir."
+    },
+    {
+     "id": "v13",
+     "olay": "Para basılmasına kim karar verir?",
+     "soru": "",
+     "dogru": "TBMM",
+     "yanlis": "Merkez Bankası",
+     "dogruSolda": true,
+     "tabela": "TBMM",
+     "aciklama": "Anayasa bu yetkiyi TBMM'ye verir.",
+     "yanlisNeden": "Merkez Bankası uygulayıcıdır."
+    }
+   ]
+  },
+  {
+   "id": "denetim",
+   "ad": "Bilgi edinme ve denetim yolları",
+   "alt": "2017'de kalkanlar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "d1",
+     "olay": "Belli bir konuda bilgi edinmek için yapılan inceleme hangisidir?",
+     "soru": "",
+     "dogru": "Meclis araştırması",
+     "yanlis": "Meclis soruşturması",
+     "dogruSolda": false,
+     "tabela": "Meclis araştırması",
+     "aciklama": "Bilgi edinme araştırmadır.",
+     "yanlisNeden": "Soruşturma suç iddiasıdır.",
+     "anlat": [
+      "• **Meclis araştırması:** belli konuda **bilgi edinmek** için inceleme.\n• **Genel görüşme:** toplumu ve devlet faaliyetlerini ilgilendiren konunun **Genel Kurulda** görüşülmesi.\n• **Meclis soruşturması:** Cumhurbaşkanı yardımcıları ve bakanların görev suçları; **üye tamsayısının salt çoğunluğunun** önergesiyle.\n• **Yazılı soru:** Cumhurbaşkanı yardımcıları ve bakanlara; **en geç 15 gün** içinde yazılı cevap.\n\n**2017'de kalkanlar:** **gensoru** (hükümetin siyasi sorumluluğu bitti), **sözlü soru**, **kanun tasarısı**.\n\n**Ara seçim:** her dönemde **bir defa**; genel seçimden **otuz ay** geçmedikçe yapılamaz; genel seçime **bir yıl** kala yapılamaz."
+     ]
+    },
+    {
+     "id": "d2",
+     "olay": "Bakanların görev suçu iddiası hangi yolla incelenir?",
+     "soru": "",
+     "dogru": "Meclis soruşturması",
+     "yanlis": "Genel görüşme",
+     "dogruSolda": true,
+     "tabela": "Meclis soruşturması",
+     "aciklama": "Suç iddiası soruşturmadır.",
+     "yanlisNeden": "Genel görüşme konu tartışmasıdır."
+    },
+    {
+     "id": "d3",
+     "olay": "Meclis soruşturması önergesi için kaç imza gerekir?",
+     "soru": "",
+     "dogru": "Üye tamsayısının salt çoğunluğu",
+     "yanlis": "Üye tamsayısının beşte biri",
+     "dogruSolda": false,
+     "tabela": "Üye tamsayısının salt",
+     "aciklama": "Önerge salt çoğunlukla verilir.",
+     "yanlisNeden": "Beşte bir başka işlerdir."
+    },
+    {
+     "id": "d4",
+     "olay": "Yazılı soruya en geç kaç günde cevap verilir?",
+     "soru": "",
      "dogru": "15 gün",
-     "yanlis": "10 gün",
+     "yanlis": "30 gün",
      "dogruSolda": true,
      "tabela": "15 gün",
-     "aciklama": "Kanunu yayımlama ya da geri gönderme süresi 15 gündür; yazılı soruya cevap süresi de 15 gündür."
+     "aciklama": "Yazılı soru 15 günde cevaplanır.",
+     "yanlisNeden": "30 gün dilekçe süresidir."
     },
     {
-     "id": "q03",
-     "olay": "1982 Anayasası'nda 2017 yılında yapılan değişiklikle Türkiye Büyük Millet Meclisinin denetim yolları yeniden düzenlenmiştir.",
-     "soru": "Hangisi günümüzde Türkiye Büyük Millet Meclisinin bilgi edinme ve denetim yollarından biri değildir?",
+     "id": "d5",
+     "olay": "2017 değişikliğiyle hangi denetim yolu kaldırıldı?",
+     "soru": "",
      "dogru": "Gensoru",
      "yanlis": "Meclis araştırması",
-     "dogruSolda": true,
+     "dogruSolda": false,
      "tabela": "Gensoru",
-     "aciklama": "2017 değişikliğiyle gensoru kaldırılmıştır. TBMM'nin denetim yolları Meclis araştırması, genel görüşme, Meclis soruşturması ve yazılı sorudur.",
-     "yanlisNeden": "Meclis araştırması devam eder.",
-     "anlat": [
-      "**TBMM'nin Bilgi Edinme ve Denetim Yolları**\n\n• **Meclis araştırması**: Belli bir konuda bilgi edinmek için yapılan incelemedir\n• **Genel görüşme**: Toplumu ve devlet faaliyetlerini ilgilendiren belli bir konunun TBMM Genel Kurulunda görüşülmesi\n• **Meclis soruşturması**: Cumhurbaşkanı yardımcıları ve bakanların görevleriyle ilgili suç iddiaları hakkında; **üye tamsayısının salt çoğunluğunun** önergesiyle açılabilir",
-      "**TBMM'nin Bilgi Edinme ve Denetim Yolları**\n\n• **Yazılı soru**: Milletvekillerinin Cumhurbaşkanı yardımcıları ve bakanlara yazılı soru sorması; **en geç 15 gün** içinde yazılı cevap\n**2017 değişikliğiyle kalkanlar** **Gensoru** kaldırıldı (hükümetin siyasi sorumluluğu sona erdi). **Sözlü soru** kaldırıldı; **yazılı soru** kaldı ve yalnızca Cumhurbaşkanı yardımcıları ile bakanlara sorulur. **Kanun tasarısı** kaldırıldı; yalnızca **kanun teklifi** var."
-     ]
+     "aciklama": "Gensoru kaldırıldı.",
+     "yanlisNeden": "Araştırma sürüyor."
+    },
+    {
+     "id": "d6",
+     "olay": "Sözlü soru bugün var mı?",
+     "soru": "",
+     "dogru": "Hayır, kaldırıldı",
+     "yanlis": "Evet",
+     "dogruSolda": true,
+     "tabela": "Hayır, kaldırıldı",
+     "aciklama": "Sözlü soru kalktı; yazılı soru kaldı.",
+     "yanlisNeden": "Tuzak: sözlü soru yoktur."
+    },
+    {
+     "id": "d7",
+     "olay": "Yazılı soru kimlere sorulur?",
+     "soru": "",
+     "dogru": "Cumhurbaşkanı yardımcıları ve bakanlara",
+     "yanlis": "Cumhurbaşkanına",
+     "dogruSolda": false,
+     "tabela": "Cumhurbaşkanı yardımcıları",
+     "aciklama": "Yazılı soru yardımcılar ve bakanlaradır.",
+     "yanlisNeden": "Cumhurbaşkanına sorulmaz."
+    },
+    {
+     "id": "d8",
+     "olay": "Genel seçimden kaç ay geçmeden ara seçim yapılamaz?",
+     "soru": "",
+     "dogru": "Otuz ay",
+     "yanlis": "On sekiz ay",
+     "dogruSolda": true,
+     "tabela": "Otuz ay",
+     "aciklama": "Ara seçim için otuz ay geçmelidir.",
+     "yanlisNeden": "18 ay yanlıştır."
+    },
+    {
+     "id": "d9",
+     "olay": "Bir seçim döneminde kaç kez ara seçim yapılır?",
+     "soru": "",
+     "dogru": "Bir defa",
+     "yanlis": "İki defa",
+     "dogruSolda": false,
+     "tabela": "Bir defa",
+     "aciklama": "Ara seçim bir kez yapılır.",
+     "yanlisNeden": "İki defa yanlıştır."
+    },
+    {
+     "id": "d10",
+     "olay": "Genel seçime ne kadar kala ara seçim yapılamaz?",
+     "soru": "",
+     "dogru": "Bir yıl",
+     "yanlis": "Altı ay",
+     "dogruSolda": false,
+     "tabela": "Bir yıl",
+     "aciklama": "Bir yıl kala ara seçim olmaz.",
+     "yanlisNeden": "Altı ay yanlıştır."
+    },
+    {
+     "id": "d11",
+     "olay": "Toplumu ilgilendiren bir konunun Genel Kurulda görüşülmesi hangisidir?",
+     "soru": "",
+     "dogru": "Genel görüşme",
+     "yanlis": "Meclis araştırması",
+     "dogruSolda": true,
+     "tabela": "Genel görüşme",
+     "aciklama": "Genel Kurulda görüşme genel görüşmedir.",
+     "yanlisNeden": "Araştırma komisyon incelemesidir."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. TBMM'nin Bilgi Edinme ve Denetim Yolları",
-   "alt": "Meclisin Çalışma Düzeni (md. 93-96)",
+   "id": "duzen",
+   "ad": "Çalışma düzeni yolu",
+   "alt": "Md. 93-96",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q10",
-     "olay": "1982 Anayasası'na göre kanun teklif etmeye yetkili olan hangisidir?",
+     "id": "c1",
+     "olay": "TBMM her yıl hangi gün kendiliğinden toplanır?",
      "soru": "",
-     "dogru": "Yalnız milletvekilleri",
-     "yanlis": "Yalnız Cumhurbaşkanı",
+     "dogru": "1 Ekim",
+     "yanlis": "1 Eylül",
      "dogruSolda": true,
-     "tabela": "TBMM'nin Bilgi Edinme",
-     "aciklama": "2017 değişikliğiyle kanun teklif etme yetkisi yalnız milletvekillerine verilmiştir.",
-     "yanlisNeden": "Cumhurbaşkanı kanun teklif edemez."
-    },
-    {
-     "id": "q16",
-     "olay": "1982 Anayasası'na göre hangisi 2017 yılından sonra Türkiye Büyük Millet Meclisinin denetim yolları arasında yer almaz?",
-     "soru": "",
-     "dogru": "Gensoru",
-     "yanlis": "Yazılı soru",
-     "dogruSolda": false,
-     "tabela": "Gensoru",
-     "aciklama": "Yazılı soru hâlâ vardır; 2017 değişikliğiyle gensoru ve sözlü soru kaldırıldı.",
-     "yanlisNeden": "Doğru bilgi: Yazılı soru devam eder; kaldırılan sözlü sorudur."
-    },
-    {
-     "id": "q20",
-     "olay": "I. Gensoru\nII. Sözlü soru\nIII. Kanun tasarısı\nIV. Meclis araştırması",
-     "soru": "Yukarıdakilerden hangileri 2017 Anayasa değişikliğiyle kaldırılmıştır?",
-     "dogru": "I, II ve III",
-     "yanlis": "I, III ve IV",
-     "dogruSolda": true,
-     "tabela": "TBMM'nin Bilgi Edinme",
-     "aciklama": "Meclis araştırması, genel görüşme, meclis soruşturması ve yazılı soru hâlâ vardır."
-    },
-    {
-     "id": "q22",
-     "olay": "2017 Anayasa değişikliğiyle kaldırılan TBMM denetim yolu hangisidir?",
-     "soru": "",
-     "dogru": "Gensoru",
-     "yanlis": "Yazılı soru",
-     "dogruSolda": false,
-     "tabela": "Gensoru",
-     "aciklama": "2017 değişikliğiyle gensoru ve sözlü soru kaldırıldı; yazılı soru kaldı ve yalnız Cumhurbaşkanı yardımcıları ile bakanlara sorulur."
-    },
-    {
-     "id": "q08",
-     "olay": "1982 Anayasası'na göre ara seçimle ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Genel seçimden otuz ay geçmedikçe ara seçime gidilemez",
-     "yanlis": "Genel seçime altı ay kala da yapılabilir",
-     "dogruSolda": false,
-     "tabela": "TBMM'nin Bilgi Edinme",
-     "aciklama": "Ara seçim her seçim döneminde bir defa yapılır; genel seçimden otuz ay geçmedikçe ara seçime gidilemez ve genel seçimlere bir yıl kala ara seçim yapılamaz.",
-     "yanlisNeden": "Bir yıl kala yapılamaz; altı ay kala hiç olmaz.",
+     "tabela": "1 Ekim",
+     "aciklama": "TBMM 1 Ekim'de toplanır.",
+     "yanlisNeden": "1 Eylül yanlıştır.",
      "anlat": [
-      "**TBMM'nin Bilgi Edinme ve Denetim Yolları**\n\n**Ara seçim:** Her seçim döneminde **bir defa** yapılır; genel seçimden **otuz ay** geçmedikçe ara seçime gidilemez; genel seçime **bir yıl** kala ara seçim yapılamaz."
+      "• **Md. 93:** TBMM her yıl **1 Ekim**'de kendiliğinden toplanır; bir yasama yılında en çok **üç ay** tatil yapar. Tatilde Meclisi **Cumhurbaşkanı** çağırır; **Meclis Başkanı** da doğrudan ya da üyelerin **beşte birinin (120)** istemiyle çağırır.\n• **Md. 94:** **Başkanlık Divanı:** Başkan, başkanvekilleri, kâtip üyeler, idare amirleri. **Başkan** ve oturumu yöneten başkanvekili **oy kullanamaz**.\n• **Md. 95:** **siyasi parti grubu** en az **20** milletvekiliyle kurulur; Meclis **İçtüzüğe** göre çalışır."
      ]
     },
     {
-     "id": "q23",
-     "olay": "TBMM'nin çalışma düzeniyle ilgili hangisi Anayasa'ya uygundur?",
+     "id": "c2",
+     "olay": "TBMM bir yasama yılında en çok kaç ay tatil yapar?",
      "soru": "",
-     "dogru": "Meclis her yıl 1 Ekim günü kendiliğinden toplanır",
-     "yanlis": "Meclis bir yasama yılında altı ay tatil yapabilir",
+     "dogru": "Üç ay",
+     "yanlis": "Dört ay",
      "dogruSolda": false,
-     "tabela": "Meclisin Çalışma Düzeni (md.",
-     "aciklama": "Yasama yılının açılışı için çağrı gerektiği sanılır. Md. 93: 1 Ekim günü kendiliğinden toplanır.",
-     "yanlisNeden": "Süre değiştirildi: En çok üç aydır.",
-     "anlat": [
-      "**Meclisin Çalışma Düzeni (md. 93-96)**\n\n• **md. 93:** TBMM her yıl **1 Ekim** günü kendiliğinden toplanır. Bir yasama yılında en çok **üç ay** tatil yapar. Tatil sırasında Meclisi **Cumhurbaşkanı** toplantıya çağırır; Meclis Başkanı da doğrudan ya da üyelerin **beşte birinin (120)** istemiyle çağırır.\n• **md. 94:** Başkanlık Divanı; Başkan, başkanvekilleri, kâtip üyeler ve idare amirlerinden oluşur. **Başkan** ve oturumu yöneten başkanvekili **oy kullanamaz**.",
-      "**Meclisin Çalışma Düzeni (md. 93-96)**\n\n• **md. 95:** Siyasi parti grubu **en az 20** milletvekiliyle kurulur. Meclis, çalışmalarını kendi yaptığı **İçtüzüğe** göre yürütür.\n• **md. 81:** Milletvekili göreve başlarken **ant içer**."
-     ]
+     "tabela": "Üç ay",
+     "aciklama": "Tatil en çok üç aydır.",
+     "yanlisNeden": "Dört ay yanlıştır."
+    },
+    {
+     "id": "c3",
+     "olay": "Tatildeki Meclisi Başkan kaç milletvekilinin istemiyle toplantıya çağırır?",
+     "soru": "",
+     "dogru": "Beşte bir (120)",
+     "yanlis": "Üçte bir (200)",
+     "dogruSolda": true,
+     "tabela": "Beşte bir (120)",
+     "aciklama": "Çağrı 120 istemledir.",
+     "yanlisNeden": "200 toplantı yeter sayısıdır."
+    },
+    {
+     "id": "c4",
+     "olay": "Tatildeki Meclisi toplantıya kim çağırabilir?",
+     "soru": "",
+     "dogru": "Cumhurbaşkanı ve Meclis Başkanı",
+     "yanlis": "Yalnız Anayasa Mahkemesi",
+     "dogruSolda": false,
+     "tabela": "Cumhurbaşkanı ve Meclis",
+     "aciklama": "Cumhurbaşkanı ve Meclis Başkanı çağırır.",
+     "yanlisNeden": "AYM çağıramaz."
+    },
+    {
+     "id": "c5",
+     "olay": "Meclis Başkanı oy kullanabilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
+     "dogruSolda": true,
+     "tabela": "Hayır",
+     "aciklama": "Başkan ve oturumu yöneten başkanvekili oy kullanamaz.",
+     "yanlisNeden": "Oy hakkı yoktur."
+    },
+    {
+     "id": "c6",
+     "olay": "Siyasi parti grubu en az kaç milletvekiliyle kurulur?",
+     "soru": "",
+     "dogru": "20",
+     "yanlis": "10",
+     "dogruSolda": false,
+     "tabela": "20",
+     "aciklama": "Grup 20 milletvekiliyle kurulur.",
+     "yanlisNeden": "10 yanlıştır."
+    },
+    {
+     "id": "c7",
+     "olay": "Başkanlık Divanında kimler bulunur?",
+     "soru": "",
+     "dogru": "Başkan, başkanvekilleri, kâtip üyeler, idare amirleri",
+     "yanlis": "Başkan ve grup başkanları",
+     "dogruSolda": true,
+     "tabela": "Başkan, başkanvekilleri",
+     "aciklama": "Divan bu dört gruptan oluşur.",
+     "yanlisNeden": "Grup başkanları Divanda değildir."
+    },
+    {
+     "id": "c8",
+     "olay": "Meclis çalışmalarını neye göre yürütür?",
+     "soru": "",
+     "dogru": "Kendi İçtüzüğüne",
+     "yanlis": "Cumhurbaşkanlığı kararnamesine",
+     "dogruSolda": false,
+     "tabela": "Kendi İçtüzüğüne",
+     "aciklama": "Meclis İçtüzükle çalışır.",
+     "yanlisNeden": "Kararname yürütmenindir."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Genel Kurulda 220 milletvekili var; bir karar 112 oyla kabul edildi.",
+   "soru": "Karar geçerli mi?",
+   "dogru": "Hayır, 151'den az oyla karar alınamaz",
+   "yanlis": "Evet, katılanların salt çoğunluğu",
+   "dogruSolda": false,
+   "tabela": "Hayır, 151'den az oyla",
+   "aciklama": "Karar sayısı 151'in altına düşemez.",
+   "yanlisNeden": "Salt çoğunluk tek başına yetmez."
+  },
+  {
+   "id": "x2",
+   "olay": "Bir milletvekili Genel Kurulda yaptığı konuşma nedeniyle dava edildi.",
+   "soru": "Hangi ilke korur?",
+   "dogru": "Yasama sorumsuzluğu",
+   "yanlis": "Yasama dokunulmazlığı",
+   "dogruSolda": true,
+   "tabela": "Yasama sorumsuzluğu",
+   "aciklama": "Oy ve söz sorumsuzluktur.",
+   "yanlisNeden": "Dokunulmazlık başka suç iddialarıdır."
+  },
+  {
+   "id": "x3",
+   "olay": "Cumhurbaşkanı bir kanunu 20. günde geri gönderdi.",
+   "soru": "Süreye uygun mu?",
+   "dogru": "Hayır, 15 gün içinde yayımlamalı veya geri göndermeli",
+   "yanlis": "Evet",
+   "dogruSolda": false,
+   "tabela": "Hayır, 15 gün içinde",
+   "aciklama": "Süre 15 gündür.",
+   "yanlisNeden": "20 gün süre dışıdır."
+  },
+  {
+   "id": "x4",
+   "olay": "Bir milletvekili bakana sözlü soru önergesi vermek istiyor.",
+   "soru": "Mümkün mü?",
+   "dogru": "Hayır, sözlü soru kaldırıldı; yazılı soru verebilir",
+   "yanlis": "Evet",
+   "dogruSolda": true,
+   "tabela": "Hayır, sözlü soru",
+   "aciklama": "2017'den beri yalnız yazılı soru vardır.",
+   "yanlisNeden": "Sözlü soru kalktı."
+  },
   {
    "id": "e-14fr8uv",
    "olay": "TBMM'de kaç milletvekili vardır?",

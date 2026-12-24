@@ -1,286 +1,330 @@
 {
  "konu": "mev-b30",
  "ad": "Kayıt, Devam ve Yükümlülükler",
- "alt": "9 anlatım, 21 çatal.",
+ "alt": "222'de kayıt, devam ve velinin yükümlülükleri; devamsızlıkta yaptırımlar, muafiyetler, para cezaları, çalıştırma yasağı.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Kayıt",
-   "alt": "Devam ve Devamsızlık",
+   "id": "kisa",
+   "ad": "Kısa yol: veli sorumludur",
+   "alt": "Kayıt ve devam",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q07",
-     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre zorunlu ilköğretim çağındaki çocuğun okula kaydından ve devamından sorumlu olan hangisidir?",
+     "id": "k1",
+     "olay": "İlköğretimde kayıt hangi verilere göre yapılır?",
+     "soru": "",
+     "dogru": "Adrese dayalı nüfus kayıt sistemi",
+     "yanlis": "Velinin beyanı",
+     "dogruSolda": false,
+     "tabela": "Adrese dayalı nüfus kayıt",
+     "aciklama": "Kayıt ADNKS verilerine dayanır.",
+     "yanlisNeden": "Beyan esas değildir.",
+     "anlat": [
+      "İlköğretimde **kayıt, devam ve velinin yükümlülükleri**; devamsızlıkta **veliye yaptırım** uygulanır.\n\n• Kayıtlar **adrese dayalı nüfus kayıt sistemi** verileriyle **e-Okul**'dan yapılır.\n• Okul yönetimi, **kayıt alanındaki** çağ çocuklarının kaydını yapmak ve kayıt yaptırmayanları belirlemekle yükümlüdür.\n• Çocuğun **kaydından ve devamından** **veli (ana, baba veya vasi)** sorumludur."
+     ]
+    },
+    {
+     "id": "k2",
+     "olay": "Çocuğun okula kaydından ve devamından kim sorumludur?",
      "soru": "",
      "dogru": "Veli (ana, baba veya vasi)",
-     "yanlis": "Okul müdürü ve veli birlikte, eşit olarak",
-     "dogruSolda": false,
+     "yanlis": "Okul müdürü",
+     "dogruSolda": true,
      "tabela": "Veli (ana, baba veya vasi)",
-     "aciklama": "Okul müdürü takip eder ama kayıt ve devamdan veli sorumludur.",
-     "yanlisNeden": "Sorumluluk paylaştırıldı: Kanun sorumluluğu veliye verir.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** İlköğretimde kayıt, devam ve velinin yükümlülükleri; devamsızlıkta veliye yaptırım uygulanır.",
-      "**Kayıt**\n\n• Zorunlu ilköğretim çağındaki çocukların listeleri ve kayıtları, **adrese dayalı nüfus kayıt sistemi** verileri esas alınarak e-Okul üzerinden yapılır.\n• Okul yönetimi, okulunun **kayıt alanındaki** ilköğretim çağındaki çocukların kaydını yapmak ve kayıt yaptırmayanları belirlemekle yükümlüdür.\n• Çocuğun okula kaydedilmesinden ve okula devamından **veli (ana, baba veya vasi)** sorumludur."
-     ]
+     "aciklama": "Sorumlu velidir.",
+     "yanlisNeden": "Müdür takip eder ama sorumlu veli."
     },
     {
-     "id": "q11",
-     "olay": "İlgili mevzuata göre zorunlu ilköğretim çağındaki çocukların okula kayıtları aşağıdaki verilerden hangisi esas alınarak yapılır?",
+     "id": "k3",
+     "olay": "Kayıt alanındaki kayıt yaptırmayan çocukları belirlemek kimin görevidir?",
      "soru": "",
-     "dogru": "Adrese dayalı nüfus kayıtları",
-     "yanlis": "Velilerin dilekçeleri",
-     "dogruSolda": true,
-     "tabela": "Kayıt",
-     "aciklama": "Eski usulde muhtarlık listeleri kullanıldığı için seçilir. Bugün kayıtlar adrese dayalı nüfus kayıt sistemi verileriyle e-Okul üzerinden yapılır.",
-     "yanlisNeden": "Tersine çevrildi: Kayıt sistem verisine dayanır, dilekçeye değil."
-    },
-    {
-     "id": "q12",
-     "olay": "Yeni öğretim yılı öncesinde bir ilkokul müdürü, kayıt işlemlerini planlamaktadır.",
-     "soru": "İlgili mevzuata göre okul yönetiminin kayıt konusundaki yükümlülüğü hangisidir?",
-     "dogru": "Kayıt alanındaki çağ nüfusunun kaydını yapmak ve kayıt yaptırmayanları belirlemek",
-     "yanlis": "Kayıt yaptırmayan veliye doğrudan idari para cezası vermek",
-     "dogruSolda": true,
-     "tabela": "Kayıt",
-     "aciklama": "Okulun cezayı da verebileceği sanılır. Okul kayıt alanındaki çocukları kaydeder ve kayıt yaptırmayanları belirler; ceza mülki amirindir.",
-     "yanlisNeden": "Yetki karıştırıldı: Cezayı mülki amir verir."
-    },
-    {
-     "id": "q18",
-     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre okulunun kayıt alanındaki ilköğretim çağındaki çocukların kaydını yapmak ve kayıt yaptırmayanları belirlemekle yükümlü olan hangisidir?",
-     "soru": "",
-     "dogru": "Okul yönetimi",
-     "yanlis": "Okul-aile birliği",
-     "dogruSolda": true,
-     "tabela": "Okul yönetimi",
-     "aciklama": "Kayıt alanı takibi ve kayıt yaptırmayanların tespiti okul yönetiminin yükümlülüğüdür."
-    },
-    {
-     "id": "q09",
-     "olay": "Bir öğrencinin mazeretsiz olarak okula devam etmediği tespit edilmiştir.",
-     "soru": "İlgili mevzuata göre bu durumda okul yönetiminin ilk yapması gereken hangisidir?",
-     "dogru": "Veliye bildirimde bulunmak",
-     "yanlis": "Durumu Cumhuriyet savcılığına bildirmek",
-     "dogruSolda": true,
-     "tabela": "Veliye bildirimde bulunmak",
-     "aciklama": "Savcılık ve ceza ilk adım değildir; okul önce veliye bildirir, devamsızlık sürerse mülki amire bildirir.",
-     "yanlisNeden": "Yanlış merci: Bu süreçte ilk adım savcılık değildir.",
-     "anlat": [
-      "**Devam ve Devamsızlık**\n\n• Kayıtlı öğrencinin okula **düzenli devamını sağlamak** velinin yükümlülüğüdür.\n• Okul yönetimi, mazeretsiz devamsızlık yapan öğrencilerin velilerine **bildirimde bulunur**; devamsızlığın sürmesi hâlinde durumu **mülki amire** (vali/kaymakam) bildirir."
-     ]
-    },
-    {
-     "id": "q15",
-     "olay": "Bir ortaokulun müdürü, uyarılara rağmen çocuğunu okula göndermeyen veliye idari para cezası verilmesini istemektedir.",
-     "soru": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre bu durumda doğru işlem hangisidir?",
-     "dogru": "Durumu kaymakama (mülki amire) bildirir; cezayı mülki amir verir.",
-     "yanlis": "Cezayı ilçe millî eğitim müdürü keser",
+     "dogru": "Okul yönetiminin",
+     "yanlis": "Belediyenin",
      "dogruSolda": false,
-     "tabela": "Devam ve Devamsızlık",
-     "aciklama": "Okul en yakın merci olduğu için cezayı keser sanılır. Okul bildirir; idari para cezasını mülki amir (ilçede kaymakam) verir.",
-     "yanlisNeden": "Amir-ceza karıştırıldı: İlçe müdürü mülki amir değildir."
+     "tabela": "Okul yönetiminin",
+     "aciklama": "Okul yönetimi belirler.",
+     "yanlisNeden": "Belediye değildir."
+    }
+   ]
+  },
+  {
+   "id": "devam",
+   "ad": "Devam ve devamsızlık yolu",
+   "alt": "Bildirim, mülki amir, para cezası",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "d1",
+     "olay": "Devamsızlık sürerse okul yönetimi kime bildirir?",
+     "soru": "",
+     "dogru": "Mülki amire",
+     "yanlis": "Cumhuriyet savcısına",
+     "dogruSolda": true,
+     "tabela": "Mülki amire",
+     "aciklama": "Bildirim mülki amiredir.",
+     "yanlisNeden": "Savcı değildir.",
+     "anlat": [
+      "• Düzenli devamı sağlamak **velinin** yükümlülüğüdür.\n• Okul yönetimi mazeretsiz devamsızlıkta **veliye bildirir**; sürerse **mülki amire** (vali/kaymakam) bildirir.\n• Kaydettirmeyen veya devamı sağlamayan veliye önce **uyarı**, sonra **idari para cezası**; cezayı **mülki amir** verir.\n• Ceza tekrarlanabilir; amaç cezalandırmak değil **çocuğun eğitim hakkını güvenceye almaktır**.",
+      "**Okul yöneticisinin rolü:** **kayıt alanı** takibi; **devamsızlık** takibi, veliye ve gerekirse **mülki amire** bildirim; **rehberlik servisi** ile devamsızlığın nedenlerini araştırma (**çocuk işçiliği, erken evlilik, ekonomik sorunlar**); gerekirse **sosyal hizmetler** ile iş birliği.\n\n**Para cezaları (md. 55-59, kanun metnindeki tutarlar):**\n• Tebliğe rağmen göndermeyen veli: devamsız **her gün için 15 TL**\n• Buna rağmen göndermeyen ya da sebebini bildirmeyen: **500 TL**\n• Sorulara cevap vermeyen, yanlış beyanda bulunan: **100 TL**\n• Uygulamada tutarlar her yıl **yeniden değerleme** ile artar; soruda **kanun metni** esas alınır.\n• **Tebliğ:** muhtar ve mülki amir bildirimi **en geç 3 gün** içinde veliye ulaştırır."
+     ]
     },
     {
-     "id": "q16",
-     "olay": "Bir veli, zorunlu öğrenim çağındaki çocuğunu okula göndermemektedir.",
-     "soru": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre bu veliye idari para cezası vermeye yetkili makam hangisidir?",
+     "id": "d2",
+     "olay": "Veliye idari para cezasını kim verir?",
+     "soru": "",
      "dogru": "Mülki amir",
      "yanlis": "Okul müdürü",
      "dogruSolda": false,
      "tabela": "Mülki amir",
-     "aciklama": "Okul müdürü durumu bildirir; cezayı mülki amir (vali ya da kaymakam) verir."
-    }
-   ]
-  },
-  {
-   "id": "y2",
-   "ad": "2. Devam ve Devamsızlık",
-   "alt": "Muafiyet ve Özel Durumlar",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q17",
-     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu kapsamında kayıt ve devamla ilgili aşağıdaki ifadeler veriliyor:\nI. Zorunlu ilköğretim çağındaki çocukların kayıtları adrese dayalı nüfus kayıt sistemi verileri esas alınarak e-Okul üzerinden yapılır.\nII. Çocuğunu okula göndermeyen veliye idari para cezasını okul müdürü verir.\nIII. Mazeretsiz devamsızlık sürerse okul yönetimi durumu mülki amire bildirir.",
-     "soru": "Bu ifadelerden hangileri doğrudur?",
-     "dogru": "I ve III",
-     "yanlis": "II ve III",
-     "dogruSolda": false,
-     "tabela": "Devam ve Devamsızlık",
-     "aciklama": "İdari para cezasını okul müdürü değil, mülki amir (vali/kaymakam) verir. I ve III doğrudur."
+     "aciklama": "Cezayı mülki amir verir.",
+     "yanlisNeden": "Müdür ceza veremez."
     },
     {
-     "id": "q06",
-     "olay": "Bir okul müdürü, tebliğe rağmen çocuğunu okula göndermeyen bir veliyle ilgili yasal işlem başlatılmasını istemektedir.",
-     "soru": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre bu veliye idari para cezasını verecek olan hangisidir?",
-     "dogru": "Mahallî mülki amir",
-     "yanlis": "İl millî eğitim müdürü",
+     "id": "d3",
+     "olay": "Yaptırımların amacı nedir?",
+     "soru": "",
+     "dogru": "Çocuğun eğitim hakkını güvenceye almak",
+     "yanlis": "Veliyi cezalandırmak",
      "dogruSolda": true,
-     "tabela": "Mahallî mülki amir",
-     "aciklama": "Okul idaresi durumu muhtarlığa veya mülki amirliğe bildirir, tebliğ yapılır. Bu Kanundaki idari para cezaları mahallî mülki amir tarafından verilir.",
-     "yanlisNeden": "İl millî eğitim müdürü ceza vermez.",
-     "anlat": [
-      "**Devam ve Devamsızlık**\n\n• Çocuğunu okula kaydettirmeyen veya devamını sağlamayan velilere, kanunda belirtilen usule göre **uyarı** ve ardından **idari para cezası** uygulanır; ceza **mülki amir** tarafından verilir.\n• Para cezasına rağmen çocuğun okula gönderilmemesi hâlinde yaptırım tekrarlanabilir; amaç cezalandırmak değil, **çocuğun eğitim hakkını güvenceye almak**tır."
-     ]
+     "tabela": "Çocuğun eğitim hakkını",
+     "aciklama": "Amaç eğitim hakkıdır.",
+     "yanlisNeden": "Cezalandırma amaç değildir."
     },
     {
-     "id": "q08",
-     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre çocuğunu okula göndermeyen veliye idari para cezası hangisi tarafından verilir?",
+     "id": "d4",
+     "olay": "Tebliğe rağmen çocuğunu göndermeyen veliye kanun metnine göre ne ceza verilir?",
      "soru": "",
-     "dogru": "Mülki amir (vali veya kaymakam)",
-     "yanlis": "İlçe millî eğitim müdürü",
+     "dogru": "Devamsız her gün için 15 TL",
+     "yanlis": "Toplam 500 TL",
      "dogruSolda": false,
-     "tabela": "Devam ve Devamsızlık",
-     "aciklama": "Okul ve ilçe millî eğitim müdürlüğü durumu bildirir; idari para cezasını mülki amir verir.",
-     "yanlisNeden": "Bildiren ile karar veren karıştırıldı: İlçe millî eğitim müdürlüğü durumu iletir."
+     "tabela": "Devamsız her gün için 15 TL",
+     "aciklama": "İlk ceza günlük 15 TL'dir.",
+     "yanlisNeden": "500 TL ikinci aşamadır."
     },
     {
-     "id": "q10",
-     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu'nda zorunlu eğitime devam etmeyen çocukların velilerine yönelik yaptırımlar öngörülmüştür.",
-     "soru": "Bu yaptırımların temel amacı hangisidir?",
-     "dogru": "Çocuğun zorunlu eğitim hakkını güvenceye almak",
-     "yanlis": "Mülki amirin denetim yetkisini güçlendirmek",
-     "dogruSolda": false,
-     "tabela": "Devam ve Devamsızlık",
-     "aciklama": "Yaptırım cezalandırmak için sanılır; amaç çocuğun zorunlu eğitim hakkını güvenceye almaktır.",
-     "yanlisNeden": "Araç amaç yapıldı: Mülki amirin yetkisi amaca hizmet eder."
-    },
-    {
-     "id": "q14",
-     "olay": "Bir ortaokul müdürü, bir öğrencinin uzun süreli devamsızlığının nedeninin aile işletmesinde çalıştırılması olduğundan şüphelenmektedir.",
-     "soru": "Bu durumda okul müdürünün en uygun yaklaşımı hangisidir?",
-     "dogru": "Nedeni araştırıp veli ve ilgili kurumlarla iş birliği yapmak",
-     "yanlis": "Veliye doğrudan idari para cezası vermek",
-     "dogruSolda": false,
-     "tabela": "Devam ve Devamsızlık",
-     "aciklama": "Cezanın okul tarafından hemen verilebileceği sanılır. Okul devamsızlığın nedenlerini rehberlik servisiyle araştırır, veliye bildirir; gerekirse sosyal hizmetler ve mülki amirle iş birliği yapar. Cezayı mülki amir verir.",
-     "yanlisNeden": "Yetki karıştırıldı: Ceza mülki amirindir.",
-     "anlat": [
-      "**Devam ve Devamsızlık**\n\n**Okul yöneticisinin rolü** **Kayıt alanı** takibi ve kayıt yaptırmayanların tespiti. **Devamsızlık** takibi, veliye bildirim, gerekiyorsa **mülki amire** bildirim. **Rehberlik servisi** ile birlikte devamsızlığın nedenlerini araştırma (çocuk işçiliği, erken evlilik, ekonomik sorunlar). Gerekli durumlarda **sosyal hizmetler** ve ilgili kurumlarla iş birliği."
-     ]
-    },
-    {
-     "id": "q01",
-     "olay": "Bir okul müdürü, ilçede yapılacak bir anket çalışmasında öğretmenlerin ders saatleri dışında görevlendirilmesinin mümkün olup olmadığını araştırmaktadır.",
-     "soru": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre öğretmenlere verilebilecek görevlerle ilgili hangisi doğrudur?",
-     "dogru": "Kanunlarla veya Cumhurbaşkanlığı kararnameleriyle verilen işler dışında meslek dışı görevle yükümlü tutulamazlar.",
-     "yanlis": "Her yıl Bakanlıkça belirlenen 30 güne kadar meslek dışı görev verilebilir.",
+     "id": "d5",
+     "olay": "Günlük cezaya rağmen göndermeyen veliye ne ceza verilir?",
+     "soru": "",
+     "dogru": "500 TL",
+     "yanlis": "100 TL",
      "dogruSolda": true,
-     "tabela": "Muafiyet ve Özel Durumlar",
-     "aciklama": "Öğretmenler, kanunlarla veya Cumhurbaşkanlığı kararnameleriyle kendilerine verilen işler dışında meslek dışı herhangi bir görevle yükümlü tutulamaz.",
-     "yanlisNeden": "30 günlük böyle bir hüküm yoktur.",
-     "anlat": [
-      "**Muafiyet ve Özel Durumlar**\n\n• **Özel eğitime ihtiyacı olan** çocuklar, durumlarına uygun eğitim kurumlarına veya programlara yönlendirilir; özel eğitim hakkı güvence altındadır.\n• Sağlık durumu nedeniyle okula devam edemeyen çocuklar için **evde eğitim** ve **hastane sınıfları** gibi düzenlemeler ilgili mevzuatla yapılır.\n• Öğretmenler kanunlarla veya Cumhurbaşkanlığı kararnameleriyle verilen işler **dışında** meslek dışı görevle yükümlü tutulamaz."
-     ]
+     "tabela": "500 TL",
+     "aciklama": "İkinci aşama 500 TL'dir.",
+     "yanlisNeden": "100 TL yanlış beyandır."
     },
     {
-     "id": "q13",
-     "olay": "Ağır bir hastalık nedeniyle uzun süre okula devam edemeyecek bir öğrencinin velisi okul müdürüne başvurmuştur.",
-     "soru": "İlgili mevzuata göre sağlık durumu nedeniyle okula devam edemeyen çocuklar için aşağıdaki düzenlemelerden hangisi yapılır?",
-     "dogru": "Evde eğitim ve hastane sınıfları",
-     "yanlis": "Taşımalı eğitime alınırlar",
-     "dogruSolda": false,
-     "tabela": "Muafiyet ve Özel Durumlar",
-     "aciklama": "Sağlık sorunu muafiyet sanılır. Bu çocukların eğitim hakkı evde eğitim ve hastane sınıflarıyla sürdürülür.",
-     "yanlisNeden": "Sebep karıştırıldı: Taşıma ulaşım sorunudur."
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Muafiyet ve Özel Durumlar",
-   "alt": "Para Cezası ve Çalıştırma Yasağı (md. 55-59)",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q19",
-     "olay": "Sağlık durumu nedeniyle okula devam edemeyen bir öğrencinin eğitim hakkını güvenceye almak için ilgili mevzuatla yapılan düzenlemeler hangisinde birlikte verilmiştir?",
+     "id": "d6",
+     "olay": "Sorulara yanlış beyanda bulunana ne ceza verilir?",
      "soru": "",
-     "dogru": "Evde eğitim – Hastane sınıfları",
-     "yanlis": "Taşımalı eğitim – Yatılılık",
+     "dogru": "100 TL",
+     "yanlis": "15 TL",
      "dogruSolda": false,
-     "tabela": "Muafiyet ve Özel Durumlar",
-     "aciklama": "Sağlık nedeniyle okula devam edemeyen çocuklar için evde eğitim ve hastane sınıfları uygulanır."
+     "tabela": "100 TL",
+     "aciklama": "Yanlış beyan 100 TL'dir.",
+     "yanlisNeden": "15 TL günlük cezadır."
     },
     {
-     "id": "q02",
-     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre mecburi öğrenim çağındaki çocukların çizelgesini dersler başlamadan en az 15 gün önce hazırlamakla görevli olan hangisidir?",
+     "id": "d7",
+     "olay": "Devamsızlık bildirimi veliye en geç kaç günde ulaştırılır?",
      "soru": "",
-     "dogru": "Okul müdürüyle iş birliği yaparak muhtarlar",
+     "dogru": "3 gün",
+     "yanlis": "15 gün",
+     "dogruSolda": true,
+     "tabela": "3 gün",
+     "aciklama": "Tebliğ 3 gündür.",
+     "yanlisNeden": "15 gün yanlıştır."
+    },
+    {
+     "id": "d8",
+     "olay": "Devamsızlık nedenlerini okul hangi birimle araştırır?",
+     "soru": "",
+     "dogru": "Rehberlik servisi",
      "yanlis": "Okul aile birliği",
+     "dogruSolda": false,
+     "tabela": "Rehberlik servisi",
+     "aciklama": "Araştırma rehberlik servisiyledir.",
+     "yanlisNeden": "OAB değildir."
+    },
+    {
+     "id": "d9",
+     "olay": "Sınavda para cezası sorulursa hangi tutar esas alınır?",
+     "soru": "",
+     "dogru": "Kanun metnindeki tutar",
+     "yanlis": "O yılın güncel tutarı",
      "dogruSolda": true,
-     "tabela": "Muafiyet ve Özel Durumlar",
-     "aciklama": "Muhtarlar okul müdürüyle iş birliği yaparak çağdaki çocukların künyelerini gösteren üç nüsha çizelge hazırlar; birer nüshayı okul idarecilerine ve ilçe millî eğitim müdürlüğüne verir.",
-     "yanlisNeden": "Okul aile birliğinin görevi değildir.",
+     "tabela": "Kanun metnindeki tutar",
+     "aciklama": "Soruda kanun metni esastır.",
+     "yanlisNeden": "Güncel tutar uygulamadır."
+    },
+    {
+     "id": "d10",
+     "olay": "Devamsızlığın nedenleri arasında hangisi sayılır?",
+     "soru": "",
+     "dogru": "Çocuk işçiliği ve erken evlilik",
+     "yanlis": "Öğretmenin ders anlatımı",
+     "dogruSolda": true,
+     "tabela": "Çocuk işçiliği ve erken",
+     "aciklama": "Kanunda sayılan nedenler bunlardır.",
+     "yanlisNeden": "Öğretmen nedeni sayılmaz."
+    }
+   ]
+  },
+  {
+   "id": "ozel",
+   "ad": "Muafiyet, özel durumlar ve çalıştırma yasağı yolu",
+   "alt": "Evde eğitim, muhtar, iki yıl",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "o1",
+     "olay": "Sağlık nedeniyle okula gidemeyen çocuk için hangi düzenleme vardır?",
+     "soru": "",
+     "dogru": "Evde eğitim ve hastane sınıfları",
+     "yanlis": "Zorunlu eğitimden muafiyet",
+     "dogruSolda": false,
+     "tabela": "Evde eğitim ve hastane",
+     "aciklama": "Evde ve hastanede eğitim verilir.",
+     "yanlisNeden": "Muafiyet değildir.",
      "anlat": [
-      "**Muafiyet ve Özel Durumlar**\n\n• **Muhtarlar**, okul müdürüyle iş birliği yaparak çağdaki çocukların künyelerini gösteren **üç nüsha** çizelgeyi dersler başlamadan en az **15 gün önce** hazırlar.\n• Okulu bitiremeyen çocuğa **en çok iki öğretim yılı** daha devam izni verilir; bu sürede de bitiremezse **tasdikname** verilip kaydı silinir."
+      "• **Özel eğitime ihtiyacı olan** çocuklar uygun kurum veya programlara yönlendirilir.\n• Sağlık nedeniyle devam edemeyenler için **evde eğitim** ve **hastane sınıfları**.\n• Öğretmenler kanun veya Cumhurbaşkanlığı kararnamesiyle verilen işler **dışında** **meslek dışı görevle** yükümlü tutulamaz.\n• **Muhtarlar**, okul müdürüyle çağ çocuklarının künyelerini gösteren **üç nüsha** çizelgeyi dersler başlamadan en az **15 gün önce** hazırlar.\n• Okulu bitiremeyen çocuğa **en çok iki öğretim yılı** daha devam izni; yine bitiremezse **tasdikname** verilip kaydı silinir.\n\n**Çalıştırma yasağı (md. 59):** zorunlu çağda olup okula **devam etmeyen** çocuk, ücretli ya da ücretsiz **hiçbir işte çalıştırılamaz**. Okula **devam eden** çocuk ancak **ders saatleri dışında** çalıştırılabilir."
      ]
     },
     {
-     "id": "q03",
-     "olay": "Bir öğrenci, mecburi öğrenim çağını bitirdiği hâlde ortaokulu bitirememiştir.",
-     "soru": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre bu öğrenciyle ilgili hangisi doğrudur?",
-     "dogru": "En çok iki öğretim yılı daha devam edebilir",
-     "yanlis": "Bir öğretim yılı daha devam edebilir",
-     "dogruSolda": true,
-     "tabela": "Muafiyet ve Özel Durumlar",
-     "aciklama": "Okulu bitiremeyen çocuklara en çok iki öğretim yılı daha devam izni verilir. Bu sürede de bitiremeyenlere tasdikname verilerek kayıtları silinir.",
-     "yanlisNeden": "Bir yıl değil, en çok iki yıldır."
-    },
-    {
-     "id": "q05",
-     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre ailede ölüm, düğün veya tarım işi gibi sebeplerle okul idaresince öğrenciye bir yılda verilebilecek en fazla izin süresi hangisidir?",
+     "id": "o2",
+     "olay": "Öğretmenler meslek dışı görevle yükümlü tutulabilir mi?",
      "soru": "",
-     "dogru": "15",
-     "yanlis": "10",
+     "dogru": "Yalnız kanun veya CBK ile verilen işlerde",
+     "yanlis": "Her zaman, müdür isterse",
      "dogruSolda": true,
-     "tabela": "15",
-     "aciklama": "Çocuğun ailesi yanında kalmasını gerektiren bu tür sebeplerle öğrencilere bir yıl içinde 15 günü geçmemek üzere okul idarelerince izin verilir.",
-     "yanlisNeden": "10 gün değil."
+     "tabela": "Yalnız kanun veya CBK",
+     "aciklama": "Meslek dışı görev ancak kanun/CBK ile.",
+     "yanlisNeden": "Müdür isteği yetmez."
     },
     {
-     "id": "q20",
-     "olay": "Mülki amirce yapılan tebliğe rağmen çocuğunu okula göndermeyen veliye gün başına idari para cezası verilmiş, veli buna rağmen çocuğunu göndermemiştir.",
-     "soru": "222 sayılı Kanun'un metnine göre bu veliye bundan sonra verilecek ceza hangisidir?",
-     "dogru": "500 TL idari para cezası",
-     "yanlis": "100 TL idari para cezası",
-     "dogruSolda": true,
-     "tabela": "500 TL idari para cezası",
-     "aciklama": "İlk aşamadaki 15 TL ile karıştırılır. Md. 56: gün başına 15 TL'ye rağmen göndermeyen veliye 500 TL verilir.",
-     "yanlisNeden": "Fiil karıştırıldı: 100 TL, soruya cevap vermeyen ya da yanlış beyanda bulunan içindir.",
-     "anlat": [
-      "**Para Cezası ve Çalıştırma Yasağı (md. 55-59)**\n\n• **Tebliğe rağmen çocuğunu okula göndermeyen veli**: Devamsız geçen **her gün için 15 TL** idari para cezası\n• **Bu cezaya rağmen göndermeyen ya da sebebini bildirmeyen veli**: **500 TL** idari para cezası\n• **Sorulara cevap vermeyen, yanlış beyanda bulunan**: **100 TL** idari para cezası\n• Bunlar kanun metnindeki tutarlardır; uygulamada her yıl yeniden değerleme oranıyla artar. Soruda kanun metni esas alınır."
-     ]
-    },
-    {
-     "id": "q04",
-     "olay": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre velinin, özrü nedeniyle okula gidemeyen çocuğunun durumunu okul idaresine bildirmesi gereken en geç süre hangisidir?",
+     "id": "o3",
+     "olay": "Muhtarlar çağ çocuklarının çizelgesini kaç nüsha hazırlar?",
      "soru": "",
-     "dogru": "3",
-     "yanlis": "1",
-     "dogruSolda": true,
-     "tabela": "3",
-     "aciklama": "Veli, vasi veya aile başkanı özrü yüzünden okula gidemeyen çocuğun durumunu en geç üç gün içinde okul idaresine bildirmekle yükümlüdür.",
-     "yanlisNeden": "1 gün değil.",
-     "anlat": [
-      "**Para Cezası ve Çalıştırma Yasağı (md. 55-59)**\n\n• **Tebliğ:** Muhtar ve mülki amir, devamsızlık bildirimini **en geç 3 gün** içinde veliye ulaştırır.\n• **Çalıştırma yasağı (md. 59):** Zorunlu ilköğretim çağında olup okula **devam etmeyen** çocuk, ücretli ya da ücretsiz **hiçbir işte çalıştırılamaz**. Okula devam eden çocuk da ancak **ders saatleri dışında** çalıştırılabilir."
-     ]
+     "dogru": "Üç nüsha",
+     "yanlis": "İki nüsha",
+     "dogruSolda": false,
+     "tabela": "Üç nüsha",
+     "aciklama": "Çizelge üç nüshadır.",
+     "yanlisNeden": "İki yanlıştır."
     },
     {
-     "id": "q21",
-     "olay": "Zorunlu ilköğretim çağında olup okula devam etmeyen bir çocuğun babasının dükkânında çalıştırılmasıyla ilgili 222 sayılı Kanun'a göre hangisi doğrudur?",
+     "id": "o4",
+     "olay": "Çizelge dersler başlamadan en az kaç gün önce hazırlanır?",
      "soru": "",
-     "dogru": "Hiçbir işte çalıştırılamaz",
-     "yanlis": "Muhtarın izniyle çalıştırılabilir",
+     "dogru": "15 gün",
+     "yanlis": "30 gün",
      "dogruSolda": true,
-     "tabela": "Hiçbir işte çalıştırılamaz",
-     "aciklama": "Aile yanında ücretsiz çalışmanın serbest olduğu sanılır. Md. 59: okula devam etmeyen çağdaki çocuk, ücretli ya da ücretsiz hiçbir işte çalıştırılamaz.",
-     "yanlisNeden": "Makam uyduruldu: Muhtarın böyle bir yetkisi yoktur."
+     "tabela": "15 gün",
+     "aciklama": "Süre 15 gündür.",
+     "yanlisNeden": "30 yanlıştır."
+    },
+    {
+     "id": "o5",
+     "olay": "Okulu bitiremeyen çocuğa en çok kaç yıl daha devam izni verilir?",
+     "soru": "",
+     "dogru": "İki öğretim yılı",
+     "yanlis": "Bir öğretim yılı",
+     "dogruSolda": false,
+     "tabela": "İki öğretim yılı",
+     "aciklama": "Ek süre iki yıldır.",
+     "yanlisNeden": "Bir yıl yanlıştır."
+    },
+    {
+     "id": "o6",
+     "olay": "Ek sürede de bitiremeyen çocuğa ne verilir?",
+     "soru": "",
+     "dogru": "Tasdikname",
+     "yanlis": "Diploma",
+     "dogruSolda": true,
+     "tabela": "Tasdikname",
+     "aciklama": "Bitiremeyene tasdikname verilir.",
+     "yanlisNeden": "Diploma bitirene verilir."
+    },
+    {
+     "id": "o7",
+     "olay": "Okula devam etmeyen çağ çocuğu bir işte çalıştırılabilir mi?",
+     "soru": "",
+     "dogru": "Hayır, hiçbir işte çalıştırılamaz",
+     "yanlis": "Evet, ücretsiz işlerde",
+     "dogruSolda": false,
+     "tabela": "Hayır, hiçbir işte",
+     "aciklama": "Ücretli ya da ücretsiz çalıştırılamaz.",
+     "yanlisNeden": "Ücretsiz iş de yasaktır."
+    },
+    {
+     "id": "o8",
+     "olay": "Okula devam eden çocuk ne zaman çalıştırılabilir?",
+     "soru": "",
+     "dogru": "Yalnız ders saatleri dışında",
+     "yanlis": "Hiçbir zaman",
+     "dogruSolda": true,
+     "tabela": "Yalnız ders saatleri dışında",
+     "aciklama": "Devam eden ders dışında çalışabilir.",
+     "yanlisNeden": "Mutlak yasak devam etmeyen içindir."
+    },
+    {
+     "id": "o9",
+     "olay": "Özel eğitime ihtiyacı olan çocuk ne yapılır?",
+     "soru": "",
+     "dogru": "Uygun kurum veya programa yönlendirilir",
+     "yanlis": "Okul kaydından muaf tutulur",
+     "dogruSolda": false,
+     "tabela": "Uygun kurum veya programa",
+     "aciklama": "Özel eğitim hakkı güvencededir.",
+     "yanlisNeden": "Muafiyet yoktur."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Bir öğrenci bir haftadır özürsüz okula gelmiyor; veli telefonlara cevap vermiyor.",
+   "soru": "Müdür ne yapmalı?",
+   "dogru": "Veliye bildirim yapmalı, sürerse mülki amire bildirmeli",
+   "yanlis": "Veliye kendisi para cezası yazmalı",
+   "dogruSolda": true,
+   "tabela": "Veliye bildirim yapmalı",
+   "aciklama": "Ceza yetkisi mülki amirdedir.",
+   "yanlisNeden": "Müdür ceza veremez."
+  },
+  {
+   "id": "x2",
+   "olay": "13 yaşındaki bir öğrenci okula gitmeyip babasının dükkânında ücretsiz çalışıyor.",
+   "soru": "Hukuka uygun mu?",
+   "dogru": "Hayır, devam etmeyen çağ çocuğu hiçbir işte çalıştırılamaz",
+   "yanlis": "Evet, ücret almadığı için",
+   "dogruSolda": false,
+   "tabela": "Hayır, devam etmeyen çağ",
+   "aciklama": "Ücretsiz çalışma da yasaktır.",
+   "yanlisNeden": "Ücretsizlik kurtarmaz."
+  },
+  {
+   "id": "x3",
+   "olay": "İlçe millî eğitim, öğretmenleri seçim dışı bir anket için kapı kapı dolaştırmak istiyor; kanuni dayanak yok.",
+   "soru": "Öğretmenler yükümlü mü?",
+   "dogru": "Hayır, kanun/CBK dışında meslek dışı görev verilemez",
+   "yanlis": "Evet, amir emridir",
+   "dogruSolda": true,
+   "tabela": "Hayır, kanun/CBK dışında",
+   "aciklama": "Meslek dışı görev için kanuni dayanak gerekir.",
+   "yanlisNeden": "Amir emri yetmez."
+  },
+  {
+   "id": "x4",
+   "olay": "Bir sınav sorusunda \"Tebliğe rağmen çocuğunu göndermeyen veliye kanuna göre devamsız her gün için ne ceza verilir?\" soruluyor.",
+   "soru": "Cevap nedir?",
+   "dogru": "15 TL",
+   "yanlis": "500 TL",
+   "dogruSolda": false,
+   "tabela": "15 TL",
+   "aciklama": "Günlük ceza 15 TL'dir.",
+   "yanlisNeden": "500 TL ikinci aşamadır."
+  },
   {
    "id": "e-1tboux1",
    "olay": "222'ye göre ilkokul kaydı neye göre yapılır?",

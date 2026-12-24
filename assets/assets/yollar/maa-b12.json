@@ -1,487 +1,671 @@
 {
  "konu": "maa-b12",
  "ad": "Farklılaştırma",
- "alt": "15 anlatım, 38 çatal.",
+ "alt": "Farklılaştırma: zenginleştirme ve destekleme, dört boyut, altı ilke, zenginleştirme tablosu, desteklemenin ayrıntıları.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Farklılaştırmanın İki Yönü",
-   "alt": "Dört Boyut",
+   "id": "kisa",
+   "ad": "Kısa yol: iki yön",
+   "alt": "İleriye zenginleştirme, zamana ihtiyacı olana destekleme",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "Bir öğretmen, öğrenme çıktılarına hızla ulaşan öğrencileri için konuyu derinleştiren açık uçlu görevler hazırlamış ve onların gerçek hayat problemleri üzerinde çalışmalarını sağlamıştır.",
-     "soru": "Öğretmenin yaptığı bu uygulama hangisidir?",
-     "dogru": "Zenginleştirme",
-     "yanlis": "Bireysel ödev",
-     "dogruSolda": false,
-     "tabela": "Zenginleştirme",
-     "aciklama": "Zenginleştirme ileri düzeydeki öğrenciler için içerik, süreç, ürün ve ortamın derinleştirilmesidir.",
-     "yanlisNeden": "Bireysel ödev bu uygulamanın adı değildir.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Farklılaştırma, ileri olana zenginleştirme ve zamana ihtiyacı olana destekleme sunan esnek bir yaklaşımdır.",
-      "**Farklılaştırmanın İki Yönü**\n\nFarklılaştırma, öğrencilerin hazır bulunuşluk, ilgi ve öğrenme profillerindeki farklılıklara göre öğrenme sürecinin düzenlenmesidir. Ortak metne göre **iki yönlüdür**:\n• **Zenginleştirme**: Kimin için?: Öğrenme çıktılarına ulaşmış, daha ileri düzeye hazır öğrenciler; Örnek: Derinleştirilmiş araştırma, açık uçlu proje, üst düzey problem"
-     ]
-    },
-    {
-     "id": "q24",
-     "olay": "Ünitenin öğrenme çıktılarına ulaşmış ve daha ileri düzeye hazır olan öğrencilere öğretmen derinleştirilmiş bir araştırma ve açık uçlu bir proje veriyor.",
-     "soru": "Öğretmenin uyguladığı hangisidir?",
-     "dogru": "Zenginleştirme",
-     "yanlis": "Ön değerlendirme",
-     "dogruSolda": false,
-     "tabela": "Zenginleştirme",
-     "aciklama": "İleri olana zenginleştirme, güçlük çekene destekleme sunulur."
-    },
-    {
-     "id": "q10",
-     "olay": "Bir sınıfta bazı öğrenciler öğrenme çıktılarına hızla ulaşmakta, bazıları ise daha fazla zamana ve tekrara ihtiyaç duymaktadır. Öğretmen her iki gruba yönelik farklı uygulamalar planlamıştır.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'nde farklılaştırmanın yapıldığı iki yön hangisidir?",
+     "id": "k1",
+     "olay": "Farklılaştırmanın iki yönü hangileridir?",
+     "soru": "",
      "dogru": "Zenginleştirme ve destekleme",
-     "yanlis": "Zenginleştirme ve hızlandırma",
-     "dogruSolda": false,
+     "yanlis": "Hızlandırma ve yavaşlatma",
+     "dogruSolda": true,
      "tabela": "Zenginleştirme ve destekleme",
-     "aciklama": "Hızlandırma gibi kavramlar çeldiricidir; modelde farklılaştırma zenginleştirme ve destekleme yönünde yapılır.",
-     "yanlisNeden": "Yarısı değiştirildi: Destekleme yerine hızlandırma yazılmış.",
+     "aciklama": "İki yön zenginleştirme ve desteklemedir.",
+     "yanlisNeden": "Hızlandırma-yavaşlatma modelin terimi değildir.",
      "anlat": [
-      "**Farklılaştırmanın İki Yönü**\n\n• **Destekleme**: Kimin için?: Öğrenme çıktılarına ulaşmakta güçlük çeken öğrenciler; Örnek: Ek örnek, somut materyal, adım adım rehberlik, akran desteği"
+      "**Farklılaştırma**, öğrencilerin **hazır bulunuşluk, ilgi ve öğrenme profillerindeki** farklılıklara göre öğrenme sürecinin düzenlenmesidir. **İki yönlüdür:**\n\n• **Zenginleştirme:** öğrenme çıktılarına ulaşmış, **daha ileri düzeye hazır** öğrenciler için; derinleştirilmiş araştırma, açık uçlu proje, üst düzey problem.\n• **Destekleme:** çıktılara ulaşmakta **güçlük çeken** öğrenciler için; ek örnek, somut materyal, adım adım rehberlik, akran desteği."
      ]
     },
     {
-     "id": "q32",
-     "olay": "Ünitenin öğrenme çıktılarına ulaşmakta güçlük çeken öğrencilere öğretmen ek örnek, somut materyal ve akran desteği sunuyor.",
-     "soru": "Öğretmenin uyguladığı hangisidir?",
+     "id": "k2",
+     "olay": "Öğrenme çıktılarına ulaşmış, ileri düzeye hazır öğrenciye ne sunulur?",
+     "soru": "",
+     "dogru": "Zenginleştirme",
+     "yanlis": "Destekleme",
+     "dogruSolda": false,
+     "tabela": "Zenginleştirme",
+     "aciklama": "İleri öğrenciye zenginleştirme sunulur.",
+     "yanlisNeden": "Destekleme güçlük çekene yöneliktir."
+    },
+    {
+     "id": "k3",
+     "olay": "Adım adım rehberlik ve akran desteği hangi yöndür?",
+     "soru": "",
      "dogru": "Destekleme",
-     "yanlis": "Köprü kurma",
-     "dogruSolda": false,
+     "yanlis": "Zenginleştirme",
+     "dogruSolda": true,
      "tabela": "Destekleme",
-     "aciklama": "Güçlük çekene destekleme, ileri olana zenginleştirme sunulur."
+     "aciklama": "Adım adım rehberlik desteklemedir.",
+     "yanlisNeden": "Zenginleştirme ileri düzeydir."
     },
     {
-     "id": "q38",
-     "olay": "Maarif Modeli'nde farklılaştırmanın iki yönü hangisidir?",
+     "id": "k4",
+     "olay": "Farklılaştırma neye göre yapılır?",
      "soru": "",
-     "dogru": "Zenginleştirme ve destekleme",
-     "yanlis": "Ödüllendirme ve cezalandırma",
-     "dogruSolda": true,
-     "tabela": "Zenginleştirme ve destekleme",
-     "aciklama": "Farklılaştırma ileri olan öğrenciye zenginleştirme, güçlük çekene destekleme sunar."
-    },
-    {
-     "id": "q13",
-     "olay": "Bir öğretmen, öğrencilerinin ünitede öğrendiklerini afiş, sunum ya da model gibi farklı yollarla göstermelerine olanak tanımıştır.",
-     "soru": "Bu uygulama farklılaştırmanın aşağıdaki boyutlarından hangisidir?",
-     "dogru": "Ürün",
-     "yanlis": "Süreç",
-     "dogruSolda": true,
-     "tabela": "Ürün",
-     "aciklama": "Süreç öğrencinin nasıl öğrendiğidir; öğrendiğini nasıl gösterdiği ürün boyutudur.",
-     "yanlisNeden": "En yakın boyut: Süreç nasıl öğrenildiğidir; en çok düşülen şık budur.",
-     "anlat": [
-      "**Dört Boyut**\n\n• **İçerik:** Öğrencinin ne öğrendiği (farklı düzeyde metinler, kaynaklar).\n• **Süreç:** Öğrencinin nasıl öğrendiği (farklı etkinlikler, gruplama).\n• **Ürün:** Öğrencinin öğrendiğini nasıl gösterdiği (afiş, sunum, model, yazı).\n• **Ortam:** Öğrenmenin gerçekleştiği fiziksel ve duygusal ortam."
-     ]
-    },
-    {
-     "id": "q23",
-     "olay": "Bir öğretmen, öğrencilerine ünite sonunda öğrendiklerini afiş, sunum ya da maket yaparak gösterme seçeneği sunmuştur.",
-     "soru": "Bu uygulama farklılaştırmanın aşağıdaki boyutlarından hangisinde yer alır?",
-     "dogru": "Ürün",
-     "yanlis": "Süreç",
-     "dogruSolda": true,
-     "tabela": "Ürün",
-     "aciklama": "Öğrenmenin gösterilmesi değerlendirme olarak cevaplanır. Öğrencinin öğrendiğini nasıl gösterdiğini çeşitlendirmek ürün boyutudur.",
-     "yanlisNeden": "Boyut karıştırıldı: Süreç nasıl öğrenildiğidir."
-    },
-    {
-     "id": "q26",
-     "olay": "I. İçerik\nII. Süreç\nIII. Ürün\nIV. Ortam",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre yukarıdakilerden hangileri farklılaştırmanın boyutlarındandır?",
-     "dogru": "I, II, III ve IV",
-     "yanlis": "II, III ve IV",
-     "dogruSolda": true,
-     "tabela": "Dört Boyut",
-     "aciklama": "Farklılaştırmanın dört boyutu içerik, süreç, ürün ve ortamdır; dördü de doğrudur."
+     "dogru": "Hazır bulunuşluk, ilgi ve öğrenme profili",
+     "yanlis": "Yalnız sınav notu",
+     "dogruSolda": false,
+     "tabela": "Hazır bulunuşluk, ilgi",
+     "aciklama": "Üç farklılık esas alınır.",
+     "yanlisNeden": "Yalnız not eksiktir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Dört Boyut",
-   "alt": "Temel İlkeler, Farklılaştırmanın Altı İlkesi (Ortak Metin 1.4.9)",
+   "id": "boyut",
+   "ad": "Dört boyut yolu",
+   "alt": "İçerik, süreç, ürün, ortam",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q29",
-     "olay": "Bir öğretmen, öğrencilerin öğrendiklerini kimi afiş, kimi sunum, kimi model hazırlayarak göstermesine izin vermektedir.",
-     "soru": "Öğretmenin bu uygulamada kullandığı farklılaştırma boyutu hangisidir?",
-     "dogru": "Ürün",
+     "id": "b1",
+     "olay": "Farklı düzeyde metin ve kaynak vermek hangi boyuttur?",
+     "soru": "",
+     "dogru": "İçerik",
      "yanlis": "Süreç",
      "dogruSolda": false,
-     "tabela": "Ürün",
-     "aciklama": "Öğrencinin ne öğrendiği içerik, nasıl öğrendiği süreç, öğrendiğini nasıl gösterdiği üründür."
-    },
-    {
-     "id": "q11",
-     "olay": "Bir okul müdürü, farklılaştırma uygulamalarının yalnızca belirli öğrencilere yönelik olduğunu düşünen öğretmenleri bilgilendirmektedir.",
-     "soru": "Farklılaştırmayla ilgili hangisi doğrudur?",
-     "dogru": "Bütün öğrenciler için düşünülür; yarıştırıcı ve ayrıştırıcı değildir.",
-     "yanlis": "Bütün öğrenciler için düşünülür; ancak ders saatleri dışında yapılır.",
-     "dogruSolda": false,
-     "tabela": "Temel İlkeler",
-     "aciklama": "\"Yalnızca\" kapsamı çeldiricidir; farklılaştırma bütün öğrenciler içindir.",
-     "yanlisNeden": "İlk yarı doğru, ikinci yarı bozuk: Farklılaştırma ders içinde de yapılır.",
+     "tabela": "İçerik",
+     "aciklama": "Ne öğrenildiği içeriktir.",
+     "yanlisNeden": "Süreç nasıl öğrenildiğidir.",
      "anlat": [
-      "**Temel İlkeler**\n\n• Farklılaştırma **yarıştırıcı ve ayrıştırıcı olmayan** bir yaklaşımla yapılır; öğrenciler etiketlenmez, sıralanmaz.\n• **Destekleme**, **evrensel tasarım** ilkelerine dayanır: öğrenme ortamı baştan herkesin erişebileceği biçimde tasarlanır.\n• Farklılaştırma yalnızca üstün yeteneklilere ya da yalnızca özel eğitim öğrencilerine yönelik değildir; **bütün öğrenciler** için düşünülür."
+      "• **İçerik:** öğrencinin **ne** öğrendiği (farklı düzeyde metin, kaynak).\n• **Süreç:** öğrencinin **nasıl** öğrendiği (farklı etkinlik, gruplama).\n• **Ürün:** öğrendiğini **nasıl gösterdiği** (afiş, sunum, model, yazı).\n• **Ortam:** öğrenmenin gerçekleştiği **fiziksel ve duygusal** ortam."
      ]
     },
     {
-     "id": "q25",
-     "olay": "Bir öğretmen, öğrenme ortamını baştan bütün öğrencilerin erişebileceği biçimde tasarlıyor ve güçlük çeken öğrencilere somut materyal ve adım adım rehberlik sunuyor.",
-     "soru": "Desteklemenin dayandığı bu anlayış hangisidir?",
-     "dogru": "Evrensel tasarım",
-     "yanlis": "Öğretmen yansıtması",
-     "dogruSolda": true,
-     "tabela": "Evrensel tasarım",
-     "aciklama": "Destekleme, ortamın baştan herkesin erişebileceği biçimde tasarlanmasını öngören evrensel tasarım ilkelerine dayanır."
-    },
-    {
-     "id": "q30",
-     "olay": "Farklılaştırmanın altı ilkesinden biri olmayan hangisidir?",
+     "id": "b2",
+     "olay": "Farklı etkinlik ve gruplama hangi boyuttur?",
      "soru": "",
-     "dogru": "Öğrencilerin başarıya göre sıralanması",
-     "yanlis": "Her öğrencinin kendi hızında ilerlemesi",
-     "dogruSolda": false,
-     "tabela": "Temel İlkeler",
-     "aciklama": "Farklılaştırma yarıştırıcı değildir; öğrenciler sıralanmaz."
-    },
-    {
-     "id": "q40",
-     "olay": "Maarif Modeli'ne göre destekleme hangi ilkelere dayanır?",
-     "soru": "",
-     "dogru": "Evrensel tasarım",
-     "yanlis": "Bloom taksonomisi",
-     "dogruSolda": false,
-     "tabela": "Evrensel tasarım",
-     "aciklama": "Destekleme, öğrenme ortamının baştan herkesin erişebileceği biçimde tasarlandığı evrensel tasarım ilkelerine dayanır."
-    },
-    {
-     "id": "q03",
-     "olay": "Bir okul müdürü, öğretmenlerden derslerinde farklılaştırılmış öğretim uygulamalarını yaygınlaştırmalarını istemektedir.",
-     "soru": "Hangisi farklılaştırmanın ilkelerinden biridir?",
-     "dogru": "Her öğrencinin kendi hızında ilerlemesi",
-     "yanlis": "Bütün öğrencilerin aynı hızda ilerlemesi",
-     "dogruSolda": false,
-     "tabela": "Farklılaştırmanın Altı",
-     "aciklama": "Farklılaştırmanın ilkelerinden biri her öğrencinin kendi hızında ilerlemesidir.",
-     "yanlisNeden": "Aynı hızda ilerlemek farklılaştırmaya aykırıdır.",
-     "anlat": [
-      "**Temel İlkeler**\n\n**Okul yöneticisi açısından** Farklılaştırma etkinlik kitapları ve materyallerinin okulda erişilebilir olması. Destekleme ve zenginleştirme çalışmalarının zümre planlarında yer alması. Destek eğitim odası, BİLSEM yönlendirmesi ve rehberlik servisiyle iş birliği.",
-      "**Farklılaştırmanın Altı İlkesi (Ortak Metin 1.4.9)**\n\n1. **Esneklik** (farklılaştırmanın **en önemli özelliği**)\n2. Bireysel farklılıklara saygı\n3. Değişime açıklık\n4. Bireysel ve grup beklentileri dengesi\n5. Her öğrencinin kendi hızında ilerlemesi\n6. Sürekli, geliştirici (biçimlendirici) ve çeşitli değerlendirme yöntemleri"
-     ]
-    },
-    {
-     "id": "q14",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde farklılaştırılmış öğretimin çeşitli ilkeleri sayılmakta ve bunlardan biri en önemli özellik olarak vurgulanmaktadır.",
-     "soru": "Ortak Metin'e göre farklılaştırmanın en önemli özelliği hangisidir?",
-     "dogru": "Esneklik",
-     "yanlis": "Değişime açıklık",
-     "dogruSolda": false,
-     "tabela": "Esneklik",
-     "aciklama": "Altı ilkenin hepsi farklılaştırmanın ilkesidir; ancak Ortak Metin \"Esneklik, farklılaştırmanın en önemli özelliğidir.\" der.",
-     "yanlisNeden": "Doğru ama sorulan değil: Değişime açıklık bir ilkedir."
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Farklılaştırmanın Altı İlkesi (Ortak Metin 1.4.9)",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q15",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde farklılaştırılmış öğretimin ilkeleri belirlenmiştir.",
-     "soru": "Hangisi bu ilkelerden biri değildir?",
-     "dogru": "Öğrencilerin başarı düzeyine göre kalıcı gruplara ayrılması",
-     "yanlis": "Sürekli, geliştirici ve çeşitli değerlendirme yöntemleri",
-     "dogruSolda": true,
-     "tabela": "Farklılaştırmanın Altı",
-     "aciklama": "Ortak Metin esnek gruplamayı önerir; kalıcı başarı grupları farklılaştırma ilkesi değildir. Altı ilke: esneklik, bireysel farklılıklara saygı, değişime açıklık, bireysel-grup beklentileri dengesi, kendi hızında ilerleme, sürekli-geliştirici değerlendirme.",
-     "yanlisNeden": "Doğru bilgi: Bir ilkedir."
-    },
-    {
-     "id": "q28",
-     "olay": "Ortak Metin'e göre farklılaştırmanın en önemli özelliği hangisidir?",
-     "soru": "",
-     "dogru": "Esneklik",
-     "yanlis": "Yarıştırıcılık",
-     "dogruSolda": true,
-     "tabela": "Esneklik",
-     "aciklama": "Farklılaştırma yarıştırıcı ve ayrıştırıcı değildir; öğrenciler etiketlenmez. En önemli özelliği esnekliktir."
-    },
-    {
-     "id": "q39",
-     "olay": "Maarif Modeli'ne göre farklılaştırmanın en önemli özelliği hangisidir?",
-     "soru": "",
-     "dogru": "Esneklik",
-     "yanlis": "Sıralama",
-     "dogruSolda": true,
-     "tabela": "Esneklik",
-     "aciklama": "Farklılaştırmanın altı ilkesinden en önemlisi esnekliktir."
-    },
-    {
-     "id": "q08",
-     "olay": "Bir okul müdürü, öğretmenlerin farklılaştırılmış öğretim uygulamalarını incelemektedir.",
-     "soru": "Hangisi farklılaştırmanın ilkelerinden biri değildir?",
-     "dogru": "Bütün öğrencilerin aynı hızda ilerlemesi",
-     "yanlis": "Öğrencinin ilgi ve hazır bulunuşluğunun dikkate alınması",
-     "dogruSolda": false,
-     "tabela": "Farklılaştırmanın Altı",
-     "aciklama": "Farklılaştırma her öğrencinin kendi hızında ilerlemesini ilke edinir; bütün öğrencilerin aynı hızda ilerlemesi bu ilkeye aykırıdır.",
-     "yanlisNeden": "İlgi ve hazırbulunuşluk farklılaştırmanın temelidir.",
-     "anlat": [
-      "**Farklılaştırmanın Altı İlkesi (Ortak Metin 1.4.9)**\n\n• Farklılaştırılmış öğretim bir **çatı kavramdır**; öğretmen **içerik, süreç ve ürünü** öğrencinin **hazırbulunuşluğu, ilgi alanları ve öğrenme profiline** göre özelleştirir.\n• Etkili farklılaştırmada özellikle **esnek gruplama** kullanılır; sınıfta hep aynı yol haritası izlenmez.\n• Hedef **her öğrenci için ayrı bir plan yapmak değildir**; uygulamalar bireysel, ikili-grup ya da bütün sınıfla yapılabilir."
-     ]
-    },
-    {
-     "id": "q22",
-     "olay": "Bir öğretmen, yıl başındaki sınava göre sınıfı kalıcı olarak \"iyiler\" ve \"zayıflar\" diye iki gruba ayırmış ve gruplara bu adlarla seslenmeye başlamıştır.",
-     "soru": "Bu uygulamanın Ortak Metin'deki farklılaştırma anlayışına aykırı olmasının nedeni hangisidir?",
-     "dogru": "Farklılaştırma yarıştırıcı ve ayrıştırıcı olmamalı, öğrenciler etiketlenmemeli; esnek gruplama esastır.",
-     "yanlis": "Farklılaştırma her öğrenci için ayrı plan gerektirir",
-     "dogruSolda": false,
-     "tabela": "Farklılaştırmanın Altı",
-     "aciklama": "Hazır bulunuşluğa göre gruplamak farklılaştırma gibi görünür. Ama kalıcı ve etiketleyen gruplama yasaktır; farklılaştırmada esneklik ve esnek gruplama esastır.",
-     "yanlisNeden": "Yaygın yanılgı: Ortak Metin ayrı plan gerekmediğini açıkça söyler."
-    },
-    {
-     "id": "q27",
-     "olay": "I. Yalnız üstün yetenekli öğrencilere yöneliktir.\nII. Amaç her öğrenci için ayrı bir plan yapmaktır.\nIII. Esnek gruplama kullanılır.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'ne göre farklılaştırmayla ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "Yalnız III",
-     "yanlis": "II ve III",
-     "dogruSolda": false,
-     "tabela": "Farklılaştırmanın Altı",
-     "aciklama": "Farklılaştırma bütün öğrenciler içindir ve her öğrenciye ayrı plan demek değildir. Doğru olan yalnız esnek gruplamadır."
-    },
-    {
-     "id": "q31",
-     "olay": "Öğretmenin içerik, süreç ve ürünü özelleştirirken dayandığı üç öğrenci özelliği hangisinde doğru verilmiştir?",
-     "soru": "",
-     "dogru": "Hazırbulunuşluk, ilgi alanları, öğrenme profili",
-     "yanlis": "Not ortalaması, sınav puanı, devamsızlık",
-     "dogruSolda": true,
-     "tabela": "Farklılaştırmanın Altı",
-     "aciklama": "Farklılaştırma hazırbulunuşluk, ilgi ve öğrenme profiline göre yapılır."
-    },
-    {
-     "id": "q34",
-     "olay": "Ortak Metin'e göre etkili farklılaştırmayla ilgili hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Hedef, her öğrenci için ayrı bir plan yapmaktır",
-     "yanlis": "Sınıfta hep aynı yol haritası izlenmez",
-     "dogruSolda": true,
-     "tabela": "Farklılaştırmanın Altı",
-     "aciklama": "Farklılaştırmada hedef her öğrenci için ayrı plan yapmak değildir."
-    }
-   ]
-  },
-  {
-   "id": "y4",
-   "ad": "4. Farklılaştırmanın Altı İlkesi (Ortak Metin 1.4.9) (2)",
-   "alt": "Zenginleştirme Tablosunun Ana Başlıkları, Desteklemenin Ayrıntıları",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q41",
-     "olay": "Farklılaştırmayla ilgili hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Her öğrenciye ayrı bir plan yapmayı zorunlu kılar",
-     "yanlis": "Bütün öğrenciler için düşünülür",
-     "dogruSolda": true,
-     "tabela": "Farklılaştırmanın Altı",
-     "aciklama": "Hedef her öğrenci için ayrı plan yapmak değildir; uygulamalar bireysel, grup ya da bütün sınıfla yapılabilir."
-    },
-    {
-     "id": "q12",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde farklılaştırma çeşitli boyutlarda uygulanmaktadır.",
-     "soru": "Hangisi farklılaştırmanın boyutlarından biri değildir?",
-     "dogru": "Not",
+     "dogru": "Süreç",
      "yanlis": "Ürün",
-     "dogruSolda": false,
-     "tabela": "Not",
-     "aciklama": "Boyutlar içerik, süreç, ürün ve ortamdır; not ya da ölçme ayrı bir boyut değildir.",
-     "yanlisNeden": "Doğru bilgi: Ürün bir boyuttur.",
-     "anlat": [
-      "**Farklılaştırmanın Altı İlkesi (Ortak Metin 1.4.9)**\n\n• Farklılaştırılmış yaşantılarda ölçme **sürekli ve tanıya dayalıdır**.\nSakın düşme: Farklılaştırma \"her öğrenciye ayrı plan\" demek değildir. Ortak Metin bunu açıkça söyler."
-     ]
-    },
-    {
-     "id": "q16",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde farklılaştırılmış öğretimin uygulanışı açıklanmaktadır.",
-     "soru": "Farklılaştırılmış öğretimle ilgili hangisi yanlıştır?",
-     "dogru": "Amaç her öğrenci için ayrı bir plan hazırlamaktır",
-     "yanlis": "Etkili farklılaştırmada esnek gruplama kullanılır",
-     "dogruSolda": false,
-     "tabela": "Farklılaştırmanın Altı",
-     "aciklama": "Ortak Metin farklılaştırmanın kişilere odaklansa da hedefinin her öğrenci için özel bir plan yapmak olmadığını açıkça belirtir.",
-     "yanlisNeden": "Doğru bilgi: Esnek gruplama kullanılır."
-    },
-    {
-     "id": "q17",
-     "olay": "Bir öğretmen, zenginleştirme çalışmasında öğrencilere önemli bilim insanlarının hayatlarını incelettirmiş, öğrencilerin hazırladığı ürünleri ise belediye meclisi üyelerine sunmalarını sağlamıştır.",
-     "soru": "Bu uygulamalar, Ortak Metin'deki zenginleştirme tablosunun aşağıdaki alt başlıklarından hangileriyle örtüşür?",
-     "dogru": "Seçkin kişiler ve gerçek alıcı kitle",
-     "yanlis": "Karmaşıklık ve grup etkileşimi",
      "dogruSolda": true,
-     "tabela": "Zenginleştirme Tablosunun",
-     "aciklama": "İçerik boyutundaki \"seçkin kişiler\" önemli kişilikler ve dehâlar üzerinde çalışmayı; ürün boyutundaki \"gerçek alıcı kitle\" projelerin gerçek hedef kitlelere sunulmasını ifade eder. Evrensel tasarım ve bireyselleştirme destekleme tablolarına aittir.",
-     "yanlisNeden": "Başka alt başlıklar: Senaryoyla örtüşmez.",
-     "anlat": [
-      "**Zenginleştirme Tablosunun Ana Başlıkları**\n\nZenginleştirme, akranlarına göre **daha ileri düzeydeki** öğrenciler içindir; programın **ötesinde** genişletilmiş ve derin öğrenme sunar.\n• **İçerik**: Soyutluk (daha az veri, daha çok kavram ve genelleme), karmaşıklık, çeşitlilik (program dışı konu ve disiplinler), organizasyon, **seçkin kişiler** (önemli kişilikler ve dehâlar), yöntemler (araştırma yöntemleri), ekonomiklik"
-     ]
+     "tabela": "Süreç",
+     "aciklama": "Nasıl öğrenildiği süreçtir.",
+     "yanlisNeden": "Ürün gösterme biçimidir."
     },
     {
-     "id": "q18",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde zenginleştirme tablosunun süreç boyutunda \"öğretim hızı\" alt başlığı yer almaktadır.",
-     "soru": "Bu alt başlık hangisini ifade eder?",
-     "dogru": "Anlatımın kısa tutulmasını ve tekrarlardan kaçınılmasını",
-     "yanlis": "Konuların daha yavaş ve tekrarlı işlenmesini",
+     "id": "b3",
+     "olay": "Öğrencinin öğrendiğini afiş ya da sunumla göstermesi hangi boyuttur?",
+     "soru": "",
+     "dogru": "Ürün",
+     "yanlis": "İçerik",
      "dogruSolda": false,
-     "tabela": "Zenginleştirme Tablosunun",
-     "aciklama": "Zenginleştirmede öğretim hızı, anlatımın kısa tutulması ve tekrardan kaçınılmasıdır. Yavaş ilerleme ve ek süre destekleme uygulamalarıdır.",
-     "yanlisNeden": "Yön ters çevrildi: Yavaş ve tekrarlı işleme destekleme uygulamasıdır.",
+     "tabela": "Ürün",
+     "aciklama": "Gösterme biçimi üründür.",
+     "yanlisNeden": "İçerik ne öğrenildiğidir."
+    },
+    {
+     "id": "b4",
+     "olay": "Öğrenmenin gerçekleştiği fiziksel ve duygusal ortam hangi boyuttur?",
+     "soru": "",
+     "dogru": "Ortam",
+     "yanlis": "Süreç",
+     "dogruSolda": true,
+     "tabela": "Ortam",
+     "aciklama": "Fiziksel ve duygusal ortam ortam boyutudur.",
+     "yanlisNeden": "Süreç etkinliktir."
+    }
+   ]
+  },
+  {
+   "id": "ilke",
+   "ad": "İlkeler yolu",
+   "alt": "Esneklik en önemlisi",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "i1",
+     "olay": "Farklılaştırmanın en önemli özelliği nedir?",
+     "soru": "",
+     "dogru": "Esneklik",
+     "yanlis": "Hız",
+     "dogruSolda": true,
+     "tabela": "Esneklik",
+     "aciklama": "En önemli özellik esnekliktir.",
+     "yanlisNeden": "Hız ilke değildir.",
      "anlat": [
-      "**Zenginleştirme Tablosunun Ana Başlıkları**\n\n• **Süreç**: Üst düzey düşünme, **açık uçluluk**, keşifçi öğrenme, akıl yürütme, **seçimde özgürlük**, süreç çeşitlendirmesi, araştırma yöntemleri, **öğretim hızı** (anlatım kısa, tekrar yok), grup etkileşimi\n• **Ürün**: Gerçek hayat problemleri, **gerçek alıcı kitle**, profesyonel ölçütlerle ürün değerlendirmesi, sentez ürün, üründe çeşitlilik, **dönüşümler**"
+      "**Altı ilke:**\n1. **Esneklik** (**en önemli** özellik)\n2. Bireysel farklılıklara **saygı**\n3. **Değişime açıklık**\n4. Bireysel ve grup beklentileri **dengesi**\n5. Her öğrencinin **kendi hızında** ilerlemesi\n6. **Sürekli, geliştirici (biçimlendirici) ve çeşitli** değerlendirme",
+      "• Farklılaştırma **yarıştırıcı ve ayrıştırıcı olmayan** yaklaşımla yapılır; öğrenciler **etiketlenmez, sıralanmaz**.\n• **Bütün öğrenciler** için düşünülür; yalnız üstün yetenekliler ya da yalnız özel eğitim öğrencileri için değil.\n• Farklılaştırılmış öğretim bir **çatı kavramdır**; öğretmen **içerik, süreç ve ürünü** hazırbulunuşluk, ilgi ve öğrenme profiline göre özelleştirir.\n• Etkili farklılaştırmada **esnek gruplama** kullanılır; hep aynı yol haritası izlenmez.\n• Hedef **her öğrenci için ayrı plan yapmak değildir**; bireysel, ikili-grup ya da bütün sınıfla yapılabilir.\n• Farklılaştırılmış yaşantılarda ölçme **sürekli ve tanıya dayalıdır**."
      ]
     },
     {
-     "id": "q35",
-     "olay": "Bir öğretmen, konuyu önceden kavramış öğrencilerle çalışırken anlatımı kısa tutmakta, tekrar yapmamakta ve öğrencilere çalışma yolunu seçme özgürlüğü tanımaktadır.",
-     "soru": "Zenginleştirmede bu uygulamalar aşağıdaki boyutlardan hangisine aittir?",
+     "id": "i2",
+     "olay": "Hangisi farklılaştırmanın altı ilkesinden biridir?",
+     "soru": "",
+     "dogru": "Bireysel farklılıklara saygı",
+     "yanlis": "Öğrencilerin başarıya göre sıralanması",
+     "dogruSolda": false,
+     "tabela": "Bireysel farklılıklara saygı",
+     "aciklama": "Saygı ilkedir.",
+     "yanlisNeden": "Sıralama ilkeye aykırıdır."
+    },
+    {
+     "id": "i3",
+     "olay": "Hangisi farklılaştırmanın altı ilkesinden biridir?",
+     "soru": "",
+     "dogru": "Değişime açıklık",
+     "yanlis": "Tek tip program",
+     "dogruSolda": true,
+     "tabela": "Değişime açıklık",
+     "aciklama": "Değişime açıklık ilkedir.",
+     "yanlisNeden": "Tek tip program farklılaştırmanın karşıtıdır."
+    },
+    {
+     "id": "i4",
+     "olay": "Hangisi farklılaştırmanın altı ilkesinden biridir?",
+     "soru": "",
+     "dogru": "Bireysel ve grup beklentileri dengesi",
+     "yanlis": "Yalnız grup beklentisi",
+     "dogruSolda": false,
+     "tabela": "Bireysel ve grup",
+     "aciklama": "Denge ilkedir.",
+     "yanlisNeden": "Yalnız grup eksiktir."
+    },
+    {
+     "id": "i5",
+     "olay": "Öğrencilerin ilerleme hızıyla ilgili ilke nedir?",
+     "soru": "",
+     "dogru": "Her öğrenci kendi hızında ilerler",
+     "yanlis": "Herkes aynı hızda ilerler",
+     "dogruSolda": true,
+     "tabela": "Her öğrenci kendi hızında",
+     "aciklama": "Kendi hızında ilerleme ilkedir.",
+     "yanlisNeden": "Aynı hız tuzaktır."
+    },
+    {
+     "id": "i6",
+     "olay": "Farklılaştırmada hangi değerlendirme yöntemleri kullanılır?",
+     "soru": "",
+     "dogru": "Sürekli, geliştirici ve çeşitli",
+     "yanlis": "Yalnız dönem sonu sınavı",
+     "dogruSolda": false,
+     "tabela": "Sürekli, geliştirici",
+     "aciklama": "Değerlendirme süreklidir.",
+     "yanlisNeden": "Yalnız dönem sonu eksiktir."
+    },
+    {
+     "id": "i7",
+     "olay": "Farklılaştırma nasıl bir yaklaşımla yapılır?",
+     "soru": "",
+     "dogru": "Yarıştırıcı ve ayrıştırıcı olmayan",
+     "yanlis": "Öğrencileri düzeye göre etiketleyen",
+     "dogruSolda": true,
+     "tabela": "Yarıştırıcı ve ayrıştırıcı",
+     "aciklama": "Etiketleme yapılmaz.",
+     "yanlisNeden": "Etiketleme ilkeye aykırıdır."
+    },
+    {
+     "id": "i8",
+     "olay": "Farklılaştırma kimler için düşünülür?",
+     "soru": "",
+     "dogru": "Bütün öğrenciler",
+     "yanlis": "Yalnız üstün yetenekliler",
+     "dogruSolda": false,
+     "tabela": "Bütün öğrenciler",
+     "aciklama": "Farklılaştırma herkes içindir.",
+     "yanlisNeden": "Yalnız üstün yetenekli tuzaktır."
+    },
+    {
+     "id": "i9",
+     "olay": "Farklılaştırma her öğrenciye ayrı plan yapmak mıdır?",
+     "soru": "",
+     "dogru": "Hayır, bireysel, grup ya da bütün sınıfla yapılabilir",
+     "yanlis": "Evet, her öğrenciye ayrı plan gerekir",
+     "dogruSolda": true,
+     "tabela": "Hayır, bireysel, grup ya da",
+     "aciklama": "Ayrı plan hedef değildir.",
+     "yanlisNeden": "Ortak Metin bunu açıkça reddeder."
+    },
+    {
+     "id": "i10",
+     "olay": "Etkili farklılaştırmada hangi gruplama kullanılır?",
+     "soru": "",
+     "dogru": "Esnek gruplama",
+     "yanlis": "Sabit düzey grupları",
+     "dogruSolda": true,
+     "tabela": "Esnek gruplama",
+     "aciklama": "Gruplama esnektir.",
+     "yanlisNeden": "Sabit grup etiketlemedir."
+    },
+    {
+     "id": "i11",
+     "olay": "Farklılaştırılmış yaşantılarda ölçme nasıldır?",
+     "soru": "",
+     "dogru": "Sürekli ve tanıya dayalı",
+     "yanlis": "Yalnız sonuç odaklı",
+     "dogruSolda": false,
+     "tabela": "Sürekli ve tanıya dayalı",
+     "aciklama": "Ölçme sürekli ve tanılayıcıdır.",
+     "yanlisNeden": "Yalnız sonuç eksiktir."
+    },
+    {
+     "id": "i12",
+     "olay": "Farklılaştırılmış öğretim nasıl bir kavramdır?",
+     "soru": "",
+     "dogru": "Çatı kavram",
+     "yanlis": "Tek bir yöntem",
+     "dogruSolda": true,
+     "tabela": "Çatı kavram",
+     "aciklama": "Farklılaştırma çatı kavramdır.",
+     "yanlisNeden": "Tek yöntem değildir."
+    }
+   ]
+  },
+  {
+   "id": "zengin",
+   "ad": "Zenginleştirme yolu",
+   "alt": "Programın ötesi",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "z1",
+     "olay": "Zenginleştirmede içerik boyutundaki \"soyutluk\" ne demektir?",
+     "soru": "",
+     "dogru": "Daha az veri, daha çok kavram ve genelleme",
+     "yanlis": "Daha çok veri ve ayrıntı",
+     "dogruSolda": false,
+     "tabela": "Daha az veri, daha çok",
+     "aciklama": "Soyutluk kavram ve genellemedir.",
+     "yanlisNeden": "Çok veri tersidir.",
+     "anlat": [
+      "Zenginleştirme, akranlarına göre **daha ileri düzeydeki** öğrenciler için; programın **ötesinde** genişletilmiş ve derin öğrenme.\n\n• **İçerik:** **soyutluk** (daha az veri, daha çok kavram ve genelleme), karmaşıklık, **çeşitlilik** (program dışı konu ve disiplinler), organizasyon, **seçkin kişiler** (önemli kişilikler, dehâlar), yöntemler, ekonomiklik.\n• **Süreç:** üst düzey düşünme, **açık uçluluk**, keşifçi öğrenme, akıl yürütme, **seçimde özgürlük**, süreç çeşitlendirmesi, araştırma yöntemleri, **öğretim hızı** (anlatım kısa, tekrar yok), grup etkileşimi.\n• **Ürün:** gerçek hayat problemleri, **gerçek alıcı kitle**, profesyonel ölçütlerle değerlendirme, sentez ürün, üründe çeşitlilik, **dönüşümler**.\n• **Öğrenme ortamı:** ortamın tanımı ve önemi, tercihler, **öğrenen merkezli** ortamlar."
+     ]
+    },
+    {
+     "id": "z2",
+     "olay": "\"Seçkin kişiler\" zenginleştirmenin hangi boyutundadır?",
+     "soru": "",
+     "dogru": "İçerik",
+     "yanlis": "Ürün",
+     "dogruSolda": true,
+     "tabela": "İçerik",
+     "aciklama": "Seçkin kişiler içerik boyutundadır.",
+     "yanlisNeden": "Ürün değildir."
+    },
+    {
+     "id": "z3",
+     "olay": "Program dışı konu ve disiplinlere yer vermek içerikte hangi başlıktır?",
+     "soru": "",
+     "dogru": "Çeşitlilik",
+     "yanlis": "Karmaşıklık",
+     "dogruSolda": false,
+     "tabela": "Çeşitlilik",
+     "aciklama": "Program dışı konu çeşitliliktir.",
+     "yanlisNeden": "Karmaşıklık derinliktir."
+    },
+    {
+     "id": "z4",
+     "olay": "\"Açık uçluluk\" ve \"seçimde özgürlük\" zenginleştirmenin hangi boyutundadır?",
+     "soru": "",
      "dogru": "Süreç",
      "yanlis": "İçerik",
      "dogruSolda": true,
      "tabela": "Süreç",
-     "aciklama": "Öğretim hızı (anlatım kısa, tekrar yok) ve seçimde özgürlük zenginleştirmenin süreç boyutundadır."
+     "aciklama": "İkisi süreç boyutundadır.",
+     "yanlisNeden": "İçerik değildir."
     },
     {
-     "id": "q06",
-     "olay": "Türkiye Yüzyılı Maarif Modeli'nde farklılaştırma, zenginleştirme ve destekleme olmak üzere iki yönde yapılmaktadır.",
-     "soru": "Destekleme uygulamasının yapıldığı öğrenciler hangisidir?",
-     "dogru": "Desteğe ihtiyaç duyan öğrenciler için",
-     "yanlis": "Yalnız yabancı uyruklu öğrenciler için",
+     "id": "z5",
+     "olay": "Zenginleştirmede öğretim hızı nasıldır?",
+     "soru": "",
+     "dogru": "Anlatım kısa, tekrar yok",
+     "yanlis": "Bol tekrar, yavaş anlatım",
+     "dogruSolda": false,
+     "tabela": "Anlatım kısa, tekrar yok",
+     "aciklama": "Hız artırılır, tekrar azalır.",
+     "yanlisNeden": "Bol tekrar desteklemedir."
+    },
+    {
+     "id": "z6",
+     "olay": "\"Gerçek alıcı kitle\" zenginleştirmenin hangi boyutundadır?",
+     "soru": "",
+     "dogru": "Ürün",
+     "yanlis": "Ortam",
      "dogruSolda": true,
-     "tabela": "Desteklemenin Ayrıntıları",
-     "aciklama": "Destekleme, öğrenme sürecinde daha fazla zaman ve tekrara ihtiyaç duyan öğrenciler içindir; zenginleştirme ise ileri düzeydeki öğrencilere yöneliktir.",
-     "yanlisNeden": "Yalnız yabancı uyruklulara yönelik değildir.",
-     "anlat": [
-      "**Zenginleştirme Tablosunun Ana Başlıkları**\n\n• **Öğrenme ortamı**: Ortamın tanımı ve önemi, tercihler, öğrenen merkezli ortamlar",
-      "**Desteklemenin Ayrıntıları**\n\n• Destekleme, **daha fazla zaman ve tekrara ihtiyaç duyan** öğrenciler için içerik, süreç, ürün ve öğrenme ortamındaki uyarlamalardır.\n• Bu, öğrencinin **öğrenme becerisinin düşük olduğu anlamına gelmez**; derin düşünme ve problem çözmede yetenekli olabilir. Önemli olan **kendi hızında** ilerlemesi için zaman ve destek almasıdır.\n• Öğretmenin rolü öğrencinin **güçlü yönlerini** ortaya çıkarmak ve **öz güvenini** inşa etmektir."
-     ]
+     "tabela": "Ürün",
+     "aciklama": "Gerçek alıcı kitle üründedir.",
+     "yanlisNeden": "Ortam değildir."
+    },
+    {
+     "id": "z7",
+     "olay": "\"Dönüşümler\" ve \"sentez ürün\" hangi boyuttadır?",
+     "soru": "",
+     "dogru": "Ürün",
+     "yanlis": "Süreç",
+     "dogruSolda": false,
+     "tabela": "Ürün",
+     "aciklama": "Bunlar ürün boyutundadır.",
+     "yanlisNeden": "Süreç değildir."
+    },
+    {
+     "id": "z8",
+     "olay": "Zenginleştirmede ürün nasıl değerlendirilir?",
+     "soru": "",
+     "dogru": "Profesyonel ölçütlerle",
+     "yanlis": "Yalnız öğretmenin beğenisiyle",
+     "dogruSolda": true,
+     "tabela": "Profesyonel ölçütlerle",
+     "aciklama": "Ürün profesyonel ölçütlerle değerlendirilir.",
+     "yanlisNeden": "Beğeni ölçüt değildir."
+    },
+    {
+     "id": "z9",
+     "olay": "Zenginleştirmede öğrenme ortamı nasıl olmalıdır?",
+     "soru": "",
+     "dogru": "Öğrenen merkezli",
+     "yanlis": "Öğretmen merkezli",
+     "dogruSolda": false,
+     "tabela": "Öğrenen merkezli",
+     "aciklama": "Ortam öğrenen merkezlidir.",
+     "yanlisNeden": "Öğretmen merkezli değildir."
+    },
+    {
+     "id": "z10",
+     "olay": "Keşifçi öğrenme ve akıl yürütme hangi boyuttadır?",
+     "soru": "",
+     "dogru": "Süreç",
+     "yanlis": "Ürün",
+     "dogruSolda": false,
+     "tabela": "Süreç",
+     "aciklama": "İkisi süreç boyutundadır.",
+     "yanlisNeden": "Ürün değildir."
+    },
+    {
+     "id": "z11",
+     "olay": "Zenginleştirme programla ilişkili olarak ne sunar?",
+     "soru": "",
+     "dogru": "Programın ötesinde genişletilmiş ve derin öğrenme",
+     "yanlis": "Programın tekrarını",
+     "dogruSolda": true,
+     "tabela": "Programın ötesinde",
+     "aciklama": "Zenginleştirme programın ötesidir.",
+     "yanlisNeden": "Tekrar desteklemedir."
     }
    ]
   },
   {
-   "id": "y5",
-   "ad": "5. Desteklemenin Ayrıntıları",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "destek",
+   "ad": "Destekleme yolu",
+   "alt": "Kendi hızı, güçlü yön, evrensel tasarım",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q07",
-     "olay": "Bir öğretmen, farklılaştırılmış öğretim uygulamalarında öğrencilere sunulan konuyu, öğrenme etkinliklerini, öğrencilerin ortaya koyacağı çalışmaları ve öğrenme ortamını öğrencilerin ihtiyaçlarına göre düzenlemektedir.",
-     "soru": "Türkiye Yüzyılı Maarif Modeli'nde zenginleştirme ve destekleme uygulamalarının yapıldığı boyutlar hangisidir?",
-     "dogru": "İçerik, süreç, ürün ve öğrenme ortamı",
-     "yanlis": "Yalnız ölçme-değerlendirme",
-     "dogruSolda": true,
-     "tabela": "Desteklemenin Ayrıntıları",
-     "aciklama": "Her iki farklılaştırma türü de içerik, süreç, ürün ve öğrenme ortamı boyutlarında yapılır.",
-     "yanlisNeden": "Yalnız ölçme-değerlendirme değildir."
-    },
-    {
-     "id": "q19",
-     "olay": "Bir öğretmen, destekleme uygulamasına alınan öğrencilerin öğrenme becerisinin düşük olduğunu düşünmektedir.",
-     "soru": "Ortak Metin'e göre destekleme ile ilgili hangisi doğrudur?",
-     "dogru": "Daha fazla zaman ve tekrara ihtiyaç duyan öğrenciler içindir ve öğrencinin öğrenme becerisinin düşük olduğu anlamına gelmez.",
-     "yanlis": "Daha fazla zaman ve tekrara ihtiyaç duyan öğrenciler içindir ve öğrencinin öğrenme becerisinin düşük olduğunu gösterir.",
+     "id": "d1",
+     "olay": "Destekleme kimler içindir?",
+     "soru": "",
+     "dogru": "Daha fazla zaman ve tekrara ihtiyaç duyan öğrenciler",
+     "yanlis": "Yalnız özel eğitim öğrencileri",
      "dogruSolda": false,
-     "tabela": "Desteklemenin Ayrıntıları",
-     "aciklama": "Destekleme daha fazla zaman ve tekrara ihtiyaç duyanlar için içerik, süreç, ürün ve öğrenme ortamında uyarlamadır. Ortak Metin bunun öğrenme becerisinin düşük olduğu anlamına gelmediğini vurgular. Programın ötesine geçen zenginleştirmedir.",
-     "yanlisNeden": "İkinci yarı ters çevrildi: \"Gelmez\" yerine \"gösterir\" yazılmış."
-    },
-    {
-     "id": "q02",
-     "olay": "Bir öğretmen, konuyu öğrenmekte zorlanan öğrencileri için içeriği farklı biçimlerde sunmakta, onlara ek zaman tanımakta ve öğrenme sürecini her birinin ihtiyacına göre düzenlemektedir.",
-     "soru": "Desteğe ihtiyaç duyan öğrenciler için yapılan destekleme aşağıdaki ilkelerden hangisine dayanır?",
-     "dogru": "Evrensel tasarım ilkeleri",
-     "yanlis": "Ezbere dayalı tekrar",
-     "dogruSolda": true,
-     "tabela": "Evrensel tasarım ilkeleri",
-     "aciklama": "Destekleme evrensel tasarım ilkeleri ve bireyselleştirme öğeleriyle yapılır.",
-     "yanlisNeden": "Ezbere dayalı tekrar modelin anlayışı değildir.",
+     "tabela": "Daha fazla zaman ve tekrara",
+     "aciklama": "Destekleme zamana ihtiyacı olanlar içindir.",
+     "yanlisNeden": "Yalnız özel eğitim tuzaktır.",
      "anlat": [
-      "**Desteklemenin Ayrıntıları**\n\n• Destekleme öğrencinin sosyal-duygusal becerilerinden **kendini tanıma (öz farkındalık), kendini düzenleme (öz düzenleme), kendine uyarlama (öz yansıtma)** becerilerini geliştirmeyi ve **süreç temelli ölçmeyi** içerir.\n• Destekleme tabloları iki sütunludur: **Öğrenme İçin Evrensel Tasarım İlkeleri** ve **Bireyselleştirme Ögeleri**."
+      "• Destekleme, **daha fazla zaman ve tekrara** ihtiyaç duyan öğrenciler için içerik, süreç, ürün ve ortam uyarlamalarıdır.\n• Bu, öğrencinin **öğrenme becerisinin düşük olduğu anlamına gelmez**; önemli olan **kendi hızında** ilerlemesi için zaman ve destek almasıdır.\n• Öğretmenin rolü öğrencinin **güçlü yönlerini** ortaya çıkarmak ve **öz güvenini** inşa etmektir.\n• Destekleme **öz farkındalık, öz düzenleme, öz yansıtma** becerilerini geliştirmeyi ve **süreç temelli ölçmeyi** içerir.\n• Destekleme **evrensel tasarım** ilkelerine dayanır: ortam baştan **herkesin erişebileceği** biçimde tasarlanır.\n• Amaç, öğrencinin performansta **sınıftaki akranlarına yetişebilmesi**.",
+      "Destekleme tabloları iki sütunludur: **Öğrenme İçin Evrensel Tasarım İlkeleri** ve **Bireyselleştirme Ögeleri**.\n\nÖrnekler:\n• **İçerik:** sesli kitap, alt yazılı video, içeriği **küçük parçalara** bölme.\n• **Süreç:** oyunlaştırma, **basamaklandırılmış talimat**, kontrol listesi.\n• **Ürün:** proje, sunum, sözlü sınav seçenekleri, **uzatılmış zaman**.\n• **Ortam:** ekran okuyucu, sessiz çalışma alanı, **yapılandırılmış günlük rutin**."
      ]
     },
     {
-     "id": "q20",
-     "olay": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nde destekleme uygulamalarına yönelik tablolar yer almaktadır.",
-     "soru": "Bu tablolar aşağıdaki başlıklardan hangileri altında düzenlenmiştir?",
-     "dogru": "Öğrenme İçin Evrensel Tasarım İlkeleri ve Bireyselleştirme Ögeleri",
-     "yanlis": "Seçkin Kişiler ve Gerçek Alıcı Kitle",
-     "dogruSolda": false,
-     "tabela": "Desteklemenin Ayrıntıları",
-     "aciklama": "Destekleme tabloları içerik, süreç, ürün ve öğrenme ortamı için \"Öğrenme İçin Evrensel Tasarım İlkeleri\" ve \"Bireyselleştirme Ögeleri\" sütunlarıyla verilir. Soyutluk, seçkin kişiler ve gerçek alıcı kitle zenginleştirme tablosundadır.",
-     "yanlisNeden": "Tablo karıştırıldı: Zenginleştirme alt başlıklarıdır."
-    },
-    {
-     "id": "q21",
-     "olay": "Bir öğretmen, destekleme uygulamasına alınan öğrencilerin kendi öğrenme süreçlerinin farkına varmalarını, bu süreci yönetmelerini ve öğrendiklerini kendi durumlarına uyarlamalarını hedeflemektedir.",
-     "soru": "Ortak Metin'e göre destekleme yaklaşımında geliştirilmesi istenen sosyal-duygusal öğrenme becerileri hangisidir?",
-     "dogru": "Kendini tanıma, kendini düzenleme, kendine uyarlama",
-     "yanlis": "Karar verme, problem çözme, eleştirel düşünme",
-     "dogruSolda": true,
-     "tabela": "Desteklemenin Ayrıntıları",
-     "aciklama": "Ortak Metin destekleme kapsamında kendini tanıma (öz farkındalık), kendini düzenleme (öz düzenleme) ve kendine uyarlama (öz yansıtma) becerilerinin geliştirilmesini sayar. Karar verme, problem çözme ve eleştirel düşünme üst düzey düşünme becerileridir.",
-     "yanlisNeden": "Bileşen karıştırıldı: Bunlar KB3'tür."
-    },
-    {
-     "id": "q36",
-     "olay": "Ortak Metin'e göre destekleme, öğrencinin aşağıdaki sosyal-duygusal becerilerinden hangilerini geliştirmeyi içerir?",
+     "id": "d2",
+     "olay": "Destek alan bir öğrencinin öğrenme becerisi düşük müdür?",
      "soru": "",
-     "dogru": "Kendini tanıma, kendini düzenleme, kendine uyarlama",
+     "dogru": "Hayır, kendi hızında ilerlemesi için destek alır",
+     "yanlis": "Evet",
+     "dogruSolda": true,
+     "tabela": "Hayır, kendi hızında",
+     "aciklama": "Destek düşük beceri demek değildir.",
+     "yanlisNeden": "Etiketleme tuzaktır."
+    },
+    {
+     "id": "d3",
+     "olay": "Desteklemede öğretmenin rolü nedir?",
+     "soru": "",
+     "dogru": "Güçlü yönleri ortaya çıkarmak ve öz güveni inşa etmek",
+     "yanlis": "Eksikleri sürekli göstermek",
+     "dogruSolda": false,
+     "tabela": "Güçlü yönleri ortaya",
+     "aciklama": "Rol güçlü yönleri çıkarmaktır.",
+     "yanlisNeden": "Eksik vurgusu öz güveni kırar."
+    },
+    {
+     "id": "d4",
+     "olay": "Destekleme hangi SDB becerilerini geliştirmeyi içerir?",
+     "soru": "",
+     "dogru": "Öz farkındalık, öz düzenleme, öz yansıtma",
      "yanlis": "İletişim, iş birliği, sosyal farkındalık",
-     "dogruSolda": false,
-     "tabela": "Desteklemenin Ayrıntıları",
-     "aciklama": "Destekleme benlik becerilerini (öz farkındalık, öz düzenleme, öz yansıtma) geliştirmeyi ve süreç temelli ölçmeyi içerir."
-    },
-    {
-     "id": "q37",
-     "olay": "Maarif Modeli'nde destekleme tablolarının iki sütunu hangisinde doğru olarak verilmiştir?",
-     "soru": "",
-     "dogru": "Öğrenme İçin Evrensel Tasarım İlkeleri – Bireyselleştirme Ögeleri",
-     "yanlis": "Öğrenme kanıtları – Öğretmen yansıtmaları",
      "dogruSolda": true,
-     "tabela": "Desteklemenin Ayrıntıları",
-     "aciklama": "Destekleme tabloları Öğrenme İçin Evrensel Tasarım İlkeleri ve Bireyselleştirme Ögeleri sütunlarından oluşur."
+     "tabela": "Öz farkındalık, öz",
+     "aciklama": "Benlik becerileri geliştirilir.",
+     "yanlisNeden": "Diğerleri SDB2'dir."
     },
     {
-     "id": "q33",
-     "olay": "Bir öğretmen, dikkati kolay dağılan öğrenciler için sınıfta sessiz bir çalışma köşesi oluşturmuş ve günlük çalışmaları yapılandırılmış bir rutine bağlamıştır.",
-     "soru": "Öğretmen farklılaştırmayı aşağıdaki boyutlardan hangisinde yapmıştır?",
-     "dogru": "Öğrenme ortamı",
-     "yanlis": "Değerlendirme",
+     "id": "d5",
+     "olay": "Destekleme hangi ilkelere dayanır?",
+     "soru": "",
+     "dogru": "Evrensel tasarım",
+     "yanlis": "Hızlandırma",
      "dogruSolda": false,
-     "tabela": "Öğrenme ortamı",
-     "aciklama": "Sessiz çalışma alanı ve yapılandırılmış günlük rutin öğrenme ortamında yapılan uyarlamalardır.",
+     "tabela": "Evrensel tasarım",
+     "aciklama": "Destekleme evrensel tasarıma dayanır.",
+     "yanlisNeden": "Hızlandırma zenginleştirmeye yakındır."
+    },
+    {
+     "id": "d6",
+     "olay": "Evrensel tasarım ne demektir?",
+     "soru": "",
+     "dogru": "Ortamın baştan herkesin erişebileceği biçimde tasarlanması",
+     "yanlis": "Her öğrenciye ayrı sınıf açılması",
+     "dogruSolda": true,
+     "tabela": "Ortamın baştan herkesin",
+     "aciklama": "Evrensel tasarım herkese erişimdir.",
+     "yanlisNeden": "Ayrı sınıf ayrıştırmadır."
+    },
+    {
+     "id": "d7",
+     "olay": "Destekleme tablolarının iki sütunu hangileridir?",
+     "soru": "",
+     "dogru": "Evrensel Tasarım İlkeleri ve Bireyselleştirme Ögeleri",
+     "yanlis": "İçerik ve Ürün",
+     "dogruSolda": false,
+     "tabela": "Evrensel Tasarım İlkeleri",
+     "aciklama": "İki sütun bunlardır.",
+     "yanlisNeden": "İçerik ve ürün boyuttur."
+    },
+    {
+     "id": "d8",
+     "olay": "İçeriği küçük parçalara bölmek desteklemenin hangi boyutudur?",
+     "soru": "",
+     "dogru": "İçerik",
+     "yanlis": "Ürün",
+     "dogruSolda": true,
+     "tabela": "İçerik",
+     "aciklama": "Parçalara bölmek içerik uyarlamasıdır.",
+     "yanlisNeden": "Ürün gösterme biçimidir."
+    },
+    {
+     "id": "d9",
+     "olay": "Basamaklandırılmış talimat ve oyunlaştırma desteklemenin hangi boyutudur?",
+     "soru": "",
+     "dogru": "Süreç",
+     "yanlis": "Ortam",
+     "dogruSolda": false,
+     "tabela": "Süreç",
+     "aciklama": "Bunlar süreç uyarlamasıdır.",
+     "yanlisNeden": "Ortam fiziksel düzendir."
+    },
+    {
+     "id": "d10",
+     "olay": "Uzatılmış zaman ve sözlü sınav seçeneği desteklemenin hangi boyutudur?",
+     "soru": "",
+     "dogru": "Ürün",
+     "yanlis": "Süreç",
+     "dogruSolda": false,
+     "tabela": "Ürün",
+     "aciklama": "Bunlar ürün uyarlamasıdır.",
+     "yanlisNeden": "Süreç değildir."
+    },
+    {
+     "id": "d11",
+     "olay": "Yapılandırılmış günlük rutin ve sessiz çalışma alanı hangi boyuttur?",
+     "soru": "",
+     "dogru": "Ortam",
+     "yanlis": "İçerik",
+     "dogruSolda": true,
+     "tabela": "Ortam",
+     "aciklama": "Bunlar ortam uyarlamasıdır.",
+     "yanlisNeden": "İçerik değildir."
+    },
+    {
+     "id": "d12",
+     "olay": "Desteklemenin amacı nedir?",
+     "soru": "",
+     "dogru": "Öğrencinin akranlarına yetişebilmesi",
+     "yanlis": "Öğrencinin ayrı sınıfa alınması",
+     "dogruSolda": false,
+     "tabela": "Öğrencinin akranlarına",
+     "aciklama": "Amaç akranlara yetişmektir.",
+     "yanlisNeden": "Ayrı sınıf amaç değildir."
+    },
+    {
+     "id": "d13",
+     "olay": "Desteklemede hangi ölçme yaklaşımı yer alır?",
+     "soru": "",
+     "dogru": "Süreç temelli ölçme",
+     "yanlis": "Yalnız sonuç sınavı",
+     "dogruSolda": true,
+     "tabela": "Süreç temelli ölçme",
+     "aciklama": "Destekleme süreç temelli ölçme içerir.",
+     "yanlisNeden": "Yalnız sonuç eksiktir."
+    },
+    {
+     "id": "d14",
+     "olay": "Sesli kitap ve alt yazılı video hangi boyuttadır?",
+     "soru": "",
+     "dogru": "İçerik",
+     "yanlis": "Ortam",
+     "dogruSolda": false,
+     "tabela": "İçerik",
+     "aciklama": "Bunlar içerik uyarlamasıdır.",
+     "yanlisNeden": "Ortam değildir."
+    }
+   ]
+  },
+  {
+   "id": "yonetici",
+   "ad": "Okul yöneticisi açısından yolu",
+   "alt": "Materyal, zümre, iş birliği",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "y1",
+     "olay": "Farklılaştırma çalışmaları hangi planlarda yer almalıdır?",
+     "soru": "",
+     "dogru": "Zümre planlarında",
+     "yanlis": "Yalnız okul gelişim planında",
+     "dogruSolda": true,
+     "tabela": "Zümre planlarında",
+     "aciklama": "Zümre planlarında yer alır.",
+     "yanlisNeden": "Yalnız okul gelişim planı eksiktir.",
      "anlat": [
-      "**Desteklemenin Ayrıntıları**\n\n• Örnekler: içerikte sesli kitap ve alt yazılı video, içeriği küçük parçalara bölme; süreçte oyunlaştırma, basamaklandırılmış talimat ve kontrol listesi; üründe proje, sunum, sözlü sınav seçenekleri, **uzatılmış zaman**; ortamda ekran okuyucu, sessiz çalışma alanı, **yapılandırılmış günlük rutin**.\n• Amaç, öğrencinin performans yönünden **sınıftaki akranlarına yetişebilmesini** desteklemektir."
+      "• Farklılaştırma **etkinlik kitapları ve materyallerinin** okulda erişilebilir olması.\n• Destekleme ve zenginleştirme çalışmalarının **zümre planlarında** yer alması.\n• **Destek eğitim odası**, **BİLSEM yönlendirmesi** ve **rehberlik servisiyle** iş birliği."
      ]
+    },
+    {
+     "id": "y2",
+     "olay": "Farklılaştırmada okul yöneticisinin iş birliği yapacağı birimler hangileridir?",
+     "soru": "",
+     "dogru": "Destek eğitim odası, BİLSEM ve rehberlik servisi",
+     "yanlis": "Okul kantini ve servis şirketi",
+     "dogruSolda": false,
+     "tabela": "Destek eğitim odası, BİLSEM",
+     "aciklama": "Bu üç birimle iş birliği yapılır.",
+     "yanlisNeden": "Kantin ilgisizdir."
+    },
+    {
+     "id": "y3",
+     "olay": "Yönetici materyal açısından neyi sağlar?",
+     "soru": "",
+     "dogru": "Farklılaştırma kitap ve materyallerinin erişilebilir olmasını",
+     "yanlis": "Ek ders ücretlerini",
+     "dogruSolda": true,
+     "tabela": "Farklılaştırma kitap",
+     "aciklama": "Materyal erişimi sağlanır.",
+     "yanlisNeden": "Ek ders ücreti ilgisizdir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Öğretmen konuyu hızla bitiren bir öğrenciye gerçek bir belediye sorununa çözüm önerisi hazırlatıp belediyeye sundurdu.",
+   "soru": "Bu uygulama nedir?",
+   "dogru": "Zenginleştirme (gerçek alıcı kitle)",
+   "yanlis": "Destekleme",
+   "dogruSolda": true,
+   "tabela": "Zenginleştirme (gerçek",
+   "aciklama": "Gerçek alıcı kitleye ürün zenginleştirmedir.",
+   "yanlisNeden": "Destekleme güçlük çekene yöneliktir."
+  },
+  {
+   "id": "e2",
+   "olay": "Okuma güçlüğü çeken öğrenciye sesli kitap ve uzatılmış süre verildi.",
+   "soru": "Bu uygulama nedir?",
+   "dogru": "Destekleme",
+   "yanlis": "Zenginleştirme",
+   "dogruSolda": false,
+   "tabela": "Destekleme",
+   "aciklama": "Sesli kitap ve ek süre desteklemedir.",
+   "yanlisNeden": "Zenginleştirme ileri düzeydir."
+  },
+  {
+   "id": "e3",
+   "olay": "Müdür \"Her öğrenci için ayrı bir ders planı hazırlayın\" dedi.",
+   "soru": "Bu talep farklılaştırmaya uygun mu?",
+   "dogru": "Hayır, ayrı plan hedef değildir",
+   "yanlis": "Evet, farklılaştırma budur",
+   "dogruSolda": true,
+   "tabela": "Hayır, ayrı plan hedef",
+   "aciklama": "Ortak Metin ayrı planı hedef görmez.",
+   "yanlisNeden": "En yaygın yanılgıdır."
+  },
+  {
+   "id": "e4",
+   "olay": "Öğretmen sınıfı \"zayıflar\" ve \"iyiler\" diye sabit iki gruba ayırdı.",
+   "soru": "Hangi ilkeye aykırıdır?",
+   "dogru": "Yarıştırıcı ve ayrıştırıcı olmama",
+   "yanlis": "Değişime açıklık",
+   "dogruSolda": false,
+   "tabela": "Yarıştırıcı ve ayrıştırıcı",
+   "aciklama": "Etiketleme ayrıştırıcıdır.",
+   "yanlisNeden": "Değişime açıklık ayrı ilkedir."
+  },
+  {
+   "id": "e5",
+   "olay": "Hangisi desteklemenin ürün boyutundaki bir uyarlamadır?",
+   "soru": "",
+   "dogru": "Sözlü sınav seçeneği",
+   "yanlis": "Ekran okuyucu",
+   "dogruSolda": true,
+   "tabela": "Sözlü sınav seçeneği",
+   "aciklama": "Sözlü sınav üründedir.",
+   "yanlisNeden": "Ekran okuyucu ortamdadır."
+  },
+  {
+   "id": "e6",
+   "olay": "Hangisi zenginleştirmenin süreç boyutunda yer almaz?",
+   "soru": "",
+   "dogru": "Bol tekrar",
+   "yanlis": "Seçimde özgürlük",
+   "dogruSolda": false,
+   "tabela": "Bol tekrar",
+   "aciklama": "Zenginleştirmede tekrar yoktur.",
+   "yanlisNeden": "Seçimde özgürlük süreçtedir."
+  }
+ ]
 }

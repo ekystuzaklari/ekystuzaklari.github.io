@@ -1,348 +1,816 @@
 {
  "konu": "mev-b41",
  "ad": "Anayasa: Olağanüstü Hal, Yargı Güvenceleri ve Anayasa Mahkemesi",
- "alt": "27 anlatım, 23 çatal.",
+ "alt": "Anayasa'da atlanan kurallar: ara seçim, milletvekilliğinin düşmesi, savaş hâli, Cumhurbaşkanının cezai sorumluluğu, olağanüstü hal, Diyanet, yargı güvenceleri, AYM, HSK, inkılap kanunları.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Yasama: ara seçim ve üyeliğin düşmesi",
-   "alt": "Yürütme: Cumhurbaşkanının cezai sorumluluğu (md. 105), Olağanüstü hal (md. 119)",
+   "id": "kisa",
+   "ad": "Kısa yol: çok kişinin atladığı kurallar",
+   "alt": "Anayasa ayrıntıları",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q12",
-     "olay": "Anayasa'ya göre ara seçimlerle ilgili hangisi yanlıştır?",
+     "id": "k1",
+     "olay": "Bugün kanun hükmünde kararname (KHK) çıkarılabilir mi?",
      "soru": "",
-     "dogru": "Ara seçim her yıl düzenli olarak yapılır",
-     "yanlis": "Genel seçimlere bir yıl kala ara seçim yapılamaz",
+     "dogru": "Hayır, 2017'de kaldırıldı",
+     "yanlis": "Evet, olağanüstü hâlde",
      "dogruSolda": false,
-     "tabela": "Yasama: ara seçim",
-     "aciklama": "md. 78: Ara seçime dönemde bir kez gidilir; her yıl yapılmaz.",
-     "yanlisNeden": "Bir yıl kala yapılmaması doğrudur.",
+     "tabela": "Hayır, 2017'de kaldırıldı",
+     "aciklama": "KHK kalktı; yerine CBK geldi.",
+     "yanlisNeden": "Olağanüstü hâlde de CBK çıkarılır.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Bu bölüm Anayasa'da sık sorulan ama çok kişinin atladığı kuralları toplar: ara seçim ve milletvekilliğinin düşmesi, Cumhurbaşkanının cezai sorumluluğu, olağanüstü hal, Diyanet, yargı güvenceleri, Anayasa Mahkemesi ve HSK'nın kuruluşu, inkılap kanunları.",
-      "**Yasama: ara seçim ve üyeliğin düşmesi**\n\n**Ara seçim (md. 78):**\n• Ara seçime **her seçim döneminde bir kez** gidilir.\n• **Genel seçimlerden 30 ay** geçmedikçe ara seçim yapılamaz.\n• Ancak boşalan üyeliklerin sayısı **üye tamsayısının yüzde beşini** bulursa ara seçimlerin **üç ay içinde** yapılmasına karar verilir.\n• **Genel seçimlere bir yıl kala** ara seçim yapılamaz.\n**Milletvekilliğinin düşmesi (md. 84):**\n• **İstifa**: Başkanlık Divanı istifanın geçerliliğini tespit eder, **Genel Kurul** kararlaştırır."
+      "Bu bölüm Anayasa'da **sık sorulan ama çok kişinin atladığı** kuralları toplar.\n\nBak hocam: **KHK artık yoktur.** 2017'de **Bakanlar Kurulu ve KHK kaldırıldı**; yerine **Cumhurbaşkanlığı kararnamesi (CBK)** geldi. Şıkta \"KHK çıkarır\" görürsen geç."
      ]
     },
     {
-     "id": "q19",
-     "olay": "Anayasa'ya göre milletvekilinin, Meclis çalışmalarına izinsiz veya özürsüz olarak bir ay içinde toplam kaç birleşim günü katılmaması hâlinde milletvekilliğinin düşmesine karar verilebilir?",
+     "id": "k2",
+     "olay": "KHK'nın yerine ne geldi?",
      "soru": "",
-     "dogru": "5",
-     "yanlis": "3",
+     "dogru": "Cumhurbaşkanlığı kararnamesi",
+     "yanlis": "Bakanlar Kurulu kararı",
+     "dogruSolda": true,
+     "tabela": "Cumhurbaşkanlığı kararnamesi",
+     "aciklama": "KHK'nın yerini CBK aldı.",
+     "yanlisNeden": "Bakanlar Kurulu da kalktı."
+    }
+   ]
+  },
+  {
+   "id": "yasama",
+   "ad": "Yasama ayrıntıları yolu",
+   "alt": "Md. 78, 84, 92",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "y1",
+     "olay": "Boşalan üyelikler yüzde kaçı bulursa ara seçim 30 ay beklenmeden yapılır?",
+     "soru": "",
+     "dogru": "Yüzde beş",
+     "yanlis": "Yüzde on",
      "dogruSolda": false,
-     "tabela": "5",
-     "aciklama": "md. 84: Bir ay içinde toplam beş birleşim günü izinsiz veya özürsüz katılmayan milletvekilinin üyeliğinin düşmesine Genel Kurul üye tamsayısının salt çoğunluğuyla karar verebilir.",
+     "tabela": "Yüzde beş",
+     "aciklama": "Yüzde beşte ara seçim zorunlu olur.",
+     "yanlisNeden": "Yüzde on yanlıştır.",
      "anlat": [
-      "**Yasama: ara seçim ve üyeliğin düşmesi**\n\n• **Kesin hüküm giyme veya kısıtlanma**: Kesin yargı kararının **Genel Kurula bildirilmesiyle**.\n• **Bağdaşmayan bir görevi sürdürmede ısrar**: Yetkili komisyon raporu üzerine Genel Kurulun **gizli oyuyla**.\n• **Devamsızlık:** bir ay içinde toplam **beş birleşim günü** izinsiz veya özürsüz katılmama: Başkanlık Divanı tespit eder, Genel Kurul **üye tamsayısının salt çoğunluğuyla**."
+      "**Ara seçim (md. 78):** her dönemde **bir kez**; genel seçimden **30 ay** geçmedikçe yapılamaz; boşalan üyelik **yüzde beşi** bulursa **üç ay içinde** yapılır; genel seçime **bir yıl kala** yapılamaz.\n\n**Milletvekilliğinin düşmesi (md. 84):**\n• **İstifa:** Başkanlık Divanı geçerliliği tespit eder, **Genel Kurul** kararlaştırır.\n• **Kesin hüküm veya kısıtlanma:** kesin kararın **Genel Kurula bildirilmesiyle**.\n• **Bağdaşmayan görevde ısrar:** komisyon raporu üzerine Genel Kurulun **gizli oyuyla**.\n• **Devamsızlık:** bir ayda toplam **beş birleşim günü** izinsiz katılmama; Genel Kurul **üye tamsayısının salt çoğunluğuyla**.\n\n**Savaş hâli (md. 92):** savaş ilanı, TSK'nın yurt dışına gönderilmesi, yabancı kuvvetin Türkiye'de bulunması izni **TBMM'nindir**. Meclis tatildeyken **ani silahlı saldırıda** **Cumhurbaşkanı** kuvvet kullanmaya karar verebilir."
      ]
     },
     {
-     "id": "q22",
-     "olay": "Anayasa'ya göre TBMM tatilde iken ülkenin ani bir silahlı saldırıya uğraması hâlinde Türk Silahlı Kuvvetlerinin kullanılmasına kim karar verebilir?",
+     "id": "y2",
+     "olay": "Boşalma yüzde beşi bulunca ara seçim kaç ay içinde yapılır?",
+     "soru": "",
+     "dogru": "Üç ay",
+     "yanlis": "Altı ay",
+     "dogruSolda": true,
+     "tabela": "Üç ay",
+     "aciklama": "Ara seçim üç ay içindedir.",
+     "yanlisNeden": "Altı ay yanlıştır."
+    },
+    {
+     "id": "y3",
+     "olay": "Milletvekilliği devamsızlık nedeniyle hangi durumda düşer?",
+     "soru": "",
+     "dogru": "Bir ayda toplam beş birleşim günü izinsiz katılmama",
+     "yanlis": "Bir yılda on gün katılmama",
+     "dogruSolda": false,
+     "tabela": "Bir ayda toplam beş",
+     "aciklama": "Ölçü bir ayda beş birleşimdir.",
+     "yanlisNeden": "Yıllık ölçü yoktur."
+    },
+    {
+     "id": "y4",
+     "olay": "Devamsızlık nedeniyle düşme kararı kaç oyla verilir?",
+     "soru": "",
+     "dogru": "Üye tamsayısının salt çoğunluğu",
+     "yanlis": "Üçte iki",
+     "dogruSolda": true,
+     "tabela": "Üye tamsayısının salt",
+     "aciklama": "Devamsızlıkta salt çoğunluk aranır.",
+     "yanlisNeden": "Üçte iki yanlıştır."
+    },
+    {
+     "id": "y5",
+     "olay": "Kesin hüküm giyen milletvekilinin üyeliği nasıl düşer?",
+     "soru": "",
+     "dogru": "Kararın Genel Kurula bildirilmesiyle",
+     "yanlis": "Gizli oylamayla",
+     "dogruSolda": false,
+     "tabela": "Kararın Genel Kurula",
+     "aciklama": "Bildirim yeterlidir.",
+     "yanlisNeden": "Oylama gerekmez."
+    },
+    {
+     "id": "y6",
+     "olay": "Bağdaşmayan görevi sürdüren milletvekilinin üyeliği nasıl düşer?",
+     "soru": "",
+     "dogru": "Genel Kurulun gizli oyuyla",
+     "yanlis": "Kendiliğinden",
+     "dogruSolda": true,
+     "tabela": "Genel Kurulun gizli oyuyla",
+     "aciklama": "Isrardaki üye gizli oyla düşer.",
+     "yanlisNeden": "Kendiliğinden değildir."
+    },
+    {
+     "id": "y7",
+     "olay": "Milletvekilinin istifasını kim kararlaştırır?",
+     "soru": "",
+     "dogru": "Genel Kurul",
+     "yanlis": "Meclis Başkanı tek başına",
+     "dogruSolda": false,
+     "tabela": "Genel Kurul",
+     "aciklama": "İstifayı Genel Kurul kararlaştırır.",
+     "yanlisNeden": "Başkan tek başına değildir."
+    },
+    {
+     "id": "y8",
+     "olay": "Türk askerinin yabancı ülkeye gönderilmesine kim izin verir?",
+     "soru": "",
+     "dogru": "TBMM",
+     "yanlis": "Cumhurbaşkanı tek başına",
+     "dogruSolda": true,
+     "tabela": "TBMM",
+     "aciklama": "Bu yetki TBMM'nindir.",
+     "yanlisNeden": "Cumhurbaşkanı yalnız ani saldırıda karar verir."
+    },
+    {
+     "id": "y9",
+     "olay": "Meclis tatildeyken ani silahlı saldırıda kuvvet kullanmaya kim karar verebilir?",
      "soru": "",
      "dogru": "Cumhurbaşkanı",
-     "yanlis": "TBMM Başkanı",
+     "yanlis": "Genelkurmay Başkanı",
      "dogruSolda": false,
      "tabela": "Cumhurbaşkanı",
-     "aciklama": "md. 92: TBMM tatil veya ara vermedeyken ani silahlı saldırı hâlinde Cumhurbaşkanı Silahlı Kuvvetlerin kullanılmasına karar verebilir; savaş hâli ilanı TBMM'nindir.",
-     "anlat": [
-      "**Yasama: ara seçim ve üyeliğin düşmesi**\n\n**Savaş hâli ve silahlı kuvvet kullanma (md. 92):** Savaş hâli ilanına ve Türk Silahlı Kuvvetlerinin yabancı ülkelere gönderilmesine ya da yabancı silahlı kuvvetlerin Türkiye'de bulunmasına izin verme yetkisi **TBMM'nindir**. TBMM tatilde veya ara vermedeyken ülke **ani bir silahlı saldırıya** uğrarsa **Cumhurbaşkanı** Silahlı Kuvvetlerin kullanılmasına karar verebilir."
-     ]
+     "aciklama": "Bu durumda Cumhurbaşkanı karar verir.",
+     "yanlisNeden": "Genelkurmay değildir."
     },
     {
-     "id": "q09",
-     "olay": "Cumhurbaşkanı hakkında soruşturma açılmasına TBMM'nin hangi oy çokluğuyla karar verilir?",
+     "id": "y10",
+     "olay": "Bir dönemde kaç kez ara seçim yapılır?",
      "soru": "",
-     "dogru": "Üye tamsayısının beşte üçü",
-     "yanlis": "Üye tamsayısının üçte ikisi",
+     "dogru": "Bir kez",
+     "yanlis": "İki kez",
      "dogruSolda": false,
-     "tabela": "Üye tamsayısının beşte üçü",
-     "aciklama": "md. 105: Önerge üye tamsayısının salt çoğunluğuyla verilir; soruşturma açılmasına üye tamsayısının beşte üçünün gizli oyuyla karar verilir; Yüce Divana sevk üçte iki ile olur.",
-     "yanlisNeden": "Üçte iki Yüce Divan'a sevk içindir.",
-     "anlat": [
-      "**Yürütme: Cumhurbaşkanının cezai sorumluluğu (md. 105)**\n\n• Cumhurbaşkanının bir suç işlediği iddiasıyla soruşturma açılması, **TBMM üye tamsayısının salt çoğunluğunun** önergesiyle istenebilir.\n• Meclis önergeyi en geç **bir ay** içinde görüşür; **üye tamsayısının beşte üçünün gizli oyuyla** soruşturma açılmasına karar verir.\n• Soruşturma, **on beş kişilik** bir komisyonca yapılır; komisyon raporunu **iki ay** içinde sunar (gerekirse bir ay ek süre).",
-      "**Yürütme: Cumhurbaşkanının cezai sorumluluğu (md. 105)**\n\n• Meclis, **üye tamsayısının üçte ikisinin gizli oyuyla** Yüce Divana sevk kararı verebilir.\n• **Yüce Divan** **üç ay** içinde karar verir; bitmezse **üç ay** ek süre verilir.\n• Hakkında soruşturma açılmasına karar verilen Cumhurbaşkanı **seçim kararı alamaz**; Yüce Divana sevk edilen Cumhurbaşkanının **görevi sona erer**."
-     ]
-    },
-    {
-     "id": "q18",
-     "olay": "Cumhurbaşkanının Yüce Divana sevkine TBMM hangi oy çokluğuyla karar verir?",
-     "soru": "",
-     "dogru": "Üye tamsayısının üçte ikisi",
-     "yanlis": "Üye tamsayısının beşte üçü",
-     "dogruSolda": false,
-     "tabela": "Üye tamsayısının üçte ikisi",
-     "aciklama": "Beşte üç soruşturma açma oranıdır; Yüce Divana sevk için üye tamsayısının üçte ikisi gerekir.",
-     "yanlisNeden": "Aşama karıştırıldı: Beşte üç soruşturma açma oranıdır.",
-     "anlat": [
-      "**Yürütme: Cumhurbaşkanının cezai sorumluluğu (md. 105)**\n\nSakın düşme: Sıra **salt çoğunluk → beşte üç → üçte iki**. Önerge salt çoğunluk, soruşturma açma beşte üç, Yüce Divana sevk üçte iki."
-     ]
-    },
-    {
-     "id": "q01",
-     "olay": "Anayasa'ya göre olağanüstü hal ile ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Olağanüstü hal, Cumhurbaşkanının talebi üzerine her defasında dört ayı geçmemek üzere uzatılabilir.",
-     "yanlis": "Olağanüstü hal en çok bir yıl için ilan edilir",
-     "dogruSolda": true,
-     "tabela": "Olağanüstü hal (md. 119)",
-     "aciklama": "md. 119: OHAL'i Cumhurbaşkanı ilan eder, süre altı ayı geçemez, karar aynı gün TBMM onayına sunulur; Meclis her defasında dört ayı geçmemek üzere uzatabilir.",
-     "yanlisNeden": "İlk süre en çok altı aydır.",
-     "anlat": [
-      "**Olağanüstü hal (md. 119)**\n\n• İlan eden: **Cumhurbaşkanı**.",
-      "**Olağanüstü hal (md. 119)**\n\n• Sebepler: savaş, savaşı gerektirecek bir durumun ortaya çıkması, seferberlik, ayaklanma, vatana ve Cumhuriyete karşı kuvvetli ve fiilî bir kalkışma, ülkenin bölünmezliğini tehlikeye düşüren yaygın şiddet hareketleri, anayasal düzeni ortadan kaldırmaya yönelik yaygın şiddet, şiddet olayları sebebiyle kamu düzeninin ciddi şekilde bozulması, **tabii afet, tehlikeli salgın hastalık veya ağır ekonomik bunalım**.",
-      "**Olağanüstü hal (md. 119)**\n\n• Kapsam: **yurdun tamamında veya bir bölgesinde**.\n• Süre: **altı ayı geçmemek** üzere.\n• Karar ilan edildiği gün **Resmî Gazete'de yayımlanır** ve **aynı gün TBMM'nin onayına** sunulur. TBMM tatildeyse **derhâl toplantıya çağrılır**.\n• Meclis süreyi **kısaltabilir, uzatabilir veya kaldırabilir**. Cumhurbaşkanının talebiyle **her defasında dört ayı geçmemek** üzere uzatılabilir; **savaş hâlinde** bu dört ay sınırı aranmaz."
-     ]
-    },
-    {
-     "id": "q15",
-     "olay": "Olağanüstü hâlin uzatılmasıyla ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Her defasında en çok dört ay uzatılabilir; savaş hâlinde bu sınır aranmaz.",
-     "yanlis": "Her defasında en çok altı ay uzatılabilir",
-     "dogruSolda": true,
-     "tabela": "Olağanüstü hal (md. 119)",
-     "aciklama": "Altı ay ilk ilan süresidir; her uzatma en çok dört aydır ve uzatma kararı Meclisindir.",
-     "yanlisNeden": "Süre değiştirildi: Altı ay ilk ilan süresidir."
-    },
-    {
-     "id": "q23",
-     "olay": "1982 Anayasası'na göre olağanüstü hâlle ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Cumhurbaşkanı ilan eder; süre altı ayı geçemez ve karar aynı gün TBMM onayına sunulur.",
-     "yanlis": "TBMM ilan eder, süre sınırı yoktur",
-     "dogruSolda": true,
-     "tabela": "Olağanüstü hal (md. 119)",
-     "aciklama": "Cumhurbaşkanı süresi altı ayı geçmemek üzere olağanüstü hâl ilan edebilir; karar aynı gün Resmî Gazete'de yayımlanır ve TBMM onayına sunulur.",
-     "yanlisNeden": "TBMM ilan etmez; süre sınırı vardır."
+     "tabela": "Bir kez",
+     "aciklama": "Ara seçim bir kezdir.",
+     "yanlisNeden": "İki yanlıştır."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Olağanüstü hal (md. 119)",
-   "alt": "Diyanet İşleri Başkanlığı (md. 136), Yargı güvenceleri (md. 138-141)",
+   "id": "yurutme",
+   "ad": "Cumhurbaşkanının sorumluluğu ve olağanüstü hal yolu",
+   "alt": "Md. 105, 119",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q02",
-     "olay": "Olağanüstü hâlde çıkarılan Cumhurbaşkanlığı kararnamesi TBMM tarafından kaç ay içinde görüşülüp karara bağlanmazsa kendiliğinden yürürlükten kalkar?",
+     "id": "u1",
+     "olay": "Cumhurbaşkanı hakkında soruşturma önergesini Meclis en geç ne zaman görüşür?",
      "soru": "",
-     "dogru": "3",
-     "yanlis": "4",
-     "dogruSolda": true,
-     "tabela": "3",
-     "aciklama": "md. 119: OHAL CBK'ları Meclis tarafından üç ay içinde görüşülüp karara bağlanmazsa kendiliğinden yürürlükten kalkar.",
-     "yanlisNeden": "4 ay OHAL'in uzatma süresidir.",
-     "anlat": [
-      "**Olağanüstü hal (md. 119)**\n\n• **Olağanüstü hal Cumhurbaşkanlığı kararnamesi:** Olağanüstü hâl süresince Cumhurbaşkanı, olağanüstü hâlin gerektirdiği konularda **kanun hükmünde** CBK çıkarabilir. Bu kararnameler Resmî Gazete'de yayımlanır ve **aynı gün** Meclis onayına sunulur. Meclis **üç ay içinde** görüşüp karara bağlamazsa kararname **kendiliğinden yürürlükten kalkar**."
-     ]
-    },
-    {
-     "id": "q14",
-     "olay": "Olağanüstü hâl döneminde Cumhurbaşkanının çıkarabileceği düzenleyici işlem hangisidir?",
-     "soru": "",
-     "dogru": "Olağanüstü hal Cumhurbaşkanlığı kararnamesi",
-     "yanlis": "Kanun hükmünde kararname",
-     "dogruSolda": true,
-     "tabela": "Olağanüstü hal (md. 119)",
-     "aciklama": "KHK ve Bakanlar Kurulu 2017'de kaldırıldı; OHAL'de Cumhurbaşkanı kanun hükmünde CBK çıkarır.",
-     "yanlisNeden": "Eskimiş bilgi: KHK 2017'de kaldırıldı.",
-     "anlat": [
-      "**Olağanüstü hal (md. 119)**\n\n• Olağanüstü hal ve savaş hâlinde çıkarılan CBK'ların şekil ve esas bakımından Anayasaya aykırılığı iddiasıyla **Anayasa Mahkemesinde dava açılamaz** (md. 148).\nBak hocam: **KHK artık yoktur.** 2017 Anayasa değişikliğiyle **Bakanlar Kurulu ve kanun hükmünde kararname (KHK) kaldırıldı**; yerine **Cumhurbaşkanlığı kararnamesi (CBK)** geldi. Şıkta \"KHK çıkarır\" görürsen geç."
-     ]
-    },
-    {
-     "id": "q13",
-     "olay": "Anayasa'ya göre Diyanet İşleri Başkanlığı ile ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Genel idare içinde yer alır; laiklik ilkesi doğrultusunda, siyasi görüşler dışında kalarak görev yapar.",
-     "yanlis": "Özerk bir kamu tüzel kişisidir ve genel idare dışındadır",
-     "dogruSolda": true,
-     "tabela": "Diyanet İşleri Başkanlığı",
-     "aciklama": "md. 136: Diyanet İşleri Başkanlığı genel idare içinde yer alır; laiklik ilkesi doğrultusunda, siyasi görüş ve düşünceler dışında kalarak, milletçe dayanışma ve bütünleşmeyi amaç edinerek görev yapar.",
-     "yanlisNeden": "Genel idare dışında değildir.",
-     "anlat": [
-      "**Diyanet İşleri Başkanlığı (md. 136)**\n\nGenel idare içinde yer alan Diyanet İşleri Başkanlığı, **laiklik ilkesi doğrultusunda**, bütün siyasi görüş ve düşünceler **dışında kalarak** ve **milletçe dayanışma ve bütünleşmeyi** amaç edinerek, özel kanunda gösterilen görevleri yerine getirir."
-     ]
-    },
-    {
-     "id": "q10",
-     "olay": "Anayasa'nın mahkemelerin bağımsızlığına ilişkin hükümlerine göre hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "İdare, mahkeme kararlarının yerine getirilmesini geciktirebilir.",
-     "yanlis": "Yasama ve yürütme organları mahkeme kararlarına uymak zorundadır.",
+     "dogru": "Bir ay içinde",
+     "yanlis": "Üç ay içinde",
      "dogruSolda": false,
-     "tabela": "Yargı güvenceleri (md.",
-     "aciklama": "md. 138: Yasama ve yürütme organları ile idare mahkeme kararlarına uymak zorundadır; kararları değiştiremez ve yerine getirilmesini geciktiremez.",
-     "yanlisNeden": "Mahkeme kararlarına uyma zorunluluğu doğrudur.",
+     "tabela": "Bir ay içinde",
+     "aciklama": "Önerge bir ayda görüşülür.",
+     "yanlisNeden": "Üç ay Yüce Divan süresidir.",
      "anlat": [
-      "**Yargı güvenceleri (md. 138-141)**\n\n• **md. 138 – Mahkemelerin bağımsızlığı:** Hâkimler Anayasaya, kanuna ve hukuka uygun olarak **vicdani kanaatlerine göre** hüküm verir. Hiçbir organ, makam, merci veya kişi mahkemelere ve hâkimlere **emir ve talimat veremez, genelge gönderemez, tavsiye ve telkinde bulunamaz**. **Görülmekte olan bir dava hakkında** yasama meclisinde soru sorulamaz, görüşme yapılamaz. Yasama ve yürütme organları ile idare mahkeme kararlarına **uymak zorundadır**; bu kararları değiştiremez ve yerine getirilmesini geciktiremez."
+      "**Cumhurbaşkanının cezai sorumluluğu (md. 105):**\n• Önerge: **üye tamsayısının salt çoğunluğu**; Meclis en geç **bir ay** içinde görüşür.\n• Soruşturma açılması: **beşte üç**, **gizli oy**.\n• Soruşturma **on beş kişilik** komisyonca; rapor **iki ay** (gerekirse **bir ay** ek).\n• Yüce Divana sevk: **üçte iki**, **gizli oy**.\n• **Yüce Divan** **üç ay** içinde karar verir; bitmezse **üç ay** ek.\n• Soruşturma açılan Cumhurbaşkanı **seçim kararı alamaz**; Yüce Divana sevk edilenin **görevi sona erer**.\n\nSakın düşme: sıra **salt çoğunluk → beşte üç → üçte iki**.",
+      "**Olağanüstü hal (md. 119):**\n• İlan eden: **Cumhurbaşkanı**.\n• Sebepler: savaş, seferberlik, ayaklanma, kalkışma, yaygın şiddet, kamu düzeninin ciddi bozulması, **tabii afet, tehlikeli salgın hastalık, ağır ekonomik bunalım**.\n• **Yurdun tamamında veya bir bölgesinde**; süre **altı ayı geçmemek** üzere.\n• Karar ilan günü **Resmî Gazete'de** yayımlanır ve **aynı gün TBMM onayına** sunulur; Meclis tatildeyse **derhâl toplanır**.\n• Meclis süreyi **kısaltabilir, uzatabilir, kaldırabilir**; uzatma **her defasında dört ayı** geçemez; **savaş hâlinde** bu sınır aranmaz.\n• **Olağanüstü hal CBK'sı:** **kanun hükmünde**; aynı gün Meclise sunulur; Meclis **üç ay içinde** karara bağlamazsa **kendiliğinden yürürlükten kalkar**.\n• Olağanüstü hal ve savaş CBK'larına karşı **Anayasa Mahkemesinde dava açılamaz** (md. 148)."
      ]
     },
     {
-     "id": "q21",
-     "olay": "Anayasa'ya göre hâkimlik ve savcılık teminatıyla ilgili hangisi yanlıştır?",
+     "id": "u2",
+     "olay": "Cumhurbaşkanı hakkında soruşturmayı kaç kişilik komisyon yapar?",
      "soru": "",
-     "dogru": "Bakanlık genelgesiyle görevden alınabilirler",
-     "yanlis": "Savcılar da teminat kapsamındadır",
+     "dogru": "On beş",
+     "yanlis": "Yirmi",
      "dogruSolda": true,
-     "tabela": "Yargı güvenceleri (md.",
-     "aciklama": "md. 139 hâkim ve savcılara azlolunamama ve emekliliğe zorlanamama güvencesi verir; genelgeyle görevden alma yoktur.",
-     "anlat": [
-      "**Yargı güvenceleri (md. 138-141)**\n\n• **md. 139 – Hâkimlik ve savcılık teminatı:** Hâkimler ve savcılar **azlolunamaz**, kendileri istemedikçe Anayasada gösterilen yaştan önce emekliye ayrılamaz; bir mahkemenin veya kadronun kaldırılması sebebiyle de aylık, ödenek ve diğer özlük haklarından yoksun kılınamaz."
-     ]
+     "tabela": "On beş",
+     "aciklama": "Komisyon on beş kişidir.",
+     "yanlisNeden": "Yirmi yanlıştır."
     },
     {
-     "id": "q11",
-     "olay": "Anayasa'ya göre duruşmalar hangi hâllerde kısmen veya tamamen kapalı yapılabilir?",
+     "id": "u3",
+     "olay": "Soruşturma komisyonu raporunu kaç ayda sunar?",
      "soru": "",
-     "dogru": "Genel ahlak veya kamu güvenliği gerektirdiğinde",
-     "yanlis": "Basının ilgi göstermesi hâlinde",
-     "dogruSolda": true,
-     "tabela": "Yargı güvenceleri (md.",
-     "aciklama": "md. 141: Duruşmalar herkese açıktır; ancak genel ahlakın veya kamu güvenliğinin kesin olarak gerekli kıldığı hâllerde kapalı yapılabilir.",
-     "yanlisNeden": "Basının ilgisi sebep değildir.",
-     "anlat": [
-      "**Yargı güvenceleri (md. 138-141)**\n\n• **md. 141 – Duruşmaların açık ve kararların gerekçeli olması:** Duruşmalar **herkese açıktır**; ancak **genel ahlakın veya kamu güvenliğinin** kesin olarak gerekli kıldığı hâllerde kısmen veya tamamen kapalı yapılabilir. Küçüklerin yargılanmasında kanunla özel hükümler konulur. **Bütün mahkemelerin her türlü kararları gerekçeli** olarak yazılır. Davaların **en az giderle ve mümkün olan süratle** sonuçlandırılması yargının görevidir."
-     ]
-    },
-    {
-     "id": "q03",
-     "olay": "Anayasa Mahkemesinin üyelerinden kaçını TBMM seçer?",
-     "soru": "",
-     "dogru": "3",
-     "yanlis": "4",
+     "dogru": "İki ay (gerekirse bir ay ek)",
+     "yanlis": "Altı ay",
      "dogruSolda": false,
-     "tabela": "3",
-     "aciklama": "md. 146: Anayasa Mahkemesi 15 üyeden oluşur; 3'ünü TBMM, 12'sini Cumhurbaşkanı seçer.",
-     "yanlisNeden": "4 HSK'da Cumhurbaşkanının seçtiği sayıdır.",
-     "anlat": [
-      "**Anayasa Mahkemesi (md. 146-153)**\n\n**Kuruluş (md. 146):** **15 üye**.\n• **TBMM**: Sayı: **3**; Kaynak: 2'si **Sayıştay** Genel Kurulunun, 1'i **baro başkanlarının** gösterdiği adaylardan\n• **Cumhurbaşkanı**: Sayı: **12**; Kaynak: 3'ü **Yargıtay**, 2'si **Danıştay**, 3'ü **YÖK**'ün gösterdiği öğretim üyeleri, 4'ü üst kademe yöneticileri, serbest avukatlar, birinci sınıf hâkim ve savcılar ile en az beş yıl görev yapmış Anayasa Mahkemesi raportörleri arasından"
-     ]
+     "tabela": "İki ay (gerekirse bir ay ek)",
+     "aciklama": "Rapor iki aydır.",
+     "yanlisNeden": "Altı ay yanlıştır."
+    },
+    {
+     "id": "u4",
+     "olay": "Yüce Divan kaç ay içinde karar verir?",
+     "soru": "",
+     "dogru": "Üç ay (bitmezse üç ay ek)",
+     "yanlis": "Bir ay",
+     "dogruSolda": true,
+     "tabela": "Üç ay (bitmezse üç ay ek)",
+     "aciklama": "Yüce Divan üç aydır.",
+     "yanlisNeden": "Bir ay önerge görüşmesidir."
+    },
+    {
+     "id": "u5",
+     "olay": "Yüce Divana sevk edilen Cumhurbaşkanının durumu nedir?",
+     "soru": "",
+     "dogru": "Görevi sona erer",
+     "yanlis": "Görevine devam eder",
+     "dogruSolda": false,
+     "tabela": "Görevi sona erer",
+     "aciklama": "Sevk görevi bitirir.",
+     "yanlisNeden": "Devam etmez."
+    },
+    {
+     "id": "u6",
+     "olay": "Hakkında soruşturma açılan Cumhurbaşkanı neyi yapamaz?",
+     "soru": "",
+     "dogru": "Seçim kararı alamaz",
+     "yanlis": "Kararname çıkaramaz",
+     "dogruSolda": true,
+     "tabela": "Seçim kararı alamaz",
+     "aciklama": "Soruşturma açılınca seçim kararı alamaz.",
+     "yanlisNeden": "Kararname yasağı hükümde yoktur."
+    },
+    {
+     "id": "u7",
+     "olay": "Olağanüstü hâli kim ilan eder?",
+     "soru": "",
+     "dogru": "Cumhurbaşkanı",
+     "yanlis": "TBMM",
+     "dogruSolda": false,
+     "tabela": "Cumhurbaşkanı",
+     "aciklama": "İlan Cumhurbaşkanınındır.",
+     "yanlisNeden": "TBMM onaylar."
+    },
+    {
+     "id": "u8",
+     "olay": "Olağanüstü hal en çok kaç ay için ilan edilir?",
+     "soru": "",
+     "dogru": "Altı ay",
+     "yanlis": "Dört ay",
+     "dogruSolda": true,
+     "tabela": "Altı ay",
+     "aciklama": "İlk ilan altı aydır.",
+     "yanlisNeden": "Dört ay uzatma süresidir."
+    },
+    {
+     "id": "u9",
+     "olay": "Olağanüstü hal her defasında en çok ne kadar uzatılabilir?",
+     "soru": "",
+     "dogru": "Dört ay",
+     "yanlis": "Altı ay",
+     "dogruSolda": false,
+     "tabela": "Dört ay",
+     "aciklama": "Uzatma dört aydır.",
+     "yanlisNeden": "Altı ay ilk ilandır."
+    },
+    {
+     "id": "u10",
+     "olay": "Olağanüstü hal kararı Meclis onayına ne zaman sunulur?",
+     "soru": "",
+     "dogru": "Aynı gün",
+     "yanlis": "Bir hafta içinde",
+     "dogruSolda": false,
+     "tabela": "Aynı gün",
+     "aciklama": "Karar aynı gün sunulur.",
+     "yanlisNeden": "Bir hafta yanlıştır."
+    },
+    {
+     "id": "u11",
+     "olay": "Olağanüstü hal CBK'sını Meclis üç ayda görüşmezse ne olur?",
+     "soru": "",
+     "dogru": "Kendiliğinden yürürlükten kalkar",
+     "yanlis": "Kesinleşir",
+     "dogruSolda": true,
+     "tabela": "Kendiliğinden yürürlükten",
+     "aciklama": "Görüşülmeyen kararname kalkar.",
+     "yanlisNeden": "Kesinleşmez."
+    },
+    {
+     "id": "u12",
+     "olay": "Olağanüstü hal CBK'sına karşı AYM'de dava açılabilir mi?",
+     "soru": "",
+     "dogru": "Hayır (md. 148)",
+     "yanlis": "Evet, 60 gün içinde",
+     "dogruSolda": false,
+     "tabela": "Hayır (md. 148)",
+     "aciklama": "Bu kararnamelere dava açılamaz.",
+     "yanlisNeden": "60 gün normal iptal davasıdır."
+    },
+    {
+     "id": "u13",
+     "olay": "Tehlikeli salgın hastalık olağanüstü hal sebebi midir?",
+     "soru": "",
+     "dogru": "Evet",
+     "yanlis": "Hayır",
+     "dogruSolda": true,
+     "tabela": "Evet",
+     "aciklama": "Salgın md. 119'da sayılır.",
+     "yanlisNeden": "Sebeptir."
+    },
+    {
+     "id": "u14",
+     "olay": "Savaş hâlinde olağanüstü hal uzatmasındaki dört ay sınırı aranır mı?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Savaşta dört ay sınırı aranmaz.",
+     "yanlisNeden": "Aranmaz."
+    },
+    {
+     "id": "u15",
+     "olay": "Olağanüstü hal nerede ilan edilebilir?",
+     "soru": "",
+     "dogru": "Yurdun tamamında veya bir bölgesinde",
+     "yanlis": "Yalnız bir ilde",
+     "dogruSolda": true,
+     "tabela": "Yurdun tamamında veya bir",
+     "aciklama": "Kapsam tüm yurt ya da bölgedir.",
+     "yanlisNeden": "Yalnız il eksiktir."
+    },
+    {
+     "id": "u16",
+     "olay": "Cumhurbaşkanı hakkında soruşturma açılması kaç oyla olur?",
+     "soru": "",
+     "dogru": "Beşte üç (gizli oy)",
+     "yanlis": "Salt çoğunluk",
+     "dogruSolda": false,
+     "tabela": "Beşte üç (gizli oy)",
+     "aciklama": "Açılma beşte üçtür.",
+     "yanlisNeden": "Salt çoğunluk önergedir."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Anayasa Mahkemesi (md. 146-153)",
-   "alt": "Hâkimler ve Savcılar Kurulu (md. 159), İnkılap kanunlarının korunması (md. 174)",
+   "id": "yargi",
+   "ad": "Diyanet ve yargı güvenceleri yolu",
+   "alt": "Md. 136-141",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q04",
-     "olay": "Anayasa Mahkemesinde iptal davası açma hakkı, iptali istenen kuralın Resmî Gazete'de yayımlanmasından itibaren kaç gün sonra düşer?",
+     "id": "j1",
+     "olay": "Diyanet İşleri Başkanlığı hangi ilke doğrultusunda görev yapar?",
      "soru": "",
-     "dogru": "60",
-     "yanlis": "30",
+     "dogru": "Laiklik",
+     "yanlis": "Merkeziyetçilik",
+     "dogruSolda": true,
+     "tabela": "Laiklik",
+     "aciklama": "Diyanet laiklik doğrultusundadır.",
+     "yanlisNeden": "Merkeziyetçilik değildir.",
+     "anlat": [
+      "• **Md. 136 Diyanet:** genel idare içinde, **laiklik ilkesi doğrultusunda**, **bütün siyasi görüş ve düşünceler dışında** kalarak, **milletçe dayanışma ve bütünleşmeyi** amaç edinir.\n• **Md. 138 mahkemelerin bağımsızlığı:** hâkimler **vicdani kanaatlerine göre** hüküm verir; hiçbir organ mahkemelere **emir ve talimat veremez, genelge gönderemez, tavsiye ve telkinde bulunamaz**. **Görülmekte olan dava** hakkında Mecliste soru sorulamaz, görüşme yapılamaz. Yasama, yürütme ve idare mahkeme kararlarına **uymak zorundadır**; değiştiremez, **geciktiremez**.\n• **Md. 139:** hâkim ve savcılar **azlolunamaz**; istemedikçe yaştan önce emekliye ayrılamaz.\n• **Md. 141:** duruşmalar **herkese açıktır**; **genel ahlak veya kamu güvenliği** kesin gerektirirse kapalı. **Bütün kararlar gerekçeli**. Davaların **en az giderle ve mümkün olan süratle** sonuçlandırılması yargının görevidir."
+     ]
+    },
+    {
+     "id": "j2",
+     "olay": "Bir bakan mahkemeye genelge gönderebilir mi?",
+     "soru": "",
+     "dogru": "Hayır (md. 138)",
+     "yanlis": "Evet, idari konularda",
      "dogruSolda": false,
-     "tabela": "60",
-     "aciklama": "md. 151: İptal davası açma hakkı Resmî Gazete'de yayımlanmadan itibaren 60 gün sonra düşer.",
-     "yanlisNeden": "30 gün değil.",
-     "anlat": [
-      "**Anayasa Mahkemesi (md. 146-153)**\n\n• Üyeler **12 yıl** için seçilir, **bir kişi iki defa** seçilemez; **65 yaşını** dolduranlar emekliye ayrılır. Üye seçilebilmek için **45 yaşını** doldurmuş olmak gerekir.\n• Mahkeme kendi üyeleri arasından **dört yıl** için bir başkan ve iki başkanvekili seçer.",
-      "**Anayasa Mahkemesi (md. 146-153)**\n\n**Görevleri (md. 148):** Kanunların, **Cumhurbaşkanlığı kararnamelerinin** ve **TBMM İçtüzüğünün** Anayasaya şekil ve esas bakımından uygunluğunu denetler; **bireysel başvuruları** karara bağlar. **Anayasa değişikliklerini yalnız şekil** bakımından inceler.",
-      "**Anayasa Mahkemesi (md. 146-153)**\n\n• **İptal davası açabilenler (md. 150)**: **Cumhurbaşkanı**, TBMM'de **en fazla üyeye sahip iki siyasi parti grubu** ve TBMM **üye tamsayısının en az beşte biri** tutarındaki üyeler\n• **Süre (md. 151)**: İptal davası açma hakkı, kuralın **Resmî Gazete'de yayımlanmasından** itibaren **60 gün** sonra düşer"
-     ]
+     "tabela": "Hayır (md. 138)",
+     "aciklama": "Mahkemeye genelge gönderilemez.",
+     "yanlisNeden": "İdari konu istisnası yoktur."
     },
     {
-     "id": "q05",
-     "olay": "Hangisi Anayasa Mahkemesinde doğrudan iptal davası açamaz?",
+     "id": "j3",
+     "olay": "Görülmekte olan bir dava hakkında Mecliste soru sorulabilir mi?",
      "soru": "",
-     "dogru": "Yargıtay Cumhuriyet Başsavcısı",
-     "yanlis": "Cumhurbaşkanı",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
      "dogruSolda": true,
-     "tabela": "Anayasa Mahkemesi (md.",
-     "aciklama": "md. 150: İptal davasını Cumhurbaşkanı, en fazla üyeye sahip iki parti grubu ve üye tamsayısının en az beşte biri açabilir; Başsavcı parti kapatma davası açar.",
-     "yanlisNeden": "Cumhurbaşkanı açabilir."
+     "tabela": "Hayır",
+     "aciklama": "Görülen dava hakkında soru sorulamaz.",
+     "yanlisNeden": "Yasaktır."
     },
     {
-     "id": "q06",
-     "olay": "İtiraz yoluyla Anayasa Mahkemesine başvurulmuştur.",
-     "soru": "Anayasa Mahkemesi kaç ay içinde karar vermezse mahkeme davayı yürürlükteki hükümlere göre sonuçlandırır?",
-     "dogru": "5",
-     "yanlis": "3",
+     "id": "j4",
+     "olay": "İdare mahkeme kararının yerine getirilmesini geciktirebilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet, bütçe yoksa",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "İdare kararı geciktiremez.",
+     "yanlisNeden": "Bütçe gerekçe değildir."
+    },
+    {
+     "id": "j5",
+     "olay": "Hâkimler azlolunabilir mi?",
+     "soru": "",
+     "dogru": "Hayır (md. 139)",
+     "yanlis": "Evet, Bakan kararıyla",
      "dogruSolda": true,
-     "tabela": "5",
-     "aciklama": "md. 152: AYM işin kendisine gelişinden itibaren beş ay içinde karar verir; vermezse mahkeme davayı yürürlükteki hükümlere göre sonuçlandırır.",
-     "yanlisNeden": "3 ay değil.",
+     "tabela": "Hayır (md. 139)",
+     "aciklama": "Hâkimlik teminatı vardır.",
+     "yanlisNeden": "Bakan azledemez."
+    },
+    {
+     "id": "j6",
+     "olay": "Duruşmalar hangi durumda kapalı yapılabilir?",
+     "soru": "",
+     "dogru": "Genel ahlak veya kamu güvenliği kesin gerektirirse",
+     "yanlis": "Taraflardan biri isterse",
+     "dogruSolda": false,
+     "tabela": "Genel ahlak veya kamu",
+     "aciklama": "Kapalılık iki sebebe bağlıdır.",
+     "yanlisNeden": "Taraf isteği yetmez."
+    },
+    {
+     "id": "j7",
+     "olay": "Mahkeme kararları nasıl yazılır?",
+     "soru": "",
+     "dogru": "Gerekçeli",
+     "yanlis": "Gerekçesiz, yalnız hüküm",
+     "dogruSolda": true,
+     "tabela": "Gerekçeli",
+     "aciklama": "Bütün kararlar gerekçelidir.",
+     "yanlisNeden": "Gerekçesiz olmaz."
+    },
+    {
+     "id": "j8",
+     "olay": "Diyanet hangi görüşlerin dışında kalır?",
+     "soru": "",
+     "dogru": "Bütün siyasi görüş ve düşüncelerin",
+     "yanlis": "Yalnız muhalefet görüşlerinin",
+     "dogruSolda": false,
+     "tabela": "Bütün siyasi görüş",
+     "aciklama": "Diyanet tüm siyasi görüşlerin dışındadır.",
+     "yanlisNeden": "Yalnız muhalefet tuzaktır."
+    },
+    {
+     "id": "j9",
+     "olay": "Hâkimler hükmü neye göre verir?",
+     "soru": "",
+     "dogru": "Anayasa, kanun, hukuk ve vicdani kanaate göre",
+     "yanlis": "Bakanlık talimatına göre",
+     "dogruSolda": true,
+     "tabela": "Anayasa, kanun, hukuk",
+     "aciklama": "Md. 138 vicdani kanaati sayar.",
+     "yanlisNeden": "Talimat yasaktır."
+    },
+    {
+     "id": "j10",
+     "olay": "Davaların en az giderle ve süratle sonuçlandırılması kimin görevidir?",
+     "soru": "",
+     "dogru": "Yargının",
+     "yanlis": "Adalet Bakanlığının",
+     "dogruSolda": true,
+     "tabela": "Yargının",
+     "aciklama": "Md. 141 yargıya bu görevi verir.",
+     "yanlisNeden": "Bakanlık değildir."
+    }
+   ]
+  },
+  {
+   "id": "aym",
+   "ad": "Anayasa Mahkemesi, HSK, inkılap kanunları yolu",
+   "alt": "12+3, 2+4+7, sekiz kanun",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "a1",
+     "olay": "AYM'nin 15 üyesinden kaçını TBMM seçer?",
+     "soru": "",
+     "dogru": "3",
+     "yanlis": "12",
+     "dogruSolda": false,
+     "tabela": "3",
+     "aciklama": "TBMM 3 üye seçer.",
+     "yanlisNeden": "12 Cumhurbaşkanınındır.",
      "anlat": [
-      "**Anayasa Mahkemesi (md. 146-153)**\n\n• **İtiraz yolu / somut norm (md. 152)**: Bir davaya bakan mahkeme, uygulanacak kanun veya CBK hükmünü Anayasaya aykırı görür ya da taraflardan birinin iddiasını **ciddi** bulursa AYM'ye başvurur. AYM **5 ay** içinde karar verir; vermezse mahkeme davayı yürürlükteki hükme göre sonuçlandırır. Esasa girilerek reddedilen kural için **10 yıl** geçmedikçe tekrar itiraz yoluna gidilemez."
+      "**AYM kuruluş (md. 146):** **15 üye**. **TBMM 3** (2'si **Sayıştay**, 1'i **baro başkanlarının** adaylarından); **Cumhurbaşkanı 12** (3 **Yargıtay**, 2 **Danıştay**, 3 **YÖK** öğretim üyesi, 4 üst kademe yönetici, avukat, hâkim-savcı, raportörler arasından).\n• **12 yıl**, iki defa seçilemez; **65** yaşta emeklilik; üye olmak için **45** yaş.\n• Başkan ve **iki başkanvekili** **dört yıl** için.\n\n**Görevleri (md. 148):** kanun, **CBK** ve **İçtüzük** denetimi (şekil ve esas); **bireysel başvuru**; **Anayasa değişikliklerini yalnız şekil** bakımından inceler.",
+      "• **İptal davası (md. 150):** **Cumhurbaşkanı**, **en fazla üyeye sahip iki parti grubu**, üye tamsayısının **en az beşte biri**.\n• **Süre (md. 151):** Resmî Gazete'de yayımdan itibaren **60 gün**.\n• **İtiraz yolu (md. 152):** mahkeme kuralı aykırı görür ya da iddiayı **ciddi** bulursa AYM'ye başvurur; AYM **5 ay** içinde karar verir; esastan reddedilen kural için **10 yıl** yeniden itiraz yok.\n• **Kararlar (md. 153):** **kesin**; iptal kararı **gerekçesi yazılmadan açıklanamaz**; yürürlük ertelemesi **bir yılı geçemez**; iptal kararları **geriye yürümez**.\n\nBurada çok kişi yanılıyor: **60 gün** dava, **5 ay** itiraz kararı, **1 yıl** erteleme, **10 yıl** yeniden itiraz yasağı.",
+      "**HSK (md. 159):** **13 üye**, **iki daire**. **Başkan Adalet Bakanı**; **Adalet Bakan Yardımcısı** tabii üye. **Cumhurbaşkanı 4** (3 adli, 1 idari yargıdan); **TBMM 7** (3 Yargıtay, 1 Danıştay, 3 öğretim üyesi ve avukat). Görev **dört yıl**. **Meslekten çıkarma** dışındaki kararlara karşı yargıya başvurulamaz.\n\n**Zihin kodu:** HSK \"**2 + 4 + 7 = 13**\"; AYM \"**12 + 3 = 15**\".\n\n**İnkılap kanunlarının korunması (md. 174):** **Tevhid-i Tedrisat** (1924, 430); **Şapka İktisası** (1925, 671); **Tekke ve Zaviyeler** (1925, 677); Medeni Kanundaki **medeni nikâh** (743); **Beynelmilel Erkam** (1928, 1288); **Türk Harfleri** (1928, 1353); **lakap ve unvanların kaldırılması** (1934, 2590); **Bazı Kisvelerin Giyilemeyeceği** (1934, 2596).\n\nSakın düşme: **Soyadı Kanunu** md. 174 listesinde **yoktur**."
      ]
     },
     {
-     "id": "q20",
-     "olay": "Anayasa'ya göre Anayasa Mahkemesinin iptal kararlarıyla ilgili\nI. İptal kararları gerekçesi yazılmadan açıklanamaz.\nII. İptal kararları geriye yürür.\nIII. Mahkeme iptal kararının yürürlüğe gireceği tarihi ayrıca belirleyebilir; bu süre bir yılı geçemez.",
-     "soru": "ifadelerinden hangileri doğrudur?",
-     "dogru": "I ve III",
-     "yanlis": "II ve III",
+     "id": "a2",
+     "olay": "TBMM'nin seçtiği AYM üyelerinden ikisi kimin adaylarındandır?",
+     "soru": "",
+     "dogru": "Sayıştay Genel Kurulu",
+     "yanlis": "Yargıtay",
      "dogruSolda": true,
-     "tabela": "Anayasa Mahkemesi (md.",
-     "aciklama": "md. 153: İptal kararları gerekçesi yazılmadan açıklanamaz ve geriye yürümez; yürürlük tarihi en çok bir yıl ertelenebilir.",
-     "anlat": [
-      "**Anayasa Mahkemesi (md. 146-153)**\n\n• **Kararlar (md. 153)**: **Kesindir**; iptal kararları **gerekçesi yazılmadan açıklanamaz**. İptal edilen hüküm kararın Resmî Gazete'de yayımlandığı tarihte yürürlükten kalkar; Mahkeme yürürlük tarihini ayrıca belirleyebilir, bu süre **bir yılı geçemez**. İptal kararları **geriye yürümez**."
-     ]
+     "tabela": "Sayıştay Genel Kurulu",
+     "aciklama": "İkisi Sayıştay adaylarındandır.",
+     "yanlisNeden": "Yargıtay Cumhurbaşkanının seçimidir."
     },
     {
-     "id": "q07",
-     "olay": "Hâkimler ve Savcılar Kurulunun kaç üyesi TBMM tarafından seçilir?",
+     "id": "a3",
+     "olay": "AYM üyesi olmak için en az kaç yaş gerekir?",
+     "soru": "",
+     "dogru": "45",
+     "yanlis": "40",
+     "dogruSolda": false,
+     "tabela": "45",
+     "aciklama": "Üyelik için 45 yaş gerekir.",
+     "yanlisNeden": "40 Cumhurbaşkanı yaşıdır."
+    },
+    {
+     "id": "a4",
+     "olay": "AYM üyeleri kaç yaşında emekliye ayrılır?",
+     "soru": "",
+     "dogru": "65",
+     "yanlis": "70",
+     "dogruSolda": true,
+     "tabela": "65",
+     "aciklama": "Emeklilik 65'tir.",
+     "yanlisNeden": "70 yanlıştır."
+    },
+    {
+     "id": "a5",
+     "olay": "AYM Anayasa değişikliklerini hangi yönden inceler?",
+     "soru": "",
+     "dogru": "Yalnız şekil",
+     "yanlis": "Şekil ve esas",
+     "dogruSolda": false,
+     "tabela": "Yalnız şekil",
+     "aciklama": "Anayasa değişikliği yalnız şekilden incelenir.",
+     "yanlisNeden": "Esas denetimi kanunlar içindir."
+    },
+    {
+     "id": "a6",
+     "olay": "İptal davasını kimler açabilir?",
+     "soru": "",
+     "dogru": "Cumhurbaşkanı, en büyük iki parti grubu, üyelerin beşte biri",
+     "yanlis": "Her vatandaş",
+     "dogruSolda": true,
+     "tabela": "Cumhurbaşkanı, en büyük iki",
+     "aciklama": "İptal davası sınırlı kişilerce açılır.",
+     "yanlisNeden": "Vatandaş bireysel başvuru yapar."
+    },
+    {
+     "id": "a7",
+     "olay": "İptal davası açma süresi nedir?",
+     "soru": "",
+     "dogru": "Yayımdan itibaren 60 gün",
+     "yanlis": "30 gün",
+     "dogruSolda": false,
+     "tabela": "Yayımdan itibaren 60 gün",
+     "aciklama": "Dava süresi 60 gündür.",
+     "yanlisNeden": "30 yanlıştır."
+    },
+    {
+     "id": "a8",
+     "olay": "İtiraz yolunda AYM kaç ayda karar verir?",
+     "soru": "",
+     "dogru": "5 ay",
+     "yanlis": "3 ay",
+     "dogruSolda": true,
+     "tabela": "5 ay",
+     "aciklama": "İtiraz yolu 5 aydır.",
+     "yanlisNeden": "3 ay yanlıştır."
+    },
+    {
+     "id": "a9",
+     "olay": "Esastan reddedilen kural için kaç yıl yeniden itiraz yapılamaz?",
+     "soru": "",
+     "dogru": "10 yıl",
+     "yanlis": "5 yıl",
+     "dogruSolda": false,
+     "tabela": "10 yıl",
+     "aciklama": "Yasak 10 yıldır.",
+     "yanlisNeden": "5 yanlıştır."
+    },
+    {
+     "id": "a10",
+     "olay": "AYM iptal kararının yürürlüğünü en çok ne kadar erteleyebilir?",
+     "soru": "",
+     "dogru": "Bir yıl",
+     "yanlis": "İki yıl",
+     "dogruSolda": false,
+     "tabela": "Bir yıl",
+     "aciklama": "Erteleme bir yılı geçemez.",
+     "yanlisNeden": "İki yıl yanlıştır."
+    },
+    {
+     "id": "a11",
+     "olay": "AYM iptal kararları geriye yürür mü?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
+     "dogruSolda": true,
+     "tabela": "Hayır",
+     "aciklama": "İptal kararları geriye yürümez.",
+     "yanlisNeden": "Yürümez."
+    },
+    {
+     "id": "a12",
+     "olay": "AYM iptal kararı gerekçesiz açıklanabilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet, sonra gerekçe yazılır",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Gerekçe yazılmadan açıklanamaz.",
+     "yanlisNeden": "Açıklanamaz."
+    },
+    {
+     "id": "a13",
+     "olay": "HSK kaç üyedir?",
+     "soru": "",
+     "dogru": "13",
+     "yanlis": "15",
+     "dogruSolda": true,
+     "tabela": "13",
+     "aciklama": "HSK 13 üyedir.",
+     "yanlisNeden": "15 AYM'dir."
+    },
+    {
+     "id": "a14",
+     "olay": "HSK'nın kaç üyesini TBMM seçer?",
      "soru": "",
      "dogru": "7",
-     "yanlis": "3",
+     "yanlis": "4",
      "dogruSolda": false,
      "tabela": "7",
-     "aciklama": "md. 159: HSK 13 üyedir; 4'ünü Cumhurbaşkanı, 7'sini TBMM seçer; Adalet Bakanı ve Bakan Yardımcısı tabii üyedir.",
-     "yanlisNeden": "3 TBMM'nin AYM'ye seçtiği sayıdır.",
-     "anlat": [
-      "**Anayasa Mahkemesi (md. 146-153)**\n\nBurada çok kişi yanılıyor: İptal davası **60 gün**, itiraz yolunda AYM'nin karar süresi **5 ay**, iptal kararının ertelenmesi en çok **1 yıl**, reddedilen kurala yeniden itiraz yasağı **10 yıl**.",
-      "**Hâkimler ve Savcılar Kurulu (md. 159)**\n\n• **13 üye**, **iki daire**.\n• **Başkan: Adalet Bakanı**; **Adalet Bakan Yardımcısı** tabii üyedir.\n• **Cumhurbaşkanı 4 üye** seçer: 3'ü birinci sınıf adli yargı, 1'i birinci sınıf idari yargı hâkim ve savcıları arasından.\n• **TBMM 7 üye** seçer: 3'ü Yargıtay, 1'i Danıştay üyeleri arasından; 3'ü nitelikli öğretim üyeleri ve avukatlar arasından.\n• Üyelerin görev süresi **dört yıl**."
-     ]
+     "aciklama": "TBMM 7 üye seçer.",
+     "yanlisNeden": "4 Cumhurbaşkanınındır."
     },
     {
-     "id": "q16",
-     "olay": "Anayasa Mahkemesi ve HSK'nın üye yapısıyla ilgili hangisi doğrudur?",
+     "id": "a15",
+     "olay": "HSK'nın kaç üyesini Cumhurbaşkanı seçer?",
      "soru": "",
-     "dogru": "AYM'nin 12 üyesini Cumhurbaşkanı, HSK'nın 7 üyesini TBMM seçer.",
-     "yanlis": "AYM'nin 7 üyesini TBMM seçer",
+     "dogru": "4",
+     "yanlis": "7",
      "dogruSolda": true,
-     "tabela": "Hâkimler ve Savcılar Kurulu",
-     "aciklama": "AYM'de Meclis 3, HSK'da Meclis 7 üye seçer; sayılar yer değiştirilerek sorulur.",
-     "yanlisNeden": "Sayılar yer değiştirdi: AYM'de TBMM 3 üye seçer.",
-     "anlat": [
-      "**Hâkimler ve Savcılar Kurulu (md. 159)**\n\n• Kurulun **meslekten çıkarma cezasına ilişkin kararları dışındaki** kararlarına karşı yargı mercilerine başvurulamaz.\nZihin kodu: **HSK \"2 + 4 + 7 = 13\":** 2 tabii (Bakan ve Bakan Yardımcısı), 4 Cumhurbaşkanı, 7 Meclis.\n**AYM \"12 + 3 = 15\":** 12 Cumhurbaşkanı, 3 Meclis; 12 yıl, 45 yaş, 65 emeklilik."
-     ]
+     "tabela": "4",
+     "aciklama": "Cumhurbaşkanı 4 seçer.",
+     "yanlisNeden": "7 TBMM'nindir."
     },
     {
-     "id": "q08",
-     "olay": "Hangisi Anayasa'nın 174. maddesiyle korunan inkılap kanunlarından biri değildir?",
+     "id": "a16",
+     "olay": "HSK'nın tabii üyeleri kimlerdir?",
+     "soru": "",
+     "dogru": "Adalet Bakanı ve Adalet Bakan Yardımcısı",
+     "yanlis": "Yargıtay ve Danıştay başkanları",
+     "dogruSolda": false,
+     "tabela": "Adalet Bakanı ve Adalet",
+     "aciklama": "Tabii üyeler Bakan ve yardımcısıdır.",
+     "yanlisNeden": "Yüksek yargı başkanları değildir."
+    },
+    {
+     "id": "a17",
+     "olay": "HSK'nın hangi kararlarına karşı yargıya gidilebilir?",
+     "soru": "",
+     "dogru": "Meslekten çıkarma kararlarına",
+     "yanlis": "Tüm atama kararlarına",
+     "dogruSolda": true,
+     "tabela": "Meslekten çıkarma",
+     "aciklama": "Yalnız meslekten çıkarma yargıya açıktır.",
+     "yanlisNeden": "Atama kesindir."
+    },
+    {
+     "id": "a18",
+     "olay": "Hangisi md. 174'teki inkılap kanunlarından biri değildir?",
      "soru": "",
      "dogru": "Soyadı Kanunu",
      "yanlis": "Tevhid-i Tedrisat Kanunu",
      "dogruSolda": false,
      "tabela": "Soyadı Kanunu",
-     "aciklama": "md. 174'te Soyadı Kanunu yoktur; lakap ve unvanların kaldırılmasına dair kanun vardır.",
-     "yanlisNeden": "Tevhid-i Tedrisat korunur.",
-     "anlat": [
-      "**İnkılap kanunlarının korunması (md. 174)**\n\nAnayasanın hiçbir hükmü, aşağıdaki **sekiz inkılap kanununun** Anayasaya aykırı olduğu şeklinde anlaşılamaz ve yorumlanamaz:\n1. **Tevhid-i Tedrisat Kanunu** (3 Mart 1924, 430)\n2. **Şapka İktisası Hakkında Kanun** (1925, 671)\n3. **Tekke ve Zaviyelerle Türbelerin Seddine** dair kanun (1925, 677)\n4. **Türk Medeni Kanunundaki** medeni nikâh esası (743)\n5. **Beynelmilel Erkamın Kabulü** (1928, 1288)",
-      "**İnkılap kanunlarının korunması (md. 174)**\n\n6. **Türk Harflerinin Kabul ve Tatbiki** (1928, 1353)\n7. **Efendi, Bey, Paşa gibi lakap ve unvanların kaldırılması** (1934, 2590)\n8. **Bazı Kisvelerin Giyilemeyeceğine** dair kanun (1934, 2596)\nSakın düşme: **Soyadı Kanunu** (1934) md. 174'ün listesinde **yoktur**. Listede olan, lakap ve unvanların kaldırılmasıdır."
-     ]
+     "aciklama": "Soyadı Kanunu listede yoktur.",
+     "yanlisNeden": "Tevhid-i Tedrisat listededir."
     },
     {
-     "id": "q17",
-     "olay": "Anayasa'nın 174. maddesinde korunan kanunlarla ilgili hangisi doğrudur?",
+     "id": "a19",
+     "olay": "Medeni nikâh esası md. 174'te korunur mu?",
      "soru": "",
-     "dogru": "Efendi, Bey, Paşa gibi lakap ve unvanların kaldırılmasına dair kanun bu kanunlardandır.",
-     "yanlis": "Saltanatın kaldırılmasına dair karar bu kanunlardandır",
+     "dogru": "Evet",
+     "yanlis": "Hayır",
      "dogruSolda": true,
-     "tabela": "İnkılap kanunlarının",
-     "aciklama": "Soyadı Kanunu ile unvanların kaldırılması aynı yıl (1934) çıktı; listede yalnız unvanlar vardır.",
-     "yanlisNeden": "Konu benzerliği: Saltanatın kaldırılması TBMM kararıdır, listede değildir."
+     "tabela": "Evet",
+     "aciklama": "Medeni nikâh listededir.",
+     "yanlisNeden": "Korunur."
+    },
+    {
+     "id": "a20",
+     "olay": "Lakap ve unvanların kaldırılması hangi yıldadır?",
+     "soru": "",
+     "dogru": "1934",
+     "yanlis": "1925",
+     "dogruSolda": true,
+     "tabela": "1934",
+     "aciklama": "Lakap ve unvanlar 1934'tedir.",
+     "yanlisNeden": "1925 Şapka ve Tekke kanunlarıdır."
+    },
+    {
+     "id": "a21",
+     "olay": "Türk Harflerinin Kabulü Kanunu kaç sayılıdır?",
+     "soru": "",
+     "dogru": "1353",
+     "yanlis": "1288",
+     "dogruSolda": false,
+     "tabela": "1353",
+     "aciklama": "Türk Harfleri 1353'tür.",
+     "yanlisNeden": "1288 Beynelmilel Erkamdır."
+    },
+    {
+     "id": "a22",
+     "olay": "Tevhid-i Tedrisat Kanunu hangi tarihlidir?",
+     "soru": "",
+     "dogru": "3 Mart 1924",
+     "yanlis": "1 Kasım 1928",
+     "dogruSolda": true,
+     "tabela": "3 Mart 1924",
+     "aciklama": "Tevhid-i Tedrisat 3 Mart 1924'tür.",
+     "yanlisNeden": "1928 harf devrimidir."
+    },
+    {
+     "id": "a23",
+     "olay": "AYM üyeleri kaç yıl için seçilir?",
+     "soru": "",
+     "dogru": "12 yıl",
+     "yanlis": "9 yıl",
+     "dogruSolda": false,
+     "tabela": "12 yıl",
+     "aciklama": "AYM üyeliği 12 yıldır.",
+     "yanlisNeden": "9 yanlıştır."
+    },
+    {
+     "id": "a24",
+     "olay": "HSK üyelerinin görev süresi kaç yıldır?",
+     "soru": "",
+     "dogru": "Dört yıl",
+     "yanlis": "Altı yıl",
+     "dogruSolda": true,
+     "tabela": "Dört yıl",
+     "aciklama": "HSK üyeliği dört yıldır.",
+     "yanlisNeden": "Altı yanlıştır."
+    },
+    {
+     "id": "a25",
+     "olay": "AYM başkanı kaç yıl için seçilir?",
+     "soru": "",
+     "dogru": "Dört yıl",
+     "yanlis": "On iki yıl",
+     "dogruSolda": false,
+     "tabela": "Dört yıl",
+     "aciklama": "Başkan dört yıllıktır.",
+     "yanlisNeden": "12 yıl üyeliktir."
+    },
+    {
+     "id": "a26",
+     "olay": "Bir davaya bakan mahkeme taraflardan birinin Anayasaya aykırılık iddiasını ciddi bulursa ne yapar?",
+     "soru": "",
+     "dogru": "AYM'ye başvurur",
+     "yanlis": "Kuralı kendisi iptal eder",
+     "dogruSolda": true,
+     "tabela": "AYM'ye başvurur",
+     "aciklama": "İtiraz yoluyla AYM'ye gider.",
+     "yanlisNeden": "Mahkeme iptal edemez."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Bir milletvekili bir ay içinde toplam 6 birleşime izinsiz katılmadı.",
+   "soru": "Ne olabilir?",
+   "dogru": "Genel Kurul salt çoğunlukla üyeliğinin düşmesine karar verebilir",
+   "yanlis": "Üyeliği kendiliğinden düşer",
+   "dogruSolda": true,
+   "tabela": "Genel Kurul salt çoğunlukla",
+   "aciklama": "Devamsızlıkta Genel Kurul salt çoğunlukla karar verir.",
+   "yanlisNeden": "Kendiliğinden düşmez."
+  },
+  {
+   "id": "x2",
+   "olay": "Bir kanun 1 Mart'ta Resmî Gazete'de yayımlandı; muhalefet 15 Mayıs'ta iptal davası açtı.",
+   "soru": "Dava süresinde mi?",
+   "dogru": "Hayır, 60 gün geçmiştir",
+   "yanlis": "Evet",
+   "dogruSolda": false,
+   "tabela": "Hayır, 60 gün geçmiştir",
+   "aciklama": "Dava süresi 60 gündür.",
+   "yanlisNeden": "75 gün geçmiştir."
+  },
+  {
+   "id": "x3",
+   "olay": "Bir şıkta \"Soyadı Kanunu Anayasa md. 174 ile korunan inkılap kanunlarındandır\" yazıyor.",
+   "soru": "Doğru mu?",
+   "dogru": "Hayır, listede yoktur",
+   "yanlis": "Evet",
+   "dogruSolda": true,
+   "tabela": "Hayır, listede yoktur",
+   "aciklama": "Listede lakap ve unvanların kaldırılması vardır.",
+   "yanlisNeden": "Soyadı yoktur."
+  },
+  {
+   "id": "x4",
+   "olay": "Valilik, idare mahkemesinin öğretmen lehine verdiği kararı \"bütçe yok\" diyerek uygulamadı.",
+   "soru": "Hukuka uygun mu?",
+   "dogru": "Hayır, idare mahkeme kararını geciktiremez",
+   "yanlis": "Evet, bütçe sınırı vardır",
+   "dogruSolda": false,
+   "tabela": "Hayır, idare mahkeme",
+   "aciklama": "Md. 138 idareyi kararlara uymaya zorlar.",
+   "yanlisNeden": "Bütçe gerekçe olamaz."
+  },
   {
    "id": "e-1uow61q",
    "olay": "Ara seçim her seçim döneminde kaç kez yapılabilir?",

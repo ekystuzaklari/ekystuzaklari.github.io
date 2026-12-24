@@ -1,316 +1,595 @@
 {
  "konu": "mev-b40",
  "ad": "Anayasa: Siyasi Haklar ve Ödevler",
- "alt": "17 anlatım, 22 çatal.",
+ "alt": "Anayasa'da siyasi haklar ve ödevler: md. 66-74.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Türk vatandaşlığı (md. 66)",
-   "alt": "Seçme, seçilme ve siyasi faaliyet (md. 67), Siyasi partiler (md. 68-69)",
+   "id": "kisa",
+   "ad": "Kısa yol: 18-18",
+   "alt": "Siyasi haklar",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q06",
-     "olay": "Anayasa'ya göre hangisi doğrudur?",
+     "id": "k1",
+     "olay": "Seçme hakkı kaç yaşında başlar?",
      "soru": "",
-     "dogru": "Türk babanın veya Türk ananın çocuğu Türktür",
-     "yanlis": "Yalnız Türk babanın çocuğu Türktür",
+     "dogru": "18",
+     "yanlis": "21",
      "dogruSolda": true,
-     "tabela": "Türk vatandaşlığı (md. 66)",
-     "aciklama": "md. 66: Türk babanın veya Türk ananın çocuğu Türktür; vatandaşlık kanunun gösterdiği şartlarla kazanılır.",
-     "yanlisNeden": "Yalnız baba değil, ana da yeter.",
+     "tabela": "18",
+     "aciklama": "Seçme 18 yaştır.",
+     "yanlisNeden": "21 yanlıştır.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Siyasi haklar (md. 66-74) vatandaşın yönetime katılmasını sağlar: vatandaşlık, seçme-seçilme, siyasi parti, kamu hizmetine girme, mal bildirimi, vatan hizmeti, vergi ödevi, dilekçe ve bilgi edinme.",
-      "**Türk vatandaşlığı (md. 66)**\n\n• Türk Devletine **vatandaşlık bağı** ile bağlı olan herkes **Türktür**.\n• **Türk babanın veya Türk ananın çocuğu Türktür.**\n• Vatandaşlık, kanunun gösterdiği şartlarla kazanılır ve ancak kanunda belirtilen hâllerde kaybedilir.\n• **Hiçbir Türk, vatana bağlılıkla bağdaşmayan bir eylemde bulunmadıkça vatandaşlıktan çıkarılamaz.**\n• Vatandaşlıktan çıkarma ile ilgili karar ve işlemlere karşı **yargı yolu kapatılamaz**."
+      "**Siyasi haklar (md. 66-74)** vatandaşın yönetime katılmasını sağlar: **vatandaşlık, seçme-seçilme, siyasi parti, kamu hizmetine girme, mal bildirimi, vatan hizmeti, vergi ödevi, dilekçe ve bilgi edinme**.\n\n**Zihin kodu \"18-18\":** oy kullanmak **18 yaş**, partiye üye olmak **18 yaş**."
      ]
     },
     {
-     "id": "q07",
-     "olay": "Anayasa'ya göre vatandaşlıktan çıkarma ile ilgili hangisi doğrudur?",
+     "id": "k2",
+     "olay": "Siyasi partiye üye olmak için en az kaç yaş gerekir?",
      "soru": "",
-     "dogru": "Vatana bağlılıkla bağdaşmayan bir eylem olmadıkça kimse vatandaşlıktan çıkarılamaz.",
-     "yanlis": "Vatandaşlıktan çıkarma yalnız savaş hâlinde mümkündür",
-     "dogruSolda": true,
-     "tabela": "Türk vatandaşlığı (md. 66)",
-     "aciklama": "md. 66: Hiçbir Türk, vatana bağlılıkla bağdaşmayan bir eylemde bulunmadıkça vatandaşlıktan çıkarılamaz; bu kararlara karşı yargı yolu kapatılamaz.",
-     "yanlisNeden": "Anayasa'da böyle bir sınırlama yoktur."
+     "dogru": "18",
+     "yanlis": "21",
+     "dogruSolda": false,
+     "tabela": "18",
+     "aciklama": "Parti üyeliği 18 yaştır.",
+     "yanlisNeden": "21 yanlıştır."
     },
     {
-     "id": "q13",
-     "olay": "Anayasa'ya göre seçimlerin yapılış esaslarından biri değildir?",
+     "id": "k3",
+     "olay": "Siyasi haklar hangi maddeler arasındadır?",
+     "soru": "",
+     "dogru": "Md. 66-74",
+     "yanlis": "Md. 41-65",
+     "dogruSolda": true,
+     "tabela": "Md. 66-74",
+     "aciklama": "Siyasi haklar 66-74'tür.",
+     "yanlisNeden": "41-65 sosyal haklardır."
+    }
+   ]
+  },
+  {
+   "id": "vatandas",
+   "ad": "Vatandaşlık ve seçim yolu",
+   "alt": "Md. 66-67",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "v1",
+     "olay": "Babası yabancı, annesi Türk olan çocuk Türk müdür?",
+     "soru": "",
+     "dogru": "Evet",
+     "yanlis": "Hayır",
+     "dogruSolda": false,
+     "tabela": "Evet",
+     "aciklama": "Türk ananın çocuğu da Türktür.",
+     "yanlisNeden": "Yalnız baba esası yoktur.",
+     "anlat": [
+      "• **Md. 66:** Türk Devletine **vatandaşlık bağı** ile bağlı herkes **Türktür**. **Türk babanın veya Türk ananın çocuğu Türktür.** Vatandaşlık **kanunla** kazanılır ve kaybedilir. **Hiçbir Türk, vatana bağlılıkla bağdaşmayan eylem olmadıkça vatandaşlıktan çıkarılamaz.** Çıkarma kararlarına karşı **yargı yolu kapatılamaz**.\n• **Md. 67:** seçme, seçilme, siyasi faaliyet ve **halkoylamasına** katılma. Seçimler **serbest, eşit, gizli, tek dereceli, genel oy, açık sayım ve döküm** esasıyla, **yargı yönetim ve denetimi** altında.",
+      "**Oy kullanamayanlar:** silah altındaki **er ve erbaşlar**, **askerî öğrenciler**, **taksirli suçlar hariç** ceza infaz kurumlarındaki **hükümlüler**.\n\n**Seçim kanunu değişikliği**, yürürlüğe girdiği tarihten itibaren **bir yıl** içinde yapılacak seçimlerde **uygulanmaz**.\n\nSakın düşme: **taksirli** suçtan hükümlü oy **kullanabilir**; **tutuklu** hükümlü değildir, oy kullanabilir; **subay ve astsubaylar** için Anayasada yasak yoktur.\n\n**Zihin kodu \"Er-Öğrenci-Hükümlü\"**; **\"1 yıl\"** seçim kanunu kuralı."
+     ]
+    },
+    {
+     "id": "v2",
+     "olay": "Bir Türk hangi durumda vatandaşlıktan çıkarılabilir?",
+     "soru": "",
+     "dogru": "Vatana bağlılıkla bağdaşmayan bir eylemde bulunursa",
+     "yanlis": "Vergi borcu varsa",
+     "dogruSolda": true,
+     "tabela": "Vatana bağlılıkla",
+     "aciklama": "Çıkarma yalnız bu eylemle olur.",
+     "yanlisNeden": "Vergi borcu sebep değildir."
+    },
+    {
+     "id": "v3",
+     "olay": "Vatandaşlıktan çıkarma kararına karşı yargı yolu kapatılabilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Yargı yolu kapatılamaz.",
+     "yanlisNeden": "Kapatılamaz."
+    },
+    {
+     "id": "v4",
+     "olay": "Seçimler kimin yönetim ve denetimi altında yapılır?",
+     "soru": "",
+     "dogru": "Yargının",
+     "yanlis": "İçişleri Bakanlığının",
+     "dogruSolda": true,
+     "tabela": "Yargının",
+     "aciklama": "Seçimler yargı denetimindedir.",
+     "yanlisNeden": "Bakanlık değildir."
+    },
+    {
+     "id": "v5",
+     "olay": "Hangisi seçim esaslarından biri değildir?",
      "soru": "",
      "dogru": "Açık oy",
-     "yanlis": "Serbest",
+     "yanlis": "Gizli oy",
      "dogruSolda": false,
      "tabela": "Açık oy",
-     "aciklama": "md. 67: Seçimler serbest, eşit, gizli, tek dereceli, genel oy, açık sayım ve döküm esaslarına göre yapılır; oy açık değil gizlidir, açık olan sayım ve dökümdür.",
-     "yanlisNeden": "Serbestlik ilkedir.",
-     "anlat": [
-      "**Seçme, seçilme ve siyasi faaliyet (md. 67)**\n\n• Vatandaşlar seçme, seçilme, bağımsız veya parti içinde siyasi faaliyette bulunma ve **halkoylamasına** katılma hakkına sahiptir.\n• Seçimler ve halkoylaması **serbest, eşit, gizli, tek dereceli, genel oy, açık sayım ve döküm** esaslarına göre, yargı yönetim ve denetimi altında yapılır.\n• **18 yaşını dolduran** her Türk vatandaşı seçme ve halkoylamasına katılma hakkına sahiptir."
-     ]
+     "aciklama": "Oy gizlidir.",
+     "yanlisNeden": "Gizli oy esastır."
     },
     {
-     "id": "q01",
-     "olay": "1982 Anayasası'na göre hangisi oy kullanabilir?",
+     "id": "v6",
+     "olay": "Silah altındaki er oy kullanabilir mi?",
      "soru": "",
-     "dogru": "Taksirli suçtan hüküm giymiş ceza infaz kurumundaki kişi",
-     "yanlis": "Kasıtlı suçtan ceza infaz kurumunda bulunan hükümlü",
-     "dogruSolda": false,
-     "tabela": "Seçme, seçilme ve siyasi",
-     "aciklama": "md. 67: Taksirli suçlardan hüküm giymiş olanlar hariç ceza infaz kurumlarındaki hükümlüler oy kullanamaz; taksirli suçtan hükümlü oy kullanabilir.",
-     "yanlisNeden": "Kasıtlı suçtan hükümlü oy kullanamaz.",
-     "anlat": [
-      "**Seçme, seçilme ve siyasi faaliyet (md. 67)**\n\n• **Oy kullanamayanlar:** Silah altında bulunan **er ve erbaşlar**, **askerî öğrenciler**, **taksirli suçlardan hüküm giymiş olanlar hariç** ceza infaz kurumlarındaki **hükümlüler**.\n• **Seçim kanunlarında yapılan değişiklikler, yürürlüğe girdiği tarihten itibaren bir yıl içinde yapılacak seçimlerde uygulanmaz.**"
-     ]
-    },
-    {
-     "id": "q14",
-     "olay": "Anayasa'ya göre hangisi oy kullanamaz?",
-     "soru": "",
-     "dogru": "Silah altındaki er",
-     "yanlis": "Tutuklu olan kişi",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
      "dogruSolda": true,
-     "tabela": "Silah altındaki er",
-     "aciklama": "Taksirli suçtan hükümlü ve tutuklu oy kullanabilir; yasak silah altındaki er-erbaş, askerî öğrenci ve hükümlüler içindir.",
-     "yanlisNeden": "Kavram karıştırıldı: Tutuklu hükümlü değildir.",
-     "anlat": [
-      "**Seçme, seçilme ve siyasi faaliyet (md. 67)**\n\nSakın düşme: **Taksirli** suçtan hükümlü olan oy **kullanabilir**. Tutuklu da hükümlü değildir, oy kullanabilir. Er ve erbaş oy kullanamaz ama **subay ve astsubaylar** için Anayasada böyle bir yasak yoktur."
-     ]
+     "tabela": "Hayır",
+     "aciklama": "Er ve erbaş oy kullanamaz.",
+     "yanlisNeden": "Yasak vardır."
     },
     {
-     "id": "q04",
-     "olay": "Anayasa'ya göre hangisi siyasi partilere üye olabilir?",
+     "id": "v7",
+     "olay": "Taksirli suçtan hükümlü cezaevindeki kişi oy kullanabilir mi?",
      "soru": "",
-     "dogru": "18 yaşını doldurmuş üniversite öğrencileri",
-     "yanlis": "Yükseköğretim öncesi öğrenciler",
+     "dogru": "Evet",
+     "yanlis": "Hayır",
      "dogruSolda": false,
-     "tabela": "Siyasi partiler (md. 68-69)",
-     "aciklama": "md. 68 yükseköğretim öncesi öğrencileri yasaklar; 18 yaşını doldurmuş üniversite öğrencileri üye olabilir.",
-     "yanlisNeden": "Yükseköğretim öncesi öğrenciler üye olamaz.",
-     "anlat": [
-      "**Siyasi partiler (md. 68-69)**\n\n• Vatandaşlar siyasi parti kurma ve usulüne göre partilere **girme ve partilerden ayrılma** hakkına sahiptir. **Partiye üye olabilmek için 18 yaşını doldurmak** gerekir.\n• **Siyasi partiler, demokratik siyasi hayatın vazgeçilmez unsurlarıdır.**\n• Siyasi partiler **önceden izin almadan** kurulur."
-     ]
+     "tabela": "Evet",
+     "aciklama": "Taksirli suç istisnadır.",
+     "yanlisNeden": "Kullanabilir."
     },
     {
-     "id": "q16",
-     "olay": "Anayasa'ya göre hangisinin siyasi partiye üyeliği Anayasa'da doğrudan yasaklanmamış, kanunla düzenlenmesine bırakılmıştır?",
+     "id": "v8",
+     "olay": "Tutuklu kişi oy kullanabilir mi?",
      "soru": "",
-     "dogru": "Yükseköğretim kurumlarının öğretim elemanları",
-     "yanlis": "Yükseköğretim öncesi öğrenciler",
+     "dogru": "Evet, hükümlü değildir",
+     "yanlis": "Hayır",
+     "dogruSolda": true,
+     "tabela": "Evet, hükümlü değildir",
+     "aciklama": "Tutuklu oy kullanabilir.",
+     "yanlisNeden": "Yasak hükümlü içindir."
+    },
+    {
+     "id": "v9",
+     "olay": "Askerî öğrenci oy kullanabilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
      "dogruSolda": false,
-     "tabela": "Siyasi partiler (md. 68-69)",
-     "aciklama": "Öğretim elemanlarının partiye üyeliği kanunla düzenlenir; diğerleri doğrudan yasak listesindedir.",
-     "yanlisNeden": "Yasak listesinde: Yükseköğretim öncesi öğrenciler üye olamaz.",
-     "anlat": [
-      "**Siyasi partiler (md. 68-69)**\n\n• Partilerin tüzük ve programları ile eylemleri Devletin bağımsızlığına, ülke ve milletin bölünmez bütünlüğüne, insan haklarına, eşitlik ve hukuk devleti ilkelerine, millet egemenliğine, demokratik ve laik Cumhuriyet ilkelerine aykırı olamaz.\n**Partiye üye olamayanlar:**\n• **Hâkimler ve savcılar**: \n• **Sayıştay dahil yüksek yargı organları mensupları**: ",
-      "**Siyasi partiler (md. 68-69)**\n\n• Kamu kurum ve kuruluşlarında **memur statüsünde** çalışanlar: Öğretmenler dahil\n• Kamu görevlilerinden yaptıkları hizmet bakımından **işçi niteliği taşımayan** diğerleri: \n• **Silahlı Kuvvetler mensupları**: \n• **Yükseköğretim öncesi öğrenciler**: Lise öğrencisi üye olamaz",
-      "**Siyasi partiler (md. 68-69)**\n\nBak hocam: Yükseköğretim **öğretim elemanlarının** partiye üyeliği **kanunla düzenlenir**; Anayasa doğrudan yasaklamaz. **Üniversite öğrencileri** de yasak listesinde değildir.\n• **Gelir ve giderlerin denetimi:** Anayasa Mahkemesi yapar; bu denetimde **Sayıştay'dan yardım** alır. Partiler **ticari faaliyette bulunamaz**."
-     ]
+     "tabela": "Hayır",
+     "aciklama": "Askerî öğrenci oy kullanamaz.",
+     "yanlisNeden": "Yasak kapsamındadır."
+    },
+    {
+     "id": "v10",
+     "olay": "Seçim kanunu değişikliği ne zaman uygulanmaz?",
+     "soru": "",
+     "dogru": "Yürürlükten itibaren bir yıl içindeki seçimlerde",
+     "yanlis": "Altı ay içindeki seçimlerde",
+     "dogruSolda": false,
+     "tabela": "Yürürlükten itibaren bir",
+     "aciklama": "Kural bir yıldır.",
+     "yanlisNeden": "Altı ay yanlıştır."
+    },
+    {
+     "id": "v11",
+     "olay": "Subay oy kullanabilir mi?",
+     "soru": "",
+     "dogru": "Evet, Anayasada yasak yoktur",
+     "yanlis": "Hayır",
+     "dogruSolda": true,
+     "tabela": "Evet, Anayasada yasak yoktur",
+     "aciklama": "Subay ve astsubay yasak listesinde yoktur.",
+     "yanlisNeden": "Yasak er-erbaş içindir."
+    },
+    {
+     "id": "v12",
+     "olay": "Seçimler kaç dereceli yapılır?",
+     "soru": "",
+     "dogru": "Tek dereceli",
+     "yanlis": "İki dereceli",
+     "dogruSolda": false,
+     "tabela": "Tek dereceli",
+     "aciklama": "Seçimler tek derecelidir.",
+     "yanlisNeden": "İki derece eski sistemdir."
+    },
+    {
+     "id": "v13",
+     "olay": "Türk vatandaşlığı nasıl kazanılır ve kaybedilir?",
+     "soru": "",
+     "dogru": "Kanunun gösterdiği şartlarla",
+     "yanlis": "Cumhurbaşkanlığı kararnamesiyle",
+     "dogruSolda": true,
+     "tabela": "Kanunun gösterdiği şartlarla",
+     "aciklama": "Md. 66 kanunla düzenlemeyi ister.",
+     "yanlisNeden": "CBK değildir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Siyasi partiler (md. 68-69)",
-   "alt": "Kamu hizmeti, mal bildirimi, vatan hizmeti ve vergi (md. 70-73)",
+   "id": "parti",
+   "ad": "Siyasi partiler yolu",
+   "alt": "Md. 68-69",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q19",
-     "olay": "Anayasa'ya göre siyasi partilerin gelir ve giderlerinin denetimiyle ilgili hangisi doğrudur?",
+     "id": "p1",
+     "olay": "Öğretmen siyasi partiye üye olabilir mi?",
      "soru": "",
-     "dogru": "Anayasa Mahkemesi, Sayıştay'dan yardım alarak denetler",
-     "yanlis": "Sayıştay tek başına denetler",
-     "dogruSolda": true,
-     "tabela": "Siyasi partiler (md. 68-69)",
-     "aciklama": "md. 69: Siyasi partilerin mali denetimini Anayasa Mahkemesi yapar; Sayıştay'dan yardım alır."
+     "dogru": "Hayır, memur statüsündedir",
+     "yanlis": "Evet",
+     "dogruSolda": false,
+     "tabela": "Hayır, memur statüsündedir",
+     "aciklama": "Memur statüsündekiler üye olamaz.",
+     "yanlisNeden": "Öğretmen dahildir.",
+     "anlat": [
+      "• Vatandaşlar parti **kurma, girme, ayrılma** hakkına sahiptir; parti **önceden izin almadan** kurulur.\n• **Siyasi partiler demokratik siyasi hayatın vazgeçilmez unsurlarıdır.**\n• Tüzük, program ve eylemler bağımsızlığa, bölünmez bütünlüğe, insan haklarına, demokratik ve laik Cumhuriyete aykırı olamaz.\n\n**Partiye üye olamayanlar:**\n• **Hâkimler ve savcılar**\n• **Sayıştay dahil yüksek yargı** mensupları\n• **Memur statüsünde** çalışanlar (**öğretmenler dahil**)\n• **İşçi niteliği taşımayan** diğer kamu görevlileri\n• **Silahlı Kuvvetler** mensupları\n• **Yükseköğretim öncesi öğrenciler** (lise öğrencisi)\n\nBak hocam: **öğretim elemanlarının** üyeliği **kanunla düzenlenir**; **üniversite öğrencileri** yasak listesinde değildir.",
+      "• **Gelir-gider denetimi:** **Anayasa Mahkemesi**, **Sayıştay'dan yardım** alarak. Partiler **ticari faaliyette bulunamaz**.\n• **Kapatma davasını** **Yargıtay Cumhuriyet Başsavcısı** açar; kararı **Anayasa Mahkemesi** verir; temelli kapatma veya yardımdan yoksun bırakma için **toplantıya katılanların üçte iki** oyu (md. 149).\n• Kapatma yerine **Devlet yardımından kısmen veya tamamen yoksun bırakma** kararı verilebilir.\n• **Yabancı devletten** maddi yardım alan parti **temelli kapatılır**.\n• Temelli kapatılan parti **başka ad altında kurulamaz**; sebep olan kurucu ve üyeler **beş yıl** başka partinin kurucusu, yöneticisi, deneticisi olamaz.\n• Devlet partilere **hakkaniyete uygun mali yardım** yapar.\n\n**Zihin kodu:** \"Başsavcı açar, Mahkeme kapatır, üçte iki.\""
+     ]
     },
     {
-     "id": "q02",
-     "olay": "Anayasa'ya göre siyasi partilerin kapatılmasına ilişkin dava kim tarafından açılır?",
+     "id": "p2",
+     "olay": "Üniversite öğrencisi partiye üye olabilir mi?",
+     "soru": "",
+     "dogru": "Evet, yasak listesinde değildir",
+     "yanlis": "Hayır",
+     "dogruSolda": true,
+     "tabela": "Evet, yasak listesinde",
+     "aciklama": "Yasak yükseköğretim öncesi öğrenciler içindir.",
+     "yanlisNeden": "Üniversite öğrencisi üye olabilir."
+    },
+    {
+     "id": "p3",
+     "olay": "Lise öğrencisi partiye üye olabilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet, 18 yaşını doldurmuşsa",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Yükseköğretim öncesi öğrenciler üye olamaz.",
+     "yanlisNeden": "Yaş tek başına yetmez."
+    },
+    {
+     "id": "p4",
+     "olay": "Üniversite öğretim elemanlarının parti üyeliği nasıl düzenlenir?",
+     "soru": "",
+     "dogru": "Kanunla",
+     "yanlis": "Anayasa doğrudan yasaklar",
+     "dogruSolda": true,
+     "tabela": "Kanunla",
+     "aciklama": "Öğretim elemanı üyeliği kanunla düzenlenir.",
+     "yanlisNeden": "Anayasa doğrudan yasaklamaz."
+    },
+    {
+     "id": "p5",
+     "olay": "Parti kurmak için önceden izin gerekir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Parti izinsiz kurulur.",
+     "yanlisNeden": "İzin yoktur."
+    },
+    {
+     "id": "p6",
+     "olay": "Partilerin mali denetimini kim yapar?",
+     "soru": "",
+     "dogru": "Anayasa Mahkemesi (Sayıştay'ın yardımıyla)",
+     "yanlis": "Sayıştay tek başına",
+     "dogruSolda": true,
+     "tabela": "Anayasa Mahkemesi",
+     "aciklama": "Denetim AYM'dedir.",
+     "yanlisNeden": "Sayıştay yalnız yardım eder."
+    },
+    {
+     "id": "p7",
+     "olay": "Parti kapatma davasını kim açar?",
      "soru": "",
      "dogru": "Yargıtay Cumhuriyet Başsavcısı",
-     "yanlis": "Cumhurbaşkanı",
+     "yanlis": "İçişleri Bakanı",
      "dogruSolda": false,
-     "tabela": "Siyasi partiler (md. 68-69)",
-     "aciklama": "md. 69: Kapatma davası Yargıtay Cumhuriyet Başsavcısı tarafından açılır; Anayasa Mahkemesi karar verir.",
-     "yanlisNeden": "Cumhurbaşkanı dava açamaz.",
-     "anlat": [
-      "**Siyasi partiler (md. 68-69)**\n\n• **Kapatma davası:** **Yargıtay Cumhuriyet Başsavcısı** açar. Kapatma kararını **Anayasa Mahkemesi** verir; temelli kapatma veya Devlet yardımından yoksun bırakma için **toplantıya katılan üyelerin üçte iki** oy çokluğu gerekir (md. 149).\n• Kapatma yerine, ağırlığına göre partinin **Devlet yardımından kısmen veya tamamen yoksun bırakılmasına** karar verilebilir."
-     ]
+     "tabela": "Yargıtay Cumhuriyet",
+     "aciklama": "Davayı Yargıtay Cumhuriyet Başsavcısı açar.",
+     "yanlisNeden": "Bakan açamaz."
     },
     {
-     "id": "q03",
-     "olay": "Anayasa Mahkemesinin bir siyasi partinin temelli kapatılmasına karar verebilmesi için gereken oy çokluğu hangisidir?",
+     "id": "p8",
+     "olay": "Parti kapatma kararı için kaç oy gerekir?",
      "soru": "",
-     "dogru": "Toplantıya katılan üyelerin üçte ikisi",
-     "yanlis": "Toplantıya katılan üyelerin beşte üçü",
+     "dogru": "Toplantıya katılanların üçte ikisi",
+     "yanlis": "Salt çoğunluk",
      "dogruSolda": true,
-     "tabela": "Siyasi partiler (md. 68-69)",
-     "aciklama": "md. 149: Siyasi partilerin kapatılmasına veya Devlet yardımından yoksun bırakılmasına toplantıya katılan üyelerin üçte iki oy çokluğuyla karar verilir. Beşte üç, değişiklikten önceki eski kuraldı.",
-     "yanlisNeden": "Beşte üç Anayasa değişikliği oranıdır."
+     "tabela": "Toplantıya katılanların",
+     "aciklama": "Kapatma üçte iki oyladır.",
+     "yanlisNeden": "Salt çoğunluk yetmez."
     },
     {
-     "id": "q15",
-     "olay": "Anayasa'ya göre siyasi partilerin kapatılmasıyla ilgili hangisi doğrudur?",
+     "id": "p9",
+     "olay": "Yabancı devletten maddi yardım alan partinin durumu nedir?",
      "soru": "",
-     "dogru": "Davayı Yargıtay Cumhuriyet Başsavcısı açar, Anayasa Mahkemesi karar verir.",
-     "yanlis": "Davayı Adalet Bakanı açar, Yargıtay karar verir",
-     "dogruSolda": true,
-     "tabela": "Siyasi partiler (md. 68-69)",
-     "aciklama": "Davacı ile karar mercii karıştırılır; Başsavcı açar, AYM karar verir.",
-     "yanlisNeden": "Makam değiştirildi: Ne Adalet Bakanı açar ne Yargıtay karar verir."
-    },
-    {
-     "id": "q11",
-     "olay": "Anayasa'ya göre aşağıdaki durumların hangisinde siyasi parti temelli kapatılır?",
-     "soru": "",
-     "dogru": "Yabancı devletlerden maddi yardım alma",
-     "yanlis": "Hazine yardımını geç harcama",
+     "dogru": "Temelli kapatılır",
+     "yanlis": "Para cezası alır",
      "dogruSolda": false,
-     "tabela": "Siyasi partiler (md. 68-69)",
-     "aciklama": "md. 69: Yabancı devletlerden, uluslararası kuruluşlardan ve bazı yabancı kişilerden maddi yardım alan siyasi partiler temelli kapatılır.",
-     "yanlisNeden": "Yardımı geç harcamak kapatma sebebi değildir.",
-     "anlat": [
-      "**Siyasi partiler (md. 68-69)**\n\n• **Yabancı devletlerden** maddi yardım alan parti **temelli kapatılır**.\n• Temelli kapatılan parti **başka bir ad altında kurulamaz**. Kapatılmasına sebep olan kurucular ve üyeler **beş yıl** süreyle başka bir partinin kurucusu, yöneticisi ve deneticisi olamaz.\n• Devlet, siyasi partilere yeterli düzeyde ve hakkaniyete uygun biçimde **mali yardım** yapar."
-     ]
+     "tabela": "Temelli kapatılır",
+     "aciklama": "Yabancı yardım temelli kapatmadır.",
+     "yanlisNeden": "Para cezası değildir."
     },
     {
-     "id": "q20",
-     "olay": "Anayasa'ya göre temelli kapatılan bir partinin kapatılmasına beyan veya faaliyetleriyle sebep olan kurucu ve üyeleri, kapatma kararının Resmî Gazete'de yayımlanmasından itibaren kaç yıl başka bir partinin kurucusu, yöneticisi veya deneticisi olamaz?",
+     "id": "p10",
+     "olay": "Kapatılmaya sebep olan kurucular kaç yıl başka parti kuramaz?",
      "soru": "",
-     "dogru": "5",
-     "yanlis": "1",
-     "dogruSolda": true,
-     "tabela": "5",
-     "aciklama": "md. 69: Bu kişiler beş yıl süreyle yeni bir partinin kurucusu, yöneticisi ve deneticisi olamaz."
+     "dogru": "Beş yıl",
+     "yanlis": "On yıl",
+     "dogruSolda": false,
+     "tabela": "Beş yıl",
+     "aciklama": "Yasak beş yıldır.",
+     "yanlisNeden": "On yıl yanlıştır."
     },
     {
-     "id": "q08",
-     "olay": "Anayasa'ya göre mal bildirimi yükümlülüğünden istisna edilemeyecek olanlar hangisidir?",
+     "id": "p11",
+     "olay": "Partiler ticari faaliyette bulunabilir mi?",
      "soru": "",
-     "dogru": "Yasama ve yürütme organlarında görev alanlar",
-     "yanlis": "Yalnız üst kademe yöneticileri",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
      "dogruSolda": true,
-     "tabela": "Kamu hizmeti, mal bildirimi",
-     "aciklama": "md. 71: Yasama ve yürütme organlarında görev alanlar mal bildirimi kuralından istisna edilemez.",
-     "yanlisNeden": "Yalnız üst kademe yöneticileri değil.",
-     "anlat": [
-      "**Kamu hizmeti, mal bildirimi, vatan hizmeti ve vergi (md. 70-73)**\n\n• **md. 70 – Kamu hizmetine girme**: Her Türk kamu hizmetine girme hakkına sahiptir. Hizmete alınmada **görevin gerektirdiği niteliklerden** başka hiçbir ayırım gözetilmez.\n• **md. 71 – Mal bildirimi**: Kamu hizmetine girenlerin **mal bildiriminde** bulunmaları ve bunun tekrarlanma süreleri kanunla düzenlenir. **Yasama ve yürütme organlarında görev alanlar** bu kuraldan istisna edilemez."
-     ]
+     "tabela": "Hayır",
+     "aciklama": "Ticari faaliyet yasaktır.",
+     "yanlisNeden": "Bulunamaz."
     },
     {
-     "id": "q22",
-     "olay": "1982 Anayasası'na göre her Türk kamu hizmetlerine girme hakkına sahiptir.",
-     "soru": "Anayasa'ya göre kamu hizmetine alınmada aşağıdaki ayırımlardan hangisi gözetilebilir?",
-     "dogru": "Görevin nitelikleri",
-     "yanlis": "Siyasi görüş",
+     "id": "p12",
+     "olay": "Kapatma yerine hangi yaptırım verilebilir?",
+     "soru": "",
+     "dogru": "Devlet yardımından kısmen veya tamamen yoksun bırakma",
+     "yanlis": "Seçime katılma yasağı",
+     "dogruSolda": false,
+     "tabela": "Devlet yardımından kısmen",
+     "aciklama": "Alternatif yaptırım yardımdan yoksun bırakmadır.",
+     "yanlisNeden": "Seçim yasağı değildir."
+    },
+    {
+     "id": "p13",
+     "olay": "Silahlı Kuvvetler mensubu partiye üye olabilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
      "dogruSolda": true,
-     "tabela": "Görevin nitelikleri",
-     "aciklama": "Hizmete alınmada görevin gerektirdiği niteliklerden başka hiçbir ayırım gözetilemez.",
-     "yanlisNeden": "Siyasi görüş ayırımı yapılamaz."
+     "tabela": "Hayır",
+     "aciklama": "TSK mensupları üye olamaz.",
+     "yanlisNeden": "Yasak kapsamındadır."
+    },
+    {
+     "id": "p14",
+     "olay": "Temelli kapatılan parti başka adla yeniden kurulabilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet, beş yıl sonra",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Başka ad altında kurulamaz.",
+     "yanlisNeden": "Süre şartı yoktur."
+    },
+    {
+     "id": "p15",
+     "olay": "Siyasi partiler Anayasa'da nasıl nitelenir?",
+     "soru": "",
+     "dogru": "Demokratik siyasi hayatın vazgeçilmez unsurları",
+     "yanlis": "Devletin resmî organları",
+     "dogruSolda": true,
+     "tabela": "Demokratik siyasi hayatın",
+     "aciklama": "Md. 68 vazgeçilmez unsur der.",
+     "yanlisNeden": "Devlet organı değildir."
+    },
+    {
+     "id": "p16",
+     "olay": "Sayıştay üyesi partiye üye olabilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Sayıştay dahil yüksek yargı mensupları üye olamaz.",
+     "yanlisNeden": "Yasak kapsamındadır."
+    },
+    {
+     "id": "p17",
+     "olay": "Kamuda işçi niteliği taşıyan görevli partiye üye olabilir mi?",
+     "soru": "",
+     "dogru": "Evet",
+     "yanlis": "Hayır",
+     "dogruSolda": true,
+     "tabela": "Evet",
+     "aciklama": "Yasak işçi niteliği taşımayanlar içindir.",
+     "yanlisNeden": "İşçi üye olabilir."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Kamu hizmeti, mal bildirimi, vatan hizmeti ve vergi (md. 70-73)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kamu",
+   "ad": "Kamu hizmeti, mal bildirimi, vatan hizmeti, vergi, dilekçe yolu",
+   "alt": "Md. 70-74",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q10",
-     "olay": "Anayasa'ya göre vatan hizmeti için hangisi doğrudur?",
+     "id": "m1",
+     "olay": "Kamu hizmetine alınmada hangi ayırım gözetilebilir?",
      "soru": "",
-     "dogru": "Her Türkün hakkı ve ödevidir",
-     "yanlis": "Yalnız erkeklerin hakkıdır",
-     "dogruSolda": false,
-     "tabela": "Her Türkün hakkı ve ödevidir",
-     "aciklama": "md. 72: Vatan hizmeti her Türkün hakkı ve ödevidir; Silahlı Kuvvetlerde veya kamu kesiminde yerine getirilir, kanunla düzenlenir.",
-     "yanlisNeden": "Yalnız erkeklerin değil, her Türkündür.",
-     "anlat": [
-      "**Kamu hizmeti, mal bildirimi, vatan hizmeti ve vergi (md. 70-73)**\n\n• **md. 72 – Vatan hizmeti**: Vatan hizmeti her Türkün **hakkı ve ödevidir**. Silahlı Kuvvetlerde veya kamu kesiminde yerine getirilir; nasıl yerine getirileceği kanunla düzenlenir."
-     ]
-    },
-    {
-     "id": "q09",
-     "olay": "Anayasa'ya göre vergi ödeviyle ilgili hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Vergi Cumhurbaşkanlığı kararnamesiyle konulabilir",
-     "yanlis": "Herkes mali gücüne göre vergi öder",
-     "dogruSolda": false,
-     "tabela": "Kamu hizmeti, mal bildirimi",
-     "aciklama": "md. 73: Vergi, resim, harç ve benzeri mali yükümlülükler kanunla konulur; Cumhurbaşkanına yalnız kanunun sınırları içinde değişiklik yetkisi verilebilir.",
-     "yanlisNeden": "Mali güce göre vergi doğrudur.",
-     "anlat": [
-      "**Kamu hizmeti, mal bildirimi, vatan hizmeti ve vergi (md. 70-73)**\n\n• **md. 73 – Vergi ödevi**: Herkes kamu giderlerini karşılamak üzere **mali gücüne göre** vergi ödemekle yükümlüdür. Vergi, resim, harç ve benzeri mali yükümlülükler **kanunla** konulur, değiştirilir veya kaldırılır. Muaflık, istisna, indirim ve oranlarda kanunun belirttiği sınırlar içinde değişiklik yetkisi **Cumhurbaşkanına** verilebilir."
-     ]
-    },
-    {
-     "id": "q18",
-     "olay": "Anayasa'ya göre vergi, resim ve harçlarla ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Kanunla konulur; oranlarda kanunun sınırları içinde değişiklik yetkisi Cumhurbaşkanına verilebilir.",
-     "yanlis": "Vergi oranlarını yalnız TBMM değiştirebilir, hiçbir yetki devredilemez.",
-     "dogruSolda": false,
-     "tabela": "Kamu hizmeti, mal bildirimi",
-     "aciklama": "Vergiyi koyma kanunun işidir; Cumhurbaşkanı yalnız kanunun çizdiği sınırlarda oran değiştirebilir.",
-     "yanlisNeden": "Aşırı genelleme: Oran değişikliği yetkisi Cumhurbaşkanına verilebilir."
-    },
-    {
-     "id": "q12",
-     "olay": "Anayasa'ya göre Kamu Başdenetçisi ile ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "TBMM tarafından dört yıl için gizli oyla seçilir",
-     "yanlis": "Adalet Bakanlığına bağlıdır",
+     "dogru": "Yalnız görevin gerektirdiği nitelikler",
+     "yanlis": "Siyasi görüş",
      "dogruSolda": true,
-     "tabela": "Kamu hizmeti, mal bildirimi",
-     "aciklama": "md. 74: Kamu Denetçiliği Kurumu TBMM Başkanlığına bağlıdır; Kamu Başdenetçisi TBMM tarafından dört yıl için gizli oyla seçilir.",
-     "yanlisNeden": "Adalet Bakanlığına değil, TBMM Başkanlığına bağlıdır.",
+     "tabela": "Yalnız görevin gerektirdiği",
+     "aciklama": "Md. 70 yalnız nitelik ayırımına izin verir.",
+     "yanlisNeden": "Siyasi görüş ayırım sebebi olamaz.",
      "anlat": [
-      "**Kamu hizmeti, mal bildirimi, vatan hizmeti ve vergi (md. 70-73)**\n\n• **md. 74 – Dilekçe, bilgi edinme ve kamu denetçisine başvurma**: Vatandaşlar ve **karşılıklılık esası gözetilerek** Türkiye'de ikamet eden yabancılar dilekçe hakkına sahiptir. Herkes bilgi edinme ve kamu denetçisine başvurma hakkına sahiptir. **Kamu Denetçiliği Kurumu** TBMM Başkanlığına bağlıdır; **Kamu Başdenetçisi** TBMM tarafından **dört yıl** için gizli oyla seçilir."
+      "• **Md. 70:** her Türk kamu hizmetine girme hakkına sahiptir; **görevin gerektirdiği niteliklerden** başka ayırım yoktur.\n• **Md. 71:** **mal bildirimi** ve tekrar süreleri **kanunla**; **yasama ve yürütme organlarında görev alanlar** istisna edilemez.\n• **Md. 72:** vatan hizmeti her Türkün **hakkı ve ödevidir**; Silahlı Kuvvetlerde veya **kamu kesiminde** yerine getirilir.\n• **Md. 73:** herkes **mali gücüne göre** vergi öder; vergi, resim, harç **kanunla** konur. **Muaflık, istisna, indirim ve oranlarda** kanunun sınırları içinde değişiklik yetkisi **Cumhurbaşkanına** verilebilir.\n• **Md. 74:** vatandaşlar ve **karşılıklılık** esasıyla Türkiye'de ikamet eden yabancılar **dilekçe** hakkına sahiptir; **herkes bilgi edinme** ve kamu denetçisine başvurma hakkına sahiptir. **Kamu Denetçiliği Kurumu TBMM Başkanlığına bağlıdır**; **Kamu Başdenetçisi** TBMM tarafından **dört yıl** için **gizli oyla** seçilir.\n\nBurada çok kişi yanılıyor: vergi **kanunla** konur ama **oranlarda** değişiklik yetkisi Cumhurbaşkanına verilebilir. \"Vergi CBK ile konur\" yanlıştır."
      ]
     },
     {
-     "id": "q21",
-     "olay": "Anayasa'ya göre dilekçe hakkıyla ilgili hangisi doğrudur?",
+     "id": "m2",
+     "olay": "Yasama ve yürütme organlarında görev alanlar mal bildiriminden istisna edilebilir mi?",
      "soru": "",
-     "dogru": "Vatandaşlar ve karşılıklılık esası gözetilerek Türkiye'de ikamet eden yabancılar dilekçe hakkına sahiptir.",
-     "yanlis": "Herkes, ikamet şartı olmadan dilekçe hakkına sahiptir",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
+     "dogruSolda": false,
+     "tabela": "Hayır",
+     "aciklama": "Md. 71 istisna yasağı koyar.",
+     "yanlisNeden": "İstisna edilemez."
+    },
+    {
+     "id": "m3",
+     "olay": "Vatan hizmeti nedir?",
+     "soru": "",
+     "dogru": "Her Türkün hakkı ve ödevi",
+     "yanlis": "Yalnız erkeklerin ödevi",
      "dogruSolda": true,
-     "tabela": "Kamu hizmeti, mal bildirimi",
-     "aciklama": "md. 74: Vatandaşlar ve karşılıklılık esası gözetilerek Türkiye'de ikamet eden yabancılar dilekçe hakkına sahiptir."
+     "tabela": "Her Türkün hakkı ve ödevi",
+     "aciklama": "Md. 72 hak ve ödev der.",
+     "yanlisNeden": "Anayasa cinsiyet belirtmez."
     },
     {
-     "id": "q05",
-     "olay": "Anayasa'ya göre seçim kanunlarında yapılan değişiklikler, yürürlüğe girdiği tarihten itibaren hangi süre içinde yapılacak seçimlerde uygulanmaz?",
+     "id": "m4",
+     "olay": "Vergi neye göre ödenir?",
      "soru": "",
-     "dogru": "1 yıl",
-     "yanlis": "2 yıl",
+     "dogru": "Mali güce göre",
+     "yanlis": "Eşit miktarda",
      "dogruSolda": false,
-     "tabela": "1 yıl",
-     "aciklama": "md. 67: Seçim kanunlarındaki değişiklikler yürürlüğe girdiği tarihten itibaren bir yıl içinde yapılacak seçimlerde uygulanmaz.",
-     "yanlisNeden": "2 yıl değil.",
-     "anlat": [
-      "**Kamu hizmeti, mal bildirimi, vatan hizmeti ve vergi (md. 70-73)**\n\nBurada çok kişi yanılıyor: **Vergi** kanunla konur ama **oranlarda değişiklik** yetkisi, kanunun sınırları içinde Cumhurbaşkanına verilebilir. \"Vergi Cumhurbaşkanlığı kararnamesiyle konur\" şıkkı yanlıştır.\nZihin kodu: **\"18-18\":** Oy kullanmak 18 yaş, partiye üye olmak 18 yaş.\n**\"Er-Öğrenci-Hükümlü\":** Oy kullanamayanlar: silah altındaki er-erbaş, askerî öğrenci, hükümlü (taksirli hariç).",
-      "**Kamu hizmeti, mal bildirimi, vatan hizmeti ve vergi (md. 70-73)**\n\n**\"Başsavcı açar, Mahkeme kapatır, üçte iki\":** Parti kapatma.\n**\"1 yıl\":** Seçim kanunu değişikliği 1 yıl içindeki seçimde uygulanmaz.\n**Seçim kanunlarındaki değişiklik (md. 67):** Seçim kanunlarında yapılan değişiklikler, **yürürlüğe girdiği tarihten itibaren bir yıl** içinde yapılacak seçimlerde uygulanmaz."
-     ]
+     "tabela": "Mali güce göre",
+     "aciklama": "Vergi mali güce göredir.",
+     "yanlisNeden": "Eşit miktar yanlıştır."
     },
     {
-     "id": "q17",
-     "olay": "Seçim kanununda yapılan değişiklik 1 Mart 2026'da yürürlüğe girmiştir.",
-     "soru": "Anayasa'ya göre bu değişiklik hangi tarihte yapılacak bir seçimde uygulanabilir?",
-     "dogru": "1 Nisan 2027",
-     "yanlis": "1 Eylül 2026",
+     "id": "m5",
+     "olay": "Vergi nasıl konur?",
+     "soru": "",
+     "dogru": "Kanunla",
+     "yanlis": "Cumhurbaşkanlığı kararnamesiyle",
+     "dogruSolda": true,
+     "tabela": "Kanunla",
+     "aciklama": "Vergi kanunla konur.",
+     "yanlisNeden": "CBK ile konmaz."
+    },
+    {
+     "id": "m6",
+     "olay": "Vergi oranlarında değişiklik yetkisi kime verilebilir?",
+     "soru": "",
+     "dogru": "Cumhurbaşkanına, kanunun sınırları içinde",
+     "yanlis": "Hazine ve Maliye Bakanına sınırsız",
      "dogruSolda": false,
-     "tabela": "1 Nisan 2027",
-     "aciklama": "Değişiklik yürürlüğe girdiği tarihten itibaren bir yıl içindeki seçimlerde uygulanmaz; 1 Mart 2027'den sonraki seçimde uygulanır.",
-     "yanlisNeden": "Süre kısaltıldı: 6 ay sonrası bir yıl dolmamıştır."
+     "tabela": "Cumhurbaşkanına, kanunun",
+     "aciklama": "Oran değişikliği Cumhurbaşkanına verilebilir.",
+     "yanlisNeden": "Sınırsız yetki yoktur."
+    },
+    {
+     "id": "m7",
+     "olay": "Kamu Denetçiliği Kurumu neye bağlıdır?",
+     "soru": "",
+     "dogru": "TBMM Başkanlığına",
+     "yanlis": "Cumhurbaşkanlığına",
+     "dogruSolda": true,
+     "tabela": "TBMM Başkanlığına",
+     "aciklama": "KDK TBMM Başkanlığına bağlıdır.",
+     "yanlisNeden": "Cumhurbaşkanlığı değildir."
+    },
+    {
+     "id": "m8",
+     "olay": "Kamu Başdenetçisi kaç yıl için seçilir?",
+     "soru": "",
+     "dogru": "Dört yıl",
+     "yanlis": "Beş yıl",
+     "dogruSolda": false,
+     "tabela": "Dört yıl",
+     "aciklama": "Başdenetçi dört yıllıktır.",
+     "yanlisNeden": "Beş yıl yanlıştır."
+    },
+    {
+     "id": "m9",
+     "olay": "Kamu Başdenetçisini kim seçer?",
+     "soru": "",
+     "dogru": "TBMM, gizli oyla",
+     "yanlis": "Cumhurbaşkanı",
+     "dogruSolda": true,
+     "tabela": "TBMM, gizli oyla",
+     "aciklama": "Başdenetçiyi TBMM seçer.",
+     "yanlisNeden": "Cumhurbaşkanı seçmez."
+    },
+    {
+     "id": "m10",
+     "olay": "Türkiye'de ikamet eden yabancılar dilekçe hakkını hangi esasla kullanır?",
+     "soru": "",
+     "dogru": "Karşılıklılık esası",
+     "yanlis": "Vatandaşlık başvurusuyla",
+     "dogruSolda": true,
+     "tabela": "Karşılıklılık esası",
+     "aciklama": "Yabancılar karşılıklılıkla kullanır.",
+     "yanlisNeden": "Başvuru şartı yoktur."
+    },
+    {
+     "id": "m11",
+     "olay": "Bilgi edinme hakkı kime tanınmıştır?",
+     "soru": "",
+     "dogru": "Herkese",
+     "yanlis": "Yalnız vatandaşlara",
+     "dogruSolda": false,
+     "tabela": "Herkese",
+     "aciklama": "Md. 74 herkese tanır.",
+     "yanlisNeden": "Yalnız vatandaş eksiktir."
+    },
+    {
+     "id": "m12",
+     "olay": "Vatan hizmeti nerede yerine getirilir?",
+     "soru": "",
+     "dogru": "Silahlı Kuvvetlerde veya kamu kesiminde",
+     "yanlis": "Yalnız Silahlı Kuvvetlerde",
+     "dogruSolda": true,
+     "tabela": "Silahlı Kuvvetlerde",
+     "aciklama": "Kamu kesimi de sayılır.",
+     "yanlisNeden": "Yalnız TSK eksiktir."
     }
    ]
   }
  ],
  "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Bir öğretmen siyasi partinin il yönetimine girmek istiyor.",
+   "soru": "Mümkün mü?",
+   "dogru": "Hayır, memur statüsündekiler partiye üye olamaz",
+   "yanlis": "Evet, ders saatleri dışında",
+   "dogruSolda": false,
+   "tabela": "Hayır, memur",
+   "aciklama": "Öğretmen memurdur, üye olamaz.",
+   "yanlisNeden": "Ders dışı istisnası yoktur."
+  },
+  {
+   "id": "x2",
+   "olay": "Seçim kanunu Mart 2026'da değişti; Ekim 2026'da seçim yapılacak.",
+   "soru": "Yeni kural bu seçimde uygulanır mı?",
+   "dogru": "Hayır, bir yıl içindeki seçimde uygulanmaz",
+   "yanlis": "Evet",
+   "dogruSolda": true,
+   "tabela": "Hayır, bir yıl içindeki",
+   "aciklama": "Bir yıl kuralı vardır.",
+   "yanlisNeden": "Değişiklik uygulanmaz."
+  },
+  {
+   "id": "x3",
+   "olay": "Trafik kazasında taksirle yaralamadan hükümlü olup cezaevinde bulunan kişi oy kullanmak istiyor.",
+   "soru": "Kullanabilir mi?",
+   "dogru": "Evet, taksirli suç istisnadır",
+   "yanlis": "Hayır, hükümlüdür",
+   "dogruSolda": false,
+   "tabela": "Evet, taksirli suç",
+   "aciklama": "Taksirli suç hükümlüsü oy kullanır.",
+   "yanlisNeden": "Kasıtlı suç hükümlüsü kullanamaz."
+  },
+  {
+   "id": "x4",
+   "olay": "Bir şıkta \"Kamu Denetçiliği Kurumu Cumhurbaşkanlığına bağlıdır\" yazıyor.",
+   "soru": "Doğru mu?",
+   "dogru": "Hayır, TBMM Başkanlığına bağlıdır",
+   "yanlis": "Evet",
+   "dogruSolda": true,
+   "tabela": "Hayır, TBMM Başkanlığına",
+   "aciklama": "KDK TBMM'ye bağlıdır.",
+   "yanlisNeden": "Cumhurbaşkanlığı değildir."
+  },
   {
    "id": "e-6gsr2a",
    "olay": "Anayasa md. 66'ya göre kim Türk'tür?",
