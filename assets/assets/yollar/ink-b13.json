@@ -1,238 +1,604 @@
 {
  "konu": "ink-b13",
  "ad": "II. Dünya Savaşı, Çok Partili Hayat ve Batı'ya Yöneliş (1939-1950)",
- "alt": "11 anlatım, 17 çatal.",
+ "alt": "II. Dünya Savaşı ve Türkiye: denge politikası, savaşın içerideki bedeli, çok partili hayat, Batı'ya yöneliş.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. II. Dünya Savaşı: Kim, Neden, Ne Zaman?",
-   "alt": "Türkiye'nin Denge Politikası, Savaşın İçerideki Bedeli",
+   "id": "kisa",
+   "ad": "Kısa yol: savaşa girmedi, bedel ödedi",
+   "alt": "Sonra Batı'ya ve çok partiye",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "II. Dünya Savaşı aşağıdaki olaylardan hangisiyle başlamıştır?",
+     "id": "k1",
+     "olay": "Türkiye II. Dünya Savaşı'nda fiilen savaştı mı?",
      "soru": "",
-     "dogru": "Almanya'nın Polonya'ya saldırmasıyla",
-     "yanlis": "Japonya'nın Pearl Harbor'a saldırmasıyla",
-     "dogruSolda": false,
-     "tabela": "II. Dünya Savaşı: Kim",
-     "aciklama": "Savaş 1 Eylül 1939'da Almanya'nın Polonya'ya saldırmasıyla başladı.",
-     "yanlisNeden": "Yıl karıştırıldı: 1941; ABD'yi savaşa soktu.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Türkiye II. Dünya Savaşı'na girmedi ama bedelini ekonomide ödedi; savaştan sonra Batı'ya yöneldi ve çok partili hayata geçti.",
-      "**II. Dünya Savaşı: Kim, Neden, Ne Zaman?**\n\n• **Nedenler:** I. Dünya Savaşı'nı bitiren ağır antlaşmalar (özellikle **Versay**), **1929 ekonomik bunalımı**, Almanya'da **Nazizm**, İtalya'da **faşizm**, Milletler Cemiyetinin yetersiz kalması.\n• **Mihver:** Almanya, İtalya, Japonya. **Müttefik:** İngiltere, Fransa, SSCB, ABD.\n• **1 Eylül 1939**: Almanya **Polonya'ya** saldırdı; savaş başladı\n• **Haziran 1941**: Almanya SSCB'ye saldırdı; SSCB Müttefiklere geçti"
-     ]
-    },
-    {
-     "id": "q11",
-     "olay": "Hangisi II. Dünya Savaşı'nın sonuçlarından biri değildir?",
-     "soru": "",
-     "dogru": "Milletler Cemiyetinin kurulması",
-     "yanlis": "Birleşmiş Milletlerin kurulması",
+     "dogru": "Hayır, savaşın dışında kaldı",
+     "yanlis": "Evet, Müttefiklerle savaştı",
      "dogruSolda": true,
-     "tabela": "II. Dünya Savaşı: Kim",
-     "aciklama": "İki uluslararası kuruluş karıştırılır. Milletler Cemiyeti I. Dünya Savaşı'nın, Birleşmiş Milletler II. Dünya Savaşı'nın sonucudur.",
-     "yanlisNeden": "Sonuçtur: 1945."
-    },
-    {
-     "id": "q16",
-     "olay": "ABD'nin II. Dünya Savaşı'na girmesine yol açan olay ile savaşı Pasifik'te bitiren olay hangisinde sırasıyla verilmiştir?",
-     "soru": "",
-     "dogru": "Pearl Harbor baskını – atom bombaları",
-     "yanlis": "Pearl Harbor baskını – Berlin'in düşmesi",
-     "dogruSolda": false,
-     "tabela": "II. Dünya Savaşı: Kim",
-     "aciklama": "Berlin'in düşmesi Avrupa'daki savaşı bitirdi. Pasifik'te savaş, Hiroşima ve Nagazaki'ye atılan atom bombalarından sonra Japonya'nın teslim olmasıyla bitti.",
+     "tabela": "Hayır, savaşın dışında kaldı",
+     "aciklama": "Türkiye fiilen savaşmadı.",
+     "yanlisNeden": "1945'teki savaş ilanı kâğıt üzerindedir.",
      "anlat": [
-      "**II. Dünya Savaşı: Kim, Neden, Ne Zaman?**\n\n• **7 Aralık 1941**: Japonya **Pearl Harbor'a** saldırdı; ABD savaşa girdi\n• **6 Haziran 1944**: **Normandiya** Çıkarması\n• **Mayıs 1945**: Almanya teslim oldu\n• **Ağustos 1945**: **Hiroşima** (6) ve **Nagazaki** (9): ilk atom bombaları\n• **Sonuçları:** **Birleşmiş Milletler** kuruldu (1945), sömürgecilik çözüldü, dünya ABD ve SSCB çevresinde **iki kutba** ayrıldı."
+      "Türkiye **II. Dünya Savaşı'na girmedi** ama bedelini **ekonomide** ödedi; savaştan sonra **Batı'ya** yöneldi ve **çok partili hayata** geçti."
      ]
-    },
-    {
-     "id": "q03",
-     "olay": "İsmet İnönü'nün Churchill ve Roosevelt ile birlikte katıldığı, Türkiye'nin savaşa girmesinin istendiği toplantı hangisidir?",
-     "soru": "",
-     "dogru": "Kahire Konferansı",
-     "yanlis": "Yalta Konferansı",
-     "dogruSolda": false,
-     "tabela": "Kahire Konferansı",
-     "aciklama": "Adana ile karıştırılır. Adana'da yalnız Churchill vardı; Roosevelt Kahire'ye katıldı.",
-     "yanlisNeden": "Katılımcı karıştırıldı: Churchill, Roosevelt, Stalin.",
-     "anlat": [
-      "**Türkiye'nin Denge Politikası**\n\nCumhurbaşkanı **İsmet İnönü** Türkiye'yi savaşın dışında tuttu. İki taraf da Türkiye'yi yanına çekmek istedi.\n• **Türk-İngiliz-Fransız İttifakı (19 Ekim 1939)**: Batı ile dayanışma\n• **Türk-Alman Saldırmazlık Paktı (18 Haziran 1941)**: Alman ordusu sınıra dayanınca denge\n• **Adana Görüşmesi** (30-31 Ocak 1943): İnönü - **Churchill**\n• **Kahire Konferansı** (Aralık 1943): İnönü - **Churchill - Roosevelt**"
-     ]
-    },
-    {
-     "id": "q02",
-     "olay": "Türkiye'nin II. Dünya Savaşı yıllarında izlediği dış politikayla ilgili hangisi söylenemez?",
-     "soru": "",
-     "dogru": "Mihver'in yanında fiilen savaşa girmiştir",
-     "yanlis": "Savaşan iki tarafla da ilişkisini sürdürmüştür",
-     "dogruSolda": false,
-     "tabela": "Türkiye'nin Denge Politikası",
-     "aciklama": "1941 Türk-Alman Saldırmazlık Paktı, Almanya yanında savaşa girildiği izlenimi verir. Türkiye fiilen savaşa hiç girmedi.",
-     "yanlisNeden": "Doğrudur: Denge politikası budur.",
-     "anlat": [
-      "**Türkiye'nin Denge Politikası**\n\n• Almanya ve Japonya'ya savaş ilanı (**23 Şubat 1945**): **BM'ye kurucu üye** olabilmek için; fiilen savaşılmadı"
-     ]
-    },
-    {
-     "id": "q04",
-     "olay": "Türkiye'nin 23 Şubat 1945'te Almanya ve Japonya'ya savaş ilan etmesinin temel amacı hangisidir?",
-     "soru": "",
-     "dogru": "Birleşmiş Milletlere kurucu üye olmak",
-     "yanlis": "Marshall yardımından yararlanmak",
-     "dogruSolda": true,
-     "tabela": "Türkiye'nin Denge Politikası",
-     "aciklama": "Savaş ilanı toprak kazanmayla açıklanır. San Francisco'ya çağrılmak için Mihver'e savaş ilan etmek gerekiyordu.",
-     "yanlisNeden": "Zaman hatası: Marshall Planı 1947-1948'dir."
-    },
-    {
-     "id": "q05",
-     "olay": "Savaş yıllarında fiyatları denetlemek, karaborsayı önlemek ve üretimi yönlendirmek için hükûmete geniş yetkiler veren düzenleme hangisidir?",
-     "soru": "",
-     "dogru": "Millî Korunma Kanunu",
-     "yanlis": "Varlık Vergisi Kanunu",
-     "dogruSolda": false,
-     "tabela": "Millî Korunma Kanunu",
-     "aciklama": "Aynı dönemin düzenlemesi olduğu için Varlık Vergisi seçilir. O bir vergidir; müdahale yetkisini Millî Korunma Kanunu (1940) verdi.",
-     "yanlisNeden": "Aynı dönem tuzağı: Bir defalık vergidir.",
-     "anlat": [
-      "**Savaşın İçerideki Bedeli**\n\n• **Millî Korunma Kanunu (1940):** Devlete ekonomiye geniş müdahale yetkisi verdi; **karaborsa** ve pahalılıkla mücadele. Ekmek **karneye** bağlandı.\n• **Varlık Vergisi (11 Kasım 1942):** Savaş kazançlarını vergilendirme amacıyla çıkarıldı; gayrimüslimlere ağır uygulanması eleştirildi, 1944'te kaldırıldı.\n• **Toprak Mahsulleri Vergisi (1943):** Çiftçinin ürününden alındı. 1925'te kaldırılan Aşar ile karıştırma."
-     ]
-    },
-    {
-     "id": "q15",
-     "olay": "1943 yılında çıkarılan Toprak Mahsulleri Vergisi, 1925'te kaldırılan bir vergiyi andırdığı için eleştirilmiştir.",
-     "soru": "Söz konusu eski vergi hangisidir?",
-     "dogru": "Aşar",
-     "yanlis": "Ağnam",
-     "dogruSolda": true,
-     "tabela": "Aşar",
-     "aciklama": "Aynı dönemin vergisi olduğu için Varlık Vergisi seçilir. Çiftçinin ürününden alınan ve 1925'te kaldırılan vergi Aşar'dır."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Savaşın İçerideki Bedeli",
-   "alt": "Çok Partili Hayata Geçiş, Batı'ya Yöneliş",
+   "id": "savas",
+   "ad": "II. Dünya Savaşı yolu",
+   "alt": "Kim, neden, ne zaman?",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q13",
-     "olay": "Meclisteki görüşmeleri sırasında CHP içindeki muhalefetin belirginleştiği ve çok partili hayata geçişte etkili olan düzenleme hangisidir?",
+     "id": "s1",
+     "olay": "II. Dünya Savaşı'nın nedenlerinden hangisi I. Dünya Savaşı'yla ilgilidir?",
      "soru": "",
-     "dogru": "Çiftçiyi Topraklandırma Kanunu",
-     "yanlis": "Köy Enstitüleri Kanunu",
+     "dogru": "Versay gibi ağır antlaşmalar",
+     "yanlis": "Pearl Harbor saldırısı",
+     "dogruSolda": true,
+     "tabela": "Versay gibi ağır antlaşmalar",
+     "aciklama": "Ağır barış antlaşmaları yeni savaşı hazırladı.",
+     "yanlisNeden": "Pearl Harbor savaşın içindedir.",
+     "anlat": [
+      "• **Nedenler:** I. Dünya Savaşı'nı bitiren ağır antlaşmalar (özellikle **Versay**), **1929 ekonomik bunalımı**, Almanya'da **Nazizm**, İtalya'da **faşizm**, **Milletler Cemiyeti**'nin yetersiz kalması.\n• **Mihver:** Almanya, İtalya, Japonya. **Müttefik:** İngiltere, Fransa, SSCB, ABD.",
+      "• **1 Eylül 1939:** Almanya **Polonya**'ya saldırdı; savaş başladı.\n• **Haziran 1941:** Almanya **SSCB**'ye saldırdı; SSCB Müttefiklere geçti.\n• **7 Aralık 1941:** Japonya **Pearl Harbor**'a saldırdı; **ABD** savaşa girdi.\n• **6 Haziran 1944:** **Normandiya** Çıkarması.\n• **Mayıs 1945:** Almanya teslim oldu.\n• **Ağustos 1945:** **Hiroşima** (6) ve **Nagazaki** (9): ilk atom bombaları.\n\n**Sonuçları:** **Birleşmiş Milletler** (1945), **sömürgeciliğin çözülmesi**, ABD ve SSCB çevresinde **iki kutuplu** dünya."
+     ]
+    },
+    {
+     "id": "s2",
+     "olay": "Hangisi Mihver Devletleri'nden değildir?",
+     "soru": "",
+     "dogru": "SSCB",
+     "yanlis": "Japonya",
      "dogruSolda": false,
-     "tabela": "Savaşın İçerideki Bedeli",
-     "aciklama": "1945'teki Çiftçiyi Topraklandırma Kanunu görüşmelerinde Menderes ve arkadaşlarının eleştirileri muhalefeti görünür kıldı.",
-     "yanlisNeden": "Dönem yakın, ilişki yok: 1940'ta çıktı.",
-     "anlat": [
-      "**Savaşın İçerideki Bedeli**\n\n• **Köy Enstitüleri (17 Nisan 1940)** bu dönemde açıldı.\n• **Çiftçiyi Topraklandırma Kanunu (1945):** Meclisteki görüşmeleri CHP içindeki muhalefeti ortaya çıkardı."
-     ]
+     "tabela": "SSCB",
+     "aciklama": "SSCB Müttefiklere geçti.",
+     "yanlisNeden": "Japonya Mihver'dedir."
     },
     {
-     "id": "q06",
-     "olay": "I. Millî Kalkınma Partisinin kurulması\nII. Dörtlü Takrir'in verilmesi\nIII. Demokrat Partinin iktidara gelmesi\nIV. Demokrat Partinin kurulması",
-     "soru": "Bu gelişmelerin kronolojik sıralanışı hangisidir?",
-     "dogru": "II – I – IV – III",
-     "yanlis": "I – II – IV – III",
-     "dogruSolda": true,
-     "tabela": "Çok Partili Hayata Geçiş",
-     "aciklama": "Takrir Haziran 1945, Millî Kalkınma Partisi Temmuz 1945, Demokrat Parti Ocak 1946, iktidar Mayıs 1950.",
-     "yanlisNeden": "İlk ikisi yer değiştirmiş.",
-     "anlat": [
-      "**Çok Partili Hayata Geçiş**\n\n• **7 Haziran 1945**: **Dörtlü Takrir**: Celal Bayar, Adnan Menderes, Fuat Köprülü, Refik Koraltan\n• **Temmuz 1945**: **Millî Kalkınma Partisi** (Nuri Demirağ): savaş sonrasının **ilk** muhalefet partisi\n• **7 Ocak 1946**: **Demokrat Parti** kuruldu\n• **21 Temmuz 1946**: İlk çok partili genel seçim; **açık oy, gizli sayım**; CHP kazandı"
-     ]
-    },
-    {
-     "id": "q07",
-     "olay": "Hangisi Dörtlü Takrir'i veren milletvekillerinden biri değildir?",
+     "id": "s3",
+     "olay": "II. Dünya Savaşı hangi olayla başladı?",
      "soru": "",
-     "dogru": "Nuri Demirağ",
-     "yanlis": "Fuat Köprülü",
+     "dogru": "Almanya'nın Polonya'ya saldırısı (1 Eylül 1939)",
+     "yanlis": "Pearl Harbor saldırısı",
+     "dogruSolda": true,
+     "tabela": "Almanya'nın Polonya'ya",
+     "aciklama": "Savaş Polonya'ya saldırıyla başladı.",
+     "yanlisNeden": "Pearl Harbor ABD'yi savaşa soktu."
+    },
+    {
+     "id": "s4",
+     "olay": "ABD'nin savaşa girmesine yol açan olay nedir?",
+     "soru": "",
+     "dogru": "Japonya'nın Pearl Harbor'a saldırısı",
+     "yanlis": "Normandiya Çıkarması",
      "dogruSolda": false,
-     "tabela": "Nuri Demirağ",
-     "aciklama": "Aynı yıl parti kurduğu için Nuri Demirağ da sanılır. O, Millî Kalkınma Partisinin kurucusudur.",
-     "yanlisNeden": "Takriri verenlerdendir; tarihçidir."
+     "tabela": "Japonya'nın Pearl Harbor'a",
+     "aciklama": "Pearl Harbor ABD'yi savaşa soktu.",
+     "yanlisNeden": "Normandiya ABD girdikten sonradır."
     },
     {
-     "id": "q08",
-     "olay": "1946 genel seçimlerini 1950 genel seçimlerinden ayıran özellik hangisidir?",
+     "id": "s5",
+     "olay": "SSCB hangi olaydan sonra Müttefiklere geçti?",
      "soru": "",
-     "dogru": "Oyların açık, sayımın gizli olması",
-     "yanlis": "Seçimlerin iki dereceli yapılması",
+     "dogru": "Almanya'nın SSCB'ye saldırması (Haziran 1941)",
+     "yanlis": "Polonya'nın işgali",
      "dogruSolda": true,
-     "tabela": "Çok Partili Hayata Geçiş",
-     "aciklama": "İki seçimin usulü yer değiştirilir. 1946'da açık oy, gizli sayım; 1950'de gizli oy, açık sayım uygulandı.",
-     "yanlisNeden": "Yanlış: 1946'da tek dereceli seçim yapıldı.",
-     "anlat": [
-      "**Çok Partili Hayata Geçiş**\n\n• **14 Mayıs 1950**: **Gizli oy, açık sayım**; Demokrat Parti kazandı, iktidar **seçimle** değişti\n• 1950'de Cumhurbaşkanı **Celal Bayar**, Başbakan **Adnan Menderes** oldu."
-     ]
+     "tabela": "Almanya'nın SSCB'ye",
+     "aciklama": "Almanya saldırınca SSCB Müttefik oldu.",
+     "yanlisNeden": "Polonya savaşın başlangıcıdır."
     },
     {
-     "id": "q12",
-     "olay": "14 Mayıs 1950 seçimlerinden sonra Cumhurbaşkanı ve Başbakan olan kişiler hangisinde sırasıyla verilmiştir?",
+     "id": "s6",
+     "olay": "İlk atom bombaları nerelere atıldı?",
      "soru": "",
-     "dogru": "Celal Bayar – Adnan Menderes",
-     "yanlis": "Adnan Menderes – Celal Bayar",
-     "dogruSolda": true,
-     "tabela": "Celal Bayar – Adnan Menderes",
-     "aciklama": "İki isim yer değiştirilir. Cumhurbaşkanı Celal Bayar, Başbakan Adnan Menderes'tir.",
-     "yanlisNeden": "Yerleri değiştirilmiş."
+     "dogru": "Hiroşima ve Nagazaki",
+     "yanlis": "Tokyo ve Pearl Harbor",
+     "dogruSolda": false,
+     "tabela": "Hiroşima ve Nagazaki",
+     "aciklama": "Hiroşima ve Nagazaki'ye atıldı.",
+     "yanlisNeden": "Pearl Harbor ABD üssüdür."
     },
     {
-     "id": "q14",
-     "olay": "Türkiye'de ekmeğin karneye bağlandığı, pencerelere karartma perdesi çekildiği dönemde ülkenin Cumhurbaşkanı hangisidir?",
+     "id": "s7",
+     "olay": "Normandiya Çıkarması hangi tarihtedir?",
+     "soru": "",
+     "dogru": "6 Haziran 1944",
+     "yanlis": "7 Aralık 1941",
+     "dogruSolda": true,
+     "tabela": "6 Haziran 1944",
+     "aciklama": "Normandiya 1944'tür.",
+     "yanlisNeden": "7 Aralık 1941 Pearl Harbor'dır."
+    },
+    {
+     "id": "s8",
+     "olay": "Hangisi II. Dünya Savaşı'nın sonuçlarından değildir?",
+     "soru": "",
+     "dogru": "Milletler Cemiyeti'nin kurulması",
+     "yanlis": "Birleşmiş Milletler'in kurulması",
+     "dogruSolda": false,
+     "tabela": "Milletler Cemiyeti'nin",
+     "aciklama": "Milletler Cemiyeti I. Dünya Savaşı'ndan sonra kuruldu.",
+     "yanlisNeden": "BM 1945'te kuruldu."
+    },
+    {
+     "id": "s9",
+     "olay": "Savaş sonrası dünya nasıl bir yapıya büründü?",
+     "soru": "",
+     "dogru": "ABD ve SSCB çevresinde iki kutuplu",
+     "yanlis": "Tek kutuplu",
+     "dogruSolda": true,
+     "tabela": "ABD ve SSCB çevresinde iki",
+     "aciklama": "Dünya iki kutba ayrıldı.",
+     "yanlisNeden": "Tek kutup 1991 sonrasıdır."
+    },
+    {
+     "id": "s10",
+     "olay": "Almanya hangi tarihte teslim oldu?",
+     "soru": "",
+     "dogru": "Mayıs 1945",
+     "yanlis": "Ağustos 1945",
+     "dogruSolda": true,
+     "tabela": "Mayıs 1945",
+     "aciklama": "Almanya Mayıs 1945'te teslim oldu.",
+     "yanlisNeden": "Ağustos atom bombalarıdır."
+    }
+   ]
+  },
+  {
+   "id": "denge",
+   "ad": "Denge politikası yolu",
+   "alt": "İnönü Türkiye'yi savaşın dışında tuttu",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "d1",
+     "olay": "II. Dünya Savaşı'nda Türkiye'nin cumhurbaşkanı kimdir?",
      "soru": "",
      "dogru": "İsmet İnönü",
      "yanlis": "Celal Bayar",
-     "dogruSolda": true,
-     "tabela": "İsmet İnönü",
-     "aciklama": "Celal Bayar 1950'de Cumhurbaşkanı oldu. Savaş yıllarının Cumhurbaşkanı İsmet İnönü'dür (1938-1950)."
-    },
-    {
-     "id": "q17",
-     "olay": "Türkiye'de iktidarın çok partili bir genel seçim sonucunda ilk kez el değiştirdiği yıl hangisidir?",
-     "soru": "",
-     "dogru": "1950",
-     "yanlis": "1924",
      "dogruSolda": false,
-     "tabela": "1950",
-     "aciklama": "İlk çok partili genel seçim 1946'dadır ama onu CHP kazandı. İktidar 14 Mayıs 1950'de el değiştirdi."
-    },
-    {
-     "id": "q09",
-     "olay": "II. Dünya Savaşı sonunda SSCB'nin Türkiye'den Kars ve Ardahan ile Boğazlarda üs istemesinin sonucu hangisidir?",
-     "soru": "",
-     "dogru": "Türkiye'nin Batı ülkelerine yaklaşması",
-     "yanlis": "Türkiye'nin Varşova Paktına girmesi",
-     "dogruSolda": true,
-     "tabela": "Batı'ya Yöneliş",
-     "aciklama": "Sovyet istekleri Türkiye'yi güvenliğini Batı'da aramaya yöneltti; Truman Doktrini, Marshall Planı ve NATO bunu izledi.",
-     "yanlisNeden": "Tersine çevrildi: Varşova Paktı Sovyet blokudur.",
+     "tabela": "İsmet İnönü",
+     "aciklama": "Savaş yıllarında İnönü cumhurbaşkanıydı.",
+     "yanlisNeden": "Bayar 1950'de seçildi.",
      "anlat": [
-      "**Batı'ya Yöneliş**\n\n• **Sovyet istekleri (1945):** SSCB 1925 dostluk antlaşmasını yenilemedi; **Kars ve Ardahan** ile **Boğazlarda üs** istedi. Türkiye bu yüzden Batı'ya yaklaştı.\n• **Truman Doktrini (1947):** Türkiye ve Yunanistan'a **askerî** ağırlıklı yardım.\n• **Marshall Planı (1948):** Avrupa ülkelerine **ekonomik** yardım; Türkiye de yararlandı.\n• Türkiye 1949'da **Avrupa Konseyine** girdi."
+      "Cumhurbaşkanı **İsmet İnönü** Türkiye'yi **savaşın dışında** tuttu; iki taraf da Türkiye'yi yanına çekmek istedi.\n\n• **Türk-İngiliz-Fransız İttifakı (19 Ekim 1939):** Batı ile dayanışma.\n• **Türk-Alman Saldırmazlık Paktı (18 Haziran 1941):** Alman ordusu sınıra dayanınca denge.\n• **Adana Görüşmesi (30-31 Ocak 1943):** İnönü - **Churchill**.\n• **Kahire Konferansı (Aralık 1943):** İnönü - **Churchill - Roosevelt**.\n• **Almanya ve Japonya'ya savaş ilanı (23 Şubat 1945):** **BM'ye kurucu üye** olabilmek için; **fiilen savaşılmadı**."
      ]
     },
     {
-     "id": "q10",
-     "olay": "1947'de ilan edilen, Türkiye ve Yunanistan'a askerî ağırlıklı yardım yapılmasını öngören gelişme hangisidir?",
+     "id": "d2",
+     "olay": "Alman ordusu sınıra dayanınca imzalanan belge hangisidir?",
      "soru": "",
-     "dogru": "Truman Doktrini",
-     "yanlis": "Eisenhower Doktrini",
+     "dogru": "Türk-Alman Saldırmazlık Paktı (1941)",
+     "yanlis": "Türk-İngiliz-Fransız İttifakı",
      "dogruSolda": true,
-     "tabela": "Truman Doktrini",
-     "aciklama": "Marshall Planı ile karıştırılır. Marshall ekonomik yardımdır ve birçok Avrupa ülkesini kapsar.",
-     "yanlisNeden": "Ad benzerliği: 1957, Orta Doğu'yla ilgilidir.",
+     "tabela": "Türk-Alman Saldırmazlık",
+     "aciklama": "Saldırmazlık Paktı dengeyi sağladı.",
+     "yanlisNeden": "İttifak 1939'da Batı iledir."
+    },
+    {
+     "id": "d3",
+     "olay": "Adana Görüşmesi'nde İnönü kiminle görüştü?",
+     "soru": "",
+     "dogru": "Churchill",
+     "yanlis": "Roosevelt",
+     "dogruSolda": false,
+     "tabela": "Churchill",
+     "aciklama": "Adana'da yalnız Churchill vardı.",
+     "yanlisNeden": "Roosevelt Kahire'dedir."
+    },
+    {
+     "id": "d4",
+     "olay": "İnönü, Churchill ve Roosevelt hangi toplantıda bir araya geldi?",
+     "soru": "",
+     "dogru": "Kahire Konferansı (1943)",
+     "yanlis": "Adana Görüşmesi",
+     "dogruSolda": true,
+     "tabela": "Kahire Konferansı (1943)",
+     "aciklama": "Üçü Kahire'de buluştu.",
+     "yanlisNeden": "Adana'da Roosevelt yoktu."
+    },
+    {
+     "id": "d5",
+     "olay": "Türkiye Almanya ve Japonya'ya neden savaş ilan etti?",
+     "soru": "",
+     "dogru": "BM'ye kurucu üye olabilmek için",
+     "yanlis": "Almanya Türkiye'ye saldırdığı için",
+     "dogruSolda": false,
+     "tabela": "BM'ye kurucu üye olabilmek",
+     "aciklama": "Savaş ilanı BM kurucu üyeliği içindi.",
+     "yanlisNeden": "Almanya Türkiye'ye saldırmadı."
+    },
+    {
+     "id": "d6",
+     "olay": "Türkiye Almanya ve Japonya'ya hangi tarihte savaş ilan etti?",
+     "soru": "",
+     "dogru": "23 Şubat 1945",
+     "yanlis": "1 Eylül 1939",
+     "dogruSolda": true,
+     "tabela": "23 Şubat 1945",
+     "aciklama": "Savaş ilanı 23 Şubat 1945'tir.",
+     "yanlisNeden": "1 Eylül 1939 savaşın başlangıcıdır."
+    },
+    {
+     "id": "d7",
+     "olay": "Türk-İngiliz-Fransız İttifakı hangi tarihte imzalandı?",
+     "soru": "",
+     "dogru": "19 Ekim 1939",
+     "yanlis": "18 Haziran 1941",
+     "dogruSolda": false,
+     "tabela": "19 Ekim 1939",
+     "aciklama": "İttifak 19 Ekim 1939'dur.",
+     "yanlisNeden": "18 Haziran 1941 Alman paktıdır."
+    }
+   ]
+  },
+  {
+   "id": "bedel",
+   "ad": "Savaşın içerideki bedeli yolu",
+   "alt": "Karne, karaborsa, vergiler",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "b1",
+     "olay": "Devlete ekonomiye geniş müdahale yetkisi veren kanun hangisidir?",
+     "soru": "",
+     "dogru": "Millî Korunma Kanunu (1940)",
+     "yanlis": "Varlık Vergisi",
+     "dogruSolda": false,
+     "tabela": "Millî Korunma Kanunu (1940)",
+     "aciklama": "Millî Korunma müdahale yetkisi verdi.",
+     "yanlisNeden": "Varlık Vergisi bir vergidir.",
      "anlat": [
-      "**Batı'ya Yöneliş**\n\nSakın düşme: Truman askerî, Marshall ekonomiktir. İlk muhalefet partisi savaş sonrasında Demokrat Parti değil, Millî Kalkınma Partisidir."
+      "• **Millî Korunma Kanunu (1940):** devlete ekonomiye **geniş müdahale** yetkisi; **karaborsa** ve pahalılıkla mücadele; ekmek **karneye** bağlandı.\n• **Varlık Vergisi (11 Kasım 1942):** savaş kazançlarını vergilendirme; **gayrimüslimlere ağır** uygulanması eleştirildi; **1944**'te kaldırıldı.\n• **Toprak Mahsulleri Vergisi (1943):** çiftçinin ürününden alındı. **1925'te kaldırılan Aşar** ile karıştırma.\n• **Köy Enstitüleri (17 Nisan 1940)** bu dönemde açıldı.\n• **Çiftçiyi Topraklandırma Kanunu (1945):** görüşmeleri **CHP içindeki muhalefeti** ortaya çıkardı."
      ]
+    },
+    {
+     "id": "b2",
+     "olay": "Ekmeğin karneye bağlanması hangi kanunla ilgilidir?",
+     "soru": "",
+     "dogru": "Millî Korunma Kanunu",
+     "yanlis": "Toprak Mahsulleri Vergisi",
+     "dogruSolda": true,
+     "tabela": "Millî Korunma Kanunu",
+     "aciklama": "Karne Millî Korunma dönemindedir.",
+     "yanlisNeden": "Toprak Mahsulleri çiftçi vergisidir."
+    },
+    {
+     "id": "b3",
+     "olay": "Varlık Vergisi'nin amacı nedir?",
+     "soru": "",
+     "dogru": "Savaş kazançlarını vergilendirmek",
+     "yanlis": "Köylüyü rahatlatmak",
+     "dogruSolda": false,
+     "tabela": "Savaş kazançlarını",
+     "aciklama": "Varlık Vergisi savaş zenginliğini vergiledi.",
+     "yanlisNeden": "Köylüyü rahatlatan Aşar'ın kaldırılmasıdır."
+    },
+    {
+     "id": "b4",
+     "olay": "Varlık Vergisi neden eleştirildi?",
+     "soru": "",
+     "dogru": "Gayrimüslimlere ağır uygulandığı için",
+     "yanlis": "Çiftçiden alındığı için",
+     "dogruSolda": true,
+     "tabela": "Gayrimüslimlere ağır",
+     "aciklama": "Gayrimüslimlere ağır uygulandı.",
+     "yanlisNeden": "Çiftçiden alınan Toprak Mahsulleri Vergisi'dir."
+    },
+    {
+     "id": "b5",
+     "olay": "Varlık Vergisi hangi yılda kaldırıldı?",
+     "soru": "",
+     "dogru": "1944",
+     "yanlis": "1950",
+     "dogruSolda": false,
+     "tabela": "1944",
+     "aciklama": "Varlık Vergisi 1944'te kaldırıldı.",
+     "yanlisNeden": "1950 DP iktidarıdır."
+    },
+    {
+     "id": "b6",
+     "olay": "Çiftçinin ürününden alınan savaş dönemi vergisi hangisidir?",
+     "soru": "",
+     "dogru": "Toprak Mahsulleri Vergisi (1943)",
+     "yanlis": "Aşar",
+     "dogruSolda": true,
+     "tabela": "Toprak Mahsulleri Vergisi",
+     "aciklama": "Savaş dönemi vergisi Toprak Mahsulleri'dir.",
+     "yanlisNeden": "Aşar 1925'te kaldırılmıştı."
+    },
+    {
+     "id": "b7",
+     "olay": "Köy Enstitüleri hangi tarihte açıldı?",
+     "soru": "",
+     "dogru": "17 Nisan 1940",
+     "yanlis": "1 Ocak 1929",
+     "dogruSolda": false,
+     "tabela": "17 Nisan 1940",
+     "aciklama": "Köy Enstitüleri 1940'tadır.",
+     "yanlisNeden": "1 Ocak 1929 Millet Mektepleri'dir."
+    },
+    {
+     "id": "b8",
+     "olay": "CHP içindeki muhalefeti ortaya çıkaran kanun hangisidir?",
+     "soru": "",
+     "dogru": "Çiftçiyi Topraklandırma Kanunu (1945)",
+     "yanlis": "Millî Korunma Kanunu",
+     "dogruSolda": true,
+     "tabela": "Çiftçiyi Topraklandırma",
+     "aciklama": "Topraklandırma görüşmelerinde muhalefet doğdu.",
+     "yanlisNeden": "Millî Korunma 1940'tadır."
+    }
+   ]
+  },
+  {
+   "id": "cokparti",
+   "ad": "Çok partili hayat yolu",
+   "alt": "Dörtlü Takrir'den 1950'ye",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "c1",
+     "olay": "Hangisi Dörtlü Takrir'i verenlerden değildir?",
+     "soru": "",
+     "dogru": "Nuri Demirağ",
+     "yanlis": "Fuat Köprülü",
+     "dogruSolda": true,
+     "tabela": "Nuri Demirağ",
+     "aciklama": "Nuri Demirağ Millî Kalkınma Partisi'ni kurdu.",
+     "yanlisNeden": "Köprülü takriri verdi.",
+     "anlat": [
+      "• **7 Haziran 1945:** **Dörtlü Takrir**: **Celal Bayar, Adnan Menderes, Fuat Köprülü, Refik Koraltan**.\n• **Temmuz 1945:** **Millî Kalkınma Partisi** (**Nuri Demirağ**): savaş sonrasının **ilk** muhalefet partisi.\n• **7 Ocak 1946:** **Demokrat Parti** kuruldu.\n• **21 Temmuz 1946:** ilk çok partili genel seçim; **açık oy, gizli sayım**; **CHP** kazandı.\n• **14 Mayıs 1950:** **gizli oy, açık sayım**; **Demokrat Parti** kazandı; iktidar **seçimle** değişti.\n• 1950: Cumhurbaşkanı **Celal Bayar**, Başbakan **Adnan Menderes**."
+     ]
+    },
+    {
+     "id": "c2",
+     "olay": "Savaş sonrasının ilk muhalefet partisi hangisidir?",
+     "soru": "",
+     "dogru": "Millî Kalkınma Partisi",
+     "yanlis": "Demokrat Parti",
+     "dogruSolda": false,
+     "tabela": "Millî Kalkınma Partisi",
+     "aciklama": "İlk muhalefet Millî Kalkınma Partisi'dir.",
+     "yanlisNeden": "Demokrat Parti 1946'da kuruldu."
+    },
+    {
+     "id": "c3",
+     "olay": "Millî Kalkınma Partisi'ni kim kurdu?",
+     "soru": "",
+     "dogru": "Nuri Demirağ",
+     "yanlis": "Celal Bayar",
+     "dogruSolda": true,
+     "tabela": "Nuri Demirağ",
+     "aciklama": "Kurucu Nuri Demirağ'dır.",
+     "yanlisNeden": "Bayar Demokrat Parti'yi kurdu."
+    },
+    {
+     "id": "c4",
+     "olay": "Demokrat Parti hangi tarihte kuruldu?",
+     "soru": "",
+     "dogru": "7 Ocak 1946",
+     "yanlis": "7 Haziran 1945",
+     "dogruSolda": false,
+     "tabela": "7 Ocak 1946",
+     "aciklama": "DP 7 Ocak 1946'da kuruldu.",
+     "yanlisNeden": "7 Haziran 1945 Dörtlü Takrir'dir."
+    },
+    {
+     "id": "c5",
+     "olay": "1946 seçimlerinin özelliği nedir?",
+     "soru": "",
+     "dogru": "Açık oy, gizli sayım",
+     "yanlis": "Gizli oy, açık sayım",
+     "dogruSolda": true,
+     "tabela": "Açık oy, gizli sayım",
+     "aciklama": "1946 açık oy, gizli sayımdır.",
+     "yanlisNeden": "Gizli oy, açık sayım 1950'dir."
+    },
+    {
+     "id": "c6",
+     "olay": "1946 seçimlerini hangi parti kazandı?",
+     "soru": "",
+     "dogru": "CHP",
+     "yanlis": "Demokrat Parti",
+     "dogruSolda": false,
+     "tabela": "CHP",
+     "aciklama": "1946'da CHP kazandı.",
+     "yanlisNeden": "DP 1950'de kazandı."
+    },
+    {
+     "id": "c7",
+     "olay": "İktidarın ilk kez seçimle değiştiği seçim hangisidir?",
+     "soru": "",
+     "dogru": "14 Mayıs 1950",
+     "yanlis": "21 Temmuz 1946",
+     "dogruSolda": true,
+     "tabela": "14 Mayıs 1950",
+     "aciklama": "1950'de iktidar değişti.",
+     "yanlisNeden": "1946'da CHP kazandı."
+    },
+    {
+     "id": "c8",
+     "olay": "1950'de başbakan kim oldu?",
+     "soru": "",
+     "dogru": "Adnan Menderes",
+     "yanlis": "Celal Bayar",
+     "dogruSolda": false,
+     "tabela": "Adnan Menderes",
+     "aciklama": "Başbakan Menderes'tir.",
+     "yanlisNeden": "Bayar cumhurbaşkanı oldu."
+    },
+    {
+     "id": "c9",
+     "olay": "1950'de cumhurbaşkanı kim oldu?",
+     "soru": "",
+     "dogru": "Celal Bayar",
+     "yanlis": "İsmet İnönü",
+     "dogruSolda": true,
+     "tabela": "Celal Bayar",
+     "aciklama": "Cumhurbaşkanı Celal Bayar'dır.",
+     "yanlisNeden": "İnönü muhalefete geçti."
+    },
+    {
+     "id": "c10",
+     "olay": "Dörtlü Takrir hangi tarihte verildi?",
+     "soru": "",
+     "dogru": "7 Haziran 1945",
+     "yanlis": "Temmuz 1945",
+     "dogruSolda": true,
+     "tabela": "7 Haziran 1945",
+     "aciklama": "Takrir 7 Haziran 1945'tir.",
+     "yanlisNeden": "Temmuz 1945 Millî Kalkınma Partisi'dir."
+    }
+   ]
+  },
+  {
+   "id": "bati",
+   "ad": "Batı'ya yöneliş yolu",
+   "alt": "Sovyet istekleri, Truman, Marshall",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "w1",
+     "olay": "SSCB 1945'te Türkiye'den ne istedi?",
+     "soru": "",
+     "dogru": "Kars, Ardahan ve Boğazlarda üs",
+     "yanlis": "Hatay ve İskenderun",
+     "dogruSolda": true,
+     "tabela": "Kars, Ardahan ve Boğazlarda",
+     "aciklama": "SSCB Kars, Ardahan ve Boğazlarda üs istedi.",
+     "yanlisNeden": "Hatay 1939'da Türkiye'ye katılmıştı.",
+     "anlat": [
+      "• **Sovyet istekleri (1945):** SSCB **1925 dostluk antlaşmasını yenilemedi**; **Kars ve Ardahan** ile **Boğazlarda üs** istedi. Türkiye bu yüzden **Batı'ya** yaklaştı.\n• **Truman Doktrini (1947):** Türkiye ve Yunanistan'a **askerî** ağırlıklı yardım.\n• **Marshall Planı (1948):** Avrupa ülkelerine **ekonomik** yardım; Türkiye de yararlandı.\n• Türkiye **1949**'da **Avrupa Konseyi**'ne girdi.\n\nSakın düşme: **Truman askerî**, **Marshall ekonomiktir**."
+     ]
+    },
+    {
+     "id": "w2",
+     "olay": "SSCB 1945'te hangi antlaşmayı yenilemedi?",
+     "soru": "",
+     "dogru": "1925 Türk-Sovyet Dostluk Antlaşması",
+     "yanlis": "Moskova Antlaşması",
+     "dogruSolda": false,
+     "tabela": "1925 Türk-Sovyet Dostluk",
+     "aciklama": "1925 dostluk antlaşması yenilenmedi.",
+     "yanlisNeden": "Moskova 1921'dedir."
+    },
+    {
+     "id": "w3",
+     "olay": "Türkiye ve Yunanistan'a askerî ağırlıklı yardım hangisidir?",
+     "soru": "",
+     "dogru": "Truman Doktrini (1947)",
+     "yanlis": "Marshall Planı",
+     "dogruSolda": true,
+     "tabela": "Truman Doktrini (1947)",
+     "aciklama": "Truman askerî yardımdır.",
+     "yanlisNeden": "Marshall ekonomiktir."
+    },
+    {
+     "id": "w4",
+     "olay": "Avrupa ülkelerine ekonomik yardım programı hangisidir?",
+     "soru": "",
+     "dogru": "Marshall Planı (1948)",
+     "yanlis": "Truman Doktrini",
+     "dogruSolda": false,
+     "tabela": "Marshall Planı (1948)",
+     "aciklama": "Marshall ekonomik yardımdır.",
+     "yanlisNeden": "Truman askerîdir."
+    },
+    {
+     "id": "w5",
+     "olay": "Türkiye Avrupa Konseyi'ne hangi yılda girdi?",
+     "soru": "",
+     "dogru": "1949",
+     "yanlis": "1952",
+     "dogruSolda": true,
+     "tabela": "1949",
+     "aciklama": "Avrupa Konseyi üyeliği 1949'dur.",
+     "yanlisNeden": "1952 NATO üyeliğidir."
+    },
+    {
+     "id": "w6",
+     "olay": "Türkiye'nin Batı'ya yaklaşmasının nedeni nedir?",
+     "soru": "",
+     "dogru": "Sovyet istekleri",
+     "yanlis": "Marshall Planı'nın şartları",
+     "dogruSolda": false,
+     "tabela": "Sovyet istekleri",
+     "aciklama": "Sovyet tehdidi Türkiye'yi Batı'ya itti.",
+     "yanlisNeden": "Marshall yaklaşmanın sonucudur."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Bir öğretmen \"İlk muhalefet partisi Demokrat Parti'dir\" dedi.",
+   "soru": "Doğru mu?",
+   "dogru": "Hayır, savaş sonrasının ilki Millî Kalkınma Partisi'dir",
+   "yanlis": "Evet",
+   "dogruSolda": true,
+   "tabela": "Hayır, savaş sonrasının",
+   "aciklama": "Millî Kalkınma Partisi DP'den önce kuruldu.",
+   "yanlisNeden": "DP 1946'dadır."
+  },
+  {
+   "id": "e2",
+   "olay": "Hangi sıralama doğrudur?",
+   "soru": "",
+   "dogru": "Millî Korunma, Varlık Vergisi, Adana Görüşmesi, Dörtlü Takrir",
+   "yanlis": "Varlık Vergisi, Millî Korunma, Dörtlü Takrir, Adana Görüşmesi",
+   "dogruSolda": false,
+   "tabela": "Millî Korunma, Varlık",
+   "aciklama": "1940, 1942, 1943, 1945.",
+   "yanlisNeden": "Millî Korunma ilk gelir."
+  },
+  {
+   "id": "e3",
+   "olay": "Hangisi Türkiye'nin denge politikasıyla ilgili değildir?",
+   "soru": "",
+   "dogru": "Truman Doktrini",
+   "yanlis": "Türk-Alman Saldırmazlık Paktı",
+   "dogruSolda": true,
+   "tabela": "Truman Doktrini",
+   "aciklama": "Truman savaş sonrası Batı'ya yönelişin parçasıdır.",
+   "yanlisNeden": "Saldırmazlık Paktı dengedir."
+  },
+  {
+   "id": "e4",
+   "olay": "Hangisi 1925'te, hangisi 1943'te?",
+   "soru": "",
+   "dogru": "Aşar 1925'te kaldırıldı, Toprak Mahsulleri Vergisi 1943'te kondu",
+   "yanlis": "Toprak Mahsulleri 1925'te, Aşar 1943'te",
+   "dogruSolda": false,
+   "tabela": "Aşar 1925'te kaldırıldı",
+   "aciklama": "Aşar 1925, Toprak Mahsulleri 1943'tür.",
+   "yanlisNeden": "Ters eşleşme tuzaktır."
+  },
+  {
+   "id": "e5",
+   "olay": "Hangi olay Türkiye'yi doğrudan BM kurucu üyeliğine götürdü?",
+   "soru": "",
+   "dogru": "23 Şubat 1945 savaş ilanı",
+   "yanlis": "Kahire Konferansı",
+   "dogruSolda": true,
+   "tabela": "23 Şubat 1945 savaş ilanı",
+   "aciklama": "Savaş ilanı kurucu üyelik şartıydı.",
+   "yanlisNeden": "Kahire görüşmedir."
+  },
+  {
+   "id": "e6",
+   "olay": "1946 ve 1950 seçimleri arasındaki fark nedir?",
+   "soru": "",
+   "dogru": "1946 açık oy gizli sayım, 1950 gizli oy açık sayım",
+   "yanlis": "İkisi de açık oy, açık sayım",
+   "dogruSolda": false,
+   "tabela": "1946 açık oy gizli sayım",
+   "aciklama": "Seçim usulü 1950'de düzeldi.",
+   "yanlisNeden": "İkisi aynı değildir."
+  }
+ ]
 }

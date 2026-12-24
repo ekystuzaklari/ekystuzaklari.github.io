@@ -1,317 +1,571 @@
 {
  "konu": "ink-b10",
  "ad": "Atatürk Dönemi Türk Dış Politikası",
- "alt": "13 anlatım, 24 çatal.",
+ "alt": "Atatürk dönemi dış politika: ilkeler, Lozan'dan kalan sorunlar, Musul, Boğazlar, Hatay, barış girişimleri, Atatürk'ün vefatı.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Atatürk Dönemi Dış Politikanın İlkeleri",
-   "alt": "Lozan'dan Kalan Sorunlar",
+   "id": "kisa",
+   "ad": "Kısa yol: barışçı ama kararlı",
+   "alt": "Lozan'dan kalanlar barışla çözüldü",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "Lozan Barış Antlaşması'nda pek çok konu Türkiye lehine çözülmüş, bazı konular ise sonraya bırakılmıştır.",
-     "soru": "Hangisi Lozan'da çözülemeyen konulardan biridir?",
-     "dogru": "Musul",
-     "yanlis": "Kapitülasyonlar",
+     "id": "k1",
+     "olay": "Atatürk dönemi dış politikasının temel sözü hangisidir?",
+     "soru": "",
+     "dogru": "Yurtta sulh, cihanda sulh",
+     "yanlis": "Ordular, ilk hedefiniz Akdeniz'dir",
      "dogruSolda": false,
-     "tabela": "Musul",
-     "aciklama": "Osmanlı borçları ve mübadele de tartışmalı geçtiği için seçilir; ama onlar karara bağlandı. Musul İngiltere ile ikili görüşmeye bırakıldı.",
-     "yanlisNeden": "Çözüldü: Kapitülasyonlar kaldırıldı.",
+     "tabela": "Yurtta sulh, cihanda sulh",
+     "aciklama": "Dış politikanın sözü \"Yurtta sulh, cihanda sulh\"tur.",
+     "yanlisNeden": "\"Ordular\" bir savaş emridir.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Atatürk dönemi dış politikası Lozan'dan kalan sorunları barışçı yollarla çözdü: Musul, Boğazlar, Hatay.",
-      "**Atatürk Dönemi Dış Politikanın İlkeleri**\n\n• **\"Yurtta sulh, cihanda sulh\"**: barışçı ve gerçekçi bir dış politika.\n• **Tam bağımsızlık** ve **Misak-ı Millî**'ye bağlılık.\n• Sorunların **uluslararası hukuk** ve **antlaşmalar** yoluyla çözülmesi.\n• Maceracı ve yayılmacı politikalardan uzak durulması; ancak hakların korunmasında kararlılık.",
-      "**Lozan'dan Kalan Sorunlar**\n\n• **Musul**: Lozan'da çözülemedi; Milletler Cemiyeti İngiltere lehine karar verdi. **5 Haziran 1926 Ankara Antlaşması**: Musul Irak'a bırakıldı; Türkiye'ye **25 yıl** boyunca Musul petrollerinden **%10** pay verilecekti. Şeyh Sait İsyanı, Türkiye'nin elini zayıflattı."
+      "• \"**Yurtta sulh, cihanda sulh**\": **barışçı ve gerçekçi** dış politika.\n• **Tam bağımsızlık** ve **Misak-ı Millî**'ye bağlılık.\n• Sorunların **uluslararası hukuk** ve **antlaşmalar** yoluyla çözülmesi.\n• **Maceracı ve yayılmacı** politikalardan uzak; ama hakları korumada **kararlı**.\n\nLozan'dan kalan sorunlar (**Musul, Boğazlar, Hatay**) barışçı yollarla çözüldü."
      ]
     },
     {
-     "id": "q08",
-     "olay": "Lozan'da İngiltere ile ikili görüşmelere bırakılan Musul sorununun sonucu hangisidir?",
+     "id": "k2",
+     "olay": "Atatürk dönemi dış politikasında sorunlar nasıl çözüldü?",
      "soru": "",
-     "dogru": "1926 Ankara Antlaşması ile Irak'a bırakıldı",
-     "yanlis": "Milletler Cemiyeti kararıyla Türkiye'ye bırakıldı",
-     "dogruSolda": false,
-     "tabela": "Lozan'dan Kalan Sorunlar",
-     "aciklama": "\"Milletler Cemiyeti kararıyla Türkiye'ye\" seçilir; Cemiyet İngiltere lehine karar verdi. Musul 1926 Ankara Antlaşması ile Irak'a bırakıldı.",
-     "yanlisNeden": "Karar tersine çevrildi: Cemiyet İngiltere lehine karar verdi."
+     "dogru": "Uluslararası hukuk ve antlaşmalarla",
+     "yanlis": "Savaş tehdidiyle",
+     "dogruSolda": true,
+     "tabela": "Uluslararası hukuk",
+     "aciklama": "Sorunlar hukuk ve antlaşmayla çözüldü.",
+     "yanlisNeden": "Maceracı politikadan kaçınıldı."
     },
     {
-     "id": "q10",
-     "olay": "1925 yılında çıkan Şeyh Said İsyanı'nın dış politikaya etkisi hangisidir?",
+     "id": "k3",
+     "olay": "Atatürk dönemi dış politikasında hangisinden uzak duruldu?",
      "soru": "",
-     "dogru": "Musul görüşmelerinde Türkiye'nin elinin zayıflaması",
-     "yanlis": "Hatay'ın Türkiye'ye katılması",
+     "dogru": "Maceracı ve yayılmacı politikalar",
+     "yanlis": "Misak-ı Millî'ye bağlılık",
      "dogruSolda": false,
-     "tabela": "Lozan'dan Kalan Sorunlar",
-     "aciklama": "Hatay ve Montrö de dış politika başarılarıdır ama Şeyh Said ile ilgisi yoktur. İsyan Musul görüşmelerinde Türkiye'nin elini zayıflattı.",
-     "yanlisNeden": "İlgisiz başarı: 1939'dur."
-    },
+     "tabela": "Maceracı ve yayılmacı",
+     "aciklama": "Yayılmacılıktan uzak duruldu.",
+     "yanlisNeden": "Misak-ı Millî'ye bağlı kalındı."
+    }
+   ]
+  },
+  {
+   "id": "sorun",
+   "ad": "Lozan'dan kalan sorunlar yolu",
+   "alt": "Musul'dan Boğazlara",
+   "varis": "Okul",
+   "duraklar": [
     {
-     "id": "q11",
-     "olay": "Musul sorunu aşağıdaki antlaşmalardan hangisiyle sonuçlanmıştır?",
+     "id": "s1",
+     "olay": "Musul sorunu hangi antlaşmayla çözüldü?",
      "soru": "",
      "dogru": "1926 Ankara Antlaşması",
      "yanlis": "1921 Ankara Antlaşması",
-     "dogruSolda": true,
+     "dogruSolda": false,
      "tabela": "1926 Ankara Antlaşması",
-     "aciklama": "Musul Lozan'da çözülemedi; sorun 1926 Ankara Antlaşması ile İngiltere-Irak lehine sonuçlandı.",
-     "yanlisNeden": "Aynı ad tuzağı: 1921 Ankara Antlaşması Fransa ile yapıldı."
+     "aciklama": "Musul 5 Haziran 1926 Ankara Antlaşması'yla çözüldü.",
+     "yanlisNeden": "1921 Ankara Antlaşması Fransa ile güney sınırıdır.",
+     "anlat": [
+      "• **Musul:** Lozan'da çözülemedi; **Milletler Cemiyeti İngiltere lehine** karar verdi. **5 Haziran 1926 Ankara Antlaşması**: Musul **Irak'a** bırakıldı; Türkiye'ye **25 yıl** Musul petrollerinden **%10** pay. **Şeyh Sait İsyanı** Türkiye'nin elini zayıflattı.\n• **Nüfus mübadelesi:** \"**Etabli**\" (yerleşik) Rumlar konusunda anlaşmazlık; **1930 Ankara Antlaşması** ile Yunanistan'la çözüldü, ilişkiler düzeldi.\n• **Yabancı okullar:** **Türk kanunlarına** tabi kılındı; **Türkçe, tarih ve coğrafya** derslerini **Türk öğretmenler** verdi.\n• **Osmanlı borçları:** **Fransa** ile anlaşmazlık; **1928 Paris** anlaşması; ilk taksit **1929**, son taksit **1954**.\n• **Boğazlar:** **Montrö Boğazlar Sözleşmesi (20 Temmuz 1936)**: uluslararası **komisyon kaldırıldı**; Boğazlar **Türk egemenliğine** geçti; **silahlandırma** hakkı."
+     ]
     },
     {
-     "id": "q18",
-     "olay": "Musul sorununun çözüldüğü 1926 Ankara Antlaşması'yla Türkiye'ye tanınan hak hangisidir?",
+     "id": "s2",
+     "olay": "Musul hangi ülkeye bırakıldı?",
      "soru": "",
-     "dogru": "25 yıl boyunca Musul petrollerinden %10 pay",
-     "yanlis": "Kalıcı olarak %25 petrol payı",
+     "dogru": "Irak",
+     "yanlis": "Suriye",
      "dogruSolda": true,
-     "tabela": "Lozan'dan Kalan Sorunlar",
-     "aciklama": "Musul Irak'a bırakıldı, Türkiye'ye 25 yıl %10 petrol payı verildi."
+     "tabela": "Irak",
+     "aciklama": "Musul Irak'a bırakıldı.",
+     "yanlisNeden": "Suriye Fransız mandasındaydı."
     },
     {
-     "id": "q21",
-     "olay": "Musul sorununun Türkiye aleyhine sonuçlanmasında etkili olan iç gelişme hangisidir?",
+     "id": "s3",
+     "olay": "Musul petrollerinden Türkiye'ye ne kadar süre, ne kadar pay verilecekti?",
+     "soru": "",
+     "dogru": "25 yıl, %10",
+     "yanlis": "10 yıl, %25",
+     "dogruSolda": false,
+     "tabela": "25 yıl, %10",
+     "aciklama": "25 yıl boyunca %10 pay verilecekti.",
+     "yanlisNeden": "Sayılar ters çevrilmiş."
+    },
+    {
+     "id": "s4",
+     "olay": "Musul sorununda Türkiye'nin elini zayıflatan olay nedir?",
      "soru": "",
      "dogru": "Şeyh Sait İsyanı",
      "yanlis": "Menemen Olayı",
-     "dogruSolda": false,
+     "dogruSolda": true,
      "tabela": "Şeyh Sait İsyanı",
-     "aciklama": "1925'teki Şeyh Sait İsyanı Türkiye'nin Musul konusunda elini zayıflattı."
+     "aciklama": "Şeyh Sait İsyanı Türkiye'nin elini zayıflattı.",
+     "yanlisNeden": "Menemen 1930'dadır."
     },
     {
-     "id": "q19",
-     "olay": "Lozan'dan kalan sorunlardan biri \"etabli\" sayılacak Rumlar konusunda çıkmış ve 1930'da Yunanistan ile imzalanan antlaşmayla çözülmüştür.",
-     "soru": "Bu sorun hangisidir?",
-     "dogru": "Nüfus mübadelesi",
-     "yanlis": "Osmanlı borçları",
-     "dogruSolda": true,
-     "tabela": "Nüfus mübadelesi",
-     "aciklama": "Etabli Rumlar sorunu nüfus mübadelesiyle ilgilidir; 1930 Ankara Antlaşması ile çözüldü.",
-     "anlat": [
-      "**Lozan'dan Kalan Sorunlar**\n\n• **Nüfus mübadelesi**: \"Etabli\" (yerleşik) sayılacak Rumlar konusunda anlaşmazlık çıktı; **1930 Ankara Antlaşması** ile Yunanistan ile sorun çözüldü ve ilişkiler düzeldi.\n• **Yabancı okullar**: Türk kanunlarına tabi kılındı; Türkçe, tarih ve coğrafya derslerini Türk öğretmenler vermeye başladı."
-     ]
-    },
-    {
-     "id": "q02",
-     "olay": "Lozan Barış Antlaşması'yla kapitülasyonlar konusunda aşağıdaki kararlardan hangisi alınmıştır?",
+     "id": "s5",
+     "olay": "Musul sorununda Milletler Cemiyeti kimin lehine karar verdi?",
      "soru": "",
-     "dogru": "Tamamen kaldırılmasına",
-     "yanlis": "Kademeli olarak kaldırılmasına",
+     "dogru": "İngiltere",
+     "yanlis": "Türkiye",
      "dogruSolda": false,
-     "tabela": "Tamamen kaldırılmasına",
-     "aciklama": "\"Kademeli kaldırma\" makul göründüğü için seçilir; Lozan'da kapitülasyonlar tamamen kaldırıldı.",
-     "yanlisNeden": "Yumuşatma: \"Kademeli\" ifadesi kesin kararı belirsizleştirir.",
-     "anlat": [
-      "**Lozan'dan Kalan Sorunlar**\n\n• **Osmanlı borçları**: Taksitlerin ödenmesinde Fransa ile anlaşmazlık çıktı; 1928 Paris anlaşmasıyla düzenlendi; ilk taksit 1929'da, son taksit **1954**'te ödendi.\n• **Boğazlar**: **Montrö Boğazlar Sözleşmesi (20 Temmuz 1936)**: uluslararası komisyon kaldırıldı; Boğazlar **Türk egemenliğine** geçti; Türkiye Boğazları **silahlandırma** hakkı kazandı."
-     ]
+     "tabela": "İngiltere",
+     "aciklama": "Milletler Cemiyeti İngiltere lehine karar verdi.",
+     "yanlisNeden": "Türkiye'nin aleyhinedir."
+    },
+    {
+     "id": "s6",
+     "olay": "Mübadeledeki \"etabli\" sorunu hangi antlaşmayla çözüldü?",
+     "soru": "",
+     "dogru": "1930 Ankara Antlaşması (Yunanistan)",
+     "yanlis": "Montrö",
+     "dogruSolda": true,
+     "tabela": "1930 Ankara Antlaşması",
+     "aciklama": "Etabli sorunu 1930'da Yunanistan'la çözüldü.",
+     "yanlisNeden": "Montrö Boğazlarla ilgilidir."
+    },
+    {
+     "id": "s7",
+     "olay": "Yabancı okullarda hangi dersleri Türk öğretmenler vermeye başladı?",
+     "soru": "",
+     "dogru": "Türkçe, tarih ve coğrafya",
+     "yanlis": "Matematik ve fen",
+     "dogruSolda": false,
+     "tabela": "Türkçe, tarih ve coğrafya",
+     "aciklama": "Türkçe, tarih ve coğrafya Türk öğretmenlerce verildi.",
+     "yanlisNeden": "Matematik ve fen sayılmadı."
+    },
+    {
+     "id": "s8",
+     "olay": "Osmanlı borçları konusunda hangi ülkeyle anlaşmazlık çıktı?",
+     "soru": "",
+     "dogru": "Fransa",
+     "yanlis": "İngiltere",
+     "dogruSolda": true,
+     "tabela": "Fransa",
+     "aciklama": "Borç sorunu Fransa iledir.",
+     "yanlisNeden": "İngiltere Musul'un tarafıdır."
+    },
+    {
+     "id": "s9",
+     "olay": "Montrö Boğazlar Sözleşmesi hangi tarihte imzalandı?",
+     "soru": "",
+     "dogru": "20 Temmuz 1936",
+     "yanlis": "24 Temmuz 1923",
+     "dogruSolda": false,
+     "tabela": "20 Temmuz 1936",
+     "aciklama": "Montrö 20 Temmuz 1936'dır.",
+     "yanlisNeden": "24 Temmuz 1923 Lozan'dır."
+    },
+    {
+     "id": "s10",
+     "olay": "Montrö ile ne kaldırıldı?",
+     "soru": "",
+     "dogru": "Boğazlar Komisyonu",
+     "yanlis": "Kapitülasyonlar",
+     "dogruSolda": false,
+     "tabela": "Boğazlar Komisyonu",
+     "aciklama": "Uluslararası Boğazlar Komisyonu kaldırıldı.",
+     "yanlisNeden": "Kapitülasyonlar Lozan'da kaldırıldı."
+    },
+    {
+     "id": "s11",
+     "olay": "Montrö ile Türkiye'nin kazandığı hak nedir?",
+     "soru": "",
+     "dogru": "Boğazları silahlandırma",
+     "yanlis": "Musul petrollerinden pay",
+     "dogruSolda": true,
+     "tabela": "Boğazları silahlandırma",
+     "aciklama": "Montrö silahlandırma hakkı verdi.",
+     "yanlisNeden": "Petrol payı Musul antlaşmasıdır."
+    },
+    {
+     "id": "s12",
+     "olay": "Osmanlı borçları 1928'de hangi anlaşmayla düzenlendi?",
+     "soru": "",
+     "dogru": "Paris anlaşması",
+     "yanlis": "Londra anlaşması",
+     "dogruSolda": false,
+     "tabela": "Paris anlaşması",
+     "aciklama": "Borçlar 1928 Paris anlaşmasıyla düzenlendi.",
+     "yanlisNeden": "Londra yanlıştır."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Lozan'dan Kalan Sorunlar",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "hatay",
+   "ad": "Hatay sorunu yolu",
+   "alt": "Şahsi mesele",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q03",
-     "olay": "Lozan Barış Antlaşması'nda Boğazlarla ilgili alınan karar hangisidir?",
+     "id": "h1",
+     "olay": "Hatay sorununu başlatan gelişme nedir?",
      "soru": "",
-     "dogru": "Başkanı Türk olan uluslararası bir komisyona bırakıldı, kıyılar silahsızlandırıldı.",
-     "yanlis": "Boğazlar uluslararası bir komisyona bırakıldı; komisyonda Türk temsilci yer almadı.",
+     "dogru": "Fransa'nın Suriye'den çekileceğini açıklaması (1936)",
+     "yanlis": "Musul'un Irak'a bırakılması",
      "dogruSolda": true,
-     "tabela": "Lozan'dan Kalan Sorunlar",
-     "aciklama": "\"Tamamen Türk egemenliği\" Montrö'nün sonucudur. Lozan'da Boğazlar başkanı Türk olan uluslararası komisyona bırakıldı.",
-     "yanlisNeden": "Sevr tuzağı: Türk'süz komisyon Sevr'in hükmüne yakındır."
-    },
-    {
-     "id": "q04",
-     "olay": "Lozan'da Türkiye'nin egemenlik haklarını kısıtlayacak biçimde düzenlenen Boğazlar sorunu, daha sonra Türkiye lehine çözülmüştür.",
-     "soru": "Boğazlar sorunu hangisiyle Türkiye lehine çözülmüştür?",
-     "dogru": "1936 Montrö Boğazlar Sözleşmesi",
-     "yanlis": "1932 Milletler Cemiyeti üyeliği",
-     "dogruSolda": false,
-     "tabela": "Lozan'dan Kalan Sorunlar",
-     "aciklama": "1926 Ankara Antlaşması da Lozan'dan kalan bir sorunu çözdüğü için seçilir; ama o Musul'la ilgilidir. Boğazlarda Türk egemenliği 1936 Montrö ile sağlandı.",
-     "yanlisNeden": "Dış politika tuzağı: Üyelik sorun çözmez."
-    },
-    {
-     "id": "q05",
-     "olay": "Lozan Barış Antlaşması'yla Osmanlı borçları konusunda aşağıdaki kararlardan hangisi alınmıştır?",
-     "soru": "",
-     "dogru": "Osmanlı'dan ayrılan devletler arasında paylaştırıldı",
-     "yanlis": "Tamamen silindi",
-     "dogruSolda": false,
-     "tabela": "Lozan'dan Kalan Sorunlar",
-     "aciklama": "\"Tamamı Türkiye'ye bırakıldı\" sanılır; borçlar Osmanlı'dan ayrılan devletler arasında paylaştırıldı.",
-     "yanlisNeden": "Abartı: Borçlar silinmedi."
-    },
-    {
-     "id": "q09",
-     "olay": "Lozan Barış Antlaşması'yla ilgili hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Boğazların yönetimi ve savunması tamamen Türkiye'ye verilmiştir.",
-     "yanlis": "Yunanistan savaş tazminatı yerine Karaağaç'ı Türkiye'ye bırakmıştır.",
-     "dogruSolda": false,
-     "tabela": "Lozan'dan Kalan Sorunlar",
-     "aciklama": "Lozan'da Boğazlar, başkanı Türk olan uluslararası bir komisyona bırakıldı; tam Türk egemenliği 1936 Montrö ile sağlandı.",
-     "yanlisNeden": "Doğru bilgi: Az bilindiği için yanlış sanılır."
-    },
-    {
-     "id": "q14",
-     "olay": "Boğazların Türk egemenliğine geçtiği ve Türkiye'nin Boğazları silahlandırma hakkı kazandığı antlaşma hangisidir?",
-     "soru": "",
-     "dogru": "Montrö Boğazlar Sözleşmesi",
-     "yanlis": "Ankara Antlaşması (1926)",
-     "dogruSolda": true,
-     "tabela": "Montrö Boğazlar Sözleşmesi",
-     "aciklama": "Montrö 20 Temmuz 1936'dır; Lozan'da Boğazlar uluslararası komisyona bırakılmıştı."
-    },
-    {
-     "id": "q23",
-     "olay": "Boğazlar üzerinde Türk egemenliğini tam olarak sağlayan sözleşme hangisidir?",
-     "soru": "",
-     "dogru": "Montrö Boğazlar Sözleşmesi",
-     "yanlis": "Lozan Boğazlar Sözleşmesi",
-     "dogruSolda": true,
-     "tabela": "Montrö Boğazlar Sözleşmesi",
-     "aciklama": "1936 Montrö Boğazlar Sözleşmesi ile Boğazlar üzerinde Türk egemenliği tam olarak sağlandı."
-    },
-    {
-     "id": "q22",
-     "olay": "Hatay'ın anavatana katılması hangi yıl gerçekleşmiştir?",
-     "soru": "",
-     "dogru": "1939",
-     "yanlis": "1936",
-     "dogruSolda": true,
-     "tabela": "1939",
-     "aciklama": "Hatay 1938'de bağımsız devlet oldu, 29 Haziran 1939'da anavatana katıldı.",
+     "tabela": "Fransa'nın Suriye'den",
+     "aciklama": "Fransa'nın çekilme kararı sorunu başlattı.",
+     "yanlisNeden": "Musul ayrı sorundur.",
      "anlat": [
-      "**Lozan'dan Kalan Sorunlar**\n\n• **Hatay**: 1936'da Fransa'nın Suriye'den çekileceğini açıklaması üzerine Türkiye konuyu **Milletler Cemiyeti**'ne götürdü. 1937'de Hatay'a bağımsız statü tanındı; **1938**'de **Hatay Devleti** kuruldu; **29 Haziran 1939**'da Hatay Meclisi Türkiye'ye katılma kararı aldı (Atatürk'ün vefatından sonra)."
+      "• **1936:** Fransa'nın **Suriye'den çekileceğini** açıklaması üzerine Türkiye konuyu **Milletler Cemiyeti**'ne götürdü.\n• **1937:** Hatay'a **bağımsız statü** tanındı.\n• **1938:** **Hatay Devleti** kuruldu.\n• **29 Haziran 1939:** Hatay Meclisi **Türkiye'ye katılma** kararı aldı (**Atatürk'ün vefatından sonra**).\n\nAtatürk Hatay'ı \"**şahsi meselem**\" olarak gördü; katılımı göremedi. Katılım **İnönü döneminde** oldu. Hatay, Misak-ı Millî sınırlarına **Atatürk'ün ölümünden sonra** katılan topraktır."
      ]
     },
     {
-     "id": "q12",
-     "olay": "Aşağıdaki gelişmelerden hangisi Atatürk döneminde gerçekleşmemiştir?",
+     "id": "h2",
+     "olay": "Türkiye Hatay sorununu nereye götürdü?",
      "soru": "",
-     "dogru": "Hatay'ın Türkiye'ye katılması",
-     "yanlis": "Türkiye'nin Milletler Cemiyeti'ne girmesi",
+     "dogru": "Milletler Cemiyeti",
+     "yanlis": "Birleşmiş Milletler",
      "dogruSolda": false,
-     "tabela": "Lozan'dan Kalan Sorunlar",
-     "aciklama": "Hatay meselesini Atatürk başlattı ama katılım 29 Haziran 1939'dadır; Atatürk 10 Kasım 1938'de vefat etmişti.",
-     "yanlisNeden": "Doğru bilgi: 1932.",
-     "anlat": [
-      "**Lozan'dan Kalan Sorunlar**\n\n**Hatay: Atatürk'ün \"şahsi meselem\"** Atatürk Hatay'ı \"şahsi meselem\" olarak gördü. Hatay'ın anavatana katılmasını göremedi; katılım **İnönü döneminde** (1939) gerçekleşti. Hatay, Misak-ı Millî sınırlarına **Atatürk'ün ölümünden sonra** katılan topraktır."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Lozan'dan Kalan Sorunlar (2)",
-   "alt": "Barış ve İş Birliği Girişimleri, Atatürk'ün Vefatı",
-   "varis": "Okul",
-   "duraklar": [
+     "tabela": "Milletler Cemiyeti",
+     "aciklama": "Hatay Milletler Cemiyeti'ne götürüldü.",
+     "yanlisNeden": "Birleşmiş Milletler 1945'te kuruldu."
+    },
     {
-     "id": "q15",
-     "olay": "Misak-ı Millî sınırlarına Atatürk'ün vefatından sonra katılan toprak hangisidir?",
+     "id": "h3",
+     "olay": "Hatay Devleti hangi yılda kuruldu?",
+     "soru": "",
+     "dogru": "1938",
+     "yanlis": "1937",
+     "dogruSolda": true,
+     "tabela": "1938",
+     "aciklama": "Hatay Devleti 1938'dedir.",
+     "yanlisNeden": "1937 bağımsız statünün tanınmasıdır."
+    },
+    {
+     "id": "h4",
+     "olay": "Hatay Türkiye'ye hangi tarihte katıldı?",
+     "soru": "",
+     "dogru": "29 Haziran 1939",
+     "yanlis": "10 Kasım 1938",
+     "dogruSolda": false,
+     "tabela": "29 Haziran 1939",
+     "aciklama": "Katılım 29 Haziran 1939'dur.",
+     "yanlisNeden": "10 Kasım Atatürk'ün vefatıdır."
+    },
+    {
+     "id": "h5",
+     "olay": "Hatay hangi cumhurbaşkanı döneminde Türkiye'ye katıldı?",
+     "soru": "",
+     "dogru": "İsmet İnönü",
+     "yanlis": "Atatürk",
+     "dogruSolda": true,
+     "tabela": "İsmet İnönü",
+     "aciklama": "Katılım İnönü dönemindedir.",
+     "yanlisNeden": "Atatürk katılımı göremedi."
+    },
+    {
+     "id": "h6",
+     "olay": "Atatürk'ün \"şahsi meselem\" dediği sorun hangisidir?",
      "soru": "",
      "dogru": "Hatay",
      "yanlis": "Musul",
-     "dogruSolda": true,
+     "dogruSolda": false,
      "tabela": "Hatay",
-     "aciklama": "Hatay 29 Haziran 1939'da katılma kararı aldı; Atatürk bunu göremedi."
+     "aciklama": "\"Şahsi meselem\" Hatay içindir.",
+     "yanlisNeden": "Musul Irak'a bırakıldı."
     },
     {
-     "id": "q13",
-     "olay": "Balkan ülkeleri arasında barışı korumak ve sınırları güvence altına almak amacıyla 1934'te Balkan Antantı kurulmuştur.",
-     "soru": "Aşağıdaki devletlerden hangisi bu antanta katılmamıştır?",
+     "id": "h7",
+     "olay": "Hatay'a bağımsız statü hangi yılda tanındı?",
+     "soru": "",
+     "dogru": "1937",
+     "yanlis": "1936",
+     "dogruSolda": true,
+     "tabela": "1937",
+     "aciklama": "Bağımsız statü 1937'dedir.",
+     "yanlisNeden": "1936 sorunun başladığı yıldır."
+    }
+   ]
+  },
+  {
+   "id": "baris",
+   "ad": "Barış ve iş birliği girişimleri yolu",
+   "alt": "Sovyet antlaşmasından Sadabat'a",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "b1",
+     "olay": "Türkiye'nin Musul sorunu sırasında yalnız kalmamak için imzaladığı antlaşma hangisidir?",
+     "soru": "",
+     "dogru": "Türk-Sovyet Dostluk ve Tarafsızlık Antlaşması (1925)",
+     "yanlis": "Balkan Antantı",
+     "dogruSolda": true,
+     "tabela": "Türk-Sovyet Dostluk",
+     "aciklama": "1925 Türk-Sovyet antlaşması Musul döneminde yapıldı.",
+     "yanlisNeden": "Balkan Antantı 1934'tedir.",
+     "anlat": [
+      "• **Türk-Sovyet Dostluk ve Tarafsızlık Antlaşması (1925):** Musul sorunu sırasında **yalnız kalmamak** için.\n• **Briand-Kellogg Paktı (1928; katılım 1929):** **savaşı politika aracı olarak reddeden** pakt.\n• **Türk-Yunan Dostluk Antlaşması (Ankara, 30 Ekim 1930):** mübadele sorunları çözüldü.\n• **Milletler Cemiyeti'ne üyelik (18 Temmuz 1932):** **davet** üzerine; barışçı politikanın tanınması.",
+      "• **Balkan Antantı (9 Şubat 1934):** **Türkiye, Yunanistan, Yugoslavya, Romanya**. **Bulgaristan ve Arnavutluk katılmadı**. **İtalya ve Almanya**'nın yayılmacılığına karşı.\n• **Sadabat Paktı (8 Temmuz 1937):** **Türkiye, İran, Irak, Afganistan**. Orta Doğu'da güvenlik; **Tahran**'daki Sadabat Sarayı'nda.\n• Dışişleri Bakanı **Tevfik Rüştü Aras** (1925-1938): Milletler Cemiyeti üyeliği, Balkan Antantı, Montrö ve Sadabat onun döneminde."
+     ]
+    },
+    {
+     "id": "b2",
+     "olay": "Savaşı bir politika aracı olarak reddeden pakt hangisidir?",
+     "soru": "",
+     "dogru": "Briand-Kellogg Paktı",
+     "yanlis": "Sadabat Paktı",
+     "dogruSolda": false,
+     "tabela": "Briand-Kellogg Paktı",
+     "aciklama": "Briand-Kellogg savaşı reddeder.",
+     "yanlisNeden": "Sadabat Orta Doğu güvenliğidir."
+    },
+    {
+     "id": "b3",
+     "olay": "Türkiye Milletler Cemiyeti'ne nasıl üye oldu?",
+     "soru": "",
+     "dogru": "Davet üzerine (1932)",
+     "yanlis": "Başvurusu reddedildikten sonra",
+     "dogruSolda": true,
+     "tabela": "Davet üzerine (1932)",
+     "aciklama": "Türkiye davetle üye oldu.",
+     "yanlisNeden": "Başvuru reddedilmedi."
+    },
+    {
+     "id": "b4",
+     "olay": "Hangisi Balkan Antantı'na katılmadı?",
+     "soru": "",
      "dogru": "Bulgaristan",
-     "yanlis": "Yunanistan",
-     "dogruSolda": true,
+     "yanlis": "Romanya",
+     "dogruSolda": false,
      "tabela": "Bulgaristan",
-     "aciklama": "Bulgaristan bir Balkan devleti olduğu için üye sanılır. Balkan Antantı Türkiye, Yunanistan, Yugoslavya ve Romanya arasında kuruldu; Bulgaristan ve Arnavutluk katılmadı.",
-     "yanlisNeden": "Doğru bilgi: 1930 dostluk antlaşmasından sonra üye oldu.",
-     "anlat": [
-      "**Barış ve İş Birliği Girişimleri**\n\n• **Türk-Sovyet Dostluk ve Tarafsızlık Antlaşması**: Tarih: 1925; Not: Musul sorunu sırasında yalnız kalmamak için\n• **Briand-Kellogg Paktı**: Tarih: 1928 (katılım 1929); Not: Savaşı bir politika aracı olarak reddeden pakt\n• **Türk-Yunan Dostluk Antlaşması (Ankara)**: Tarih: 30 Ekim 1930; Not: Mübadele sorunları çözüldü; iki ülke yakınlaştı",
-      "**Barış ve İş Birliği Girişimleri**\n\n• **Milletler Cemiyeti'ne üyelik**: Tarih: **18 Temmuz 1932**; Not: **Davet** üzerine üye olundu (Türkiye'nin barışçı politikasının tanınması)\n• **Balkan Antantı**: Tarih: **9 Şubat 1934**; Not: **Türkiye, Yunanistan, Yugoslavya, Romanya**. Bulgaristan ve Arnavutluk katılmadı. İtalya ve Almanya'nın yayılmacılığına karşı"
-     ]
+     "aciklama": "Bulgaristan ve Arnavutluk katılmadı.",
+     "yanlisNeden": "Romanya üyedir."
     },
     {
-     "id": "q16",
-     "olay": "Türkiye'nin Milletler Cemiyeti'ne üyeliğiyle ilgili hangisi doğrudur?",
+     "id": "b5",
+     "olay": "Balkan Antantı hangi devletlerin yayılmacılığına karşı kuruldu?",
      "soru": "",
-     "dogru": "1932'de davet üzerine üye olmuştur",
-     "yanlis": "1923'te Lozan ile kurucu üye olmuştur",
+     "dogru": "İtalya ve Almanya",
+     "yanlis": "Rusya ve İngiltere",
      "dogruSolda": true,
-     "tabela": "Barış ve İş Birliği",
-     "aciklama": "Türkiye 18 Temmuz 1932'de davet üzerine üye oldu; bu barışçı politikasının tanınmasıdır."
+     "tabela": "İtalya ve Almanya",
+     "aciklama": "Antant İtalya ve Almanya'ya karşıdır.",
+     "yanlisNeden": "Rusya ve İngiltere yanlıştır."
     },
     {
-     "id": "q17",
-     "olay": "I. Yunanistan\nII. Yugoslavya\nIII. Romanya\nIV. Bulgaristan",
-     "soru": "Yukarıdaki devletlerden hangileri Türkiye ile birlikte Balkan Antantı'na katılmıştır?",
-     "dogru": "I, II ve III",
-     "yanlis": "I, III ve IV",
+     "id": "b6",
+     "olay": "Sadabat Paktı'nın üyeleri kimlerdir?",
+     "soru": "",
+     "dogru": "Türkiye, İran, Irak, Afganistan",
+     "yanlis": "Türkiye, Yunanistan, Yugoslavya, Romanya",
      "dogruSolda": false,
-     "tabela": "Barış ve İş Birliği",
-     "aciklama": "Bulgaristan ve Arnavutluk Balkan Antantı'na katılmadı."
+     "tabela": "Türkiye, İran, Irak",
+     "aciklama": "Sadabat dört Doğu ülkesidir.",
+     "yanlisNeden": "Diğer dörtlü Balkan Antantı'dır."
     },
     {
-     "id": "q20",
-     "olay": "Türkiye, İran, Irak ve Afganistan arasında Orta Doğu'da güvenliği sağlamak amacıyla imzalanan pakt hangisidir?",
+     "id": "b7",
+     "olay": "Sadabat Paktı nerede imzalandı?",
      "soru": "",
-     "dogru": "Sadabat Paktı",
-     "yanlis": "Briand-Kellogg Paktı",
+     "dogru": "Tahran",
+     "yanlis": "Ankara",
+     "dogruSolda": true,
+     "tabela": "Tahran",
+     "aciklama": "Sadabat Tahran'da imzalandı.",
+     "yanlisNeden": "Ankara yanlıştır."
+    },
+    {
+     "id": "b8",
+     "olay": "Atatürk döneminin uzun süreli Dışişleri Bakanı kimdir?",
+     "soru": "",
+     "dogru": "Tevfik Rüştü Aras",
+     "yanlis": "İsmet İnönü",
      "dogruSolda": false,
-     "tabela": "Sadabat Paktı",
-     "aciklama": "Sadabat Paktı 8 Temmuz 1937'de Tahran'da imzalandı. Balkan Antantı Türkiye, Yunanistan, Yugoslavya ve Romanya arasındadır.",
+     "tabela": "Tevfik Rüştü Aras",
+     "aciklama": "Dışişleri Bakanı Tevfik Rüştü Aras'tır.",
+     "yanlisNeden": "İnönü başbakandı."
+    },
+    {
+     "id": "b9",
+     "olay": "Türk-Yunan Dostluk Antlaşması hangi tarihte imzalandı?",
+     "soru": "",
+     "dogru": "30 Ekim 1930",
+     "yanlis": "9 Şubat 1934",
+     "dogruSolda": true,
+     "tabela": "30 Ekim 1930",
+     "aciklama": "Türk-Yunan Dostluk Antlaşması 30 Ekim 1930'dur.",
+     "yanlisNeden": "9 Şubat 1934 Balkan Antantı'dır."
+    },
+    {
+     "id": "b10",
+     "olay": "Türkiye Briand-Kellogg Paktı'na hangi yılda katıldı?",
+     "soru": "",
+     "dogru": "1929",
+     "yanlis": "1928",
+     "dogruSolda": true,
+     "tabela": "1929",
+     "aciklama": "Türkiye 1929'da katıldı.",
+     "yanlisNeden": "1928 paktın imzalandığı yıldır."
+    },
+    {
+     "id": "b11",
+     "olay": "Balkan Antantı hangi tarihte kuruldu?",
+     "soru": "",
+     "dogru": "9 Şubat 1934",
+     "yanlis": "8 Temmuz 1937",
+     "dogruSolda": false,
+     "tabela": "9 Şubat 1934",
+     "aciklama": "Balkan Antantı 9 Şubat 1934'tür.",
+     "yanlisNeden": "8 Temmuz 1937 Sadabat'tır."
+    },
+    {
+     "id": "b12",
+     "olay": "Türkiye Milletler Cemiyeti'ne hangi tarihte üye oldu?",
+     "soru": "",
+     "dogru": "18 Temmuz 1932",
+     "yanlis": "1925",
+     "dogruSolda": true,
+     "tabela": "18 Temmuz 1932",
+     "aciklama": "Üyelik 18 Temmuz 1932'dir.",
+     "yanlisNeden": "1925 Türk-Sovyet antlaşmasıdır."
+    }
+   ]
+  },
+  {
+   "id": "vefat",
+   "ad": "Atatürk'ün vefatı ve Lozan ayrıntıları yolu",
+   "alt": "10 Kasım 1938",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "v1",
+     "olay": "Atatürk'ün naaşı Anıtkabir'den önce nerede kaldı?",
+     "soru": "",
+     "dogru": "Ankara Etnografya Müzesi",
+     "yanlis": "Dolmabahçe Sarayı",
+     "dogruSolda": true,
+     "tabela": "Ankara Etnografya Müzesi",
+     "aciklama": "Naaş geçici olarak Etnografya Müzesi'ndeydi.",
+     "yanlisNeden": "Dolmabahçe vefat yeridir.",
      "anlat": [
-      "**Barış ve İş Birliği Girişimleri**\n\n• **Sadabat Paktı**: Tarih: **8 Temmuz 1937**; Not: **Türkiye, İran, Irak, Afganistan**. Orta Doğu'da güvenlik; Tahran'daki Sadabat Sarayı'nda imzalandı"
+      "• Atatürk **10 Kasım 1938**'de İstanbul **Dolmabahçe Sarayı**'nda vefat etti. Yerine **İsmet İnönü** cumhurbaşkanı oldu.\n• Naaşı geçici olarak Ankara **Etnografya Müzesi**'ne konuldu; **1953**'te **Anıtkabir**'e taşındı.\n\n**Lozan'da adalar ve mübadele:** Ege'de **İmroz, Bozcaada ve Tavşan Adaları** Türkiye'ye; **On İki Ada İtalya**'da kaldı. Mübadele dışında tutulanlar: **İstanbul Rumları** ve **Batı Trakya Türkleri**."
      ]
     },
     {
-     "id": "q24",
-     "olay": "1937'de Tahran'da imzalanan Sadabat Paktı'na aşağıdaki devletlerden hangisi katılmamıştır?",
+     "id": "v2",
+     "olay": "Atatürk'ün naaşı Anıtkabir'e hangi yılda taşındı?",
      "soru": "",
-     "dogru": "Suriye",
-     "yanlis": "Türkiye",
-     "dogruSolda": true,
-     "tabela": "Suriye",
-     "aciklama": "Sadabat Paktı'nı Türkiye, İran, Irak ve Afganistan imzaladı; Suriye o dönemde Fransız mandasındaydı.",
-     "yanlisNeden": "Türkiye paktın kurucularındandır."
+     "dogru": "1953",
+     "yanlis": "1938",
+     "dogruSolda": false,
+     "tabela": "1953",
+     "aciklama": "Anıtkabir'e 1953'te taşındı.",
+     "yanlisNeden": "1938 vefat yılıdır."
     },
     {
-     "id": "q06",
-     "olay": "Lozan Barış Antlaşması'yla Ege Denizi'nde Türkiye'ye bırakılan adalar hangisinde birlikte verilmiştir?",
+     "id": "v3",
+     "olay": "Atatürk'ten sonra cumhurbaşkanı kim oldu?",
      "soru": "",
-     "dogru": "İmroz, Bozcaada ve Tavşan Adaları",
-     "yanlis": "Rodos ve İstanköy",
+     "dogru": "İsmet İnönü",
+     "yanlis": "Celal Bayar",
      "dogruSolda": true,
-     "tabela": "Atatürk'ün Vefatı",
-     "aciklama": "On İki Ada Ege'de olduğu için seçilir; Lozan'da İtalya'ya bırakıldı. İmroz, Bozcaada ve Tavşan Adaları Türkiye'ye bırakıldı.",
-     "yanlisNeden": "Taraf karıştırıldı: On İki Ada'nın parçasıdır, İtalya'ya bırakıldı.",
-     "anlat": [
-      "**Atatürk'ün Vefatı**\n\nAtatürk **10 Kasım 1938**'de İstanbul **Dolmabahçe Sarayı**'nda vefat etti. Yerine **İsmet İnönü** cumhurbaşkanı seçildi. Naaşı geçici olarak Ankara Etnografya Müzesi'ne konuldu; **1953**'te **Anıtkabir**'e taşındı.",
-      "**Atatürk'ün Vefatı**\n\n**Lozan'da adalar ve mübadele:** Ege'de **İmroz, Bozcaada ve Tavşan Adaları** Türkiye'ye bırakıldı; **On İki Ada İtalya**'da kaldı. Türk-Rum nüfus mübadelesinin dışında tutulanlar **İstanbul Rumları** ve **Batı Trakya Türkleri**dir."
-     ]
+     "tabela": "İsmet İnönü",
+     "aciklama": "İnönü cumhurbaşkanı oldu.",
+     "yanlisNeden": "Celal Bayar 1950'de seçildi."
     },
     {
-     "id": "q07",
-     "olay": "Lozan'da Türkiye ile Yunanistan arasında nüfus mübadelesi yapılması kararlaştırılmış, ancak bazı topluluklar bu mübadelenin dışında tutulmuştur.",
-     "soru": "Mübadelenin dışında tutulan topluluklar hangisinde birlikte verilmiştir?",
+     "id": "v4",
+     "olay": "Lozan'da Türkiye'ye bırakılan Ege adaları hangileridir?",
+     "soru": "",
+     "dogru": "İmroz, Bozcaada, Tavşan Adaları",
+     "yanlis": "On İki Ada",
+     "dogruSolda": false,
+     "tabela": "İmroz, Bozcaada, Tavşan",
+     "aciklama": "İmroz, Bozcaada ve Tavşan Adaları Türkiye'ye bırakıldı.",
+     "yanlisNeden": "On İki Ada İtalya'da kaldı."
+    },
+    {
+     "id": "v5",
+     "olay": "Türk-Rum nüfus mübadelesinin dışında tutulanlar kimlerdir?",
+     "soru": "",
      "dogru": "İstanbul Rumları ve Batı Trakya Türkleri",
-     "yanlis": "Batı Trakya Türkleri ve İzmir Rumları",
+     "yanlis": "İzmir Rumları ve Selanik Türkleri",
      "dogruSolda": true,
-     "tabela": "Atatürk'ün Vefatı",
-     "aciklama": "Yarısı doğru şıklar konmuştur; istisna İstanbul Rumları ve Batı Trakya Türkleridir.",
-     "yanlisNeden": "İkinci öğe değiştirildi: İzmir Rumları mübadeleye tabiydi.",
-     "anlat": [
-      "**Dışişlerinin Yüzü**\n\nAtatürk döneminde dış politika uzun süre Dışişleri Bakanı **Tevfik Rüştü Aras** (1925-1938) eliyle yürütüldü; Milletler Cemiyeti üyeliği, **Balkan Antantı**, **Montrö** ve **Sadabat Paktı** onun döneminde gerçekleşti."
-     ]
+     "tabela": "İstanbul Rumları ve Batı",
+     "aciklama": "İstanbul Rumları ve Batı Trakya Türkleri mübadele dışındadır.",
+     "yanlisNeden": "İzmir ve Selanik mübadeleye dahildi."
+    },
+    {
+     "id": "v6",
+     "olay": "Lozan'da On İki Ada kimde kaldı?",
+     "soru": "",
+     "dogru": "İtalya",
+     "yanlis": "Yunanistan",
+     "dogruSolda": false,
+     "tabela": "İtalya",
+     "aciklama": "On İki Ada İtalya'da kaldı.",
+     "yanlisNeden": "Yunanistan'a 1947'de geçti."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Hangisi Atatürk döneminde çözülmeyip sonra çözülen sorundur?",
+   "soru": "",
+   "dogru": "Hatay",
+   "yanlis": "Boğazlar",
+   "dogruSolda": false,
+   "tabela": "Hatay",
+   "aciklama": "Hatay 1939'da, Atatürk'ten sonra katıldı.",
+   "yanlisNeden": "Boğazlar 1936 Montrö'yle çözüldü."
+  },
+  {
+   "id": "e2",
+   "olay": "Hangi sorun Türkiye'nin aleyhine sonuçlandı?",
+   "soru": "",
+   "dogru": "Musul",
+   "yanlis": "Boğazlar",
+   "dogruSolda": true,
+   "tabela": "Musul",
+   "aciklama": "Musul Irak'a bırakıldı.",
+   "yanlisNeden": "Boğazlar Türk egemenliğine geçti."
+  },
+  {
+   "id": "e3",
+   "olay": "Hangi sıralama doğrudur?",
+   "soru": "",
+   "dogru": "Musul antlaşması, Milletler Cemiyeti üyeliği, Balkan Antantı, Montrö, Sadabat",
+   "yanlis": "Montrö, Musul, Sadabat, Balkan Antantı, Milletler Cemiyeti",
+   "dogruSolda": false,
+   "tabela": "Musul antlaşması, Milletler",
+   "aciklama": "1926, 1932, 1934, 1936, 1937.",
+   "yanlisNeden": "Musul en eskisidir."
+  },
+  {
+   "id": "e4",
+   "olay": "Doğu komşularla güvenlik amacıyla kurulan pakt hangisidir?",
+   "soru": "",
+   "dogru": "Sadabat Paktı",
+   "yanlis": "Balkan Antantı",
+   "dogruSolda": true,
+   "tabela": "Sadabat Paktı",
+   "aciklama": "Sadabat doğu komşularladır.",
+   "yanlisNeden": "Balkan Antantı batı komşularladır."
+  },
+  {
+   "id": "e5",
+   "olay": "Yunanistan ile hem Balkan Antantı'nda hem 1930 antlaşmasında yer alındı.",
+   "soru": "Bu ilişki neyi gösterir?",
+   "dogru": "Mübadele sorunları çözülünce iki ülkenin yakınlaşmasını",
+   "yanlis": "İki ülkenin savaşa hazırlanmasını",
+   "dogruSolda": false,
+   "tabela": "Mübadele sorunları",
+   "aciklama": "1930'dan sonra Türk-Yunan ilişkileri düzeldi.",
+   "yanlisNeden": "Savaş hazırlığı yoktu."
+  },
+  {
+   "id": "e6",
+   "olay": "Milletler Cemiyeti'nin Türkiye lehine işlediği sorun hangisidir?",
+   "soru": "",
+   "dogru": "Hatay",
+   "yanlis": "Musul",
+   "dogruSolda": true,
+   "tabela": "Hatay",
+   "aciklama": "Hatay'da Milletler Cemiyeti Türkiye'ye destek oldu.",
+   "yanlisNeden": "Musul'da İngiltere lehine karar verdi."
+  }
+ ]
 }

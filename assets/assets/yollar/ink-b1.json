@@ -1,630 +1,639 @@
 {
  "konu": "ink-b1",
  "ad": "Millî Mücadele Hazırlık: Cemiyetler, Kongreler, Misak-ı Millî",
- "alt": "14 anlatım, 43 çatal.",
+ "alt": "Millî Mücadele'nin hazırlık dönemi: cemiyetler, genelgeler, kongreler, Misak-ı Millî.",
  "yollar": [
   {
    "id": "kisa",
-   "ad": "Kısa yol: Havza'dan Ankara'ya",
-   "alt": "Duraklar tarih sırasıyla ilerler.",
-   "varis": "Ankara",
+   "ad": "Kısa yol: Samsun'dan İstanbul'un işgaline",
+   "alt": "Sıra önemli",
+   "varis": "Okul",
    "duraklar": [
     {
-     "olay": "Mustafa Kemal, işgallere karşı yurdun her yerinde mitingler yapılmasını istedi.",
-     "soru": "Hangi genelge?",
-     "dogru": "Havza Genelgesi",
-     "yanlis": "Amasya Genelgesi",
-     "dogruSolda": true,
-     "tabela": "Havza · Mayıs 1919",
-     "aciklama": "Mitingle protesto Havza'dır. Gerekçe, amaç ve yöntem Amasya'dadır.",
-     "kart": "bwspwq",
-     "id": "k1"
-    },
-    {
-     "olay": "\"Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.\"",
-     "soru": "Bu ifade nerede yer aldı?",
-     "dogru": "Amasya Genelgesi",
-     "yanlis": "Erzurum Kongresi",
+     "id": "k1",
+     "olay": "Hangi sıralama doğrudur?",
+     "soru": "",
+     "dogru": "Havza, Amasya Genelgesi, Erzurum, Sivas",
+     "yanlis": "Amasya Genelgesi, Havza, Sivas, Erzurum",
      "dogruSolda": false,
-     "tabela": "Amasya · Haziran 1919",
-     "aciklama": "Temsil Heyeti fikri de Amasya'da ortaya atıldı. Heyet Erzurum'da kuruldu.",
-     "kart": "1bp0dhi",
-     "id": "k2"
+     "tabela": "Havza, Amasya Genelgesi",
+     "aciklama": "Önce Havza, sonra Amasya, Erzurum, Sivas.",
+     "yanlisNeden": "Havza Amasya'dan öncedir.",
+     "anlat": [
+      "Mustafa Kemal **Samsun'dan Sivas'a** genelge ve kongrelerle **millî iradeyi** örgütledi; **Misak-ı Millî** hedefi belirledi.\n\nSıra: **Samsun ve Havza (Mayıs 1919) → Amasya Genelgesi (22 Haziran) → Erzurum (23 Temmuz - 7 Ağustos) → Sivas (4-11 Eylül) → Amasya Görüşmeleri → Misak-ı Millî → İstanbul'un işgali (16 Mart 1920)**."
+     ]
     },
     {
-     "olay": "Manda ve himaye ilk kez reddedildi.",
-     "soru": "Hangi kongre?",
-     "dogru": "Erzurum Kongresi",
-     "yanlis": "Sivas Kongresi",
+     "id": "k2",
+     "olay": "İstanbul hangi gelişme üzerine resmen işgal edildi?",
+     "soru": "",
+     "dogru": "Mebusan Meclisi'nin Misak-ı Millî'yi kabul etmesi",
+     "yanlis": "Sivas Kongresi'nin toplanması",
      "dogruSolda": true,
-     "tabela": "Erzurum · Temmuz 1919",
-     "aciklama": "\"İlk kez\" Erzurum'dur, \"kesin olarak\" Sivas'tır. Erzurum bölgesel toplandı, ulusal karar aldı.",
-     "kart": "1vkcxj8",
-     "id": "k3"
-    },
-    {
-     "olay": "Bölgesel cemiyetler tek çatı altında birleştirildi.",
-     "soru": "Hangi kongre?",
-     "dogru": "Sivas Kongresi",
-     "yanlis": "Erzurum Kongresi",
-     "dogruSolda": false,
-     "tabela": "Sivas · Eylül 1919",
-     "aciklama": "Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti kuruldu. Sivas her yönüyle ulusaldır.",
-     "kart": "1f0jzbm",
-     "id": "k4"
-    },
-    {
-     "olay": "İstanbul Hükûmeti, Temsil Heyeti'ni hukuken tanıdı.",
-     "soru": "Hangi gelişmeyle?",
-     "dogru": "Amasya Görüşmeleri",
-     "yanlis": "Amasya Genelgesi",
-     "dogruSolda": false,
-     "tabela": "Görüşmeler · Ekim 1919",
-     "aciklama": "İki Amasya'yı karıştırma. Genelge haziranda, görüşmeler ekimdedir.",
-     "kart": "10ljayc",
-     "id": "k5"
-    },
-    {
-     "olay": "Misak-ı Millî kararları kabul edildi.",
-     "soru": "Hangi mecliste?",
-     "dogru": "Son Osmanlı Mebusan Meclisi",
-     "yanlis": "TBMM",
-     "dogruSolda": true,
-     "tabela": "Misak-ı Millî · Ocak 1920",
-     "aciklama": "Kararlar Ankara'da değil, İstanbul'da kabul edildi. TBMM 23 Nisan 1920'de açıldı.",
-     "kart": "11jrf7a",
-     "id": "k6"
+     "tabela": "Mebusan Meclisi'nin Misak-ı",
+     "aciklama": "Misak-ı Millî kabul edilince İstanbul 16 Mart 1920'de işgal edildi.",
+     "yanlisNeden": "Sivas Kongresi 1919'dadır."
     }
    ]
   },
   {
-   "id": "y1",
-   "ad": "1. Millî Mücadele Hazırlık: Cemiyetler, Kongreler, Misak-ı Millî",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "cemiyet",
+   "ad": "Cemiyetler yolu",
+   "alt": "Zararlı, yararlı, Karakol",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q08",
-     "olay": "Mondros Ateşkes Antlaşması'ndan sonra kurulan cemiyetlerin bir kısmı Millî Mücadele'yi desteklerken bir kısmı ülkenin bağımsızlığına zarar verecek amaçlar taşımıştır.",
-     "soru": "Hangisi zararlı cemiyetlerden biridir?",
-     "dogru": "Wilson Prensipleri Cemiyeti",
-     "yanlis": "Millî Kongre Cemiyeti",
-     "dogruSolda": true,
-     "tabela": "Wilson Prensipleri Cemiyeti",
-     "aciklama": "Redd-i İlhak ve Millî Kongre adları yabancı gibi durduğu için zararlı sanılır; ikisi de yararlıdır. Wilson Prensipleri Cemiyeti Amerikan mandasını savunduğu için zararlı cemiyetler arasında sayılır.",
-     "yanlisNeden": "Ad tuzağı: Millî Kongre yararlıdır; bütün yurdu basınla savundu.",
+     "id": "c1",
+     "olay": "Hangisi zararlı cemiyettir?",
+     "soru": "",
+     "dogru": "Mavri Mira",
+     "yanlis": "Redd-i İlhak",
+     "dogruSolda": false,
+     "tabela": "Mavri Mira",
+     "aciklama": "Mavri Mira işgali destekleyen Rum cemiyetidir.",
+     "yanlisNeden": "Redd-i İlhak yararlı cemiyettir.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Mustafa Kemal Samsun'dan Sivas'a genelge ve kongrelerle millî iradeyi örgütledi; Misak-ı Millî hedefi belirledi.",
-      "**Genel bakış**\n\nMondros Ateşkesi'nden sonra işgaller başlayınca Anadolu'da hem işgalleri destekleyen **Zararlı Cemiyetler** (Mavri Mira, Pontus Rum, Taşnak-Hınçak, İngiliz Muhipleri, Wilson Prensipleri) hem de vatanı savunan **Yararlı Cemiyetler** (Trakya-Paşaeli, İzmir Müdafaa-i Hukuk, Redd-i İlhak, Doğu Anadolu Müdafaa-i Hukuk, Trabzon Muhafaza-i Hukuk, Kilikyalılar ve Millî Kongre) kuruldu."
+      "**Zararlı cemiyetler** (işgali destekleyen): **Mavri Mira, Pontus Rum, Taşnak-Hınçak**, **İngiliz Muhipleri**, **Wilson Prensipleri**.\n\n**Yararlı cemiyetler** (vatanı savunan): **Trakya-Paşaeli, İzmir Müdafaa-i Hukuk, Redd-i İlhak, Doğu Anadolu Müdafaa-i Hukuk, Trabzon Muhafaza-i Hukuk, Kilikyalılar ve Millî Kongre**.",
+      "• **Karakol Cemiyeti:** Mondros'tan sonra **İstanbul**'da, İttihatçılarca (**Kara Kemal, Kara Vasıf**). Depolardan **silah, cephane ve subayı** gizlice Anadolu'ya kaçırdı; malzeme **İnebolu** üzerinden Kastamonu ve Ankara'ya ulaştı: **İstiklal Yolu**. İstanbul'un işgalinde üyeleri **Malta'ya** sürülünce dağıldı. **Yararlı** bir örgüttür.\n• **Vilayat-ı Şarkiye Müdafaa-i Hukuk-ı Milliye:** Doğu Anadolu Müdafaa-i Hukuk'un asıl adı; **Erzurum Kongresi'ni bu cemiyetin Erzurum şubesi topladı**; amacı doğuda **Ermeni devleti** kurulmasını önlemek.\n• **Milne Hattı (1919):** İzmir'in işgalinden sonra Yunan ilerleyişini sınırlamak için İngiliz General **Milne**'in çizdiği hat. Yunanlılar uymadı, hattı aştı."
      ]
     },
     {
-     "id": "q26",
-     "olay": "Aşağıdaki cemiyet - amaç eşleştirmelerinden hangisi yanlıştır?",
+     "id": "c2",
+     "olay": "Hangisi yararlı cemiyettir?",
      "soru": "",
-     "dogru": "Mavri Mira - Millî Mücadele'yi desteklemek",
-     "yanlis": "Millî Kongre - Basın yayın yoluyla bütün yurdu savunmak",
-     "dogruSolda": false,
-     "tabela": "Genel bakış",
-     "aciklama": "Mavri Mira zararlı bir Rum cemiyetidir; Bizans'ı yeniden kurmayı amaçladı. Kilikyalılar ise adı yabancı gibi dursa da yararlıdır.",
-     "yanlisNeden": "Doğru bilgi: Millî Kongre basınla bütün yurdu savundu."
-    },
-    {
-     "id": "q40",
-     "olay": "Mondros Ateşkesi'nden sonra Anadolu'da kurulan cemiyetlerin bir kısmı işgalleri desteklemiş, bir kısmı ise vatanı savunmak amacıyla çalışmıştır.",
-     "soru": "Hangisi vatanı savunmak amacıyla kurulan yararlı cemiyetlerden biri değildir?",
-     "dogru": "Mavri Mira Cemiyeti",
-     "yanlis": "Kilikyalılar Cemiyeti",
+     "dogru": "Trakya-Paşaeli",
+     "yanlis": "Wilson Prensipleri",
      "dogruSolda": true,
-     "tabela": "Mavri Mira Cemiyeti",
-     "aciklama": "Mavri Mira, Rumların kurduğu ve işgalleri destekleyen zararlı cemiyetlerdendir. Diğerleri yararlı cemiyetlerdir."
+     "tabela": "Trakya-Paşaeli",
+     "aciklama": "Trakya-Paşaeli vatanı savunan cemiyettir.",
+     "yanlisNeden": "Wilson Prensipleri Amerikan mandası isteyen zararlı cemiyettir."
     },
     {
-     "id": "q09",
-     "olay": "Mustafa Kemal 19 Mayıs 1919'da Samsun'a aşağıdaki görevlerden hangisiyle çıkmıştır?",
+     "id": "c3",
+     "olay": "İngiliz Muhipleri Cemiyeti hangi gruptadır?",
+     "soru": "",
+     "dogru": "Zararlı",
+     "yanlis": "Yararlı",
+     "dogruSolda": false,
+     "tabela": "Zararlı",
+     "aciklama": "İngiliz Muhipleri İngiliz himayesini isteyen zararlı cemiyettir.",
+     "yanlisNeden": "Adında ülke geçtiği için karışır ama yararlı değildir."
+    },
+    {
+     "id": "c4",
+     "olay": "Pontus Rum Cemiyeti hangi gruptadır?",
+     "soru": "",
+     "dogru": "Zararlı",
+     "yanlis": "Yararlı",
+     "dogruSolda": true,
+     "tabela": "Zararlı",
+     "aciklama": "Pontus Karadeniz'de Rum devleti isteyen zararlı cemiyettir.",
+     "yanlisNeden": "Trabzon Muhafaza-i Hukuk yararlıdır."
+    },
+    {
+     "id": "c5",
+     "olay": "Taşnak ve Hınçak cemiyetleri hangi gruptadır?",
+     "soru": "",
+     "dogru": "Zararlı",
+     "yanlis": "Yararlı",
+     "dogruSolda": false,
+     "tabela": "Zararlı",
+     "aciklama": "Taşnak-Hınçak Ermeni devleti isteyen zararlı cemiyetlerdir.",
+     "yanlisNeden": "Doğu Anadolu Müdafaa-i Hukuk bunlara karşı kuruldu."
+    },
+    {
+     "id": "c6",
+     "olay": "İstanbul'dan Anadolu'ya silah ve subay kaçıran cemiyet hangisidir?",
+     "soru": "",
+     "dogru": "Karakol Cemiyeti",
+     "yanlis": "Mavri Mira",
+     "dogruSolda": true,
+     "tabela": "Karakol Cemiyeti",
+     "aciklama": "Silah kaçıran Karakol Cemiyeti'dir.",
+     "yanlisNeden": "Mavri Mira zararlıdır."
+    },
+    {
+     "id": "c7",
+     "olay": "Karakol Cemiyeti'nin kaçırdığı malzemenin geçtiği yola ne denir?",
+     "soru": "",
+     "dogru": "İstiklal Yolu",
+     "yanlis": "Milne Hattı",
+     "dogruSolda": false,
+     "tabela": "İstiklal Yolu",
+     "aciklama": "İnebolu-Kastamonu-Ankara yolu İstiklal Yolu'dur.",
+     "yanlisNeden": "Milne Hattı Yunan ilerleyişini sınırlayan çizgidir."
+    },
+    {
+     "id": "c8",
+     "olay": "Karakol Cemiyeti hangi olay üzerine dağıldı?",
+     "soru": "",
+     "dogru": "İstanbul'un işgali ve Malta sürgünü",
+     "yanlis": "Sivas Kongresi",
+     "dogruSolda": true,
+     "tabela": "İstanbul'un işgali ve Malta",
+     "aciklama": "İşgalde üyeler Malta'ya sürüldü.",
+     "yanlisNeden": "Sivas Kongresi'nde cemiyetler birleşti ama Karakol dağılmadı."
+    },
+    {
+     "id": "c9",
+     "olay": "Erzurum Kongresi'ni hangi cemiyet topladı?",
+     "soru": "",
+     "dogru": "Vilayat-ı Şarkiye (Doğu Anadolu) Müdafaa-i Hukuk",
+     "yanlis": "Trabzon Muhafaza-i Hukuk",
+     "dogruSolda": false,
+     "tabela": "Vilayat-ı Şarkiye (Doğu",
+     "aciklama": "Erzurum Kongresi'ni Doğu Anadolu Müdafaa-i Hukuk'un Erzurum şubesi topladı.",
+     "yanlisNeden": "Trabzon Muhafaza-i Hukuk ayrı cemiyettir."
+    },
+    {
+     "id": "c10",
+     "olay": "Milne Hattı'nı kim, ne amaçla çizdi?",
+     "soru": "",
+     "dogru": "İngiliz General Milne, Yunan ilerleyişini sınırlamak için",
+     "yanlis": "Mustafa Kemal, savunma hattı olarak",
+     "dogruSolda": false,
+     "tabela": "İngiliz General Milne",
+     "aciklama": "Milne Hattı İtilaf adına çizildi.",
+     "yanlisNeden": "Türk tarafının hattı değildir."
+    },
+    {
+     "id": "c11",
+     "olay": "İzmir'in işgaline karşı kurulan yararlı cemiyet hangisidir?",
+     "soru": "",
+     "dogru": "İzmir Müdafaa-i Hukuk",
+     "yanlis": "Kilikyalılar",
+     "dogruSolda": true,
+     "tabela": "İzmir Müdafaa-i Hukuk",
+     "aciklama": "İzmir Müdafaa-i Hukuk İzmir'i savunur.",
+     "yanlisNeden": "Kilikyalılar Adana yöresindedir."
+    },
+    {
+     "id": "c12",
+     "olay": "Adana ve çevresinde kurulan yararlı cemiyet hangisidir?",
+     "soru": "",
+     "dogru": "Kilikyalılar ve Millî Kongre",
+     "yanlis": "Redd-i İlhak",
+     "dogruSolda": false,
+     "tabela": "Kilikyalılar ve Millî Kongre",
+     "aciklama": "Kilikyalılar Adana çevresindedir.",
+     "yanlisNeden": "Redd-i İlhak İzmir'in ilhakını reddeder."
+    }
+   ]
+  },
+  {
+   "id": "genelge",
+   "ad": "Genelgeler yolu",
+   "alt": "Samsun, Havza, Amasya",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "g1",
+     "olay": "Mustafa Kemal Samsun'a hangi görevle çıktı?",
      "soru": "",
      "dogru": "9. Ordu Müfettişi",
      "yanlis": "3. Ordu Komutanı",
-     "dogruSolda": true,
+     "dogruSolda": false,
      "tabela": "9. Ordu Müfettişi",
-     "aciklama": "Yıldırım Orduları Komutanlığı Mustafa Kemal'in son görevlerinden olduğu için seçilir. Mustafa Kemal Samsun'a 9. Ordu Müfettişi olarak çıktı.",
-     "yanlisNeden": "Sayı değiştirildi: 9. Ordu sonradan 3. Ordu adını aldı; bu yüzden karışır.",
+     "aciklama": "Samsun'a 9. Ordu Müfettişi olarak çıktı.",
+     "yanlisNeden": "3. Ordu yanlıştır.",
      "anlat": [
-      "**Genel bakış**\n\n• **Samsun'a Çıkış ve Havza Genelgesi (Mayıs 1919):** Mustafa Kemal 9. Ordu Müfettişi olarak Samsun'a çıktı. Havza'da yayımladığı genelge ile işgallerin mitinglerle protesto edilmesini istedi ve millî bilinci uyandırdı."
+      "• **Samsun'a çıkış (19 Mayıs 1919):** Mustafa Kemal **9. Ordu Müfettişi** olarak.\n• **Havza Genelgesi (Mayıs 1919):** işgallerin **mitinglerle protesto** edilmesi; millî bilinci uyandırmak.\n• **Amasya Genelgesi (22 Haziran 1919):** Kurtuluş Savaşı'nın **gerekçesi, amacı ve yöntemi**. \"**Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır**\" ile **ilk kez millî egemenlik**; **Temsil Heyeti** fikri ilk kez."
      ]
     },
     {
-     "id": "q10",
-     "olay": "Mustafa Kemal'in Samsun'dan sonra Havza'da yayımladığı genelgenin temel amacı hangisidir?",
+     "id": "g2",
+     "olay": "İşgallerin mitinglerle protesto edilmesini isteyen genelge hangisidir?",
      "soru": "",
-     "dogru": "İşgalleri mitinglerle protesto ederek millî bilinci uyandırmak",
-     "yanlis": "Kuva-yı Millîye birliklerini tek komuta altında toplamak",
+     "dogru": "Havza Genelgesi",
+     "yanlis": "Amasya Genelgesi",
      "dogruSolda": true,
-     "tabela": "Genel bakış",
-     "aciklama": "Kongre toplamak sonraki genelgenin (Amasya) konusudur; Havza yalnız protestoyu ister. Havza Genelgesi'nde işgallerin protesto mitingleriyle kınanması istendi.",
-     "yanlisNeden": "Sonraki gelişme: Düzenli orduya geçiş TBMM dönemindedir."
+     "tabela": "Havza Genelgesi",
+     "aciklama": "Mitingler Havza Genelgesi'nindir.",
+     "yanlisNeden": "Amasya Kurtuluş Savaşı'nın gerekçesini belirledi."
     },
     {
-     "id": "q03",
-     "olay": "Seviye: evet\n\"Milletin istiklalini yine milletin azim ve kararı kurtaracaktır.\"",
-     "soru": "Millî Mücadele'nin yöntemini ortaya koyan bu ifade aşağıdaki belgelerden hangisinde yer alır?",
-     "dogru": "Amasya Genelgesi",
-     "yanlis": "Havza Genelgesi",
-     "dogruSolda": true,
-     "tabela": "Amasya Genelgesi",
-     "aciklama": "Havza Genelgesi de Samsun'dan sonraki ilk genelge olduğu için seçilir; ama Havza yalnız miting çağrısıdır. Bu ifade Amasya Genelgesi'ndedir ve millî egemenliğe giden yolun ilk işareti kabul edilir.",
-     "yanlisNeden": "Önceki belge: Havza yalnız miting çağrısıdır; \"ilk genelge\" olduğu için seçilir.",
-     "anlat": [
-      "**Genel bakış**\n\n• **Amasya Genelgesi (22 Haziran 1919):** Kurtuluş Savaşı'nın gerekçesi, amacı ve yöntemi belirlendi. \"Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır\" denilerek ilk kez millî egemenlikten bahsedildi ve Temsil Heyeti kurulması fikri ortaya atıldı."
-     ]
-    },
-    {
-     "id": "q04",
-     "olay": "Millî Mücadele'nin gerekçesi, amacı ve yöntemi ilk kez aşağıdaki belgelerden hangisinde açıklanmıştır?",
+     "id": "g3",
+     "olay": "Kurtuluş Savaşı'nın gerekçesi, amacı ve yöntemi ilk kez hangi belgede belirlendi?",
      "soru": "",
      "dogru": "Amasya Genelgesi",
-     "yanlis": "Amasya Protokolü",
+     "yanlis": "Erzurum Kongresi",
      "dogruSolda": false,
      "tabela": "Amasya Genelgesi",
-     "aciklama": "Havza Genelgesi daha önce yayımlandığı için \"ilk\" sanılır; ama Havza'da gerekçe-amaç-yöntem yoktur. Amasya Genelgesi gerekçeyi (vatanın bütünlüğü ve milletin istiklali tehlikede), amacı ve yöntemi ilk kez ortaya koymuştur.",
-     "yanlisNeden": "Ad benzerliği: Amasya Protokolü İstanbul Hükûmeti ile yapılan görüşmedir."
+     "aciklama": "Gerekçe, amaç, yöntem Amasya Genelgesi'ndedir.",
+     "yanlisNeden": "Erzurum ilk kez millî sınırlardan söz etti."
+    },
+    {
+     "id": "g4",
+     "olay": "Millî egemenlikten ilk kez söz eden belge hangisidir?",
+     "soru": "",
+     "dogru": "Amasya Genelgesi",
+     "yanlis": "Sivas Kongresi",
+     "dogruSolda": true,
+     "tabela": "Amasya Genelgesi",
+     "aciklama": "\"Milletin azim ve kararı\" Amasya'dadır.",
+     "yanlisNeden": "Sivas manda ve himayeyi kesin reddetti."
+    },
+    {
+     "id": "g5",
+     "olay": "Temsil Heyeti kurulması fikri ilk kez nerede ortaya atıldı?",
+     "soru": "",
+     "dogru": "Amasya Genelgesi",
+     "yanlis": "Erzurum Kongresi",
+     "dogruSolda": false,
+     "tabela": "Amasya Genelgesi",
+     "aciklama": "Fikir Amasya'da ortaya atıldı.",
+     "yanlisNeden": "Heyet Erzurum'da kuruldu."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Millî Mücadele Hazırlık: Cemiyetler, Kongreler, Misak-ı Millî (2)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kongre",
+   "ad": "Kongreler yolu",
+   "alt": "Erzurum ve Sivas",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q19",
-     "olay": "Aşağıdaki belgelerden hangisinde \"Milletin istiklalini yine milletin azim ve kararı kurtaracaktır.\" ifadesi yer alır?",
+     "id": "r1",
+     "olay": "Toplanış bakımından bölgesel, kararları bakımından ulusal olan kongre hangisidir?",
      "soru": "",
-     "dogru": "Amasya Genelgesi",
-     "yanlis": "Havza Genelgesi",
-     "dogruSolda": false,
-     "tabela": "Amasya Genelgesi",
-     "aciklama": "Misak-ı Millî de millî iradeyi anlattığı için seçilir; bu cümle Amasya Genelgesi'ndedir ve millî egemenliğe giden yolun ilk işareti sayılır.",
-     "yanlisNeden": "Önceki belge: Havza miting çağrısıdır."
-    },
-    {
-     "id": "q35",
-     "olay": "Mustafa Kemal'in yayımladığı bir belgede Kurtuluş Savaşı'nın gerekçesi, amacı ve yöntemi belirlenmiş; \"Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır\" denilmiştir.",
-     "soru": "Sözü edilen belge hangisidir?",
-     "dogru": "Amasya Genelgesi",
-     "yanlis": "Havza Genelgesi",
+     "dogru": "Erzurum Kongresi",
+     "yanlis": "Sivas Kongresi",
      "dogruSolda": true,
-     "tabela": "Amasya Genelgesi",
-     "aciklama": "Millî egemenlikten ilk kez söz eden ve savaşın gerekçe-amaç-yöntemini belirleyen Amasya Genelgesi'dir. Havza işgallerin mitinglerle protestosunu ister."
+     "tabela": "Erzurum Kongresi",
+     "aciklama": "Erzurum doğu illerinden toplandı ama kararları ulusaldır.",
+     "yanlisNeden": "Sivas her yönüyle ulusaldır.",
+     "anlat": [
+      "**Erzurum Kongresi (23 Temmuz - 7 Ağustos 1919):**\n• Mustafa Kemal **askerlikten istifa** ederek **sivil** katıldı.\n• **Toplanış bakımından bölgesel, kararları bakımından ulusal**.\n• İlk kez **millî sınırlardan** söz edildi; **9 kişilik Temsil Heyeti** kuruldu; **manda-himaye ilk kez reddedildi**.",
+      "**Sivas Kongresi (4-11 Eylül 1919):**\n• **Her yönüyle ulusal**.\n• Tüm yararlı cemiyetler **Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti** adı altında birleşti.\n• Manda ve himaye **kesin** olarak reddedildi.\n• Temsil Heyeti **tüm yurdu** temsil eder hâle geldi.\n• **İrade-i Millîye** gazetesi çıkarıldı.\n\n**Heyet-i Temsiliye'nin ilk yürütme işi:** Sivas'tan sonra **Ali Fuat Paşa'yı Batı Anadolu Kuva-yı Millîye Komutanlığı'na atadı**. Komutan atamak yürütme işidir; kongre toplamak ya da gazete çıkarmak yürütme sayılmaz."
+     ]
     },
     {
-     "id": "q43",
-     "olay": "\"Milletin istiklalini yine milletin azim ve kararı kurtaracaktır.\" ilkesi ilk kez hangi belgede yer almıştır?",
-     "soru": "",
-     "dogru": "Amasya Genelgesi",
-     "yanlis": "Havza Genelgesi",
-     "dogruSolda": false,
-     "tabela": "Amasya Genelgesi",
-     "aciklama": "Bu ilke ilk kez 22 Haziran 1919 Amasya Genelgesi'nde yer aldı."
-    },
-    {
-     "id": "q05",
-     "olay": "Toplanış biçimi bakımından bölgesel olduğu hâlde aldığı kararlar bakımından ulusal nitelik taşıyan kongre hangisidir?",
+     "id": "r2",
+     "olay": "Millî sınırlardan ilk kez söz eden kongre hangisidir?",
      "soru": "",
      "dogru": "Erzurum Kongresi",
      "yanlis": "Sivas Kongresi",
      "dogruSolda": false,
      "tabela": "Erzurum Kongresi",
-     "aciklama": "Sivas Kongresi ulusal olduğu için seçilir; ama Sivas hem toplanış hem karar bakımından ulusaldır. Erzurum Kongresi doğu illerinin temsilcileriyle toplanmış, ama \"vatan bir bütündür\" gibi bütün yurdu ilgilendiren kararlar almıştır.",
-     "yanlisNeden": "Tamamen ulusal: Sivas hem toplanış hem karar bakımından ulusaldır; en çok düşülen şık budur.",
-     "anlat": [
-      "**Genel bakış**\n\n• **Erzurum Kongresi (23 Temmuz - 7 Ağustos 1919):** Mustafa Kemal askerlikten istifa ederek sivil olarak katıldı. Toplanış bakımından bölgesel, kararları bakımından ulusaldır. İlk kez millî sınırlardan bahsedildi, 9 kişilik Temsil Heyeti kuruldu ve manda-himaye ilk kez reddedildi."
-     ]
+     "aciklama": "Millî sınırlar ilk kez Erzurum'da geçti.",
+     "yanlisNeden": "Sivas cemiyetleri birleştirdi."
     },
     {
-     "id": "q21",
-     "olay": "Erzurum Kongresi'nde seçilen Temsil Heyeti'nin başkanı hangisidir?",
+     "id": "r3",
+     "olay": "Manda ve himayenin ilk kez reddedildiği yer neresidir?",
      "soru": "",
-     "dogru": "Mustafa Kemal",
-     "yanlis": "Kâzım Karabekir",
-     "dogruSolda": true,
-     "tabela": "Mustafa Kemal",
-     "aciklama": "Kâzım Karabekir Erzurum'daki komutan olduğu için seçilir; Temsil Heyeti başkanı Mustafa Kemal'dir.",
-     "yanlisNeden": "Yer tuzağı: Karabekir Erzurum'daki komutandı."
-    },
-    {
-     "id": "q28",
-     "olay": "Mustafa Kemal, Millî Mücadele'yi sivil olarak sürdürmek amacıyla askerlik görevinden istifa etmiştir.",
-     "soru": "Bu istifa aşağıdaki gelişmelerin hangileri arasında gerçekleşmiştir?",
-     "dogru": "Amasya Genelgesi ile Erzurum Kongresi",
-     "yanlis": "Havza Genelgesi ile Amasya Genelgesi",
-     "dogruSolda": true,
-     "tabela": "Genel bakış",
-     "aciklama": "Çok kişi istifayı Erzurum'dan sonraya koyar. Mustafa Kemal 8-9 Temmuz 1919'da, Amasya Genelgesi'nden sonra istifa etti ve Erzurum Kongresi'ne sivil olarak katıldı.",
-     "yanlisNeden": "Bir adım erken: Amasya Genelgesi istifadan öncedir."
-    },
-    {
-     "id": "q36",
-     "olay": "Bir kongre için \"toplanış bakımından bölgesel, aldığı kararlar bakımından ulusal\" değerlendirmesi yapılmaktadır.\nBu kongrede ayrıca millî sınırlardan ilk kez söz edilmiştir.",
-     "soru": "Sözü edilen kongre hangisidir?",
      "dogru": "Erzurum Kongresi",
-     "yanlis": "Alaşehir Kongresi",
-     "dogruSolda": false,
+     "yanlis": "Sivas Kongresi",
+     "dogruSolda": true,
      "tabela": "Erzurum Kongresi",
-     "aciklama": "\"İlk kez\" denirse Erzurum, \"kesin\" ve \"her yönüyle ulusal\" denirse Sivas."
+     "aciklama": "İlk ret Erzurum'dadır.",
+     "yanlisNeden": "Sivas kesin olarak reddetti."
+    },
+    {
+     "id": "r4",
+     "olay": "Mustafa Kemal Erzurum Kongresi'ne hangi sıfatla katıldı?",
+     "soru": "",
+     "dogru": "Askerlikten istifa etmiş bir sivil",
+     "yanlis": "9. Ordu Müfettişi",
+     "dogruSolda": false,
+     "tabela": "Askerlikten istifa etmiş",
+     "aciklama": "Kongreden önce askerlikten istifa etti.",
+     "yanlisNeden": "Müfettişlik görevi bitmişti."
+    },
+    {
+     "id": "r5",
+     "olay": "Temsil Heyeti ilk kez hangi kongrede kuruldu ve kaç kişiydi?",
+     "soru": "",
+     "dogru": "Erzurum, 9 kişi",
+     "yanlis": "Sivas, 16 kişi",
+     "dogruSolda": true,
+     "tabela": "Erzurum, 9 kişi",
+     "aciklama": "Erzurum'da 9 kişilik heyet kuruldu.",
+     "yanlisNeden": "Sivas heyeti tüm yurdu temsil eder yaptı."
+    },
+    {
+     "id": "r6",
+     "olay": "Tüm yararlı cemiyetleri tek çatıda birleştiren kongre hangisidir?",
+     "soru": "",
+     "dogru": "Sivas Kongresi",
+     "yanlis": "Erzurum Kongresi",
+     "dogruSolda": false,
+     "tabela": "Sivas Kongresi",
+     "aciklama": "Sivas'ta Anadolu ve Rumeli Müdafaa-i Hukuk kuruldu.",
+     "yanlisNeden": "Erzurum bölgeseldi."
+    },
+    {
+     "id": "r7",
+     "olay": "Sivas Kongresi'nde birleşen cemiyetlerin adı nedir?",
+     "soru": "",
+     "dogru": "Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti",
+     "yanlis": "Doğu Anadolu Müdafaa-i Hukuk Cemiyeti",
+     "dogruSolda": true,
+     "tabela": "Anadolu ve Rumeli Müdafaa-i",
+     "aciklama": "Birleşik ad Anadolu ve Rumeli Müdafaa-i Hukuk'tur.",
+     "yanlisNeden": "Doğu Anadolu Müdafaa-i Hukuk Erzurum'u toplayan cemiyettir."
+    },
+    {
+     "id": "r8",
+     "olay": "İrade-i Millîye gazetesi nerede çıkarıldı?",
+     "soru": "",
+     "dogru": "Sivas (1919)",
+     "yanlis": "Ankara (1920)",
+     "dogruSolda": false,
+     "tabela": "Sivas (1919)",
+     "aciklama": "İrade-i Millîye Sivas'ta çıktı.",
+     "yanlisNeden": "Ankara'da Hâkimiyet-i Millîye çıktı."
+    },
+    {
+     "id": "r9",
+     "olay": "Heyet-i Temsiliye'nin yürütme yetkisini ilk kez kullandığını gösteren olay hangisidir?",
+     "soru": "",
+     "dogru": "Ali Fuat Paşa'nın Batı Anadolu Kuva-yı Millîye Komutanlığı'na atanması",
+     "yanlis": "İrade-i Millîye'nin çıkarılması",
+     "dogruSolda": true,
+     "tabela": "Ali Fuat Paşa'nın Batı",
+     "aciklama": "Komutan atamak yürütme işidir.",
+     "yanlisNeden": "Gazete çıkarmak yürütme sayılmaz."
+    },
+    {
+     "id": "r10",
+     "olay": "Temsil Heyeti'nin tüm yurdu temsil eder hâle gelmesi hangi kongrededir?",
+     "soru": "",
+     "dogru": "Sivas",
+     "yanlis": "Erzurum",
+     "dogruSolda": true,
+     "tabela": "Sivas",
+     "aciklama": "Sivas'ta heyet tüm yurdu temsil etti.",
+     "yanlisNeden": "Erzurum'da heyet doğu illerini temsil ediyordu."
+    },
+    {
+     "id": "r11",
+     "olay": "Hangi kongre her yönüyle ulusaldır?",
+     "soru": "",
+     "dogru": "Sivas",
+     "yanlis": "Erzurum",
+     "dogruSolda": false,
+     "tabela": "Sivas",
+     "aciklama": "Sivas toplanışıyla da kararlarıyla da ulusaldır.",
+     "yanlisNeden": "Erzurum toplanış bakımından bölgeseldir."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Millî Mücadele Hazırlık: Cemiyetler, Kongreler, Misak-ı Millî (3)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "misak",
+   "ad": "Amasya Görüşmeleri ve Misak-ı Millî yolu",
+   "alt": "İstanbul'un işgaline giden yol",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q39",
-     "olay": "Mustafa Kemal'in Erzurum Kongresi'ne sivil olarak katılabilmek için yaptığı işlem hangisidir?",
-     "soru": "",
-     "dogru": "Askerlikten istifa etmesi",
-     "yanlis": "9. Ordu Müfettişliğine atanması",
-     "dogruSolda": true,
-     "tabela": "Askerlikten istifa etmesi",
-     "aciklama": "Mustafa Kemal askerlikten istifa ederek Erzurum'a sivil olarak katıldı."
-    },
-    {
-     "id": "q44",
-     "olay": "Manda ve himayenin ilk kez reddedildiği kongre hangisidir?",
-     "soru": "",
-     "dogru": "Erzurum Kongresi",
-     "yanlis": "Pozantı Kongresi",
-     "dogruSolda": false,
-     "tabela": "Erzurum Kongresi",
-     "aciklama": "Manda ve himaye ilk kez Erzurum Kongresi'nde reddedildi; Sivas'ta kesin olarak reddedildi."
-    },
-    {
-     "id": "q06",
-     "olay": "Millî Mücadele döneminde bölgesel olarak kurulan yararlı cemiyetlerin \"Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti\" adı altında birleştirilmesi aşağıdaki kongrelerden hangisinde kararlaştırılmıştır?",
-     "soru": "",
-     "dogru": "Sivas Kongresi",
-     "yanlis": "Erzurum Kongresi",
-     "dogruSolda": true,
-     "tabela": "Sivas Kongresi",
-     "aciklama": "Erzurum Kongresi ulusal kararlar aldığı için seçilir; ama cemiyetlerin birleşmesi Sivas'ın kararıdır. Bütün yararlı cemiyetler Sivas Kongresi'nde tek çatı altında birleştirildi.",
-     "yanlisNeden": "Yakın kongre: Erzurum ulusal kararlar aldı ama birleşme Sivas'tadır.",
-     "anlat": [
-      "**Genel bakış**\n\n• **Sivas Kongresi (4 - 11 Eylül 1919):** Her yönüyle ulusaldır. Tüm yararlı cemiyetler Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adı altında birleştirildi, manda ve himaye kesin olarak reddedildi, Temsil Heyeti tüm yurdu temsil eder hâle getirildi ve İrade-i Millîye gazetesi çıkarıldı."
-     ]
-    },
-    {
-     "id": "q11",
-     "olay": "Seviye: evet",
-     "soru": "Manda ve himayenin kesin olarak reddedildiği ve Temsil Heyeti'nin bütün yurdu temsil ettiğinin kabul edildiği kongre hangisidir?",
-     "dogru": "Sivas Kongresi",
-     "yanlis": "Nazilli Kongresi",
-     "dogruSolda": false,
-     "tabela": "Sivas Kongresi",
-     "aciklama": "Erzurum'da da manda reddedildiği için seçilir; ama \"kesin\" ret ve bütün yurdun temsili Sivas'tadır. Sivas Kongresi ulusal bir kongredir; mandayı kesin reddetmiş ve Temsil Heyeti'ni bütün yurdun temsilcisi yapmıştır.",
-     "yanlisNeden": "Bölgesel kongre: Nazilli böyle karar almadı."
-    },
-    {
-     "id": "q23",
-     "olay": "Aşağıdaki kongrelerden hangisinde manda ve himaye kesin olarak reddedilmiştir?",
-     "soru": "",
-     "dogru": "Sivas Kongresi",
-     "yanlis": "Erzurum Kongresi",
-     "dogruSolda": true,
-     "tabela": "Sivas Kongresi",
-     "aciklama": "Erzurum'da da manda reddedildiği için seçilir; \"kesin\" ret Sivas'tadır.",
-     "yanlisNeden": "\"İlk\" ve \"kesin\" karıştırıldı: Erzurum'da ilk ret vardır."
-    },
-    {
-     "id": "q41",
-     "olay": "Bir kongrede bütün yararlı cemiyetler tek çatı altında birleştirilmiş, manda ve himaye kesin olarak reddedilmiş ve Temsil Heyeti'nin tüm yurdu temsil ettiği kabul edilmiştir.",
-     "soru": "Bu kongre ile ilgili hangisi söylenebilir?",
-     "dogru": "Her yönüyle ulusal bir kongredir",
-     "yanlis": "Mustafa Kemal'in sivil olarak katıldığı ilk kongredir",
-     "dogruSolda": true,
-     "tabela": "Genel bakış",
-     "aciklama": "Sözü edilen Sivas Kongresi'dir ve her yönüyle ulusaldır. Toplanışı bölgesel, kararları ulusal olan ve millî sınırların ilk kez dile getirildiği kongre Erzurum'dur."
-    },
-    {
-     "id": "q24",
-     "olay": "Seviye: evet",
-     "soru": "Türk yurdunun sınırlarını ve bağımsızlık şartlarını belirleyen Misak-ı Millî hangisinde kabul edilmiştir?",
-     "dogru": "Son Osmanlı Mebusan Meclisi'nde",
-     "yanlis": "Erzurum Kongresi'nde",
-     "dogruSolda": false,
-     "tabela": "Genel bakış",
-     "aciklama": "Misak-ı Millî TBMM'nin hedefi olduğu için TBMM seçilir; ama TBMM o tarihte henüz açılmamıştı. Misak-ı Millî 28 Ocak 1920'de son Osmanlı Mebusan Meclisi'nde kabul edildi.",
-     "yanlisNeden": "Karar benzerliği: Erzurum'un \"millî sınırlar\" kararı Misak-ı Millî'ye temel oldu.",
-     "anlat": [
-      "**Genel bakış**\n\n• **Amasya Görüşmeleri ve Misak-ı Millî:** İstanbul Hükûmeti Temsil Heyeti'ni hukuken tanıdı. Ankara'ya geçen Temsil Heyeti'nin çalışmalarıyla İstanbul'da toplanan Son Osmanlı Mebusan Meclisi Misak-ı Millî (Millî Yemin) kararlarını kabul edince İtilaf Devletleri **16 Mart 1920**'de İstanbul'u resmen işgal etti."
-     ]
-    },
-    {
-     "id": "q30",
+     "id": "m1",
      "olay": "İstanbul Hükûmeti'nin Temsil Heyeti'ni hukuken tanıdığı gelişme hangisidir?",
      "soru": "",
      "dogru": "Amasya Görüşmeleri",
-     "yanlis": "TBMM'nin açılması",
-     "dogruSolda": true,
+     "yanlis": "Havza Genelgesi",
+     "dogruSolda": false,
      "tabela": "Amasya Görüşmeleri",
-     "aciklama": "Sivas Kongresi ulusal olduğu için cevap sanılır, ama kongreyi İstanbul tanımadı. İstanbul Hükûmeti Temsil Heyeti'ni Ekim 1919'da Salih Paşa ile yapılan Amasya Görüşmeleri'nde hukuken tanıdı.",
-     "yanlisNeden": "Sonraki olay: TBMM'yi İstanbul tanımadı."
-    }
-   ]
-  },
-  {
-   "id": "y4",
-   "ad": "4. Millî Mücadele'de İstanbul, Halk ve Aydınlar",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q42",
-     "olay": "Son Osmanlı Mebusan Meclisi'nin Misak-ı Millî kararlarını kabul etmesi üzerine İtilaf Devletleri bir karşı adım atmıştır.",
-     "soru": "Bu karşı adım hangisidir?",
-     "dogru": "İstanbul'un 16 Mart 1920'de resmen işgal edilmesi",
-     "yanlis": "İzmir'in Yunanlılarca işgal edilmesi",
-     "dogruSolda": true,
-     "tabela": "Genel bakış",
-     "aciklama": "Misak-ı Millî'nin kabulüne İtilaf Devletleri İstanbul'u 16 Mart 1920'de resmen işgal ederek karşılık verdi."
+     "aciklama": "Amasya Görüşmeleri'nde hukuki tanıma oldu.",
+     "yanlisNeden": "Havza bir genelgedir.",
+     "anlat": [
+      "• **Amasya Görüşmeleri:** İstanbul Hükûmeti **Temsil Heyeti'ni hukuken tanıdı**.\n• Temsil Heyeti Ankara'ya geçti. İstanbul'da toplanan **Son Osmanlı Mebusan Meclisi** **Misak-ı Millî**'yi (Millî Yemin) kabul etti.\n• Bunun üzerine İtilaf Devletleri **16 Mart 1920**'de İstanbul'u **resmen işgal** etti."
+     ]
     },
     {
-     "id": "q45",
-     "olay": "Misak-ı Millî hangi meclis tarafından kabul edilmiştir?",
+     "id": "m2",
+     "olay": "Misak-ı Millî'yi hangi meclis kabul etti?",
      "soru": "",
      "dogru": "Son Osmanlı Mebusan Meclisi",
-     "yanlis": "Erzurum Kongresi",
-     "dogruSolda": false,
+     "yanlis": "TBMM",
+     "dogruSolda": true,
      "tabela": "Son Osmanlı Mebusan Meclisi",
-     "aciklama": "Misak-ı Millî 28 Ocak 1920'de Son Osmanlı Mebusan Meclisi tarafından kabul edildi."
+     "aciklama": "Misak-ı Millî'yi Son Osmanlı Mebusan Meclisi kabul etti.",
+     "yanlisNeden": "TBMM 23 Nisan 1920'de açıldı, Misak-ı Millî'den sonradır."
     },
     {
-     "id": "q18",
-     "olay": "Millî Mücadele'nin fiilen başladığı tarih hangisidir?",
-     "soru": "",
-     "dogru": "19 Mayıs 1919",
-     "yanlis": "15 Mayıs 1919",
-     "dogruSolda": true,
-     "tabela": "19 Mayıs 1919",
-     "aciklama": "22 Haziran (Amasya Genelgesi) ilk belge olduğu için seçilir; mücadele 19 Mayıs'ta fiilen başladı. 19 Mayıs 1919'da Mustafa Kemal'in Samsun'a çıkmasıyla Millî Mücadele fiilen başladı.",
-     "yanlisNeden": "Yakın tarih: 15 Mayıs 1919 İzmir'in işgalidir.",
-     "anlat": [
-      "**Millî Mücadele'de İstanbul, Halk ve Aydınlar**\n\n• **Millî (yararlı) cemiyetler**: Direnişin örgütlenmesi; **katkı sağladı**\n• **Kuvayımilliye**: Düzenli ordu kurulana kadar işgale karşı silahlı halk direnişi; ilk silahlı direniş **Dörtyol**'da Fransızlara karşı (19 Aralık 1918); **katkı sağladı**\n• **Nasihat heyetleri**: **İstanbul Hükûmeti**'nin, halkı işgallere karşı koymamaya ve padişaha bağlılığa çağırmak için Anadolu'ya gönderdiği heyetler; **katkı sağlamadı**"
-     ]
-    },
-    {
-     "id": "q34",
-     "olay": "Hangisi Millî Mücadele hareketine katkı sağlamamıştır?",
-     "soru": "",
-     "dogru": "Nasihat heyetlerinin Anadolu'ya gönderilmesi",
-     "yanlis": "Anadolu Ajansı'nın kurulması",
-     "dogruSolda": false,
-     "tabela": "Millî Mücadele'de İstanbul",
-     "aciklama": "Nasihat heyetleri İstanbul Hükûmeti'nin, halkı işgallere karşı koymamaya çağırmak için gönderdiği heyetlerdir.",
-     "yanlisNeden": "Doğru bilgi: Anadolu Ajansı katkı sağladı."
-    },
-    {
-     "id": "q33",
-     "olay": "İşgallere karşı verdiği vaazlar ve Sebilürreşad dergisindeki yazılarıyla halkı direnişe çağıran, ardından Ankara'ya gelerek Millî Mücadele'ye katılan kişi hangisidir?",
-     "soru": "",
-     "dogru": "Mehmet Âkif",
-     "yanlis": "Refik Halit",
-     "dogruSolda": false,
-     "tabela": "Mehmet Âkif",
-     "aciklama": "Yunus Nadi Anadolu Ajansı'nın kuruluşunu önerdi; vaazları ve Sebilürreşad yazılarıyla bilinen Mehmet Âkif'tir.",
-     "yanlisNeden": "Ters taraf: Refik Halit Millî Mücadele karşıtı yazılarıyla bilinir.",
-     "anlat": [
-      "**Millî Mücadele'de İstanbul, Halk ve Aydınlar**\n\n• **Mehmet Âkif (Ersoy)**: **Vaazları** (Balıkesir, Kastamonu Nasrullah Camii) ve **Sebilürreşad** dergisindeki yazılarıyla halkı direnişe çağırdı; Ankara'ya geldi, Burdur milletvekili oldu, İstiklal Marşı'nı yazdı\n• **Halide Edib (Adıvar)**: İzmir'in işgaline karşı **Sultanahmet mitinginde** konuştu"
-     ]
-    },
-    {
-     "id": "q12",
-     "olay": "Millî Mücadele'nin sesini duyurmak amacıyla Sivas Kongresi'nde çıkarılması kararlaştırılan gazete hangisidir?",
-     "soru": "",
-     "dogru": "İrade-i Millîye",
-     "yanlis": "Hâkimiyet-i Millîye",
-     "dogruSolda": false,
-     "tabela": "İrade-i Millîye",
-     "aciklama": "Hâkimiyet-i Millîye de Millî Mücadele gazetesi olduğu için seçilir; ama o Ankara'da çıkarıldı. Sivas Kongresi'nde İrade-i Millîye gazetesinin çıkarılmasına karar verildi.",
-     "yanlisNeden": "Şehir karıştırıldı: Hâkimiyet-i Millîye Ankara'da çıkarıldı.",
-     "anlat": [
-      "**Millî Mücadele'de İstanbul, Halk ve Aydınlar**\n\n• **Basın**: **İrade-i Millîye** (Sivas, 1919), **Hâkimiyet-i Millîye** (Ankara, 10 Ocak 1920), **Anadolu Ajansı** (6 Nisan 1920; Halide Edib ve Yunus Nadi'nin önerisiyle)\nBurada çok kişi yanılıyor: Nasihat heyetleri adını \"öğüt\"ten alır ama Millî Mücadele'ye değil, **İstanbul Hükûmeti**'nin işine yarar; halkı direnişten vazgeçirmeye çalışır."
-     ]
-    },
-    {
-     "id": "q27",
-     "olay": "Bölgesel olmayan, bütün yurdu savunmayı amaçlayan ve mücadelesini basın yayın yoluyla yürüten yararlı cemiyet hangisidir?",
-     "soru": "",
-     "dogru": "Millî Kongre Cemiyeti",
-     "yanlis": "Kilikyalılar Cemiyeti",
-     "dogruSolda": true,
-     "tabela": "Millî Kongre Cemiyeti",
-     "aciklama": "Redd-i İlhak da yararlıdır ama bölgeseldir (İzmir); basın yayınla bütün yurdu savunan Millî Kongre'dir.",
-     "yanlisNeden": "Bölgesel: Kilikyalılar Çukurova'ya yöneliktir."
-    }
-   ]
-  },
-  {
-   "id": "y5",
-   "ad": "5. Millî Mücadele'de İstanbul, Halk ve Aydınlar (2)",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q37",
-     "olay": "İstanbul Hükûmeti'nin, halkı işgallere karşı koymamaya ve padişaha bağlılığa çağırmak için Anadolu'ya gönderdiği heyetler hangisidir?",
-     "soru": "",
-     "dogru": "Nasihat heyetleri",
-     "yanlis": "İstiklal Mahkemeleri",
-     "dogruSolda": false,
-     "tabela": "Nasihat heyetleri",
-     "aciklama": "Nasihat heyetleri adını öğütten alır ama Millî Mücadele'ye değil, İstanbul Hükûmeti'nin işine yarar."
-    },
-    {
-     "id": "q07",
-     "olay": "Millî Mücadele'yi yönetmek üzere oluşturulan Temsil Heyeti ilk kez aşağıdaki kongrelerden hangisinde seçilmiştir?",
-     "soru": "",
-     "dogru": "Erzurum Kongresi",
-     "yanlis": "Alaşehir Kongresi",
-     "dogruSolda": true,
-     "tabela": "Erzurum Kongresi",
-     "aciklama": "Sivas Kongresi \"bütün yurdu temsil\" kararı nedeniyle seçilir; ama heyet ilk kez Erzurum'da seçildi. Temsil Heyeti Erzurum Kongresi'nde seçildi; Sivas Kongresi'nde bütün yurdu temsil ettiği kabul edildi.",
-     "yanlisNeden": "Bölgesel kongre: Alaşehir'de seçilmedi.",
-     "anlat": [
-      "**Millî Mücadele'de İstanbul, Halk ve Aydınlar**\n\n**Heyet-i Temsiliye'nin ilk yürütme işi:** Sivas Kongresi'nden sonra Heyet-i Temsiliye, **Ali Fuat Paşa'yı Batı Anadolu Kuva-yı Millîye Komutanlığı'na atadı**. Komutan atamak bir yürütme işidir; bu, Heyet-i Temsiliye'nin yürütme yetkisini ilk kez kullandığını gösterir. (Kongre toplamak ya da gazete çıkarmak yürütme işi sayılmaz.)"
-     ]
-    },
-    {
-     "id": "q20",
-     "olay": "Amasya Genelgesi, Millî Mücadele tarihinde bir \"ihtilal beyannamesi\" olarak nitelendirilir.",
-     "soru": "Bu nitelendirmenin nedeni hangisidir?",
-     "dogru": "İstanbul Hükûmeti'nin görevini yapamadığını açıkça söyleyip Sivas'ta kongre toplanacağını duyurduğu için",
-     "yanlis": "Temsil Heyeti'ni İstanbul Hükûmeti'nin yerine geçirdiği için",
-     "dogruSolda": true,
-     "tabela": "Millî Mücadele'de İstanbul",
-     "aciklama": "Mandanın reddi Sivas'ın kararıdır; ihtilal niteliği İstanbul Hükûmeti'ne rağmen kongre çağrısından gelir. Amasya Genelgesi İstanbul Hükûmeti'nin görevini yapamadığını açıkça ifade eder ve Sivas'ta bir kongre toplanacağını duyurur.",
-     "yanlisNeden": "Abartı: Genelge hükûmetin yerine geçmeyi ilan etmedi."
-    },
-    {
-     "id": "q22",
-     "olay": "Temsil Heyeti'nin bütün yurdu temsil ettiği aşağıdaki kongrelerden hangisinde kabul edilmiştir?",
-     "soru": "",
-     "dogru": "Sivas Kongresi",
-     "yanlis": "Erzurum Kongresi",
-     "dogruSolda": true,
-     "tabela": "Sivas Kongresi",
-     "aciklama": "Heyet Erzurum'da seçildiği için Erzurum seçilir; bütün yurdu temsil etmesi Sivas'ta kabul edildi.",
-     "yanlisNeden": "Seçim-temsil karıştırıldı: Heyet Erzurum'da seçildi."
-    },
-    {
-     "id": "q29",
-     "olay": "Temsil Heyeti'nin yürütme yetkisini ilk kez kullandığını gösteren gelişme hangisidir?",
-     "soru": "",
-     "dogru": "Ali Fuat Paşa'nın Batı Anadolu Kuva-yı Millîye Komutanlığı'na atanması",
-     "yanlis": "İrade-i Millîye gazetesinin çıkarılması",
-     "dogruSolda": false,
-     "tabela": "Millî Mücadele'de İstanbul",
-     "aciklama": "Sivas Kongresi'nin toplanması ya da gazete çıkarmak yürütme işi değildir; komutan atamak yürütme işidir.",
-     "yanlisNeden": "Yürütme değil: Gazete çıkarmak yayın faaliyetidir."
-    },
-    {
-     "id": "q31",
-     "olay": "Misak-ı Millî'de bazı bölgelerin geleceğinin halkoylamasıyla belirlenmesi öngörülmüştür.",
-     "soru": "Aşağıdaki yerlerden hangisi için halkoylaması öngörülmemiştir?",
-     "dogru": "İstanbul ve Boğazlar",
-     "yanlis": "Kars, Ardahan ve Batum",
-     "dogruSolda": false,
-     "tabela": "İstanbul ve Boğazlar",
-     "aciklama": "\"Kars, Ardahan\" iki şıkta geçtiği için kafa karıştırır; halkoylaması öngörülmeyen İstanbul ve Boğazlardır. Halkoylaması Arap toprakları, Kars-Ardahan-Batum ve Batı Trakya için öngörüldü.",
-     "yanlisNeden": "Doğru bilgi: Elviye-i Selâse için halkoylaması öngörüldü."
-    },
-    {
-     "id": "q32",
-     "olay": "Millî sınırlardan ilk kez söz edilen ve manda ile himayenin ilk kez reddedildiği kongre hangisidir?",
-     "soru": "",
-     "dogru": "Erzurum Kongresi",
-     "yanlis": "Sivas Kongresi",
-     "dogruSolda": true,
-     "tabela": "Erzurum Kongresi",
-     "aciklama": "Kesin ret Sivas'tadır, ilk ret Erzurum'da. \"Millî sınırlar içinde vatan bir bütündür\" kararı da Erzurum Kongresi'ne aittir.",
-     "yanlisNeden": "\"İlk\" ve \"kesin\" karıştırıldı: Sivas'ta kesin ret vardır."
-    }
-   ]
-  },
-  {
-   "id": "y6",
-   "ad": "6. Millî Mücadele'de İstanbul, Halk ve Aydınlar (3)",
-   "alt": "Karakol Cemiyeti, Milne Hattı ve Doğu'daki cemiyet",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q38",
-     "olay": "I. Bütün cemiyetler Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adı altında birleştirilmiştir.\nII. Manda ve himaye kesin olarak reddedilmiştir.\nIII. Millî sınırlardan ilk kez söz edilmiştir.",
-     "soru": "Sivas Kongresi ile ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": true,
-     "tabela": "Millî Mücadele'de İstanbul",
-     "aciklama": "Millî sınırlardan ilk kez Erzurum Kongresi'nde söz edildi."
-    },
-    {
-     "id": "q25",
-     "olay": "İstanbul'un İtilaf Devletleri tarafından resmen işgal edilip Mebusan Meclisi'nin dağıtılması aşağıdaki tarihlerin hangisinde gerçekleşmiştir?",
+     "id": "m3",
+     "olay": "İstanbul hangi tarihte resmen işgal edildi?",
      "soru": "",
      "dogru": "16 Mart 1920",
-     "yanlis": "28 Ocak 1920",
-     "dogruSolda": true,
+     "yanlis": "13 Kasım 1918",
+     "dogruSolda": false,
      "tabela": "16 Mart 1920",
-     "aciklama": "13 Kasım 1918 İstanbul'un fiilî işgalinin başladığı tarihtir; resmî işgal ve Meclis'in dağıtılması 16 Mart 1920'dir.",
-     "yanlisNeden": "Önceki olay: 28 Ocak 1920 Misak-ı Millî'nin kabulüdür.",
+     "aciklama": "Resmî işgal 16 Mart 1920'dir.",
+     "yanlisNeden": "13 Kasım 1918'de İtilaf donanması İstanbul'a geldi, resmî işgal sonradır."
+    }
+   ]
+  },
+  {
+   "id": "halk",
+   "ad": "İstanbul, halk ve aydınlar yolu",
+   "alt": "Kuvayımilliye, nasihat heyetleri, basın",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "h1",
+     "olay": "İlk silahlı direniş nerede, kime karşı oldu?",
+     "soru": "",
+     "dogru": "Dörtyol, Fransızlar (19 Aralık 1918)",
+     "yanlis": "İzmir, Yunanlılar",
+     "dogruSolda": true,
+     "tabela": "Dörtyol, Fransızlar (19",
+     "aciklama": "İlk silahlı direniş Dörtyol'dadır.",
+     "yanlisNeden": "İzmir'in işgali Mayıs 1919'dur.",
      "anlat": [
-      "**Karakol Cemiyeti, Milne Hattı ve Doğu'daki cemiyet**\n\n• **Karakol Cemiyeti:** Mondros'tan sonra **İstanbul**'da, İttihat ve Terakki'nin önde gelenlerince kuruldu (**Kara Kemal, Kara Vasıf**). İstanbul'daki depolardan **silah, cephane ve subay**ı gizlice Anadolu'ya kaçırdı. Malzeme çoğu zaman **İnebolu** üzerinden Kastamonu'ya ve Ankara'ya ulaştı; bu yola **İstiklal Yolu** denir. İstanbul'un işgaliyle (16 Mart 1920) üyeleri tutuklanıp Malta'ya sürülünce dağıldı."
+      "• **Millî (yararlı) cemiyetler:** direnişi örgütledi; **katkı sağladı**.\n• **Kuvayımilliye:** düzenli ordu kurulana kadar **silahlı halk direnişi**; ilk silahlı direniş **Dörtyol**'da **Fransızlara** karşı (**19 Aralık 1918**); **katkı sağladı**.\n• **Nasihat heyetleri:** **İstanbul Hükûmeti**'nin halkı işgale karşı koymamaya ve padişaha bağlılığa çağırmak için gönderdiği heyetler; **katkı sağlamadı**.",
+      "• **Mehmet Âkif:** **vaazları** (Balıkesir, **Kastamonu Nasrullah Camii**), **Sebilürreşad** yazıları; Ankara'ya geldi, **Burdur** milletvekili oldu, **İstiklal Marşı**'nı yazdı.\n• **Halide Edib:** İzmir'in işgaline karşı **Sultanahmet mitinginde** konuştu.\n• **Basın:** **İrade-i Millîye** (Sivas, 1919), **Hâkimiyet-i Millîye** (Ankara, **10 Ocak 1920**), **Anadolu Ajansı** (**6 Nisan 1920**; **Halide Edib ve Yunus Nadi**'nin önerisiyle).\n\nNasihat heyetleri adını \"öğüt\"ten alır ama **İstanbul Hükûmeti**'nin işine yarar; halkı direnişten vazgeçirmeye çalışır."
      ]
     },
     {
-     "id": "q46",
-     "olay": "Mondros Ateşkesi'nden sonra İstanbul'da kurulan, Kara Vasıf Bey'in önderliğinde İstanbul'daki depolardan silah, cephane ve subayları gizlice Anadolu'ya geçiren cemiyet hangisidir?",
+     "id": "h2",
+     "olay": "Hangisi Millî Mücadele'ye katkı sağlamamıştır?",
      "soru": "",
-     "dogru": "Karakol Cemiyeti",
-     "yanlis": "Redd-i İlhak Cemiyeti",
-     "dogruSolda": true,
-     "tabela": "Karakol Cemiyeti",
-     "aciklama": "Karakol Cemiyeti İstanbul'dan Anadolu'ya silah, cephane ve subay kaçırarak Millî Mücadele'yi destekledi.",
-     "yanlisNeden": "Redd-i İlhak İzmir'in Yunanistan'a bağlanmasına karşı kuruldu."
-    },
-    {
-     "id": "q13",
-     "olay": "I. Millî sınırlar içinde vatan bir bütündür, parçalanamaz.\nII. Bütün yararlı cemiyetler tek çatı altında birleştirilmiştir.\nIII. Bir Temsil Heyeti seçilmiştir.",
-     "soru": "Yukarıdakilerden hangileri Erzurum Kongresi kararlarındandır?",
-     "dogru": "I ve III",
-     "yanlis": "II ve III",
+     "dogru": "Nasihat heyetleri",
+     "yanlis": "Kuvayımilliye",
      "dogruSolda": false,
-     "tabela": "Karakol Cemiyeti, Milne",
-     "aciklama": "II'yi de Erzurum'a vermek yaygın hatadır; cemiyetlerin birleşmesi Sivas'ın kararıdır. Cemiyetlerin birleştirilmesi (II) Sivas Kongresi'nin kararıdır. I ve III Erzurum Kongresi'ne aittir.",
-     "yanlisNeden": "Öğe karıştırıldı: II Sivas'ındır, I eksik.",
-     "anlat": [
-      "**Karakol Cemiyeti, Milne Hattı ve Doğu'daki cemiyet**\n\n• **Milne Hattı:** İzmir'in işgalinden sonra Yunanlıların ilerlemesini sınırlamak için İtilaf Devletleri adına İngiliz General **Milne**'in çizdiği hat (1919). Yunanlılar bu hatta uymadı, sonra hattı aşarak ilerledi.",
-      "**Karakol Cemiyeti, Milne Hattı ve Doğu'daki cemiyet**\n\n• **Vilayat-ı Şarkiye Müdafaa-i Hukuk-ı Milliye Cemiyeti:** Doğu Anadolu Müdafaa-i Hukuk Cemiyeti'nin asıl adıdır. **Erzurum Kongresi'ni bu cemiyetin Erzurum şubesi topladı.** Amacı doğuda bir Ermeni devleti kurulmasını önlemekti.\nSakın düşme: Karakol Cemiyeti bir \"zararlı cemiyet\" değildir; İstanbul'dan Anadolu'ya **silah kaçıran yararlı** bir örgüttür."
-     ]
+     "tabela": "Nasihat heyetleri",
+     "aciklama": "Nasihat heyetleri halkı direnişten vazgeçirmeye çalıştı.",
+     "yanlisNeden": "Kuvayımilliye silahlı direniştir."
     },
     {
-     "id": "q16",
-     "olay": "Hangisi Millî Mücadele döneminde kurulan yararlı cemiyetlerden biridir?",
+     "id": "h3",
+     "olay": "Nasihat heyetlerini kim gönderdi?",
      "soru": "",
-     "dogru": "Redd-i İlhak Cemiyeti",
-     "yanlis": "Mavri Mira Cemiyeti",
+     "dogru": "İstanbul Hükûmeti",
+     "yanlis": "Temsil Heyeti",
      "dogruSolda": true,
-     "tabela": "Redd-i İlhak Cemiyeti",
-     "aciklama": "Wilson Prensipleri adı \"ilkeli\" göründüğü için yararlı sanılır; manda istediği için zararlıdır. Müdafaa-i Hukuk, Redd-i İlhak ve Millî Kongre cemiyetleri yararlı cemiyetlerdir.",
-     "yanlisNeden": "Zararlı: Mavri Mira Bizans'ı yeniden kurmak istedi."
+     "tabela": "İstanbul Hükûmeti",
+     "aciklama": "Nasihat heyetleri İstanbul Hükûmeti'nindir.",
+     "yanlisNeden": "Temsil Heyeti Millî Mücadele'yi yönetti."
     },
     {
-     "id": "q17",
-     "olay": "Millî Mücadele döneminde kurulan yararlı cemiyetlerin başlıca eksikliği ve bu eksikliğin giderildiği yer hangisinde doğru olarak verilmiştir?",
+     "id": "h4",
+     "olay": "Kastamonu Nasrullah Camii'nde vaaz vererek halkı direnişe çağıran kimdir?",
      "soru": "",
-     "dogru": "Bölgesel çalışıp ülkenin bütününü düşünememeleri; Sivas Kongresi'nde",
-     "yanlis": "Bölgesel çalışmaları; Erzurum Kongresi'nde",
-     "dogruSolda": true,
-     "tabela": "Karakol Cemiyeti, Milne",
-     "aciklama": "Silahsızlık ya da İstanbul'a bağlılık akla gelir; asıl eksiklik bölgesellikti. Yararlı cemiyetler bölgesel çalıştı ve ülkenin bütününü düşünemedi; bu dağınıklık Sivas Kongresi'nde cemiyetlerin birleştirilmesiyle giderildi.",
-     "yanlisNeden": "İkinci öğe değiştirildi: Eksiklik doğru, yer yanlış."
-    },
-    {
-     "id": "q47",
-     "olay": "Erzurum Kongresi'ni toplayan cemiyet hangisidir?",
-     "soru": "",
-     "dogru": "Vilayat-ı Şarkiye Müdafaa-i Hukuk-ı Milliye Cemiyeti",
-     "yanlis": "Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti",
+     "dogru": "Mehmet Âkif",
+     "yanlis": "Halide Edib",
      "dogruSolda": false,
-     "tabela": "Karakol Cemiyeti, Milne",
-     "aciklama": "Erzurum Kongresi'ni Vilayat-ı Şarkiye (Doğu Anadolu) Müdafaa-i Hukuk Cemiyeti'nin Erzurum şubesi topladı.",
-     "yanlisNeden": "Anadolu ve Rumeli Müdafaa-i Hukuk, Sivas Kongresi'nde cemiyetlerin birleşmesiyle oluştu."
+     "tabela": "Mehmet Âkif",
+     "aciklama": "Nasrullah Camii vaazı Mehmet Âkif'indir.",
+     "yanlisNeden": "Halide Edib Sultanahmet mitinginde konuştu."
+    },
+    {
+     "id": "h5",
+     "olay": "Sultanahmet mitinginde konuşan aydın kimdir?",
+     "soru": "",
+     "dogru": "Halide Edib",
+     "yanlis": "Mehmet Âkif",
+     "dogruSolda": true,
+     "tabela": "Halide Edib",
+     "aciklama": "Sultanahmet mitingi Halide Edib'le anılır.",
+     "yanlisNeden": "Mehmet Âkif vaaz verdi."
+    },
+    {
+     "id": "h6",
+     "olay": "Mehmet Âkif'in yazılarını yayımladığı dergi hangisidir?",
+     "soru": "",
+     "dogru": "Sebilürreşad",
+     "yanlis": "Hâkimiyet-i Millîye",
+     "dogruSolda": false,
+     "tabela": "Sebilürreşad",
+     "aciklama": "Âkif Sebilürreşad'da yazdı.",
+     "yanlisNeden": "Hâkimiyet-i Millîye Ankara gazetesidir."
+    },
+    {
+     "id": "h7",
+     "olay": "Mehmet Âkif hangi ilin milletvekiliydi?",
+     "soru": "",
+     "dogru": "Burdur",
+     "yanlis": "Kastamonu",
+     "dogruSolda": true,
+     "tabela": "Burdur",
+     "aciklama": "Âkif Burdur milletvekiliydi.",
+     "yanlisNeden": "Kastamonu'da vaaz verdi."
+    },
+    {
+     "id": "h8",
+     "olay": "Hâkimiyet-i Millîye gazetesi nerede, ne zaman çıktı?",
+     "soru": "",
+     "dogru": "Ankara, 10 Ocak 1920",
+     "yanlis": "Sivas, 1919",
+     "dogruSolda": false,
+     "tabela": "Ankara, 10 Ocak 1920",
+     "aciklama": "Hâkimiyet-i Millîye Ankara'dadır.",
+     "yanlisNeden": "Sivas'ta İrade-i Millîye çıktı."
+    },
+    {
+     "id": "h9",
+     "olay": "Anadolu Ajansı kimlerin önerisiyle kuruldu?",
+     "soru": "",
+     "dogru": "Halide Edib ve Yunus Nadi",
+     "yanlis": "Mehmet Âkif ve Kara Vasıf",
+     "dogruSolda": true,
+     "tabela": "Halide Edib ve Yunus Nadi",
+     "aciklama": "Ajans Halide Edib ve Yunus Nadi'nin önerisidir.",
+     "yanlisNeden": "Kara Vasıf Karakol Cemiyeti'ndendir."
+    },
+    {
+     "id": "h10",
+     "olay": "Anadolu Ajansı hangi tarihte kuruldu?",
+     "soru": "",
+     "dogru": "6 Nisan 1920",
+     "yanlis": "23 Nisan 1920",
+     "dogruSolda": true,
+     "tabela": "6 Nisan 1920",
+     "aciklama": "Anadolu Ajansı 6 Nisan 1920'dedir.",
+     "yanlisNeden": "23 Nisan TBMM'nin açılışıdır."
+    },
+    {
+     "id": "h11",
+     "olay": "Kuvayımilliye'nin temel özelliği nedir?",
+     "soru": "",
+     "dogru": "Düzenli ordu kurulana kadar halkın silahlı direnişi",
+     "yanlis": "İstanbul Hükûmeti'nin düzenli ordusu",
+     "dogruSolda": false,
+     "tabela": "Düzenli ordu kurulana kadar",
+     "aciklama": "Kuvayımilliye gönüllü halk direnişidir.",
+     "yanlisNeden": "İstanbul Hükûmeti direnişe karşıydı."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Bir köye gelen heyet \"padişaha bağlı kalın, işgalcilere karşı koymayın\" dedi.",
+   "soru": "Bu heyet hangisidir?",
+   "dogru": "Nasihat heyeti",
+   "yanlis": "Temsil Heyeti",
+   "dogruSolda": false,
+   "tabela": "Nasihat heyeti",
+   "aciklama": "Bu öğüt İstanbul Hükûmeti'nin nasihat heyetinindir.",
+   "yanlisNeden": "Temsil Heyeti direnişi yönetiyordu."
+  },
+  {
+   "id": "e2",
+   "olay": "Hangi karar Sivas Kongresi'ne aittir?",
+   "soru": "",
+   "dogru": "Cemiyetlerin tek çatıda birleşmesi",
+   "yanlis": "Temsil Heyeti'nin ilk kez kurulması",
+   "dogruSolda": true,
+   "tabela": "Cemiyetlerin tek çatıda",
+   "aciklama": "Birleşme Sivas'tadır.",
+   "yanlisNeden": "Temsil Heyeti ilk Erzurum'da kuruldu."
+  },
+  {
+   "id": "e3",
+   "olay": "Hangi gelişme hem İstanbul'un işgaline hem TBMM'nin açılmasına yol açmıştır?",
+   "soru": "",
+   "dogru": "Misak-ı Millî'nin kabulü",
+   "yanlis": "Havza Genelgesi",
+   "dogruSolda": false,
+   "tabela": "Misak-ı Millî'nin kabulü",
+   "aciklama": "Misak-ı Millî'den sonra İstanbul işgal edildi, meclis dağıldı, TBMM açıldı.",
+   "yanlisNeden": "Havza 1919 başındadır."
+  },
+  {
+   "id": "e4",
+   "olay": "Mustafa Kemal'in \"ilk kez sivil\" olarak katıldığı toplantı hangisidir?",
+   "soru": "",
+   "dogru": "Erzurum Kongresi",
+   "yanlis": "Sivas Kongresi",
+   "dogruSolda": true,
+   "tabela": "Erzurum Kongresi",
+   "aciklama": "Erzurum'dan önce askerlikten istifa etti.",
+   "yanlisNeden": "Sivas'a da sivil katıldı ama ilk sivil katılım Erzurum'dur."
+  },
+  {
+   "id": "e5",
+   "olay": "Wilson Prensipleri Cemiyeti ne istiyordu?",
+   "soru": "",
+   "dogru": "Amerikan mandası",
+   "yanlis": "Tam bağımsızlık",
+   "dogruSolda": false,
+   "tabela": "Amerikan mandası",
+   "aciklama": "Wilson Prensipleri ABD mandasını savundu; zararlıdır.",
+   "yanlisNeden": "Tam bağımsızlık Millî Mücadele'nin hedefidir."
+  },
+  {
+   "id": "e6",
+   "olay": "Hangi gazete Millî Mücadele'nin Sivas'taki sesidir?",
+   "soru": "",
+   "dogru": "İrade-i Millîye",
+   "yanlis": "Sebilürreşad",
+   "dogruSolda": true,
+   "tabela": "İrade-i Millîye",
+   "aciklama": "Sivas'ta İrade-i Millîye çıktı.",
+   "yanlisNeden": "Sebilürreşad Âkif'in dergisidir."
+  },
+  {
+   "id": "e7",
+   "olay": "Hangi belge \"millî egemenlik\", hangi kongre \"millî sınırlar\" ile ilk kez anılır?",
+   "soru": "",
+   "dogru": "Amasya Genelgesi ve Erzurum Kongresi",
+   "yanlis": "Erzurum Kongresi ve Sivas Kongresi",
+   "dogruSolda": false,
+   "tabela": "Amasya Genelgesi ve Erzurum",
+   "aciklama": "Egemenlik Amasya'da, sınırlar Erzurum'dadır.",
+   "yanlisNeden": "Sivas birleşme ve kesin rettir."
+  }
+ ]
 }

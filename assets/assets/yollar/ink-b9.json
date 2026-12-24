@@ -1,447 +1,594 @@
 {
  "konu": "ink-b9",
  "ad": "Kurtuluş Savaşı Cepheleri ve Mudanya",
- "alt": "8 anlatım, 35 çatal.",
+ "alt": "Kurtuluş Savaşı cepheleri: Doğu (Gümrü), Güney (Ankara Antlaşması), Batı (İnönü'den Büyük Taarruz'a), Mudanya.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Kurtuluş Savaşı Cepheleri ve Mudanya",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kisa",
+   "ad": "Kısa yol: üç cephe, üç sonuç",
+   "alt": "Gümrü, Ankara, Mudanya",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q12",
-     "olay": "Kurtuluş Savaşı'nda Doğu Cephesi'nde Ermenilere karşı kazanılan başarı aşağıdaki komutanlardan hangisinin yönetiminde gerçekleşmiştir?",
+     "id": "k1",
+     "olay": "Doğu Cephesi hangi antlaşmayla kapandı?",
      "soru": "",
-     "dogru": "Kâzım Karabekir",
-     "yanlis": "İsmet Paşa",
-     "dogruSolda": true,
-     "tabela": "Kâzım Karabekir",
-     "aciklama": "İsmet Paşa seçilir; Doğu Cephesi Kâzım Karabekir komutasında kazanıldı; ardından Gümrü Antlaşması imzalandı.",
-     "yanlisNeden": "Batı komutanı: İnönü zaferleriyle bilinir.",
+     "dogru": "Gümrü (1920)",
+     "yanlis": "Ankara (1921)",
+     "dogruSolda": false,
+     "tabela": "Gümrü (1920)",
+     "aciklama": "Doğu Gümrü ile kapandı.",
+     "yanlisNeden": "Ankara Antlaşması Güney Cephesi'ni kapattı.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Doğuda Gümrü, güneyde Ankara Antlaşması, batıda Büyük Taarruz ve Mudanya ile silahlı mücadele kazanıldı.\nKurtuluş Savaşı'nda düşmanla üç ana cephede mücadele edildi:\n• **Doğu Cephesi:** Osmanlı'dan kalan düzenli ordunun komutanı Kâzım Karabekir Paşa, Ermenileri yenilgiye uğrattı ve **Gümrü Antlaşması** (3 Aralık 1920) imzalandı. TBMM'nin ilk askerî ve siyasi başarısıdır; Ermenistan Sevr'in geçersizliğini kabul etti ve resmî bir antlaşmada ilk kez \"Türkiye\" adı geçti."
+      "• **Doğu:** Gümrü Antlaşması\n• **Güney:** 1921 Ankara Antlaşması\n• **Batı:** Büyük Taarruz ve Mudanya"
      ]
     },
     {
-     "id": "q26",
-     "olay": "TBMM'nin ilk askerî ve siyasi başarısı olan, resmî bir antlaşmada \"Türkiye\" adının ilk kez geçtiği antlaşma hangisidir?",
+     "id": "k2",
+     "olay": "Güney Cephesi hangi antlaşmayla kapandı?",
      "soru": "",
-     "dogru": "Gümrü Antlaşması",
-     "yanlis": "Ankara Antlaşması",
-     "dogruSolda": false,
-     "tabela": "Gümrü Antlaşması",
-     "aciklama": "Gümrü (3 Aralık 1920) Doğu Cephesi'nde Ermenistan ile imzalandı."
-    },
-    {
-     "id": "q34",
-     "olay": "TBMM'nin kazandığı ilk askerî başarı hangisidir?",
-     "soru": "",
-     "dogru": "Doğu Cephesi zaferi (Gümrü)",
-     "yanlis": "Sakarya Meydan Muharebesi",
+     "dogru": "Ankara Antlaşması (1921)",
+     "yanlis": "Mudanya",
      "dogruSolda": true,
-     "tabela": "Doğu Cephesi zaferi (Gümrü)",
-     "aciklama": "TBMM'nin ilk askerî başarısı Doğu Cephesi'nde kazanıldı; Gümrü Antlaşması TBMM'nin ilk uluslararası antlaşmasıdır."
-    },
-    {
-     "id": "q02",
-     "olay": "İtilaf Devletleri arasından TBMM'yi resmen tanıyan ilk devlet ve bu tanımanın gerçekleştiği antlaşma hangisinde doğru olarak verilmiştir?",
-     "soru": "",
-     "dogru": "Fransa, Ankara Antlaşması",
-     "yanlis": "Fransa, Londra Konferansı",
-     "dogruSolda": false,
-     "tabela": "Fransa, Ankara Antlaşması",
-     "aciklama": "Sovyet Rusya seçilir; o İtilaf Devleti değildir. Fransa, 20 Ekim 1921 Ankara Antlaşması ile TBMM'yi tanıyan ilk İtilaf Devleti oldu.",
-     "yanlisNeden": "İkinci öğe değiştirildi: Ülke doğru, antlaşma yanlış.",
-     "anlat": [
-      "**Genel bakış**\n\n• **Güney Cephesi:** Düzenli ordu yoktur; Sütçü İmam (Maraş), Şahin Bey (Antep) ve Ali Saip Bey (Urfa) önderliğindeki halk (Kuva-yı Millîye) Fransız ve Ermenilere karşı kendi şehirlerini savundu. Sakarya Zaferi'nden sonra Fransa ile imzalanan **1921 Ankara Antlaşması** ile cephe kapandı (Hatay hariç güney sınırımız çizildi; TBMM'yi tanıyan ilk İtilaf Devleti Fransa oldu)."
-     ]
-    },
-    {
-     "id": "q08",
-     "olay": "Kurtuluş Savaşı'nda Güney Cephesi ile ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Fransızlara karşı daha çok halkın direnişiyle savaşılmıştır.",
-     "yanlis": "Düzenli ordu ile Yunanlılara karşı savaşılmıştır",
-     "dogruSolda": true,
-     "tabela": "Genel bakış",
-     "aciklama": "\"Kâzım Karabekir komutasında\" seçilir; o Doğu Cephesi'nin komutanıdır. Güney Cephesi Fransızlara karşı, Kuva-yı Millîye ve halkın direnişiyle savunuldu.",
-     "yanlisNeden": "Cephe karıştırıldı: Batı Cephesi'nin tanımıdır."
-    },
-    {
-     "id": "q21",
-     "olay": "TBMM'yi tanıyan ilk Müslüman devlet hangisidir?",
-     "soru": "",
-     "dogru": "Afganistan",
-     "yanlis": "Azerbaycan",
-     "dogruSolda": false,
-     "tabela": "Afganistan",
-     "aciklama": "Azerbaycan seçilir; TBMM'yi tanıyan ilk Müslüman devlet 1921'de dostluk antlaşması imzalayan Afganistan'dır.",
-     "yanlisNeden": "Akraba tuzağı: Türk devleti olduğu için seçilir."
-    },
-    {
-     "id": "q31",
-     "olay": "Kurtuluş Savaşı'nda Güney Cephesi'nde Urfa'daki halk direnişine önderlik eden kişi hangisidir?",
-     "soru": "",
-     "dogru": "Ali Saip Bey",
-     "yanlis": "Şahin Bey",
-     "dogruSolda": false,
-     "tabela": "Ali Saip Bey",
-     "aciklama": "Maraş'ta Sütçü İmam, Antep'te Şahin Bey, Urfa'da Ali Saip Bey öne çıkar."
+     "tabela": "Ankara Antlaşması (1921)",
+     "aciklama": "Güney Fransa ile Ankara Antlaşması'yla kapandı.",
+     "yanlisNeden": "Mudanya Batı'nın ateşkesidir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Kurtuluş Savaşı Cepheleri ve Mudanya (2)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "dogu",
+   "ad": "Doğu Cephesi yolu",
+   "alt": "Kâzım Karabekir, Gümrü, Moskova, Kars",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q03",
-     "olay": "Düzenli ordunun Yunan kuvvetlerine karşı kazandığı ilk zafer hangisidir?",
+     "id": "d1",
+     "olay": "Doğu Cephesi'nin komutanı kimdir?",
      "soru": "",
-     "dogru": "I. İnönü Muharebesi",
-     "yanlis": "II. İnönü Muharebesi",
-     "dogruSolda": false,
-     "tabela": "I. İnönü Muharebesi",
-     "aciklama": "Sakarya en büyük zafer olduğu için seçilir; düzenli ordunun ilk zaferi Ocak 1921'deki I. İnönü'dür.",
-     "yanlisNeden": "Sıra kaydırıldı: İkinci zaferdir.",
+     "dogru": "Kâzım Karabekir Paşa",
+     "yanlis": "Ali Fuat Paşa",
+     "dogruSolda": true,
+     "tabela": "Kâzım Karabekir Paşa",
+     "aciklama": "Doğu'da Kâzım Karabekir komutandı.",
+     "yanlisNeden": "Ali Fuat Paşa Batı'da görev aldı.",
      "anlat": [
-      "**Genel bakış**\n\n• **Batı Cephesi:** Kuva-yı Millîye kaldırılıp Düzenli Ordu kuruldu ve Yunan ordusuna karşı 5 büyük savaş yapıldı:\n1. **I. İnönü Savaşı (Zafer):** Düzenli ordunun ilk zaferidir (Sonuçları: MİLAT – Moskova Antlaşması, İstiklal Marşı, Londra Konferansı, Afganistan Dostluk Ant., Teşkilat-ı Esasiye)."
+      "• Komutan: Osmanlı'dan kalan düzenli ordunun komutanı **Kâzım Karabekir Paşa**; Ermenileri yendi.\n• **Gümrü Antlaşması (3 Aralık 1920):** **TBMM'nin ilk askerî ve siyasi başarısı**; Ermenistan **Sevr'in geçersizliğini** kabul etti; resmî bir antlaşmada **ilk kez \"Türkiye\" adı** geçti. Yalnız **Ermenistan** ile.\n• **Moskova Antlaşması (16 Mart 1921):** **Batum Gürcistan'a** bırakıldı: **Misak-ı Millî'den verilen ilk taviz**.\n• **Kars Antlaşması (1921):** Kafkas cumhuriyetleriyle; **doğu sınırını kesinleştirdi**."
      ]
     },
     {
-     "id": "q10",
-     "olay": "Aşağıdaki gelişmelerden hangisi I. İnönü Muharebesi'nden sonra gerçekleşmiştir?",
+     "id": "d2",
+     "olay": "TBMM'nin ilk askerî ve siyasi başarısı hangisidir?",
      "soru": "",
-     "dogru": "Teşkilat-ı Esasiye Kanunu'nun kabulü",
-     "yanlis": "Misak-ı Millî'nin kabulü",
+     "dogru": "Gümrü Antlaşması",
+     "yanlis": "I. İnönü Savaşı",
      "dogruSolda": false,
-     "tabela": "Genel bakış",
-     "aciklama": "Gümrü seçilir; Gümrü Aralık 1920'dedir. I. İnönü'den (Ocak 1921) sonra 20 Ocak 1921'de Teşkilat-ı Esasiye kabul edildi.",
-     "yanlisNeden": "Önce: Ocak 1920."
+     "tabela": "Gümrü Antlaşması",
+     "aciklama": "İlk askerî ve siyasi başarı Gümrü'dür.",
+     "yanlisNeden": "I. İnönü düzenli ordunun ilk zaferidir."
     },
     {
-     "id": "q27",
-     "olay": "Aşağıdaki savaşlardan hangisinin sonuçları arasında Moskova Antlaşması, İstiklal Marşı'nın kabulü ve Londra Konferansı yer alır?",
+     "id": "d3",
+     "olay": "Resmî bir antlaşmada ilk kez \"Türkiye\" adı nerede geçti?",
      "soru": "",
-     "dogru": "I. İnönü Savaşı",
-     "yanlis": "II. İnönü Savaşı",
-     "dogruSolda": false,
-     "tabela": "I. İnönü Savaşı",
-     "aciklama": "MİLAT kodu I. İnönü'nün sonuçlarıdır: Moskova, İstiklal Marşı, Londra, Afganistan, Teşkilat-ı Esasiye."
+     "dogru": "Gümrü Antlaşması",
+     "yanlis": "Lozan Antlaşması",
+     "dogruSolda": true,
+     "tabela": "Gümrü Antlaşması",
+     "aciklama": "İlk kez Gümrü'de geçti.",
+     "yanlisNeden": "Lozan 1923'tedir."
     },
     {
-     "id": "q22",
-     "olay": "\"Siz orada yalnız düşmanı değil, milletin makûs talihini de yendiniz.\"",
-     "soru": "Mustafa Kemal'in bu sözü aşağıdaki zaferlerden hangisinden sonra söylenmiştir?",
+     "id": "d4",
+     "olay": "Misak-ı Millî'den verilen ilk taviz hangisidir?",
+     "soru": "",
+     "dogru": "Batum'un Gürcistan'a bırakılması (Moskova)",
+     "yanlis": "Hatay'ın dışarıda kalması",
+     "dogruSolda": false,
+     "tabela": "Batum'un Gürcistan'a",
+     "aciklama": "İlk taviz Moskova'da Batum'dur.",
+     "yanlisNeden": "Hatay Ankara Antlaşması'nda dışarıda kaldı ama ilk taviz Batum'dur."
+    },
+    {
+     "id": "d5",
+     "olay": "Doğu sınırımızı kesinleştiren antlaşma hangisidir?",
+     "soru": "",
+     "dogru": "Kars (1921)",
+     "yanlis": "Gümrü (1920)",
+     "dogruSolda": true,
+     "tabela": "Kars (1921)",
+     "aciklama": "Kars doğu sınırını kesinleştirdi.",
+     "yanlisNeden": "Gümrü yalnız Ermenistan iledir."
+    },
+    {
+     "id": "d6",
+     "olay": "Gümrü Antlaşması ile Ermenistan neyi kabul etti?",
+     "soru": "",
+     "dogru": "Sevr'in geçersizliğini",
+     "yanlis": "Batum'un Türkiye'ye verilmesini",
+     "dogruSolda": false,
+     "tabela": "Sevr'in geçersizliğini",
+     "aciklama": "Ermenistan Sevr'i geçersiz saydı.",
+     "yanlisNeden": "Batum Moskova'da Gürcistan'a bırakıldı."
+    },
+    {
+     "id": "d7",
+     "olay": "Kars Antlaşması kimlerle imzalandı?",
+     "soru": "",
+     "dogru": "Kafkas cumhuriyetleri",
+     "yanlis": "Yalnız Ermenistan",
+     "dogruSolda": true,
+     "tabela": "Kafkas cumhuriyetleri",
+     "aciklama": "Kars Kafkas cumhuriyetleriyle imzalandı.",
+     "yanlisNeden": "Yalnız Ermenistan Gümrü'dür."
+    },
+    {
+     "id": "d8",
+     "olay": "Moskova Antlaşması hangi tarihte imzalandı?",
+     "soru": "",
+     "dogru": "16 Mart 1921",
+     "yanlis": "3 Aralık 1920",
+     "dogruSolda": false,
+     "tabela": "16 Mart 1921",
+     "aciklama": "Moskova 16 Mart 1921'dir.",
+     "yanlisNeden": "3 Aralık 1920 Gümrü'dür."
+    }
+   ]
+  },
+  {
+   "id": "guney",
+   "ad": "Güney Cephesi yolu",
+   "alt": "Halk direnişi ve Ankara Antlaşması",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "g1",
+     "olay": "Güney Cephesi'nin özelliği nedir?",
+     "soru": "",
+     "dogru": "Düzenli ordu yoktu, halk direndi",
+     "yanlis": "Kâzım Karabekir komuta etti",
+     "dogruSolda": false,
+     "tabela": "Düzenli ordu yoktu, halk",
+     "aciklama": "Güney'de Kuva-yı Millîye savaştı.",
+     "yanlisNeden": "Karabekir Doğu'dadır.",
+     "anlat": [
+      "• **Düzenli ordu yoktur**; halk (**Kuva-yı Millîye**) **Fransız ve Ermenilere** karşı kendi şehrini savundu.\n• **Sütçü İmam** (Maraş), **Şahin Bey** (Antep), **Ali Saip Bey** (Urfa).\n• Unvanlar: Maraş'a **\"Kahraman\"**, Antep'e **\"Gazi\"**, Urfa'ya **\"Şanlı\"**.\n• **Sakarya'dan sonra** Fransa ile **1921 Ankara Antlaşması**: cephe kapandı; **Hatay hariç güney sınırı** çizildi; **TBMM'yi tanıyan ilk İtilaf Devleti Fransa**."
+     ]
+    },
+    {
+     "id": "g2",
+     "olay": "Maraş direnişinin önderi kimdir?",
+     "soru": "",
+     "dogru": "Sütçü İmam",
+     "yanlis": "Şahin Bey",
+     "dogruSolda": true,
+     "tabela": "Sütçü İmam",
+     "aciklama": "Maraş Sütçü İmam'la anılır.",
+     "yanlisNeden": "Şahin Bey Antep'tedir."
+    },
+    {
+     "id": "g3",
+     "olay": "Antep direnişinin önderi kimdir?",
+     "soru": "",
+     "dogru": "Şahin Bey",
+     "yanlis": "Ali Saip Bey",
+     "dogruSolda": false,
+     "tabela": "Şahin Bey",
+     "aciklama": "Antep Şahin Bey'le anılır.",
+     "yanlisNeden": "Ali Saip Bey Urfa'dadır."
+    },
+    {
+     "id": "g4",
+     "olay": "Urfa direnişinin önderi kimdir?",
+     "soru": "",
+     "dogru": "Ali Saip Bey",
+     "yanlis": "Sütçü İmam",
+     "dogruSolda": true,
+     "tabela": "Ali Saip Bey",
+     "aciklama": "Urfa Ali Saip Bey'le anılır.",
+     "yanlisNeden": "Sütçü İmam Maraş'tadır."
+    },
+    {
+     "id": "g5",
+     "olay": "Antep'e hangi unvan verildi?",
+     "soru": "",
+     "dogru": "Gazi",
+     "yanlis": "Kahraman",
+     "dogruSolda": false,
+     "tabela": "Gazi",
+     "aciklama": "Antep \"Gazi\"dir.",
+     "yanlisNeden": "Kahraman Maraş'ın unvanıdır."
+    },
+    {
+     "id": "g6",
+     "olay": "Urfa'ya hangi unvan verildi?",
+     "soru": "",
+     "dogru": "Şanlı",
+     "yanlis": "Gazi",
+     "dogruSolda": true,
+     "tabela": "Şanlı",
+     "aciklama": "Urfa \"Şanlı\"dır.",
+     "yanlisNeden": "Gazi Antep'in unvanıdır."
+    },
+    {
+     "id": "g7",
+     "olay": "TBMM'yi tanıyan ilk İtilaf Devleti hangisidir?",
+     "soru": "",
+     "dogru": "Fransa",
+     "yanlis": "İngiltere",
+     "dogruSolda": false,
+     "tabela": "Fransa",
+     "aciklama": "Ankara Antlaşması ile Fransa TBMM'yi tanıdı.",
+     "yanlisNeden": "İngiltere tanımadı."
+    },
+    {
+     "id": "g8",
+     "olay": "1921 Ankara Antlaşması'nda güney sınırımızın dışında kalan yer neresidir?",
+     "soru": "",
+     "dogru": "Hatay",
+     "yanlis": "Antep",
+     "dogruSolda": true,
+     "tabela": "Hatay",
+     "aciklama": "Hatay sınır dışında kaldı.",
+     "yanlisNeden": "Antep sınır içindedir."
+    },
+    {
+     "id": "g9",
+     "olay": "Ankara Antlaşması hangi zaferden sonra imzalandı?",
+     "soru": "",
+     "dogru": "Sakarya",
+     "yanlis": "I. İnönü",
+     "dogruSolda": false,
+     "tabela": "Sakarya",
+     "aciklama": "Ankara Antlaşması Sakarya'dan sonradır.",
+     "yanlisNeden": "I. İnönü daha önce oldu."
+    },
+    {
+     "id": "g10",
+     "olay": "Maraş'a hangi unvan verildi?",
+     "soru": "",
+     "dogru": "Kahraman",
+     "yanlis": "Şanlı",
+     "dogruSolda": false,
+     "tabela": "Kahraman",
+     "aciklama": "Maraş \"Kahraman\"dır.",
+     "yanlisNeden": "Şanlı Urfa'nın unvanıdır."
+    },
+    {
+     "id": "g11",
+     "olay": "Güney Cephesi'nde halk kimlere karşı savaştı?",
+     "soru": "",
+     "dogru": "Fransızlar ve Ermeniler",
+     "yanlis": "Yunanlılar",
+     "dogruSolda": true,
+     "tabela": "Fransızlar ve Ermeniler",
+     "aciklama": "Güney'de Fransız ve Ermenilere karşı savaşıldı.",
+     "yanlisNeden": "Yunanlılar Batı'dadır."
+    }
+   ]
+  },
+  {
+   "id": "bati",
+   "ad": "Batı Cephesi yolu",
+   "alt": "İnönü'den Sakarya'ya",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "b1",
+     "olay": "Düzenli ordunun ilk zaferi hangisidir?",
+     "soru": "",
+     "dogru": "I. İnönü",
+     "yanlis": "Sakarya",
+     "dogruSolda": true,
+     "tabela": "I. İnönü",
+     "aciklama": "Düzenli ordunun ilk zaferi I. İnönü'dür.",
+     "yanlisNeden": "Sakarya sonradır.",
+     "anlat": [
+      "**Kuva-yı Millîye kaldırılıp Düzenli Ordu** kuruldu; Yunanlılara karşı **beş büyük savaş**.\n\n• **I. İnönü (zafer):** **düzenli ordunun ilk zaferi**. Sonuçları: **Moskova Antlaşması, İstiklal Marşı, Londra Konferansı, Afganistan Dostluk Antlaşması, Teşkilat-ı Esasiye**.\n• **II. İnönü (zafer):** **İtalya** Anadolu'dan **çekilme** kararı almaya başladı; Mustafa Kemal İsmet Paşa'ya \"**Siz orada yalnız düşmanı değil, milletin makûs talihini de yendiniz!**\" telgrafını çekti.",
+      "• **Kütahya-Eskişehir (tek yenilgi):** ordu zayiat vermemek için **Sakarya'nın doğusuna** çekildi. Mustafa Kemal'e **3 aylığına Başkomutanlık** yetkisi verildi; **Tekâlif-i Millîye Emirleri** yayımlandı.\n• **Sakarya Meydan Muharebesi (zafer):** **1683 Viyana'dan beri süren geri çekiliş bitti**. Mustafa Kemal'e **Gazilik ve Mareşallik** verildi."
+     ]
+    },
+    {
+     "id": "b2",
+     "olay": "Hangisi I. İnönü'nün sonuçlarından değildir?",
+     "soru": "",
+     "dogru": "Mustafa Kemal'e Başkomutanlık verilmesi",
+     "yanlis": "Londra Konferansı",
+     "dogruSolda": false,
+     "tabela": "Mustafa Kemal'e",
+     "aciklama": "Başkomutanlık Kütahya-Eskişehir'den sonradır.",
+     "yanlisNeden": "Londra Konferansı I. İnönü sonrasıdır."
+    },
+    {
+     "id": "b3",
+     "olay": "\"Milletin makûs talihini de yendiniz\" telgrafı hangi savaştan sonradır?",
+     "soru": "",
      "dogru": "II. İnönü",
      "yanlis": "I. İnönü",
      "dogruSolda": true,
      "tabela": "II. İnönü",
-     "aciklama": "I. İnönü seçilir; bu telgraf II. İnönü'den sonra İsmet Paşa'ya çekildi.",
-     "yanlisNeden": "İkiz zafer: İlk İnönü ile karıştırılır.",
-     "anlat": [
-      "**Genel bakış**\n\n2. **II. İnönü Savaşı (Zafer):** İtalya Anadolu'dan çekilme kararı almaya başladı; Mustafa Kemal İsmet Paşa'ya \"Siz orada yalnız düşmanı değil, milletin makûs talihini de yendiniz!\" telgrafını çekti."
-     ]
+     "aciklama": "Telgraf II. İnönü'den sonra çekildi.",
+     "yanlisNeden": "I. İnönü ilk zaferdir ama telgraf II. İnönü'dendir."
     },
     {
-     "id": "q32",
-     "olay": "Mustafa Kemal'in \"Siz orada yalnız düşmanı değil, milletin makûs talihini de yendiniz!\" telgrafını çektiği savaş hangisidir?",
+     "id": "b4",
+     "olay": "Hangi savaştan sonra İtalya Anadolu'dan çekilmeye başladı?",
      "soru": "",
-     "dogru": "II. İnönü Savaşı",
-     "yanlis": "I. İnönü Savaşı",
-     "dogruSolda": true,
-     "tabela": "II. İnönü Savaşı",
-     "aciklama": "Bu telgraf II. İnönü Savaşı'ndan sonra İsmet Paşa'ya çekildi."
-    },
-    {
-     "id": "q04",
-     "olay": "TBMM, Mustafa Kemal'e mareşal rütbesi ve gazi unvanını aşağıdaki zaferlerden hangisinden sonra vermiştir?",
-     "soru": "",
-     "dogru": "Sakarya Meydan Muharebesi",
-     "yanlis": "Başkomutanlık Meydan Muharebesi",
-     "dogruSolda": true,
-     "tabela": "Sakarya Meydan Muharebesi",
-     "aciklama": "Başkomutanlık Meydan Muharebesi seçilir; gazilik ve mareşallik Sakarya'dan sonradır.",
-     "yanlisNeden": "Unvan karıştırıldı: \"Başkomutan\" ile karıştırılır.",
-     "anlat": [
-      "**Genel bakış**\n\n3. **Kütahya-Eskişehir Savaşları (Tek Yenilgi):** Ordu zayiat vermemek için Sakarya Nehri'nin doğusuna çekildi. Mustafa Kemal'e 3 aylığına Başkomutanlık yetkisi verildi ve ordunun ihtiyacını karşılamak için Tekâlif-i Millîye Emirleri yayımlandı.\n4. **Sakarya Meydan Muharebesi (Zafer):** 1683 Viyana'dan beri süren geri çekiliş bitti! Mustafa Kemal'e Gazilik ve Mareşallik verildi."
-     ]
-    },
-    {
-     "id": "q09",
-     "olay": "Sakarya Meydan Muharebesi öncesinde ordunun ihtiyaçlarını karşılamak amacıyla halktan malzeme toplanmasını sağlayan emirler hangisidir?",
-     "soru": "",
-     "dogru": "Tekâlif-i Millîye",
-     "yanlis": "Hıyanet-i Vataniye",
+     "dogru": "II. İnönü",
+     "yanlis": "Sakarya",
      "dogruSolda": false,
-     "tabela": "Tekâlif-i Millîye",
-     "aciklama": "Hıyanet-i Vataniye seçilir; malzeme toplatan, Sakarya öncesi yayımlanan Tekâlif-i Millîye emirleridir.",
-     "yanlisNeden": "Önlem tuzağı: İsyanlara karşıdır."
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Kurtuluş Savaşı Cepheleri ve Mudanya (3)",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q14",
-     "olay": "Kütahya-Eskişehir Muharebeleri'nin sonucu hangisidir?",
-     "soru": "",
-     "dogru": "Türk ordusu yenildi ve Sakarya'nın doğusuna çekildi",
-     "yanlis": "Yunan ordusu durduruldu",
-     "dogruSolda": false,
-     "tabela": "Genel bakış",
-     "aciklama": "\"Yunan ordusu durduruldu\" seçilir; o Sakarya'nın sonucudur. Kütahya-Eskişehir yenilgiyle sonuçlandı; ordu Sakarya'nın doğusuna çekildi.",
-     "yanlisNeden": "Sonraki savaşın sonucu: Sakarya'dır."
+     "tabela": "II. İnönü",
+     "aciklama": "İtalya II. İnönü'den sonra çekilme kararı aldı.",
+     "yanlisNeden": "Sakarya'da Fransa ile antlaşma oldu."
     },
     {
-     "id": "q17",
-     "olay": "Hangisi I. İnönü Muharebesi'nin sonuçları arasında yer almaz?",
-     "soru": "",
-     "dogru": "Mustafa Kemal'e mareşal rütbesi verilmesi",
-     "yanlis": "Teşkilat-ı Esasiye'nin kabul edilmesi",
-     "dogruSolda": false,
-     "tabela": "Genel bakış",
-     "aciklama": "Teşkilat-ı Esasiye'yi ilgisiz sanmak yaygındır; o I. İnönü'nün sonuçları arasındadır. Mareşal rütbesi ve gazi unvanı Sakarya'dan sonra verildi.",
-     "yanlisNeden": "Doğru bilgi: İlgisiz sanılır."
-    },
-    {
-     "id": "q18",
-     "olay": "Tekâlif-i Millîye Emirleriyle ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Kütahya-Eskişehir Muharebeleri'nden sonra, Sakarya'dan önce Başkomutanlık yetkisine dayanılarak yayımlanmıştır.",
-     "yanlis": "Sakarya'dan sonra TBMM tarafından kanun olarak çıkarılmıştır.",
-     "dogruSolda": true,
-     "tabela": "Genel bakış",
-     "aciklama": "\"Kanun\" ve \"Sakarya'dan sonra\" ifadeleri yanıltır. Tekâlif-i Millîye, Kütahya-Eskişehir yenilgisinden sonra Başkomutan Mustafa Kemal'in emirleriyle yayımlandı.",
-     "yanlisNeden": "İki öğe değiştirildi: Kanun değil emirdir, Sakarya'dan öncedir."
-    },
-    {
-     "id": "q24",
-     "olay": "Kurtuluş Savaşı'nın Batı Cephesi'nde alınan tek yenilgi hangisidir?",
+     "id": "b5",
+     "olay": "Kurtuluş Savaşı'nın Batı Cephesi'ndeki tek yenilgisi hangisidir?",
      "soru": "",
      "dogru": "Kütahya-Eskişehir",
-     "yanlis": "Sakarya",
+     "yanlis": "II. İnönü",
      "dogruSolda": true,
      "tabela": "Kütahya-Eskişehir",
-     "aciklama": "II. İnönü seçilir; o zaferdir. Temmuz 1921'deki Kütahya-Eskişehir Muharebeleri kaybedildi.",
-     "yanlisNeden": "Kayıp tuzağı: Kayıp büyüktür ama zaferdir."
+     "aciklama": "Tek yenilgi Kütahya-Eskişehir'dir.",
+     "yanlisNeden": "II. İnönü zaferdir."
     },
     {
-     "id": "q28",
-     "olay": "Mustafa Kemal'e Başkomutanlık yetkisinin verilmesi ve Tekâlif-i Millîye Emirleri'nin yayımlanması aşağıdaki savaşlardan hangisinden sonra gerçekleşmiştir?",
+     "id": "b6",
+     "olay": "Mustafa Kemal'e Başkomutanlık yetkisi ne kadar süreyle verildi?",
      "soru": "",
-     "dogru": "Kütahya-Eskişehir Savaşları",
+     "dogru": "3 ay",
+     "yanlis": "1 yıl",
+     "dogruSolda": false,
+     "tabela": "3 ay",
+     "aciklama": "Başkomutanlık 3 aylığına verildi.",
+     "yanlisNeden": "1 yıl yanlıştır."
+    },
+    {
+     "id": "b7",
+     "olay": "Ordunun ihtiyaçlarını halktan karşılamak için yayımlanan emirler hangisidir?",
+     "soru": "",
+     "dogru": "Tekâlif-i Millîye Emirleri",
+     "yanlis": "Hıyanet-i Vataniye Kanunu",
+     "dogruSolda": true,
+     "tabela": "Tekâlif-i Millîye Emirleri",
+     "aciklama": "Tekâlif-i Millîye ordunun ihtiyacı içindir.",
+     "yanlisNeden": "Hıyanet-i Vataniye ihaneti tanımlar."
+    },
+    {
+     "id": "b8",
+     "olay": "1683'ten beri süren geri çekilişi bitiren savaş hangisidir?",
+     "soru": "",
+     "dogru": "Sakarya",
+     "yanlis": "Büyük Taarruz",
+     "dogruSolda": false,
+     "tabela": "Sakarya",
+     "aciklama": "Sakarya geri çekilişi bitirdi.",
+     "yanlisNeden": "Büyük Taarruz son zaferdir."
+    },
+    {
+     "id": "b9",
+     "olay": "Mustafa Kemal'e Gazilik ve Mareşallik hangi savaştan sonra verildi?",
+     "soru": "",
+     "dogru": "Sakarya",
+     "yanlis": "Büyük Taarruz",
+     "dogruSolda": true,
+     "tabela": "Sakarya",
+     "aciklama": "Gazilik ve Mareşallik Sakarya sonrasıdır.",
+     "yanlisNeden": "Büyük Taarruz sonradır."
+    },
+    {
+     "id": "b10",
+     "olay": "Kütahya-Eskişehir yenilgisinden sonra ordu nereye çekildi?",
+     "soru": "",
+     "dogru": "Sakarya Nehri'nin doğusuna",
+     "yanlis": "İzmir'e",
+     "dogruSolda": true,
+     "tabela": "Sakarya Nehri'nin doğusuna",
+     "aciklama": "Ordu Sakarya'nın doğusuna çekildi.",
+     "yanlisNeden": "İzmir Yunan işgalindeydi."
+    },
+    {
+     "id": "b11",
+     "olay": "Afganistan Dostluk Antlaşması hangi savaşın sonuçlarındandır?",
+     "soru": "",
+     "dogru": "I. İnönü",
+     "yanlis": "Sakarya",
+     "dogruSolda": false,
+     "tabela": "I. İnönü",
+     "aciklama": "Afganistan Antlaşması I. İnönü sonrasıdır.",
+     "yanlisNeden": "Sakarya'dan sonra Ankara Antlaşması imzalandı."
+    }
+   ]
+  },
+  {
+   "id": "taarruz",
+   "ad": "Büyük Taarruz ve Mudanya yolu",
+   "alt": "26 Ağustos - 11 Ekim 1922",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "t1",
+     "olay": "Mustafa Kemal Büyük Taarruz'u nereden yönetti?",
+     "soru": "",
+     "dogru": "Kocatepe (Afyon)",
+     "yanlis": "Dumlupınar",
+     "dogruSolda": true,
+     "tabela": "Kocatepe (Afyon)",
+     "aciklama": "Taarruz Kocatepe'den yönetildi.",
+     "yanlisNeden": "Dumlupınar 30 Ağustos meydan muharebesinin yeridir.",
+     "anlat": [
+      "• **Büyük Taarruz:** **26 Ağustos 1922**'de başladı; Mustafa Kemal savaşı Afyon'daki **Kocatepe**'den yönetti.\n• **30 Ağustos**: **Dumlupınar**'da **Başkomutanlık Meydan Muharebesi**; **Zafer Bayramı**.\n• \"**Ordular! İlk hedefiniz Akdeniz'dir. İleri!**\"; Yunan ordusu **9 Eylül**'de **İzmir**'de denize döküldü.",
+      "**Mudanya Ateşkesi (11 Ekim 1922):** silahlı mücadele dönemi bitti; **İstanbul, Boğazlar ve Doğu Trakya savaşsız** kurtarıldı; Osmanlı **fiilen** sona erdi (**hukuken** sona eriş **1 Kasım 1922** saltanatın kaldırılmasıyla)."
+     ]
+    },
+    {
+     "id": "t2",
+     "olay": "Zafer Bayramı hangi muharebenin yıldönümüdür?",
+     "soru": "",
+     "dogru": "Başkomutanlık Meydan Muharebesi (30 Ağustos)",
      "yanlis": "Sakarya Meydan Muharebesi",
      "dogruSolda": false,
-     "tabela": "Kütahya-Eskişehir Savaşları",
-     "aciklama": "Tek yenilgi Kütahya-Eskişehir'dir; ordu Sakarya'nın doğusuna çekildi ve Başkomutanlık Kanunu çıktı."
+     "tabela": "Başkomutanlık Meydan",
+     "aciklama": "30 Ağustos Başkomutanlık Meydan Muharebesi'dir.",
+     "yanlisNeden": "Sakarya Eylül 1921'dedir."
     },
     {
-     "id": "q30",
-     "olay": "Sakarya Meydan Muharebesi'nden sonra Mustafa Kemal'e verilen unvan ve rütbe hangisidir?",
+     "id": "t3",
+     "olay": "Başkomutanlık Meydan Muharebesi nerede yapıldı?",
      "soru": "",
-     "dogru": "Gazilik ve Mareşallik",
-     "yanlis": "Başkomutanlık ve Paşalık",
+     "dogru": "Dumlupınar",
+     "yanlis": "Kocatepe",
      "dogruSolda": true,
-     "tabela": "Gazilik ve Mareşallik",
-     "aciklama": "Başkomutanlık Kütahya-Eskişehir'den sonra verildi; Sakarya'dan sonra Gazilik ve Mareşallik."
+     "tabela": "Dumlupınar",
+     "aciklama": "Muharebe Dumlupınar'dadır.",
+     "yanlisNeden": "Kocatepe yönetim yeridir."
     },
     {
-     "id": "q33",
-     "olay": "Büyük Taarruz ile ilgili hangisi yanlıştır?",
+     "id": "t4",
+     "olay": "Yunan ordusu hangi tarihte İzmir'de denize döküldü?",
      "soru": "",
-     "dogru": "Bu zaferle 1683'ten beri süren geri çekilme ilk kez durdurulmuştur.",
-     "yanlis": "Başkomutanlık Meydan Muharebesi 30 Ağustos'ta kazanılmıştır.",
-     "dogruSolda": false,
-     "tabela": "Genel bakış",
-     "aciklama": "Viyana'dan (1683) beri süren geri çekilişi bitiren savaş Sakarya Meydan Muharebesi'dir."
-    }
-   ]
-  },
-  {
-   "id": "y4",
-   "ad": "4. Kurtuluş Savaşı Cepheleri ve Mudanya (4)",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q35",
-     "olay": "Mustafa Kemal'e \"Gazi\" unvanı ve \"Mareşal\" rütbesinin verilmesi hangi zaferden sonra olmuştur?",
-     "soru": "",
-     "dogru": "Sakarya Meydan Muharebesi",
-     "yanlis": "Kütahya-Eskişehir",
-     "dogruSolda": false,
-     "tabela": "Sakarya Meydan Muharebesi",
-     "aciklama": "Sakarya Meydan Muharebesi'nden sonra TBMM Mustafa Kemal'e mareşal rütbesi ve gazi unvanı verdi."
-    },
-    {
-     "id": "q05",
-     "olay": "Kütahya-Eskişehir Muharebeleri'nden sonra TBMM, Başkomutanlık Kanunu'yla yetkilerini geçici olarak Mustafa Kemal'e devretmiştir.",
-     "soru": "Bu yetkilerin başlangıçta verildiği süre hangisidir?",
-     "dogru": "Üç ay",
-     "yanlis": "Savaş sonuna kadar",
-     "dogruSolda": false,
-     "tabela": "Üç ay",
-     "aciklama": "\"Savaş sonuna kadar\" seçilir; 5 Ağustos 1921 tarihli Başkomutanlık Kanunu ile yetkiler üç ay süreyle verildi, sonra uzatıldı.",
-     "yanlisNeden": "Uzatma tuzağı: Süre uzatıldığı için süresiz sanılır.",
-     "anlat": [
-      "**Genel bakış**\n\n5. **Büyük Taarruz ve Başkomutanlık Meydan Muharebesi (Zafer):** Taarruz **26 Ağustos 1922**'de başladı; Mustafa Kemal savaşı Afyon'daki **Kocatepe**'den yönetti. **30 Ağustos**'ta Dumlupınar'da Başkomutanlık Meydan Muharebesi kazanıldı; bu gün **Zafer Bayramı** olarak kutlanır. \"Ordular! İlk hedefiniz Akdeniz'dir. İleri!\" emrinden sonra Yunan ordusu **9 Eylül**'de İzmir'de denize döküldü."
-     ]
-    },
-    {
-     "id": "q06",
-     "olay": "\"Hatt-ı müdafaa yoktur, sath-ı müdafaa vardır. O satıh bütün vatandır.\"",
-     "soru": "Mustafa Kemal'in bu sözü aşağıdaki muharebelerden hangisiyle ilgilidir?",
-     "dogru": "Sakarya Meydan Muharebesi",
-     "yanlis": "I. İnönü Muharebesi",
-     "dogruSolda": true,
-     "tabela": "Sakarya Meydan Muharebesi",
-     "aciklama": "Büyük Taarruz seçilir; bu söz savunma savaşı olan Sakarya'ya aittir.",
-     "yanlisNeden": "Savunma tuzağı: İnönü de savunmadır ama söz Sakarya'dadır."
-    },
-    {
-     "id": "q11",
-     "olay": "I. Sakarya Meydan Muharebesi\nII. Başkomutanlık Kanunu'nun kabulü\nIII. Kütahya-Eskişehir Muharebeleri\nIV. Büyük Taarruz",
-     "soru": "Yukarıdaki olayların kronolojik sıralaması hangisinde doğru olarak verilmiştir?",
-     "dogru": "III - II - I - IV",
-     "yanlis": "II - III - I - IV",
-     "dogruSolda": false,
-     "tabela": "Genel bakış",
-     "aciklama": "Başkomutanlık Kanunu yenilgiden önce sanılır. Kütahya-Eskişehir (Temmuz 1921), Başkomutanlık Kanunu (Ağustos 1921), Sakarya (Ağustos-Eylül 1921), Büyük Taarruz (Ağustos 1922).",
-     "yanlisNeden": "İlk ikisi yer değiştirdi: En sık hata."
-    },
-    {
-     "id": "q15",
-     "olay": "\"Ordular! İlk hedefiniz Akdeniz'dir. İleri!\"",
-     "soru": "Mustafa Kemal'in verdiği bu emir aşağıdaki harekâtlardan hangisiyle ilgilidir?",
-     "dogru": "Büyük Taarruz",
-     "yanlis": "II. İnönü",
-     "dogruSolda": false,
-     "tabela": "Büyük Taarruz",
-     "aciklama": "Sakarya seçilir; bu emir 26-30 Ağustos 1922 Büyük Taarruz ve Başkomutanlık Meydan Muharebesi ile ilgilidir.",
-     "yanlisNeden": "Söz karıştırıldı: II. İnönü'nün sözü \"makûs talih\"tir."
-    },
-    {
-     "id": "q16",
-     "olay": "Büyük Taarruz'un ardından Yunan ordusunu takip eden Türk ordusu İzmir'e girmiştir.",
-     "soru": "İzmir aşağıdaki tarihlerin hangisinde kurtarılmıştır?",
      "dogru": "9 Eylül 1922",
-     "yanlis": "18 Eylül 1922",
-     "dogruSolda": true,
+     "yanlis": "30 Ağustos 1922",
+     "dogruSolda": false,
      "tabela": "9 Eylül 1922",
-     "aciklama": "30 Ağustos seçilir; o Başkomutanlık Meydan Muharebesi'dir. İzmir 9 Eylül 1922'de kurtarıldı.",
-     "yanlisNeden": "Yakın tarih: Batı Anadolu'nun tamamen temizlendiği tarih olarak anılır."
+     "aciklama": "İzmir 9 Eylül'de kurtuldu.",
+     "yanlisNeden": "30 Ağustos Dumlupınar'dır."
     },
     {
-     "id": "q25",
-     "olay": "Her yıl 30 Ağustos'ta Zafer Bayramı olarak kutlanan gelişme hangisidir?",
+     "id": "t5",
+     "olay": "\"Ordular! İlk hedefiniz Akdeniz'dir\" emri hangi savaştan sonra verildi?",
      "soru": "",
-     "dogru": "Başkomutanlık Meydan Muharebesi'nin kazanılması",
-     "yanlis": "Sakarya Meydan Muharebesi'nin kazanılması",
+     "dogru": "Başkomutanlık Meydan Muharebesi",
+     "yanlis": "II. İnönü",
      "dogruSolda": true,
-     "tabela": "Genel bakış",
-     "aciklama": "Büyük Taarruz'un başladığı gün seçilir. Taarruz 26 Ağustos 1922'de Kocatepe'den başladı; 30 Ağustos'ta Başkomutanlık Meydan Muharebesi kazanıldı, İzmir 9 Eylül'de kurtuldu.",
-     "yanlisNeden": "Önceki zafer: Sakarya 1921'dedir."
-    }
-   ]
-  },
-  {
-   "id": "y5",
-   "ad": "5. Kurtuluş Savaşı Cepheleri ve Mudanya (5)",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
+     "tabela": "Başkomutanlık Meydan",
+     "aciklama": "Emir 30 Ağustos'tan sonra verildi.",
+     "yanlisNeden": "II. İnönü'de taarruz yoktu."
+    },
     {
-     "id": "q07",
-     "olay": "Büyük Taarruz'dan sonra imzalanan ve Doğu Trakya ile İstanbul'un savaşmadan kurtarılmasını sağlayan antlaşma hangisidir?",
+     "id": "t6",
+     "olay": "İstanbul, Boğazlar ve Doğu Trakya'yı savaşsız kurtaran belge hangisidir?",
      "soru": "",
-     "dogru": "Mudanya Ateşkes Antlaşması",
-     "yanlis": "Lozan Barış Antlaşması",
+     "dogru": "Mudanya Ateşkesi",
+     "yanlis": "Lozan Antlaşması",
+     "dogruSolda": false,
+     "tabela": "Mudanya Ateşkesi",
+     "aciklama": "Mudanya bu bölgeleri savaşsız kurtardı.",
+     "yanlisNeden": "Lozan barış antlaşmasıdır."
+    },
+    {
+     "id": "t7",
+     "olay": "Osmanlı Devleti fiilen hangi olayla sona erdi?",
+     "soru": "",
+     "dogru": "Mudanya Ateşkesi",
+     "yanlis": "Saltanatın kaldırılması",
      "dogruSolda": true,
-     "tabela": "Mudanya Ateşkes Antlaşması",
-     "aciklama": "Lozan seçilir; Doğu Trakya ve İstanbul 11 Ekim 1922 Mudanya Ateşkesi ile savaşmadan kurtarıldı.",
-     "yanlisNeden": "Kesinleştirme tuzağı: Lozan bunu kesinleştirdi ama kurtaran Mudanya'dır.",
-     "anlat": [
-      "**Genel bakış**\n\n• **Mudanya Ateşkes Antlaşması (11 Ekim 1922):** Kurtuluş Savaşı'nın silahlı mücadele dönemi bitti; İstanbul, Boğazlar ve Doğu Trakya savaş yapılmadan kurtarıldı ve Osmanlı Devleti **fiilen** sona erdi (hukuken sona erişi **1 Kasım 1922'de** saltanatın kaldırılmasıyladır).\n• **Şehirlere verilen unvanlar:** Maraş'a **\"Kahraman\"**, Antep'e **\"Gazi\"**, Urfa'ya **\"Şanlı\"**."
-     ]
+     "tabela": "Mudanya Ateşkesi",
+     "aciklama": "Mudanya ile fiilen sona erdi.",
+     "yanlisNeden": "Saltanatın kalkması hukuki sonudur."
     },
     {
-     "id": "q13",
-     "olay": "Kurtuluş Savaşı'nda Güney Cephesi'nde Fransızlara ve Ermenilere karşı gösterdiği kahramanca direniş nedeniyle Antep'e aşağıdaki unvanlardan hangisi verilmiştir?",
+     "id": "t8",
+     "olay": "Osmanlı Devleti hukuken hangi olayla sona erdi?",
      "soru": "",
-     "dogru": "Gazi",
-     "yanlis": "Şanlı",
+     "dogru": "Saltanatın kaldırılması (1 Kasım 1922)",
+     "yanlis": "Mudanya Ateşkesi",
      "dogruSolda": false,
-     "tabela": "Gazi",
-     "aciklama": "Unvanlar karıştırılır; Maraş'a \"Kahraman\", Antep'e \"Gazi\", Urfa'ya \"Şanlı\" verildi.",
-     "yanlisNeden": "Şehir karıştırıldı: Urfa'nın unvanıdır."
+     "tabela": "Saltanatın kaldırılması (1",
+     "aciklama": "Hukuki son saltanatın kaldırılmasıdır.",
+     "yanlisNeden": "Mudanya fiilî sondur."
     },
     {
-     "id": "q20",
-     "olay": "Kurtuluş Savaşı sırasında gösterdiği direniş nedeniyle unvan alan tek şehir hangisidir?",
+     "id": "t9",
+     "olay": "Büyük Taarruz hangi tarihte başladı?",
      "soru": "",
-     "dogru": "Antep",
-     "yanlis": "Maraş",
-     "dogruSolda": false,
-     "tabela": "Antep",
-     "aciklama": "Maraş \"Kahraman\" unvanını 1973'te, Urfa \"Şanlı\" unvanını 1984'te aldı. Antep ise 1921'de \"Gazi\" unvanını aldı.",
-     "yanlisNeden": "Zaman tuzağı: Unvanı çok sonra aldı."
-    },
-    {
-     "id": "q29",
-     "olay": "I. Silahlı mücadele dönemi sona ermiştir.\nII. İstanbul, Boğazlar ve Doğu Trakya savaşılmadan kurtarılmıştır.\nIII. Osmanlı Devleti hukuken sona ermiştir.",
-     "soru": "Mudanya Ateşkes Antlaşması ile ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
+     "dogru": "26 Ağustos 1922",
+     "yanlis": "30 Ağustos 1922",
      "dogruSolda": true,
-     "tabela": "Genel bakış",
-     "aciklama": "Mudanya ile Osmanlı fiilen, 1 Kasım 1922'de saltanatın kaldırılmasıyla hukuken sona erdi."
+     "tabela": "26 Ağustos 1922",
+     "aciklama": "Taarruz 26 Ağustos'ta başladı.",
+     "yanlisNeden": "30 Ağustos meydan muharebesidir."
     },
     {
-     "id": "q01",
-     "olay": "Doğu Cephesi'nde Ermenilere karşı kazanılan başarının ardından imzalanan ve TBMM'nin imzaladığı ilk uluslararası antlaşma olan antlaşma hangisidir?",
+     "id": "t10",
+     "olay": "Mudanya Ateşkesi hangi tarihte imzalandı?",
      "soru": "",
-     "dogru": "Gümrü Antlaşması",
-     "yanlis": "Ankara Antlaşması",
-     "dogruSolda": false,
-     "tabela": "Gümrü Antlaşması",
-     "aciklama": "Moskova seçilir; Moskova Mart 1921'dedir. İlk antlaşma 3 Aralık 1920'de Ermenilerle imzalanan Gümrü'dür.",
-     "yanlisNeden": "İtilaf tuzağı: İtilaf'tan ilk tanıma Ankara'dır.",
-     "anlat": [
-      "**Genel bakış**\n\n• **Doğu'da antlaşmalar:** **Gümrü** (Aralık 1920) yalnız Ermenistan ile. **Moskova Antlaşması** (16 Mart 1921) ile **Batum Gürcistan'a** bırakıldı; bu, **Misak-ı Millî'den verilen ilk tavizdir**. **Kars Antlaşması** (1921) Kafkas cumhuriyetleriyle imzalandı ve **doğu sınırını kesinleştirdi**."
-     ]
-    },
-    {
-     "id": "q19",
-     "olay": "Misak-ı Millî'den verilen ilk taviz hangisidir?",
-     "soru": "",
-     "dogru": "Batum'un Gürcistan'a bırakılması",
-     "yanlis": "Hatay'ın sınır dışında kalması",
-     "dogruSolda": false,
-     "tabela": "Genel bakış",
-     "aciklama": "Hatay ve Musul daha sonradır. İlk taviz 16 Mart 1921 Moskova Antlaşması ile Batum'dur.",
-     "yanlisNeden": "Sonraki taviz: Ankara Antlaşması 1921 sonu."
-    },
-    {
-     "id": "q23",
-     "olay": "Türkiye'nin doğu sınırını kesinleştiren ve Kafkas cumhuriyetleriyle imzalanan antlaşma hangisidir?",
-     "soru": "",
-     "dogru": "Kars",
-     "yanlis": "Gümrü",
-     "dogruSolda": false,
-     "tabela": "Kars",
-     "aciklama": "Gümrü de doğu cephesinin antlaşmasıdır ama yalnız Ermenistan ile imzalandı. Doğu sınırını kesinleştiren Kars Antlaşması'dır (1921).",
-     "yanlisNeden": "Taraf daraltıldı: Yalnız Ermenistan ile."
+     "dogru": "11 Ekim 1922",
+     "yanlis": "1 Kasım 1922",
+     "dogruSolda": true,
+     "tabela": "11 Ekim 1922",
+     "aciklama": "Mudanya 11 Ekim 1922'dir.",
+     "yanlisNeden": "1 Kasım saltanatın kaldırılmasıdır."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Hangi sıralama doğrudur?",
+   "soru": "",
+   "dogru": "I. İnönü, II. İnönü, Kütahya-Eskişehir, Sakarya, Büyük Taarruz",
+   "yanlis": "II. İnönü, I. İnönü, Sakarya, Kütahya-Eskişehir, Büyük Taarruz",
+   "dogruSolda": false,
+   "tabela": "I. İnönü, II. İnönü",
+   "aciklama": "Batı Cephesi savaşları bu sıradadır.",
+   "yanlisNeden": "Kütahya-Eskişehir Sakarya'dan öncedir."
+  },
+  {
+   "id": "e2",
+   "olay": "Bir öğretmen \"Bu antlaşmayla bir İtilaf Devleti TBMM'yi tanıdı\" dedi.",
+   "soru": "Hangisidir?",
+   "dogru": "1921 Ankara Antlaşması (Fransa)",
+   "yanlis": "Moskova Antlaşması",
+   "dogruSolda": true,
+   "tabela": "1921 Ankara Antlaşması",
+   "aciklama": "Fransa ilk tanıyan İtilaf Devleti'dir.",
+   "yanlisNeden": "Rusya İtilaf'tan çekilmişti."
+  },
+  {
+   "id": "e3",
+   "olay": "Hangisi Kurtuluş Savaşı'nda Misak-ı Millî'den taviz verilen yerlerden biridir?",
+   "soru": "",
+   "dogru": "Batum",
+   "yanlis": "Kars",
+   "dogruSolda": false,
+   "tabela": "Batum",
+   "aciklama": "Batum Gürcistan'a bırakıldı.",
+   "yanlisNeden": "Kars sınırlarımız içinde kaldı."
+  },
+  {
+   "id": "e4",
+   "olay": "Kuva-yı Millîye'nin yerine kurulan ordu hangi savaşta ilk zaferini kazandı?",
+   "soru": "",
+   "dogru": "I. İnönü",
+   "yanlis": "Sakarya",
+   "dogruSolda": true,
+   "tabela": "I. İnönü",
+   "aciklama": "Düzenli ordunun ilk zaferi I. İnönü'dür.",
+   "yanlisNeden": "Sakarya sonradır."
+  },
+  {
+   "id": "e5",
+   "olay": "Hangi antlaşma cephe kapatmamış, doğudaki sınırı kesinleştirmiştir?",
+   "soru": "",
+   "dogru": "Kars",
+   "yanlis": "Gümrü",
+   "dogruSolda": false,
+   "tabela": "Kars",
+   "aciklama": "Kars doğu sınırını kesinleştirdi.",
+   "yanlisNeden": "Gümrü Doğu Cephesi'ni kapattı."
+  },
+  {
+   "id": "e6",
+   "olay": "Hangisi Büyük Taarruz'un sonucu değildir?",
+   "soru": "",
+   "dogru": "Mustafa Kemal'e Gazilik verilmesi",
+   "yanlis": "Mudanya Ateşkesi",
+   "dogruSolda": true,
+   "tabela": "Mustafa Kemal'e Gazilik",
+   "aciklama": "Gazilik Sakarya'dan sonradır.",
+   "yanlisNeden": "Mudanya Büyük Taarruz'un sonucudur."
+  }
+ ]
 }

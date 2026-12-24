@@ -1,231 +1,703 @@
 {
  "konu": "ink-b14",
  "ad": "Soğuk Savaş'tan Bugüne Türkiye (1950 Sonrası)",
- "alt": "10 anlatım, 17 çatal.",
+ "alt": "Soğuk Savaş ve sonrası: iki kutuplu dünya, Türkiye'nin dış politikası, Kıbrıs, darbeler, ekonomi ve kültür.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. İki Kutuplu Dünya",
-   "alt": "Türkiye'nin Dış Politikası, Kıbrıs",
+   "id": "kisa",
+   "ad": "Kısa yol: Batı bloku, darbeler, Kıbrıs",
+   "alt": "1950'den bugüne",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q08",
-     "olay": "Hangisi Doğu Bloku'nun ekonomik iş birliği örgütüdür?",
+     "id": "k1",
+     "olay": "Soğuk Savaş'ta Türkiye hangi blokta yer aldı?",
      "soru": "",
-     "dogru": "COMECON",
-     "yanlis": "CENTO",
-     "dogruSolda": true,
-     "tabela": "COMECON",
-     "aciklama": "Varşova Paktı da Doğu Bloku'ndandır ama askerîdir. Ekonomik örgüt COMECON'dur.",
-     "yanlisNeden": "Blok yanlış: Batı yanlısı bölgesel pakt.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Soğuk Savaş'ta Türkiye Batı blokunda yer aldı; içeride demokrasi darbelerle kesildi, dışarıda en büyük konu Kıbrıs oldu.",
-      "**İki Kutuplu Dünya**\n\n• Önder: **ABD**: Önder: **SSCB**\n• Askerî: **NATO** (1949): Askerî: **Varşova Paktı** (1955)\n• **Ekonomik: Marshall Planı, OEEC**: Ekonomik: **COMECON** (1949)\n• **Bağlantısızlar:** İki bloka da girmeyenler; temeli **1955 Bandung Konferansı**.\n• Soğuk Savaş, **Berlin Duvarı**'nın yıkılması (1989) ve **SSCB'nin dağılmasıyla** (1991) bitti."
-     ]
-    },
-    {
-     "id": "q13",
-     "olay": "Soğuk Savaş'ın sona ermesiyle ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "SSCB'nin 1991'de dağılmasıyla sona ermiştir",
-     "yanlis": "Varşova Paktının kurulmasıyla sona ermiştir",
-     "dogruSolda": true,
-     "tabela": "İki Kutuplu Dünya",
-     "aciklama": "Berlin Duvarı 1989'da yıkıldı, SSCB 1991'de dağıldı ve iki kutuplu düzen sona erdi.",
-     "yanlisNeden": "Tersine çevrildi: Pakt kutuplaşmayı artırdı."
-    },
-    {
-     "id": "q01",
-     "olay": "Türkiye'nin NATO'ya üye olduğu yıl ve birlikte üye olduğu ülke hangisinde doğru verilmiştir?",
-     "soru": "",
-     "dogru": "1952 – Yunanistan",
-     "yanlis": "1950 – Güney Kore",
-     "dogruSolda": true,
-     "tabela": "1952 – Yunanistan",
-     "aciklama": "NATO'nun kuruluş yılı (1949) seçilir. Türkiye 18 Şubat 1952'de Yunanistan ile birlikte üye oldu.",
-     "yanlisNeden": "Olay karıştırıldı: 1950 Kore Savaşı'nın başlangıcıdır.",
-     "anlat": [
-      "**Türkiye'nin Dış Politikası**\n\n• **Kore Savaşı** (1950-1953): Türkiye BM çağrısıyla asker gönderdi; **Kunuri** çarpışmaları\n• **NATO üyeliği** (18 Şubat 1952): Yunanistan ile **birlikte** üye olundu\n• **Balkan Paktı** (1953-1954): Türkiye, Yunanistan, **Yugoslavya**\n• **Bağdat Paktı** (1955): Türkiye, Irak, İran, Pakistan, İngiltere; Irak ayrılınca adı **CENTO** oldu (1959)\n• **Ankara Antlaşması** (12 Eylül 1963): Avrupa Ekonomik Topluluğu ile **ortaklık**"
-     ]
-    },
-    {
-     "id": "q06",
-     "olay": "Irak'ın ayrılmasından sonra adı CENTO olarak değiştirilen örgüt hangisidir?",
-     "soru": "",
-     "dogru": "Bağdat Paktı",
-     "yanlis": "Balkan Paktı",
+     "dogru": "Batı bloku",
+     "yanlis": "Bağlantısızlar",
      "dogruSolda": false,
-     "tabela": "Bağdat Paktı",
-     "aciklama": "Irak iki paktta da olduğu için Sadabat seçilir. Sadabat 1937'dedir; CENTO'ya dönüşen 1955 Bağdat Paktı'dır.",
-     "yanlisNeden": "Üye karıştırıldı: Irak yoktu."
-    },
-    {
-     "id": "q12",
-     "olay": "Türkiye, Yunanistan ve Yugoslavya arasında 1953-1954 yıllarında kurulan iş birliğinin, 1934 Balkan Antantı'ndan farkı hangisidir?",
-     "soru": "",
-     "dogru": "Romanya'nın yer almaması",
-     "yanlis": "Yunanistan'ın yer almaması",
-     "dogruSolda": false,
-     "tabela": "Romanya'nın yer almaması",
-     "aciklama": "Balkan Antantı'nda Türkiye, Yunanistan, Yugoslavya ve Romanya vardı. 1950'lerdeki Balkan Paktı'nda Romanya yoktur, çünkü Doğu Bloku'ndaydı.",
-     "yanlisNeden": "Yanlış: Yunanistan ikisinde de vardır."
-    },
-    {
-     "id": "q14",
-     "olay": "Türk askerinin Kunuri çarpışmalarıyla anıldığı savaş hangisidir?",
-     "soru": "",
-     "dogru": "Kore Savaşı",
-     "yanlis": "Bosna Savaşı",
-     "dogruSolda": true,
-     "tabela": "Kore Savaşı",
-     "aciklama": "Yurt dışı görev denince Kıbrıs ya da Bosna seçilir. Kunuri, 1950'de Kore'dedir; Türkiye BM çağrısıyla asker göndermiştir."
-    },
-    {
-     "id": "q16",
-     "olay": "SSCB'nin dağılmasıyla bağımsız olan Türk cumhuriyetleriyle iş birliğini geliştirmek için Türkiye'nin 1992'de kurduğu kuruluş hangisidir?",
-     "soru": "",
-     "dogru": "TİKA",
-     "yanlis": "DPT",
-     "dogruSolda": true,
-     "tabela": "TİKA",
-     "aciklama": "Türk İşbirliği ve Koordinasyon Ajansı (TİKA) 1992'de, bağımsızlığını kazanan Türk cumhuriyetlerine destek için kuruldu. TÜBİTAK 1963, TRT 1964 tarihlidir.",
+     "tabela": "Batı bloku",
+     "aciklama": "Türkiye NATO ile Batı blokundadır.",
+     "yanlisNeden": "Bağlantısızlar iki bloka da girmeyenlerdir.",
      "anlat": [
-      "**Türkiye'nin Dış Politikası**\n\n• **SSCB dağılınca (1991)**: Türk cumhuriyetlerini **ilk tanıyan** devlet Türkiye; **TİKA** (1992)\n• **Avrupa Birliği**: 1987 başvuru, 1996 **Gümrük Birliği**, 1999 **adaylık**, 2005 müzakere\n• **Bosna Savaşı (1992-1995):** Türkiye uluslararası barış gücüne asker verdi; savaş **Dayton Antlaşması** ile bitti.\n• **Mavi Vatan:** Türkiye'nin Karadeniz, Ege ve Akdeniz'deki deniz yetki alanlarını anlatan kavram."
-     ]
-    },
-    {
-     "id": "q02",
-     "olay": "Türkiye'nin 20 Temmuz 1974'te Kıbrıs Barış Harekâtı'nı yaparken dayandığı hukuki hak hangisidir?",
-     "soru": "",
-     "dogru": "Garantörlük hakkı",
-     "yanlis": "Johnson Mektubu",
-     "dogruSolda": false,
-     "tabela": "Garantörlük hakkı",
-     "aciklama": "1959 Zürih ve Londra Antlaşmaları Türkiye, Yunanistan ve İngiltere'yi garantör yaptı; EOKA darbesi üzerine bu hak kullanıldı.",
-     "yanlisNeden": "Tersine çevrildi: Mektup müdahaleye karşıydı.",
-     "anlat": [
-      "**Kıbrıs**\n\n• **1959**: **Zürih ve Londra** Antlaşmaları; Türkiye, Yunanistan, İngiltere **garantör**\n• **1960**: Kıbrıs Cumhuriyeti kuruldu\n• **1963**: **Kanlı Noel**: Türklere saldırılar\n• **1964**: **Johnson Mektubu**: ABD, müdahaleye karşı çıktı\n• **20 Temmuz 1974**: **Kıbrıs Barış Harekâtı**: EOKA darbesi üzerine, garantörlük hakkıyla\n• **1975**: Kıbrıs Türk Federe Devleti"
+      "Soğuk Savaş'ta Türkiye **Batı blokunda** yer aldı; içeride demokrasi **darbelerle** kesildi; dışarıda en büyük konu **Kıbrıs** oldu."
      ]
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Kıbrıs",
-   "alt": "Demokrasi ve Kesintileri, Ekonomi, Toplum, Kültür",
+   "id": "kutup",
+   "ad": "İki kutuplu dünya yolu",
+   "alt": "NATO ve Varşova",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q03",
-     "olay": "I. Kuzey Kıbrıs Türk Cumhuriyeti'nin ilanı\nII. Johnson Mektubu\nIII. Zürih ve Londra Antlaşmaları\nIV. Kıbrıs Barış Harekâtı",
-     "soru": "Bu gelişmelerin kronolojik sıralanışı hangisidir?",
-     "dogru": "III – II – IV – I",
-     "yanlis": "II – III – IV – I",
-     "dogruSolda": false,
-     "tabela": "Kıbrıs",
-     "aciklama": "1959 antlaşmalar, 1964 mektup, 1974 harekât, 1983 KKTC.",
-     "yanlisNeden": "Mektup antlaşmadan önceye konmuş."
-    },
-    {
-     "id": "q15",
-     "olay": "ABD Başkanı'nın 1964'te Türkiye'ye gönderdiği ve Kıbrıs'a müdahaleye karşı çıktığı belge hangisidir?",
+     "id": "p1",
+     "olay": "Doğu Bloku'nun askerî örgütü hangisidir?",
      "soru": "",
-     "dogru": "Johnson Mektubu",
-     "yanlis": "Truman Doktrini",
-     "dogruSolda": false,
-     "tabela": "Johnson Mektubu",
-     "aciklama": "Şıkların hepsi ABD ile ilgilidir; dönemi ayırt et. 1964'te Kıbrıs için gönderilen belge Johnson Mektubu'dur."
+     "dogru": "Varşova Paktı (1955)",
+     "yanlis": "COMECON",
+     "dogruSolda": true,
+     "tabela": "Varşova Paktı (1955)",
+     "aciklama": "Varşova Paktı askerîdir.",
+     "yanlisNeden": "COMECON ekonomiktir.",
+     "anlat": [
+      "• **Batı Bloku:** önder **ABD**; askerî **NATO (1949)**; ekonomik **Marshall Planı, OEEC**.\n• **Doğu Bloku:** önder **SSCB**; askerî **Varşova Paktı (1955)**; ekonomik **COMECON (1949)**.\n• **Bağlantısızlar:** iki bloka da girmeyenler; temeli **1955 Bandung Konferansı**.\n• Soğuk Savaş, **Berlin Duvarı**'nın yıkılması (**1989**) ve **SSCB'nin dağılması** (**1991**) ile bitti."
+     ]
     },
     {
-     "id": "q17",
-     "olay": "1959 Zürih ve Londra Antlaşmalarına göre Kıbrıs'ın garantörü olan üç devlet hangisidir?",
+     "id": "p2",
+     "olay": "Doğu Bloku'nun ekonomik örgütü hangisidir?",
+     "soru": "",
+     "dogru": "COMECON (1949)",
+     "yanlis": "Varşova Paktı",
+     "dogruSolda": false,
+     "tabela": "COMECON (1949)",
+     "aciklama": "COMECON ekonomik örgüttür.",
+     "yanlisNeden": "Varşova askerîdir."
+    },
+    {
+     "id": "p3",
+     "olay": "Bağlantısızlar hareketinin temeli hangi konferanstır?",
+     "soru": "",
+     "dogru": "Bandung (1955)",
+     "yanlis": "Yalta",
+     "dogruSolda": true,
+     "tabela": "Bandung (1955)",
+     "aciklama": "Bağlantısızlar Bandung'a dayanır.",
+     "yanlisNeden": "Yalta savaş sonu görüşmesidir."
+    },
+    {
+     "id": "p4",
+     "olay": "Soğuk Savaş hangi gelişmeyle sona erdi?",
+     "soru": "",
+     "dogru": "SSCB'nin dağılması (1991)",
+     "yanlis": "Kore Savaşı",
+     "dogruSolda": false,
+     "tabela": "SSCB'nin dağılması (1991)",
+     "aciklama": "Soğuk Savaş SSCB dağılınca bitti.",
+     "yanlisNeden": "Kore Savaşı Soğuk Savaş'ın içindedir."
+    },
+    {
+     "id": "p5",
+     "olay": "Berlin Duvarı hangi yılda yıkıldı?",
+     "soru": "",
+     "dogru": "1989",
+     "yanlis": "1991",
+     "dogruSolda": true,
+     "tabela": "1989",
+     "aciklama": "Duvar 1989'da yıkıldı.",
+     "yanlisNeden": "1991 SSCB'nin dağılışıdır."
+    },
+    {
+     "id": "p6",
+     "olay": "NATO hangi yılda kuruldu?",
+     "soru": "",
+     "dogru": "1949",
+     "yanlis": "1955",
+     "dogruSolda": false,
+     "tabela": "1949",
+     "aciklama": "NATO 1949'da kuruldu.",
+     "yanlisNeden": "1955 Varşova Paktı'dır."
+    },
+    {
+     "id": "p7",
+     "olay": "Batı Bloku'nun ekonomik araçları hangileridir?",
+     "soru": "",
+     "dogru": "Marshall Planı ve OEEC",
+     "yanlis": "COMECON",
+     "dogruSolda": true,
+     "tabela": "Marshall Planı ve OEEC",
+     "aciklama": "Batı'nın ekonomik aracı Marshall ve OEEC'dir.",
+     "yanlisNeden": "COMECON Doğu'nundur."
+    }
+   ]
+  },
+  {
+   "id": "dis",
+   "ad": "Türkiye'nin dış politikası yolu",
+   "alt": "Kore'den Avrupa Birliği'ne",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "d1",
+     "olay": "Türkiye Kore'ye kimin çağrısıyla asker gönderdi?",
+     "soru": "",
+     "dogru": "BM",
+     "yanlis": "NATO",
+     "dogruSolda": true,
+     "tabela": "BM",
+     "aciklama": "Kore'ye BM çağrısıyla gidildi.",
+     "yanlisNeden": "NATO üyeliği 1952'dedir.",
+     "anlat": [
+      "• **Kore Savaşı (1950-1953):** **BM çağrısıyla** asker gönderildi; **Kunuri** çarpışmaları.\n• **NATO üyeliği (18 Şubat 1952):** **Yunanistan ile birlikte**.\n• **Balkan Paktı (1953-1954):** Türkiye, Yunanistan, **Yugoslavya**.\n• **Bağdat Paktı (1955):** Türkiye, Irak, İran, Pakistan, İngiltere; **Irak ayrılınca** adı **CENTO** oldu (**1959**).\n• **Ankara Antlaşması (12 Eylül 1963):** **Avrupa Ekonomik Topluluğu** ile **ortaklık**.",
+      "• SSCB dağılınca (1991): **Türk cumhuriyetlerini ilk tanıyan** devlet Türkiye; **TİKA (1992)**.\n• **Avrupa Birliği:** **1987** başvuru, **1996 Gümrük Birliği**, **1999 adaylık**, **2005** müzakere.\n• **Bosna Savaşı (1992-1995):** Türkiye barış gücüne asker verdi; savaş **Dayton** ile bitti.\n• **Mavi Vatan:** Türkiye'nin **Karadeniz, Ege ve Akdeniz**'deki deniz yetki alanlarını anlatan kavram.\n\nSakın düşme: üç **Ankara Antlaşması** var: **1921 Fransa** (güney cephesi), **1926 Musul**, **1963 AET** ortaklığı."
+     ]
+    },
+    {
+     "id": "d2",
+     "olay": "Kore Savaşı'nda Türk askerinin adıyla anılan çarpışma hangisidir?",
+     "soru": "",
+     "dogru": "Kunuri",
+     "yanlis": "Dayton",
+     "dogruSolda": false,
+     "tabela": "Kunuri",
+     "aciklama": "Kunuri Kore'dedir.",
+     "yanlisNeden": "Dayton Bosna barışıdır."
+    },
+    {
+     "id": "d3",
+     "olay": "Türkiye NATO'ya kiminle birlikte üye oldu?",
+     "soru": "",
+     "dogru": "Yunanistan",
+     "yanlis": "İngiltere",
+     "dogruSolda": true,
+     "tabela": "Yunanistan",
+     "aciklama": "Türkiye ve Yunanistan birlikte girdi.",
+     "yanlisNeden": "İngiltere kurucu üyedir."
+    },
+    {
+     "id": "d4",
+     "olay": "Türkiye NATO'ya hangi tarihte üye oldu?",
+     "soru": "",
+     "dogru": "18 Şubat 1952",
+     "yanlis": "1949",
+     "dogruSolda": false,
+     "tabela": "18 Şubat 1952",
+     "aciklama": "Üyelik 1952'dir.",
+     "yanlisNeden": "1949 NATO'nun kuruluşudur."
+    },
+    {
+     "id": "d5",
+     "olay": "Balkan Paktı'nın üyeleri kimlerdir?",
+     "soru": "",
+     "dogru": "Türkiye, Yunanistan, Yugoslavya",
+     "yanlis": "Türkiye, Yunanistan, Yugoslavya, Romanya",
+     "dogruSolda": true,
+     "tabela": "Türkiye, Yunanistan",
+     "aciklama": "1953-1954 Balkan Paktı üçlüdür.",
+     "yanlisNeden": "Romanya 1934 Balkan Antantı'ndadır."
+    },
+    {
+     "id": "d6",
+     "olay": "Bağdat Paktı'nın adı neden CENTO oldu?",
+     "soru": "",
+     "dogru": "Irak ayrıldığı için (1959)",
+     "yanlis": "İran ayrıldığı için",
+     "dogruSolda": false,
+     "tabela": "Irak ayrıldığı için (1959)",
+     "aciklama": "Irak ayrılınca CENTO adını aldı.",
+     "yanlisNeden": "İran üye kaldı."
+    },
+    {
+     "id": "d7",
+     "olay": "1963 Ankara Antlaşması kiminle imzalandı?",
+     "soru": "",
+     "dogru": "Avrupa Ekonomik Topluluğu",
+     "yanlis": "Fransa",
+     "dogruSolda": true,
+     "tabela": "Avrupa Ekonomik Topluluğu",
+     "aciklama": "1963 AET ile ortaklıktır.",
+     "yanlisNeden": "Fransa ile olan 1921'dedir."
+    },
+    {
+     "id": "d8",
+     "olay": "Türk cumhuriyetlerini ilk tanıyan devlet hangisidir?",
+     "soru": "",
+     "dogru": "Türkiye",
+     "yanlis": "Rusya",
+     "dogruSolda": false,
+     "tabela": "Türkiye",
+     "aciklama": "Türkiye ilk tanıyan devlettir.",
+     "yanlisNeden": "Rusya SSCB'nin devamıdır."
+    },
+    {
+     "id": "d9",
+     "olay": "TİKA hangi yılda kuruldu?",
+     "soru": "",
+     "dogru": "1992",
+     "yanlis": "1987",
+     "dogruSolda": true,
+     "tabela": "1992",
+     "aciklama": "TİKA 1992'dir.",
+     "yanlisNeden": "1987 AB başvurusudur."
+    },
+    {
+     "id": "d10",
+     "olay": "Türkiye AB ile Gümrük Birliği'ne hangi yılda girdi?",
+     "soru": "",
+     "dogru": "1996",
+     "yanlis": "1999",
+     "dogruSolda": true,
+     "tabela": "1996",
+     "aciklama": "Gümrük Birliği 1996'dır.",
+     "yanlisNeden": "1999 adaylıktır."
+    },
+    {
+     "id": "d11",
+     "olay": "Türkiye'ye AB adaylığı hangi yılda verildi?",
+     "soru": "",
+     "dogru": "1999",
+     "yanlis": "2005",
+     "dogruSolda": false,
+     "tabela": "1999",
+     "aciklama": "Adaylık 1999'dur.",
+     "yanlisNeden": "2005 müzakerelerin başlangıcıdır."
+    },
+    {
+     "id": "d12",
+     "olay": "Bosna Savaşı'nı bitiren antlaşma hangisidir?",
+     "soru": "",
+     "dogru": "Dayton",
+     "yanlis": "Zürih",
+     "dogruSolda": true,
+     "tabela": "Dayton",
+     "aciklama": "Bosna Dayton ile bitti.",
+     "yanlisNeden": "Zürih Kıbrıs'tır."
+    },
+    {
+     "id": "d13",
+     "olay": "\"Mavi Vatan\" neyi anlatır?",
+     "soru": "",
+     "dogru": "Türkiye'nin denizlerdeki yetki alanlarını",
+     "yanlis": "Türkiye'nin göl ve akarsularını",
+     "dogruSolda": false,
+     "tabela": "Türkiye'nin denizlerdeki",
+     "aciklama": "Mavi Vatan deniz yetki alanlarıdır.",
+     "yanlisNeden": "Göl ve akarsular değildir."
+    },
+    {
+     "id": "d14",
+     "olay": "Türkiye AB'ye hangi yılda üyelik başvurusu yaptı?",
+     "soru": "",
+     "dogru": "1987",
+     "yanlis": "1963",
+     "dogruSolda": true,
+     "tabela": "1987",
+     "aciklama": "Başvuru 1987'dir.",
+     "yanlisNeden": "1963 AET ortaklık antlaşmasıdır."
+    },
+    {
+     "id": "d15",
+     "olay": "1926 Ankara Antlaşması hangi sorunu çözdü?",
+     "soru": "",
+     "dogru": "Musul",
+     "yanlis": "Güney Cephesi",
+     "dogruSolda": false,
+     "tabela": "Musul",
+     "aciklama": "1926 Musul antlaşmasıdır.",
+     "yanlisNeden": "Güney Cephesi 1921'de kapandı."
+    }
+   ]
+  },
+  {
+   "id": "kibris",
+   "ad": "Kıbrıs yolu",
+   "alt": "Garantörlükten KKTC'ye",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "c1",
+     "olay": "Kıbrıs'ta garantör devletler hangileridir?",
      "soru": "",
      "dogru": "Türkiye, Yunanistan, İngiltere",
-     "yanlis": "Yunanistan, İngiltere, İtalya",
-     "dogruSolda": true,
-     "tabela": "Kıbrıs",
-     "aciklama": "Johnson Mektubu yüzünden ABD garantör sanılır. Garantörler Türkiye, Yunanistan ve İngiltere'dir."
+     "yanlis": "Türkiye, Yunanistan, ABD",
+     "dogruSolda": false,
+     "tabela": "Türkiye, Yunanistan",
+     "aciklama": "Garantörler Türkiye, Yunanistan, İngiltere'dir.",
+     "yanlisNeden": "ABD garantör değildir.",
+     "anlat": [
+      "• **1959:** **Zürih ve Londra** Antlaşmaları; **Türkiye, Yunanistan, İngiltere garantör**.\n• **1960:** Kıbrıs Cumhuriyeti kuruldu.\n• **1963:** **Kanlı Noel**: Türklere saldırılar.\n• **1964:** **Johnson Mektubu**: ABD müdahaleye karşı çıktı.\n• **20 Temmuz 1974:** **Kıbrıs Barış Harekâtı**: **EOKA darbesi** üzerine, **garantörlük hakkıyla**.\n• **1975:** Kıbrıs Türk Federe Devleti.\n• **15 Kasım 1983:** **KKTC** ilan edildi; ilk Cumhurbaşkanı **Rauf Denktaş**."
+     ]
     },
     {
-     "id": "q04",
-     "olay": "Anayasa Mahkemesi, Cumhuriyet Senatosu ve Devlet Planlama Teşkilatı aşağıdaki anayasalardan hangisiyle anayasal kurum hâline gelmiştir?",
+     "id": "c2",
+     "olay": "Kıbrıs Cumhuriyeti'ni kuran antlaşmalar hangileridir?",
+     "soru": "",
+     "dogru": "Zürih ve Londra (1959)",
+     "yanlis": "Dayton",
+     "dogruSolda": true,
+     "tabela": "Zürih ve Londra (1959)",
+     "aciklama": "Zürih ve Londra Kıbrıs'ı kurdu.",
+     "yanlisNeden": "Dayton Bosna'dır."
+    },
+    {
+     "id": "c3",
+     "olay": "Kanlı Noel hangi yıldadır?",
+     "soru": "",
+     "dogru": "1963",
+     "yanlis": "1974",
+     "dogruSolda": false,
+     "tabela": "1963",
+     "aciklama": "Kanlı Noel 1963'tür.",
+     "yanlisNeden": "1974 Barış Harekâtı'dır."
+    },
+    {
+     "id": "c4",
+     "olay": "ABD'nin Türkiye'nin Kıbrıs'a müdahalesine karşı çıktığı belge hangisidir?",
+     "soru": "",
+     "dogru": "Johnson Mektubu (1964)",
+     "yanlis": "Truman Doktrini",
+     "dogruSolda": true,
+     "tabela": "Johnson Mektubu (1964)",
+     "aciklama": "Johnson Mektubu müdahaleye karşıdır.",
+     "yanlisNeden": "Truman 1947 yardımıdır."
+    },
+    {
+     "id": "c5",
+     "olay": "Kıbrıs Barış Harekâtı hangi olay üzerine yapıldı?",
+     "soru": "",
+     "dogru": "EOKA darbesi",
+     "yanlis": "Kanlı Noel",
+     "dogruSolda": false,
+     "tabela": "EOKA darbesi",
+     "aciklama": "Harekât EOKA darbesi üzerine yapıldı.",
+     "yanlisNeden": "Kanlı Noel 1963'tedir."
+    },
+    {
+     "id": "c6",
+     "olay": "Kıbrıs Barış Harekâtı hangi hakka dayandı?",
+     "soru": "",
+     "dogru": "Garantörlük hakkı",
+     "yanlis": "BM kararı",
+     "dogruSolda": true,
+     "tabela": "Garantörlük hakkı",
+     "aciklama": "Harekât garantörlük hakkıyla yapıldı.",
+     "yanlisNeden": "BM kararı yoktu."
+    },
+    {
+     "id": "c7",
+     "olay": "KKTC hangi tarihte ilan edildi?",
+     "soru": "",
+     "dogru": "15 Kasım 1983",
+     "yanlis": "1975",
+     "dogruSolda": false,
+     "tabela": "15 Kasım 1983",
+     "aciklama": "KKTC 15 Kasım 1983'tür.",
+     "yanlisNeden": "1975 Federe Devlet'tir."
+    },
+    {
+     "id": "c8",
+     "olay": "KKTC'nin ilk cumhurbaşkanı kimdir?",
+     "soru": "",
+     "dogru": "Rauf Denktaş",
+     "yanlis": "Fazıl Küçük",
+     "dogruSolda": true,
+     "tabela": "Rauf Denktaş",
+     "aciklama": "İlk cumhurbaşkanı Denktaş'tır.",
+     "yanlisNeden": "Fazıl Küçük 1960'ta cumhurbaşkanı yardımcısıydı."
+    },
+    {
+     "id": "c9",
+     "olay": "Kıbrıs Türk Federe Devleti hangi yılda kuruldu?",
+     "soru": "",
+     "dogru": "1975",
+     "yanlis": "1983",
+     "dogruSolda": false,
+     "tabela": "1975",
+     "aciklama": "Federe Devlet 1975'tir.",
+     "yanlisNeden": "1983 KKTC'dir."
+    },
+    {
+     "id": "c10",
+     "olay": "Kıbrıs Barış Harekâtı hangi tarihte başladı?",
+     "soru": "",
+     "dogru": "20 Temmuz 1974",
+     "yanlis": "15 Kasım 1983",
+     "dogruSolda": false,
+     "tabela": "20 Temmuz 1974",
+     "aciklama": "Harekât 20 Temmuz 1974'tür.",
+     "yanlisNeden": "1983 KKTC'dir."
+    }
+   ]
+  },
+  {
+   "id": "darbe",
+   "ad": "Demokrasi ve kesintileri yolu",
+   "alt": "1960'tan 2017'ye",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "z1",
+     "olay": "Anayasa Mahkemesi hangi anayasayla kuruldu?",
      "soru": "",
      "dogru": "1961 Anayasası",
-     "yanlis": "1921 Anayasası",
+     "yanlis": "1982 Anayasası",
      "dogruSolda": true,
      "tabela": "1961 Anayasası",
-     "aciklama": "Bugün yürürlükte olduğu için 1982 seçilir. Üçü de 1961 Anayasası'yla geldi; Senato 1982'de kaldırıldı.",
-     "yanlisNeden": "Dönem hatası: Savaş dönemi anayasasıdır.",
+     "aciklama": "Anayasa Mahkemesi 1961'le geldi.",
+     "yanlisNeden": "1982 sonradır.",
      "anlat": [
-      "**Kıbrıs**\n\n• **15 Kasım 1983**: **KKTC** ilan edildi; ilk Cumhurbaşkanı **Rauf Denktaş**",
-      "**Demokrasi ve Kesintileri**\n\n• **27 Mayıs 1960**: Olay: Askerî darbe; Sonuç: **1961 Anayasası**: Anayasa Mahkemesi, Cumhuriyet Senatosu, DPT\n• **12 Mart 1971**: Olay: **Muhtıra**; Sonuç: Hükûmet istifa etti, Meclis kapatılmadı\n• **12 Eylül 1980**: Olay: Askerî darbe; Sonuç: Meclis ve partiler kapatıldı; **1982 Anayasası**\n• **28 Şubat 1997**: Olay: MGK kararları; \"**postmodern darbe**\"; Sonuç: Hükûmet sonradan istifa etti"
+      "• **27 Mayıs 1960:** askerî darbe → **1961 Anayasası**: **Anayasa Mahkemesi, Cumhuriyet Senatosu, DPT**.\n• **12 Mart 1971:** **muhtıra** → hükûmet istifa etti, **Meclis kapatılmadı**.\n• **12 Eylül 1980:** askerî darbe → **Meclis ve partiler kapatıldı**; **1982 Anayasası**.\n• **28 Şubat 1997:** **MGK kararları**; \"**postmodern darbe**\"; hükûmet sonradan istifa etti.\n• **15 Temmuz 2016:** darbe girişimi; **halkın direnişiyle başarısız** oldu.\n• **16 Nisan 2017:** halkoylaması → **Cumhurbaşkanlığı hükûmet sistemi**."
      ]
     },
     {
-     "id": "q05",
-     "olay": "12 Mart 1971 ile 12 Eylül 1980 arasındaki temel fark hangisidir?",
+     "id": "z2",
+     "olay": "Cumhuriyet Senatosu hangi darbenin ardından kuruldu?",
      "soru": "",
-     "dogru": "1971 muhtıradır ve Meclis açık kalmıştır",
-     "yanlis": "1971'de Meclis kapatılmış, 1980'de açık kalmıştır",
+     "dogru": "27 Mayıs 1960",
+     "yanlis": "12 Eylül 1980",
+     "dogruSolda": false,
+     "tabela": "27 Mayıs 1960",
+     "aciklama": "Senato 1961 Anayasası'yladır.",
+     "yanlisNeden": "1980 Meclisi kapattı."
+    },
+    {
+     "id": "z3",
+     "olay": "Meclisin kapatılmadığı müdahale hangisidir?",
+     "soru": "",
+     "dogru": "12 Mart 1971 Muhtırası",
+     "yanlis": "12 Eylül 1980",
      "dogruSolda": true,
-     "tabela": "Demokrasi ve Kesintileri",
-     "aciklama": "1971'de muhtıra verildi, hükûmet istifa etti, Meclis kapatılmadı. 1980'de Meclis ve partiler kapatıldı, ardından 1982 Anayasası yapıldı.",
-     "yanlisNeden": "Yerleri değiştirilmiş."
+     "tabela": "12 Mart 1971 Muhtırası",
+     "aciklama": "1971'de Meclis kapatılmadı.",
+     "yanlisNeden": "1980'de Meclis kapatıldı."
     },
     {
-     "id": "q09",
-     "olay": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "id": "z4",
+     "olay": "1982 Anayasası hangi darbenin ardından yapıldı?",
      "soru": "",
-     "dogru": "28 Şubat 1997 – 1982 Anayasası",
-     "yanlis": "27 Mayıs 1960 – 1961 Anayasası",
+     "dogru": "12 Eylül 1980",
+     "yanlis": "27 Mayıs 1960",
      "dogruSolda": false,
-     "tabela": "Demokrasi ve Kesintileri",
-     "aciklama": "1982 Anayasası 12 Eylül 1980 darbesinin ardından yapıldı. 28 Şubat 1997, \"postmodern darbe\" diye anılır.",
-     "yanlisNeden": "Doğru eşleşme."
+     "tabela": "12 Eylül 1980",
+     "aciklama": "1982 Anayasası 12 Eylül'ün ardındandır.",
+     "yanlisNeden": "1960 1961 Anayasası'nı getirdi."
     },
     {
-     "id": "q10",
-     "olay": "Türkiye'de 24 Ocak 1980 kararlarının temel amacı hangisidir?",
+     "id": "z5",
+     "olay": "\"Postmodern darbe\" olarak anılan süreç hangisidir?",
      "soru": "",
-     "dogru": "Dışa açık serbest piyasa ekonomisine geçmek",
-     "yanlis": "İlk beş yıllık kalkınma planını hazırlamak",
-     "dogruSolda": false,
-     "tabela": "Ekonomi, Toplum, Kültür",
-     "aciklama": "1980 denince darbe akla gelir. 24 Ocak kararları ekonomiyle ilgilidir ve darbeden önce alındı.",
-     "yanlisNeden": "Dönem hatası: İlk plan 1963-1967'dir.",
-     "anlat": [
-      "**Demokrasi ve Kesintileri**\n\n• **15 Temmuz 2016**: Olay: Darbe girişimi; Sonuç: Halkın direnişiyle **başarısız** oldu\n• **16 Nisan 2017**: Olay: Halkoylaması; Sonuç: **Cumhurbaşkanlığı hükûmet sistemi**",
-      "**Ekonomi, Toplum, Kültür**\n\n• **1950'ler:** Tarımda makineleşme, karayolları, **köyden kente göç**. **1961** işçi anlaşmasıyla **Almanya'ya** işçi göçü.\n• **1960'lar:** **Planlı kalkınma**; ilk beş yıllık plan 1963-1967 (DPT). 1930'ların sanayi planlarıyla karıştırma.\n• **24 Ocak 1980 kararları:** Dışa açık, **serbest piyasa** ekonomisi."
-     ]
-    },
-    {
-     "id": "q11",
-     "olay": "1950'lerde Türkiye'de köyden kente göçü hızlandıran etkenler arasında hangisi gösterilir?",
-     "soru": "",
-     "dogru": "Tarımda makineleşme",
-     "yanlis": "Aşar vergisinin konulması",
-     "dogruSolda": false,
-     "tabela": "Tarımda makineleşme",
-     "aciklama": "Traktörün yaygınlaşması tarlada iş gücü ihtiyacını azalttı; karayollarının gelişmesi de kente ulaşımı kolaylaştırdı.",
-     "yanlisNeden": "Tersine çevrildi: Aşar 1925'te kaldırıldı."
-    },
-    {
-     "id": "q07",
-     "olay": "I. Fransa ile güney cephesinin kapanması\nII. İngiltere ile Musul sorununun çözülmesi\nIII. Avrupa Ekonomik Topluluğuna ortak üyelik",
-     "soru": "Yukarıdaki sonuçları doğuran üç \"Ankara Antlaşması\"nın yılları hangisinde sırasıyla verilmiştir?",
-     "dogru": "1921 – 1926 – 1963",
-     "yanlis": "1926 – 1921 – 1963",
+     "dogru": "28 Şubat 1997",
+     "yanlis": "12 Mart 1971",
      "dogruSolda": true,
-     "tabela": "1921 – 1926 – 1963",
-     "aciklama": "Üç antlaşmanın da adı aynıdır; konuya bak. 1921 Fransa, 1926 Musul, 1963 AET.",
-     "yanlisNeden": "İlk ikisi yer değiştirmiş.",
+     "tabela": "28 Şubat 1997",
+     "aciklama": "28 Şubat postmodern darbedir.",
+     "yanlisNeden": "12 Mart muhtıradır."
+    },
+    {
+     "id": "z6",
+     "olay": "15 Temmuz 2016 darbe girişimi nasıl başarısız oldu?",
+     "soru": "",
+     "dogru": "Halkın direnişiyle",
+     "yanlis": "Meclisin kapatılmasıyla",
+     "dogruSolda": false,
+     "tabela": "Halkın direnişiyle",
+     "aciklama": "Halk direnişi girişimi durdurdu.",
+     "yanlisNeden": "Meclis kapatılmadı."
+    },
+    {
+     "id": "z7",
+     "olay": "Cumhurbaşkanlığı hükûmet sistemi hangi halkoylamasıyla kabul edildi?",
+     "soru": "",
+     "dogru": "16 Nisan 2017",
+     "yanlis": "12 Eylül 2010",
+     "dogruSolda": true,
+     "tabela": "16 Nisan 2017",
+     "aciklama": "2017 halkoylaması sistemi getirdi.",
+     "yanlisNeden": "2010 başka bir anayasa değişikliğidir."
+    },
+    {
+     "id": "z8",
+     "olay": "DPT hangi anayasayla kuruldu?",
+     "soru": "",
+     "dogru": "1961 Anayasası",
+     "yanlis": "1982 Anayasası",
+     "dogruSolda": false,
+     "tabela": "1961 Anayasası",
+     "aciklama": "DPT 1961 Anayasası'yladır.",
+     "yanlisNeden": "1982 sonradır."
+    },
+    {
+     "id": "z9",
+     "olay": "Partilerin kapatıldığı darbe hangisidir?",
+     "soru": "",
+     "dogru": "12 Eylül 1980",
+     "yanlis": "28 Şubat 1997",
+     "dogruSolda": true,
+     "tabela": "12 Eylül 1980",
+     "aciklama": "12 Eylül'de partiler kapatıldı.",
+     "yanlisNeden": "28 Şubat'ta hükûmet sonradan istifa etti."
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "ad": "Ekonomi, toplum ve kültür yolu",
+   "alt": "Göçten Nobel'e",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "m1",
+     "olay": "Almanya'ya işçi göçünü başlatan anlaşma hangi yıldadır?",
+     "soru": "",
+     "dogru": "1961",
+     "yanlis": "1950",
+     "dogruSolda": false,
+     "tabela": "1961",
+     "aciklama": "Almanya ile işçi anlaşması 1961'dir.",
+     "yanlisNeden": "1950 DP iktidarıdır.",
      "anlat": [
-      "**Ekonomi, Toplum, Kültür**\n\n• **Bilim ve sanat:** TÜBİTAK (1963), TRT (1964), ilk televizyon yayını (1968), Türksat 1B (1994), **Orhan Pamuk** Nobel (2006), **Aziz Sancar** Nobel (2015).\nSakın düşme: Üç Ankara Antlaşması var. 1921 Fransa ile güney cephesi, 1926 İngiltere ile Musul, 1963 AET ile ortaklık."
+      "• **1950'ler:** tarımda **makineleşme**, **karayolları**, **köyden kente göç**. **1961** işçi anlaşmasıyla **Almanya'ya** işçi göçü.\n• **1960'lar:** **planlı kalkınma**; ilk beş yıllık plan **1963-1967 (DPT)**. 1930'ların **sanayi planlarıyla** karıştırma.\n• **24 Ocak 1980 kararları:** dışa açık, **serbest piyasa** ekonomisi.\n• **Bilim ve sanat:** **TÜBİTAK (1963)**, **TRT (1964)**, ilk televizyon yayını (**1968**), **Türksat 1B (1994)**, **Orhan Pamuk** Nobel (**2006**), **Aziz Sancar** Nobel (**2015**)."
      ]
+    },
+    {
+     "id": "m2",
+     "olay": "Planlı kalkınma döneminin ilk beş yıllık planı hangi yıllardadır?",
+     "soru": "",
+     "dogru": "1963-1967",
+     "yanlis": "1934-1938",
+     "dogruSolda": true,
+     "tabela": "1963-1967",
+     "aciklama": "DPT'nin ilk planı 1963-1967'dir.",
+     "yanlisNeden": "1934 ilk sanayi planıdır."
+    },
+    {
+     "id": "m3",
+     "olay": "Serbest piyasa ekonomisine geçişi başlatan kararlar hangisidir?",
+     "soru": "",
+     "dogru": "24 Ocak 1980 kararları",
+     "yanlis": "12 Eylül 1980",
+     "dogruSolda": false,
+     "tabela": "24 Ocak 1980 kararları",
+     "aciklama": "24 Ocak kararları ekonomiyi dışa açtı.",
+     "yanlisNeden": "12 Eylül darbedir."
+    },
+    {
+     "id": "m4",
+     "olay": "TÜBİTAK hangi yılda kuruldu?",
+     "soru": "",
+     "dogru": "1963",
+     "yanlis": "1964",
+     "dogruSolda": true,
+     "tabela": "1963",
+     "aciklama": "TÜBİTAK 1963'tür.",
+     "yanlisNeden": "1964 TRT'dir."
+    },
+    {
+     "id": "m5",
+     "olay": "İlk televizyon yayını hangi yılda yapıldı?",
+     "soru": "",
+     "dogru": "1968",
+     "yanlis": "1964",
+     "dogruSolda": false,
+     "tabela": "1968",
+     "aciklama": "İlk TV yayını 1968'dir.",
+     "yanlisNeden": "1964 TRT'nin kuruluşudur."
+    },
+    {
+     "id": "m6",
+     "olay": "Nobel ödülü alan Türk bilim insanı kimdir?",
+     "soru": "",
+     "dogru": "Aziz Sancar (2015)",
+     "yanlis": "Orhan Pamuk",
+     "dogruSolda": true,
+     "tabela": "Aziz Sancar (2015)",
+     "aciklama": "Aziz Sancar kimya Nobel'i aldı.",
+     "yanlisNeden": "Orhan Pamuk edebiyat Nobel'i aldı."
+    },
+    {
+     "id": "m7",
+     "olay": "Orhan Pamuk Nobel'i hangi yılda aldı?",
+     "soru": "",
+     "dogru": "2006",
+     "yanlis": "2015",
+     "dogruSolda": false,
+     "tabela": "2006",
+     "aciklama": "Pamuk 2006'da aldı.",
+     "yanlisNeden": "2015 Aziz Sancar'dır."
+    },
+    {
+     "id": "m8",
+     "olay": "1950'lerde hangi toplumsal değişim yaşandı?",
+     "soru": "",
+     "dogru": "Köyden kente göç",
+     "yanlis": "Harf İnkılabı",
+     "dogruSolda": true,
+     "tabela": "Köyden kente göç",
+     "aciklama": "1950'lerde köyden kente göç hızlandı.",
+     "yanlisNeden": "Harf İnkılabı 1928'dir."
+    },
+    {
+     "id": "m9",
+     "olay": "Türksat 1B hangi yılda fırlatıldı?",
+     "soru": "",
+     "dogru": "1994",
+     "yanlis": "1968",
+     "dogruSolda": false,
+     "tabela": "1994",
+     "aciklama": "Türksat 1B 1994'tür.",
+     "yanlisNeden": "1968 ilk TV yayınıdır."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Bir öğretmen \"Ankara Antlaşması Musul'u Irak'a bıraktı\" dedi.",
+   "soru": "Hangi Ankara Antlaşması?",
+   "dogru": "1926",
+   "yanlis": "1963",
+   "dogruSolda": false,
+   "tabela": "1926",
+   "aciklama": "Musul 1926 Ankara Antlaşması'dır.",
+   "yanlisNeden": "1963 AET ortaklığıdır."
+  },
+  {
+   "id": "e2",
+   "olay": "Hangi sıralama doğrudur?",
+   "soru": "",
+   "dogru": "Kore Savaşı, NATO üyeliği, Bağdat Paktı, Ankara Antlaşması (AET)",
+   "yanlis": "NATO üyeliği, Kore Savaşı, Ankara Antlaşması, Bağdat Paktı",
+   "dogruSolda": true,
+   "tabela": "Kore Savaşı, NATO üyeliği",
+   "aciklama": "1950, 1952, 1955, 1963.",
+   "yanlisNeden": "Kore NATO'dan öncedir."
+  },
+  {
+   "id": "e3",
+   "olay": "Hangi eşleştirme yanlıştır?",
+   "soru": "",
+   "dogru": "1961 Anayasası - Cumhurbaşkanlığı hükûmet sistemi",
+   "yanlis": "1961 Anayasası - Anayasa Mahkemesi",
+   "dogruSolda": false,
+   "tabela": "1961 Anayasası",
+   "aciklama": "Cumhurbaşkanlığı sistemi 2017'dir.",
+   "yanlisNeden": "Anayasa Mahkemesi 1961'dir."
+  },
+  {
+   "id": "e4",
+   "olay": "Hangisi Kıbrıs sorunuyla ilgili değildir?",
+   "soru": "",
+   "dogru": "Dayton Antlaşması",
+   "yanlis": "Johnson Mektubu",
+   "dogruSolda": true,
+   "tabela": "Dayton Antlaşması",
+   "aciklama": "Dayton Bosna'dır.",
+   "yanlisNeden": "Johnson Mektubu Kıbrıs'tır."
+  },
+  {
+   "id": "e5",
+   "olay": "Hangisi Soğuk Savaş döneminde Türkiye'nin Batı'ya bağlılığını gösterir?",
+   "soru": "",
+   "dogru": "NATO üyeliği",
+   "yanlis": "Bandung Konferansı",
+   "dogruSolda": false,
+   "tabela": "NATO üyeliği",
+   "aciklama": "NATO Batı blokudur.",
+   "yanlisNeden": "Bandung bağlantısızlardır."
+  },
+  {
+   "id": "e6",
+   "olay": "Hangi sıralama doğrudur?",
+   "soru": "",
+   "dogru": "Kanlı Noel, Johnson Mektubu, Barış Harekâtı, KKTC",
+   "yanlis": "Johnson Mektubu, Kanlı Noel, KKTC, Barış Harekâtı",
+   "dogruSolda": true,
+   "tabela": "Kanlı Noel, Johnson",
+   "aciklama": "1963, 1964, 1974, 1983.",
+   "yanlisNeden": "Kanlı Noel Johnson'dan öncedir."
+  }
+ ]
 }

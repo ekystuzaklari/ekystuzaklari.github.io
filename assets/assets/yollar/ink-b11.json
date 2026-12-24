@@ -1,314 +1,839 @@
 {
  "konu": "ink-b11",
  "ad": "İnkılap Zaman Çizelgesi: 1911-1939",
- "alt": "17 anlatım, 23 çatal.",
+ "alt": "İnkılap Tarihi tek çizgide: 1911'den 1939'a bütün olaylar ve en çok sorulan sıralar.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Bu bölüm neden var?",
-   "alt": "Büyük resim: beş dönem, Osmanlı'nın son savaşları (1911-1918)",
+   "id": "kisa",
+   "ad": "Kısa yol: beş dönem",
+   "alt": "Sırayı sorarlar",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q15",
-     "olay": "Millî Mücadele döneminde işgallere karşı ilk silahlı direniş aşağıdaki yerlerden hangisinde gösterilmiştir?",
+     "id": "k1",
+     "olay": "Millî Mücadele'nin hazırlık dönemi hangi yıllardır?",
      "soru": "",
-     "dogru": "Dörtyol",
-     "yanlis": "Maraş",
+     "dogru": "1919-1920",
+     "yanlis": "1920-1922",
      "dogruSolda": true,
-     "tabela": "Dörtyol",
-     "aciklama": "İlk silahlı direniş 19 Aralık 1918'de Dörtyol'da Fransızlara karşıdır.",
+     "tabela": "1919-1920",
+     "aciklama": "Hazırlık 1919-1920'dir.",
+     "yanlisNeden": "1920-1922 cepheler dönemidir.",
      "anlat": [
-      "**Bu bölüm neden var?**\n\nİnkılap Tarihi'nde sorular çoğu zaman **sırayı** sorar: \"Aşağıdaki gelişmelerin kronolojik sıralaması hangisidir?\" Bölümler konu konu ilerlediği için olayları tek bir çizgide görmek zorlaşır. Bu bölüm 1911'den 1939'a kadar bütün olayları **tek çizgide** verir. Her tablonun altındaki **Kendimi sına** ile tarihleri çalış.",
-      "**Büyük resim: beş dönem**\n\n• **Osmanlı'nın son savaşları**: **1911-1918**\n• **Millî Mücadele'nin hazırlığı**: **1919-1920**\n• **Cepheler ve zafer**: **1920-1922**\n• **Cumhuriyetin kuruluşu ve inkılaplar**: **1922-1934**\n• **Dış politika ve son yıllar**: **1932-1939**",
-      "**Osmanlı'nın son savaşları (1911-1918)**\n\n• **Trablusgarp Savaşı**: **1911-1912**\n• **Balkan Savaşları**: **1912-1913**\n• **I. Dünya Savaşı'nın başlaması**: **1914**\n• **Çanakkale Savaşları**: **1915**\n• **Mondros Ateşkes Antlaşması**: **30 Ekim 1918**\n• **İlk silahlı direniş: Dörtyol**: **19 Aralık 1918**"
+      "İnkılap Tarihi soruları çoğu zaman **sırayı** sorar. Bu bölüm 1911-1939'u **tek çizgide** verir.\n\n• Osmanlı'nın son savaşları: **1911-1918**\n• Millî Mücadele'nin hazırlığı: **1919-1920**\n• Cepheler ve zafer: **1920-1922**\n• Cumhuriyetin kuruluşu ve inkılaplar: **1922-1934**\n• Dış politika ve son yıllar: **1932-1939**"
      ]
     },
     {
-     "id": "q19",
-     "olay": "Hangisinde olaylar kronolojik sırayla verilmiştir?",
+     "id": "k2",
+     "olay": "Cumhuriyetin kuruluşu ve inkılaplar dönemi hangi yıllardır?",
      "soru": "",
-     "dogru": "Trablusgarp Savaşı – Balkan Savaşları – Mondros Ateşkesi",
-     "yanlis": "Mondros Ateşkesi – Trablusgarp Savaşı – Balkan Savaşları",
+     "dogru": "1922-1934",
+     "yanlis": "1911-1918",
      "dogruSolda": false,
-     "tabela": "Osmanlı'nın son savaşları",
-     "aciklama": "Trablusgarp 1911-1912, Balkan Savaşları 1912-1913, Mondros Ateşkesi 30 Ekim 1918'dir."
-    },
-    {
-     "id": "q01",
-     "olay": "Millî Mücadele'nin hazırlık döneminde önemli kongreler toplanmış, genelgeler yayımlanmıştır.",
-     "soru": "Aşağıdaki gelişmelerden hangisi diğerlerinden önce gerçekleşmiştir?",
-     "dogru": "Amasya Genelgesi",
-     "yanlis": "Amasya Görüşmeleri",
-     "dogruSolda": true,
-     "tabela": "Amasya Genelgesi",
-     "aciklama": "İki \"Amasya\" karıştırılır. Amasya Genelgesi 22 Haziran 1919'dadır; Erzurum Temmuz-Ağustos, Sivas Eylül, Amasya Görüşmeleri Ekim 1919, Misak-ı Millî Ocak 1920.",
-     "yanlisNeden": "Ad tuzağı: \"Amasya\" geçtiği için önce sanılır; Ekim 1919'dur.",
-     "anlat": [
-      "**1919: Hazırlık yılı**\n\n• **İzmir'in Yunanlılarca işgali**: **15 Mayıs 1919**\n• **Mustafa Kemal'in Samsun'a çıkışı**: **19 Mayıs 1919**\n• **Havza Genelgesi**: **Mayıs 1919**\n• **Amasya Genelgesi**: **22 Haziran 1919**\n• **Erzurum Kongresi**: **23 Temmuz - 7 Ağustos 1919**\n• **Sivas Kongresi**: **4 - 11 Eylül 1919**\n• **Amasya Görüşmeleri**: **Ekim 1919**\n• **Temsil Heyeti'nin Ankara'ya gelişi**: **27 Aralık 1919**"
-     ]
-    },
-    {
-     "id": "q14",
-     "olay": "Aşağıdaki olaylardan hangisi Mustafa Kemal'in Samsun'a çıkışından önce gerçekleşmiştir?",
-     "soru": "",
-     "dogru": "İzmir'in Yunanlılarca işgali",
-     "yanlis": "Amasya Görüşmeleri",
-     "dogruSolda": false,
-     "tabela": "İzmir'in Yunanlılarca işgali",
-     "aciklama": "İzmir 15 Mayıs, Samsun'a çıkış 19 Mayıs 1919'dur."
-    },
-    {
-     "id": "q17",
-     "olay": "Hangisinde olaylar kronolojik sırayla verilmiştir?",
-     "soru": "",
-     "dogru": "Havza Genelgesi – Amasya Genelgesi – Erzurum Kongresi – Sivas Kongresi",
-     "yanlis": "Havza Genelgesi – Erzurum Kongresi – Amasya Genelgesi – Sivas Kongresi",
-     "dogruSolda": false,
-     "tabela": "1919: Hazırlık yılı",
-     "aciklama": "Sıra Havza (Mayıs), Amasya (Haziran), Erzurum (Temmuz-Ağustos), Sivas (Eylül) şeklindedir."
-    },
-    {
-     "id": "q02",
-     "olay": "Aşağıdaki gelişmelerden hangisi 1921 yılında gerçekleşmemiştir?",
-     "soru": "",
-     "dogru": "Gümrü Antlaşması",
-     "yanlis": "Moskova Antlaşması",
-     "dogruSolda": false,
-     "tabela": "Gümrü Antlaşması",
-     "aciklama": "Gümrü Antlaşması 3 Aralık 1920'dedir; yıl sınırına yakın olduğu için 1921 sanılır.",
-     "yanlisNeden": "Doğru bilgi: Mart 1921.",
-     "anlat": [
-      "**1920: Meclis yılı**\n\n• **Hâkimiyet-i Millîye gazetesi**: **10 Ocak 1920**\n• **Misak-ı Millî'nin kabulü**: **28 Ocak 1920**\n• **İstanbul'un resmen işgali**: **16 Mart 1920**\n• **Anadolu Ajansı**: **6 Nisan 1920**\n• **TBMM'nin açılışı**: **23 Nisan 1920**\n• **Hıyanet-i Vataniye Kanunu**: **29 Nisan 1920**\n• **Sevr Antlaşması**: **10 Ağustos 1920**\n• **Gümrü Antlaşması**: **3 Aralık 1920**"
-     ]
-    },
-    {
-     "id": "q16",
-     "olay": "I. Amasya Genelgesi'nin yayımlanması\nII. Sivas Kongresi'nin toplanması\nIII. TBMM'nin açılması\nIV. Sevr Antlaşması'nın imzalanması",
-     "soru": "Yukarıdaki gelişmelerden hangileri 1919 yılında gerçekleşmiştir?",
-     "dogru": "I ve II",
-     "yanlis": "I ve IV",
-     "dogruSolda": false,
-     "tabela": "1920: Meclis yılı",
-     "aciklama": "TBMM'nin açılması ve Sevr 1920'dir."
-    },
-    {
-     "id": "q09",
-     "olay": "Aşağıdaki gelişmelerden hangisi Mudanya Ateşkes Antlaşması'ndan önce gerçekleşmiştir?",
-     "soru": "",
-     "dogru": "İzmir'in kurtuluşu",
-     "yanlis": "Saltanatın kaldırılması",
-     "dogruSolda": true,
-     "tabela": "İzmir'in kurtuluşu",
-     "aciklama": "Saltanatın kaldırılması önce sanılır. İzmir 9 Eylül 1922'de kurtarıldı, Mudanya 11 Ekim 1922'dir.",
-     "yanlisNeden": "Yakın tuzak: 1 Kasım 1922, sonradır.",
-     "anlat": [
-      "**1921: Savaş ve antlaşma yılı**\n\n• **I. İnönü Savaşı**: **6-10 Ocak 1921**\n• **Teşkilat-ı Esasiye Kanunu**: **20 Ocak 1921**\n• **Londra Konferansı**: **Şubat-Mart 1921**\n• **İstiklal Marşı'nın kabulü**: **12 Mart 1921**\n• **Moskova Antlaşması**: **16 Mart 1921**\n• **II. İnönü Savaşı**: **Mart-Nisan 1921**\n• **Kütahya-Eskişehir Savaşları**: **Temmuz 1921**\n• **Maarif Kongresi**: **16 Temmuz 1921**\n• **Başkomutanlık Kanunu**: **5 Ağustos 1921**",
-      "**1921: Savaş ve antlaşma yılı**\n\n• **Sakarya Meydan Muharebesi**: **23 Ağustos - 13 Eylül 1921**\n• **Kars Antlaşması**: **13 Ekim 1921**\n• **Ankara Antlaşması (Fransa)**: **20 Ekim 1921**",
-      "**1922: Zafer yılı**\n\n• **Büyük Taarruz**: **26 Ağustos 1922**\n• **Başkomutanlık Meydan Muharebesi**: **30 Ağustos 1922**\n• **İzmir'in kurtuluşu**: **9 Eylül 1922**\n• **Mudanya Ateşkes Antlaşması**: **11 Ekim 1922**\n• **Saltanatın kaldırılması**: **1 Kasım 1922**\n• **Lozan Konferansı'nın başlaması**: **20 Kasım 1922**"
-     ]
+     "tabela": "1922-1934",
+     "aciklama": "İnkılaplar 1922-1934'tür.",
+     "yanlisNeden": "1911-1918 Osmanlı'nın son savaşlarıdır."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. 1923-1925: Cumhuriyet ve ilk inkılaplar",
-   "alt": "1926-1930: Hukuk, harf, ekonomi, 1931-1939: Kurumlar ve dış politika",
+   "id": "son",
+   "ad": "1911-1919 yolu",
+   "alt": "Son savaşlar ve hazırlık",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q03",
-     "olay": "Aşağıdaki gelişmelerden hangisi Cumhuriyetin ilanından sonra gerçekleşmiştir?",
+     "id": "a1",
+     "olay": "Çanakkale Savaşları hangi yıldadır?",
      "soru": "",
-     "dogru": "Halifeliğin kaldırılması",
-     "yanlis": "Saltanatın kaldırılması",
+     "dogru": "1915",
+     "yanlis": "1914",
      "dogruSolda": true,
-     "tabela": "Halifeliğin kaldırılması",
-     "aciklama": "Ankara'nın başkent olması Cumhuriyetten sonra sanılır; 13 Ekim 1923'tür. Sonra olan halifeliğin kaldırılmasıdır (3 Mart 1924).",
-     "yanlisNeden": "Önce: Kasım 1922.",
+     "tabela": "1915",
+     "aciklama": "Çanakkale 1915'tir.",
+     "yanlisNeden": "1914 savaşın başlangıcıdır.",
      "anlat": [
-      "**1923-1925: Cumhuriyet ve ilk inkılaplar**\n\n• **İzmir İktisat Kongresi**: **17 Şubat - 4 Mart 1923**\n• **Lozan Antlaşması**: **24 Temmuz 1923**\n• **Halk Fırkası**: **9 Eylül 1923**\n• **Ankara'nın başkent olması**: **13 Ekim 1923**\n• **Cumhuriyetin ilanı**: **29 Ekim 1923**\n• **Halifeliğin kaldırılması, Tevhid-i Tedrisat**: **3 Mart 1924**\n• **1924 Anayasası**: **20 Nisan 1924**\n• **Terakkiperver Cumhuriyet Fırkası**: **17 Kasım 1924**\n• **Şeyh Sait İsyanı**: **Şubat 1925**"
+      "• Trablusgarp **1911-1912** · Balkan Savaşları **1912-1913** · I. Dünya Savaşı **1914** · Çanakkale **1915**\n• Mondros **30 Ekim 1918** · Dörtyol **19 Aralık 1918**",
+      "• İzmir'in işgali **15 Mayıs 1919** · Samsun **19 Mayıs 1919** · Havza **Mayıs 1919**\n• Amasya Genelgesi **22 Haziran** · Erzurum **23 Temmuz - 7 Ağustos** · Sivas **4-11 Eylül**\n• Amasya Görüşmeleri **Ekim 1919** · Temsil Heyeti Ankara'da **27 Aralık 1919**"
      ]
     },
     {
-     "id": "q21",
-     "olay": "Aşağıdaki inkılaplardan hangisi diğerlerinden daha önce gerçekleşmiştir?",
+     "id": "a2",
+     "olay": "İlk silahlı direniş (Dörtyol) hangi tarihtedir?",
      "soru": "",
-     "dogru": "Tevhid-i Tedrisat Kanunu",
-     "yanlis": "Soyadı Kanunu",
-     "dogruSolda": true,
-     "tabela": "Tevhid-i Tedrisat Kanunu",
-     "aciklama": "Tevhid-i Tedrisat 3 Mart 1924'tür. Medeni Kanun 1926, Harf İnkılabı 1928, Soyadı Kanunu ve kadınlara milletvekilliği hakkı 1934'tür."
-    },
-    {
-     "id": "q08",
-     "olay": "Hangisi 3 Mart 1924'te alınan kararlar arasında yer almaz?",
-     "soru": "",
-     "dogru": "Şapka Kanunu'nun kabulü",
-     "yanlis": "Tevhid-i Tedrisat Kanunu'nun kabulü",
-     "dogruSolda": true,
-     "tabela": "Şapka Kanunu'nun kabulü",
-     "aciklama": "Şapka Kanunu 25 Kasım 1925'tedir. Diğerleri 3 Mart 1924'te birlikte gerçekleşti.",
-     "yanlisNeden": "Doğru bilgi.",
-     "anlat": [
-      "**1923-1925: Cumhuriyet ve ilk inkılaplar**\n\n• **Aşar vergisinin kaldırılması**: **1925**\n• **Terakkiperver Fırka'nın kapatılması**: **5 Haziran 1925**\n• **Şapka Kanunu**: **25 Kasım 1925**\n• **Tekke, zaviye ve türbelerin kapatılması**: **30 Kasım 1925**\n• **Uluslararası saat ve takvim**: **26 Aralık 1925**"
-     ]
-    },
-    {
-     "id": "q13",
-     "olay": "Atatürk döneminde Türk dış politikasında önemli gelişmeler yaşanmıştır.",
-     "soru": "Aşağıdaki dış politika gelişmelerinden hangisi diğerlerinden önce gerçekleşmiştir?",
-     "dogru": "Milletler Cemiyeti'ne üyelik",
-     "yanlis": "Hatay'ın anavatana katılması",
+     "dogru": "19 Aralık 1918",
+     "yanlis": "15 Mayıs 1919",
      "dogruSolda": false,
-     "tabela": "Milletler Cemiyeti'ne üyelik",
-     "aciklama": "Balkan Antantı önce sanılır. Milletler Cemiyeti'ne üyelik 18 Temmuz 1932'dir; Balkan Antantı 1934, Montrö 1936, Sadabat 1937, Hatay 1939.",
-     "yanlisNeden": "Son sırada.",
-     "anlat": [
-      "**1926-1930: Hukuk, harf, ekonomi**\n\n• **Türk Medeni Kanunu'nun kabulü**: **17 Şubat 1926**\n• **Musul'u Irak'a bırakan Ankara Antlaşması**: **5 Haziran 1926**\n• **Kabotaj Kanunu**: **1926**\n• **Teşvik-i Sanayi Kanunu**: **1927**\n• **Nutuk**: **15-20 Ekim 1927**\n• **\"Devletin dini İslam'dır\" maddesinin çıkarılması**: **1928**\n• **Harf İnkılabı**: **1 Kasım 1928**\n• **Millet Mektepleri**: **1 Ocak 1929**\n• **Kadınlara belediye seçimlerinde hak**: **1930**",
-      "**1926-1930: Hukuk, harf, ekonomi**\n\n• **Serbest Cumhuriyet Fırkası**: **12 Ağustos - 17 Kasım 1930**\n• **Türk-Yunan Dostluk Antlaşması**: **30 Ekim 1930**\n• **Menemen Olayı**: **23 Aralık 1930**",
-      "**1931-1939: Kurumlar ve dış politika**\n\n• **Türk Tarih Kurumu (Türk Tarihi Tetkik Cemiyeti)**: **15 Nisan 1931**\n• **Halkevleri**: **19 Şubat 1932**\n• **Türk Dil Kurumu (Türk Dili Tetkik Cemiyeti)**: **12 Temmuz 1932**\n• **Milletler Cemiyeti'ne üyelik**: **18 Temmuz 1932**\n• **Üniversite reformu**: **1933**\n• **Kadınlara muhtarlık seçimlerinde hak**: **1933**\n• **Balkan Antantı**: **9 Şubat 1934**\n• **Soyadı Kanunu**: **21 Haziran 1934**"
-     ]
+     "tabela": "19 Aralık 1918",
+     "aciklama": "Dörtyol 19 Aralık 1918'dir.",
+     "yanlisNeden": "15 Mayıs İzmir'in işgalidir."
     },
     {
-     "id": "q10",
-     "olay": "Aşağıdaki gelişmelerden hangisi 1934 yılında gerçekleşmemiştir?",
+     "id": "a3",
+     "olay": "İzmir'in işgali ile Samsun'a çıkıştan hangisi önce?",
      "soru": "",
-     "dogru": "Montrö Boğazlar Sözleşmesi",
-     "yanlis": "Balkan Antantı",
+     "dogru": "İzmir'in işgali (15 Mayıs)",
+     "yanlis": "Samsun'a çıkış (19 Mayıs)",
      "dogruSolda": true,
-     "tabela": "Montrö Boğazlar Sözleşmesi",
-     "aciklama": "Balkan Antantı dış politika olduğu için ayrı sanılır; o 1934'tür. Montrö 20 Temmuz 1936'dır.",
-     "yanlisNeden": "Doğru bilgi: Dış politika olduğu için şüphe uyandırır.",
+     "tabela": "İzmir'in işgali (15 Mayıs)",
+     "aciklama": "İzmir dört gün önce işgal edildi.",
+     "yanlisNeden": "Samsun 19 Mayıs'tır."
+    },
+    {
+     "id": "a4",
+     "olay": "Temsil Heyeti Ankara'ya hangi tarihte geldi?",
+     "soru": "",
+     "dogru": "27 Aralık 1919",
+     "yanlis": "23 Nisan 1920",
+     "dogruSolda": false,
+     "tabela": "27 Aralık 1919",
+     "aciklama": "Heyet 27 Aralık 1919'da geldi.",
+     "yanlisNeden": "23 Nisan TBMM'nin açılışıdır."
+    },
+    {
+     "id": "a5",
+     "olay": "Amasya Görüşmeleri hangi aydadır?",
+     "soru": "",
+     "dogru": "Ekim 1919",
+     "yanlis": "Haziran 1919",
+     "dogruSolda": true,
+     "tabela": "Ekim 1919",
+     "aciklama": "Görüşmeler Ekim 1919'dadır.",
+     "yanlisNeden": "Haziran Amasya Genelgesi'dir."
+    },
+    {
+     "id": "a6",
+     "olay": "Mondros ile Dörtyol direnişinden hangisi önce?",
+     "soru": "",
+     "dogru": "Mondros (30 Ekim 1918)",
+     "yanlis": "Dörtyol (19 Aralık 1918)",
+     "dogruSolda": false,
+     "tabela": "Mondros (30 Ekim 1918)",
+     "aciklama": "Mondros önce imzalandı.",
+     "yanlisNeden": "Dörtyol Aralık'tadır."
+    },
+    {
+     "id": "a7",
+     "olay": "Sivas Kongresi hangi tarihlerdedir?",
+     "soru": "",
+     "dogru": "4-11 Eylül 1919",
+     "yanlis": "23 Temmuz - 7 Ağustos 1919",
+     "dogruSolda": true,
+     "tabela": "4-11 Eylül 1919",
+     "aciklama": "Sivas Eylül'dedir.",
+     "yanlisNeden": "Temmuz-Ağustos Erzurum'dur."
+    },
+    {
+     "id": "a8",
+     "olay": "Balkan Savaşları hangi yıllardadır?",
+     "soru": "",
+     "dogru": "1912-1913",
+     "yanlis": "1911-1912",
+     "dogruSolda": false,
+     "tabela": "1912-1913",
+     "aciklama": "Balkan Savaşları 1912-1913'tür.",
+     "yanlisNeden": "1911-1912 Trablusgarp'tır."
+    }
+   ]
+  },
+  {
+   "id": "y1920",
+   "ad": "1920 yolu",
+   "alt": "Meclis yılı",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "b1",
+     "olay": "Misak-ı Millî hangi tarihte kabul edildi?",
+     "soru": "",
+     "dogru": "28 Ocak 1920",
+     "yanlis": "16 Mart 1920",
+     "dogruSolda": false,
+     "tabela": "28 Ocak 1920",
+     "aciklama": "Misak-ı Millî 28 Ocak 1920'dir.",
+     "yanlisNeden": "16 Mart İstanbul'un işgalidir.",
      "anlat": [
-      "**1931-1939: Kurumlar ve dış politika**\n\n• **Lakap ve unvanların kaldırılması**: **26 Kasım 1934**\n• **Kadınlara milletvekili seçme ve seçilme hakkı**: **5 Aralık 1934**\n• **Montrö Boğazlar Sözleşmesi**: **20 Temmuz 1936**\n• **İlkelerin anayasaya girmesi**: **5 Şubat 1937**\n• **Sadabat Paktı**: **8 Temmuz 1937**\n• **Atatürk'ün vefatı**: **10 Kasım 1938**\n• **Hatay'ın anavatana katılması**: **1939**"
+      "• Hâkimiyet-i Millîye **10 Ocak** · Misak-ı Millî **28 Ocak** · İstanbul'un işgali **16 Mart**\n• Anadolu Ajansı **6 Nisan** · TBMM **23 Nisan** · Hıyanet-i Vataniye **29 Nisan**\n• Sevr **10 Ağustos** · Gümrü **3 Aralık 1920**"
      ]
     },
     {
-     "id": "q12",
-     "olay": "Atatürk ilkeleri aşağıdaki tarihlerin hangisinde Anayasa'ya girmiştir?",
+     "id": "b2",
+     "olay": "Anadolu Ajansı ile TBMM'den hangisi önce?",
      "soru": "",
-     "dogru": "5 Şubat 1937",
+     "dogru": "Anadolu Ajansı (6 Nisan)",
+     "yanlis": "TBMM (23 Nisan)",
+     "dogruSolda": true,
+     "tabela": "Anadolu Ajansı (6 Nisan)",
+     "aciklama": "Ajans meclisten önce kuruldu.",
+     "yanlisNeden": "TBMM 23 Nisan'dadır."
+    },
+    {
+     "id": "b3",
+     "olay": "Hâkimiyet-i Millîye ile Misak-ı Millî'den hangisi önce?",
+     "soru": "",
+     "dogru": "Hâkimiyet-i Millîye (10 Ocak)",
+     "yanlis": "Misak-ı Millî (28 Ocak)",
+     "dogruSolda": false,
+     "tabela": "Hâkimiyet-i Millîye (10",
+     "aciklama": "Gazete Misak-ı Millî'den önce çıktı.",
+     "yanlisNeden": "Misak-ı Millî 28 Ocak'tadır."
+    },
+    {
+     "id": "b4",
+     "olay": "Gümrü Antlaşması hangi tarihtedir?",
+     "soru": "",
+     "dogru": "3 Aralık 1920",
+     "yanlis": "10 Ağustos 1920",
+     "dogruSolda": true,
+     "tabela": "3 Aralık 1920",
+     "aciklama": "Gümrü 3 Aralık 1920'dir.",
+     "yanlisNeden": "10 Ağustos Sevr'dir."
+    },
+    {
+     "id": "b5",
+     "olay": "Hangi sıralama doğrudur?",
+     "soru": "",
+     "dogru": "İstanbul'un işgali, TBMM, Sevr, Gümrü",
+     "yanlis": "TBMM, İstanbul'un işgali, Gümrü, Sevr",
+     "dogruSolda": false,
+     "tabela": "İstanbul'un işgali, TBMM",
+     "aciklama": "16 Mart, 23 Nisan, 10 Ağustos, 3 Aralık.",
+     "yanlisNeden": "İşgal TBMM'den öncedir."
+    },
+    {
+     "id": "b6",
+     "olay": "Hıyanet-i Vataniye Kanunu TBMM'nin açılışından ne kadar sonradır?",
+     "soru": "",
+     "dogru": "Altı gün (29 Nisan)",
+     "yanlis": "Altı ay",
+     "dogruSolda": true,
+     "tabela": "Altı gün (29 Nisan)",
+     "aciklama": "23 Nisan'dan altı gün sonra çıktı.",
+     "yanlisNeden": "Altı ay yanlıştır."
+    }
+   ]
+  },
+  {
+   "id": "y1921",
+   "ad": "1921 yolu",
+   "alt": "Savaş ve antlaşma yılı",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "c1",
+     "olay": "I. İnönü ile Teşkilat-ı Esasiye'den hangisi önce?",
+     "soru": "",
+     "dogru": "I. İnönü (6-10 Ocak)",
+     "yanlis": "Teşkilat-ı Esasiye (20 Ocak)",
+     "dogruSolda": true,
+     "tabela": "I. İnönü (6-10 Ocak)",
+     "aciklama": "I. İnönü anayasadan önce bitti.",
+     "yanlisNeden": "Teşkilat-ı Esasiye 20 Ocak'tadır.",
+     "anlat": [
+      "• I. İnönü **6-10 Ocak** · Teşkilat-ı Esasiye **20 Ocak** · Londra Konferansı **Şubat-Mart**\n• İstiklal Marşı **12 Mart** · Moskova **16 Mart** · II. İnönü **Mart-Nisan**\n• Kütahya-Eskişehir **Temmuz** · Maarif Kongresi **16 Temmuz**",
+      "• Başkomutanlık Kanunu **5 Ağustos** · Sakarya **23 Ağustos - 13 Eylül**\n• Kars **13 Ekim** · Ankara Antlaşması (Fransa) **20 Ekim 1921**"
+     ]
+    },
+    {
+     "id": "c2",
+     "olay": "İstiklal Marşı ile Moskova Antlaşması'ndan hangisi önce?",
+     "soru": "",
+     "dogru": "İstiklal Marşı (12 Mart)",
+     "yanlis": "Moskova (16 Mart)",
+     "dogruSolda": false,
+     "tabela": "İstiklal Marşı (12 Mart)",
+     "aciklama": "Marş dört gün önce kabul edildi.",
+     "yanlisNeden": "Moskova 16 Mart'tır."
+    },
+    {
+     "id": "c3",
+     "olay": "Londra Konferansı hangi aylardadır?",
+     "soru": "",
+     "dogru": "Şubat-Mart 1921",
+     "yanlis": "Temmuz 1921",
+     "dogruSolda": true,
+     "tabela": "Şubat-Mart 1921",
+     "aciklama": "Londra Şubat-Mart 1921'dir.",
+     "yanlisNeden": "Temmuz Kütahya-Eskişehir'dir."
+    },
+    {
+     "id": "c4",
+     "olay": "Başkomutanlık Kanunu hangi tarihtedir?",
+     "soru": "",
+     "dogru": "5 Ağustos 1921",
+     "yanlis": "23 Ağustos 1921",
+     "dogruSolda": false,
+     "tabela": "5 Ağustos 1921",
+     "aciklama": "Başkomutanlık Kanunu 5 Ağustos'tadır.",
+     "yanlisNeden": "23 Ağustos Sakarya'nın başlangıcıdır."
+    },
+    {
+     "id": "c5",
+     "olay": "Kars ile Ankara Antlaşması'ndan hangisi önce?",
+     "soru": "",
+     "dogru": "Kars (13 Ekim)",
+     "yanlis": "Ankara (20 Ekim)",
+     "dogruSolda": true,
+     "tabela": "Kars (13 Ekim)",
+     "aciklama": "Kars bir hafta önce imzalandı.",
+     "yanlisNeden": "Ankara 20 Ekim'dir."
+    },
+    {
+     "id": "c6",
+     "olay": "Maarif Kongresi hangi savaşın hemen öncesindedir?",
+     "soru": "",
+     "dogru": "Sakarya",
+     "yanlis": "I. İnönü",
+     "dogruSolda": false,
+     "tabela": "Sakarya",
+     "aciklama": "Maarif Kongresi 16 Temmuz 1921, Sakarya'dan öncedir.",
+     "yanlisNeden": "I. İnönü Ocak'tadır."
+    },
+    {
+     "id": "c7",
+     "olay": "Sakarya Meydan Muharebesi hangi tarihlerdedir?",
+     "soru": "",
+     "dogru": "23 Ağustos - 13 Eylül 1921",
+     "yanlis": "26-30 Ağustos 1922",
+     "dogruSolda": true,
+     "tabela": "23 Ağustos - 13 Eylül 1921",
+     "aciklama": "Sakarya 1921'dedir.",
+     "yanlisNeden": "1922 Büyük Taarruz'dur."
+    },
+    {
+     "id": "c8",
+     "olay": "II. İnönü hangi aylardadır?",
+     "soru": "",
+     "dogru": "Mart-Nisan 1921",
+     "yanlis": "6-10 Ocak 1921",
+     "dogruSolda": false,
+     "tabela": "Mart-Nisan 1921",
+     "aciklama": "II. İnönü Mart-Nisan'dadır.",
+     "yanlisNeden": "Ocak I. İnönü'dür."
+    },
+    {
+     "id": "c9",
+     "olay": "Hangi sıralama doğrudur?",
+     "soru": "",
+     "dogru": "Kütahya-Eskişehir, Başkomutanlık Kanunu, Sakarya, Kars",
+     "yanlis": "Başkomutanlık Kanunu, Kütahya-Eskişehir, Kars, Sakarya",
+     "dogruSolda": true,
+     "tabela": "Kütahya-Eskişehir",
+     "aciklama": "Temmuz, 5 Ağustos, Ağustos-Eylül, Ekim.",
+     "yanlisNeden": "Başkomutanlık yenilgiden sonradır."
+    }
+   ]
+  },
+  {
+   "id": "y1922",
+   "ad": "1922-1925 yolu",
+   "alt": "Zafer, Cumhuriyet, ilk inkılaplar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "d1",
+     "olay": "Lozan Konferansı hangi tarihte başladı?",
+     "soru": "",
+     "dogru": "20 Kasım 1922",
+     "yanlis": "24 Temmuz 1923",
+     "dogruSolda": false,
+     "tabela": "20 Kasım 1922",
+     "aciklama": "Konferans 20 Kasım 1922'de başladı.",
+     "yanlisNeden": "24 Temmuz antlaşmanın imzasıdır.",
+     "anlat": [
+      "• Büyük Taarruz **26 Ağustos 1922** · Başkomutanlık Meydan Muharebesi **30 Ağustos** · İzmir **9 Eylül**\n• Mudanya **11 Ekim** · Saltanat **1 Kasım** · Lozan Konferansı başlar **20 Kasım 1922**",
+      "• İzmir İktisat Kongresi **17 Şubat - 4 Mart 1923** · Lozan **24 Temmuz 1923** · Halk Fırkası **9 Eylül 1923**\n• Ankara başkent **13 Ekim** · Cumhuriyet **29 Ekim 1923**\n• Halifelik ve Tevhid-i Tedrisat **3 Mart 1924** · 1924 Anayasası **20 Nisan** · Terakkiperver **17 Kasım 1924**",
+      "• Şeyh Sait **Şubat 1925** · Aşar **1925** · Terakkiperver kapatıldı **5 Haziran 1925**\n• Şapka **25 Kasım** · Tekke-zaviye **30 Kasım** · Saat ve takvim **26 Aralık 1925**"
+     ]
+    },
+    {
+     "id": "d2",
+     "olay": "Mudanya ile saltanatın kaldırılmasından hangisi önce?",
+     "soru": "",
+     "dogru": "Mudanya (11 Ekim)",
+     "yanlis": "Saltanat (1 Kasım)",
+     "dogruSolda": true,
+     "tabela": "Mudanya (11 Ekim)",
+     "aciklama": "Mudanya önce gelir.",
+     "yanlisNeden": "Saltanat 1 Kasım'dadır."
+    },
+    {
+     "id": "d3",
+     "olay": "Lozan ile Cumhuriyetten hangisi önce?",
+     "soru": "",
+     "dogru": "Lozan (24 Temmuz 1923)",
+     "yanlis": "Cumhuriyet (29 Ekim 1923)",
+     "dogruSolda": false,
+     "tabela": "Lozan (24 Temmuz 1923)",
+     "aciklama": "Lozan önce imzalandı.",
+     "yanlisNeden": "Cumhuriyet Ekim'dedir."
+    },
+    {
+     "id": "d4",
+     "olay": "Halk Fırkası hangi tarihte kuruldu?",
+     "soru": "",
+     "dogru": "9 Eylül 1923",
      "yanlis": "29 Ekim 1923",
      "dogruSolda": true,
-     "tabela": "5 Şubat 1937",
-     "aciklama": "İlkeler 1931'de parti programına girdi; Anayasaya 5 Şubat 1937'de girdi.",
-     "yanlisNeden": "Anayasa değişikliği: Cumhuriyetin anayasaya girişidir."
+     "tabela": "9 Eylül 1923",
+     "aciklama": "Halk Fırkası 9 Eylül 1923'tür.",
+     "yanlisNeden": "29 Ekim Cumhuriyettir."
     },
     {
-     "id": "q20",
-     "olay": "Aşağıdaki gelişmelerden hangisi Atatürk'ün vefatından sonra gerçekleşmiştir?",
+     "id": "d5",
+     "olay": "İzmir İktisat Kongresi ile Lozan Antlaşması'ndan hangisi önce?",
      "soru": "",
-     "dogru": "Hatay Meclisi'nin Türkiye'ye katılma kararı alması",
-     "yanlis": "Hatay Devleti'nin kurulması",
+     "dogru": "İzmir İktisat Kongresi",
+     "yanlis": "Lozan Antlaşması",
      "dogruSolda": false,
-     "tabela": "1931-1939: Kurumlar ve dış",
-     "aciklama": "Atatürk 10 Kasım 1938'de vefat etti. Hatay Meclisi'nin katılma kararı 29 Haziran 1939'dadır; Hatay Devleti ise 1938'de kurulmuştu."
+     "tabela": "İzmir İktisat Kongresi",
+     "aciklama": "Kongre Lozan kesildiğinde, 1923 başındadır.",
+     "yanlisNeden": "Lozan Temmuz'dadır."
+    },
+    {
+     "id": "d6",
+     "olay": "1924 Anayasası hangi tarihtedir?",
+     "soru": "",
+     "dogru": "20 Nisan 1924",
+     "yanlis": "3 Mart 1924",
+     "dogruSolda": true,
+     "tabela": "20 Nisan 1924",
+     "aciklama": "Anayasa 20 Nisan'dadır.",
+     "yanlisNeden": "3 Mart halifeliğin kalkışıdır."
+    },
+    {
+     "id": "d7",
+     "olay": "Terakkiperver Fırka hangi tarihte kapatıldı?",
+     "soru": "",
+     "dogru": "5 Haziran 1925",
+     "yanlis": "17 Kasım 1924",
+     "dogruSolda": false,
+     "tabela": "5 Haziran 1925",
+     "aciklama": "Kapatılma 5 Haziran 1925'tir.",
+     "yanlisNeden": "17 Kasım 1924 kuruluştur."
+    },
+    {
+     "id": "d8",
+     "olay": "Hangi sıralama doğrudur?",
+     "soru": "",
+     "dogru": "Şapka, tekke-zaviye, takvim",
+     "yanlis": "Takvim, şapka, tekke-zaviye",
+     "dogruSolda": true,
+     "tabela": "Şapka, tekke-zaviye, takvim",
+     "aciklama": "25 Kasım, 30 Kasım, 26 Aralık 1925.",
+     "yanlisNeden": "Takvim en sondadır."
+    },
+    {
+     "id": "d9",
+     "olay": "Başkomutanlık Meydan Muharebesi hangi tarihtedir?",
+     "soru": "",
+     "dogru": "30 Ağustos 1922",
+     "yanlis": "26 Ağustos 1922",
+     "dogruSolda": false,
+     "tabela": "30 Ağustos 1922",
+     "aciklama": "Muharebe 30 Ağustos'tadır.",
+     "yanlisNeden": "26 Ağustos taarruzun başlangıcıdır."
+    },
+    {
+     "id": "d10",
+     "olay": "Aşar vergisi hangi yılda kaldırıldı?",
+     "soru": "",
+     "dogru": "1925",
+     "yanlis": "1926",
+     "dogruSolda": false,
+     "tabela": "1925",
+     "aciklama": "Aşar 1925'tir.",
+     "yanlisNeden": "1926 Medeni Kanun'dur."
+    },
+    {
+     "id": "d11",
+     "olay": "Şeyh Sait İsyanı hangi tarihtedir?",
+     "soru": "",
+     "dogru": "Şubat 1925",
+     "yanlis": "Şubat 1926",
+     "dogruSolda": true,
+     "tabela": "Şubat 1925",
+     "aciklama": "Şeyh Sait Şubat 1925'tir.",
+     "yanlisNeden": "Şubat 1926 Medeni Kanun'un kabulüdür."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Önce mi sonra mı? (En çok sorulan sıralar)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "y1926",
+   "ad": "1926-1930 yolu",
+   "alt": "Hukuk, harf, ekonomi",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q05",
-     "olay": "I. İnönü Muharebesi ile Teşkilat-ı Esasiye Kanunu'nun kabulü arasındaki zaman ilişkisiyle ilgili hangisi doğrudur?",
+     "id": "f1",
+     "olay": "Medeni Kanun ile Harf İnkılabı'ndan hangisi önce?",
      "soru": "",
-     "dogru": "I. İnönü önce gerçekleşmiş, Teşkilat-ı Esasiye birkaç gün sonra kabul edilmiştir.",
-     "yanlis": "Teşkilat-ı Esasiye birkaç gün önce kabul edilmiştir",
-     "dogruSolda": true,
-     "tabela": "Önce mi sonra mı? (En çok",
-     "aciklama": "Sıra tersine çevrilir. I. İnönü 6-10 Ocak 1921, Teşkilat-ı Esasiye 20 Ocak 1921'dir; anayasa I. İnönü'nün sonuçları arasında sayılır.",
-     "yanlisNeden": "Sıra ters çevrildi: Aralık doğru, sıra yanlış.",
-     "anlat": [
-      "**Önce mi sonra mı? (En çok sorulan sıralar)**\n\n• **I. İnönü mi, Teşkilat-ı Esasiye mi?**: **I. İnönü** (6-10 Ocak) → Teşkilat-ı Esasiye (20 Ocak 1921)\n• **İstiklal Marşı mı, Moskova mı?**: **İstiklal Marşı** (12 Mart) → Moskova (16 Mart 1921)\n• **Mudanya mı, saltanatın kaldırılması mı?**: **Mudanya** (11 Ekim) → saltanatın kaldırılması (1 Kasım 1922)\n• **Lozan mı, Cumhuriyet mi?**: **Lozan** (24 Temmuz) → Ankara başkent (13 Ekim) → Cumhuriyet (29 Ekim 1923)"
-     ]
-    },
-    {
-     "id": "q06",
-     "olay": "Aşağıdaki olaylardan hangisi 1923 yılında gerçekleşmemiştir?",
-     "soru": "",
-     "dogru": "Saltanatın kaldırılması",
-     "yanlis": "İzmir İktisat Kongresi",
-     "dogruSolda": true,
-     "tabela": "Saltanatın kaldırılması",
-     "aciklama": "Saltanat Cumhuriyetle birlikte düşünülür; 1 Kasım 1922'de kaldırıldı.",
-     "yanlisNeden": "Doğru bilgi."
-    },
-    {
-     "id": "q11",
-     "olay": "İstiklal Marşı'nın kabulü ile Moskova Antlaşması'nın imzalanması arasındaki zaman ilişkisiyle ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "İstiklal Marşı birkaç gün önce kabul edilmiştir",
-     "yanlis": "İstiklal Marşı Sakarya'dan sonra kabul edilmiştir",
-     "dogruSolda": true,
-     "tabela": "Önce mi sonra mı? (En çok",
-     "aciklama": "Sıra tersine çevrilir. İstiklal Marşı 12 Mart 1921'de kabul edildi, Moskova 16 Mart 1921'de imzalandı.",
-     "yanlisNeden": "Kronoloji bozuldu."
-    },
-    {
-     "id": "q18",
-     "olay": "Aşağıdaki olaylardan hangisi 1922 yılında gerçekleşmiştir?",
-     "soru": "",
-     "dogru": "Mudanya Ateşkes Antlaşması",
-     "yanlis": "Lozan Antlaşması",
-     "dogruSolda": true,
-     "tabela": "Mudanya Ateşkes Antlaşması",
-     "aciklama": "Mudanya 11 Ekim 1922; Lozan ve Cumhuriyet 1923; Sevr 1920; I. İnönü 1921."
-    },
-    {
-     "id": "q22",
-     "olay": "Aşağıdaki olaylardan hangisi diğerlerinden önce gerçekleşmiştir?",
-     "soru": "",
-     "dogru": "I. İnönü Muharebesi",
-     "yanlis": "Sakarya Meydan Muharebesi",
-     "dogruSolda": true,
-     "tabela": "I. İnönü Muharebesi",
-     "aciklama": "Sıra: I. İnönü (Ocak 1921), Sakarya (Ağustos-Eylül 1921), Büyük Taarruz (Ağustos 1922), Mudanya (Ekim 1922), Lozan (Temmuz 1923)."
-    },
-    {
-     "id": "q23",
-     "olay": "Cumhuriyet hangi tarihte ilan edilmiştir?",
-     "soru": "",
-     "dogru": "29 Ekim 1923",
-     "yanlis": "24 Temmuz 1923",
-     "dogruSolda": true,
-     "tabela": "29 Ekim 1923",
-     "aciklama": "Cumhuriyet 29 Ekim 1923'te ilan edildi."
-    },
-    {
-     "id": "q04",
-     "olay": "Aşağıdaki inkılaplardan hangisi diğerlerinden sonra gerçekleşmiştir?",
-     "soru": "",
-     "dogru": "Harf İnkılabı",
-     "yanlis": "Şapka Kanunu",
-     "dogruSolda": true,
-     "tabela": "Harf İnkılabı",
-     "aciklama": "Medeni Kanun en son sanılır; Harf İnkılabı 1928'dedir. Tevhid-i Tedrisat 1924, Şapka ve tekkeler 1925, Medeni Kanun 1926.",
-     "yanlisNeden": "1925.",
-     "anlat": [
-      "**Önce mi sonra mı? (En çok sorulan sıralar)**\n\n• **İzmir İktisat Kongresi mi, Lozan mı?**: **İzmir İktisat Kongresi** (Lozan görüşmeleri kesildiğinde, 1923 başı)\n• **Medeni Kanun mu, Harf İnkılabı mı?**: **Medeni Kanun** (1926) → Harf İnkılabı (1928)\n• **Kadın hakları hangi sırayla?**: Belediye **1930** → muhtarlık **1933** → milletvekili **1934** → ilk kadın milletvekilleri **1935**\n• **Ankara Antlaşması (Fransa) mı, Kars mı?**: **Kars** (13 Ekim) → Ankara (20 Ekim 1921)"
-     ]
-    },
-    {
-     "id": "q07",
-     "olay": "Türk kadınına siyasi haklar aşamalı olarak tanınmıştır.",
-     "soru": "Kadınlara tanınan siyasi hakların kronolojik sıralaması hangisinde doğru olarak verilmiştir?",
-     "dogru": "Belediye seçimleri - Muhtarlık seçimleri - Milletvekili seçimleri",
-     "yanlis": "Milletvekili seçimleri - Belediye seçimleri - Muhtarlık seçimleri",
+     "dogru": "Medeni Kanun (1926)",
+     "yanlis": "Harf İnkılabı (1928)",
      "dogruSolda": false,
-     "tabela": "Önce mi sonra mı? (En çok",
-     "aciklama": "Muhtarlık küçük birim diye önce sanılır. Belediye 1930, muhtarlık 1933, milletvekilliği 5 Aralık 1934.",
-     "yanlisNeden": "Tamamen karıştırıldı.",
+     "tabela": "Medeni Kanun (1926)",
+     "aciklama": "Medeni Kanun önce gelir.",
+     "yanlisNeden": "Harf İnkılabı 1928'dedir.",
      "anlat": [
-      "**Önce mi sonra mı? (En çok sorulan sıralar)**\n\nSakın düşme: **3 Mart 1924**'te aynı gün dört karar çıktı: halifelik kaldırıldı, **Tevhid-i Tedrisat** kabul edildi, **Şer'iye ve Evkaf Vekâleti** kaldırıldı, **Erkân-ı Harbiye Vekâleti** kaldırıldı. Sınav bunları \"farklı tarihli\" diye sunabilir."
+      "• Medeni Kanun kabul **17 Şubat 1926** · Musul'u bırakan Ankara Antlaşması **5 Haziran 1926** · Kabotaj **1926**\n• Teşvik-i Sanayi **1927** · Nutuk **15-20 Ekim 1927**\n• Din maddesinin çıkarılması **1928** · Harf İnkılabı **1 Kasım 1928** · Millet Mektepleri **1 Ocak 1929**\n• Kadınlara belediye **1930** · Serbest Fırka **12 Ağustos - 17 Kasım 1930** · Türk-Yunan Dostluk **30 Ekim 1930** · Menemen **23 Aralık 1930**"
      ]
+    },
+    {
+     "id": "f2",
+     "olay": "Musul'u Irak'a bırakan antlaşma hangi tarihtedir?",
+     "soru": "",
+     "dogru": "5 Haziran 1926",
+     "yanlis": "20 Ekim 1921",
+     "dogruSolda": true,
+     "tabela": "5 Haziran 1926",
+     "aciklama": "Musul antlaşması 5 Haziran 1926'dır.",
+     "yanlisNeden": "20 Ekim 1921 Fransa ile Ankara Antlaşması'dır."
+    },
+    {
+     "id": "f3",
+     "olay": "Teşvik-i Sanayi Kanunu hangi yılda çıkarıldı?",
+     "soru": "",
+     "dogru": "1927",
+     "yanlis": "1926",
+     "dogruSolda": false,
+     "tabela": "1927",
+     "aciklama": "Teşvik-i Sanayi 1927'dir.",
+     "yanlisNeden": "1926 Kabotaj'dır."
+    },
+    {
+     "id": "f4",
+     "olay": "Nutuk hangi tarihte okundu?",
+     "soru": "",
+     "dogru": "15-20 Ekim 1927",
+     "yanlis": "29 Ekim 1933",
+     "dogruSolda": true,
+     "tabela": "15-20 Ekim 1927",
+     "aciklama": "Nutuk 1927'dedir.",
+     "yanlisNeden": "1933 Onuncu Yıl Nutku'dur."
+    },
+    {
+     "id": "f5",
+     "olay": "Hangi sıralama doğrudur?",
+     "soru": "",
+     "dogru": "Din maddesinin çıkarılması, Harf İnkılabı, Millet Mektepleri",
+     "yanlis": "Millet Mektepleri, Harf İnkılabı, din maddesinin çıkarılması",
+     "dogruSolda": false,
+     "tabela": "Din maddesinin çıkarılması",
+     "aciklama": "1928 Nisan, Kasım 1928, Ocak 1929.",
+     "yanlisNeden": "Millet Mektepleri en sondadır."
+    },
+    {
+     "id": "f6",
+     "olay": "Türk-Yunan Dostluk Antlaşması hangi tarihtedir?",
+     "soru": "",
+     "dogru": "30 Ekim 1930",
+     "yanlis": "9 Şubat 1934",
+     "dogruSolda": true,
+     "tabela": "30 Ekim 1930",
+     "aciklama": "Dostluk Antlaşması 30 Ekim 1930'dur.",
+     "yanlisNeden": "9 Şubat 1934 Balkan Antantı'dır."
+    },
+    {
+     "id": "f7",
+     "olay": "Menemen Olayı Serbest Fırka'nın kapanmasından önce mi sonra mı?",
+     "soru": "",
+     "dogru": "Sonra (23 Aralık 1930)",
+     "yanlis": "Önce",
+     "dogruSolda": false,
+     "tabela": "Sonra (23 Aralık 1930)",
+     "aciklama": "Menemen Serbest Fırka'dan (17 Kasım) sonradır.",
+     "yanlisNeden": "Fırka önce kendini feshetti."
+    },
+    {
+     "id": "f8",
+     "olay": "Kabotaj Kanunu hangi yıldadır?",
+     "soru": "",
+     "dogru": "1926",
+     "yanlis": "1927",
+     "dogruSolda": true,
+     "tabela": "1926",
+     "aciklama": "Kabotaj 1926'dır.",
+     "yanlisNeden": "1927 Teşvik-i Sanayi'dir."
+    },
+    {
+     "id": "f9",
+     "olay": "Kadınlara belediye seçimlerinde hak hangi yılda verildi?",
+     "soru": "",
+     "dogru": "1930",
+     "yanlis": "1934",
+     "dogruSolda": false,
+     "tabela": "1930",
+     "aciklama": "Belediye hakkı 1930'dadır.",
+     "yanlisNeden": "1934 milletvekilliğidir."
+    },
+    {
+     "id": "f10",
+     "olay": "Serbest Cumhuriyet Fırkası ne kadar süre açık kaldı?",
+     "soru": "",
+     "dogru": "Yaklaşık üç ay (Ağustos-Kasım 1930)",
+     "yanlis": "Yaklaşık bir yıl",
+     "dogruSolda": false,
+     "tabela": "Yaklaşık üç ay",
+     "aciklama": "12 Ağustos'tan 17 Kasım'a kadar açık kaldı.",
+     "yanlisNeden": "Bir yıl yanlıştır."
+    }
+   ]
+  },
+  {
+   "id": "y1931",
+   "ad": "1931-1939 yolu",
+   "alt": "Kurumlar ve dış politika",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "g1",
+     "olay": "Türk Tarih Kurumu ile Türk Dil Kurumu'ndan hangisi önce kuruldu?",
+     "soru": "",
+     "dogru": "Türk Tarih Kurumu (1931)",
+     "yanlis": "Türk Dil Kurumu (1932)",
+     "dogruSolda": true,
+     "tabela": "Türk Tarih Kurumu (1931)",
+     "aciklama": "Tarih Kurumu bir yıl önce kuruldu.",
+     "yanlisNeden": "Dil Kurumu 1932'dedir.",
+     "anlat": [
+      "• Türk Tarih Kurumu **15 Nisan 1931** · Halkevleri **19 Şubat 1932** · Türk Dil Kurumu **12 Temmuz 1932** · Milletler Cemiyeti **18 Temmuz 1932**\n• Üniversite reformu **1933** · Kadınlara muhtarlık **1933** · Balkan Antantı **9 Şubat 1934** · Soyadı **21 Haziran 1934**",
+      "• Lakap ve unvanlar **26 Kasım 1934** · Kadınlara milletvekilliği **5 Aralık 1934**\n• Montrö **20 Temmuz 1936** · İlkeler anayasada **5 Şubat 1937** · Sadabat **8 Temmuz 1937**\n• Atatürk'ün vefatı **10 Kasım 1938** · Hatay'ın katılması **1939**"
+     ]
+    },
+    {
+     "id": "g2",
+     "olay": "Halkevleri hangi tarihte açıldı?",
+     "soru": "",
+     "dogru": "19 Şubat 1932",
+     "yanlis": "12 Temmuz 1932",
+     "dogruSolda": false,
+     "tabela": "19 Şubat 1932",
+     "aciklama": "Halkevleri 19 Şubat 1932'dir.",
+     "yanlisNeden": "12 Temmuz Dil Kurumu'dur."
+    },
+    {
+     "id": "g3",
+     "olay": "Türk Dil Kurumu ile Milletler Cemiyeti üyeliğinden hangisi önce?",
+     "soru": "",
+     "dogru": "Türk Dil Kurumu (12 Temmuz 1932)",
+     "yanlis": "Milletler Cemiyeti (18 Temmuz 1932)",
+     "dogruSolda": true,
+     "tabela": "Türk Dil Kurumu (12 Temmuz",
+     "aciklama": "Dil Kurumu altı gün önce kuruldu.",
+     "yanlisNeden": "Üyelik 18 Temmuz'dadır."
+    },
+    {
+     "id": "g4",
+     "olay": "Üniversite reformu hangi yılda yapıldı?",
+     "soru": "",
+     "dogru": "1933",
+     "yanlis": "1931",
+     "dogruSolda": false,
+     "tabela": "1933",
+     "aciklama": "Üniversite reformu 1933'tür.",
+     "yanlisNeden": "1931 Tarih Kurumu'dur."
+    },
+    {
+     "id": "g5",
+     "olay": "Balkan Antantı ile Soyadı Kanunu'ndan hangisi önce?",
+     "soru": "",
+     "dogru": "Balkan Antantı (Şubat 1934)",
+     "yanlis": "Soyadı Kanunu (Haziran 1934)",
+     "dogruSolda": true,
+     "tabela": "Balkan Antantı (Şubat 1934)",
+     "aciklama": "Antant önce kuruldu.",
+     "yanlisNeden": "Soyadı Haziran'dadır."
+    },
+    {
+     "id": "g6",
+     "olay": "Hangi sıralama doğrudur?",
+     "soru": "",
+     "dogru": "Soyadı Kanunu, lakapların kaldırılması, kadınlara milletvekilliği",
+     "yanlis": "Kadınlara milletvekilliği, Soyadı Kanunu, lakapların kaldırılması",
+     "dogruSolda": false,
+     "tabela": "Soyadı Kanunu, lakapların",
+     "aciklama": "21 Haziran, 26 Kasım, 5 Aralık 1934.",
+     "yanlisNeden": "Milletvekilliği en sondadır."
+    },
+    {
+     "id": "g7",
+     "olay": "Montrö hangi tarihte imzalandı?",
+     "soru": "",
+     "dogru": "20 Temmuz 1936",
+     "yanlis": "8 Temmuz 1937",
+     "dogruSolda": true,
+     "tabela": "20 Temmuz 1936",
+     "aciklama": "Montrö 1936'dır.",
+     "yanlisNeden": "1937 Sadabat'tır."
+    },
+    {
+     "id": "g8",
+     "olay": "İlkelerin anayasaya girmesi ile Sadabat Paktı'ndan hangisi önce?",
+     "soru": "",
+     "dogru": "İlkeler (5 Şubat 1937)",
+     "yanlis": "Sadabat (8 Temmuz 1937)",
+     "dogruSolda": false,
+     "tabela": "İlkeler (5 Şubat 1937)",
+     "aciklama": "İlkeler önce anayasaya girdi.",
+     "yanlisNeden": "Sadabat Temmuz'dadır."
+    },
+    {
+     "id": "g9",
+     "olay": "Atatürk'ün vefatı ile Hatay'ın katılmasından hangisi önce?",
+     "soru": "",
+     "dogru": "Atatürk'ün vefatı (1938)",
+     "yanlis": "Hatay'ın katılması (1939)",
+     "dogruSolda": true,
+     "tabela": "Atatürk'ün vefatı (1938)",
+     "aciklama": "Atatürk Hatay'ın katılmasını göremedi.",
+     "yanlisNeden": "Hatay 1939'da katıldı."
+    },
+    {
+     "id": "g10",
+     "olay": "Kadınlara muhtarlık seçimlerinde hak hangi yılda verildi?",
+     "soru": "",
+     "dogru": "1933",
+     "yanlis": "1930",
+     "dogruSolda": true,
+     "tabela": "1933",
+     "aciklama": "Muhtarlık hakkı 1933'tür.",
+     "yanlisNeden": "1930 belediyedir."
+    }
+   ]
+  },
+  {
+   "id": "sira",
+   "ad": "En çok sorulan sıralar yolu",
+   "alt": "Önce mi, sonra mı?",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "h1",
+     "olay": "Ankara'nın başkent olması ile Cumhuriyetin ilanından hangisi önce?",
+     "soru": "",
+     "dogru": "Ankara başkent (13 Ekim 1923)",
+     "yanlis": "Cumhuriyet (29 Ekim 1923)",
+     "dogruSolda": false,
+     "tabela": "Ankara başkent (13 Ekim",
+     "aciklama": "Başkent kararı 16 gün önce alındı.",
+     "yanlisNeden": "Cumhuriyet 29 Ekim'dedir.",
+     "anlat": [
+      "• **I. İnönü** (6-10 Ocak) → Teşkilat-ı Esasiye (20 Ocak 1921)\n• **İstiklal Marşı** (12 Mart) → Moskova (16 Mart 1921)\n• **Mudanya** (11 Ekim) → saltanatın kaldırılması (1 Kasım 1922)\n• **Lozan** (24 Temmuz) → Ankara başkent (13 Ekim) → Cumhuriyet (29 Ekim 1923)\n• **İzmir İktisat Kongresi** Lozan kesildiğinde, 1923 başı\n• **Medeni Kanun** (1926) → Harf İnkılabı (1928)\n• Kadın hakları: belediye **1930** → muhtarlık **1933** → milletvekili **1934** → ilk kadın milletvekilleri **1935**\n• **Kars** (13 Ekim) → Ankara (20 Ekim 1921)\n\n**3 Mart 1924**'te aynı gün dört karar: **halifelik**, **Tevhid-i Tedrisat**, **Şer'iye ve Evkaf Vekâleti**, **Erkân-ı Harbiye Vekâleti**. Sınav bunları \"farklı tarihli\" diye sunabilir."
+     ]
+    },
+    {
+     "id": "h2",
+     "olay": "Hangisi 3 Mart 1924'te alınan kararlardan değildir?",
+     "soru": "",
+     "dogru": "1924 Anayasası'nın kabulü",
+     "yanlis": "Erkân-ı Harbiye Vekâleti'nin kaldırılması",
+     "dogruSolda": true,
+     "tabela": "1924 Anayasası'nın kabulü",
+     "aciklama": "Anayasa 20 Nisan 1924'tedir.",
+     "yanlisNeden": "Erkân-ı Harbiye 3 Mart'ta kaldırıldı."
+    },
+    {
+     "id": "h3",
+     "olay": "Bir öğrenci \"Tevhid-i Tedrisat halifelikten sonraki yıl çıktı\" dedi.",
+     "soru": "Doğru mu?",
+     "dogru": "Hayır, ikisi aynı gün (3 Mart 1924)",
+     "yanlis": "Evet",
+     "dogruSolda": false,
+     "tabela": "Hayır, ikisi aynı gün (3",
+     "aciklama": "Halifelik ve Tevhid-i Tedrisat aynı gündür.",
+     "yanlisNeden": "Farklı tarih tuzaktır."
+    },
+    {
+     "id": "h4",
+     "olay": "Şer'iye ve Evkaf Vekâleti hangi tarihte kaldırıldı?",
+     "soru": "",
+     "dogru": "3 Mart 1924",
+     "yanlis": "30 Kasım 1925",
+     "dogruSolda": true,
+     "tabela": "3 Mart 1924",
+     "aciklama": "Vekâlet 3 Mart 1924'te kaldırıldı.",
+     "yanlisNeden": "30 Kasım 1925 tekke ve zaviyelerdir."
+    },
+    {
+     "id": "h5",
+     "olay": "İlk kadın milletvekilleri hangi yılda meclise girdi?",
+     "soru": "",
+     "dogru": "1935",
+     "yanlis": "1934",
+     "dogruSolda": false,
+     "tabela": "1935",
+     "aciklama": "İlk kadın milletvekilleri 1935'te seçildi.",
+     "yanlisNeden": "1934 hakkın verilişidir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Hangi sıralama doğrudur?",
+   "soru": "",
+   "dogru": "Sivas Kongresi, Misak-ı Millî, TBMM, Sevr",
+   "yanlis": "Misak-ı Millî, Sivas Kongresi, Sevr, TBMM",
+   "dogruSolda": true,
+   "tabela": "Sivas Kongresi, Misak-ı",
+   "aciklama": "Eylül 1919, Ocak 1920, Nisan 1920, Ağustos 1920.",
+   "yanlisNeden": "Sivas Misak-ı Millî'den öncedir."
+  },
+  {
+   "id": "e2",
+   "olay": "Hangisi 1921 yılında değildir?",
+   "soru": "",
+   "dogru": "Gümrü Antlaşması",
+   "yanlis": "Kars Antlaşması",
+   "dogruSolda": false,
+   "tabela": "Gümrü Antlaşması",
+   "aciklama": "Gümrü 3 Aralık 1920'dir.",
+   "yanlisNeden": "Kars 1921'dedir."
+  },
+  {
+   "id": "e3",
+   "olay": "Hangisi 1925 yılında yapılmamıştır?",
+   "soru": "",
+   "dogru": "Medeni Kanun'un kabulü",
+   "yanlis": "Şapka Kanunu",
+   "dogruSolda": true,
+   "tabela": "Medeni Kanun'un kabulü",
+   "aciklama": "Medeni Kanun 1926'dadır.",
+   "yanlisNeden": "Şapka 1925'tedir."
+  },
+  {
+   "id": "e4",
+   "olay": "Hangi sıralama doğrudur?",
+   "soru": "",
+   "dogru": "Halkevleri, Milletler Cemiyeti, Balkan Antantı, Montrö",
+   "yanlis": "Montrö, Halkevleri, Balkan Antantı, Milletler Cemiyeti",
+   "dogruSolda": false,
+   "tabela": "Halkevleri, Milletler",
+   "aciklama": "1932 Şubat, 1932 Temmuz, 1934, 1936.",
+   "yanlisNeden": "Montrö en sondadır."
+  },
+  {
+   "id": "e5",
+   "olay": "Hangisi Cumhuriyetin ilanından önce gerçekleşmiştir?",
+   "soru": "",
+   "dogru": "Halk Fırkası'nın kurulması",
+   "yanlis": "Terakkiperver Fırka'nın kurulması",
+   "dogruSolda": true,
+   "tabela": "Halk Fırkası'nın kurulması",
+   "aciklama": "Halk Fırkası 9 Eylül 1923'te kuruldu.",
+   "yanlisNeden": "Terakkiperver 1924'tedir."
+  },
+  {
+   "id": "e6",
+   "olay": "Hangisi Atatürk'ün sağlığında gerçekleşmemiştir?",
+   "soru": "",
+   "dogru": "Hatay'ın katılması",
+   "yanlis": "Sadabat Paktı",
+   "dogruSolda": false,
+   "tabela": "Hatay'ın katılması",
+   "aciklama": "Hatay 1939'da, vefattan sonra katıldı.",
+   "yanlisNeden": "Sadabat 1937'dedir."
+  }
+ ]
 }

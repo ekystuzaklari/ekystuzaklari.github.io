@@ -1,392 +1,592 @@
 {
  "konu": "ink-b7",
  "ad": "20. Yüzyıl Başında Osmanlı: Fikir Akımları, Trablusgarp, Balkan Savaşları",
- "alt": "11 anlatım, 30 çatal.",
+ "alt": "Osmanlı'nın son yılları: fikir akımları, Mustafa Kemal'in eğitimi, II. Meşrutiyet, Trablusgarp ve Balkan savaşları, dönemin basını.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. 20. Yüzyıl Başında Osmanlı: Fikir Akımları, Trablusgarp, Balkan Savaşları",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kisa",
+   "ad": "Kısa yol: dört akım, iki savaş",
+   "alt": "Kurtuluş arayışı ve toprak kaybı",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q15",
-     "olay": "Batı'nın bilim ve tekniğinin alınmasını savunan ve Atatürk inkılaplarını etkileyen fikir akımı hangisidir?",
+     "id": "k1",
+     "olay": "Osmanlı'nın son döneminde fikir akımlarının ortak amacı nedir?",
      "soru": "",
-     "dogru": "Batıcılık",
-     "yanlis": "Türkçülük",
+     "dogru": "Devleti dağılmaktan kurtarmak",
+     "yanlis": "Cumhuriyet kurmak",
      "dogruSolda": false,
-     "tabela": "Batıcılık",
-     "aciklama": "Türkçülük seçilir; Batı'nın bilim ve tekniğini almayı savunan Batıcılıktır.",
-     "yanlisNeden": "Temel tuzağı: Türkçülük Cumhuriyetin temelidir ama tanım Batıcılığındır.",
+     "tabela": "Devleti dağılmaktan",
+     "aciklama": "Akımlar devleti kurtarmak için doğdu.",
+     "yanlisNeden": "Cumhuriyet hedefi yoktu.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Osmanlı son yıllarında fikir akımlarıyla kurtuluş yolu ararken Trablusgarp ve Balkan savaşlarında toprak kaybetti.",
-      "**Genel bakış**\n\n20. yüzyıl başlarında Osmanlı Devleti dağılma tehlikesiyle karşı karşıyaydı ve devleti kurtarmak için dört temel fikir akımı ortaya atıldı: **Osmanlıcılık** (herkes eşit sayılacak), **İslamcılık** (Müslümanlar halife etrafında birleşecek), **Türkçülük** (Türkler millî bilinçle birleşecek) ve **Batıcılık** (Batı'nın bilim ve tekniği alınacak)."
+      "20. yüzyıl başında Osmanlı **dağılma tehlikesindeydi**. Devleti kurtarmak için **dört fikir akımı** ortaya çıktı; bu sırada **Trablusgarp** ve **Balkan** savaşlarında toprak kaybedildi."
      ]
-    },
-    {
-     "id": "q36",
-     "olay": "20. yüzyıl başında ortaya çıkan fikir akımlarından biri, devletin kurtuluşu için Batı'nın bilim ve tekniğinin alınmasını savunmuştur.",
-     "soru": "Bu fikir akımı hangisidir?",
-     "dogru": "Batıcılık",
-     "yanlis": "Türkçülük",
-     "dogruSolda": false,
-     "tabela": "Batıcılık",
-     "aciklama": "Batı'nın bilim ve tekniğini almayı savunan akım Batıcılıktır. Osmanlıcılık herkesin eşitliğini, İslamcılık halife etrafında birleşmeyi savunur."
-    },
-    {
-     "id": "q27",
-     "olay": "Mustafa Kemal'in 1905'te kurmay yüzbaşı olarak mezun olduktan sonraki ilk görev yeri ve orada kurduğu cemiyet hangisinde doğru olarak verilmiştir?",
-     "soru": "",
-     "dogru": "Şam 5. Ordu - Vatan ve Hürriyet Cemiyeti",
-     "yanlis": "Şam 5. Ordu - İttihat ve Terakki Cemiyeti",
-     "dogruSolda": true,
-     "tabela": "Genel bakış",
-     "aciklama": "Selanik doğduğu şehir olduğu için çok kişi o şıkkı seçer. İlk görev yeri Şam'daki 5. Ordu'dur; Vatan ve Hürriyet Cemiyeti'ni 1906'da burada kurdu.",
-     "yanlisNeden": "İkinci öğe değiştirildi: Yer doğru, cemiyet yanlış.",
-     "anlat": [
-      "**Genel bakış**\n\n• **Mustafa Kemal'in Eğitim ve İlk Görevleri:** Selanik'te doğdu; sırasıyla Mahalle Mektebi, Şemsi Efendi İlkokulu, Selanik Mülkiye Rüştiyesi, Selanik Askerî Rüştiyesi, Manastır Askerî İdadisi, İstanbul Harp Okulu ve İstanbul Harp Akademisi'ni (1905 – Kurmay Yüzbaşı) bitirdi. İlk görev yeri **Şam 5. Ordu**'dur (Burada Vatan ve Hürriyet Cemiyeti'ni kurdu). 1909'da gerici 31 Mart İsyanı'nı bastıran Hareket Ordusu'nda kurmay başkanlığı yaptı."
-     ]
-    },
-    {
-     "id": "q04",
-     "olay": "Osmanlı Devleti ile İtalya arasındaki Trablusgarp Savaşı'nın sonunda imzalanan antlaşma hangisidir?",
-     "soru": "",
-     "dogru": "Uşi (Ouchy)",
-     "yanlis": "Brest-Litovsk",
-     "dogruSolda": true,
-     "tabela": "Uşi (Ouchy)",
-     "aciklama": "Londra seçilir; o I. Balkan Savaşı'nın antlaşmasıdır. 1912 Uşi Antlaşması ile Trablusgarp ve Bingazi İtalya'ya bırakıldı.",
-     "yanlisNeden": "Savaş karıştırıldı: Brest-Litovsk I. Dünya Savaşı'ndadır.",
-     "anlat": [
-      "**Genel bakış**\n\n• **Trablusgarp Savaşı (1911–1912):** İtalya'nın sömürge arayışıyla Osmanlı'nın Kuzey Afrika'daki son toprağına saldırmasıyla başladı. Mustafa Kemal **\"Gazeteci Mustafa Şerif\"** adıyla gizlice bölgeye gidip **Derne ve Tobruk**'ta zafer kazandı (Sömürgeciliğe karşı ilk askerî başarısı). Balkan Savaşları çıkınca **Uşi Antlaşması** (1912) imzalanarak Trablusgarp İtalya'ya bırakıldı, **12 Ada** ise Yunanistan işgal etmesin diye geçici olarak İtalya'ya verildi."
-     ]
-    },
-    {
-     "id": "q18",
-     "olay": "Mustafa Kemal, Trablusgarp Savaşı'nda yerli halkı örgütleyerek İtalyanlara karşı başarılı mücadeleler vermiştir.",
-     "soru": "Mustafa Kemal'in bu savaşta görev yaptığı yerler hangisinde birlikte verilmiştir?",
-     "dogru": "Derne ve Tobruk",
-     "yanlis": "Gelibolu ve Bolayır",
-     "dogruSolda": false,
-     "tabela": "Derne ve Tobruk",
-     "aciklama": "Çanakkale seçilir; Mustafa Kemal Trablusgarp'ta Derne ve Tobruk'ta gönüllü olarak savaştı.",
-     "yanlisNeden": "Savaş karıştırıldı: Bolayır Balkan Savaşı'dır."
-    },
-    {
-     "id": "q25",
-     "olay": "Trablusgarp Savaşı ile ilgili hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Uşi Antlaşması ile On İki Ada kesin olarak Yunanistan'a bırakılmıştır.",
-     "yanlis": "Mustafa Kemal bölgeye \"Gazeteci Mustafa Şerif\" adıyla gitmiştir.",
-     "dogruSolda": true,
-     "tabela": "Genel bakış",
-     "aciklama": "On İki Ada Yunanistan'a değil, Balkan Savaşı çıktığı için geçici olarak İtalya'ya bırakıldı; İtalya adaları geri vermedi.",
-     "yanlisNeden": "Doğru bilgi."
-    },
-    {
-     "id": "q28",
-     "olay": "Mustafa Kemal, Trablusgarp'a gizlice gitmek için kimliğini saklamıştır.",
-     "soru": "Mustafa Kemal'in Trablusgarp'a giderken kullandığı ad hangisidir?",
-     "dogru": "Gazeteci Mustafa Şerif",
-     "yanlis": "Yüzbaşı Mustafa Selim",
-     "dogruSolda": true,
-     "tabela": "Gazeteci Mustafa Şerif",
-     "aciklama": "\"Yüzbaşı\" ya da \"Tüccar\" adları seçilir. Mısır İngiltere'nin elinde olduğu için Mustafa Kemal bölgeye \"Gazeteci Mustafa Şerif\" adıyla gizlice geçti.",
-     "yanlisNeden": "Rütbe tuzağı: Gerçek rütbesi akla gelir."
-    },
-    {
-     "id": "q31",
-     "olay": "Mustafa Kemal'in \"Gazeteci Mustafa Şerif\" adıyla gizlice gidip Derne ve Tobruk'ta başarı kazandığı savaş hangisidir?",
-     "soru": "",
-     "dogru": "Trablusgarp Savaşı",
-     "yanlis": "II. Balkan Savaşı",
-     "dogruSolda": true,
-     "tabela": "Trablusgarp Savaşı",
-     "aciklama": "Trablusgarp (1911-1912) Mustafa Kemal'in sömürgeciliğe karşı ilk askerî başarısıdır."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Meşrutiyetten Balkanlara: Tarihler ve Sonuçlar",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "akim",
+   "ad": "Fikir akımları yolu",
+   "alt": "Dört akım ve iflasları",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q32",
-     "olay": "Uşi Antlaşması'yla 12 Ada'nın geçici olarak İtalya'ya bırakılmasının nedeni hangisidir?",
+     "id": "a1",
+     "olay": "Herkesin eşit sayılarak bir arada tutulmasını savunan akım hangisidir?",
      "soru": "",
-     "dogru": "Adaların Yunanistan tarafından işgal edilmesini önlemek",
-     "yanlis": "Balkan devletlerine karşı üs kurmak",
+     "dogru": "Osmanlıcılık",
+     "yanlis": "Türkçülük",
      "dogruSolda": false,
-     "tabela": "Genel bakış",
-     "aciklama": "12 Ada, Yunanistan işgal etmesin diye geçici olarak İtalya'ya bırakıldı."
-    },
-    {
-     "id": "q39",
-     "olay": "Osmanlı Devleti'nin Kuzey Afrika'daki son toprağını kaybettiği savaş hangisidir?",
-     "soru": "",
-     "dogru": "Trablusgarp Savaşı",
-     "yanlis": "II. Balkan Savaşı",
-     "dogruSolda": true,
-     "tabela": "Trablusgarp Savaşı",
-     "aciklama": "1911-1912 Trablusgarp Savaşı sonunda Uşi Antlaşması ile Trablusgarp kaybedildi."
-    },
-    {
-     "id": "q06",
-     "olay": "I. Balkan Savaşı'nı sona erdiren 1913 tarihli Londra Antlaşması'yla Osmanlı Devleti'nin batı sınırı aşağıdaki hatlardan hangisi olmuştur?",
-     "soru": "",
-     "dogru": "Midye-Enez",
-     "yanlis": "Meriç",
-     "dogruSolda": false,
-     "tabela": "Midye-Enez",
-     "aciklama": "Çatalca-Silivri seçilir; Londra'da sınır Midye-Enez hattı oldu ve Arnavutluk bağımsızlığını kazandı.",
-     "yanlisNeden": "Lozan tuzağı: Meriç bugünkü sınırdır.",
+     "tabela": "Osmanlıcılık",
+     "aciklama": "Herkesin eşitliği Osmanlıcılıktır.",
+     "yanlisNeden": "Türkçülük Türklerin birliğidir.",
      "anlat": [
-      "**Genel bakış**\n\n• **Balkan Savaşları (1912–1913):** I. Balkan Savaşı'nda dört Balkan devleti (Bulgaristan, Yunanistan, Sırbistan, Karadağ) Osmanlı'yı yendi ve Midye-Enez hattının batısı kaybedildi (Arnavutluk bağımsızlığını ilan ederek Osmanlı'dan ayrılan son Balkan ülkesi oldu). II. Balkan Savaşı'nda ise Balkan devletleri kendi aralarında savaşınca Osmanlı fırsat bilip **Edirne ve Kırklareli**'ni (Doğu Trakya) geri aldı."
+      "• **Osmanlıcılık:** din ve ırk farkı gözetmeden **herkes eşit** sayılarak birleşme.\n• **İslamcılık:** **Müslümanlar halife etrafında** birleşecek.\n• **Türkçülük:** **Türkler millî bilinçle** birleşecek.\n• **Batıcılık:** **Batı'nın bilim ve tekniği** alınacak.\n\n**İflas:** **Osmanlıcılık**, **Balkan Savaşları**'nda gayrimüslimlerin ayrılmasıyla; **İslamcılık**, I. Dünya Savaşı'nda **Arapların İngilizlerle birlikte** Osmanlı'ya karşı ayaklanmasıyla geçerliliğini yitirdi."
      ]
     },
     {
-     "id": "q37",
-     "olay": "I. Balkan Savaşı ile ilgili hangisi doğrudur?",
+     "id": "a2",
+     "olay": "Müslümanların halife etrafında birleşmesini savunan akım hangisidir?",
      "soru": "",
-     "dogru": "Midye-Enez hattının batısı kaybedilmiştir",
-     "yanlis": "Balkan devletleri kendi aralarında savaşmıştır",
+     "dogru": "İslamcılık",
+     "yanlis": "Osmanlıcılık",
      "dogruSolda": true,
-     "tabela": "Genel bakış",
-     "aciklama": "I. Balkan Savaşı'nda Midye-Enez hattının batısı kaybedildi. Edirne ve Kırklareli'nin geri alınması II. Balkan Savaşı'ndadır."
+     "tabela": "İslamcılık",
+     "aciklama": "Halife etrafında birlik İslamcılıktır.",
+     "yanlisNeden": "Osmanlıcılık din farkı gözetmez."
     },
     {
-     "id": "q03",
-     "olay": "1909 yılında İstanbul'da meşrutiyet yönetimine karşı çıkan 31 Mart Olayı'nın sonucu hangisidir?",
+     "id": "a3",
+     "olay": "Batı'nın bilim ve tekniğinin alınmasını savunan akım hangisidir?",
+     "soru": "",
+     "dogru": "Batıcılık",
+     "yanlis": "Türkçülük",
+     "dogruSolda": false,
+     "tabela": "Batıcılık",
+     "aciklama": "Bilim ve teknik Batıcılıktır.",
+     "yanlisNeden": "Türkçülük millî bilinçtir."
+    },
+    {
+     "id": "a4",
+     "olay": "Türklerin millî bilinçle birleşmesini savunan akım hangisidir?",
+     "soru": "",
+     "dogru": "Türkçülük",
+     "yanlis": "İslamcılık",
+     "dogruSolda": true,
+     "tabela": "Türkçülük",
+     "aciklama": "Millî bilinç Türkçülüktür.",
+     "yanlisNeden": "İslamcılık ümmet birliğidir."
+    },
+    {
+     "id": "a5",
+     "olay": "Osmanlıcılık hangi olayla iflas etti?",
+     "soru": "",
+     "dogru": "Balkan Savaşları",
+     "yanlis": "I. Dünya Savaşı'nda Arap isyanı",
+     "dogruSolda": false,
+     "tabela": "Balkan Savaşları",
+     "aciklama": "Osmanlıcılık Balkan Savaşları'nda çöktü.",
+     "yanlisNeden": "Arap isyanı İslamcılığı bitirdi."
+    },
+    {
+     "id": "a6",
+     "olay": "İslamcılık hangi olayla geçerliliğini yitirdi?",
+     "soru": "",
+     "dogru": "I. Dünya Savaşı'nda Arapların İngilizlerle ayaklanması",
+     "yanlis": "Balkan Savaşları",
+     "dogruSolda": true,
+     "tabela": "I. Dünya Savaşı'nda",
+     "aciklama": "İslamcılık Arap isyanıyla çöktü.",
+     "yanlisNeden": "Balkan Savaşları Osmanlıcılığı bitirdi."
+    }
+   ]
+  },
+  {
+   "id": "mk",
+   "ad": "Mustafa Kemal'in eğitimi ve ilk görevleri yolu",
+   "alt": "Selanik'ten Hareket Ordusu'na",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "m1",
+     "olay": "Mustafa Kemal'in ilk görev yeri neresidir?",
+     "soru": "",
+     "dogru": "Şam 5. Ordu",
+     "yanlis": "Selanik 3. Ordu",
+     "dogruSolda": false,
+     "tabela": "Şam 5. Ordu",
+     "aciklama": "İlk görev Şam'dadır.",
+     "yanlisNeden": "Selanik doğduğu şehirdir.",
+     "anlat": [
+      "• **Selanik**'te doğdu.\n• Okullar sırasıyla: **Mahalle Mektebi → Şemsi Efendi İlkokulu → Selanik Mülkiye Rüştiyesi → Selanik Askerî Rüştiyesi → Manastır Askerî İdadisi → İstanbul Harp Okulu → İstanbul Harp Akademisi** (**1905, Kurmay Yüzbaşı**).\n• İlk görev yeri: **Şam 5. Ordu**; burada **Vatan ve Hürriyet Cemiyeti**'ni kurdu.\n• **1909**: 31 Mart İsyanı'nı bastıran **Hareket Ordusu**'nda **kurmay başkanı**."
+     ]
+    },
+    {
+     "id": "m2",
+     "olay": "Mustafa Kemal Şam'da hangi cemiyeti kurdu?",
+     "soru": "",
+     "dogru": "Vatan ve Hürriyet Cemiyeti",
+     "yanlis": "İttihat ve Terakki Cemiyeti",
+     "dogruSolda": true,
+     "tabela": "Vatan ve Hürriyet Cemiyeti",
+     "aciklama": "Şam'da Vatan ve Hürriyet'i kurdu.",
+     "yanlisNeden": "İttihat ve Terakki'yi o kurmadı."
+    },
+    {
+     "id": "m3",
+     "olay": "Mustafa Kemal Harp Akademisi'ni hangi rütbeyle bitirdi?",
+     "soru": "",
+     "dogru": "Kurmay Yüzbaşı (1905)",
+     "yanlis": "Binbaşı",
+     "dogruSolda": false,
+     "tabela": "Kurmay Yüzbaşı (1905)",
+     "aciklama": "1905'te Kurmay Yüzbaşı oldu.",
+     "yanlisNeden": "Binbaşı sonradır."
+    },
+    {
+     "id": "m4",
+     "olay": "Mustafa Kemal'in Manastır'da okuduğu okul hangisidir?",
+     "soru": "",
+     "dogru": "Askerî İdadi",
+     "yanlis": "Mülkiye Rüştiyesi",
+     "dogruSolda": true,
+     "tabela": "Askerî İdadi",
+     "aciklama": "Manastır'da Askerî İdadi'de okudu.",
+     "yanlisNeden": "Mülkiye Rüştiyesi Selanik'tedir."
+    },
+    {
+     "id": "m5",
+     "olay": "Mustafa Kemal'in ilk okulu hangisidir?",
+     "soru": "",
+     "dogru": "Mahalle Mektebi",
+     "yanlis": "Şemsi Efendi İlkokulu",
+     "dogruSolda": false,
+     "tabela": "Mahalle Mektebi",
+     "aciklama": "İlk okul Mahalle Mektebi'dir; sonra Şemsi Efendi'ye geçti.",
+     "yanlisNeden": "Şemsi Efendi ikinci okuldur."
+    },
+    {
+     "id": "m6",
+     "olay": "Mustafa Kemal 1909'da hangi orduda görev yaptı?",
+     "soru": "",
+     "dogru": "Hareket Ordusu (kurmay başkanı)",
+     "yanlis": "Kuva-yı İnzibatiye",
+     "dogruSolda": true,
+     "tabela": "Hareket Ordusu (kurmay",
+     "aciklama": "Hareket Ordusu 31 Mart'ı bastırdı.",
+     "yanlisNeden": "Kuva-yı İnzibatiye halife ordusudur."
+    },
+    {
+     "id": "m7",
+     "olay": "Hangi sıralama doğrudur?",
+     "soru": "",
+     "dogru": "Askerî Rüştiye, Askerî İdadi, Harp Okulu, Harp Akademisi",
+     "yanlis": "Askerî İdadi, Askerî Rüştiye, Harp Akademisi, Harp Okulu",
+     "dogruSolda": false,
+     "tabela": "Askerî Rüştiye, Askerî",
+     "aciklama": "Rüştiye, idadi, harp okulu, akademi.",
+     "yanlisNeden": "Rüştiye idadiden öncedir."
+    }
+   ]
+  },
+  {
+   "id": "mesrutiyet",
+   "ad": "Meşrutiyetten Balkanlara yolu",
+   "alt": "1908-1913",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "s1",
+     "olay": "II. Meşrutiyet ile ne oldu?",
+     "soru": "",
+     "dogru": "Kanun-i Esasi yeniden yürürlüğe girdi, Meclis açıldı",
+     "yanlis": "Cumhuriyet ilan edildi",
+     "dogruSolda": false,
+     "tabela": "Kanun-i Esasi yeniden",
+     "aciklama": "II. Meşrutiyet anayasayı geri getirdi.",
+     "yanlisNeden": "Cumhuriyet 1923'tedir.",
+     "anlat": [
+      "• **II. Meşrutiyet (24 Temmuz 1908):** **Kanun-i Esasi yeniden** yürürlüğe girdi, **Meclis açıldı**.\n• **31 Mart Olayı (13 Nisan 1909):** meşrutiyete karşı ayaklanma; **Hareket Ordusu** bastırdı; **II. Abdülhamit tahttan indirildi**.\n• **Bâbıâli Baskını (1913):** **İttihat ve Terakki** yönetime **tamamen hâkim** oldu."
+     ]
+    },
+    {
+     "id": "s2",
+     "olay": "31 Mart Olayı'nın sonucu nedir?",
      "soru": "",
      "dogru": "II. Abdülhamit tahttan indirildi",
-     "yanlis": "Trablusgarp İtalya'ya bırakıldı",
-     "dogruSolda": false,
-     "tabela": "Meşrutiyetten Balkanlara",
-     "aciklama": "\"İttihat ve Terakki kapatıldı\" seçilir; 1909'daki 31 Mart Olayı'nı Hareket Ordusu bastırdı ve II. Abdülhamit tahttan indirildi.",
-     "yanlisNeden": "Sonraki olay: Uşi 1912'dir.",
-     "anlat": [
-      "**Meşrutiyetten Balkanlara: Tarihler ve Sonuçlar**\n\n• **II. Meşrutiyet**: Tarih: **24 Temmuz 1908**; Sonuç / Önemi: Kanun-i Esasi yeniden yürürlüğe girdi, Meclis açıldı\n• **31 Mart Olayı**: Tarih: 13 Nisan 1909; Sonuç / Önemi: Meşrutiyete karşı ayaklanma; **Hareket Ordusu** bastırdı, **II. Abdülhamit tahttan indirildi**\n• **Bâbıâli Baskını**: Tarih: 1913; Sonuç / Önemi: İttihat ve Terakki yönetime **tamamen hâkim** oldu"
-     ]
+     "yanlis": "II. Meşrutiyet ilan edildi",
+     "dogruSolda": true,
+     "tabela": "II. Abdülhamit tahttan",
+     "aciklama": "Hareket Ordusu isyanı bastırdı, Abdülhamit tahttan indirildi.",
+     "yanlisNeden": "Meşrutiyet 1908'de ilan edilmişti."
     },
     {
-     "id": "q16",
-     "olay": "II. Meşrutiyet aşağıdaki tarihlerin hangisinde ilan edilmiştir?",
+     "id": "s3",
+     "olay": "İttihat ve Terakki'nin yönetime tamamen hâkim olduğu olay hangisidir?",
+     "soru": "",
+     "dogru": "Bâbıâli Baskını (1913)",
+     "yanlis": "31 Mart Olayı",
+     "dogruSolda": false,
+     "tabela": "Bâbıâli Baskını (1913)",
+     "aciklama": "Bâbıâli Baskını İttihatçıları iktidara taşıdı.",
+     "yanlisNeden": "31 Mart meşrutiyete karşı ayaklanmadır."
+    },
+    {
+     "id": "s4",
+     "olay": "II. Meşrutiyet hangi tarihte ilan edildi?",
      "soru": "",
      "dogru": "24 Temmuz 1908",
-     "yanlis": "23 Aralık 1876",
+     "yanlis": "13 Nisan 1909",
      "dogruSolda": true,
      "tabela": "24 Temmuz 1908",
-     "aciklama": "13 Nisan 1909 seçilir; o 31 Mart Olayı'dır. II. Meşrutiyet 24 Temmuz 1908'de ilan edildi.",
-     "yanlisNeden": "Sıra kaydırıldı: I. Meşrutiyet'tir."
-    },
-    {
-     "id": "q17",
-     "olay": "İttihat ve Terakki Cemiyeti'nin yönetime tamamen hâkim olduğu olay hangisidir?",
-     "soru": "",
-     "dogru": "Bâbıâli Baskını",
-     "yanlis": "Mondros Ateşkesi",
-     "dogruSolda": false,
-     "tabela": "Bâbıâli Baskını",
-     "aciklama": "II. Meşrutiyet seçilir; İttihat ve Terakki tam hâkimiyeti 1913 Bâbıâli Baskını ile kurdu.",
-     "yanlisNeden": "Tersine çevrildi: Mondros'tan sonra yönetim bıraktı."
+     "aciklama": "II. Meşrutiyet 24 Temmuz 1908'dir.",
+     "yanlisNeden": "13 Nisan 1909 31 Mart Olayı'dır."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Meşrutiyetten Balkanlara: Tarihler ve Sonuçlar (2)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "trablus",
+   "ad": "Trablusgarp Savaşı yolu",
+   "alt": "1911-1912",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q35",
-     "olay": "I. Vatan ve Hürriyet Cemiyetinin kurulması\nII. Hareket Ordusu'nda görev alması\nIII. Trablusgarp Savaşı'na katılması\nIV. Sofya ataşemiliterliğine atanması",
-     "soru": "Mustafa Kemal'in hayatındaki bu gelişmelerin eskiden yeniye doğru sıralanışı hangisinde doğru verilmiştir?",
-     "dogru": "I - II - III - IV",
-     "yanlis": "II - I - III - IV",
-     "dogruSolda": false,
-     "tabela": "Meşrutiyetten Balkanlara",
-     "aciklama": "Vatan ve Hürriyet 1906, Hareket Ordusu 1909, Trablusgarp 1911, Sofya 1913'tür."
-    },
-    {
-     "id": "q38",
-     "olay": "Mustafa Kemal, 1909'da çıkan gerici bir isyanı bastıran ordunun kurmay başkanlığını yapmıştır.",
-     "soru": "Bu isyan ve ordu hangisinde birlikte verilmiştir?",
-     "dogru": "31 Mart İsyanı – Hareket Ordusu",
-     "yanlis": "Şeyh Sait İsyanı – Hareket Ordusu",
-     "dogruSolda": true,
-     "tabela": "Meşrutiyetten Balkanlara",
-     "aciklama": "1909'daki gerici 31 Mart İsyanı'nı Hareket Ordusu bastırdı; Mustafa Kemal bu orduda kurmay başkanıydı."
-    },
-    {
-     "id": "q07",
-     "olay": "II. Balkan Savaşı'nda Balkan devletlerinin kendi aralarında savaşmasından yararlanan Osmanlı Devleti, aşağıdaki şehirlerden hangisini geri almıştır?",
+     "id": "t1",
+     "olay": "Trablusgarp Savaşı'nı hangi devlet başlattı?",
      "soru": "",
-     "dogru": "Edirne",
-     "yanlis": "Selanik",
+     "dogru": "İtalya",
+     "yanlis": "Fransa",
      "dogruSolda": true,
-     "tabela": "Edirne",
-     "aciklama": "Selanik seçilir; II. Balkan Savaşı'nda Balkan devletleri Bulgaristan'a karşı savaşırken Osmanlı Edirne'yi geri aldı.",
-     "yanlisNeden": "Duygusal tuzak: Mustafa Kemal'in doğduğu şehir olduğu için seçilir.",
+     "tabela": "İtalya",
+     "aciklama": "Trablusgarp'a İtalya saldırdı.",
+     "yanlisNeden": "Fransa Cezayir ve Tunus'u almıştı.",
      "anlat": [
-      "**Meşrutiyetten Balkanlara: Tarihler ve Sonuçlar**\n\n• **I. Balkan Savaşı**: Tarih: 1912-1913; Sonuç / Önemi: Osmanlı'ya karşı **Sırbistan, Karadağ, Yunanistan, Bulgaristan** savaştı\n• **II. Balkan Savaşı**: Tarih: 1913; Sonuç / Önemi: Balkan devletleri Bulgaristan'a saldırdı; **Romanya yalnız bu savaşa**, Bulgaristan'a karşı girdi. Osmanlı Edirne'yi geri aldı"
+      "• **İtalya**'nın **sömürge arayışıyla** Osmanlı'nın **Kuzey Afrika'daki son toprağına** saldırmasıyla başladı.\n• Mustafa Kemal **\"Gazeteci Mustafa Şerif\"** adıyla gizlice gitti; **Derne ve Tobruk**'ta zafer kazandı (**sömürgeciliğe karşı ilk askerî başarısı**).\n• Balkan Savaşları çıkınca **Uşi Antlaşması (1912)**: **Trablusgarp İtalya'ya** bırakıldı; **12 Ada**, Yunanistan işgal etmesin diye **geçici olarak İtalya'ya** verildi."
      ]
     },
     {
-     "id": "q24",
-     "olay": "Hangisi I. Balkan Savaşı'nda Osmanlı Devleti'ne karşı savaşan devletlerden biri değildir?",
+     "id": "t2",
+     "olay": "Mustafa Kemal Trablusgarp'a hangi adla gitti?",
+     "soru": "",
+     "dogru": "Gazeteci Mustafa Şerif",
+     "yanlis": "Mustafa Kemal Bey",
+     "dogruSolda": false,
+     "tabela": "Gazeteci Mustafa Şerif",
+     "aciklama": "Gazeteci Mustafa Şerif adıyla gizlice gitti.",
+     "yanlisNeden": "Gerçek adıyla gitmedi."
+    },
+    {
+     "id": "t3",
+     "olay": "Mustafa Kemal Trablusgarp'ta nerede zafer kazandı?",
+     "soru": "",
+     "dogru": "Derne ve Tobruk",
+     "yanlis": "Çanakkale",
+     "dogruSolda": true,
+     "tabela": "Derne ve Tobruk",
+     "aciklama": "Derne ve Tobruk'ta başarı kazandı.",
+     "yanlisNeden": "Çanakkale I. Dünya Savaşı'dır."
+    },
+    {
+     "id": "t4",
+     "olay": "Trablusgarp Savaşı'nı bitiren antlaşma hangisidir?",
+     "soru": "",
+     "dogru": "Uşi (1912)",
+     "yanlis": "Londra (1913)",
+     "dogruSolda": false,
+     "tabela": "Uşi (1912)",
+     "aciklama": "Uşi Antlaşması savaşı bitirdi.",
+     "yanlisNeden": "Londra I. Balkan Savaşı'nı bitirdi."
+    },
+    {
+     "id": "t5",
+     "olay": "Uşi ile 12 Ada neden İtalya'ya geçici olarak bırakıldı?",
+     "soru": "",
+     "dogru": "Yunanistan işgal etmesin diye",
+     "yanlis": "İtalya savaşı kazandığı için",
+     "dogruSolda": true,
+     "tabela": "Yunanistan işgal etmesin",
+     "aciklama": "12 Ada Yunan işgalini önlemek için bırakıldı.",
+     "yanlisNeden": "Geçici bırakma amacı buydu."
+    },
+    {
+     "id": "t6",
+     "olay": "Trablusgarp Osmanlı için neden önemliydi?",
+     "soru": "",
+     "dogru": "Kuzey Afrika'daki son toprağıydı",
+     "yanlis": "Balkanlardaki son toprağıydı",
+     "dogruSolda": false,
+     "tabela": "Kuzey Afrika'daki son",
+     "aciklama": "Trablusgarp Kuzey Afrika'daki son topraktı.",
+     "yanlisNeden": "Balkan toprağı değildir."
+    }
+   ]
+  },
+  {
+   "id": "balkan",
+   "ad": "Balkan Savaşları yolu",
+   "alt": "I. ve II. Balkan Savaşı",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "b1",
+     "olay": "Hangisi I. Balkan Savaşı'nda Osmanlı'ya karşı savaşmadı?",
      "soru": "",
      "dogru": "Romanya",
      "yanlis": "Karadağ",
-     "dogruSolda": false,
+     "dogruSolda": true,
      "tabela": "Romanya",
-     "aciklama": "Romanya da Balkan devleti olduğu için listede sanılır; yalnız II. Balkan Savaşı'nda Bulgaristan'a karşı savaşa girdi.",
-     "yanlisNeden": "Doğru bilgi: Savaşı ilk başlatan Karadağ'dır."
+     "aciklama": "Romanya yalnız II. Balkan Savaşı'na girdi.",
+     "yanlisNeden": "Karadağ I. Balkan Savaşı'nda savaştı.",
+     "anlat": [
+      "• **I. Balkan Savaşı (1912-1913):** **Bulgaristan, Yunanistan, Sırbistan, Karadağ** Osmanlı'yı yendi; **Midye-Enez hattının batısı** kaybedildi. **Arnavutluk** bağımsızlığını ilan ederek ayrılan **son Balkan ülkesi** oldu.\n• **II. Balkan Savaşı (1913):** Balkan devletleri **Bulgaristan'a** saldırdı; **Romanya yalnız bu savaşa**, Bulgaristan'a karşı girdi. Osmanlı fırsatı değerlendirip **Edirne ve Kırklareli**'ni (Doğu Trakya) geri aldı."
+     ]
     },
     {
-     "id": "q26",
-     "olay": "I. Balkan Savaşı sırasında bağımsızlığını ilan ederek Osmanlı Devleti'nden ayrılan son Balkan devleti hangisidir?",
+     "id": "b2",
+     "olay": "I. Balkan Savaşı'nda hangi hattın batısı kaybedildi?",
+     "soru": "",
+     "dogru": "Midye-Enez",
+     "yanlis": "Milne",
+     "dogruSolda": false,
+     "tabela": "Midye-Enez",
+     "aciklama": "Midye-Enez hattının batısı kaybedildi.",
+     "yanlisNeden": "Milne Hattı 1919'da İzmir'dedir."
+    },
+    {
+     "id": "b3",
+     "olay": "Osmanlı'dan ayrılan son Balkan ülkesi hangisidir?",
      "soru": "",
      "dogru": "Arnavutluk",
      "yanlis": "Bulgaristan",
      "dogruSolda": true,
      "tabela": "Arnavutluk",
-     "aciklama": "Bulgaristan ve Sırbistan daha önce ayrılmıştı. Arnavutluk I. Balkan Savaşı sırasında bağımsızlığını ilan etti.",
-     "yanlisNeden": "Önceki ayrılık: Bulgaristan 1908'de bağımsız oldu."
+     "aciklama": "Arnavutluk son ayrılan ülkedir.",
+     "yanlisNeden": "Bulgaristan 1908'de bağımsız oldu."
     },
     {
-     "id": "q30",
-     "olay": "II. Balkan Savaşı sonunda Osmanlı Devleti'nin geri aldığı yerler hangisinde birlikte verilmiştir?",
+     "id": "b4",
+     "olay": "II. Balkan Savaşı'nda Osmanlı ne kazandı?",
      "soru": "",
-     "dogru": "Edirne ve Kırklareli",
-     "yanlis": "Midye ve Enez",
+     "dogru": "Edirne ve Kırklareli'ni geri aldı",
+     "yanlis": "Selanik'i geri aldı",
      "dogruSolda": false,
-     "tabela": "Edirne ve Kırklareli",
-     "aciklama": "Midye ve Enez seçilir; onlar Londra'daki sınır hattıdır. Balkan devletleri Bulgaristan'a saldırınca Osmanlı Edirne ve Kırklareli'ni geri aldı.",
-     "yanlisNeden": "Sınır tuzağı: Londra Antlaşması'nın sınır hattıdır."
+     "tabela": "Edirne ve Kırklareli'ni",
+     "aciklama": "Osmanlı Edirne ve Kırklareli'ni aldı.",
+     "yanlisNeden": "Selanik geri alınamadı."
     },
     {
-     "id": "q33",
-     "olay": "Osmanlı Devleti'nin Edirne ve Kırklareli'yi geri aldığı savaş hangisidir?",
+     "id": "b5",
+     "olay": "II. Balkan Savaşı'nda Balkan devletleri kime saldırdı?",
      "soru": "",
-     "dogru": "II. Balkan Savaşı",
-     "yanlis": "I. Balkan Savaşı",
+     "dogru": "Bulgaristan",
+     "yanlis": "Osmanlı",
      "dogruSolda": true,
-     "tabela": "II. Balkan Savaşı",
-     "aciklama": "I. Balkan'da Midye-Enez batısı kaybedildi; II. Balkan'da Edirne ve Kırklareli geri alındı."
+     "tabela": "Bulgaristan",
+     "aciklama": "Balkan devletleri Bulgaristan'a saldırdı.",
+     "yanlisNeden": "Osmanlı fırsat bilip savaşa girdi."
+    },
+    {
+     "id": "b6",
+     "olay": "Romanya hangi Balkan Savaşı'na girdi?",
+     "soru": "",
+     "dogru": "Yalnız II. Balkan Savaşı'na",
+     "yanlis": "Yalnız I. Balkan Savaşı'na",
+     "dogruSolda": false,
+     "tabela": "Yalnız II. Balkan Savaşı'na",
+     "aciklama": "Romanya yalnız II. savaşa, Bulgaristan'a karşı girdi.",
+     "yanlisNeden": "I. savaşta yoktu."
     }
    ]
   },
   {
-   "id": "y4",
-   "ad": "4. Meşrutiyetten Balkanlara: Tarihler ve Sonuçlar (3)",
-   "alt": "II. Meşrutiyet Dönemi Basını",
+   "id": "basin",
+   "ad": "II. Meşrutiyet basını yolu",
+   "alt": "Hangi yayın hangi akım?",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "19. yüzyılda Osmanlı Devleti'ni dağılmaktan kurtarmak amacıyla ortaya çıkan fikir akımlarından biri, devletteki bütün unsurları eşit haklarla \"Osmanlı\" kimliği altında birleştirmeyi amaçlamıştır.",
-     "soru": "Osmanlıcılık fikri aşağıdaki olaylardan hangisiyle iflas etmiştir?",
-     "dogru": "Balkan Savaşları",
-     "yanlis": "Trablusgarp Savaşı",
+     "id": "p1",
+     "olay": "Batıcılığı savunan dergi hangisidir?",
+     "soru": "",
+     "dogru": "İçtihat (Abdullah Cevdet)",
+     "yanlis": "Volkan",
      "dogruSolda": true,
-     "tabela": "Balkan Savaşları",
-     "aciklama": "Trablusgarp seçilir; Osmanlıcılığı bitiren, Hristiyan halkların ayrı devletler kurup Osmanlı'ya karşı savaştığı Balkan Savaşlarıdır.",
-     "yanlisNeden": "Toprak kaybı tuzağı: Trablusgarp bir dış saldırıdır, halkların ayrılması değildir.",
+     "tabela": "İçtihat (Abdullah Cevdet)",
+     "aciklama": "İçtihat Batıcıdır.",
+     "yanlisNeden": "Volkan İslamcıdır.",
      "anlat": [
-      "**Meşrutiyetten Balkanlara: Tarihler ve Sonuçlar**\n\n**Fikir akımları nerede iflas etti?** **Osmanlıcılık**, Balkan Savaşları'nda gayrimüslim unsurların ayrılmasıyla; **İslamcılık**, I. Dünya Savaşı'nda **Arapların İngilizlerle birlikte Osmanlı'ya karşı ayaklanmasıyla** geçerliliğini yitirdi."
+      "Meşrutiyetle **sansür gevşedi**, yüzlerce gazete ve dergi çıktı.\n\n• **İçtihat** (Abdullah Cevdet): **Batıcılık**; laiklik ve reformlar\n• **Volkan** (Derviş Vahdeti): **İslamcı**, muhafazakâr; meşrutiyete karşı; **31 Mart**'ta kışkırtıcı\n• **Sırat-ı Müstakim / Sebilürreşad** (Eşref Edip, Mehmet Âkif): **İslamcılık**\n• **Türk Yurdu** (Yusuf Akçura): **Türkçülük**\n• **Genç Kalemler** (Selanik; Ömer Seyfettin, Ali Canip): **Türkçülük**; \"**Yeni Lisan**\"\n• **Tanin** (Hüseyin Cahit): **İttihat ve Terakki** yanlısı\n• **Meşveret** (Ahmet Rıza, **Paris**): **Jön Türklerin** ve İttihat ve Terakki'nin yayın organı\n• **Mizan** (Mizancı Murat): önce meşrutiyetçi, sonra **İttihat ve Terakki karşıtı**"
      ]
     },
     {
-     "id": "q02",
-     "olay": "Osmanlı Devleti'ndeki bütün Müslümanları halifenin etrafında birleştirmeyi amaçlayan İslamcılık fikri aşağıdaki olaylardan hangisiyle geçerliliğini yitirmiştir?",
+     "id": "p2",
+     "olay": "31 Mart Olayı'nda kışkırtıcı rol oynayan gazete hangisidir?",
      "soru": "",
-     "dogru": "I. Dünya Savaşı'ndaki Arap isyanları",
-     "yanlis": "Trablusgarp Savaşı",
-     "dogruSolda": false,
-     "tabela": "Meşrutiyetten Balkanlara",
-     "aciklama": "Balkan Savaşları seçilir; o Osmanlıcılığın iflasıdır. Arapların İngilizlerle iş birliği yaparak Osmanlı'ya karşı ayaklanması İslamcılığın iflasıdır.",
-     "yanlisNeden": "Müslüman toprak tuzağı: Trablusgarp halkı Osmanlı'ya bağlı kaldı."
-    },
-    {
-     "id": "q05",
-     "olay": "Trablusgarp Savaşı'nı sona erdiren Uşi Antlaşması, Osmanlı Devleti tarafından aceleyle imzalanmıştır.",
-     "soru": "Bunun temel sebebi hangisidir?",
-     "dogru": "Balkan Savaşı'nın başlaması",
-     "yanlis": "I. Dünya Savaşı'nın başlaması",
-     "dogruSolda": false,
-     "tabela": "Balkan Savaşı'nın başlaması",
-     "aciklama": "I. Dünya Savaşı seçilir; acele, Balkan Savaşı'nın başlamasından kaynaklandı. On İki Ada da bu nedenle geçici olarak İtalya'ya bırakıldı.",
-     "yanlisNeden": "Kronoloji: 1914'tür."
-    },
-    {
-     "id": "q41",
-     "olay": "Derviş Vahdeti tarafından çıkarılan, meşrutiyet yönetimine karşı muhalefetiyle 31 Mart Olayı'nda kışkırtıcı rol oynayan gazete hangisidir?",
-     "soru": "",
-     "dogru": "Volkan",
+     "dogru": "Volkan (Derviş Vahdeti)",
      "yanlis": "Tanin",
-     "dogruSolda": true,
-     "tabela": "Volkan",
-     "aciklama": "Volkan, İslamcı ve muhafazakâr çizgide bir gazeteydi; 31 Mart Olayı'nın kışkırtıcıları arasında sayılır.",
-     "yanlisNeden": "Tanin, İttihat ve Terakki yanlısı bir gazetedir.",
-     "anlat": [
-      "**II. Meşrutiyet Dönemi Basını**\n\nMeşrutiyetle sansür gevşedi, yüzlerce gazete ve dergi çıktı. Sınavda hangi yayının **hangi fikir akımını** savunduğu sorulur.\n• **İçtihat** (Abdullah Cevdet): **Batıcılık**; laiklik ve toplumsal-hukuki reformlar\n• **Volkan** (Derviş Vahdeti): **İslamcı**, muhafazakâr; meşrutiyet yönetimine karşı; **31 Mart Olayı**'nda kışkırtıcı rol oynadı\n• **Sırat-ı Müstakim / Sebilürreşad** (Eşref Edip, Mehmet Âkif): **İslamcılık**"
-     ]
+     "dogruSolda": false,
+     "tabela": "Volkan (Derviş Vahdeti)",
+     "aciklama": "Volkan 31 Mart'ta kışkırttı.",
+     "yanlisNeden": "Tanin İttihatçıdır."
     },
     {
-     "id": "q29",
-     "olay": "Mustafa Kemal'in öğrenim hayatındaki okulların sıralaması hangisinde doğru olarak verilmiştir?",
+     "id": "p3",
+     "olay": "Türk Yurdu dergisini kim çıkardı ve hangi akımı savundu?",
      "soru": "",
-     "dogru": "Selanik Askerî Rüştiyesi - Manastır Askerî İdadisi - Harbiye",
-     "yanlis": "Manastır Askerî İdadisi - Selanik Askerî Rüştiyesi - Harbiye",
+     "dogru": "Yusuf Akçura, Türkçülük",
+     "yanlis": "Abdullah Cevdet, Batıcılık",
      "dogruSolda": true,
-     "tabela": "II. Meşrutiyet Dönemi Basını",
-     "aciklama": "Manastır İdadisi ile Selanik Rüştiyesi'nin sırası karıştırılır; önce rüştiye, sonra idadi, sonra Harbiye.",
-     "yanlisNeden": "İlk ikisi yer değiştirdi.",
-     "anlat": [
-      "**II. Meşrutiyet Dönemi Basını**\n\n• **Türk Yurdu** (Yusuf Akçura): **Türkçülük**\n• **Genç Kalemler** (Selanik; Ömer Seyfettin, Ali Canip): **Türkçülük**; dilde sadeleşme (\"Yeni Lisan\")\n• **Tanin** (Hüseyin Cahit): **İttihat ve Terakki** yanlısı\n• **Meşveret** (Ahmet Rıza, Paris): Jön Türklerin ve **İttihat ve Terakki**'nin yayın organı; meşrutiyetçi\n• **Mizan** (Mizancı Murat): Önce meşrutiyetçi, sonra **İttihat ve Terakki karşıtı** muhalif"
-     ]
+     "tabela": "Yusuf Akçura, Türkçülük",
+     "aciklama": "Türk Yurdu Akçura'nındır, Türkçüdür.",
+     "yanlisNeden": "Abdullah Cevdet İçtihat'ı çıkardı."
     },
     {
-     "id": "q14",
-     "olay": "Millî Mücadele'nin ve Cumhuriyet'in fikrî temelini oluşturan fikir akımı hangisidir?",
+     "id": "p4",
+     "olay": "Dilde sadeleşmeyi (\"Yeni Lisan\") savunan dergi hangisidir?",
      "soru": "",
-     "dogru": "Türkçülük",
-     "yanlis": "Batıcılık",
-     "dogruSolda": true,
-     "tabela": "Türkçülük",
-     "aciklama": "Batıcılık da Cumhuriyeti etkilediği için seçilir; Millî Mücadele'nin temeli Türkçülüktür. Ziya Gökalp önemli temsilcisidir.",
-     "yanlisNeden": "Etki tuzağı: İnkılapları etkiledi ama temel Türkçülüktür.",
-     "anlat": [
-      "**II. Meşrutiyet Dönemi Basını**\n\nSakın düşme: **İçtihat Batıcı**, **Volkan İslamcı**, **Türk Yurdu ve Genç Kalemler Türkçü**, **Meşveret ve Tanin İttihatçı**."
-     ]
+     "dogru": "Genç Kalemler",
+     "yanlis": "Sırat-ı Müstakim",
+     "dogruSolda": false,
+     "tabela": "Genç Kalemler",
+     "aciklama": "Yeni Lisan Genç Kalemler'indir.",
+     "yanlisNeden": "Sırat-ı Müstakim İslamcıdır."
     },
     {
-     "id": "q34",
-     "olay": "I. Osmanlıcılık\nII. İslamcılık\nIII. Türkçülük\nIV. Liberalizm",
-     "soru": "Yukarıdakilerden hangileri 20. yüzyıl başında Osmanlı Devleti'ni kurtarmak amacıyla ortaya çıkan fikir akımlarındandır?",
-     "dogru": "I, II ve III",
-     "yanlis": "I, III ve IV",
-     "dogruSolda": true,
-     "tabela": "II. Meşrutiyet Dönemi Basını",
-     "aciklama": "Dört akım Osmanlıcılık, İslamcılık, Türkçülük ve Batıcılıktır."
-    },
-    {
-     "id": "q40",
-     "olay": "Aşağıdaki yayın - fikir akımı eşleştirmelerinden hangisi yanlıştır?",
+     "id": "p5",
+     "olay": "İttihat ve Terakki yanlısı Tanin gazetesini kim çıkardı?",
      "soru": "",
-     "dogru": "Genç Kalemler - Osmanlıcılık",
-     "yanlis": "Sebilürreşad - İslamcılık",
+     "dogru": "Hüseyin Cahit",
+     "yanlis": "Ahmet Rıza",
      "dogruSolda": true,
-     "tabela": "Genç Kalemler - Osmanlıcılık",
-     "aciklama": "Genç Kalemler Selanik'te çıkan Türkçü bir dergidir; dilde sadeleşmeyi savundu.",
-     "yanlisNeden": "Sebilürreşad İslamcı çizgidedir; doğrudur."
+     "tabela": "Hüseyin Cahit",
+     "aciklama": "Tanin Hüseyin Cahit'indir.",
+     "yanlisNeden": "Ahmet Rıza Meşveret'i çıkardı."
+    },
+    {
+     "id": "p6",
+     "olay": "Jön Türklerin Paris'teki yayın organı hangisidir?",
+     "soru": "",
+     "dogru": "Meşveret (Ahmet Rıza)",
+     "yanlis": "Mizan",
+     "dogruSolda": false,
+     "tabela": "Meşveret (Ahmet Rıza)",
+     "aciklama": "Meşveret Paris'tedir.",
+     "yanlisNeden": "Mizan Mizancı Murat'ındır."
+    },
+    {
+     "id": "p7",
+     "olay": "Önce meşrutiyetçi, sonra İttihat ve Terakki karşıtı olan yayın hangisidir?",
+     "soru": "",
+     "dogru": "Mizan",
+     "yanlis": "Meşveret",
+     "dogruSolda": true,
+     "tabela": "Mizan",
+     "aciklama": "Mizan muhalif oldu.",
+     "yanlisNeden": "Meşveret İttihatçıdır."
+    },
+    {
+     "id": "p8",
+     "olay": "Sırat-ı Müstakim / Sebilürreşad hangi akımı savundu?",
+     "soru": "",
+     "dogru": "İslamcılık",
+     "yanlis": "Türkçülük",
+     "dogruSolda": false,
+     "tabela": "İslamcılık",
+     "aciklama": "Sebilürreşad İslamcıdır.",
+     "yanlisNeden": "Türkçü yayınlar Türk Yurdu ve Genç Kalemler'dir."
+    },
+    {
+     "id": "p9",
+     "olay": "Genç Kalemler dergisi nerede çıktı?",
+     "soru": "",
+     "dogru": "Selanik",
+     "yanlis": "İstanbul",
+     "dogruSolda": true,
+     "tabela": "Selanik",
+     "aciklama": "Genç Kalemler Selanik'te çıktı.",
+     "yanlisNeden": "İstanbul yanlıştır."
+    },
+    {
+     "id": "p10",
+     "olay": "II. Meşrutiyet'te basında ne değişti?",
+     "soru": "",
+     "dogru": "Sansür gevşedi, yüzlerce yayın çıktı",
+     "yanlis": "Bütün gazeteler kapatıldı",
+     "dogruSolda": true,
+     "tabela": "Sansür gevşedi, yüzlerce",
+     "aciklama": "Sansür gevşedi.",
+     "yanlisNeden": "Gazeteler kapatılmadı."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Bir öğretmen \"Arapların ayaklanması bir fikir akımını bitirdi\" dedi.",
+   "soru": "Hangi akım?",
+   "dogru": "İslamcılık",
+   "yanlis": "Osmanlıcılık",
+   "dogruSolda": false,
+   "tabela": "İslamcılık",
+   "aciklama": "Arap isyanı İslamcılığı bitirdi.",
+   "yanlisNeden": "Osmanlıcılık Balkanlarda bitti."
+  },
+  {
+   "id": "e2",
+   "olay": "Hangi sıralama doğrudur?",
+   "soru": "",
+   "dogru": "II. Meşrutiyet, 31 Mart, Trablusgarp, Balkan Savaşları",
+   "yanlis": "31 Mart, II. Meşrutiyet, Balkan Savaşları, Trablusgarp",
+   "dogruSolda": true,
+   "tabela": "II. Meşrutiyet, 31 Mart",
+   "aciklama": "1908, 1909, 1911, 1912.",
+   "yanlisNeden": "31 Mart Meşrutiyet'ten sonradır."
+  },
+  {
+   "id": "e3",
+   "olay": "Hangi eşleştirme yanlıştır?",
+   "soru": "",
+   "dogru": "İçtihat - İslamcılık",
+   "yanlis": "Türk Yurdu - Türkçülük",
+   "dogruSolda": false,
+   "tabela": "İçtihat - İslamcılık",
+   "aciklama": "İçtihat Batıcıdır.",
+   "yanlisNeden": "Türk Yurdu Türkçüdür, doğrudur."
+  },
+  {
+   "id": "e4",
+   "olay": "Mustafa Kemal'in sömürgeciliğe karşı ilk askerî başarısı nerededir?",
+   "soru": "",
+   "dogru": "Trablusgarp (Derne, Tobruk)",
+   "yanlis": "Çanakkale",
+   "dogruSolda": true,
+   "tabela": "Trablusgarp (Derne, Tobruk)",
+   "aciklama": "İlk başarı Trablusgarp'tadır.",
+   "yanlisNeden": "Çanakkale I. Dünya Savaşı'ndadır."
+  },
+  {
+   "id": "e5",
+   "olay": "Uşi Antlaşması'nın imzalanmasını hızlandıran olay nedir?",
+   "soru": "",
+   "dogru": "Balkan Savaşları'nın çıkması",
+   "yanlis": "31 Mart Olayı",
+   "dogruSolda": false,
+   "tabela": "Balkan Savaşları'nın çıkması",
+   "aciklama": "Balkan Savaşları çıkınca Uşi imzalandı.",
+   "yanlisNeden": "31 Mart 1909'dadır."
+  },
+  {
+   "id": "e6",
+   "olay": "Hangi yayın İttihat ve Terakki'yi desteklemiştir?",
+   "soru": "",
+   "dogru": "Tanin",
+   "yanlis": "Volkan",
+   "dogruSolda": true,
+   "tabela": "Tanin",
+   "aciklama": "Tanin İttihatçıdır.",
+   "yanlisNeden": "Volkan meşrutiyete karşıdır."
+  }
+ ]
 }
