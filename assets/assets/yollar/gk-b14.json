@@ -1,388 +1,628 @@
 {
  "konu": "gk-b14",
  "ad": "Osmanlı Devleti: Kuruluş ve Yükselme",
- "alt": "12 anlatım, 30 çatal.",
+ "alt": "Osmanlı kuruluş ve yükselme dönemleri, devlet teşkilatı, saray ve hükümet kavramları.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Kuruluş Dönemi (1299–1453)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kisa",
+   "ad": "Kısa yol: beylikten cihan devletine",
+   "alt": "İki zirve",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q12",
-     "olay": "Osmanlıların Rumeli'ye ilk geçişi aşağıdaki olaylardan hangisiyle gerçekleşmiştir?",
+     "id": "k1",
+     "olay": "Osmanlı kuruluş dönemi hangi olayla sona erer?",
      "soru": "",
-     "dogru": "Çimpe Kalesi'nin alınması",
-     "yanlis": "Edirne'nin fethi",
+     "dogru": "İstanbul'un fethi (1453)",
+     "yanlis": "Ankara Savaşı (1402)",
      "dogruSolda": false,
-     "tabela": "Çimpe Kalesi'nin alınması",
-     "aciklama": "Orhan Bey döneminde 1353'te Çimpe Kalesi'nin alınmasıyla Rumeli'ye ilk kez geçildi.",
-     "yanlisNeden": "Edirne'nin fethi Rumeli'ye geçişten sonradır.",
+     "tabela": "İstanbul'un fethi (1453)",
+     "aciklama": "Kuruluş dönemi İstanbul'un fethiyle biter.",
+     "yanlisNeden": "Ankara Savaşı Fetret Devri'ni başlattı.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Osmanlı beylikten cihan devletine büyüdü; İstanbul'un fethi ve Kanuni dönemi zirvedir.",
-      "**Kuruluş Dönemi (1299–1453)**\n\n• **Osman Bey:** Söğüt-Domaniç çevresinde beylik; **Koyunhisar (Bafeus) Savaşı** (1302) Bizans'a karşı ilk önemli zafer.\n• **Orhan Bey:** **Bursa** alındı (başkent); **ilk düzenli ordu (yaya ve müsellem)**; **ilk Osmanlı parası**; **ilk medrese (İznik, 1331)**; **Rumeli'ye geçiş (Çimpe Kalesi, 1353)**."
+      "Osmanlı **beylikten cihan devletine** büyüdü.\n\n• **Kuruluş:** 1299-1453 · **Yükselme:** 1453-1579\n• Zirveler: **İstanbul'un fethi (1453)** ve **Kanuni dönemi**"
      ]
     },
     {
-     "id": "q18",
-     "olay": "Orhan Bey döneminde açılan ilk Osmanlı medresesi aşağıdaki şehirlerden hangisindedir?",
+     "id": "k2",
+     "olay": "Osmanlı yükselme dönemi hangi yıllar arasındadır?",
      "soru": "",
-     "dogru": "İznik",
-     "yanlis": "Bursa",
+     "dogru": "1453-1579",
+     "yanlis": "1299-1453",
      "dogruSolda": true,
-     "tabela": "İznik",
-     "aciklama": "İlk Osmanlı medresesi Orhan Bey döneminde İznik'te açıldı.",
-     "yanlisNeden": "Bursa ilk başkenttir ama ilk medrese İznik'tedir."
+     "tabela": "1453-1579",
+     "aciklama": "Yükselme 1453-1579'dur.",
+     "yanlisNeden": "1299-1453 kuruluş dönemidir."
+    }
+   ]
+  },
+  {
+   "id": "kurulus",
+   "ad": "Kuruluş dönemi yolu",
+   "alt": "Osman Bey'den II. Murat'a",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "r1",
+     "olay": "Osman Bey'in Bizans'a karşı ilk önemli zaferi hangisidir?",
+     "soru": "",
+     "dogru": "Koyunhisar (Bafeus) Savaşı (1302)",
+     "yanlis": "I. Kosova Savaşı",
+     "dogruSolda": true,
+     "tabela": "Koyunhisar (Bafeus) Savaşı",
+     "aciklama": "Koyunhisar ilk önemli zaferdir.",
+     "yanlisNeden": "I. Kosova I. Murat dönemindedir.",
+     "anlat": [
+      "• **Osman Bey:** Söğüt-Domaniç çevresinde beylik; **Koyunhisar (Bafeus) Savaşı (1302)**: Bizans'a karşı ilk önemli zafer.\n• **Orhan Bey:** **Bursa** alındı (başkent); **ilk düzenli ordu (yaya ve müsellem)**; **ilk Osmanlı parası**; **ilk medrese (İznik, 1331)**; **Rumeli'ye geçiş (Çimpe Kalesi, 1353)**. Topraklara katılan **ilk beylik Karesioğulları**; böylece **donanma** gücü kazanıldı.\n• **I. Murat:** **Edirne** alındı (başkent); **Yeniçeri Ocağı** ve **pençik sistemi**; **I. Kosova (1389)**: Haçlılara karşı.",
+      "• **Yıldırım Bayezid:** **Niğbolu (1396)**; **Anadolu Hisarı**; **Ankara Savaşı (1402)**: **Timur**'a yenildi → **Fetret Devri** (taht kavgaları).\n• **Çelebi Mehmet:** Fetret Devri'ne son verdi; \"**devletin ikinci kurucusu**\".\n• **II. Murat:** **Varna (1444)** ve **II. Kosova (1448)** zaferleriyle Balkanlarda kalıcılık."
+     ]
     },
     {
-     "id": "q23",
-     "olay": "Osmanlı Devleti'nin Rumeli'ye geçişi aşağıdaki padişahlardan hangisinin döneminde gerçekleşmiştir?",
+     "id": "r2",
+     "olay": "İlk düzenli Osmanlı ordusu (yaya ve müsellem) kimin döneminde kuruldu?",
      "soru": "",
      "dogru": "Orhan Bey",
      "yanlis": "I. Murat",
-     "dogruSolda": true,
+     "dogruSolda": false,
      "tabela": "Orhan Bey",
-     "aciklama": "I. Murat Rumeli'de büyük fetihler yaptı; ilk geçiş Orhan Bey döneminde Çimpe Kalesi ile oldu.",
-     "yanlisNeden": "Sonraki genişleme: I. Murat Rumeli'de büyük fetihler yaptı; en çok düşülen şık budur."
+     "aciklama": "Yaya ve müsellem Orhan Bey dönemindedir.",
+     "yanlisNeden": "I. Murat Yeniçeri Ocağı'nı kurdu."
     },
     {
-     "id": "q28",
-     "olay": "Osmanlı Devleti'nin Rumeli'ye geçişi aşağıdaki kalelerden hangisinin alınmasıyla başlamıştır?",
+     "id": "r3",
+     "olay": "Rumeli'ye geçiş hangi kaleyle, kimin döneminde oldu?",
      "soru": "",
-     "dogru": "Çimpe Kalesi",
-     "yanlis": "Edirne Kalesi",
-     "dogruSolda": false,
-     "tabela": "Çimpe Kalesi",
-     "aciklama": "Çimpe Kalesi 1353'te Orhan Bey döneminde alındı."
-    },
-    {
-     "id": "q35",
-     "olay": "Osman Bey döneminde Bizans'a karşı kazanılan ilk önemli zafer hangisidir?",
-     "soru": "",
-     "dogru": "Koyunhisar (Bafeus) Savaşı",
-     "yanlis": "I. Kosova Savaşı",
-     "dogruSolda": false,
-     "tabela": "Koyunhisar (Bafeus) Savaşı",
-     "aciklama": "Koyunhisar (Bafeus) Savaşı (1302) Bizans'a karşı ilk önemli zaferdir. Kosova, Niğbolu ve Varna Haçlılara karşı, Ankara ise Timur'a karşıdır."
-    },
-    {
-     "id": "q02",
-     "olay": "Yıldırım Bayezid'in Timur'a yenilmesiyle Osmanlı Devleti'nde şehzadeler arasında taht mücadelelerinin yaşandığı Fetret Devri başlamıştır.",
-     "soru": "Bu sonuç aşağıdaki savaşlardan hangisiyle ortaya çıkmıştır?",
-     "dogru": "Ankara",
-     "yanlis": "Niğbolu",
+     "dogru": "Çimpe Kalesi, Orhan Bey (1353)",
+     "yanlis": "Gelibolu, I. Murat",
      "dogruSolda": true,
-     "tabela": "Ankara",
-     "aciklama": "1402 Ankara Savaşı'nda Yıldırım Bayezid Timur'a yenildi ve Fetret Devri (1402-1413) başladı.",
-     "yanlisNeden": "Niğbolu (1396) Haçlılara karşı zaferdir.",
-     "anlat": [
-      "**Kuruluş Dönemi (1299–1453)**\n\n• **I. Murat:** **Edirne** alındı (başkent); **Yeniçeri Ocağı** ve **pençik sistemi**; **I. Kosova Savaşı (1389)**: Haçlılara karşı.\n• **Yıldırım Bayezid:** **Niğbolu (1396)**; Anadolu Hisarı; **Ankara Savaşı (1402)**: **Timur**'a yenildi → **Fetret Devri** (taht kavgaları).\n• **Çelebi Mehmet:** Fetret Devri'ne son verdi; \"devletin ikinci kurucusu\"."
-     ]
+     "tabela": "Çimpe Kalesi, Orhan Bey",
+     "aciklama": "Rumeli'ye geçiş Çimpe Kalesi'yle Orhan Bey döneminde oldu.",
+     "yanlisNeden": "I. Murat Edirne'yi aldı."
     },
     {
-     "id": "q20",
-     "olay": "Osmanlı Devleti'nde Fetret Devri aşağıdaki savaşlardan hangisinden sonra başlamıştır?",
-     "soru": "",
-     "dogru": "Ankara Savaşı (1402)",
-     "yanlis": "Kosova Savaşı (1389)",
-     "dogruSolda": true,
-     "tabela": "Ankara Savaşı (1402)",
-     "aciklama": "Kosova ve Niğbolu Osmanlı zaferidir; Timur'a yenilinen Ankara Savaşı'ndan sonra Fetret Devri başladı.",
-     "yanlisNeden": "Önceki savaş: Kosova bir zaferdir."
-    },
-    {
-     "id": "q25",
-     "olay": "Fetret Devri'ne yol açan savaş hangisidir?",
-     "soru": "",
-     "dogru": "Ankara Savaşı",
-     "yanlis": "Niğbolu Savaşı",
-     "dogruSolda": true,
-     "tabela": "Ankara Savaşı",
-     "aciklama": "Ankara Savaşı'nda (1402) Timur'a yenilgi Fetret'i başlattı; Çelebi Mehmet bitirdi."
-    }
-   ]
-  },
-  {
-   "id": "y2",
-   "ad": "2. Kuruluş Dönemi (1299–1453) (2)",
-   "alt": "Yükselme Dönemi (1453–1579)",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q29",
-     "olay": "Akkoyunlulara karşı kazanılan savaş hangisidir?",
-     "soru": "",
-     "dogru": "Otlukbeli",
-     "yanlis": "Çaldıran",
-     "dogruSolda": true,
-     "tabela": "Otlukbeli",
-     "aciklama": "Otlukbeli (1473) Akkoyunlu, Çaldıran (1514) Safevi, Mercidabık ve Ridaniye Memlük savaşlarıdır.",
-     "anlat": [
-      "**Kuruluş Dönemi (1299–1453)**\n\n• **II. Murat:** **Varna (1444)** ve **II. Kosova (1448)** zaferleriyle Balkanlarda kalıcılık.",
-      "**Yükselme Dönemi (1453–1579)**\n\n• **II. Mehmet (Fatih)**: **İstanbul'un fethi (29 Mayıs 1453)**: Orta Çağ'ın sonu; **Kanunname-i Âl-i Osman**; **Sahn-ı Seman** medreseleri; Otlukbeli (1473, Akkoyunlulara karşı)\n• **II. Bayezid**: Cem Sultan olayı; Endülüs Müslüman ve Yahudilerinin Osmanlı'ya taşınması"
-     ]
-    },
-    {
-     "id": "q31",
-     "olay": "Fatih döneminde açılan medreseler hangisidir?",
-     "soru": "",
-     "dogru": "Sahn-ı Seman",
-     "yanlis": "İznik medresesi",
-     "dogruSolda": false,
-     "tabela": "Sahn-ı Seman",
-     "aciklama": "Sahn-ı Seman Fatih'in, Süleymaniye Kanuni'nin medreseleridir."
-    },
-    {
-     "id": "q34",
-     "olay": "İstanbul'un fethi hangi padişah döneminde gerçekleşmiştir?",
-     "soru": "",
-     "dogru": "II. Mehmet",
-     "yanlis": "I. Murat",
-     "dogruSolda": true,
-     "tabela": "II. Mehmet",
-     "aciklama": "İstanbul 1453'te II. Mehmet (Fatih) tarafından fethedildi."
-    },
-    {
-     "id": "q03",
-     "olay": "Halifeliğin Osmanlı Devleti'ne geçmesini sağlayan sefer hangisidir?",
-     "soru": "",
-     "dogru": "Mısır Seferi",
-     "yanlis": "Mohaç Seferi",
-     "dogruSolda": false,
-     "tabela": "Mısır Seferi",
-     "aciklama": "Yavuz Sultan Selim'in Mısır Seferi'nde Memlükler yıkıldı ve halifelik Osmanlı'ya geçti.",
-     "yanlisNeden": "Mohaç Macaristan'a karşıdır.",
-     "anlat": [
-      "**Yükselme Dönemi (1453–1579)**\n\n• **I. Selim (Yavuz)**: **Çaldıran (1514)** Safevilere karşı; **Mercidabık (1516)** ve **Ridaniye (1517)** Memlüklere karşı; **halifelik Osmanlı'ya geçti**; kutsal emanetler\n• **I. Süleyman (Kanuni)**: **Mohaç (1526)**, I. Viyana Kuşatması (1529), **Preveze Deniz Savaşı (1538)**: **Akdeniz bir Türk gölü oldu**; Barbaros Hayreddin Paşa; **Mimar Sinan** (Süleymaniye; Selimiye II. Selim dönemi)"
-     ]
-    },
-    {
-     "id": "q04",
-     "olay": "Barbaros Hayreddin Paşa komutasındaki Osmanlı donanmasının Haçlı donanmasını yendiği ve Akdeniz'de Türk üstünlüğünü sağlayan savaş hangisidir?",
-     "soru": "",
-     "dogru": "Preveze",
-     "yanlis": "Navarin",
-     "dogruSolda": false,
-     "tabela": "Preveze",
-     "aciklama": "1538 Preveze Deniz Savaşı ile Akdeniz'de Türk üstünlüğü sağlandı. İnebahtı (1571) ise yenilgidir.",
-     "yanlisNeden": "Navarin (1827) donanmanın yakıldığı yenilgidir."
-    },
-    {
-     "id": "q05",
-     "olay": "Yavuz Sultan Selim'in Safevîleri yenerek doğu sınırını güvence altına aldığı savaş hangisidir?",
-     "soru": "",
-     "dogru": "Çaldıran",
-     "yanlis": "Turnadağ",
-     "dogruSolda": true,
-     "tabela": "Çaldıran",
-     "aciklama": "1514 Çaldıran Savaşı'nda Safevîler yenildi. Otlukbeli Fatih'in Akkoyunlularla yaptığı savaştır.",
-     "yanlisNeden": "Turnadağ Dulkadiroğullarına karşıdır."
-    },
-    {
-     "id": "q21",
-     "olay": "Halifelik Osmanlı Devleti'ne aşağıdaki padişahlardan hangisinin döneminde geçmiştir?",
-     "soru": "",
-     "dogru": "Yavuz Sultan Selim",
-     "yanlis": "II. Selim",
-     "dogruSolda": false,
-     "tabela": "Yavuz Sultan Selim",
-     "aciklama": "Fatih ve Kanuni en güçlü padişahlar olarak akla gelir; halifelik 1517 Mısır seferiyle Yavuz döneminde geçti.",
-     "yanlisNeden": "Komşu padişah: II. Selim Kanuni'den sonradır."
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Yükselme Dönemi (1453–1579)",
-   "alt": "Osmanlı Devlet Teşkilatı",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q22",
-     "olay": "Akdeniz'in bir Türk gölü hâline gelmesini sağlayan deniz savaşı hangisidir?",
-     "soru": "",
-     "dogru": "Preveze (1538)",
-     "yanlis": "Navarin (1827)",
-     "dogruSolda": false,
-     "tabela": "Preveze (1538)",
-     "aciklama": "İnebahtı Osmanlı donanmasının yenildiği savaştır; Akdeniz'de üstünlüğü sağlayan Preveze'dir.",
-     "yanlisNeden": "Ters sonuç: Navarin'de donanma yakıldı."
-    },
-    {
-     "id": "q26",
-     "olay": "Halifelik aşağıdaki savaşlardan hangisinin ardından Osmanlı'ya geçmiştir?",
-     "soru": "",
-     "dogru": "Ridaniye Savaşı",
-     "yanlis": "Çaldıran Savaşı",
-     "dogruSolda": false,
-     "tabela": "Ridaniye Savaşı",
-     "aciklama": "Memlüklere karşı Mercidabık (1516) ve Ridaniye (1517); halifelik Ridaniye'den sonra geçti."
-    },
-    {
-     "id": "q32",
-     "olay": "Osmanlı Devleti'nde Akdeniz'in bir \"Türk gölü\" hâline gelmesini sağlayan deniz savaşı hangisidir?",
-     "soru": "",
-     "dogru": "Preveze",
-     "yanlis": "Navarin",
-     "dogruSolda": true,
-     "tabela": "Preveze",
-     "aciklama": "1538 Preveze Deniz Savaşı ile Akdeniz bir Türk gölü oldu."
-    },
-    {
-     "id": "q33",
-     "olay": "Yavuz Sultan Selim döneminde Safevilere karşı kazanılan savaş hangisidir?",
-     "soru": "",
-     "dogru": "Çaldıran",
-     "yanlis": "Ridaniye",
-     "dogruSolda": true,
-     "tabela": "Çaldıran",
-     "aciklama": "Çaldıran (1514) Safevilere karşı kazanıldı. Mercidabık ve Ridaniye Memlüklere karşıdır."
-    },
-    {
-     "id": "q27",
-     "olay": "I. Mohaç Savaşı kazanılmıştır.\nII. Preveze Deniz Savaşı ile Akdeniz bir Türk gölü olmuştur.\nIII. Kıbrıs fethedilmiştir.",
-     "soru": "Yukarıdakilerden hangileri Kanuni Sultan Süleyman döneminde gerçekleşmiştir?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": false,
-     "tabela": "Yükselme Dönemi (1453–1579)",
-     "aciklama": "Kıbrıs 1571'de II. Selim döneminde, Sokullu Mehmet Paşa zamanında fethedildi.",
-     "anlat": [
-      "**Yükselme Dönemi (1453–1579)**\n\n• **II. Selim – Sokullu Mehmet Paşa**: **Kıbrıs'ın fethi (1571)**; **İnebahtı yenilgisi (1571)**; Don-Volga ve Süveyş kanal projeleri"
-     ]
-    },
-    {
-     "id": "q14",
-     "olay": "Osmanlı Devleti'nde Fatih Sultan Mehmet döneminden sonra Divan-ı Hümayun'a hangisi başkanlık etmiştir?",
-     "soru": "",
-     "dogru": "Sadrazam",
-     "yanlis": "Kazasker",
-     "dogruSolda": true,
-     "tabela": "Sadrazam",
-     "aciklama": "Fatih'ten sonra padişahlar Divan'a katılmadı; başkanlığı sadrazam yaptı.",
-     "yanlisNeden": "Kazasker adalet ve eğitim üyesidir.",
-     "anlat": [
-      "**Osmanlı Devlet Teşkilatı**\n\n• **Divan-ı Hümayun:** Devlet işlerinin görüşüldüğü meclis; başkanı Fatih'ten sonra **sadrazam**.\n• **Tımar sistemi:** Toprağın vergi gelirinin hizmet karşılığında sipahiye verilmesi; **tımarlı sipahi** ordusu.\n• **Devşirme sistemi ve Enderun:** Devlet adamı ve asker yetiştiren saray okulu; **liyakat** esası.\n• **Lonca teşkilatı:** Ahiliğin devamı; esnaf-zanaatkâr örgütü."
-     ]
-    },
-    {
-     "id": "q15",
-     "olay": "Osmanlı Devleti'nde dirlikler yıllık gelirlerine göre gruplara ayrılmıştır.",
-     "soru": "Yıllık geliri 3.000-20.000 akçe olan dirlik hangisidir?",
-     "dogru": "Tımar",
-     "yanlis": "Vakıf",
-     "dogruSolda": false,
-     "tabela": "Tımar",
-     "aciklama": "Tımar 3.000-20.000, zeamet 20.000-100.000, has 100.000 akçeden fazla gelirli dirliktir.",
-     "yanlisNeden": "Vakıf hayır amaçlı mülktür."
-    }
-   ]
-  },
-  {
-   "id": "y4",
-   "ad": "4. Osmanlı Devlet Teşkilatı",
-   "alt": "Saray ve Hükümet Kavramları",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q17",
-     "olay": "Osmanlı sarayında devşirmelerden yönetici yetiştiren okul hangisidir?",
-     "soru": "",
-     "dogru": "Enderun",
-     "yanlis": "Darülfünun",
-     "dogruSolda": false,
-     "tabela": "Enderun",
-     "aciklama": "Enderun sarayda devşirmeleri yönetici olarak yetiştiren okuldur.",
-     "yanlisNeden": "Darülfünun 19. yüzyıl üniversitesidir."
-    },
-    {
-     "id": "q19",
-     "olay": "I. Yeniçeriler maaşlı kapıkulu askerleridir.\nII. Tımarlı sipahiler topraktan alınan vergiyle geçinirdi.\nIII. Divan-ı Hümayun'da maliye işlerinden nişancı sorumluydu.",
-     "soru": "Osmanlı Devleti'yle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": true,
-     "tabela": "Osmanlı Devlet Teşkilatı",
-     "aciklama": "III yanlıştır: Maliye işlerinden defterdar sorumluydu.",
-     "yanlisNeden": "II de doğrudur."
-    },
-    {
-     "id": "q30",
-     "olay": "Osmanlı'da devlet adamı ve asker yetiştiren saray okulu hangisidir?",
-     "soru": "",
-     "dogru": "Enderun",
-     "yanlis": "Darülfünun",
-     "dogruSolda": false,
-     "tabela": "Enderun",
-     "aciklama": "Enderun devşirme sistemiyle liyakat esasına göre yetiştirirdi."
-    },
-    {
-     "id": "q01",
-     "olay": "Osmanlı Devleti'nin Anadolu'da topraklarına kattığı ilk beylik hangisidir?",
+     "id": "r4",
+     "olay": "Osmanlı'nın topraklarına kattığı ilk beylik hangisidir?",
      "soru": "",
      "dogru": "Karesioğulları",
-     "yanlis": "Candaroğulları",
-     "dogruSolda": true,
+     "yanlis": "Germiyanoğulları",
+     "dogruSolda": false,
      "tabela": "Karesioğulları",
-     "aciklama": "Orhan Bey döneminde Karesi Beyliği alındı; böylece Osmanlı donanma gücü de kazandı.",
-     "yanlisNeden": "Candaroğulları sonradan alındı.",
-     "anlat": [
-      "**Osmanlı Devlet Teşkilatı**\n\n• Osmanlı'nın Anadolu'da topraklarına kattığı **ilk beylik Karesioğulları**dır (Orhan Bey); böylece donanma gücü de kazanıldı.\n• **Tımar sistemi**, tımarlı sipahileri topraktan alınan vergiyle yetiştirdi; devlet **hazineden para harcamadan** büyük bir atlı ordu besledi."
-     ]
+     "aciklama": "İlk katılan beylik Karesioğullarıdır.",
+     "yanlisNeden": "Germiyanoğulları sonradır."
     },
     {
-     "id": "q16",
-     "olay": "Osmanlı Devleti'nde uygulanan tımar sistemiyle toprağın vergi geliri, devlete asker yetiştirme karşılığında sipahilere bırakılmıştır.",
-     "soru": "Tımar sisteminin devlete sağladığı yararlardan biri hangisidir?",
-     "dogru": "Hazineden para harcamadan büyük bir atlı ordu beslemek",
-     "yanlis": "Toprağın tamamen özel mülk olmasını sağlamak",
+     "id": "r5",
+     "olay": "Karesioğullarının alınmasıyla Osmanlı ne kazandı?",
+     "soru": "",
+     "dogru": "Donanma gücü",
+     "yanlis": "Halifelik",
      "dogruSolda": true,
-     "tabela": "Osmanlı Devlet Teşkilatı",
-     "aciklama": "Tımarlı sipahiler topraktan alınan vergiyle yetiştirilirdi; devlet hazineden ödeme yapmazdı.",
-     "yanlisNeden": "Toprağın mülkiyeti devlette (miri) kalırdı."
+     "tabela": "Donanma gücü",
+     "aciklama": "Karesi ile donanma gücü kazanıldı.",
+     "yanlisNeden": "Halifelik Yavuz döneminde geldi."
     },
     {
-     "id": "q24",
-     "olay": "Osmanlı Devleti'nde ilk düzenli ordunun kurulması, ilk paranın basılması ve ilk medresenin açılması aşağıdaki hükümdarlardan hangisinin döneminde gerçekleşmiştir?",
+     "id": "r6",
+     "olay": "Yeniçeri Ocağı ve pençik sistemi kimin dönemindedir?",
+     "soru": "",
+     "dogru": "I. Murat",
+     "yanlis": "Orhan Bey",
+     "dogruSolda": false,
+     "tabela": "I. Murat",
+     "aciklama": "Yeniçeri Ocağı I. Murat'ındır.",
+     "yanlisNeden": "Orhan Bey yaya ve müsellemi kurdu."
+    },
+    {
+     "id": "r7",
+     "olay": "Edirne'yi alıp başkent yapan padişah kimdir?",
+     "soru": "",
+     "dogru": "I. Murat",
+     "yanlis": "Yıldırım Bayezid",
+     "dogruSolda": true,
+     "tabela": "I. Murat",
+     "aciklama": "Edirne I. Murat döneminde alındı.",
+     "yanlisNeden": "Yıldırım Bayezid Niğbolu'yu kazandı."
+    },
+    {
+     "id": "r8",
+     "olay": "Fetret Devri'ni başlatan savaş hangisidir?",
+     "soru": "",
+     "dogru": "Ankara Savaşı (1402)",
+     "yanlis": "Niğbolu (1396)",
+     "dogruSolda": false,
+     "tabela": "Ankara Savaşı (1402)",
+     "aciklama": "Timur'a yenilgi Fetret Devri'ni başlattı.",
+     "yanlisNeden": "Niğbolu Haçlılara karşı zaferdir."
+    },
+    {
+     "id": "r9",
+     "olay": "Ankara Savaşı'nda Yıldırım Bayezid kime yenildi?",
+     "soru": "",
+     "dogru": "Timur",
+     "yanlis": "Haçlılar",
+     "dogruSolda": true,
+     "tabela": "Timur",
+     "aciklama": "Ankara'da Timur kazandı.",
+     "yanlisNeden": "Haçlılar Niğbolu'da yenildi."
+    },
+    {
+     "id": "r10",
+     "olay": "\"Devletin ikinci kurucusu\" sayılan padişah kimdir?",
+     "soru": "",
+     "dogru": "Çelebi Mehmet",
+     "yanlis": "II. Murat",
+     "dogruSolda": true,
+     "tabela": "Çelebi Mehmet",
+     "aciklama": "Fetret Devri'ni bitiren Çelebi Mehmet ikinci kurucudur.",
+     "yanlisNeden": "II. Murat Varna'yı kazandı."
+    },
+    {
+     "id": "r11",
+     "olay": "Varna ve II. Kosova zaferleri kimin dönemindedir?",
+     "soru": "",
+     "dogru": "II. Murat",
+     "yanlis": "I. Murat",
+     "dogruSolda": false,
+     "tabela": "II. Murat",
+     "aciklama": "Varna (1444) ve II. Kosova (1448) II. Murat'ındır.",
+     "yanlisNeden": "I. Kosova I. Murat dönemindedir."
+    },
+    {
+     "id": "r12",
+     "olay": "Anadolu Hisarı'nı kim yaptırdı?",
+     "soru": "",
+     "dogru": "Yıldırım Bayezid",
+     "yanlis": "Fatih",
+     "dogruSolda": true,
+     "tabela": "Yıldırım Bayezid",
+     "aciklama": "Anadolu Hisarı Yıldırım'ındır.",
+     "yanlisNeden": "Fatih Rumeli Hisarı'nı yaptırdı."
+    },
+    {
+     "id": "r13",
+     "olay": "İlk Osmanlı parası kimin döneminde basıldı?",
      "soru": "",
      "dogru": "Orhan Bey",
      "yanlis": "Osman Bey",
      "dogruSolda": false,
      "tabela": "Orhan Bey",
-     "aciklama": "İlkler Orhan Bey'indir; Yeniçeri Ocağı ve pençik sistemi I. Murat dönemindedir."
+     "aciklama": "İlk para Orhan Bey dönemindedir.",
+     "yanlisNeden": "Osman Bey'in parası yoktur."
+    }
+   ]
+  },
+  {
+   "id": "yukselme",
+   "ad": "Yükselme dönemi yolu",
+   "alt": "Fatih'ten Sokullu'ya",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "y1",
+     "olay": "Orta Çağ'ı kapatan olay hangisidir?",
+     "soru": "",
+     "dogru": "İstanbul'un fethi (1453)",
+     "yanlis": "Preveze (1538)",
+     "dogruSolda": false,
+     "tabela": "İstanbul'un fethi (1453)",
+     "aciklama": "İstanbul'un fethi Orta Çağ'ın sonu sayılır.",
+     "yanlisNeden": "Preveze Akdeniz hâkimiyetidir.",
+     "anlat": [
+      "• **II. Mehmet (Fatih):** **İstanbul'un fethi (29 Mayıs 1453)**: Orta Çağ'ın sonu; **Kanunname-i Âl-i Osman**; **Sahn-ı Seman**; **Otlukbeli (1473)**: Akkoyunlulara karşı.\n• **II. Bayezid:** **Cem Sultan** olayı; **Endülüs** Müslüman ve Yahudilerinin Osmanlı'ya taşınması.\n• **I. Selim (Yavuz):** **Çaldıran (1514)** Safevilere karşı; **Mercidabık (1516)** ve **Ridaniye (1517)** Memlüklere karşı; **halifelik** Osmanlı'ya geçti; kutsal emanetler.",
+      "• **I. Süleyman (Kanuni):** **Mohaç (1526)**, **I. Viyana Kuşatması (1529)**, **Preveze (1538)**: **Akdeniz bir Türk gölü** oldu; **Barbaros Hayreddin Paşa**; **Mimar Sinan** (Süleymaniye; Selimiye II. Selim dönemi).\n• **II. Selim - Sokullu Mehmet Paşa:** **Kıbrıs'ın fethi (1571)**; **İnebahtı yenilgisi (1571)**; **Don-Volga** ve **Süveyş** kanal projeleri."
+     ]
     },
     {
-     "id": "q36",
-     "olay": "Osmanlı Devleti'nde \"Yüce Kapı\" anlamına gelen, sadrazamın makamını ve dolayısıyla hükümeti ifade eden kavram hangisidir?",
+     "id": "y2",
+     "olay": "Kanunname-i Âl-i Osman kimin dönemindedir?",
+     "soru": "",
+     "dogru": "Fatih",
+     "yanlis": "Kanuni",
+     "dogruSolda": true,
+     "tabela": "Fatih",
+     "aciklama": "Kanunname-i Âl-i Osman Fatih'indir.",
+     "yanlisNeden": "Kanuni adını kanunlarından alır ama bu kanunname Fatih'indir."
+    },
+    {
+     "id": "y3",
+     "olay": "Otlukbeli Savaşı kime karşı yapıldı?",
+     "soru": "",
+     "dogru": "Akkoyunlular",
+     "yanlis": "Safeviler",
+     "dogruSolda": false,
+     "tabela": "Akkoyunlular",
+     "aciklama": "Otlukbeli Akkoyunlulara karşıdır (1473).",
+     "yanlisNeden": "Safevilere karşı Çaldıran yapıldı."
+    },
+    {
+     "id": "y4",
+     "olay": "Cem Sultan olayı kimin dönemindedir?",
+     "soru": "",
+     "dogru": "II. Bayezid",
+     "yanlis": "Fatih",
+     "dogruSolda": true,
+     "tabela": "II. Bayezid",
+     "aciklama": "Cem Sultan olayı II. Bayezid dönemindedir.",
+     "yanlisNeden": "Cem, Fatih'in oğludur ama olay II. Bayezid dönemindedir."
+    },
+    {
+     "id": "y5",
+     "olay": "Endülüs Müslüman ve Yahudilerinin Osmanlı'ya taşınması kimin dönemindedir?",
+     "soru": "",
+     "dogru": "II. Bayezid",
+     "yanlis": "Yavuz",
+     "dogruSolda": false,
+     "tabela": "II. Bayezid",
+     "aciklama": "Endülüs göçü II. Bayezid dönemindedir.",
+     "yanlisNeden": "Yavuz doğu seferleriyle bilinir."
+    },
+    {
+     "id": "y6",
+     "olay": "Çaldıran Savaşı kime karşı yapıldı?",
+     "soru": "",
+     "dogru": "Safeviler (1514)",
+     "yanlis": "Memlükler",
+     "dogruSolda": true,
+     "tabela": "Safeviler (1514)",
+     "aciklama": "Çaldıran Safevilere karşıdır.",
+     "yanlisNeden": "Memlüklere karşı Mercidabık ve Ridaniye yapıldı."
+    },
+    {
+     "id": "y7",
+     "olay": "Halifelik hangi padişah döneminde Osmanlı'ya geçti?",
+     "soru": "",
+     "dogru": "Yavuz Sultan Selim",
+     "yanlis": "Kanuni",
+     "dogruSolda": false,
+     "tabela": "Yavuz Sultan Selim",
+     "aciklama": "Mısır seferinden sonra halifelik Yavuz döneminde geçti.",
+     "yanlisNeden": "Kanuni Yavuz'dan sonradır."
+    },
+    {
+     "id": "y8",
+     "olay": "Mercidabık ve Ridaniye savaşları kime karşı yapıldı?",
+     "soru": "",
+     "dogru": "Memlükler",
+     "yanlis": "Safeviler",
+     "dogruSolda": true,
+     "tabela": "Memlükler",
+     "aciklama": "Mercidabık ve Ridaniye Memlüklere karşıdır.",
+     "yanlisNeden": "Safevilere karşı Çaldıran yapıldı."
+    },
+    {
+     "id": "y9",
+     "olay": "Akdeniz'i bir Türk gölü yapan deniz savaşı hangisidir?",
+     "soru": "",
+     "dogru": "Preveze (1538)",
+     "yanlis": "İnebahtı (1571)",
+     "dogruSolda": false,
+     "tabela": "Preveze (1538)",
+     "aciklama": "Preveze Akdeniz hâkimiyetini sağladı.",
+     "yanlisNeden": "İnebahtı yenilgidir."
+    },
+    {
+     "id": "y10",
+     "olay": "Preveze'de Osmanlı donanmasını kim yönetti?",
+     "soru": "",
+     "dogru": "Barbaros Hayreddin Paşa",
+     "yanlis": "Piri Reis",
+     "dogruSolda": false,
+     "tabela": "Barbaros Hayreddin Paşa",
+     "aciklama": "Preveze Barbaros'un zaferidir.",
+     "yanlisNeden": "Piri Reis haritacı ve denizcidir."
+    },
+    {
+     "id": "y11",
+     "olay": "Mohaç Savaşı kimin dönemindedir?",
+     "soru": "",
+     "dogru": "Kanuni (1526)",
+     "yanlis": "Yavuz",
+     "dogruSolda": true,
+     "tabela": "Kanuni (1526)",
+     "aciklama": "Mohaç Kanuni dönemindedir.",
+     "yanlisNeden": "Yavuz doğu seferleri yaptı."
+    },
+    {
+     "id": "y12",
+     "olay": "Kıbrıs'ın fethi ve İnebahtı yenilgisi kimin dönemindedir?",
+     "soru": "",
+     "dogru": "II. Selim (1571)",
+     "yanlis": "Kanuni",
+     "dogruSolda": false,
+     "tabela": "II. Selim (1571)",
+     "aciklama": "İkisi de 1571'de, II. Selim dönemindedir.",
+     "yanlisNeden": "Kanuni 1566'da öldü."
+    },
+    {
+     "id": "y13",
+     "olay": "Don-Volga ve Süveyş kanal projeleri hangi devlet adamıyla anılır?",
+     "soru": "",
+     "dogru": "Sokullu Mehmet Paşa",
+     "yanlis": "Barbaros Hayreddin Paşa",
+     "dogruSolda": true,
+     "tabela": "Sokullu Mehmet Paşa",
+     "aciklama": "Kanal projeleri Sokullu'nundur.",
+     "yanlisNeden": "Barbaros denizcidir."
+    },
+    {
+     "id": "y14",
+     "olay": "Selimiye Camii hangi padişah döneminde yapıldı?",
+     "soru": "",
+     "dogru": "II. Selim",
+     "yanlis": "Kanuni",
+     "dogruSolda": false,
+     "tabela": "II. Selim",
+     "aciklama": "Selimiye II. Selim dönemindedir.",
+     "yanlisNeden": "Kanuni dönemi Süleymaniye'dir."
+    },
+    {
+     "id": "y15",
+     "olay": "I. Viyana Kuşatması hangi yılda yapıldı?",
+     "soru": "",
+     "dogru": "1529",
+     "yanlis": "1683",
+     "dogruSolda": true,
+     "tabela": "1529",
+     "aciklama": "I. Viyana Kuşatması 1529'dadır.",
+     "yanlisNeden": "1683 II. Viyana Kuşatmasıdır."
+    }
+   ]
+  },
+  {
+   "id": "teskilat",
+   "ad": "Devlet teşkilatı yolu",
+   "alt": "Divan, tımar, devşirme, lonca",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "t1",
+     "olay": "Fatih'ten sonra Divan-ı Hümayun'a kim başkanlık etti?",
+     "soru": "",
+     "dogru": "Sadrazam",
+     "yanlis": "Padişah",
+     "dogruSolda": true,
+     "tabela": "Sadrazam",
+     "aciklama": "Fatih'ten sonra divanı sadrazam yönetti.",
+     "yanlisNeden": "Padişah divana katılmayı bıraktı.",
+     "anlat": [
+      "• **Divan-ı Hümayun:** devlet işlerinin görüşüldüğü meclis; başkanı **Fatih'ten sonra sadrazam**.\n• **Tımar sistemi:** toprağın vergi gelirinin hizmet karşılığında **sipahiye** verilmesi; devlet **hazineden para harcamadan** büyük bir **atlı ordu** besledi.\n• **Devşirme ve Enderun:** devlet adamı ve asker yetiştiren saray okulu; **liyakat** esası.\n• **Lonca teşkilatı:** **Ahiliğin devamı**; esnaf-zanaatkâr örgütü."
+     ]
+    },
+    {
+     "id": "t2",
+     "olay": "Tımar sisteminin devlete en büyük yararı nedir?",
+     "soru": "",
+     "dogru": "Hazineden para harcamadan atlı ordu beslemek",
+     "yanlis": "Donanma kurmak",
+     "dogruSolda": false,
+     "tabela": "Hazineden para harcamadan",
+     "aciklama": "Tımarlı sipahi vergi geliriyle beslenir.",
+     "yanlisNeden": "Donanma tımarla ilgili değildir."
+    },
+    {
+     "id": "t3",
+     "olay": "Ahiliğin Osmanlı'daki devamı olan esnaf örgütü hangisidir?",
+     "soru": "",
+     "dogru": "Lonca",
+     "yanlis": "Enderun",
+     "dogruSolda": true,
+     "tabela": "Lonca",
+     "aciklama": "Lonca Ahiliğin devamıdır.",
+     "yanlisNeden": "Enderun saray okuludur."
+    },
+    {
+     "id": "t4",
+     "olay": "Devşirme çocuklarını liyakat esasına göre yetiştiren saray okulu hangisidir?",
+     "soru": "",
+     "dogru": "Enderun",
+     "yanlis": "Lonca",
+     "dogruSolda": false,
+     "tabela": "Enderun",
+     "aciklama": "Enderun saray okuludur.",
+     "yanlisNeden": "Lonca esnaf örgütüdür."
+    }
+   ]
+  },
+  {
+   "id": "saray",
+   "ad": "Saray ve hükümet kavramları yolu",
+   "alt": "Bâb-ı Âli, Bâb-ı Hümayun, Enderun",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "s1",
+     "olay": "Osmanlı'da \"hükümet\" anlamında kullanılan kavram hangisidir?",
      "soru": "",
      "dogru": "Bâb-ı Âli",
-     "yanlis": "Dergâh-ı Âli",
-     "dogruSolda": true,
+     "yanlis": "Bâb-ı Hümayun",
+     "dogruSolda": false,
      "tabela": "Bâb-ı Âli",
-     "aciklama": "Bâb-ı Âli, sadrazamın makamı ve hükümet anlamında kullanılır; \"Paşa Kapısı\" da denir.",
-     "yanlisNeden": "Dergâh-ı Âli padişahın sarayı anlamındadır.",
+     "aciklama": "Bâb-ı Âli sadrazamın makamı, yani hükümettir.",
+     "yanlisNeden": "Bâb-ı Hümayun Topkapı'nın giriş kapısıdır.",
      "anlat": [
-      "**Saray ve Hükümet Kavramları**\n\n• **Bâb-ı Âli (Babıali)**: \"Yüce Kapı\"; **sadrazamın makamı**, yani **hükümet**. \"Paşa Kapısı\" da denir\n• **Dergâh-ı Âli**: Padişahın sarayı; saraya bağlı kapıkulu askerleri için de kullanılır\n• **Bâb-ı Hümayun**: **Topkapı Sarayı'nın ana giriş kapısı** (Saltanat Kapısı)\n• **Bâbüssaade**: Saray içinde **Enderun**'a geçilen kapı"
+      "• **Bâb-ı Âli (Babıali):** \"Yüce Kapı\"; **sadrazamın makamı**, yani **hükümet**. \"**Paşa Kapısı**\" da denir.\n• **Dergâh-ı Âli:** **padişahın sarayı**; saraya bağlı kapıkulu askerleri için de kullanılır.\n• **Bâb-ı Hümayun:** **Topkapı Sarayı'nın ana giriş kapısı** (Saltanat Kapısı).\n• **Bâbüssaade:** saray içinde **Enderun**'a geçilen kapı.",
+      "• **Topkapı Sarayı:** **Fatih** yaptırdı; ilk adı **Saray-ı Cedid-i Âmire** (Yeni Saray). Sahildeki **Top Kapısı**'ndan dolayı sonradan Topkapı adını aldı.\n• **Enderun:** **II. Murat** döneminde **Edirne Sarayı**'nda başladı, **Fatih** geliştirdi, **II. Meşrutiyet** döneminde kapandı.\n\n\"Hükümet\" anlamında **Bâb-ı Âli**, \"sarayın kapısı\" anlamında **Bâb-ı Hümayun**. 1913 **Bâbıâli Baskını** hükümete yapılmış bir baskındır."
      ]
     },
     {
-     "id": "q37",
-     "olay": "Osmanlı Devleti'nde devşirme çocuklarının eğitilerek devlet adamı olarak yetiştirildiği saray okulu ile ilgili hangisi doğrudur?",
+     "id": "s2",
+     "olay": "Topkapı Sarayı'nın ana giriş kapısı hangisidir?",
      "soru": "",
-     "dogru": "II. Murat döneminde temeli atılmış, II. Meşrutiyet döneminde ortadan kalkmıştır.",
-     "yanlis": "Orhan Bey döneminde İznik'te açılmıştır",
+     "dogru": "Bâb-ı Hümayun",
+     "yanlis": "Bâbüssaade",
      "dogruSolda": true,
-     "tabela": "Saray ve Hükümet Kavramları",
-     "aciklama": "Enderun II. Murat döneminde kuruldu, Fatih geliştirdi; II. Meşrutiyet döneminde kapandı.",
-     "yanlisNeden": "İznik'te açılan, ilk Osmanlı medresesidir.",
-     "anlat": [
-      "**Saray ve Hükümet Kavramları**\n\n• **Topkapı Sarayı**: Fatih yaptırdı; ilk adı **Saray-ı Cedid-i Âmire** (Yeni Saray). Sahildeki Top Kapısı'ndan dolayı sonradan Topkapı adını aldı\n• **Enderun**: Devşirme çocuklarının saray içinde eğitildiği okul; **II. Murat** döneminde Edirne Sarayı'nda başladı, Fatih geliştirdi, **II. Meşrutiyet** döneminde kapandı",
-      "**Saray ve Hükümet Kavramları**\n\nBak hocam: \"Hükümet\" anlamında **Bâb-ı Âli**, \"sarayın kapısı\" anlamında **Bâb-ı Hümayun**. 1913'teki Bâbıâli Baskını da bu yüzden hükümete yapılmış bir baskındır."
-     ]
+     "tabela": "Bâb-ı Hümayun",
+     "aciklama": "Ana giriş Bâb-ı Hümayun'dur.",
+     "yanlisNeden": "Bâbüssaade Enderun'a geçilen iç kapıdır."
+    },
+    {
+     "id": "s3",
+     "olay": "Saray içinde Enderun'a geçilen kapı hangisidir?",
+     "soru": "",
+     "dogru": "Bâbüssaade",
+     "yanlis": "Bâb-ı Âli",
+     "dogruSolda": false,
+     "tabela": "Bâbüssaade",
+     "aciklama": "Enderun'a Bâbüssaade'den geçilir.",
+     "yanlisNeden": "Bâb-ı Âli hükümettir."
+    },
+    {
+     "id": "s4",
+     "olay": "Padişahın sarayı ve kapıkulu askerleri için kullanılan kavram hangisidir?",
+     "soru": "",
+     "dogru": "Dergâh-ı Âli",
+     "yanlis": "Bâb-ı Âli",
+     "dogruSolda": true,
+     "tabela": "Dergâh-ı Âli",
+     "aciklama": "Padişahın sarayı Dergâh-ı Âli'dir.",
+     "yanlisNeden": "Bâb-ı Âli sadrazamın makamıdır."
+    },
+    {
+     "id": "s5",
+     "olay": "Topkapı Sarayı'nın ilk adı nedir?",
+     "soru": "",
+     "dogru": "Saray-ı Cedid-i Âmire",
+     "yanlis": "Dergâh-ı Âli",
+     "dogruSolda": false,
+     "tabela": "Saray-ı Cedid-i Âmire",
+     "aciklama": "İlk adı Saray-ı Cedid-i Âmire'dir (Yeni Saray).",
+     "yanlisNeden": "Dergâh-ı Âli genel bir saray kavramıdır."
+    },
+    {
+     "id": "s6",
+     "olay": "Enderun hangi padişah döneminde, nerede başladı?",
+     "soru": "",
+     "dogru": "II. Murat, Edirne Sarayı",
+     "yanlis": "Fatih, Topkapı Sarayı",
+     "dogruSolda": true,
+     "tabela": "II. Murat, Edirne Sarayı",
+     "aciklama": "Enderun II. Murat döneminde Edirne'de başladı; Fatih geliştirdi.",
+     "yanlisNeden": "Fatih geliştiren padişahtır, başlatan değil."
+    },
+    {
+     "id": "s7",
+     "olay": "Enderun hangi dönemde kapandı?",
+     "soru": "",
+     "dogru": "II. Meşrutiyet",
+     "yanlis": "Tanzimat",
+     "dogruSolda": false,
+     "tabela": "II. Meşrutiyet",
+     "aciklama": "Enderun II. Meşrutiyet döneminde kapandı.",
+     "yanlisNeden": "Tanzimat'ta hâlâ açıktı."
+    },
+    {
+     "id": "s8",
+     "olay": "1913 Bâbıâli Baskını kime yapılmış bir baskındır?",
+     "soru": "",
+     "dogru": "Hükümete",
+     "yanlis": "Padişahın sarayına",
+     "dogruSolda": true,
+     "tabela": "Hükümete",
+     "aciklama": "Bâb-ı Âli hükümet olduğu için baskın hükümete yapıldı.",
+     "yanlisNeden": "Saray Bâb-ı Hümayun ya da Dergâh-ı Âli'dir."
+    },
+    {
+     "id": "s9",
+     "olay": "\"Paşa Kapısı\" hangi kavramın öteki adıdır?",
+     "soru": "",
+     "dogru": "Bâb-ı Âli",
+     "yanlis": "Bâb-ı Hümayun",
+     "dogruSolda": false,
+     "tabela": "Bâb-ı Âli",
+     "aciklama": "Paşa Kapısı Bâb-ı Âli'dir.",
+     "yanlisNeden": "Bâb-ı Hümayun Saltanat Kapısı'dır."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Yavuz'un Mısır seferi sonucunda Osmanlı'ya geçen iki şey nedir?",
+   "soru": "",
+   "dogru": "Halifelik ve kutsal emanetler",
+   "yanlis": "Donanma ve Kıbrıs",
+   "dogruSolda": false,
+   "tabela": "Halifelik ve kutsal",
+   "aciklama": "Mısır seferiyle halifelik ve kutsal emanetler geçti.",
+   "yanlisNeden": "Kıbrıs II. Selim döneminde alındı."
+  },
+  {
+   "id": "e2",
+   "olay": "Bursa'yı başkent yapan padişah kimdir?",
+   "soru": "",
+   "dogru": "Orhan Bey",
+   "yanlis": "Osman Bey",
+   "dogruSolda": true,
+   "tabela": "Orhan Bey",
+   "aciklama": "Bursa Orhan Bey döneminde alındı.",
+   "yanlisNeden": "Osman Bey Söğüt'teydi."
+  },
+  {
+   "id": "e3",
+   "olay": "Niğbolu Savaşı kime karşı yapıldı?",
+   "soru": "",
+   "dogru": "Haçlılar",
+   "yanlis": "Timur",
+   "dogruSolda": false,
+   "tabela": "Haçlılar",
+   "aciklama": "Niğbolu Haçlılara karşıdır (1396).",
+   "yanlisNeden": "Timur'a karşı Ankara Savaşı yapıldı."
+  },
+  {
+   "id": "e4",
+   "olay": "Sahn-ı Seman medreseleri kimin dönemindedir?",
+   "soru": "",
+   "dogru": "Fatih",
+   "yanlis": "Orhan Bey",
+   "dogruSolda": true,
+   "tabela": "Fatih",
+   "aciklama": "Sahn-ı Seman Fatih'indir.",
+   "yanlisNeden": "Orhan Bey İznik medresesini açtı."
+  },
+  {
+   "id": "e5",
+   "olay": "İnebahtı ne tür bir savaştır ve sonucu nedir?",
+   "soru": "",
+   "dogru": "Deniz savaşı, Osmanlı yenilgisi",
+   "yanlis": "Kara savaşı, Osmanlı zaferi",
+   "dogruSolda": false,
+   "tabela": "Deniz savaşı, Osmanlı",
+   "aciklama": "İnebahtı (1571) deniz savaşıdır ve yenilgidir.",
+   "yanlisNeden": "Preveze zaferdir."
+  },
+  {
+   "id": "e6",
+   "olay": "Fetret Devri'nin temel sorunu nedir?",
+   "soru": "",
+   "dogru": "Şehzadeler arasında taht kavgaları",
+   "yanlis": "Yeniçeri isyanları",
+   "dogruSolda": true,
+   "tabela": "Şehzadeler arasında taht",
+   "aciklama": "Ankara yenilgisinden sonra taht kavgaları yaşandı.",
+   "yanlisNeden": "Yeniçeri isyanları sonraki dönemlerdedir."
+  },
+  {
+   "id": "e7",
+   "olay": "I. Kosova Savaşı kimin dönemindedir?",
+   "soru": "",
+   "dogru": "I. Murat (1389)",
+   "yanlis": "II. Murat",
+   "dogruSolda": false,
+   "tabela": "I. Murat (1389)",
+   "aciklama": "I. Kosova I. Murat dönemindedir.",
+   "yanlisNeden": "II. Murat II. Kosova'yı kazandı."
+  },
+  {
+   "id": "e8",
+   "olay": "Hangi savaş kuruluş döneminde değildir?",
+   "soru": "",
+   "dogru": "Çaldıran",
+   "yanlis": "Varna",
+   "dogruSolda": true,
+   "tabela": "Çaldıran",
+   "aciklama": "Çaldıran 1514'te, yükselme dönemindedir.",
+   "yanlisNeden": "Varna 1444'te, kuruluş dönemindedir."
+  }
+ ]
 }

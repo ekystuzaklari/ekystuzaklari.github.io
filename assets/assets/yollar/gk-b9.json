@@ -1,366 +1,505 @@
 {
  "konu": "gk-b9",
  "ad": "Uluslararası Kuruluşlar ve Türkiye",
- "alt": "7 anlatım, 29 çatal.",
+ "alt": "Uluslararası kuruluşlar ve Türkiye: üyelik yılları, merkezler, eğitim değerlendirmeleri.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Türkiye'nin Üye Olduğu Başlıca Kuruluşlar",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kisa",
+   "ad": "Kısa yol: kurucu mu, sonradan mı?",
+   "alt": "BM, OECD kurucu; NATO 1952",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q02",
-     "olay": "Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü'nün (UNESCO) merkezi aşağıdaki şehirlerden hangisindedir?",
+     "id": "k1",
+     "olay": "Türkiye hangi kuruluşun kurucu üyesi değildir?",
      "soru": "",
-     "dogru": "Paris",
-     "yanlis": "Viyana",
-     "dogruSolda": true,
-     "tabela": "Paris",
-     "aciklama": "UNESCO'nun merkezi Paris'tedir.",
-     "yanlisNeden": "Viyana Uluslararası Atom Enerjisi Ajansı'nın merkezidir.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Türkiye BM ve OECD'nin kurucu, NATO'nun 1952'den beri üyesidir; her kuruluşun merkezi ayrı sorulur.",
-      "**Türkiye'nin Üye Olduğu Başlıca Kuruluşlar**\n\n• **Birleşmiş Milletler (BM)**: 1945'te kuruldu; Türkiye **kurucu üye**; merkezi New York. Organları: Genel Kurul, **Güvenlik Konseyi** (5 daimi üye: ABD, Rusya, Çin, İngiltere, Fransa), Uluslararası Adalet Divanı (Lahey)\n• **UNESCO**: BM'nin **eğitim, bilim ve kültür** kuruluşu; merkezi **Paris**; Dünya Mirası Listesi\n• **UNICEF**: BM **Çocuklara Yardım Fonu**; çocuk hakları"
-     ]
-    },
-    {
-     "id": "q23",
-     "olay": "UNESCO'nun merkezi hangisidir?",
-     "soru": "",
-     "dogru": "Paris",
-     "yanlis": "Viyana",
-     "dogruSolda": true,
-     "tabela": "Paris",
-     "aciklama": "UNESCO Paris, BM New York merkezlidir."
-    },
-    {
-     "id": "q28",
-     "olay": "Türkiye aşağıdaki kuruluşlardan hangisinin kurucu üyesidir?",
-     "soru": "",
-     "dogru": "Birleşmiş Milletler",
-     "yanlis": "Avrupa Birliği",
-     "dogruSolda": true,
-     "tabela": "Birleşmiş Milletler",
-     "aciklama": "Türkiye 1945'te Birleşmiş Milletler'in kurucu üyeleri arasındadır; NATO'ya 1952'de katıldı."
-    },
-    {
-     "id": "q01",
-     "olay": "İkinci Dünya Savaşı sonrasında Türkiye, güvenliğini Batı ittifakı içinde sağlama yoluna gitmiş ve Kore Savaşı'na asker göndermiştir.",
-     "soru": "Türkiye NATO'ya aşağıdaki yıllardan hangisinde üye olmuştur?",
-     "dogru": "1952",
-     "yanlis": "1949",
-     "dogruSolda": true,
-     "tabela": "1952",
-     "aciklama": "NATO 1949'da kuruldu; Türkiye 1952'de üye oldu.",
-     "yanlisNeden": "1949 NATO'nun kuruluşudur.",
-     "anlat": [
-      "**Türkiye'nin Üye Olduğu Başlıca Kuruluşlar**\n\n• **Avrupa Konseyi**: 1949; Türkiye **1949**'da üye; **Avrupa İnsan Hakları Mahkemesi** (Strazburg)\n• **NATO**: 1949'da kuruldu; Türkiye **1952**'de üye oldu\n• **OECD**: Ekonomik İşbirliği ve Kalkınma Örgütü; Türkiye kurucu üye (1961). **PISA** sınavlarını düzenler (15 yaş; okuma, matematik, fen)"
-     ]
-    },
-    {
-     "id": "q09",
-     "olay": "Türkiye birçok uluslararası kuruluşun kurucu üyeleri arasında yer alırken bazı kuruluşlara kuruluşundan sonra katılmıştır.",
-     "soru": "Türkiye aşağıdaki kuruluşlardan hangisinin kurucu üyesi değildir?",
      "dogru": "NATO",
-     "yanlis": "OECD",
+     "yanlis": "BM",
      "dogruSolda": false,
      "tabela": "NATO",
-     "aciklama": "Türkiye NATO'ya kuruluşundan üç yıl sonra, 1952'de katıldı.",
-     "yanlisNeden": "Türkiye OECD'nin kurucu üyesidir."
+     "aciklama": "NATO 1949'da kuruldu, Türkiye 1952'de katıldı.",
+     "yanlisNeden": "Türkiye BM'nin kurucusudur.",
+     "anlat": [
+      "• Türkiye **BM** (1945) ve **OECD** (1961) **kurucu** üyesidir.\n• **NATO**'ya **1952**'de üye oldu (NATO 1949'da kuruldu).\n• Her kuruluşun **merkezi** ayrı sorulur."
+     ]
     },
     {
-     "id": "q14",
-     "olay": "Türkiye'nin de taraf olduğu Avrupa İnsan Hakları Sözleşmesi'ne dayanarak kurulan Avrupa İnsan Hakları Mahkemesi aşağıdaki kuruluşlardan hangisine bağlıdır?",
-     "soru": "",
-     "dogru": "Avrupa Konseyi",
-     "yanlis": "Avrupa Birliği Konseyi",
-     "dogruSolda": false,
-     "tabela": "Avrupa Konseyi",
-     "aciklama": "Adındaki \"Avrupa\" AB'yi çağrıştırır; AİHM Strazburg'daki Avrupa Konseyi'ne bağlıdır.",
-     "yanlisNeden": "Ad benzerliği: \"AB Konseyi\" AB'nin organıdır; Avrupa Konseyi ile karıştırılır."
-    },
-    {
-     "id": "q15",
-     "olay": "Aşağıdaki yıllardan hangisinde Türkiye, Kuzey Atlantik Antlaşması Örgütü'ne (NATO) üye olmuştur?",
+     "id": "k2",
+     "olay": "Türkiye NATO'ya hangi yılda üye oldu?",
      "soru": "",
      "dogru": "1952",
      "yanlis": "1949",
      "dogruSolda": true,
      "tabela": "1952",
-     "aciklama": "1949 NATO'nun kuruluş yılıdır; Türkiye 1952'de üye oldu.",
-     "yanlisNeden": "Kuruluş yılı: 1949 NATO'nun kuruluş yılıdır."
+     "aciklama": "Türkiye 1952'de NATO'ya girdi.",
+     "yanlisNeden": "1949 NATO'nun kuruluş yılıdır."
+    },
+    {
+     "id": "k3",
+     "olay": "Türkiye'nin kurucu üyesi olduğu ekonomik kuruluş hangisidir?",
+     "soru": "",
+     "dogru": "OECD (1961)",
+     "yanlis": "AB",
+     "dogruSolda": false,
+     "tabela": "OECD (1961)",
+     "aciklama": "Türkiye OECD'nin kurucusudur.",
+     "yanlisNeden": "AB'ye üye değildir; aday ülkedir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Türkiye'nin Üye Olduğu Başlıca Kuruluşlar (2)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "bm",
+   "ad": "BM ve kuruluşları yolu",
+   "alt": "Genel Kurul, Güvenlik Konseyi, UNESCO, UNICEF",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q18",
-     "olay": "Türkiye aşağıdaki kuruluşlardan hangisine kuruluşundan sonra, 1952'de üye olmuştur?",
+     "id": "b1",
+     "olay": "BM'nin merkezi neresidir?",
      "soru": "",
-     "dogru": "NATO",
-     "yanlis": "OECD",
-     "dogruSolda": false,
-     "tabela": "NATO",
-     "aciklama": "NATO 1949'da kuruldu, Türkiye 1952'de üye oldu. BM ve OECD'nin kurucu üyesidir."
+     "dogru": "New York",
+     "yanlis": "Cenevre",
+     "dogruSolda": true,
+     "tabela": "New York",
+     "aciklama": "BM merkezi New York'tur.",
+     "yanlisNeden": "Cenevre WHO ve ILO'nun merkezidir.",
+     "anlat": [
+      "• **Birleşmiş Milletler:** **1945**'te kuruldu; Türkiye **kurucu üye**; merkezi **New York**.\n• Organları: **Genel Kurul**, **Güvenlik Konseyi** (**5 daimi üye: ABD, Rusya, Çin, İngiltere, Fransa**), **Uluslararası Adalet Divanı (Lahey)**.\n• **UNESCO:** BM'nin **eğitim, bilim ve kültür** kuruluşu; merkezi **Paris**; Dünya Mirası Listesi.\n• **UNICEF:** BM **Çocuklara Yardım Fonu**; çocuk hakları.\n• **WHO** ve **ILO**'nun merkezi **Cenevre**; **IMF** ve **Dünya Bankası**'nın merkezi **Washington**."
+     ]
     },
     {
-     "id": "q22",
-     "olay": "Avrupa İnsan Hakları Mahkemesinin bağlı olduğu kuruluş ve bulunduğu şehir hangisinde doğru olarak verilmiştir?",
+     "id": "b2",
+     "olay": "Hangisi BM Güvenlik Konseyi'nin daimi üyesi değildir?",
+     "soru": "",
+     "dogru": "Almanya",
+     "yanlis": "Fransa",
+     "dogruSolda": false,
+     "tabela": "Almanya",
+     "aciklama": "Daimi üyeler ABD, Rusya, Çin, İngiltere, Fransa'dır.",
+     "yanlisNeden": "Fransa daimi üyedir."
+    },
+    {
+     "id": "b3",
+     "olay": "Uluslararası Adalet Divanı nerededir?",
+     "soru": "",
+     "dogru": "Lahey",
+     "yanlis": "Strazburg",
+     "dogruSolda": true,
+     "tabela": "Lahey",
+     "aciklama": "Adalet Divanı Lahey'dedir.",
+     "yanlisNeden": "Strazburg Avrupa İnsan Hakları Mahkemesi'dir."
+    },
+    {
+     "id": "b4",
+     "olay": "Eğitim, bilim ve kültür alanındaki BM kuruluşu hangisidir?",
+     "soru": "",
+     "dogru": "UNESCO",
+     "yanlis": "UNICEF",
+     "dogruSolda": false,
+     "tabela": "UNESCO",
+     "aciklama": "UNESCO eğitim, bilim ve kültür kuruluşudur.",
+     "yanlisNeden": "UNICEF çocuklara yardım fonudur."
+    },
+    {
+     "id": "b5",
+     "olay": "UNESCO'nun merkezi neresidir?",
+     "soru": "",
+     "dogru": "Paris",
+     "yanlis": "New York",
+     "dogruSolda": true,
+     "tabela": "Paris",
+     "aciklama": "UNESCO merkezi Paris'tir.",
+     "yanlisNeden": "New York BM merkezidir."
+    },
+    {
+     "id": "b6",
+     "olay": "Çocuk haklarıyla ilgilenen BM fonu hangisidir?",
+     "soru": "",
+     "dogru": "UNICEF",
+     "yanlis": "UNESCO",
+     "dogruSolda": false,
+     "tabela": "UNICEF",
+     "aciklama": "UNICEF çocuklara yardım fonudur.",
+     "yanlisNeden": "UNESCO eğitim ve kültürdür."
+    },
+    {
+     "id": "b7",
+     "olay": "Dünya Sağlık Örgütü (WHO) ve Uluslararası Çalışma Örgütü (ILO) nerededir?",
+     "soru": "",
+     "dogru": "Cenevre",
+     "yanlis": "Washington",
+     "dogruSolda": true,
+     "tabela": "Cenevre",
+     "aciklama": "WHO ve ILO Cenevre'dedir.",
+     "yanlisNeden": "Washington IMF ve Dünya Bankası'dır."
+    },
+    {
+     "id": "b8",
+     "olay": "IMF ve Dünya Bankası'nın merkezi neresidir?",
+     "soru": "",
+     "dogru": "Washington",
+     "yanlis": "Cenevre",
+     "dogruSolda": false,
+     "tabela": "Washington",
+     "aciklama": "IMF ve Dünya Bankası Washington'dadır.",
+     "yanlisNeden": "Cenevre WHO ve ILO'dur."
+    }
+   ]
+  },
+  {
+   "id": "avrupa",
+   "ad": "Avrupa ve Batı kuruluşları yolu",
+   "alt": "Avrupa Konseyi, NATO, OECD, AB",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "a1",
+     "olay": "Avrupa İnsan Hakları Mahkemesi hangi kuruluşa bağlıdır ve nerededir?",
      "soru": "",
      "dogru": "Avrupa Konseyi, Strazburg",
-     "yanlis": "Avrupa Konseyi, Lahey",
+     "yanlis": "Avrupa Birliği, Brüksel",
      "dogruSolda": false,
      "tabela": "Avrupa Konseyi, Strazburg",
-     "aciklama": "AİHM Avrupa Konseyi'ne bağlıdır ve Strazburg'dadır; Lahey'de Uluslararası Adalet Divanı vardır."
-    },
-    {
-     "id": "q29",
-     "olay": "Türkiye NATO'ya hangi yıl üye olmuştur?",
-     "soru": "",
-     "dogru": "1952",
-     "yanlis": "1945",
-     "dogruSolda": false,
-     "tabela": "1952",
-     "aciklama": "NATO 1949'da kuruldu; Türkiye 1952'de üye oldu."
-    },
-    {
-     "id": "q04",
-     "olay": "Türk dili konuşan ülkeler arasındaki iş birliğini geliştirmek amacıyla 2009'da kurulan Türk Konseyi'nin adı aşağıdaki yıllardan hangisinde Türk Devletleri Teşkilatı olarak değiştirilmiştir?",
-     "soru": "",
-     "dogru": "2021",
-     "yanlis": "2009",
-     "dogruSolda": true,
-     "tabela": "2021",
-     "aciklama": "2009'da kurulan Türk Konseyi'nin adı 2021'de Türk Devletleri Teşkilatı oldu.",
-     "yanlisNeden": "2009 kuruluş yılıdır.",
+     "aciklama": "AİHM Avrupa Konseyi'nin mahkemesidir, Strazburg'dadır.",
+     "yanlisNeden": "AİHM AB kurumu değildir.",
      "anlat": [
-      "**Türkiye'nin Üye Olduğu Başlıca Kuruluşlar**\n\n• **Avrupa Birliği**: Türkiye **1987**'de tam üyelik başvurusu yaptı; **1996 Gümrük Birliği**; **1999 Helsinki**'de aday ülke; **2005**'te müzakereler başladı. **Erasmus+** programıyla eğitim hareketliliği\n• **İslam İşbirliği Teşkilatı (İİT)**: 1969; merkezi Cidde\n• **Türk Devletleri Teşkilatı (TDT)**: 2009'da Türk Konseyi adıyla kuruldu (Nahçıvan Anlaşması); 2021'de bugünkü adını aldı"
+      "• **Avrupa Konseyi:** **1949**; Türkiye **1949**'da üye; **Avrupa İnsan Hakları Mahkemesi** (**Strazburg**)\n• **NATO:** **1949**'da kuruldu; Türkiye **1952**'de üye\n• **OECD:** Ekonomik İşbirliği ve Kalkınma Örgütü; Türkiye **kurucu (1961)**; **PISA**'yı düzenler",
+      "**Avrupa Birliği:**\n• **1963 Ankara Antlaşması:** Türkiye ile AET arasında **ortaklık** ilişkisi\n• **1987:** tam üyelik başvurusu\n• **1996:** Gümrük Birliği\n• **1999 Helsinki:** aday ülke\n• **2005:** müzakereler başladı\n• **Erasmus+** ile eğitim hareketliliği"
      ]
     },
     {
-     "id": "q06",
-     "olay": "Türkiye'ye Avrupa Birliği adaylık statüsü aşağıdaki zirvelerden hangisinde verilmiştir?",
+     "id": "a2",
+     "olay": "Türkiye Avrupa Konseyi'ne hangi yılda üye oldu?",
      "soru": "",
-     "dogru": "Helsinki Zirvesi (1999)",
-     "yanlis": "Kopenhag Zirvesi (2002)",
+     "dogru": "1949",
+     "yanlis": "1952",
      "dogruSolda": true,
-     "tabela": "Helsinki Zirvesi (1999)",
-     "aciklama": "Türkiye 1999 Helsinki Zirvesi'nde aday ülke statüsü aldı.",
-     "yanlisNeden": "Kopenhag 2002 müzakere kararını 2004 sonuna bıraktı."
+     "tabela": "1949",
+     "aciklama": "Türkiye Avrupa Konseyi'ne 1949'da katıldı.",
+     "yanlisNeden": "1952 NATO üyeliğidir."
     },
     {
-     "id": "q10",
-     "olay": "İslam İşbirliği Teşkilatı'nın merkezi aşağıdaki şehirlerden hangisindedir?",
+     "id": "a3",
+     "olay": "Türkiye ile AET arasında ortaklık ilişkisini kuran antlaşma hangisidir?",
      "soru": "",
-     "dogru": "Cidde",
-     "yanlis": "Riyad",
-     "dogruSolda": true,
-     "tabela": "Cidde",
-     "aciklama": "İslam İşbirliği Teşkilatı'nın merkezi Cidde'dedir.",
-     "yanlisNeden": "Riyad Suudi Arabistan'ın başkentidir."
-    },
-    {
-     "id": "q11",
-     "olay": "Türkiye'nin Avrupa Birliği ile Gümrük Birliği'ne girdiği tarih hangisidir?",
-     "soru": "",
-     "dogru": "1 Ocak 1996",
-     "yanlis": "1963",
-     "dogruSolda": true,
-     "tabela": "1 Ocak 1996",
-     "aciklama": "Gümrük Birliği 1 Ocak 1996'da yürürlüğe girdi.",
-     "yanlisNeden": "1963 Ankara Antlaşması'dır."
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Türkiye'nin Üye Olduğu Başlıca Kuruluşlar (3)",
-   "alt": "Eğitimle İlgili Uluslararası Değerlendirmeler",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q17",
-     "olay": "Türkiye, Avrupa Birliği'ne aday ülke olarak hangisinde kabul edilmiştir?",
-     "soru": "",
-     "dogru": "1999 Helsinki Zirvesi",
-     "yanlis": "1993 Kopenhag Zirvesi",
+     "dogru": "1963 Ankara Antlaşması",
+     "yanlis": "1999 Helsinki Zirvesi",
      "dogruSolda": false,
-     "tabela": "1999 Helsinki Zirvesi",
-     "aciklama": "Kopenhag üyelik kriterlerinin belirlendiği zirvedir; Türkiye'nin adaylığı 1999 Helsinki'de kabul edildi.",
-     "yanlisNeden": "Kriter zirvesi: Kopenhag kriterlerin belirlendiği zirvedir."
+     "tabela": "1963 Ankara Antlaşması",
+     "aciklama": "Ortaklık 1963 Ankara Antlaşmasıyla kuruldu.",
+     "yanlisNeden": "Helsinki adaylık kararıdır."
     },
     {
-     "id": "q24",
-     "olay": "Türkiye'nin Avrupa Birliği'ne aday ülke olarak kabul edildiği zirve hangisidir?",
-     "soru": "",
-     "dogru": "1999 Helsinki",
-     "yanlis": "2004 Kopenhag",
-     "dogruSolda": true,
-     "tabela": "1999 Helsinki",
-     "aciklama": "1987 başvuru, 1996 Gümrük Birliği, 1999 Helsinki adaylık, 2005 müzakere."
-    },
-    {
-     "id": "q26",
-     "olay": "Türkiye'nin Avrupa Birliği'ne tam üyelik başvurusu yaptığı yıl hangisidir?",
+     "id": "a4",
+     "olay": "Türkiye AB'ye tam üyelik başvurusunu hangi yılda yaptı?",
      "soru": "",
      "dogru": "1987",
      "yanlis": "1963",
      "dogruSolda": true,
      "tabela": "1987",
-     "aciklama": "Tam üyelik başvurusu 1987'dedir. 1996 Gümrük Birliği, 1999 Helsinki'de adaylık, 2005 müzakerelerin başlamasıdır."
+     "aciklama": "Tam üyelik başvurusu 1987'dedir.",
+     "yanlisNeden": "1963 Ankara Antlaşmasıdır."
     },
     {
-     "id": "q27",
-     "olay": "2009'da Türk Konseyi adıyla kurulan ve 2021'de bugünkü adını alan kuruluş hangisidir?",
+     "id": "a5",
+     "olay": "Türkiye hangi zirvede AB'ye aday ülke ilan edildi?",
      "soru": "",
-     "dogru": "Türk Devletleri Teşkilatı",
-     "yanlis": "Ekonomik İşbirliği Teşkilatı",
+     "dogru": "1999 Helsinki",
+     "yanlis": "2005 Lüksemburg",
      "dogruSolda": false,
-     "tabela": "Türk Devletleri Teşkilatı",
-     "aciklama": "Türk Konseyi 2021'de Türk Devletleri Teşkilatı adını aldı."
+     "tabela": "1999 Helsinki",
+     "aciklama": "Adaylık 1999 Helsinki'de verildi.",
+     "yanlisNeden": "2005 müzakerelerin başladığı yıldır."
     },
     {
-     "id": "q05",
-     "olay": "Türkiye'nin öncülüğünde 1992 yılında kurulan ve merkezi İstanbul'da bulunan uluslararası kuruluş hangisidir?",
+     "id": "a6",
+     "olay": "Türkiye ile AB arasında üyelik müzakereleri hangi yılda başladı?",
      "soru": "",
-     "dogru": "Karadeniz Ekonomik İşbirliği (KEİ)",
-     "yanlis": "Ekonomik İşbirliği Teşkilatı (ECO)",
+     "dogru": "2005",
+     "yanlis": "1996",
+     "dogruSolda": true,
+     "tabela": "2005",
+     "aciklama": "Müzakereler 2005'te başladı.",
+     "yanlisNeden": "1996 Gümrük Birliği'dir."
+    },
+    {
+     "id": "a7",
+     "olay": "AB'nin eğitim hareketliliği programı hangisidir?",
+     "soru": "",
+     "dogru": "Erasmus+",
+     "yanlis": "PISA",
      "dogruSolda": false,
-     "tabela": "Türkiye'nin Üye Olduğu",
-     "aciklama": "KEİ 1992'de Türkiye'nin öncülüğünde kuruldu; merkezi İstanbul'dadır.",
-     "yanlisNeden": "ECO'nun merkezi Tahran'dadır.",
-     "anlat": [
-      "**Türkiye'nin Üye Olduğu Başlıca Kuruluşlar**\n\n• **G20**: Dünyanın en büyük ekonomileri; Türkiye üye\n• **Karadeniz Ekonomik İşbirliği (KEİ)**: 1992; Türkiye'nin öncülüğünde, merkezi İstanbul"
-     ]
+     "tabela": "Erasmus+",
+     "aciklama": "Erasmus+ AB'nin eğitim hareketliliği programıdır.",
+     "yanlisNeden": "PISA OECD'nin sınavıdır."
     },
     {
-     "id": "q20",
-     "olay": "Merkezi İstanbul'da olan ve Türkiye'nin öncülüğünde 1992'de kurulan kuruluş hangisidir?",
-     "soru": "",
-     "dogru": "Karadeniz Ekonomik İşbirliği",
-     "yanlis": "İslam İşbirliği Teşkilatı",
-     "dogruSolda": true,
-     "tabela": "Karadeniz Ekonomik İşbirliği",
-     "aciklama": "KEİ 1992'de İstanbul merkezli kuruldu. İİT'nin merkezi Cidde'dir."
-    },
-    {
-     "id": "q16",
-     "olay": "Bir okul müdürü, öğretmenler kurulunda uluslararası öğrenci değerlendirme programı PISA'nın sonuçlarını paylaşmaktadır.",
-     "soru": "PISA'yı düzenleyen kuruluş ve bu programın değerlendirdiği yaş grubu hangisinde doğru olarak verilmiştir?",
-     "dogru": "OECD; 15 yaş grubu",
-     "yanlis": "IEA; 15 yaş grubu",
-     "dogruSolda": true,
-     "tabela": "OECD; 15 yaş grubu",
-     "aciklama": "UNESCO eğitimle ilgili olduğu için seçilir; PISA'yı OECD düzenler ve 15 yaş grubunu değerlendirir.",
-     "yanlisNeden": "Kuruluş değiştirildi: IEA TIMSS'i düzenler.",
-     "anlat": [
-      "**Eğitimle İlgili Uluslararası Değerlendirmeler**\n\n• **PISA (OECD):** 15 yaş öğrencilerin okuma, matematik ve fen okuryazarlığı; **3 yılda bir**.\n• **TIMSS (IEA):** 4. ve 8. sınıflarda matematik ve fen; **4 yılda bir**.\n• **PIRLS (IEA):** 4. sınıflarda okuma becerileri; **5 yılda bir**.\n• **TALIS (OECD):** Öğretmenler ve okul yöneticileriyle ilgili uluslararası öğretme ve öğrenme araştırması."
-     ]
-    },
-    {
-     "id": "q19",
-     "olay": "PISA sınavlarını düzenleyen kuruluş hangisidir?",
+     "id": "a8",
+     "olay": "PISA sınavlarını hangi kuruluş düzenler?",
      "soru": "",
      "dogru": "OECD",
-     "yanlis": "IEA",
+     "yanlis": "UNESCO",
      "dogruSolda": true,
      "tabela": "OECD",
-     "aciklama": "PISA OECD'nin; TIMSS ve PIRLS IEA'nındır."
+     "aciklama": "PISA OECD'nindir.",
+     "yanlisNeden": "UNESCO kültür ve eğitim kuruluşudur ama PISA'yı düzenlemez."
     }
    ]
   },
   {
-   "id": "y4",
-   "ad": "4. Eğitimle İlgili Uluslararası Değerlendirmeler",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "turk",
+   "ad": "Bölgesel ve öteki kuruluşlar yolu",
+   "alt": "İİT, TDT, G20, KEİ",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q21",
-     "olay": "I. PISA üç yılda bir yapılır.\nII. TIMSS dört yılda bir yapılır.\nIII. PIRLS 8. sınıfları kapsar.",
-     "soru": "Uluslararası eğitim değerlendirmeleriyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": false,
-     "tabela": "Eğitimle İlgili Uluslararası",
-     "aciklama": "PIRLS 4. sınıflarda okuma becerisini ölçer ve 5 yılda bir yapılır."
+     "id": "t1",
+     "olay": "İslam İşbirliği Teşkilatı'nın merkezi neresidir?",
+     "soru": "",
+     "dogru": "Cidde",
+     "yanlis": "İstanbul",
+     "dogruSolda": true,
+     "tabela": "Cidde",
+     "aciklama": "İİT merkezi Cidde'dir.",
+     "yanlisNeden": "İstanbul KEİ'nin merkezidir.",
+     "anlat": [
+      "• **İslam İşbirliği Teşkilatı (İİT):** **1969**; merkezi **Cidde**\n• **Türk Devletleri Teşkilatı (TDT):** **2009**'da **Türk Konseyi** adıyla kuruldu (**Nahçıvan Anlaşması**); **2021**'de bugünkü adını aldı\n• **G20:** dünyanın en büyük ekonomileri; Türkiye üye\n• **Karadeniz Ekonomik İşbirliği (KEİ):** **1992**; **Türkiye'nin öncülüğünde**, merkezi **İstanbul**"
+     ]
     },
     {
-     "id": "q25",
-     "olay": "4. ve 8. sınıflarda matematik ve fen başarısını ölçen uluslararası değerlendirme hangisidir?",
+     "id": "t2",
+     "olay": "Türk Devletleri Teşkilatı ilk hangi adla, hangi anlaşmayla kuruldu?",
+     "soru": "",
+     "dogru": "Türk Konseyi, Nahçıvan Anlaşması (2009)",
+     "yanlis": "Türk Birliği, Ankara Anlaşması",
+     "dogruSolda": false,
+     "tabela": "Türk Konseyi, Nahçıvan",
+     "aciklama": "TDT 2009'da Nahçıvan Anlaşmasıyla Türk Konseyi adıyla kuruldu.",
+     "yanlisNeden": "Ankara Anlaşması 1963 AET ortaklığıdır."
+    },
+    {
+     "id": "t3",
+     "olay": "Türk Konseyi hangi yılda Türk Devletleri Teşkilatı adını aldı?",
+     "soru": "",
+     "dogru": "2021",
+     "yanlis": "2009",
+     "dogruSolda": true,
+     "tabela": "2021",
+     "aciklama": "Ad değişikliği 2021'dedir.",
+     "yanlisNeden": "2009 kuruluş yılıdır."
+    },
+    {
+     "id": "t4",
+     "olay": "Türkiye'nin öncülüğünde kurulan, merkezi İstanbul olan kuruluş hangisidir?",
+     "soru": "",
+     "dogru": "Karadeniz Ekonomik İşbirliği (1992)",
+     "yanlis": "İslam İşbirliği Teşkilatı",
+     "dogruSolda": false,
+     "tabela": "Karadeniz Ekonomik",
+     "aciklama": "KEİ'nin merkezi İstanbul'dur.",
+     "yanlisNeden": "İİT'nin merkezi Cidde'dir."
+    },
+    {
+     "id": "t5",
+     "olay": "İslam İşbirliği Teşkilatı hangi yılda kuruldu?",
+     "soru": "",
+     "dogru": "1969",
+     "yanlis": "1992",
+     "dogruSolda": true,
+     "tabela": "1969",
+     "aciklama": "İİT 1969'da kuruldu.",
+     "yanlisNeden": "1992 KEİ'nin kuruluşudur."
+    },
+    {
+     "id": "t6",
+     "olay": "Dünyanın en büyük ekonomilerini bir araya getiren ve Türkiye'nin üye olduğu grup hangisidir?",
+     "soru": "",
+     "dogru": "G20",
+     "yanlis": "G7",
+     "dogruSolda": false,
+     "tabela": "G20",
+     "aciklama": "Türkiye G20 üyesidir.",
+     "yanlisNeden": "G7'ye üye değildir."
+    }
+   ]
+  },
+  {
+   "id": "egitim",
+   "ad": "Eğitim değerlendirmeleri yolu",
+   "alt": "PISA, TIMSS, PIRLS, TALIS",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "e1",
+     "olay": "15 yaşındaki öğrencilerin okuma, matematik ve fen okuryazarlığını ölçen sınav hangisidir?",
+     "soru": "",
+     "dogru": "PISA",
+     "yanlis": "TIMSS",
+     "dogruSolda": false,
+     "tabela": "PISA",
+     "aciklama": "15 yaş PISA'dır.",
+     "yanlisNeden": "TIMSS 4. ve 8. sınıflarda yapılır.",
+     "anlat": [
+      "• **PISA (OECD):** **15 yaş**; okuma, matematik, fen okuryazarlığı; **3 yılda bir**\n• **TIMSS (IEA):** **4. ve 8. sınıf**; matematik ve fen; **4 yılda bir**\n• **PIRLS (IEA):** **4. sınıf**; **okuma** becerileri; **5 yılda bir**\n• **TALIS (OECD):** **öğretmenler ve okul yöneticileri**; uluslararası öğretme ve öğrenme araştırması"
+     ]
+    },
+    {
+     "id": "e2",
+     "olay": "4. ve 8. sınıflarda matematik ve fen ölçen değerlendirme hangisidir?",
      "soru": "",
      "dogru": "TIMSS",
      "yanlis": "PIRLS",
      "dogruSolda": true,
      "tabela": "TIMSS",
-     "aciklama": "TIMSS 4. ve 8. sınıf matematik-fen, PIRLS 4. sınıf okuma, PISA 15 yaş."
+     "aciklama": "TIMSS 4. ve 8. sınıf matematik-fendir.",
+     "yanlisNeden": "PIRLS 4. sınıf okumadır."
     },
     {
-     "id": "q03",
-     "olay": "Birleşmiş Milletler Güvenlik Konseyi'nde beş daimî üye veto hakkına sahiptir.",
-     "soru": "Hangisi Güvenlik Konseyi'nin daimî üyelerinden biri değildir?",
-     "dogru": "Almanya",
-     "yanlis": "Fransa",
-     "dogruSolda": true,
-     "tabela": "Almanya",
-     "aciklama": "Daimî üyeler ABD, Rusya, Çin, İngiltere ve Fransa'dır.",
-     "yanlisNeden": "Fransa daimî üyedir.",
-     "anlat": [
-      "**Eğitimle İlgili Uluslararası Değerlendirmeler**\n\n**Merkezler ve üyelikler:** BM Güvenlik Konseyi'nin **daimî üyeleri** ABD, Rusya, Çin, İngiltere ve Fransa'dır. **WHO** ve **ILO**'nun merkezi **Cenevre**, **IMF** ve **Dünya Bankası**'nın merkezi **Washington**'dır. Türkiye ile AET arasında ortaklık ilişkisini **1963 Ankara Antlaşması** kurdu."
-     ]
-    },
-    {
-     "id": "q07",
-     "olay": "Türkiye ile Avrupa Ekonomik Topluluğu arasında ortaklık ilişkisi kuran antlaşma hangisidir?",
+     "id": "e3",
+     "olay": "4. sınıflarda okuma becerilerini ölçen değerlendirme hangisidir?",
      "soru": "",
-     "dogru": "Ankara Antlaşması (1963)",
-     "yanlis": "Lizbon Antlaşması",
+     "dogru": "PIRLS",
+     "yanlis": "PISA",
      "dogruSolda": false,
-     "tabela": "Ankara Antlaşması (1963)",
-     "aciklama": "1963 Ankara Antlaşması Türkiye ile AET arasında ortaklık ilişkisini kurdu.",
-     "yanlisNeden": "Lizbon AB'nin kurumsal reform antlaşmasıdır."
+     "tabela": "PIRLS",
+     "aciklama": "PIRLS 4. sınıf okumadır.",
+     "yanlisNeden": "PISA 15 yaştır."
     },
     {
-     "id": "q08",
-     "olay": "Dünya Sağlık Örgütü'nün (WHO) merkezi aşağıdaki şehirlerden hangisindedir?",
+     "id": "e4",
+     "olay": "Öğretmenler ve okul yöneticileriyle yapılan uluslararası araştırma hangisidir?",
      "soru": "",
-     "dogru": "Cenevre",
-     "yanlis": "Viyana",
+     "dogru": "TALIS",
+     "yanlis": "TIMSS",
      "dogruSolda": true,
-     "tabela": "Cenevre",
-     "aciklama": "WHO'nun merkezi Cenevre'dedir; ILO da Cenevre'dedir.",
-     "yanlisNeden": "Viyana IAEA'nın merkezidir."
+     "tabela": "TALIS",
+     "aciklama": "TALIS öğretmen ve yönetici araştırmasıdır.",
+     "yanlisNeden": "TIMSS öğrenci başarısını ölçer."
     },
     {
-     "id": "q12",
-     "olay": "Uluslararası Para Fonu (IMF) ve Dünya Bankası'nın merkezi aşağıdaki şehirlerden hangisindedir?",
+     "id": "e5",
+     "olay": "PISA kaç yılda bir yapılır?",
      "soru": "",
-     "dogru": "Washington",
-     "yanlis": "New York",
-     "dogruSolda": true,
-     "tabela": "Washington",
-     "aciklama": "IMF ve Dünya Bankası'nın merkezleri Washington'dadır.",
-     "yanlisNeden": "New York BM'nin merkezidir."
-    },
-    {
-     "id": "q13",
-     "olay": "I. NATO - Brüksel\nII. Avrupa Konseyi - Strazburg\nIII. FAO - Cenevre",
-     "soru": "Yukarıda verilen uluslararası kuruluş - merkez eşleştirmelerinden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
+     "dogru": "3",
+     "yanlis": "4",
      "dogruSolda": false,
-     "tabela": "Eğitimle İlgili Uluslararası",
-     "aciklama": "III yanlıştır: FAO'nun merkezi Roma'dadır.",
-     "yanlisNeden": "II de doğrudur."
+     "tabela": "3",
+     "aciklama": "PISA 3 yılda bir yapılır.",
+     "yanlisNeden": "4 yıl TIMSS'tir."
+    },
+    {
+     "id": "e6",
+     "olay": "TIMSS kaç yılda bir yapılır?",
+     "soru": "",
+     "dogru": "4",
+     "yanlis": "5",
+     "dogruSolda": true,
+     "tabela": "4",
+     "aciklama": "TIMSS 4 yılda bir yapılır.",
+     "yanlisNeden": "5 yıl PIRLS'tür."
+    },
+    {
+     "id": "e7",
+     "olay": "PIRLS kaç yılda bir yapılır?",
+     "soru": "",
+     "dogru": "5",
+     "yanlis": "3",
+     "dogruSolda": false,
+     "tabela": "5",
+     "aciklama": "PIRLS 5 yılda bir yapılır.",
+     "yanlisNeden": "3 yıl PISA'dır."
+    },
+    {
+     "id": "e8",
+     "olay": "TIMSS ve PIRLS'ü hangi kuruluş düzenler?",
+     "soru": "",
+     "dogru": "IEA",
+     "yanlis": "OECD",
+     "dogruSolda": true,
+     "tabela": "IEA",
+     "aciklama": "TIMSS ve PIRLS IEA'nındır.",
+     "yanlisNeden": "OECD PISA ve TALIS'i düzenler."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Bir öğretmen, 8. sınıf öğrencilerinin katıldığı uluslararası fen sınavından söz ediyor.",
+   "soru": "Hangi sınavdır?",
+   "dogru": "TIMSS",
+   "yanlis": "PIRLS",
+   "dogruSolda": true,
+   "tabela": "TIMSS",
+   "aciklama": "8. sınıf fen TIMSS'tir.",
+   "yanlisNeden": "PIRLS yalnız 4. sınıf okumadır."
+  },
+  {
+   "id": "x2",
+   "olay": "Okul müdürü, öğretmenlerin mesleki gelişimini inceleyen OECD araştırmasına katıldı.",
+   "soru": "Hangi araştırmadır?",
+   "dogru": "TALIS",
+   "yanlis": "PISA",
+   "dogruSolda": false,
+   "tabela": "TALIS",
+   "aciklama": "Öğretmen ve yönetici araştırması TALIS'tir.",
+   "yanlisNeden": "PISA öğrenci sınavıdır."
+  },
+  {
+   "id": "x3",
+   "olay": "Hangi ikili doğru eşleştirilmiştir?",
+   "soru": "",
+   "dogru": "UNESCO - Paris",
+   "yanlis": "IMF - Cenevre",
+   "dogruSolda": true,
+   "tabela": "UNESCO - Paris",
+   "aciklama": "UNESCO Paris'tedir.",
+   "yanlisNeden": "IMF Washington'dadır."
+  },
+  {
+   "id": "x4",
+   "olay": "Türkiye'nin üyelik sırası hangisidir?",
+   "soru": "",
+   "dogru": "BM (1945), Avrupa Konseyi (1949), NATO (1952)",
+   "yanlis": "NATO, BM, Avrupa Konseyi",
+   "dogruSolda": false,
+   "tabela": "BM (1945), Avrupa Konseyi",
+   "aciklama": "Önce BM, sonra Avrupa Konseyi, sonra NATO.",
+   "yanlisNeden": "NATO üyeliği 1952'dir; en sonuncusudur."
+  },
+  {
+   "id": "x5",
+   "olay": "Türkiye'nin AB sürecinde 1996 neyin yılıdır?",
+   "soru": "",
+   "dogru": "Gümrük Birliği",
+   "yanlis": "Aday ülke olma",
+   "dogruSolda": true,
+   "tabela": "Gümrük Birliği",
+   "aciklama": "1996 Gümrük Birliği'dir.",
+   "yanlisNeden": "Adaylık 1999'dur."
+  },
+  {
+   "id": "x6",
+   "olay": "Bir okul, Avrupa'daki okullarla öğrenci ve öğretmen değişimi yapmak istiyor.",
+   "soru": "Hangi programa başvurur?",
+   "dogru": "Erasmus+",
+   "yanlis": "TALIS",
+   "dogruSolda": false,
+   "tabela": "Erasmus+",
+   "aciklama": "Eğitim hareketliliği Erasmus+'tır.",
+   "yanlisNeden": "TALIS bir araştırmadır."
+  },
+  {
+   "id": "x7",
+   "olay": "Uluslararası Adalet Divanı hangi kuruluşun organıdır?",
+   "soru": "",
+   "dogru": "BM",
+   "yanlis": "Avrupa Konseyi",
+   "dogruSolda": true,
+   "tabela": "BM",
+   "aciklama": "Adalet Divanı BM organıdır.",
+   "yanlisNeden": "Avrupa Konseyi'nin mahkemesi AİHM'dir."
+  }
+ ]
 }

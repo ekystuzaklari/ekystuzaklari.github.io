@@ -1,384 +1,716 @@
 {
  "konu": "gk-b16",
  "ad": "Yer Şekilleri ve Sular",
- "alt": "13 anlatım, 29 çatal.",
+ "alt": "Türkiye'nin yer şekilleri: dağlar, geçitler, ovalar, platolar, akarsular, göller, kıyı tipleri.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Dağlar",
-   "alt": "Ovalar ve Platolar, Akarsular ve Göller",
+   "id": "kisa",
+   "ad": "Kısa yol: kıvrım, kırık, volkanik",
+   "alt": "Dağlar nerede?",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q04",
-     "olay": "Dağların kıyıya dik uzandığı, kıyının çok girintili çıkıntılı olduğu kıyı tipi Türkiye'de aşağıdaki kıyıların hangisinde görülür?",
+     "id": "k1",
+     "olay": "Ege'deki dağlar hangi türdendir?",
      "soru": "",
-     "dogru": "Ege",
-     "yanlis": "Akdeniz",
+     "dogru": "Kırık dağlar",
+     "yanlis": "Kıvrım dağları",
      "dogruSolda": false,
-     "tabela": "Ege",
-     "aciklama": "Ege kıyılarında dağlar kıyıya dik uzanır; bu enine kıyı tipidir.",
-     "yanlisNeden": "Akdeniz'de boyuna kıyı vardır.",
+     "tabela": "Kırık dağlar",
+     "aciklama": "Ege'de horst-graben yapısı, yani kırık dağlar vardır.",
+     "yanlisNeden": "Kıvrım dağları kuzeyde ve güneydedir.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Kuzeyde ve güneyde kıvrım, Ege'de kırık, doğuda volkanik dağlar; akarsular düzensiz, göllerin oluşumu farklıdır.",
-      "**Dağlar**\n\n• **Kıvrım dağları:** Kuzeyde **Kuzey Anadolu Dağları**, güneyde **Toros Dağları**; doğu-batı yönünde uzanır. Bu yüzden kıyı ile iç kesim arasındaki ulaşım zordur ve kıyılar **boyuna kıyı** özelliğindedir.\n• **Kırık dağlar:** Ege'de **horst-graben** yapısı; dağlar kıyıya **dik** uzanır (**enine kıyı**), ovalar denize açılır (Gediz, Küçük Menderes, Büyük Menderes grabenleri)."
+      "• **Kuzeyde ve güneyde kıvrım** dağları (doğu-batı uzanır).\n• **Ege'de kırık** dağlar (kıyıya dik).\n• **Doğuda volkanik** dağlar.\n\nAkarsular **düzensiz**; göllerin **oluşumu** farklıdır."
      ]
     },
     {
-     "id": "q17",
-     "olay": "I. Ağrı Dağı\nII. Erciyes\nIII. Nemrut\nIV. Toros Dağları",
-     "soru": "Yukarıdakilerden hangileri volkanik dağlardır?",
-     "dogru": "I, II ve III",
-     "yanlis": "I, III ve IV",
-     "dogruSolda": false,
-     "tabela": "Dağlar",
-     "aciklama": "Toroslar kıvrım dağıdır.",
+     "id": "k2",
+     "olay": "Kuzey Anadolu Dağları ve Toroslar hangi türdendir?",
+     "soru": "",
+     "dogru": "Kıvrım dağları",
+     "yanlis": "Kırık dağlar",
+     "dogruSolda": true,
+     "tabela": "Kıvrım dağları",
+     "aciklama": "Kuzey ve güneydeki dağlar kıvrımdır.",
+     "yanlisNeden": "Kırık dağlar Ege'dedir."
+    }
+   ]
+  },
+  {
+   "id": "dag",
+   "ad": "Dağlar yolu",
+   "alt": "Kıvrım, kırık, volkanik",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "d1",
+     "olay": "Karadeniz kıyısından iç kesime ulaşımın zor olmasının nedeni nedir?",
+     "soru": "",
+     "dogru": "Dağların kıyıya paralel uzanması",
+     "yanlis": "Akarsuların çok olması",
+     "dogruSolda": true,
+     "tabela": "Dağların kıyıya paralel",
+     "aciklama": "Kıvrım dağları kıyıya paralel uzandığı için ulaşım zordur.",
+     "yanlisNeden": "Akarsular ulaşımı zorlaştırmaz.",
      "anlat": [
-      "**Dağlar**\n\n• **Volkanik dağlar:** **Ağrı Dağı** (Türkiye'nin **en yüksek** dağı, 5137 m), Süphan, Nemrut, Erciyes, Hasan, Karacadağ."
+      "• **Kıvrım dağları:** kuzeyde **Kuzey Anadolu Dağları**, güneyde **Toros Dağları**; **doğu-batı** uzanır. Kıyı ile iç kesim arasında **ulaşım zordur**; kıyılar **boyuna kıyıdır**.\n• **Kırık dağlar:** Ege'de **horst-graben**; dağlar kıyıya **dik** (**enine kıyı**); ovalar denize açılır. Horstlar: **Bozdağlar, Aydın ve Menteşe** dağları. Grabenler Ege'nin **tektonik ovalarıdır** (Gediz, Büyük ve Küçük Menderes).\n• **Volkanik dağlar:** **Ağrı** (**en yüksek**, **5137 m**), Süphan, Nemrut, Erciyes, Hasan, Karacadağ."
      ]
     },
     {
-     "id": "q05",
-     "olay": "Türkiye'nin en büyük delta ovalarından biri olan Çukurova, aşağıdaki akarsuların hangilerinin taşıdığı alüvyonlarla oluşmuştur?",
+     "id": "d2",
+     "olay": "Ege'de ovaların denize açılmasının nedeni nedir?",
+     "soru": "",
+     "dogru": "Dağların kıyıya dik uzanması",
+     "yanlis": "Dağların kıyıya paralel uzanması",
+     "dogruSolda": false,
+     "tabela": "Dağların kıyıya dik uzanması",
+     "aciklama": "Ege'de dağlar kıyıya dik, ovalar denize açılır.",
+     "yanlisNeden": "Paralel uzanış Karadeniz ve Akdeniz'dedir."
+    },
+    {
+     "id": "d3",
+     "olay": "Gediz ve Menderes ovaları nasıl oluşmuştur?",
+     "soru": "",
+     "dogru": "Graben (çöküntü)",
+     "yanlis": "Volkanizma",
+     "dogruSolda": true,
+     "tabela": "Graben (çöküntü)",
+     "aciklama": "Bu ovalar grabendir.",
+     "yanlisNeden": "Volkanizma doğudaki dağları oluşturdu."
+    },
+    {
+     "id": "d4",
+     "olay": "Bozdağlar, Aydın ve Menteşe dağları hangi türdendir?",
+     "soru": "",
+     "dogru": "Kırık (horst)",
+     "yanlis": "Volkanik",
+     "dogruSolda": false,
+     "tabela": "Kırık (horst)",
+     "aciklama": "Bunlar Ege'deki horstlardır.",
+     "yanlisNeden": "Volkanik dağlar doğudadır."
+    },
+    {
+     "id": "d5",
+     "olay": "Türkiye'nin en yüksek dağı hangisidir?",
+     "soru": "",
+     "dogru": "Ağrı Dağı (5137 m)",
+     "yanlis": "Erciyes",
+     "dogruSolda": true,
+     "tabela": "Ağrı Dağı (5137 m)",
+     "aciklama": "En yüksek dağ Ağrı'dır.",
+     "yanlisNeden": "Erciyes volkaniktir ama daha alçaktır."
+    },
+    {
+     "id": "d6",
+     "olay": "Hangisi volkanik dağ değildir?",
+     "soru": "",
+     "dogru": "Bozdağlar",
+     "yanlis": "Hasan Dağı",
+     "dogruSolda": false,
+     "tabela": "Bozdağlar",
+     "aciklama": "Bozdağlar kırık (horst) dağdır.",
+     "yanlisNeden": "Hasan Dağı volkaniktir."
+    },
+    {
+     "id": "d7",
+     "olay": "Hangisi volkanik dağdır?",
+     "soru": "",
+     "dogru": "Karacadağ",
+     "yanlis": "Ilgaz",
+     "dogruSolda": true,
+     "tabela": "Karacadağ",
+     "aciklama": "Karacadağ volkaniktir.",
+     "yanlisNeden": "Ilgaz kıvrım dağıdır."
+    }
+   ]
+  },
+  {
+   "id": "sira",
+   "ad": "Dağ sıraları ve geçitler yolu",
+   "alt": "Kuzey Anadolu, Toroslar, Yıldız",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "s1",
+     "olay": "Hangisi Kuzey Anadolu Dağları'ndan değildir?",
+     "soru": "",
+     "dogru": "Bolkar",
+     "yanlis": "Köroğlu",
+     "dogruSolda": false,
+     "tabela": "Bolkar",
+     "aciklama": "Bolkar Orta Toroslar'dadır.",
+     "yanlisNeden": "Köroğlu Kuzey Anadolu Dağları'ndandır.",
+     "anlat": [
+      "• **Kuzey Anadolu Dağları:** **Köroğlu, Ilgaz, Küre, Canik, Giresun**, Doğu Karadeniz (**Kaçkar**), **Yalnızçam**\n• **Toroslar:** **Bey Dağları, Dedegöl, Geyik, Bolkar, Aladağlar** (Bolkar ve Aladağlar **Orta Toroslar**'dadır), Güneydoğu Toroslar\n• **Yıldız (Istranca) Dağları:** Trakya'da; **I. Jeolojik Zaman**'da oluşmuş, aşınmış, alçak. Bu yüzden **IV. Zaman buzullaşmasından etkilenmemiştir**.",
+      "**Geçitler:**\n• **Kop, Zigana, Ilgaz, Cankurtaran:** Kuzey Anadolu Dağları (Karadeniz'i iç kesime bağlar)\n• **Gülek, Sertavul, Çubuk, Belen:** Toroslar ve Amanoslar (Akdeniz'i iç kesime bağlar; **Gülek** Çukurova'yı İç Anadolu'ya bağlar)"
+     ]
+    },
+    {
+     "id": "s2",
+     "olay": "Hangisi Toroslar'dan değildir?",
+     "soru": "",
+     "dogru": "Canik",
+     "yanlis": "Dedegöl",
+     "dogruSolda": true,
+     "tabela": "Canik",
+     "aciklama": "Canik Kuzey Anadolu Dağları'ndadır.",
+     "yanlisNeden": "Dedegöl Toroslar'dadır."
+    },
+    {
+     "id": "s3",
+     "olay": "Bolkar ve Aladağlar hangi bölümdedir?",
+     "soru": "",
+     "dogru": "Orta Toroslar",
+     "yanlis": "Batı Toroslar",
+     "dogruSolda": false,
+     "tabela": "Orta Toroslar",
+     "aciklama": "Bolkar ve Aladağlar Orta Toroslar'dadır.",
+     "yanlisNeden": "Bey Dağları Batı Toroslar'dadır."
+    },
+    {
+     "id": "s4",
+     "olay": "IV. Zaman buzullaşmasından etkilenmemiş, I. Zaman'da oluşmuş dağlar hangisidir?",
+     "soru": "",
+     "dogru": "Yıldız (Istranca) Dağları",
+     "yanlis": "Kaçkar Dağları",
+     "dogruSolda": true,
+     "tabela": "Yıldız (Istranca) Dağları",
+     "aciklama": "Yıldız Dağları aşınmış ve alçak olduğu için buzullaşmadan etkilenmedi.",
+     "yanlisNeden": "Kaçkarlar'da buzul izleri vardır."
+    },
+    {
+     "id": "s5",
+     "olay": "Çukurova'yı İç Anadolu'ya bağlayan geçit hangisidir?",
+     "soru": "",
+     "dogru": "Gülek",
+     "yanlis": "Zigana",
+     "dogruSolda": false,
+     "tabela": "Gülek",
+     "aciklama": "Gülek Toroslar'dadır.",
+     "yanlisNeden": "Zigana Karadeniz'dedir."
+    },
+    {
+     "id": "s6",
+     "olay": "Hangi geçit Kuzey Anadolu Dağları üzerindedir?",
+     "soru": "",
+     "dogru": "Kop",
+     "yanlis": "Sertavul",
+     "dogruSolda": true,
+     "tabela": "Kop",
+     "aciklama": "Kop Kuzey Anadolu Dağları'ndadır.",
+     "yanlisNeden": "Sertavul Toroslar'dadır."
+    },
+    {
+     "id": "s7",
+     "olay": "Belen Geçidi hangi dağlar üzerindedir?",
+     "soru": "",
+     "dogru": "Amanoslar",
+     "yanlis": "Kuzey Anadolu Dağları",
+     "dogruSolda": false,
+     "tabela": "Amanoslar",
+     "aciklama": "Belen Amanoslar'dadır.",
+     "yanlisNeden": "Kuzey Anadolu Dağları'nda Kop, Zigana, Ilgaz, Cankurtaran vardır."
+    },
+    {
+     "id": "s8",
+     "olay": "Kaçkar Dağları hangi dağ sırasındadır?",
+     "soru": "",
+     "dogru": "Kuzey Anadolu Dağları (Doğu Karadeniz)",
+     "yanlis": "Toroslar",
+     "dogruSolda": true,
+     "tabela": "Kuzey Anadolu Dağları (Doğu",
+     "aciklama": "Kaçkarlar Doğu Karadeniz'dedir.",
+     "yanlisNeden": "Toroslar güneydedir."
+    },
+    {
+     "id": "s9",
+     "olay": "Yalnızçam Dağları hangi sıradadır?",
+     "soru": "",
+     "dogru": "Kuzey Anadolu Dağları",
+     "yanlis": "Güneydoğu Toroslar",
+     "dogruSolda": false,
+     "tabela": "Kuzey Anadolu Dağları",
+     "aciklama": "Yalnızçam Kuzey Anadolu Dağları'nın doğu ucundadır.",
+     "yanlisNeden": "Güneydoğu Toroslar güneydedir."
+    }
+   ]
+  },
+  {
+   "id": "ova",
+   "ad": "Ovalar, deltalar ve platolar yolu",
+   "alt": "Çukurova'dan Dikili'ye",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "o1",
+     "olay": "Bafra Ovası'nı hangi akarsu oluşturmuştur?",
+     "soru": "",
+     "dogru": "Kızılırmak",
+     "yanlis": "Yeşilırmak",
+     "dogruSolda": false,
+     "tabela": "Kızılırmak",
+     "aciklama": "Bafra Kızılırmak deltasıdır.",
+     "yanlisNeden": "Yeşilırmak Çarşamba'yı oluşturdu.",
+     "anlat": [
+      "• **Çukurova:** **Seyhan-Ceyhan** delta ovası\n• **Bafra:** Kızılırmak · **Çarşamba:** Yeşilırmak\n• **Silifke:** Göksu · **Menemen:** Gediz · **Selçuk:** Küçük Menderes · **Balat (Söke):** Büyük Menderes · **Dikili:** Bakırçay\n• **Konya Ovası:** en geniş ovalardan\n• **Muş, Erzurum, Iğdır:** **tektonik** ovalar\n\n**Platolar:** Haymana, Cihanbeyli, Obruk, Uzunyayla, **Ardahan**, Erzurum-Kars, Gaziantep, Şanlıurfa."
+     ]
+    },
+    {
+     "id": "o2",
+     "olay": "Çarşamba Ovası'nı hangi akarsu oluşturmuştur?",
+     "soru": "",
+     "dogru": "Yeşilırmak",
+     "yanlis": "Kızılırmak",
+     "dogruSolda": true,
+     "tabela": "Yeşilırmak",
+     "aciklama": "Çarşamba Yeşilırmak deltasıdır.",
+     "yanlisNeden": "Kızılırmak Bafra'yı oluşturdu."
+    },
+    {
+     "id": "o3",
+     "olay": "Çukurova'yı hangi akarsular oluşturmuştur?",
      "soru": "",
      "dogru": "Seyhan ve Ceyhan",
-     "yanlis": "Gediz ve Bakırçay",
-     "dogruSolda": true,
+     "yanlis": "Göksu",
+     "dogruSolda": false,
      "tabela": "Seyhan ve Ceyhan",
-     "aciklama": "Çukurova Seyhan ve Ceyhan nehirlerinin deltasıdır.",
-     "yanlisNeden": "Gediz ve Bakırçay Ege'dedir.",
-     "anlat": [
-      "**Ovalar ve Platolar**\n\n• **Çukurova** (Seyhan-Ceyhan delta ovası), **Bafra ve Çarşamba** (Kızılırmak ve Yeşilırmak delta ovaları), **Konya Ovası** (en geniş ovalardan), **Muş, Erzurum, Iğdır** ovaları (tektonik).\n• Platolar: Haymana, Cihanbeyli, Obruk, Uzunyayla, **Ardahan**, Erzurum-Kars, Gaziantep, Şanlıurfa platoları."
-     ]
+     "aciklama": "Çukurova Seyhan-Ceyhan deltasıdır.",
+     "yanlisNeden": "Göksu Silifke'yi oluşturdu."
     },
     {
-     "id": "q20",
-     "olay": "Kızılırmak ve Yeşilırmak'ın oluşturduğu delta ovaları hangisidir?",
+     "id": "o4",
+     "olay": "Silifke delta ovasını hangi akarsu oluşturmuştur?",
      "soru": "",
-     "dogru": "Bafra ve Çarşamba",
-     "yanlis": "Gediz ve Menderes",
+     "dogru": "Göksu",
+     "yanlis": "Seyhan",
      "dogruSolda": true,
-     "tabela": "Bafra ve Çarşamba",
-     "aciklama": "Kızılırmak Bafra, Yeşilırmak Çarşamba deltasını oluşturur; Çukurova Seyhan-Ceyhan deltasıdır."
+     "tabela": "Göksu",
+     "aciklama": "Silifke Göksu deltasıdır.",
+     "yanlisNeden": "Seyhan Çukurova'dadır."
     },
     {
-     "id": "q02",
-     "olay": "Kaynağı ve döküldüğü yer Türkiye sınırları içinde olan en uzun akarsu hangisidir?",
+     "id": "o5",
+     "olay": "Menemen Ovası hangi akarsuyun deltasıdır?",
      "soru": "",
-     "dogru": "Kızılırmak",
-     "yanlis": "Yeşilırmak",
+     "dogru": "Gediz",
+     "yanlis": "Bakırçay",
+     "dogruSolda": false,
+     "tabela": "Gediz",
+     "aciklama": "Menemen Gediz deltasıdır.",
+     "yanlisNeden": "Bakırçay Dikili'dedir."
+    },
+    {
+     "id": "o6",
+     "olay": "Selçuk Ovası hangi akarsuyun deltasıdır?",
+     "soru": "",
+     "dogru": "Küçük Menderes",
+     "yanlis": "Büyük Menderes",
      "dogruSolda": true,
-     "tabela": "Kızılırmak",
-     "aciklama": "Kızılırmak, kaynağı ve döküldüğü yer Türkiye'de olan en uzun akarsudur. Fırat Basra Körfezi'ne dökülür.",
-     "yanlisNeden": "Yeşilırmak Kızılırmak'tan kısadır.",
-     "anlat": [
-      "**Akarsular ve Göller**\n\n• **En uzun akarsu** (sınırlarımız içinde doğup dökülen): **Kızılırmak** (Karadeniz'e dökülür)\n• **Fırat ve Dicle**: Basra Körfezi'ne dökülür; **Atatürk Barajı** (Fırat) Türkiye'nin en büyük barajı; GAP projesi\n• **Akarsu özellikleri**: Rejimi düzensiz, akış hızı yüksek, **ulaşıma elverişsiz**, **hidroelektrik potansiyeli yüksek**\n• **En büyük göl**: **Van Gölü** (volkanik set gölü, sodalı)"
-     ]
+     "tabela": "Küçük Menderes",
+     "aciklama": "Selçuk Küçük Menderes'tir.",
+     "yanlisNeden": "Büyük Menderes Balat'tadır."
     },
     {
-     "id": "q10",
-     "olay": "Aşağıdaki akarsulardan hangisi sınırlarımız içinde doğup denize dökülen en uzun akarsudur?",
+     "id": "o7",
+     "olay": "Balat (Söke) Ovası hangi akarsuyun deltasıdır?",
      "soru": "",
-     "dogru": "Kızılırmak",
-     "yanlis": "Yeşilırmak",
+     "dogru": "Büyük Menderes",
+     "yanlis": "Küçük Menderes",
      "dogruSolda": false,
-     "tabela": "Kızılırmak",
-     "aciklama": "Fırat daha uzundur ama Türkiye dışında denize ulaşır; sınırlarımızda doğup denize dökülen en uzun akarsu Kızılırmak'tır.",
-     "yanlisNeden": "Komşu akarsu: Yeşilırmak daha kısadır."
+     "tabela": "Büyük Menderes",
+     "aciklama": "Balat Büyük Menderes'tir.",
+     "yanlisNeden": "Küçük Menderes Selçuk'tadır."
     },
     {
-     "id": "q16",
-     "olay": "Aşağıdaki akarsulardan hangisi Türkiye'de doğup sularını Türkiye sınırları dışında denize ulaştırır?",
+     "id": "o8",
+     "olay": "Dikili Ovası hangi akarsuyun deltasıdır?",
      "soru": "",
-     "dogru": "Fırat",
-     "yanlis": "Sakarya",
+     "dogru": "Bakırçay",
+     "yanlis": "Gediz",
+     "dogruSolda": true,
+     "tabela": "Bakırçay",
+     "aciklama": "Dikili Bakırçay'dır.",
+     "yanlisNeden": "Gediz Menemen'dedir."
+    },
+    {
+     "id": "o9",
+     "olay": "Hangisi tektonik ova değildir?",
+     "soru": "",
+     "dogru": "Bafra",
+     "yanlis": "Muş",
      "dogruSolda": false,
-     "tabela": "Fırat",
-     "aciklama": "Kızılırmak, Sakarya ve Yeşilırmak Karadeniz'e, Büyük Menderes Ege'ye dökülür. Fırat ülke dışına çıkar ve Basra Körfezi'ne ulaşır."
+     "tabela": "Bafra",
+     "aciklama": "Bafra delta ovasıdır.",
+     "yanlisNeden": "Muş tektonik ovadır."
+    },
+    {
+     "id": "o10",
+     "olay": "Hangisi bir platodur?",
+     "soru": "",
+     "dogru": "Ardahan",
+     "yanlis": "Çukurova",
+     "dogruSolda": false,
+     "tabela": "Ardahan",
+     "aciklama": "Ardahan platodur.",
+     "yanlisNeden": "Çukurova delta ovasıdır."
+    },
+    {
+     "id": "o11",
+     "olay": "İç Anadolu'daki en geniş ovalardan biri hangisidir?",
+     "soru": "",
+     "dogru": "Konya Ovası",
+     "yanlis": "Iğdır Ovası",
+     "dogruSolda": true,
+     "tabela": "Konya Ovası",
+     "aciklama": "Konya en geniş ovalardandır.",
+     "yanlisNeden": "Iğdır Doğu Anadolu'dadır."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Akarsular ve Göller",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "su",
+   "ad": "Akarsular yolu",
+   "alt": "Kızılırmak, Fırat-Dicle, karstik kaynaklar",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q19",
+     "id": "a1",
+     "olay": "Sınırlarımız içinde doğup dökülen en uzun akarsu hangisidir?",
+     "soru": "",
+     "dogru": "Kızılırmak",
+     "yanlis": "Fırat",
+     "dogruSolda": false,
+     "tabela": "Kızılırmak",
+     "aciklama": "En uzun iç akarsu Kızılırmak'tır.",
+     "yanlisNeden": "Fırat Basra Körfezi'ne, yurt dışında dökülür.",
+     "anlat": [
+      "• **En uzun akarsu** (sınırlarımızda doğup dökülen): **Kızılırmak** (Karadeniz'e).\n• **Fırat ve Dicle:** **Basra Körfezi**'ne; **Atatürk Barajı** (Fırat) en büyük baraj; **GAP**.\n• Akarsular: rejim **düzensiz**, akış hızı **yüksek**, **ulaşıma elverişsiz**, **hidroelektrik potansiyeli yüksek**.",
+      "**Karstik kaynaklı akarsular:** Toroslar'daki kalkerli arazide yer altına sızan sular kaynak olarak çıkar. **Manavgat, Köprüçay, Aksu, Göksu, Zamantı** karstik kaynaklıdır; **yazın da suları azalmaz**, rejimleri daha **düzenlidir**. **Gediz** gibi Ege akarsuları daha çok **yağmurla** beslenir.\n\n**Rafting** için hızlı akarsu gerekir: **Çoruh, Köprüçay, Manavgat, Dalaman, Zamantı, Munzur**. Trakya'daki **Meriç, Ergene, Tunca** yavaş akar; rafting yapılmaz.\n\n**Kızılırmak ve Yeşilırmak** Samsun'dadır. Sinop'tan İstanbul'a kıyı boyu gidilirken bu ikisi görülmez; **Bartın, Filyos, Sakarya** görülür."
+     ]
+    },
+    {
+     "id": "a2",
+     "olay": "Fırat ve Dicle nereye dökülür?",
+     "soru": "",
+     "dogru": "Basra Körfezi",
+     "yanlis": "Akdeniz",
+     "dogruSolda": true,
+     "tabela": "Basra Körfezi",
+     "aciklama": "Fırat ve Dicle Basra Körfezi'ne dökülür.",
+     "yanlisNeden": "Akdeniz'e Seyhan, Ceyhan, Göksu dökülür."
+    },
+    {
+     "id": "a3",
      "olay": "Türkiye'nin en büyük barajı hangisidir?",
      "soru": "",
-     "dogru": "Atatürk Barajı",
-     "yanlis": "Karakaya Barajı",
+     "dogru": "Atatürk Barajı (Fırat)",
+     "yanlis": "Keban Barajı",
      "dogruSolda": false,
-     "tabela": "Atatürk Barajı",
-     "aciklama": "Atatürk Barajı Fırat üzerindedir ve GAP'ın parçasıdır."
+     "tabela": "Atatürk Barajı (Fırat)",
+     "aciklama": "En büyük baraj Atatürk Barajı'dır.",
+     "yanlisNeden": "Keban da Fırat'tadır ama daha küçüktür."
     },
     {
-     "id": "q21",
-     "olay": "Türkiye'de akarsuların genel özellikleri arasında yer almayan hangisidir?",
+     "id": "a4",
+     "olay": "Türkiye akarsularının hidroelektrik potansiyelinin yüksek olmasının nedeni nedir?",
      "soru": "",
-     "dogru": "Ulaşıma elverişli olması",
-     "yanlis": "Rejimlerinin düzensiz olması",
+     "dogru": "Akış hızlarının yüksek olması",
+     "yanlis": "Rejimlerinin düzenli olması",
+     "dogruSolda": true,
+     "tabela": "Akış hızlarının yüksek",
+     "aciklama": "Hızlı akış ve eğim enerji potansiyeli verir.",
+     "yanlisNeden": "Rejimler düzensizdir."
+    },
+    {
+     "id": "a5",
+     "olay": "Türkiye akarsularının ulaşıma elverişsiz olmasının nedeni nedir?",
+     "soru": "",
+     "dogru": "Akış hızı yüksek ve rejimi düzensiz",
+     "yanlis": "Hepsinin denize dökülmesi",
      "dogruSolda": false,
-     "tabela": "Ulaşıma elverişli olması",
-     "aciklama": "Akarsularımız ulaşıma elverişsizdir."
+     "tabela": "Akış hızı yüksek ve rejimi",
+     "aciklama": "Hızlı ve düzensiz akış ulaşımı engeller.",
+     "yanlisNeden": "Denize dökülmek ulaşımı engellemez."
     },
     {
-     "id": "q24",
-     "olay": "Türkiye'nin en uzun akarsuyu hangisidir?",
+     "id": "a6",
+     "olay": "Manavgat ve Köprüçay'ın yazın da suyunun azalmamasının nedeni nedir?",
      "soru": "",
-     "dogru": "Kızılırmak",
-     "yanlis": "Yeşilırmak",
+     "dogru": "Karstik kaynaklarla beslenmeleri",
+     "yanlis": "Buzullarla beslenmeleri",
      "dogruSolda": true,
-     "tabela": "Kızılırmak",
-     "aciklama": "Tamamı Türkiye sınırları içinde olan en uzun akarsu Kızılırmak'tır."
+     "tabela": "Karstik kaynaklarla",
+     "aciklama": "Karstik kaynaklar yazın da su verir.",
+     "yanlisNeden": "Toroslar'da büyük buzul yoktur."
     },
     {
-     "id": "q25",
-     "olay": "Türkiye'nin en büyük gölü hangisidir?",
+     "id": "a7",
+     "olay": "Hangisi karstik kaynaklı akarsu değildir?",
      "soru": "",
-     "dogru": "Van Gölü",
-     "yanlis": "Tuz Gölü",
-     "dogruSolda": true,
-     "tabela": "Van Gölü",
-     "aciklama": "Türkiye'nin en büyük gölü Van Gölü'dür; volkanik set gölüdür ve sodalıdır."
-    },
-    {
-     "id": "q03",
-     "olay": "Türkiye'nin en büyük gölü olan Van Gölü'nün oluşumuyla ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Volkanik set gölüdür",
-     "yanlis": "Heyelan set gölüdür",
+     "dogru": "Gediz",
+     "yanlis": "Zamantı",
      "dogruSolda": false,
-     "tabela": "Volkanik set gölüdür",
-     "aciklama": "Nemrut Dağı'nın lavları vadinin önünü kapatarak Van Gölü'nü oluşturmuştur; volkanik set gölüdür.",
-     "yanlisNeden": "Heyelan set gölüne örnek Tortum'dur.",
-     "anlat": [
-      "**Akarsular ve Göller**\n\n• **Tuz Gölü**: Tektonik göl; Türkiye'nin tuz ihtiyacının önemli kısmını karşılar\n• **Göl türleri**: Tektonik (Tuz, Beyşehir, Eğirdir), volkanik (Nemrut krater), set (Van: volkanik set; Tortum: heyelan set; Bafa: alüvyal set), karstik (Salda), buzul"
-     ]
+     "tabela": "Gediz",
+     "aciklama": "Gediz yağmurla beslenir.",
+     "yanlisNeden": "Zamantı karstik kaynaklıdır."
     },
     {
-     "id": "q07",
-     "olay": "Bitlis'te bulunan Nemrut Gölü, sönmüş bir volkanın tepesindeki çukurlukta suların birikmesiyle oluşmuştur.",
-     "soru": "Nemrut Gölü oluşum bakımından aşağıdaki göl türlerinden hangisine örnektir?",
-     "dogru": "Krater gölü",
-     "yanlis": "Heyelan set gölü",
+     "id": "a8",
+     "olay": "Hangi akarsuda rafting yapılmaz?",
+     "soru": "",
+     "dogru": "Ergene",
+     "yanlis": "Çoruh",
      "dogruSolda": true,
-     "tabela": "Krater gölü",
-     "aciklama": "Nemrut Gölü, Nemrut Dağı'nın krateri içinde oluşmuş bir krater gölüdür.",
-     "yanlisNeden": "Heyelan set gölüne örnek Tortum'dur."
+     "tabela": "Ergene",
+     "aciklama": "Ergene Trakya'da yavaş akar.",
+     "yanlisNeden": "Çoruh hızlıdır; rafting yapılır."
     },
     {
-     "id": "q08",
-     "olay": "I. Tortum Gölü - Heyelan set gölü\nII. Tuz Gölü - Tektonik göl\nIII. Salda Gölü - Krater gölü",
-     "soru": "Yukarıda verilen göl - oluşum türü eşleştirmelerinden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": true,
-     "tabela": "Akarsular ve Göller",
-     "aciklama": "III yanlıştır: Salda Gölü karstik bir göldür.",
-     "yanlisNeden": "II de doğrudur."
+     "id": "a9",
+     "olay": "Sinop'tan İstanbul'a kıyı boyu giden biri hangi akarsuyu görmez?",
+     "soru": "",
+     "dogru": "Yeşilırmak",
+     "yanlis": "Filyos",
+     "dogruSolda": false,
+     "tabela": "Yeşilırmak",
+     "aciklama": "Yeşilırmak Samsun'dadır; Sinop'un doğusunda kalır.",
+     "yanlisNeden": "Filyos bu yol üzerindedir."
+    },
+    {
+     "id": "a10",
+     "olay": "Hangisi rafting yapılan hızlı akarsulardandır?",
+     "soru": "",
+     "dogru": "Munzur",
+     "yanlis": "Meriç",
+     "dogruSolda": false,
+     "tabela": "Munzur",
+     "aciklama": "Munzur hızlıdır.",
+     "yanlisNeden": "Meriç yavaş akar."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Akarsular ve Göller (2)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "gol",
+   "ad": "Göller ve kıyılar yolu",
+   "alt": "Oluşuma göre göller, kıyı tipleri",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q11",
-     "olay": "Van Gölü oluşum bakımından aşağıdaki göl türlerinden hangisine örnektir?",
+     "id": "g1",
+     "olay": "Van Gölü nasıl oluşmuştur?",
      "soru": "",
-     "dogru": "Volkanik set gölü",
-     "yanlis": "Heyelan set gölü",
-     "dogruSolda": true,
-     "tabela": "Volkanik set gölü",
-     "aciklama": "Van Gölü tektonik çukurda yer alsa da Nemrut'un lavlarıyla önü kapanarak oluşmuştur; volkanik set gölüdür.",
-     "yanlisNeden": "Set türü değiştirildi: Heyelan seti başka bir oluşumdur."
-    },
-    {
-     "id": "q15",
-     "olay": "Türkiye'nin en büyük gölü olan Van Gölü oluşum bakımından hangisidir?",
-     "soru": "",
-     "dogru": "Volkanik set gölü",
-     "yanlis": "Heyelan set gölü",
-     "dogruSolda": true,
-     "tabela": "Volkanik set gölü",
-     "aciklama": "Van Gölü volkanik set gölüdür. Tuz Gölü tektonik, Salda karstik, Tortum heyelan set gölüdür."
-    },
-    {
-     "id": "q18",
-     "olay": "İç Anadolu'da bulunan Tuz Gölü, oluşumu bakımından aşağıdaki göl türlerinden hangisine girer?",
-     "soru": "",
-     "dogru": "Tektonik göl",
-     "yanlis": "Karstik göl",
+     "dogru": "Volkanik set",
+     "yanlis": "Tektonik",
      "dogruSolda": false,
-     "tabela": "Tektonik göl",
-     "aciklama": "Tuz, Beyşehir ve Eğirdir tektonik; Salda karstik; Nemrut krater gölüdür."
-    },
-    {
-     "id": "q22",
-     "olay": "Akarsuyun önünü heyelanla düşen malzemenin kapatmasıyla oluşan göllerin Türkiye'deki en bilinen örneği hangisidir?",
-     "soru": "",
-     "dogru": "Tortum Gölü",
-     "yanlis": "Salda Gölü",
-     "dogruSolda": true,
-     "tabela": "Tortum Gölü",
-     "aciklama": "Tortum heyelan set gölüdür. Van volkanik set, Tuz tektonik, Bafa alüvyal set, Salda karstik göldür."
-    },
-    {
-     "id": "q23",
-     "olay": "Aşağıdaki göl - oluşum türü eşleştirmelerinden hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Salda – Karstik göl",
-     "yanlis": "Van – Tektonik göl",
-     "dogruSolda": true,
-     "tabela": "Salda – Karstik göl",
-     "aciklama": "Salda karstik göldür. Van volkanik set, Bafa alüvyal set, Beyşehir tektonik, Tortum heyelan set gölüdür."
-    },
-    {
-     "id": "q09",
-     "olay": "Dağların kıyıya dik uzandığı enine kıyı tipi aşağıdaki bölgelerimizden hangisinde görülür?",
-     "soru": "",
-     "dogru": "Ege",
-     "yanlis": "Marmara",
-     "dogruSolda": false,
-     "tabela": "Ege",
-     "aciklama": "Karadeniz ve Akdeniz'de dağlar kıyıya paralel uzanır (boyuna kıyı); dağların kıyıya dik uzandığı enine kıyı Ege'dedir.",
-     "yanlisNeden": "Kıyı tipi karıştırıldı: Marmara'da farklı kıyı tipleri vardır.",
+     "tabela": "Volkanik set",
+     "aciklama": "Van Gölü volkanik settir.",
+     "yanlisNeden": "Tuz Gölü tektoniktir.",
      "anlat": [
-      "**Akarsular ve Göller**\n\n**Kıyı tipleri** **Boyuna kıyı:** Dağlar kıyıya paralel; Karadeniz ve Akdeniz. **Enine kıyı:** Dağlar kıyıya dik; Ege. **Ria kıyı:** Akarsu vadilerinin deniz altında kalması; İstanbul Boğazı, Haliç. **Dalmaçya kıyı:** Kıyıya paralel dağların deniz altında kalması; Antalya Kaş-Kemer arası. **Limanlı (lagün) kıyı:** Kıyı okları ve set gölleri; Akdeniz'de Köyceğiz."
+      "• **En büyük göl:** **Van Gölü** (**volkanik set**, **sodalı**)\n• **Tuz Gölü:** **tektonik**; tuz ihtiyacının önemli kısmı\n• **Tektonik:** Tuz, Beyşehir, Eğirdir\n• **Volkanik:** Nemrut krater\n• **Set:** Van (volkanik set), **Tortum** (heyelan set), **Bafa** (alüvyal set)\n• **Karstik:** **Salda**\n• **Buzul** gölleri",
+      "**Kıyı tipleri:**\n• **Boyuna kıyı:** dağlar kıyıya **paralel**; Karadeniz ve Akdeniz\n• **Enine kıyı:** dağlar kıyıya **dik**; Ege\n• **Ria kıyı:** akarsu **vadilerinin** deniz altında kalması; İstanbul Boğazı, Haliç\n• **Dalmaçya kıyı:** kıyıya **paralel dağların** deniz altında kalması; Antalya **Kaş-Kemer** arası\n• **Limanlı (lagün) kıyı:** kıyı okları ve set gölleri; Akdeniz'de **Köyceğiz**"
      ]
     },
     {
-     "id": "q12",
-     "olay": "Akarsu vadilerinin deniz sularının yükselmesiyle sular altında kalmasından oluşan kıyı tipine ria kıyı denir.",
-     "soru": "Hangisi bu kıyı tipine örnektir?",
-     "dogru": "Ria kıyı",
-     "yanlis": "Enine kıyı",
-     "dogruSolda": false,
-     "tabela": "Ria kıyı",
-     "aciklama": "Dalmaçya kıyıda adalar kıyıya paralel dizilir; akarsu vadisinin sular altında kalmasıyla oluşan İstanbul Boğazı ria kıyıdır.",
-     "yanlisNeden": "Benzer tip: Enine kıyıda dağlar kıyıya diktir."
+     "id": "g2",
+     "olay": "Tortum Gölü nasıl oluşmuştur?",
+     "soru": "",
+     "dogru": "Heyelan set",
+     "yanlis": "Alüvyal set",
+     "dogruSolda": true,
+     "tabela": "Heyelan set",
+     "aciklama": "Tortum heyelan settir.",
+     "yanlisNeden": "Bafa alüvyal settir."
     },
     {
-     "id": "q14",
-     "olay": "Ege kıyılarında dağların kıyıya dik uzanması sonucu oluşan kıyı tipi hangisidir?",
+     "id": "g3",
+     "olay": "Bafa Gölü nasıl oluşmuştur?",
+     "soru": "",
+     "dogru": "Alüvyal set",
+     "yanlis": "Heyelan set",
+     "dogruSolda": false,
+     "tabela": "Alüvyal set",
+     "aciklama": "Bafa alüvyal settir.",
+     "yanlisNeden": "Tortum heyelan settir."
+    },
+    {
+     "id": "g4",
+     "olay": "Salda Gölü nasıl oluşmuştur?",
+     "soru": "",
+     "dogru": "Karstik",
+     "yanlis": "Volkanik",
+     "dogruSolda": true,
+     "tabela": "Karstik",
+     "aciklama": "Salda karstik göldür.",
+     "yanlisNeden": "Nemrut volkaniktir."
+    },
+    {
+     "id": "g5",
+     "olay": "Nemrut Gölü nasıl oluşmuştur?",
+     "soru": "",
+     "dogru": "Volkanik (krater)",
+     "yanlis": "Tektonik",
+     "dogruSolda": false,
+     "tabela": "Volkanik (krater)",
+     "aciklama": "Nemrut krater gölüdür.",
+     "yanlisNeden": "Beyşehir tektoniktir."
+    },
+    {
+     "id": "g6",
+     "olay": "Tuz Gölü nasıl oluşmuştur?",
+     "soru": "",
+     "dogru": "Tektonik",
+     "yanlis": "Karstik",
+     "dogruSolda": true,
+     "tabela": "Tektonik",
+     "aciklama": "Tuz Gölü tektoniktir.",
+     "yanlisNeden": "Salda karstiktir."
+    },
+    {
+     "id": "g7",
+     "olay": "Hangisi tektonik göl değildir?",
+     "soru": "",
+     "dogru": "Salda",
+     "yanlis": "Eğirdir",
+     "dogruSolda": false,
+     "tabela": "Salda",
+     "aciklama": "Salda karstiktir.",
+     "yanlisNeden": "Eğirdir tektoniktir."
+    },
+    {
+     "id": "g8",
+     "olay": "İstanbul Boğazı ve Haliç hangi kıyı tipine örnektir?",
+     "soru": "",
+     "dogru": "Ria kıyı",
+     "yanlis": "Dalmaçya kıyı",
+     "dogruSolda": true,
+     "tabela": "Ria kıyı",
+     "aciklama": "Akarsu vadisinin deniz altında kalması riadır.",
+     "yanlisNeden": "Dalmaçya kıyıya paralel dağların sular altında kalmasıdır."
+    },
+    {
+     "id": "g9",
+     "olay": "Kaş-Kemer arası hangi kıyı tipine örnektir?",
+     "soru": "",
+     "dogru": "Dalmaçya kıyı",
+     "yanlis": "Ria kıyı",
+     "dogruSolda": false,
+     "tabela": "Dalmaçya kıyı",
+     "aciklama": "Kaş-Kemer Dalmaçya kıyısıdır.",
+     "yanlisNeden": "Ria akarsu vadisidir."
+    },
+    {
+     "id": "g10",
+     "olay": "Köyceğiz hangi kıyı tipine örnektir?",
+     "soru": "",
+     "dogru": "Limanlı (lagün) kıyı",
+     "yanlis": "Enine kıyı",
+     "dogruSolda": false,
+     "tabela": "Limanlı (lagün) kıyı",
+     "aciklama": "Köyceğiz kıyı oku ve set gölüyle lagün kıyıdır.",
+     "yanlisNeden": "Enine kıyı Ege'dedir."
+    },
+    {
+     "id": "g11",
+     "olay": "Ege kıyıları hangi kıyı tipindedir?",
      "soru": "",
      "dogru": "Enine kıyı",
      "yanlis": "Boyuna kıyı",
      "dogruSolda": true,
      "tabela": "Enine kıyı",
-     "aciklama": "Dağlar kıyıya dik ise enine (Ege), paralel ise boyuna (Karadeniz, Akdeniz) kıyıdır."
-    }
-   ]
-  },
-  {
-   "id": "y4",
-   "ad": "4. Akarsular ve Göller (3)",
-   "alt": "Dağ Sıraları, Geçitler, Deltalar ve Akarsular",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q13",
-     "olay": "Akdeniz Bölgesi'nde kalker arazinin yaygın olması nedeniyle bazı akarsular karstik kaynaklarla beslenmektedir.",
-     "soru": "Aşağıdaki akarsulardan hangisinin beslenmesinde karstik kaynakların etkisi en azdır?",
-     "dogru": "Gediz",
-     "yanlis": "Aksu",
-     "dogruSolda": true,
-     "tabela": "Gediz",
-     "aciklama": "Manavgat, Köprüçay, Aksu ve Zamantı Toroslar'ın kalkerli arazisindeki karstik kaynaklarla beslenir; Gediz ise daha çok yağmurla beslenir.",
-     "yanlisNeden": "Doğru bilgi: Aksu karstik kaynaklarla beslenir.",
-     "anlat": [
-      "**Akarsular ve Göller**\n\n**Karstik kaynaklı akarsular:** Toroslar'daki kalkerli (karstik) arazide yer altına sızan sular kaynak olarak çıkar. **Manavgat, Köprüçay, Aksu, Göksu** ve **Zamantı** karstik kaynaklarla beslenir; bu yüzden yaz aylarında da suları azalmaz, rejimleri daha düzenlidir. **Gediz** gibi Ege akarsuları ise daha çok yağmurla beslenir."
-     ]
+     "aciklama": "Ege'de dağlar kıyıya diktir.",
+     "yanlisNeden": "Boyuna kıyı Karadeniz ve Akdeniz'dedir."
     },
     {
-     "id": "q01",
-     "olay": "Türkiye'de jeolojik geçmişte meydana gelen volkanik faaliyetler sonucunda birçok volkanik dağ oluşmuştur.",
-     "soru": "Hangisi volkanik bir dağ değildir?",
-     "dogru": "Bozdağlar",
-     "yanlis": "Ağrı Dağı",
-     "dogruSolda": false,
-     "tabela": "Bozdağlar",
-     "aciklama": "Bozdağlar Ege'deki kırık (horst) dağlardandır. Erciyes, Hasan ve Nemrut volkanik dağlardır.",
-     "yanlisNeden": "Ağrı Dağı volkaniktir.",
-     "anlat": [
-      "**Akarsular ve Göller**\n\n**Dağ ve ova türleri:** **Volkanik dağlar:** Ağrı, Erciyes, Hasan, Nemrut, Süphan, Karacadağ. **Kırık (horst) dağlar:** Ege'deki Bozdağlar, Aydın ve Menteşe dağları. Horstların arasındaki çöküntü alanları (**graben**) Ege'nin **tektonik ovalarını** oluşturur (Gediz, Büyük ve Küçük Menderes)."
-     ]
-    },
-    {
-     "id": "q06",
-     "olay": "Ege Bölgesi'ndeki Gediz ve Büyük Menderes ovaları, horst ve graben sistemleri arasında yer almaktadır.",
-     "soru": "Bu ovalar oluşum bakımından hangisine örnektir?",
-     "dogru": "Tektonik (çöküntü) ova",
-     "yanlis": "Volkanik ova",
-     "dogruSolda": false,
-     "tabela": "Tektonik (çöküntü) ova",
-     "aciklama": "Ege'de horst dağların arasındaki çöküntü alanları (graben) tektonik ovaları oluşturur.",
-     "yanlisNeden": "Volkanik ova lav örtülerinde oluşur."
-    },
-    {
-     "id": "q26",
-     "olay": "Hangisi Kuzey Anadolu Dağları üzerinde yer almaz?",
+     "id": "g12",
+     "olay": "Türkiye'nin en büyük gölü hangisidir?",
      "soru": "",
-     "dogru": "Bolkar Dağları",
-     "yanlis": "Köroğlu Dağları",
-     "dogruSolda": true,
-     "tabela": "Bolkar Dağları",
-     "aciklama": "Bolkar Dağları Orta Toroslar'dadır; diğerleri Kuzey Anadolu Dağları'na aittir.",
-     "yanlisNeden": "Köroğlu Dağları Kuzey Anadolu Dağları'ndadır.",
-     "anlat": [
-      "**Dağ Sıraları, Geçitler, Deltalar ve Akarsular**\n\n• **Kuzey Anadolu Dağları**: **Köroğlu**, **Ilgaz**, **Küre**, **Canik**, **Giresun**, Doğu Karadeniz (Kaçkar), **Yalnızçam**\n• **Toroslar**: **Bey Dağları**, **Dedegöl**, **Geyik**, **Bolkar**, **Aladağlar** (Bolkar ve Aladağlar Orta Toroslar'dadır), Güneydoğu Toroslar"
-     ]
-    },
-    {
-     "id": "q29",
-     "olay": "Aşağıdaki geçitlerden hangisi Toros Dağları ve Amanoslar üzerinde değil, Kuzey Anadolu Dağları üzerinde yer alır?",
-     "soru": "",
-     "dogru": "Zigana",
-     "yanlis": "Gülek",
+     "dogru": "Van Gölü",
+     "yanlis": "Tuz Gölü",
      "dogruSolda": false,
-     "tabela": "Zigana",
-     "aciklama": "Zigana Geçidi Trabzon-Gümüşhane arasında, Kuzey Anadolu Dağları üzerindedir.",
-     "yanlisNeden": "Gülek, Çukurova'yı İç Anadolu'ya bağlayan Toros geçididir.",
-     "anlat": [
-      "**Dağ Sıraları, Geçitler, Deltalar ve Akarsular**\n\n• **Yıldız (Istranca) Dağları**: Trakya'da; **I. Jeolojik Zaman**'da oluşmuş, aşınmış ve alçak bir kütle. Bu yüzden **IV. Zaman buzullaşmasından etkilenmemiştir**\n• **Kop**, **Zigana**, **Ilgaz**, **Cankurtaran**: Kuzey Anadolu Dağları (Karadeniz'i iç kesime bağlar)\n• **Gülek**, **Sertavul**, **Çubuk**, **Belen**: Toroslar ve Amanoslar (Akdeniz'i iç kesime bağlar; Gülek Çukurova'yı İç Anadolu'ya bağlar)\n• **Bafra**: Kızılırmak"
-     ]
-    },
-    {
-     "id": "q27",
-     "olay": "Aşağıdaki delta ovası - akarsu eşleştirmelerinden hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Menemen - Büyük Menderes",
-     "yanlis": "Çarşamba - Yeşilırmak",
-     "dogruSolda": false,
-     "tabela": "Menemen - Büyük Menderes",
-     "aciklama": "Menemen Ovası'nı Gediz oluşturur; Büyük Menderes'in deltası Balat (Söke) Ovası'dır.",
-     "yanlisNeden": "Çarşamba deltasını Yeşilırmak oluşturur.",
-     "anlat": [
-      "**Dağ Sıraları, Geçitler, Deltalar ve Akarsular**\n\n• **Çarşamba**: Yeşilırmak\n• **Çukurova**: Seyhan ve Ceyhan\n• **Silifke**: Göksu\n• **Menemen**: Gediz\n• **Selçuk**: Küçük Menderes\n• **Balat (Söke)**: Büyük Menderes\n• **Dikili**: Bakırçay\n• **Rafting** için akış hızı yüksek akarsu gerekir: **Çoruh**, **Köprüçay**, **Manavgat**, **Dalaman**, **Zamantı**, **Munzur**. Trakya'daki **Meriç, Ergene, Tunca** yavaş akar; rafting yapılmaz."
-     ]
-    },
-    {
-     "id": "q28",
-     "olay": "Bir rafting kulübü, akış hızı yüksek akarsularda parkur açmak istiyor.",
-     "soru": "Aşağıdaki akarsulardan hangisi bu amaca en az uygundur?",
-     "dogru": "Tunca",
-     "yanlis": "Çoruh",
-     "dogruSolda": true,
-     "tabela": "Tunca",
-     "aciklama": "Trakya'daki Tunca düz arazide yavaş akar; rafting için uygun değildir.",
-     "yanlisNeden": "Çoruh, Türkiye'nin en hızlı akan akarsularındandır.",
-     "anlat": [
-      "**Dağ Sıraları, Geçitler, Deltalar ve Akarsular**\n\nBurada çok kişi yanılıyor: Karadeniz'e dökülen **Kızılırmak ve Yeşilırmak** Samsun'dadır. Sinop'tan İstanbul'a kıyı boyu gidilirken bu ikisi görülmez; Bartın, Filyos ve Sakarya görülür."
-     ]
+     "tabela": "Van Gölü",
+     "aciklama": "En büyük göl Van'dır.",
+     "yanlisNeden": "Tuz Gölü ikinci büyüktür."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Bir gezgin Samsun'da iki büyük delta ovasını gördü.",
+   "soru": "Hangileridir?",
+   "dogru": "Bafra ve Çarşamba",
+   "yanlis": "Bafra ve Çukurova",
+   "dogruSolda": false,
+   "tabela": "Bafra ve Çarşamba",
+   "aciklama": "Samsun'da Bafra (Kızılırmak) ve Çarşamba (Yeşilırmak) vardır.",
+   "yanlisNeden": "Çukurova Adana'dadır."
+  },
+  {
+   "id": "e2",
+   "olay": "Akdeniz kıyısından İç Anadolu'ya geçen bir yolcu hangi geçidi kullanabilir?",
+   "soru": "",
+   "dogru": "Gülek",
+   "yanlis": "Zigana",
+   "dogruSolda": true,
+   "tabela": "Gülek",
+   "aciklama": "Gülek Akdeniz'i İç Anadolu'ya bağlar.",
+   "yanlisNeden": "Zigana Karadeniz'dedir."
+  },
+  {
+   "id": "e3",
+   "olay": "Bir göl sodalı suyuyla biliniyor.",
+   "soru": "Bu göl hangisidir?",
+   "dogru": "Van Gölü",
+   "yanlis": "Salda Gölü",
+   "dogruSolda": false,
+   "tabela": "Van Gölü",
+   "aciklama": "Van Gölü sodalıdır.",
+   "yanlisNeden": "Salda karstik ve beyaz kumludur ama soda gölü değildir."
+  },
+  {
+   "id": "e4",
+   "olay": "Bir öğretmen \"dağlar kıyıya paralel\" dedi.",
+   "soru": "Hangi bölgelerden söz ediyor?",
+   "dogru": "Karadeniz ve Akdeniz",
+   "yanlis": "Ege",
+   "dogruSolda": true,
+   "tabela": "Karadeniz ve Akdeniz",
+   "aciklama": "Boyuna kıyılar Karadeniz ve Akdeniz'dedir.",
+   "yanlisNeden": "Ege'de dağlar diktir."
+  },
+  {
+   "id": "e5",
+   "olay": "Erciyes ve Hasan dağları hangi türdendir?",
+   "soru": "",
+   "dogru": "Volkanik",
+   "yanlis": "Kırık",
+   "dogruSolda": false,
+   "tabela": "Volkanik",
+   "aciklama": "Erciyes ve Hasan volkaniktir.",
+   "yanlisNeden": "Kırık dağlar Ege'dedir."
+  },
+  {
+   "id": "e6",
+   "olay": "Hangisi Ege'deki graben ovalarından değildir?",
+   "soru": "",
+   "dogru": "Konya Ovası",
+   "yanlis": "Gediz Ovası",
+   "dogruSolda": true,
+   "tabela": "Konya Ovası",
+   "aciklama": "Konya İç Anadolu'dadır.",
+   "yanlisNeden": "Gediz grabendir."
+  },
+  {
+   "id": "e7",
+   "olay": "GAP hangi akarsular üzerindedir?",
+   "soru": "",
+   "dogru": "Fırat ve Dicle",
+   "yanlis": "Kızılırmak ve Yeşilırmak",
+   "dogruSolda": false,
+   "tabela": "Fırat ve Dicle",
+   "aciklama": "GAP Fırat ve Dicle üzerindedir.",
+   "yanlisNeden": "Kızılırmak ve Yeşilırmak Karadeniz'e dökülür."
+  }
+ ]
 }

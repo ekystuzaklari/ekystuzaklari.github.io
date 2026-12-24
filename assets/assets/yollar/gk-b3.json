@@ -1,490 +1,967 @@
 {
  "konu": "gk-b3",
  "ad": "Nüfus, Yerleşme ve Ekonomi",
- "alt": "19 anlatım, 36 çatal.",
+ "alt": "Nüfus ve göç, yerleşme, tarım, hayvancılık, madenler, enerji, sanayi, turizm, bölgeler, dış ticaret.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Nüfus",
-   "alt": "Ekonomik Faaliyetler",
+   "id": "kisa",
+   "ad": "Kısa yol: batı kalabalık, nüfus yaşlanıyor",
+   "alt": "Nüfus ve ekonomi",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "Seviye: evet\nCumhuriyet döneminde nüfusun yapısını ve dağılımını belirlemek amacıyla genel nüfus sayımları yapılmıştır.",
-     "soru": "Cumhuriyet döneminin ilk nüfus sayımı aşağıdaki yıllardan hangisinde yapılmıştır?",
-     "dogru": "1927",
-     "yanlis": "1923",
-     "dogruSolda": true,
-     "tabela": "1927",
-     "aciklama": "İlk nüfus sayımı 1927'de yapıldı.",
-     "yanlisNeden": "1923 Cumhuriyetin ilanıdır, sayım yapılmadı.",
+     "id": "k1",
+     "olay": "Türkiye'nin en kalabalık ili hangisidir?",
+     "soru": "",
+     "dogru": "İstanbul",
+     "yanlis": "Ankara",
+     "dogruSolda": false,
+     "tabela": "İstanbul",
+     "aciklama": "En kalabalık il İstanbul'dur.",
+     "yanlisNeden": "Ankara ikinci sıradadır.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Nüfus batıda yoğun ve yaşlanıyor; ekonomi ve madenler bölgelere göre dağılır.",
-      "**Nüfus**\n\n• Türkiye'de ilk nüfus sayımı Cumhuriyet döneminde **1927**'de yapıldı. **2007**'den itibaren **Adrese Dayalı Nüfus Kayıt Sistemi (ADNKS)** kullanılmaktadır.\n• Türkiye nüfusu **85 milyonun üzerindedir**; nüfus artış hızı ve **doğurganlık hızı** son yıllarda belirgin biçimde **düşmektedir**; nüfus **yaşlanmaktadır**."
+      "Nüfus **batıda yoğun** ve **yaşlanıyor**; ekonomi ve madenler bölgelere göre dağılır.\n\n• En kalabalık il **İstanbul**, en az nüfuslu il **Bayburt**\n• Nüfus yoğunluğu en fazla **Marmara**, en az **Doğu Anadolu**"
      ]
     },
     {
-     "id": "q03",
-     "olay": "Türkiye'de 2007 yılından itibaren nüfus aşağıdaki sistemlerden hangisiyle belirlenmektedir?",
+     "id": "k2",
+     "olay": "Türkiye'nin en az nüfuslu ili hangisidir?",
      "soru": "",
-     "dogru": "Adrese Dayalı Nüfus Kayıt Sistemi",
-     "yanlis": "Beş yılda bir yapılan genel nüfus sayımı",
-     "dogruSolda": false,
-     "tabela": "Nüfus",
-     "aciklama": "2007'den beri nüfus ADNKS ile her yıl belirlenir.",
-     "yanlisNeden": "Beş yılda bir sayım 1935-1990 arasındaydı."
-    },
-    {
-     "id": "q13",
-     "olay": "I. 1935-1990 yılları arasında nüfus sayımları beş yılda bir yapılmıştır.\nII. Son geleneksel genel nüfus sayımı 2000 yılında yapılmıştır.\nIII. Cumhuriyetin ilk nüfus sayımı 1923 yılında yapılmıştır.",
-     "soru": "Türkiye'deki nüfus sayımlarıyla ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": false,
-     "tabela": "Nüfus",
-     "aciklama": "III yanlıştır: İlk nüfus sayımı 1927'de yapıldı.",
-     "yanlisNeden": "II de doğrudur."
-    },
-    {
-     "id": "q22",
-     "olay": "Aşağıdaki yıllardan hangisinde Cumhuriyet döneminin ilk nüfus sayımı yapılmıştır?",
-     "soru": "",
-     "dogru": "1927",
-     "yanlis": "1923",
+     "dogru": "Bayburt",
+     "yanlis": "Tunceli",
      "dogruSolda": true,
-     "tabela": "1927",
-     "aciklama": "1923 Cumhuriyet'in ilanıdır; ilk nüfus sayımı 1927'de yapıldı.",
-     "yanlisNeden": "Yakın tarih: 1923 Cumhuriyet'in ilanıdır."
+     "tabela": "Bayburt",
+     "aciklama": "En az nüfuslu il Bayburt'tur.",
+     "yanlisNeden": "Tunceli de az nüfusludur ama en az değildir."
     },
     {
-     "id": "q28",
-     "olay": "Cumhuriyet döneminde ilk nüfus sayımının yapıldığı yıl ile Adrese Dayalı Nüfus Kayıt Sistemi'ne geçilen yıl hangisinde birlikte verilmiştir?",
+     "id": "k3",
+     "olay": "Nüfus yoğunluğunun en az olduğu bölge hangisidir?",
      "soru": "",
-     "dogru": "1927 – 2007",
-     "yanlis": "1927 – 2000",
-     "dogruSolda": true,
-     "tabela": "1927 – 2007",
-     "aciklama": "İlk nüfus sayımı 1927'de yapıldı; 2007'den itibaren ADNKS kullanılmaktadır."
+     "dogru": "Doğu Anadolu",
+     "yanlis": "Güneydoğu Anadolu",
+     "dogruSolda": false,
+     "tabela": "Doğu Anadolu",
+     "aciklama": "En az yoğunluk Doğu Anadolu'dadır.",
+     "yanlisNeden": "Güneydoğu yoğunluğu daha yüksektir."
     },
     {
-     "id": "q12",
-     "olay": "Türkiye'de nüfus, sanayi, ticaret ve ulaşım olanaklarına bağlı olarak bazı bölgelerde yoğunlaşmaktadır.",
-     "soru": "Türkiye'de nüfus yoğunluğunun en fazla olduğu bölge hangisidir?",
+     "id": "k4",
+     "olay": "Nüfus yoğunluğunun en fazla olduğu bölge hangisidir?",
+     "soru": "",
      "dogru": "Marmara",
-     "yanlis": "Karadeniz",
-     "dogruSolda": false,
-     "tabela": "Marmara",
-     "aciklama": "Sanayi, ticaret ve ulaşım olanakları nedeniyle nüfus en yoğun Marmara'dadır.",
-     "yanlisNeden": "Karadeniz Marmara kadar yoğun değildir.",
-     "anlat": [
-      "**Nüfus**\n\n• **En kalabalık il İstanbul**; en az nüfuslu il **Bayburt**tur. **Nüfus yoğunluğunun en fazla** olduğu bölge **Marmara**, **en az** olduğu bölge **Doğu Anadolu**dur.\n• **Göç:** Kırdan kente, doğudan batıya göç; dış göç (1960'larda Almanya'ya işçi göçü); Suriye krizi sonrası Türkiye dünyanın en çok sığınmacı barındıran ülkelerinden biri oldu.\n• Kentleşme oranı yüksektir; nüfusun büyük çoğunluğu kentlerde yaşar."
-     ]
-    },
-    {
-     "id": "q16",
-     "olay": "Aşağıdaki tarım ürünü - üretim yeri eşleştirmelerinden hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Haşhaş - Rize",
-     "yanlis": "Kayısı - Malatya",
+     "yanlis": "Ege",
      "dogruSolda": true,
-     "tabela": "Haşhaş - Rize",
-     "aciklama": "Haşhaş Afyonkarahisar ve çevresinde yetişir. Rize çay ile bilinir.",
-     "yanlisNeden": "Kayısı - Malatya doğrudur.",
-     "anlat": [
-      "**Ekonomik Faaliyetler**\n\n• **Tarım**: Buğday (İç Anadolu), **fındık** (Karadeniz; dünya üretiminde **birinci**), **çay** (Rize), **pamuk** (Çukurova, GAP, Ege), zeytin (Ege), turunçgiller (Akdeniz), **kayısı** (Malatya), **şeker pancarı**, **tütün**\n• **Hayvancılık**: Büyükbaş: Doğu Anadolu (yaz yağışlarıyla gür çayırlar); küçükbaş: İç Anadolu; **ipek böcekçiliği** Bursa"
-     ]
+     "tabela": "Marmara",
+     "aciklama": "En yoğun bölge Marmara'dır.",
+     "yanlisNeden": "Ege ikinci sıralardadır."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Ekonomik Faaliyetler",
-   "alt": "Coğrafi Bölgeler, Maden Haritası",
+   "id": "nufus",
+   "ad": "Nüfus yolu",
+   "alt": "Sayım, ADNKS, artış, göç",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q23",
-     "olay": "Türkiye'de büyükbaş hayvancılığın en gelişmiş olduğu bölge hangisidir?",
+     "id": "n1",
+     "olay": "Cumhuriyet döneminin ilk nüfus sayımı hangi yılda yapıldı?",
+     "soru": "",
+     "dogru": "1927",
+     "yanlis": "1923",
+     "dogruSolda": true,
+     "tabela": "1927",
+     "aciklama": "İlk sayım 1927'de yapıldı.",
+     "yanlisNeden": "1923 Cumhuriyetin ilanıdır.",
+     "anlat": [
+      "• Cumhuriyet döneminde ilk nüfus sayımı **1927**.\n• **2007**'den beri **Adrese Dayalı Nüfus Kayıt Sistemi (ADNKS)**.\n• Nüfus **85 milyonun üzerinde**; artış hızı ve **doğurganlık hızı düşüyor**; nüfus **yaşlanıyor**.\n• Kentleşme oranı yüksek; nüfusun büyük çoğunluğu kentlerde.\n• **En düşük nüfus artışı (1927-1975): 1940-1945**; II. Dünya Savaşı yıllarında erkekler askerdeydi."
+     ]
+    },
+    {
+     "id": "n2",
+     "olay": "Adrese Dayalı Nüfus Kayıt Sistemi hangi yıldan beri kullanılıyor?",
+     "soru": "",
+     "dogru": "2007",
+     "yanlis": "2000",
+     "dogruSolda": false,
+     "tabela": "2007",
+     "aciklama": "ADNKS 2007'den beri kullanılıyor.",
+     "yanlisNeden": "2000 geleneksel sayımlardan biridir."
+    },
+    {
+     "id": "n3",
+     "olay": "Türkiye'de doğurganlık hızı son yıllarda nasıl değişiyor?",
+     "soru": "",
+     "dogru": "Düşüyor",
+     "yanlis": "Artıyor",
+     "dogruSolda": true,
+     "tabela": "Düşüyor",
+     "aciklama": "Doğurganlık hızı belirgin biçimde düşüyor.",
+     "yanlisNeden": "Artış söz konusu değildir."
+    },
+    {
+     "id": "n4",
+     "olay": "1927-1975 arasında nüfus artışının en düşük olduğu dönem hangisidir?",
+     "soru": "",
+     "dogru": "1940-1945",
+     "yanlis": "1950-1955",
+     "dogruSolda": false,
+     "tabela": "1940-1945",
+     "aciklama": "II. Dünya Savaşı yılları (1940-1945) en düşük artış dönemidir.",
+     "yanlisNeden": "1950'ler hızlı artış dönemidir."
+    },
+    {
+     "id": "n5",
+     "olay": "1940-1945 arasında nüfus artışının düşmesinin nedeni nedir?",
+     "soru": "",
+     "dogru": "Erkeklerin askerde olması (II. Dünya Savaşı)",
+     "yanlis": "Salgın hastalıklar",
+     "dogruSolda": true,
+     "tabela": "Erkeklerin askerde olması",
+     "aciklama": "Savaş seferberliği doğumları azalttı.",
+     "yanlisNeden": "Ana neden salgın değil seferberliktir."
+    },
+    {
+     "id": "n6",
+     "olay": "Avrupa'ya işçi göçünü başlatan anlaşma hangi yıl, hangi ülkeyle imzalandı?",
+     "soru": "",
+     "dogru": "1961, Federal Almanya",
+     "yanlis": "1971, Fransa",
+     "dogruSolda": false,
+     "tabela": "1961, Federal Almanya",
+     "aciklama": "İşgücü anlaşması 1961'de Federal Almanya ile imzalandı.",
+     "yanlisNeden": "Fransa ile anlaşma daha sonradır.",
+     "anlat": [
+      "**Göç:**\n• Kırdan kente, doğudan batıya göç\n• **Dış göç: 1961**'de **Federal Almanya** ile imzalanan işgücü anlaşması Avrupa'ya işçi göçünü başlattı.\n• Suriye krizi sonrası Türkiye dünyanın **en çok sığınmacı barındıran** ülkelerinden biri oldu.",
+      "**İç göçün temel nedeni ekonomiktir** (iş, daha iyi yaşam, eğitim ve sağlık; tarımda **makineleşme**, miras yoluyla **toprağın bölünmesi**). Göçe en çok **genç ve erkek** nüfus katılır.\n• **Göç alan** kentte: **genç ve erkek** nüfus oranı artar; konut sorunu, **gecekondulaşma**, altyapı yetersizliği, işsizlik.\n• **Göç veren** yerde: **yaşlı ve kadın** nüfus oranı artar; iş gücü azalır, tarım alanları boş kalabilir."
+     ]
+    },
+    {
+     "id": "n7",
+     "olay": "Türkiye'de iç göçün temel nedeni nedir?",
+     "soru": "",
+     "dogru": "Ekonomik",
+     "yanlis": "Siyasi",
+     "dogruSolda": true,
+     "tabela": "Ekonomik",
+     "aciklama": "İç göçün temel nedeni ekonomiktir.",
+     "yanlisNeden": "Siyasi nedenler belirleyici değildir."
+    },
+    {
+     "id": "n8",
+     "olay": "Bir köyden yıllardır gençler kente göç ediyor.",
+     "soru": "Köyün nüfusunda ne olur?",
+     "dogru": "Yaşlı ve kadın oranı artar",
+     "yanlis": "Genç ve erkek oranı artar",
+     "dogruSolda": false,
+     "tabela": "Yaşlı ve kadın oranı artar",
+     "aciklama": "Göç veren yerde yaşlı ve kadın oranı artar.",
+     "yanlisNeden": "Genç ve erkek oranı göç alan kentte artar."
+    },
+    {
+     "id": "n9",
+     "olay": "Çok göç alan bir kentte hangi sorun görülür?",
+     "soru": "",
+     "dogru": "Gecekondulaşma ve konut sorunu",
+     "yanlis": "İş gücü azlığı",
+     "dogruSolda": true,
+     "tabela": "Gecekondulaşma ve konut",
+     "aciklama": "Göç alan kentte konut sorunu ve gecekondu görülür.",
+     "yanlisNeden": "İş gücü azlığı göç veren yerin sorunudur."
+    },
+    {
+     "id": "n10",
+     "olay": "Tarımda makineleşmenin göçle ilişkisi nedir?",
+     "soru": "",
+     "dogru": "Kırsalda iş gücü ihtiyacını azaltıp göçü hızlandırır",
+     "yanlis": "Göçü durdurur",
+     "dogruSolda": true,
+     "tabela": "Kırsalda iş gücü ihtiyacını",
+     "aciklama": "Makineleşme tarımda iş gücüne olan ihtiyacı azaltır, göçe iter.",
+     "yanlisNeden": "Makineleşme köyde iş yaratmaz."
+    }
+   ]
+  },
+  {
+   "id": "yerlesme",
+   "ad": "Yerleşme yolu",
+   "alt": "Dağınık, toplu, geçici",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "y1",
+     "olay": "Doğu Karadeniz'de evlerin birbirinden uzak, dağınık olmasının nedeni nedir?",
+     "soru": "",
+     "dogru": "Suyun bol, arazinin engebeli olması",
+     "yanlis": "Suyun kıt olması",
+     "dogruSolda": false,
+     "tabela": "Suyun bol, arazinin",
+     "aciklama": "Bol su ve engebeli arazi dağınık yerleşme yaratır.",
+     "yanlisNeden": "Su kıtlığı toplu yerleşme yaratır.",
+     "anlat": [
+      "• **Dağınık yerleşme:** su kaynakları **bol**, arazi **engebeli** (Doğu Karadeniz).\n• **Toplu yerleşme:** su **kıt**; evler su kaynağı çevresinde toplanır (İç Anadolu).\n• **Geçici kır yerleşmeleri:** **kom** (Doğu ve Güneydoğu Anadolu'da hayvancılığa dayalı), **oba** (göçebelerin çadırları), yayla, mezra, ağıl.\n• **Tarımsal nüfus yoğunluğu:** tarımla geçinen nüfusun **tarım alanına** oranı; yüksekse tarım alanı başına çok kişi düşer."
+     ]
+    },
+    {
+     "id": "y2",
+     "olay": "İç Anadolu'da evlerin su kaynağı çevresinde toplanmasının nedeni nedir?",
+     "soru": "",
+     "dogru": "Suyun kıt olması",
+     "yanlis": "Arazinin engebeli olması",
+     "dogruSolda": true,
+     "tabela": "Suyun kıt olması",
+     "aciklama": "Su kıtlığı toplu yerleşme yaratır.",
+     "yanlisNeden": "Engebe dağınık yerleşmeye yol açar."
+    },
+    {
+     "id": "y3",
+     "olay": "Doğu ve Güneydoğu Anadolu'da hayvancılığa dayalı geçici yerleşme hangisidir?",
+     "soru": "",
+     "dogru": "Kom",
+     "yanlis": "Oba",
+     "dogruSolda": false,
+     "tabela": "Kom",
+     "aciklama": "Hayvancılığa dayalı geçici yerleşme komdur.",
+     "yanlisNeden": "Oba göçebelerin çadırlarıdır."
+    },
+    {
+     "id": "y4",
+     "olay": "Göçebelerin çadırlarından oluşan geçici yerleşme hangisidir?",
+     "soru": "",
+     "dogru": "Oba",
+     "yanlis": "Mezra",
+     "dogruSolda": true,
+     "tabela": "Oba",
+     "aciklama": "Göçebe çadırları obadır.",
+     "yanlisNeden": "Mezra tarım için kurulan küçük yerleşmedir."
+    },
+    {
+     "id": "y5",
+     "olay": "Tarımsal nüfus yoğunluğu nasıl hesaplanır?",
+     "soru": "",
+     "dogru": "Tarımla geçinen nüfus / tarım alanı",
+     "yanlis": "Toplam nüfus / yüzölçümü",
+     "dogruSolda": false,
+     "tabela": "Tarımla geçinen nüfus",
+     "aciklama": "Tarımsal yoğunluk tarımla geçinenlerin tarım alanına oranıdır.",
+     "yanlisNeden": "Toplam nüfus / yüzölçümü aritmetik yoğunluktur."
+    }
+   ]
+  },
+  {
+   "id": "tarim",
+   "ad": "Tarım ve hayvancılık yolu",
+   "alt": "Ürünler ve bölgeler",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "t1",
+     "olay": "Türkiye'nin dünya üretiminde birinci olduğu ürün hangisidir?",
+     "soru": "",
+     "dogru": "Fındık",
+     "yanlis": "Pamuk",
+     "dogruSolda": true,
+     "tabela": "Fındık",
+     "aciklama": "Türkiye fındıkta dünya birincisidir.",
+     "yanlisNeden": "Pamukta birinci değildir.",
+     "anlat": [
+      "• **Buğday:** İç Anadolu\n• **Fındık:** Karadeniz; **dünya üretiminde birinci**\n• **Çay:** **Rize**; bol ve her mevsime yayılmış yağış ister → **Doğu Karadeniz** kıyıları\n• **Pamuk:** Çukurova, GAP, Ege\n• **Zeytin:** Ege · **Turunçgiller:** Akdeniz · **Kayısı:** **Malatya**\n• **Şeker pancarı** ve **tütün** de önemli sanayi bitkileridir."
+     ]
+    },
+    {
+     "id": "t2",
+     "olay": "Çayın yalnız Doğu Karadeniz kıyılarında yetişmesinin nedeni nedir?",
+     "soru": "",
+     "dogru": "Bol ve her mevsime yayılmış yağış istemesi",
+     "yanlis": "Kireçli toprak istemesi",
+     "dogruSolda": false,
+     "tabela": "Bol ve her mevsime yayılmış",
+     "aciklama": "Çay her mevsim yağış ister.",
+     "yanlisNeden": "Çay asitli toprağı sever; kireçli toprak istemez."
+    },
+    {
+     "id": "t3",
+     "olay": "Kayısı üretimiyle öne çıkan il hangisidir?",
+     "soru": "",
+     "dogru": "Malatya",
+     "yanlis": "Rize",
+     "dogruSolda": true,
+     "tabela": "Malatya",
+     "aciklama": "Kayısı Malatya'nın ürünüdür.",
+     "yanlisNeden": "Rize çaydır."
+    },
+    {
+     "id": "t4",
+     "olay": "Turunçgiller en çok hangi bölgede yetişir?",
+     "soru": "",
+     "dogru": "Akdeniz",
+     "yanlis": "İç Anadolu",
+     "dogruSolda": false,
+     "tabela": "Akdeniz",
+     "aciklama": "Turunçgiller Akdeniz'de yetişir.",
+     "yanlisNeden": "İç Anadolu buğday bölgesidir."
+    },
+    {
+     "id": "t5",
+     "olay": "Pamuk üretiminin yoğun olduğu yerler hangileridir?",
+     "soru": "",
+     "dogru": "Çukurova, GAP, Ege",
+     "yanlis": "Doğu Karadeniz",
+     "dogruSolda": true,
+     "tabela": "Çukurova, GAP, Ege",
+     "aciklama": "Pamuk Çukurova, GAP ve Ege'de yetişir.",
+     "yanlisNeden": "Doğu Karadeniz çay ve fındık bölgesidir."
+    },
+    {
+     "id": "t6",
+     "olay": "Buğday üretiminin merkezi hangi bölgedir?",
+     "soru": "",
+     "dogru": "İç Anadolu",
+     "yanlis": "Karadeniz",
+     "dogruSolda": false,
+     "tabela": "İç Anadolu",
+     "aciklama": "Buğday İç Anadolu'nun ürünüdür.",
+     "yanlisNeden": "Karadeniz fındık ve çaydır."
+    },
+    {
+     "id": "t7",
+     "olay": "Büyükbaş hayvancılığın en çok yapıldığı bölge hangisidir?",
      "soru": "",
      "dogru": "Doğu Anadolu",
      "yanlis": "İç Anadolu",
      "dogruSolda": true,
      "tabela": "Doğu Anadolu",
-     "aciklama": "İç Anadolu'da bozkır olduğu için küçükbaş öne çıkar; yaz yağışlarıyla gür çayırları olan Doğu Anadolu büyükbaşta öndedir.",
-     "yanlisNeden": "Hayvan türü karıştırıldı: İç Anadolu bozkırları küçükbaşa uygundur."
-    },
-    {
-     "id": "q31",
-     "olay": "Türkiye'nin dünya üretiminde birinci sırada olduğu ve Karadeniz kıyılarında yetişen tarım ürünü hangisidir?",
-     "soru": "",
-     "dogru": "Fındık",
-     "yanlis": "Tütün",
-     "dogruSolda": true,
-     "tabela": "Fındık",
-     "aciklama": "Fındık Karadeniz'de yetişir ve Türkiye dünya üretiminde birincidir."
-    },
-    {
-     "id": "q17",
-     "olay": "Türkiye, dünya bor rezervlerinin büyük bölümüne sahiptir.",
-     "soru": "Bor madeninin başlıca yataklarının bulunduğu iller hangisinde birlikte verilmiştir?",
-     "dogru": "Eskişehir, Balıkesir, Kütahya",
-     "yanlis": "Zonguldak, Bartın, Karabük",
-     "dogruSolda": true,
-     "tabela": "Ekonomik Faaliyetler",
-     "aciklama": "Bor yatakları başlıca Eskişehir (Kırka), Balıkesir (Bigadiç) ve Kütahya'dadır (Emet).",
-     "yanlisNeden": "Zonguldak, Bartın, Karabük taşkömürü ve demir-çelik ile bilinir.",
+     "aciklama": "Gür çayırlar Doğu Anadolu'yu büyükbaşın merkezi yapar.",
+     "yanlisNeden": "İç Anadolu küçükbaşın merkezidir.",
      "anlat": [
-      "**Ekonomik Faaliyetler**\n\n• **Madencilik**: **Bor** (dünya rezervinin büyük kısmı Türkiye'de; Eskişehir, Balıkesir, Kütahya), **krom** (Elazığ), linyit, demir (Divriği), bakır (Murgul), taş kömürü (**Zonguldak**)\n• **Enerji**: Hidroelektrik (Atatürk Barajı), jeotermal (**Denizli, Aydın**; jeotermalde Türkiye ileri ülkelerden), rüzgâr (Ege, Marmara), güneş (Akdeniz, Güneydoğu), **Akkuyu Nükleer Santrali** (Mersin), **Sakarya Gaz Sahası** (Karadeniz)"
+      "• **Büyükbaş:** **Doğu Anadolu** (yaz yağışlarıyla gür çayırlar)\n• **Küçükbaş:** **İç Anadolu**\n• **İpek böcekçiliği:** **Bursa**"
      ]
     },
     {
-     "id": "q18",
-     "olay": "Cumhuriyetin ilk yıllarında ağır sanayinin temelini atmak amacıyla kurulan Türkiye'nin ilk demir-çelik fabrikası aşağıdaki yerlerden hangisindedir?",
+     "id": "t8",
+     "olay": "Küçükbaş hayvancılığın merkezi hangi bölgedir?",
      "soru": "",
-     "dogru": "Karabük",
-     "yanlis": "Divriği",
+     "dogru": "İç Anadolu",
+     "yanlis": "Doğu Karadeniz",
      "dogruSolda": false,
-     "tabela": "Karabük",
-     "aciklama": "İlk demir-çelik fabrikası 1939'da Karabük'te kuruldu.",
-     "yanlisNeden": "Divriği demir madeni yatağıdır.",
-     "anlat": [
-      "**Ekonomik Faaliyetler**\n\n• **Sanayi**: En gelişmiş bölge **Marmara**; otomotiv, tekstil, demir-çelik (Karabük, Ereğli, İskenderun)\n• **Turizm**: Antalya, İstanbul, Muğla; kültür turizmi (Kapadokya, Efes, Göbeklitepe), inanç ve sağlık turizmi"
-     ]
+     "tabela": "İç Anadolu",
+     "aciklama": "Bozkırlar küçükbaşa uygundur.",
+     "yanlisNeden": "Doğu Karadeniz'de hayvancılık sınırlıdır."
     },
     {
-     "id": "q24",
-     "olay": "Türkiye'nin yedi coğrafi bölgesinden yüzölçümü en küçük olanı hangisidir?",
+     "id": "t9",
+     "olay": "İpek böcekçiliğiyle bilinen il hangisidir?",
      "soru": "",
-     "dogru": "Güneydoğu Anadolu",
-     "yanlis": "Karadeniz",
+     "dogru": "Bursa",
+     "yanlis": "Malatya",
      "dogruSolda": true,
-     "tabela": "Güneydoğu Anadolu",
-     "aciklama": "Marmara küçük sanılır; yüzölçümü en küçük bölge Güneydoğu Anadolu'dur.",
-     "yanlisNeden": "Uzunluk tuzağı: Karadeniz şerit gibi uzandığı için küçük sanılmaz ama büyüktür.",
-     "anlat": [
-      "**Coğrafi Bölgeler**\n\nTürkiye'nin **yedi coğrafi bölgesi**, **1941 Birinci Coğrafya Kongresi**'nde (Ankara) belirlendi: **Marmara, Ege, Akdeniz, Karadeniz, İç Anadolu, Doğu Anadolu, Güneydoğu Anadolu**. **Yüzölçümü en büyük** bölge **Doğu Anadolu**, **en küçük** bölge **Güneydoğu Anadolu**dur."
-     ]
-    },
-    {
-     "id": "q25",
-     "olay": "Türkiye'nin bugün kullanılan yedi coğrafi bölgesi hangisinde belirlenmiştir?",
-     "soru": "",
-     "dogru": "1941 Birinci Coğrafya Kongresi",
-     "yanlis": "1923 İzmir İktisat Kongresi",
-     "dogruSolda": false,
-     "tabela": "Coğrafi Bölgeler",
-     "aciklama": "Cumhuriyet'in ilk yılları akla gelir; yedi bölge 1941'de Ankara'da toplanan Birinci Coğrafya Kongresi'nde belirlendi.",
-     "yanlisNeden": "\"Birinci kongre\" tuzağı: İzmir İktisat Kongresi ekonomiyle ilgilidir."
-    },
-    {
-     "id": "q21",
-     "olay": "Cumhuriyetin ilk sanayi hamleleri arasında yer alan ilk şeker fabrikaları 1926 yılında aşağıdaki yerlerin hangisinde kurulmuştur?",
-     "soru": "",
-     "dogru": "Uşak ve Alpullu",
-     "yanlis": "Konya ve Afyon",
-     "dogruSolda": false,
-     "tabela": "Uşak ve Alpullu",
-     "aciklama": "İlk şeker fabrikaları 1926'da Uşak ve Alpullu'da (Kırklareli) kuruldu.",
-     "yanlisNeden": "Konya ve Afyon sonraki fabrikalardır.",
-     "anlat": [
-      "**Maden Haritası**\n\n• **Altın**: **Uşak Eşme (Kışladağ)**, **Erzincan İliç (Çöpler)**, **İzmir Bergama (Ovacık)**, İzmir Efemçukuru, Gümüşhane (Mastra), Eskişehir (Kaymaz). Altın yatakları **Ege**'de ve **Doğu Karadeniz-Doğu Anadolu** hattında toplanır\n• **Bakır**: Artvin (**Murgul**), Kastamonu (**Küre**), Elazığ (Maden)\n• **Demir**: Sivas (**Divriği**), Malatya (Hekimhan)\n• **Krom**: Elazığ (Guleman), Muğla (Fethiye)"
-     ]
+     "tabela": "Bursa",
+     "aciklama": "İpek böcekçiliği Bursa'dadır.",
+     "yanlisNeden": "Malatya kayısıdır."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Maden Haritası",
-   "alt": "Dış Ticaret",
+   "id": "maden",
+   "ad": "Madenler yolu",
+   "alt": "Hangi maden nerede?",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q26",
-     "olay": "Hangisi Türkiye'nin başlıca altın yataklarının bulunduğu yerlerden biridir?",
+     "id": "m1",
+     "olay": "Çöpler altın madeni hangi ildedir?",
      "soru": "",
-     "dogru": "Uşak Eşme",
-     "yanlis": "Sivas Divriği",
-     "dogruSolda": true,
-     "tabela": "Uşak Eşme",
-     "aciklama": "Seydişehir boksit, Divriği demir, Murgul bakırla bilinir; Uşak Eşme'deki Kışladağ önemli bir altın madenidir.",
-     "yanlisNeden": "Maden karıştırıldı: Divriği demirdir."
+     "dogru": "Erzincan",
+     "yanlis": "Uşak",
+     "dogruSolda": false,
+     "tabela": "Erzincan",
+     "aciklama": "Çöpler Erzincan İliç'tedir.",
+     "yanlisNeden": "Uşak'ta Kışladağ vardır.",
+     "anlat": [
+      "• **Altın:** Uşak Eşme (**Kışladağ**), Erzincan İliç (**Çöpler**), İzmir Bergama (**Ovacık**), İzmir Efemçukuru, Gümüşhane (Mastra), Eskişehir (Kaymaz). Altın **Ege**'de ve **Doğu Karadeniz-Doğu Anadolu** hattında toplanır.\n• **Bakır:** Artvin (**Murgul**), Kastamonu (**Küre**), Elazığ (Maden)\n• **Demir:** Sivas (**Divriği**), Malatya (Hekimhan)\n• **Krom:** Elazığ (**Guleman**), Muğla (Fethiye)\n• **Boksit (alüminyum):** Konya (**Seydişehir**)\n• **Kurşun-çinko:** Elazığ (**Keban**)",
+      "• **Linyit:** Kahramanmaraş (**Afşin-Elbistan**), Manisa (**Soma**), Kütahya (Tunçbilek)\n• **Taş kömürü:** **Zonguldak** (tek önemli havza)\n• **Bor:** **Eskişehir, Balıkesir, Kütahya**; dünya rezervinin **büyük kısmı Türkiye'de**\n\nTaş kömürü **yalnız Zonguldak**tadır; **Soma ve Afşin-Elbistan linyittir**."
+     ]
     },
     {
-     "id": "q14",
-     "olay": "Seviye: evet",
-     "soru": "Türkiye'de taşkömürünün çıkarıldığı tek havza hangisidir?",
+     "id": "m2",
+     "olay": "Kışladağ altın madeni hangi ildedir?",
+     "soru": "",
+     "dogru": "Uşak",
+     "yanlis": "İzmir",
+     "dogruSolda": true,
+     "tabela": "Uşak",
+     "aciklama": "Kışladağ Uşak Eşme'dedir.",
+     "yanlisNeden": "İzmir'de Ovacık ve Efemçukuru vardır."
+    },
+    {
+     "id": "m3",
+     "olay": "Ovacık altın madeni hangi ildedir?",
+     "soru": "",
+     "dogru": "İzmir (Bergama)",
+     "yanlis": "Gümüşhane",
+     "dogruSolda": false,
+     "tabela": "İzmir (Bergama)",
+     "aciklama": "Ovacık İzmir Bergama'dadır.",
+     "yanlisNeden": "Gümüşhane'de Mastra vardır."
+    },
+    {
+     "id": "m4",
+     "olay": "Murgul hangi madenle bilinir?",
+     "soru": "",
+     "dogru": "Bakır",
+     "yanlis": "Demir",
+     "dogruSolda": true,
+     "tabela": "Bakır",
+     "aciklama": "Murgul (Artvin) bakır madenidir.",
+     "yanlisNeden": "Demir Divriği'dedir."
+    },
+    {
+     "id": "m5",
+     "olay": "Divriği hangi madenle bilinir?",
+     "soru": "",
+     "dogru": "Demir",
+     "yanlis": "Krom",
+     "dogruSolda": false,
+     "tabela": "Demir",
+     "aciklama": "Divriği (Sivas) demir madenidir.",
+     "yanlisNeden": "Krom Guleman'dadır."
+    },
+    {
+     "id": "m6",
+     "olay": "Seydişehir hangi madenle bilinir?",
+     "soru": "",
+     "dogru": "Boksit (alüminyum)",
+     "yanlis": "Bor",
+     "dogruSolda": true,
+     "tabela": "Boksit (alüminyum)",
+     "aciklama": "Seydişehir boksit ve alüminyumdur.",
+     "yanlisNeden": "Bor Eskişehir, Balıkesir, Kütahya'dadır."
+    },
+    {
+     "id": "m7",
+     "olay": "Guleman hangi madenle bilinir?",
+     "soru": "",
+     "dogru": "Krom",
+     "yanlis": "Kurşun-çinko",
+     "dogruSolda": false,
+     "tabela": "Krom",
+     "aciklama": "Guleman (Elazığ) kromdur.",
+     "yanlisNeden": "Kurşun-çinko Keban'dadır."
+    },
+    {
+     "id": "m8",
+     "olay": "Keban hangi madenle bilinir?",
+     "soru": "",
+     "dogru": "Kurşun-çinko",
+     "yanlis": "Bakır",
+     "dogruSolda": true,
+     "tabela": "Kurşun-çinko",
+     "aciklama": "Keban (Elazığ) kurşun-çinkodur.",
+     "yanlisNeden": "Elazığ'da bakır Maden ilçesindedir."
+    },
+    {
+     "id": "m9",
+     "olay": "Soma hangi madenle bilinir?",
+     "soru": "",
+     "dogru": "Linyit",
+     "yanlis": "Taş kömürü",
+     "dogruSolda": false,
+     "tabela": "Linyit",
+     "aciklama": "Soma linyittir.",
+     "yanlisNeden": "Taş kömürü yalnız Zonguldak'tadır."
+    },
+    {
+     "id": "m10",
+     "olay": "Türkiye'nin tek önemli taş kömürü havzası neresidir?",
+     "soru": "",
      "dogru": "Zonguldak",
-     "yanlis": "Tunçbilek",
+     "yanlis": "Afşin-Elbistan",
      "dogruSolda": false,
      "tabela": "Zonguldak",
-     "aciklama": "Taşkömürü yalnız Zonguldak havzasında çıkar. Diğerleri linyit yataklarıdır.",
-     "yanlisNeden": "Tunçbilek linyit yatağıdır.",
-     "anlat": [
-      "**Maden Haritası**\n\n• **Boksit** (alüminyum): Konya (**Seydişehir**)\n• **Kurşun-çinko**: Elazığ (Keban)\n• **Linyit**: Kahramanmaraş (**Afşin-Elbistan**), Manisa (**Soma**), Kütahya (Tunçbilek)\n• **Taş kömürü**: **Zonguldak** (tek önemli havza)\n• **Bor**: Eskişehir, Balıkesir, Kütahya\nSakın düşme: Taş kömürü yalnız Zonguldak havzasındadır; Soma ve Afşin-Elbistan linyittir."
-     ]
+     "aciklama": "Taş kömürü Zonguldak'tadır.",
+     "yanlisNeden": "Afşin-Elbistan linyittir."
     },
     {
-     "id": "q27",
-     "olay": "Aşağıdaki maden - yer eşleştirmelerinden hangisi yanlıştır?",
+     "id": "m11",
+     "olay": "Dünya rezervinin büyük kısmı Türkiye'de olan maden hangisidir?",
      "soru": "",
-     "dogru": "Soma - Taş kömürü",
-     "yanlis": "Seydişehir - Boksit",
+     "dogru": "Bor",
+     "yanlis": "Krom",
      "dogruSolda": true,
-     "tabela": "Soma - Taş kömürü",
-     "aciklama": "Soma linyittir; taş kömürü yalnız Zonguldak havzasında bulunur.",
-     "yanlisNeden": "Doğru bilgi: Seydişehir boksittir."
+     "tabela": "Bor",
+     "aciklama": "Bor rezervinin büyük kısmı Türkiye'dedir.",
+     "yanlisNeden": "Krom önemlidir ama dünya rezervinin çoğu Türkiye'de değildir."
     },
     {
-     "id": "q29",
-     "olay": "Aşağıdaki maden - yatak eşleştirmelerinden hangisi yanlıştır?",
+     "id": "m12",
+     "olay": "Küre hangi ildedir ve hangi madenle bilinir?",
      "soru": "",
-     "dogru": "Taş kömürü – Soma",
-     "yanlis": "Boksit – Seydişehir",
-     "dogruSolda": true,
-     "tabela": "Taş kömürü – Soma",
-     "aciklama": "Taş kömürü yalnız Zonguldak havzasındadır. Soma ve Afşin-Elbistan linyittir."
-    },
-    {
-     "id": "q32",
-     "olay": "Türkiye'nin dış ticaret açığının en önemli nedeni hangisidir?",
-     "soru": "",
-     "dogru": "Enerji kaynakları ithalatı",
-     "yanlis": "Tarım ürünleri ithalatı",
-     "dogruSolda": true,
-     "tabela": "Enerji kaynakları ithalatı",
-     "aciklama": "Türkiye enerjisinin büyük bölümünü ithal eder; ham petrol ve doğal gaz dış ticaret açığının en büyük kalemidir.",
-     "yanlisNeden": "Tarım ithalatı açığın en büyük nedeni değildir.",
-     "anlat": [
-      "**Dış Ticaret**\n\n• **Dış ticaret:** Bir ülkenin başka ülkelerle yaptığı mal ve hizmet alışverişi; **ihracat** (dışarı satış) ve **ithalat** (dışarıdan alım).\n• **Dış ticaret dengesi:** İhracat ile ithalat arasındaki fark. Türkiye'de ithalat genellikle ihracattan fazladır; **dış ticaret açığının** en büyük kalemi **enerji ithalatıdır** (ham petrol, doğal gaz)."
-     ]
-    },
-    {
-     "id": "q34",
-     "olay": "Türkiye'nin dış ticaretiyle ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "İthalatın en büyük kalemi enerjidir",
-     "yanlis": "Türkiye hiç tarım ürünü ihraç etmez",
+     "dogru": "Kastamonu, bakır",
+     "yanlis": "Kütahya, bor",
      "dogruSolda": false,
-     "tabela": "Dış Ticaret",
-     "aciklama": "Ham petrol ihracat değil ithalat kalemidir; ihracatta otomotiv, ithalatta enerji öne çıkar.",
-     "yanlisNeden": "Yanlış genelleme: Fındık ve kuru kayısı önemli ihracat ürünleridir."
+     "tabela": "Kastamonu, bakır",
+     "aciklama": "Küre Kastamonu'da bakırdır.",
+     "yanlisNeden": "Kütahya bor ve linyittir."
     },
     {
-     "id": "q30",
-     "olay": "Türkiye'nin ihracatında uzun yıllardır ilk sırada yer alan ülke hangisidir?",
+     "id": "m13",
+     "olay": "Hekimhan hangi madenle bilinir?",
      "soru": "",
-     "dogru": "Almanya",
-     "yanlis": "Rusya",
+     "dogru": "Demir",
+     "yanlis": "Altın",
      "dogruSolda": true,
-     "tabela": "Almanya",
-     "aciklama": "İhracatta Almanya başta gelir; ithalatta ise Çin ve Rusya öne çıkar.",
-     "anlat": [
-      "**Dış Ticaret**\n\n• **Başlıca ihracat ürünleri:** **Motorlu kara taşıtları ve yan sanayi**, makineler, demir-çelik, elektrikli cihazlar, **hazır giyim ve tekstil**, tarım ürünleri (fındık, kuru üzüm, kayısı).\n• **Başlıca ithalat ürünleri:** **Enerji (ham petrol, doğal gaz)**, makineler, demir-çelik, kimyasallar, kıymetli metaller.",
-      "**Dış Ticaret**\n\n• **Ticaret ortakları:** İhracatta uzun yıllardır **Almanya** başta gelir; ithalatta **Çin** ve **Rusya** öne çıkar. **Avrupa Birliği** en büyük ticaret bölgesidir.\n• **Gümrük Birliği:** Türkiye ile AB arasında **1 Ocak 1996**'da yürürlüğe girdi (sanayi ürünlerinde gümrük vergileri kaldırıldı)."
-     ]
+     "tabela": "Demir",
+     "aciklama": "Hekimhan (Malatya) demirdir.",
+     "yanlisNeden": "Altın Ege ve Doğu Karadeniz hattındadır."
     },
     {
-     "id": "q33",
-     "olay": "Türkiye ile Avrupa Birliği arasındaki Gümrük Birliği hangi yıl yürürlüğe girmiştir?",
+     "id": "m14",
+     "olay": "Tunçbilek hangi madenle bilinir?",
      "soru": "",
-     "dogru": "1996",
-     "yanlis": "1987",
+     "dogru": "Linyit",
+     "yanlis": "Bor",
      "dogruSolda": false,
-     "tabela": "1996",
-     "aciklama": "Gümrük Birliği 1 Ocak 1996'da yürürlüğe girdi; 1963 Ankara Anlaşması, 1999 adaylık, 2005 müzakerelerin başlangıcıdır.",
-     "yanlisNeden": "1987 tam üyelik başvurusudur."
+     "tabela": "Linyit",
+     "aciklama": "Tunçbilek (Kütahya) linyittir.",
+     "yanlisNeden": "Kütahya'da bor da vardır ama Tunçbilek linyittir."
     }
    ]
   },
   {
-   "id": "y4",
-   "ad": "4. Dış Ticaret",
-   "alt": "Nüfus, yerleşme ve ekonomiden sık sorulanlar",
+   "id": "enerji",
+   "ad": "Enerji, sanayi, turizm yolu",
+   "alt": "Kaynaklar ve bölgeler",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q35",
-     "olay": "Türkiye'nin ilk serbest bölgeleri aşağıdaki illerin hangilerinde kurulmuştur?",
+     "id": "r1",
+     "olay": "Jeotermal enerjinin Denizli ve Aydın'da yoğun olmasının nedeni nedir?",
+     "soru": "",
+     "dogru": "Fay hatları boyunca sıcak su çıkması",
+     "yanlis": "Güneşlenme süresinin uzun olması",
+     "dogruSolda": true,
+     "tabela": "Fay hatları boyunca sıcak",
+     "aciklama": "Jeotermal fay hatlarındaki sıcak sulara dayanır.",
+     "yanlisNeden": "Güneşlenme güneş enerjisiyle ilgilidir.",
+     "anlat": [
+      "• **Hidroelektrik:** **Atatürk Barajı**; büyük barajlar debisi ve düşüşü fazla olan **Fırat ve Dicle** üzerinde.\n• **Jeotermal:** **Denizli, Aydın**; Batı Anadolu'nun **fay hatları** boyunca çıkan sıcak sular. Türkiye jeotermalde ileri ülkelerden.\n• **Rüzgâr:** Ege, Marmara · **Güneş:** Akdeniz, Güneydoğu\n• **Akkuyu Nükleer Santrali** (Mersin) · **Sakarya Gaz Sahası** (Karadeniz)"
+     ]
+    },
+    {
+     "id": "r2",
+     "olay": "Büyük barajların Fırat ve Dicle üzerinde kurulmasının nedeni nedir?",
+     "soru": "",
+     "dogru": "Debi ve düşüş yüksekliğinin fazla olması",
+     "yanlis": "Nüfusun yoğun olması",
+     "dogruSolda": false,
+     "tabela": "Debi ve düşüş yüksekliğinin",
+     "aciklama": "Hidroelektrik için debi ve düşüş önemlidir.",
+     "yanlisNeden": "Nüfus baraj yerini belirlemez."
+    },
+    {
+     "id": "r3",
+     "olay": "Akkuyu Nükleer Santrali hangi ildedir?",
+     "soru": "",
+     "dogru": "Mersin",
+     "yanlis": "Sinop",
+     "dogruSolda": true,
+     "tabela": "Mersin",
+     "aciklama": "Akkuyu Mersin'dedir.",
+     "yanlisNeden": "Sinop için ayrı bir nükleer proje konuşuldu."
+    },
+    {
+     "id": "r4",
+     "olay": "Sakarya Gaz Sahası hangi denizdedir?",
+     "soru": "",
+     "dogru": "Karadeniz",
+     "yanlis": "Akdeniz",
+     "dogruSolda": false,
+     "tabela": "Karadeniz",
+     "aciklama": "Sakarya Gaz Sahası Karadeniz'dedir.",
+     "yanlisNeden": "Akdeniz'de bu saha yoktur."
+    },
+    {
+     "id": "r5",
+     "olay": "Rüzgâr enerjisi en çok hangi bölgelerde üretilir?",
+     "soru": "",
+     "dogru": "Ege ve Marmara",
+     "yanlis": "Doğu Anadolu ve Karadeniz",
+     "dogruSolda": true,
+     "tabela": "Ege ve Marmara",
+     "aciklama": "Rüzgâr santralleri Ege ve Marmara'da yoğundur.",
+     "yanlisNeden": "Doğu Anadolu ve Karadeniz'de rüzgâr potansiyeli daha düşüktür."
+    },
+    {
+     "id": "r6",
+     "olay": "Güneş enerjisi potansiyeli en yüksek bölgeler hangileridir?",
+     "soru": "",
+     "dogru": "Akdeniz ve Güneydoğu",
+     "yanlis": "Karadeniz ve Marmara",
+     "dogruSolda": false,
+     "tabela": "Akdeniz ve Güneydoğu",
+     "aciklama": "Güneşlenme Akdeniz ve Güneydoğu'da en fazladır.",
+     "yanlisNeden": "Karadeniz bulutlu ve yağışlıdır."
+    },
+    {
+     "id": "r7",
+     "olay": "Demir-çelik fabrikalarının bulunduğu yerler hangileridir?",
+     "soru": "",
+     "dogru": "Karabük, Ereğli, İskenderun",
+     "yanlis": "Bursa, İzmir, Manisa",
+     "dogruSolda": true,
+     "tabela": "Karabük, Ereğli, İskenderun",
+     "aciklama": "Demir-çelik Karabük, Ereğli, İskenderun'dadır.",
+     "yanlisNeden": "Bursa otomotivdir.",
+     "anlat": [
+      "• **Sanayi:** en gelişmiş bölge **Marmara**; otomotiv, tekstil; **demir-çelik**: **Karabük, Ereğli, İskenderun**.\n• **Turizm:** Antalya, İstanbul, Muğla; kültür turizmi (**Kapadokya, Efes, Göbeklitepe**), inanç ve sağlık turizmi."
+     ]
+    },
+    {
+     "id": "r8",
+     "olay": "Sanayinin en gelişmiş olduğu bölge hangisidir?",
+     "soru": "",
+     "dogru": "Marmara",
+     "yanlis": "İç Anadolu",
+     "dogruSolda": false,
+     "tabela": "Marmara",
+     "aciklama": "Marmara sanayinin merkezidir.",
+     "yanlisNeden": "İç Anadolu ikinci sıralardadır."
+    },
+    {
+     "id": "r9",
+     "olay": "Göbeklitepe hangi turizm türüne örnektir?",
+     "soru": "",
+     "dogru": "Kültür turizmi",
+     "yanlis": "Sağlık turizmi",
+     "dogruSolda": true,
+     "tabela": "Kültür turizmi",
+     "aciklama": "Göbeklitepe kültür turizmidir.",
+     "yanlisNeden": "Sağlık turizmi kaplıca ve hastanelerdir."
+    }
+   ]
+  },
+  {
+   "id": "bolge",
+   "ad": "Coğrafi bölgeler yolu",
+   "alt": "Yedi bölge",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "b1",
+     "olay": "Türkiye'nin coğrafi bölgeleri hangi yıl belirlendi?",
+     "soru": "",
+     "dogru": "1941",
+     "yanlis": "1923",
+     "dogruSolda": true,
+     "tabela": "1941",
+     "aciklama": "Bölgeler 1941 Birinci Coğrafya Kongresi'nde belirlendi.",
+     "yanlisNeden": "1923 Cumhuriyetin ilanıdır.",
+     "anlat": [
+      "Türkiye'nin **yedi coğrafi bölgesi**, **1941 Birinci Coğrafya Kongresi**'nde (Ankara) belirlendi: Marmara, Ege, Akdeniz, Karadeniz, İç Anadolu, Doğu Anadolu, Güneydoğu Anadolu.\n\n• **Yüzölçümü en büyük:** **Doğu Anadolu**\n• **Yüzölçümü en küçük:** **Güneydoğu Anadolu**"
+     ]
+    },
+    {
+     "id": "b2",
+     "olay": "Birinci Coğrafya Kongresi nerede toplandı?",
+     "soru": "",
+     "dogru": "Ankara",
+     "yanlis": "İstanbul",
+     "dogruSolda": false,
+     "tabela": "Ankara",
+     "aciklama": "Kongre Ankara'da toplandı.",
+     "yanlisNeden": "İstanbul'da toplanmadı."
+    },
+    {
+     "id": "b3",
+     "olay": "Yüzölçümü en büyük bölge hangisidir?",
+     "soru": "",
+     "dogru": "Doğu Anadolu",
+     "yanlis": "İç Anadolu",
+     "dogruSolda": true,
+     "tabela": "Doğu Anadolu",
+     "aciklama": "En büyük bölge Doğu Anadolu'dur.",
+     "yanlisNeden": "İç Anadolu ikinci büyüktür."
+    },
+    {
+     "id": "b4",
+     "olay": "Yüzölçümü en küçük bölge hangisidir?",
+     "soru": "",
+     "dogru": "Güneydoğu Anadolu",
+     "yanlis": "Marmara",
+     "dogruSolda": false,
+     "tabela": "Güneydoğu Anadolu",
+     "aciklama": "En küçük bölge Güneydoğu Anadolu'dur.",
+     "yanlisNeden": "Marmara küçüktür ama en küçük değildir."
+    }
+   ]
+  },
+  {
+   "id": "ticaret",
+   "ad": "Dış ticaret yolu",
+   "alt": "İhracat, ithalat, Gümrük Birliği",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "c1",
+     "olay": "Türkiye'nin dış ticaret açığının temel nedeni nedir?",
+     "soru": "",
+     "dogru": "Enerji ithalatı",
+     "yanlis": "Tarım ithalatı",
+     "dogruSolda": false,
+     "tabela": "Enerji ithalatı",
+     "aciklama": "Açığın en büyük kalemi enerji ithalatıdır.",
+     "yanlisNeden": "Türkiye tarımda güçlüdür; ana kalem enerjidir.",
+     "anlat": [
+      "• **İhracat:** dışarı satış · **İthalat:** dışarıdan alım · **Dış ticaret dengesi:** ikisinin farkı\n• Türkiye'de ithalat genellikle ihracattan fazla; **dış ticaret açığının en büyük kalemi enerji ithalatı** (ham petrol, doğal gaz).\n• **Başlıca ihracat:** **motorlu kara taşıtları ve yan sanayi**, makineler, demir-çelik, elektrikli cihazlar, **hazır giyim ve tekstil**, tarım ürünleri (fındık, kuru üzüm, kayısı).\n• **Başlıca ithalat:** **enerji**, makineler, demir-çelik, kimyasallar, kıymetli metaller.",
+      "• **Ticaret ortakları:** ihracatta uzun yıllardır **Almanya** başta; ithalatta **Çin** ve **Rusya**; **Avrupa Birliği** en büyük ticaret bölgesi.\n• **Gümrük Birliği:** Türkiye-AB, **1 Ocak 1996**; sanayi ürünlerinde gümrük vergileri kaldırıldı.\n• **Serbest bölgeler:** **1985** tarihli Kanun; ilkleri **Mersin ve Antalya (1987)**.\n• **İhracatta öne çıkan iller:** İstanbul, Kocaeli, Bursa, İzmir.\n• Türkiye **fındık** ve **kuru kayısıda** dünya lideridir."
+     ]
+    },
+    {
+     "id": "c2",
+     "olay": "Türkiye'nin ihracatında ilk sıralarda hangi ürün grubu vardır?",
+     "soru": "",
+     "dogru": "Motorlu kara taşıtları (otomotiv)",
+     "yanlis": "Ham petrol",
+     "dogruSolda": true,
+     "tabela": "Motorlu kara taşıtları",
+     "aciklama": "İhracatta otomotiv öndedir.",
+     "yanlisNeden": "Ham petrol ithalat kalemidir."
+    },
+    {
+     "id": "c3",
+     "olay": "Türkiye'nin ihracatta uzun yıllardır başta gelen ortağı hangisidir?",
+     "soru": "",
+     "dogru": "Almanya",
+     "yanlis": "Çin",
+     "dogruSolda": false,
+     "tabela": "Almanya",
+     "aciklama": "İhracatta Almanya başta gelir.",
+     "yanlisNeden": "Çin ithalatta öne çıkar."
+    },
+    {
+     "id": "c4",
+     "olay": "Türkiye ile AB arasındaki Gümrük Birliği ne zaman yürürlüğe girdi?",
+     "soru": "",
+     "dogru": "1 Ocak 1996",
+     "yanlis": "1 Ocak 2005",
+     "dogruSolda": true,
+     "tabela": "1 Ocak 1996",
+     "aciklama": "Gümrük Birliği 1 Ocak 1996'da yürürlüğe girdi.",
+     "yanlisNeden": "2005 AB müzakerelerinin başladığı yıldır."
+    },
+    {
+     "id": "c5",
+     "olay": "Türkiye'nin ilk serbest bölgeleri hangileridir?",
      "soru": "",
      "dogru": "Mersin ve Antalya",
      "yanlis": "İstanbul ve İzmir",
-     "dogruSolda": true,
+     "dogruSolda": false,
      "tabela": "Mersin ve Antalya",
-     "aciklama": "Serbest Bölgeler Kanunu 1985'te çıktı; ilk serbest bölgeler 1987'de Mersin ve Antalya'da faaliyete geçti.",
-     "anlat": [
-      "**Dış Ticaret**\n\n• **Serbest bölgeler:** Gümrük ve vergi kolaylıkları sağlanan bölgeler; **1985** tarihli Serbest Bölgeler Kanunu ile kuruldu, ilkleri **Mersin ve Antalya** (1987).\n• **İhracatta öne çıkan iller:** İstanbul, Kocaeli, Bursa, İzmir."
-     ]
+     "aciklama": "İlk serbest bölgeler Mersin ve Antalya'dır (1987).",
+     "yanlisNeden": "İstanbul ve İzmir'deki bölgeler sonradır."
     },
     {
-     "id": "q02",
-     "olay": "Türkiye'de nüfus artış hızı; savaşlar, ekonomik koşullar ve sağlık hizmetlerine bağlı olarak dönemden döneme değişmiştir.",
-     "soru": "Cumhuriyetin ilk elli yılında (1927-1975) nüfus artış hızının en düşük olduğu dönem hangisidir?",
-     "dogru": "1940-1945",
-     "yanlis": "1927-1935",
-     "dogruSolda": true,
-     "tabela": "1940-1945",
-     "aciklama": "II. Dünya Savaşı yıllarında erkeklerin askerde kalması nüfus artışını en düşük düzeye indirdi.",
-     "yanlisNeden": "1927-1935 artışın hızlandığı dönemdir.",
-     "anlat": [
-      "**Dış Ticaret**\n\nSakın düşme: Türkiye'nin ihracatında ilk sıralarda **otomotiv** vardır, ithalatında **enerji**. Türkiye **tarım ürünlerinde** de güçlüdür: **fındık** ve **kuru kayısıda** dünya lideridir. \"Dış ticaret açığının temel nedeni\" sorusunda cevap **enerji ithalatı**dır.",
-      "**Nüfus, yerleşme ve ekonomiden sık sorulanlar**\n\n• **En düşük nüfus artışı (1927-1975):** **1940-1945**; II. Dünya Savaşı yıllarında erkekler askerdeydi.\n• **Dış göç:** **1961**'de **Federal Almanya** ile imzalanan işgücü anlaşması Avrupa'ya işçi göçünü başlattı.\n• **Dağınık yerleşme:** Su kaynakları **bol**, arazi **engebeli** (ör. Doğu Karadeniz). **Toplu yerleşme:** Su **kıt**, evler su kaynağının çevresinde toplanır (ör. İç Anadolu)."
-     ]
-    },
-    {
-     "id": "q05",
-     "olay": "1960'lı yıllardan itibaren Türkiye'den Avrupa ülkelerine yoğun bir işçi göçü yaşanmıştır.",
-     "soru": "Bu göçü başlatan gelişme hangisidir?",
-     "dogru": "1961'de Federal Almanya ile işgücü anlaşmasının imzalanması",
-     "yanlis": "1923'te nüfus mübadelesinin yapılması",
-     "dogruSolda": true,
-     "tabela": "Nüfus, yerleşme",
-     "aciklama": "1961'de Federal Almanya ile imzalanan işgücü anlaşması Avrupa'ya işçi göçünü başlattı.",
-     "yanlisNeden": "Mübadele Yunanistan'la nüfus değişimidir."
-    },
-    {
-     "id": "q07",
-     "olay": "Karadeniz Bölgesi'nde evlerin birbirinden uzak, bahçe ve tarlaların içinde kurulduğu dağınık yerleşme yaygındır.",
-     "soru": "Bu durumun temel nedeni hangisidir?",
-     "dogru": "Su kaynaklarının bol ve arazinin engebeli olması",
-     "yanlis": "Su kaynaklarının kıt olması",
-     "dogruSolda": true,
-     "tabela": "Nüfus, yerleşme",
-     "aciklama": "Bol su ve engebeli arazi evlerin dağınık kurulmasına yol açar.",
-     "yanlisNeden": "Su kıtlığı toplu yerleşmeye yol açar."
-    },
-    {
-     "id": "q08",
-     "olay": "İç Anadolu Bölgesi'nde evlerin bir arada toplandığı toplu yerleşme tipi yaygındır.",
-     "soru": "Bu durumun temel nedeni hangisidir?",
-     "dogru": "Su kaynaklarının kıt olması",
-     "yanlis": "Arazinin engebeli olması",
-     "dogruSolda": false,
-     "tabela": "Su kaynaklarının kıt olması",
-     "aciklama": "Suyun kıt olduğu yerlerde yerleşme su kaynağının çevresinde toplanır.",
-     "yanlisNeden": "Engebeli arazi dağınık yerleşmeye yol açar."
-    },
-    {
-     "id": "q04",
-     "olay": "Bir ülkenin toplam nüfusunun tarım alanlarının yüzölçümüne bölünmesiyle bulunan değer hangisidir?",
+     "id": "c6",
+     "olay": "Serbest Bölgeler Kanunu hangi yıl çıktı?",
      "soru": "",
-     "dogru": "Fizyolojik nüfus yoğunluğu",
-     "yanlis": "Aritmetik nüfus yoğunluğu",
-     "dogruSolda": false,
-     "tabela": "Fizyolojik nüfus yoğunluğu",
-     "aciklama": "Fizyolojik yoğunluk toplam nüfusun tarım alanına bölümüdür. Tarımsal yoğunlukta yalnız tarımla geçinen nüfus kullanılır.",
-     "yanlisNeden": "Aritmetik yoğunlukta toplam yüzölçümü kullanılır.",
-     "anlat": [
-      "**Nüfus, yerleşme ve ekonomiden sık sorulanlar**\n\n• **Geçici kır yerleşmeleri:** **Kom** Doğu ve Güneydoğu Anadolu'da hayvancılığa dayalı yerleşme; **oba** göçebelerin çadırlarından oluşan yerleşme; yayla, mezra, ağıl da geçici yerleşmelerdir.\n• **Tarımsal nüfus yoğunluğu:** Tarımla geçinen nüfusun tarım alanına oranı; yüksekse tarım alanı başına çok kişi düşer.\n• **Çay** bol ve her mevsime yayılmış yağış ister; bu yüzden **Doğu Karadeniz** kıyılarında yetişir."
-     ]
-    },
-    {
-     "id": "q09",
-     "olay": "Doğu ve Güneydoğu Anadolu'da hayvancılığa dayalı olarak kurulan geçici kır yerleşmeleri hangisiyle adlandırılır?",
-     "soru": "",
-     "dogru": "Kom",
-     "yanlis": "Mezra",
-     "dogruSolda": false,
-     "tabela": "Kom",
-     "aciklama": "Kom, Doğu ve Güneydoğu Anadolu'da hayvancılıkla ilgili kır yerleşmesidir.",
-     "yanlisNeden": "Mezra tarıma dayalı köy altı yerleşmedir."
-    }
-   ]
-  },
-  {
-   "id": "y5",
-   "ad": "5. Nüfus, yerleşme ve ekonomiden sık sorulanlar",
-   "alt": "İç Göç",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q10",
-     "olay": "Göçebelerin çadırlarından oluşan geçici yerleşme hangisiyle adlandırılır?",
-     "soru": "",
-     "dogru": "Oba",
-     "yanlis": "Kom",
-     "dogruSolda": false,
-     "tabela": "Oba",
-     "aciklama": "Oba, göçebelerin çadırlarından oluşan geçici yerleşmedir.",
-     "yanlisNeden": "Kom Doğu ve Güneydoğu'da hayvancılık yerleşmesidir."
-    },
-    {
-     "id": "q11",
-     "olay": "Bir ülkede tarımsal nüfus yoğunluğunun yüksek olması hangisinin göstergesidir?",
-     "soru": "",
-     "dogru": "Tarım alanı başına düşen kişi sayısının fazla olmasının",
-     "yanlis": "Tarımda makineleşmenin çok ileri olmasının",
+     "dogru": "1985",
+     "yanlis": "1996",
      "dogruSolda": true,
-     "tabela": "Nüfus, yerleşme",
-     "aciklama": "Tarımsal yoğunluk tarımla geçinen nüfusun tarım alanına oranıdır; yüksekse tarım alanı başına çok kişi düşer.",
-     "yanlisNeden": "Makineleşme tarımsal nüfusu azaltır."
+     "tabela": "1985",
+     "aciklama": "Kanun 1985 tarihlidir.",
+     "yanlisNeden": "1996 Gümrük Birliği yılıdır."
     },
     {
-     "id": "q15",
-     "olay": "Türkiye'de çay tarımı yalnızca Doğu Karadeniz kıyılarında yapılabilmektedir.",
-     "soru": "Bu durumun temel nedeni hangisidir?",
-     "dogru": "Bol ve her mevsime yayılmış yağış",
-     "yanlis": "Kışların çok soğuk olması",
-     "dogruSolda": true,
-     "tabela": "Nüfus, yerleşme",
-     "aciklama": "Çay bol ve düzenli yağış ister; bu koşul Doğu Karadeniz'de vardır.",
-     "yanlisNeden": "Doğu Karadeniz kıyısında kışlar ılıktır."
-    },
-    {
-     "id": "q19",
-     "olay": "Türkiye'de jeotermal enerji en çok Denizli ve Aydın çevresinde kullanılmaktadır.",
-     "soru": "Bu durumun nedeni hangisidir?",
-     "dogru": "Fay hatları ve yer altı sıcak sularının bulunması",
-     "yanlis": "Güneşlenme süresinin uzun olması",
-     "dogruSolda": false,
-     "tabela": "Nüfus, yerleşme",
-     "aciklama": "Batı Anadolu'nun fay hatları boyunca sıcak su kaynakları çıkar; jeotermal enerji buna dayanır.",
-     "yanlisNeden": "Güneşlenme güneş enerjisiyle ilgilidir.",
-     "anlat": [
-      "**Nüfus, yerleşme ve ekonomiden sık sorulanlar**\n\n• **Jeotermal enerji** Batı Anadolu'nun **fay hatları** boyunca çıkan sıcak sulara dayanır (Denizli, Aydın).\n• **Büyük barajlar** debisi ve düşüş yüksekliği fazla olan **Fırat ve Dicle** üzerindedir."
-     ]
-    },
-    {
-     "id": "q20",
-     "olay": "Türkiye'nin en büyük hidroelektrik santralleri Fırat ve Dicle nehirleri üzerinde bulunmaktadır.",
-     "soru": "Bu durumun temel nedeni hangisidir?",
-     "dogru": "Bu akarsuların debisinin ve düşüş yüksekliğinin fazla olması",
-     "yanlis": "Akarsuların düzensiz rejimli olması",
-     "dogruSolda": false,
-     "tabela": "Nüfus, yerleşme",
-     "aciklama": "Yüksek debi ve büyük yükselti farkı hidroelektrik üretimi için uygundur.",
-     "yanlisNeden": "Düzensiz rejim hidroelektrik için dezavantajdır."
-    },
-    {
-     "id": "q06",
-     "olay": "1950'den sonra Türkiye'de kırdan kente göç hızlanmış, büyük şehirlerin nüfusu kısa sürede artmıştır.",
-     "soru": "Hangisi bu göçün başlıca nedenlerinden biridir?",
-     "dogru": "Tarımda makineleşme",
-     "yanlis": "Doğum oranının artması",
-     "dogruSolda": true,
-     "tabela": "Tarımda makineleşme",
-     "aciklama": "Tarımda makineleşme kırsal alanda işgücü ihtiyacını azalttı ve kente göçü hızlandırdı.",
-     "yanlisNeden": "Doğum oranı göçün temel nedeni değildir.",
-     "anlat": [
-      "**İç Göç**\n\n**İç göç:** Türkiye'de iç göçün temel nedeni **ekonomik**tir (iş, daha iyi yaşam, eğitim ve sağlık imkânı; tarımda makineleşme ve miras yoluyla toprağın bölünmesi). Göçe en çok **genç ve erkek** nüfus katılır.\n• **Göç alan** kentlerde genç ve erkek nüfus oranı artar; konut sorunu, gecekondulaşma, altyapı yetersizliği ve işsizlik görülür."
-     ]
-    },
-    {
-     "id": "q36",
-     "olay": "Türkiye'de iç göçle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "id": "c7",
+     "olay": "Türkiye'nin ithalatında öne çıkan iki ülke hangileridir?",
      "soru": "",
-     "dogru": "Göç veren yerlerde erkek nüfus oranı artar",
-     "yanlis": "Göç veren yerlerde yaşlı nüfus oranı artar",
+     "dogru": "Çin ve Rusya",
+     "yanlis": "Almanya ve Irak",
+     "dogruSolda": false,
+     "tabela": "Çin ve Rusya",
+     "aciklama": "İthalatta Çin ve Rusya öne çıkar.",
+     "yanlisNeden": "Almanya ihracatın başındadır."
+    },
+    {
+     "id": "c8",
+     "olay": "Türkiye'nin en büyük ticaret bölgesi hangisidir?",
+     "soru": "",
+     "dogru": "Avrupa Birliği",
+     "yanlis": "Orta Doğu",
      "dogruSolda": true,
-     "tabela": "İç Göç",
-     "aciklama": "Göçe çoğunlukla erkekler katıldığı için göç veren yerlerde kadın nüfus oranı artar.",
-     "yanlisNeden": "Gençler gidince geride kalanlar arasında yaşlıların oranı artar.",
-     "anlat": [
-      "**İç Göç**\n\n• **Göç veren** yerlerde **yaşlı ve kadın** nüfus oranı artar; iş gücü azalır, tarım alanları boş kalabilir.\nBak hocam: Göç veren köyde kadın ve yaşlı nüfus artar; göç alan kentte erkek ve genç nüfus artar. Soruda bu ikisini ters çevirirler."
-     ]
+     "tabela": "Avrupa Birliği",
+     "aciklama": "AB en büyük ticaret bölgesidir.",
+     "yanlisNeden": "Orta Doğu önemlidir ama en büyüğü değildir."
+    },
+    {
+     "id": "c9",
+     "olay": "Gümrük Birliği ile hangi ürünlerde gümrük vergileri kaldırıldı?",
+     "soru": "",
+     "dogru": "Sanayi ürünleri",
+     "yanlis": "Tarım ürünleri",
+     "dogruSolda": false,
+     "tabela": "Sanayi ürünleri",
+     "aciklama": "Gümrük Birliği sanayi ürünlerini kapsar.",
+     "yanlisNeden": "Tarım ürünleri büyük ölçüde dışarıda kaldı."
+    },
+    {
+     "id": "c10",
+     "olay": "Hangisi ihracatta öne çıkan iller arasında değildir?",
+     "soru": "",
+     "dogru": "Bayburt",
+     "yanlis": "Kocaeli",
+     "dogruSolda": false,
+     "tabela": "Bayburt",
+     "aciklama": "İhracatta İstanbul, Kocaeli, Bursa, İzmir öndedir.",
+     "yanlisNeden": "Kocaeli ihracatın güçlü illerindendir."
+    },
+    {
+     "id": "c11",
+     "olay": "Türkiye'nin dünya lideri olduğu kuru meyve hangisidir?",
+     "soru": "",
+     "dogru": "Kuru kayısı",
+     "yanlis": "Kuru incir",
+     "dogruSolda": true,
+     "tabela": "Kuru kayısı",
+     "aciklama": "Türkiye fındık ve kuru kayısıda dünya lideridir.",
+     "yanlisNeden": "Kuru inciri de üretir ama sorudaki öne çıkan ürün kayısıdır."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Doğu Anadolu'nun nüfus yoğunluğunun az olmasının bir nedeni nedir?",
+   "soru": "",
+   "dogru": "Yükseltinin fazla, kışların sert olması",
+   "yanlis": "Su kaynaklarının çok olması",
+   "dogruSolda": false,
+   "tabela": "Yükseltinin fazla, kışların",
+   "aciklama": "Yüksek ve soğuk arazi yerleşmeyi zorlaştırır.",
+   "yanlisNeden": "Su kaynakları yoğunluğu azaltmaz."
+  },
+  {
+   "id": "e2",
+   "olay": "Göç alan bir kentte hangi nüfus grubunun oranı artar?",
+   "soru": "",
+   "dogru": "Genç ve erkek",
+   "yanlis": "Yaşlı ve kadın",
+   "dogruSolda": true,
+   "tabela": "Genç ve erkek",
+   "aciklama": "Göç eden çoğunlukla genç erkektir; kentte bu grup artar.",
+   "yanlisNeden": "Yaşlı ve kadın oranı göç veren yerde artar."
+  },
+  {
+   "id": "e3",
+   "olay": "Mirasla toprağın bölünmesi neden göçe yol açar?",
+   "soru": "",
+   "dogru": "Topraklar küçülür, geçim zorlaşır",
+   "yanlis": "Toprak büyür, iş artar",
+   "dogruSolda": false,
+   "tabela": "Topraklar küçülür, geçim",
+   "aciklama": "Bölünen küçük toprak aileyi geçindirmez.",
+   "yanlisNeden": "Miras toprağı büyütmez."
+  },
+  {
+   "id": "e4",
+   "olay": "Kahramanmaraş Afşin-Elbistan hangi madenle bilinir?",
+   "soru": "",
+   "dogru": "Linyit",
+   "yanlis": "Taş kömürü",
+   "dogruSolda": true,
+   "tabela": "Linyit",
+   "aciklama": "Afşin-Elbistan linyittir.",
+   "yanlisNeden": "Taş kömürü yalnız Zonguldak'tadır."
+  },
+  {
+   "id": "e5",
+   "olay": "Bir sanayici alüminyum fabrikası kurmak istiyor.",
+   "soru": "Hammadde için en uygun yer neresidir?",
+   "dogru": "Konya Seydişehir (boksit)",
+   "yanlis": "Sivas Divriği (demir)",
+   "dogruSolda": false,
+   "tabela": "Konya Seydişehir (boksit)",
+   "aciklama": "Alüminyumun hammaddesi boksit Seydişehir'dedir.",
+   "yanlisNeden": "Divriği demirdir."
+  },
+  {
+   "id": "e6",
+   "olay": "Hangi madenin rezervleri Eskişehir, Balıkesir ve Kütahya'dadır?",
+   "soru": "",
+   "dogru": "Bor",
+   "yanlis": "Bakır",
+   "dogruSolda": true,
+   "tabela": "Bor",
+   "aciklama": "Bor bu üç ildedir.",
+   "yanlisNeden": "Bakır Murgul, Küre, Maden'dedir."
+  },
+  {
+   "id": "e7",
+   "olay": "Atatürk Barajı hangi enerji türüne örnektir?",
+   "soru": "",
+   "dogru": "Hidroelektrik",
+   "yanlis": "Jeotermal",
+   "dogruSolda": false,
+   "tabela": "Hidroelektrik",
+   "aciklama": "Atatürk Barajı hidroelektriktir.",
+   "yanlisNeden": "Jeotermal Denizli ve Aydın'dadır."
+  },
+  {
+   "id": "e8",
+   "olay": "Türkiye'nin dış ticaret dengesi genellikle nasıldır?",
+   "soru": "",
+   "dogru": "İthalat ihracattan fazladır (açık verir)",
+   "yanlis": "İhracat ithalattan fazladır",
+   "dogruSolda": true,
+   "tabela": "İthalat ihracattan fazladır",
+   "aciklama": "Türkiye genellikle dış ticaret açığı verir.",
+   "yanlisNeden": "İhracat fazlası genel durum değildir."
+  },
+  {
+   "id": "e9",
+   "olay": "Hangisi Türkiye'nin ithalat kalemi değildir?",
+   "soru": "",
+   "dogru": "Fındık",
+   "yanlis": "Doğal gaz",
+   "dogruSolda": false,
+   "tabela": "Fındık",
+   "aciklama": "Fındık ihracat ürünüdür.",
+   "yanlisNeden": "Doğal gaz ithalatın en büyük kalemidir."
+  },
+  {
+   "id": "e10",
+   "olay": "Rize'de çay yetişip Konya'da yetişmemesinin nedeni nedir?",
+   "soru": "",
+   "dogru": "Rize'nin her mevsim yağışlı olması",
+   "yanlis": "Konya'nın denize yakın olması",
+   "dogruSolda": false,
+   "tabela": "Rize'nin her mevsim yağışlı",
+   "aciklama": "Çay her mevsim yağış ister.",
+   "yanlisNeden": "Konya denizden uzaktır; bu da kuraklığı artırır."
+  },
+  {
+   "id": "e11",
+   "olay": "İç Anadolu'daki köylerin bir pınarın çevresinde toplanması hangi yerleşme tipidir?",
+   "soru": "",
+   "dogru": "Toplu yerleşme",
+   "yanlis": "Dağınık yerleşme",
+   "dogruSolda": true,
+   "tabela": "Toplu yerleşme",
+   "aciklama": "Su kıtlığında evler su çevresinde toplanır.",
+   "yanlisNeden": "Dağınık yerleşme bol su ve engebede görülür."
+  },
+  {
+   "id": "e12",
+   "olay": "Bergama'daki Ovacık madeni hangi madendir?",
+   "soru": "",
+   "dogru": "Altın",
+   "yanlis": "Bakır",
+   "dogruSolda": false,
+   "tabela": "Altın",
+   "aciklama": "Ovacık altın madenidir.",
+   "yanlisNeden": "Bakır Murgul ve Küre'dedir."
+  }
+ ]
 }

@@ -1,357 +1,991 @@
 {
  "konu": "gk-b20",
  "ad": "UNESCO Mirası: Türkiye ve Dünya",
- "alt": "21 anlatım, 25 çatal.",
+ "alt": "UNESCO'da Türkiye: 22 Dünya Mirası, 32 somut olmayan miras unsuru, aday liste ve \"listede yok\" tuzakları.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. İki ayrı liste",
-   "alt": "Dünya Mirası: il ve yıl",
+   "id": "kisa",
+   "ad": "Kısa yol: iki liste, bir aday liste",
+   "alt": "Ne girer?",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q04",
-     "olay": "Türkiye'den UNESCO Dünya Mirası Listesi'ne ilk alanlar aşağıdaki yıllardan hangisinde girmiştir?",
+     "id": "k1",
+     "olay": "Karagöz hangi UNESCO listesindedir?",
      "soru": "",
-     "dogru": "1985",
-     "yanlis": "1975",
+     "dogru": "Somut Olmayan Kültürel Miras",
+     "yanlis": "Dünya Mirası",
      "dogruSolda": true,
-     "tabela": "1985",
-     "aciklama": "1985'te İstanbul'un Tarihî Alanları, Göreme ve Kapadokya ile Divriği Ulu Camii ve Darüşşifası listeye girdi.",
-     "yanlisNeden": "Erken tarih: 1975 kulağa uygun gelir ama yanlıştır.",
+     "tabela": "Somut Olmayan Kültürel Miras",
+     "aciklama": "Karagöz yaşayan bir gelenektir.",
+     "yanlisNeden": "Dünya Mirası yer ve yapılar içindir.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Türkiye'nin UNESCO listesinde 22 dünya mirası (20 kültürel, 2 karma) ve 32 somut olmayan miras unsuru var; sınav il, yıl, uygarlık ve \"listede yok\" diye sorar.",
-      "**İki ayrı liste**\n\n• **Dünya Mirası Listesi**: Yer ve yapılar: antik kent, cami, kale, doğal alan\n• **Somut Olmayan Kültürel Miras**: Yaşayan gelenekler: el sanatı, müzik, oyun, tören, bilgi\n• **Geçici (aday) liste**: Dünya Mirası'na aday gösterilen ama **henüz girmemiş** yerler\nTürkiye'nin Dünya Mirası'nda **22** alanı var: **20 kültürel, 2 karma**; **doğal alan yoktur**. Somut olmayan mirasta **32** unsur var.",
-      "**Dünya Mirası: il ve yıl**\n\n• **İstanbul'un Tarihî Alanları**: **İstanbul, 1985**\n• Göreme Millî Parkı ve Kapadokya (**karma**): **Nevşehir, 1985**\n• **Divriği Ulu Camii ve Darüşşifası**: **Sivas, 1985**\n• **Hattuşa: Hitit Başkenti**: **Çorum, 1986**\n• **Nemrut Dağı**: **Adıyaman, 1987**\n• **Xanthos-Letoon**: **Antalya-Muğla, 1988**\n• Hierapolis-Pamukkale (**karma**): **Denizli, 1988**\n• **Safranbolu Şehri**: **Karabük, 1994**"
+      "• **Dünya Mirası Listesi:** **yer ve yapılar** (antik kent, cami, kale, doğal alan)\n• **Somut Olmayan Kültürel Miras:** **yaşayan gelenekler** (el sanatı, müzik, oyun, tören, bilgi)\n• **Geçici (aday) liste:** aday gösterilen ama **henüz girmemiş** yerler\n\nTürkiye'nin Dünya Mirası'nda **22** alanı var: **20 kültürel, 2 karma**; **doğal alan yoktur**. Somut olmayan mirasta **32** unsur var. UNESCO'nun merkezi **Paris**'tir."
      ]
     },
     {
-     "id": "q20",
-     "olay": "Türkiye'nin UNESCO Dünya Mirası Listesi'ndeki karma (hem kültürel hem doğal) alanları hangisinde birlikte verilmiştir?",
+     "id": "k2",
+     "olay": "Türkiye'nin Dünya Mirası Listesi'nde kaç doğal alanı vardır?",
      "soru": "",
-     "dogru": "Göreme Millî Parkı ve Kapadokya – Hierapolis-Pamukkale",
-     "yanlis": "Hierapolis-Pamukkale – Truva",
-     "dogruSolda": true,
-     "tabela": "Dünya Mirası: il ve yıl",
-     "aciklama": "Türkiye'nin karma alanları Kapadokya ve Pamukkale'dir; listede yalnız doğal alan yoktur."
-    },
-    {
-     "id": "q12",
-     "olay": "Anadolu'daki ilk Türk camisi sayılan Ebu'l-Menuçehr Camii aşağıdaki UNESCO Dünya Mirası alanlarından hangisinde bulunmaktadır?",
-     "soru": "",
-     "dogru": "Ani Arkeolojik Alanı",
-     "yanlis": "Bursa ve Cumalıkızık",
+     "dogru": "Hiç yoktur",
+     "yanlis": "İki",
      "dogruSolda": false,
-     "tabela": "Ani Arkeolojik Alanı",
-     "aciklama": "Ebu'l-Menuçehr Camii Kars'taki Ani Arkeolojik Alanı'ndadır; Ani 2016'da listeye girdi.",
-     "yanlisNeden": "\"İlk\" karıştırıldı: Bursa Osmanlı'nın ilk başkentidir.",
-     "anlat": [
-      "**Dünya Mirası: il ve yıl**\n\n• **Truva Antik Kenti**: **Çanakkale, 1998**\n• **Selimiye Camii ve Külliyesi**: **Edirne, 2011**\n• **Çatalhöyük Neolitik Kenti**: **Konya, 2012**\n• **Bursa ve Cumalıkızık: Osmanlı'nın Doğuşu**: **Bursa, 2014**\n• **Bergama Çok Katmanlı Kültürel Peyzajı**: **İzmir, 2014**\n• **Diyarbakır Kalesi ve Hevsel Bahçeleri**: **Diyarbakır, 2015**\n• **Efes**: **İzmir, 2015**\n• **Ani Arkeolojik Alanı**: **Kars, 2016**"
-     ]
+     "tabela": "Hiç yoktur",
+     "aciklama": "Türkiye'nin doğal alanı yoktur; 20 kültürel, 2 karma vardır.",
+     "yanlisNeden": "İki, karma alanların sayısıdır."
     },
     {
-     "id": "q13",
-     "olay": "İzmir'de bulunan UNESCO Dünya Mirası alanları hangisinde birlikte verilmiştir?",
+     "id": "k3",
+     "olay": "Türkiye'nin somut olmayan mirasta kaç unsuru var?",
      "soru": "",
-     "dogru": "Efes ve Bergama",
-     "yanlis": "Bergama ve Sardes",
+     "dogru": "32",
+     "yanlis": "22",
      "dogruSolda": true,
-     "tabela": "Efes ve Bergama",
-     "aciklama": "İzmir'de Efes (2015) ve Bergama (2014) vardır. Afrodisias Aydın, Sardes Manisa, Truva Çanakkale'dedir.",
-     "yanlisNeden": "Bir öğe değiştirildi: Sardes Manisa'dadır."
+     "tabela": "32",
+     "aciklama": "Somut olmayan mirasta 32 unsur var.",
+     "yanlisNeden": "22 Dünya Mirası alan sayısıdır."
     },
     {
-     "id": "q23",
-     "olay": "Hangisi Türkiye'de UNESCO Dünya Mirası Listesi'nde yer alan alanlardan biridir?",
+     "id": "k4",
+     "olay": "Aday gösterilen ama henüz girmemiş yerler hangi listededir?",
      "soru": "",
-     "dogru": "Göbeklitepe",
-     "yanlis": "Palandöken",
-     "dogruSolda": true,
-     "tabela": "Göbeklitepe",
-     "aciklama": "Göbeklitepe 2018'de Dünya Mirası Listesi'ne alındı.",
-     "anlat": [
-      "**Dünya Mirası: il ve yıl**\n\n• **Afrodisias**: **Aydın, 2017**\n• **Göbeklitepe**: **Şanlıurfa, 2018**\n• **Arslantepe Höyüğü**: **Malatya, 2021**\n• **Gordion**: **Ankara, 2023**\n• **Orta Çağ Anadolu'sunun Ahşap Hipostil Camileri**: **Beş il, 2023**\n• **Sardes ve Bin Tepe Lidya Tümülüsleri**: **Manisa, 2025**"
-     ]
-    },
-    {
-     "id": "q24",
-     "olay": "Türkiye'nin UNESCO Dünya Mirası Listesi'ndeki alanlarının sayısı her yıl artmaktadır.",
-     "soru": "Türkiye'den UNESCO Dünya Mirası Listesi'ne en son (2025) giren alan hangisidir?",
-     "dogru": "Sardes",
-     "yanlis": "Gordion",
-     "dogruSolda": true,
-     "tabela": "Sardes",
-     "aciklama": "Sardes ve Bin Tepe Lidya Tümülüsleri 2025'te listeye girdi; böylece Türkiye'nin dünya mirası sayısı 22 oldu.",
-     "yanlisNeden": "Gordion 2023'te listeye girdi."
+     "dogru": "Geçici (aday) liste",
+     "yanlis": "Acil koruma listesi",
+     "dogruSolda": false,
+     "tabela": "Geçici (aday) liste",
+     "aciklama": "Henüz girmeyenler geçici listededir.",
+     "yanlisNeden": "Acil koruma somut olmayan miras içindir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Dünya Mirası: il ve yıl",
-   "alt": "Eser eser: ne, kim, neyle ünlü?",
+   "id": "ilk",
+   "ad": "Dünya Mirası 1985-1998 yolu",
+   "alt": "İlk sekiz ve Truva",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q25",
-     "olay": "Dünyanın bilinen en eski tapınak alanı olarak kabul edilen ve tarih anlayışını değiştiren Göbeklitepe aşağıdaki illerden hangisindedir?",
+     "id": "i1",
+     "olay": "Dünya Mirası Listesi'ne ilk giren Türk alanları hangi yıldadır?",
      "soru": "",
-     "dogru": "Şanlıurfa",
-     "yanlis": "Diyarbakır",
+     "dogru": "1985",
+     "yanlis": "1988",
      "dogruSolda": true,
-     "tabela": "Şanlıurfa",
-     "aciklama": "Göbeklitepe Şanlıurfa'dadır ve 2018'de UNESCO listesine girdi.",
-     "yanlisNeden": "Diyarbakır'da Diyarbakır Kalesi ve Hevsel Bahçeleri vardır."
+     "tabela": "1985",
+     "aciklama": "İlk girenler 1985'tedir.",
+     "yanlisNeden": "1988 Xanthos ve Pamukkale'dir.",
+     "anlat": [
+      "• **İstanbul'un Tarihî Alanları** (İstanbul, **1985**): Sultanahmet (Ayasofya, Topkapı, Sultanahmet Camii), Süleymaniye, Zeyrek, kara surları.\n• **Göreme ve Kapadokya** (Nevşehir, **1985**, **karma**): **peri bacaları**, kaya kiliseleri, **yeraltı şehirleri** (Derinkuyu, Kaymaklı).\n• **Divriği Ulu Camii ve Darüşşifası** (Sivas, **1985**): **Mengücekliler**, **1228-1229**, **Ahmet Şah ve Turan Melek Hatun**; taş kapılar; \"**Anadolu'nun Elhamrası**\".\n• **Hattuşa** (Çorum, **1986**): **Hitit başkenti**; Aslanlı Kapı, Yazılıkaya; **Kadeş Antlaşması**'nın Hititçe tabletleri.",
+      "• **Nemrut Dağı** (Adıyaman, **1987**): **Kommagene Kralı I. Antiokhos**'un tümülüsü ve dev heykeller; gün doğumu ve batımı.\n• **Xanthos-Letoon** (Antalya-Muğla, **1988**): **Likya** başkenti; Letoon'da **üç dilli yazıt** (Likçe, Yunanca, Aramice).\n• **Hierapolis-Pamukkale** (Denizli, **1988**, **karma**): beyaz **travertenler**.\n• **Safranbolu** (Karabük, **1994**): **Osmanlı kent dokusu**; ahşap konaklar.\n• **Truva** (Çanakkale, **1998**): **Homeros'un İlyada**'sı; üst üste yerleşim katmanları; Truva atı."
+     ]
     },
     {
-     "id": "q06",
-     "olay": "Mengücekliler döneminde Ahmet Şah ve eşi Turan Melek Hatun tarafından yaptırılan, taş kapı oymalarıyla ünlü UNESCO Dünya Mirası alanı hangisidir?",
+     "id": "i2",
+     "olay": "1985'te listeye giren üç alan hangileridir?",
+     "soru": "",
+     "dogru": "İstanbul, Kapadokya, Divriği",
+     "yanlis": "İstanbul, Hattuşa, Nemrut",
+     "dogruSolda": false,
+     "tabela": "İstanbul, Kapadokya, Divriği",
+     "aciklama": "1985'te İstanbul, Kapadokya, Divriği girdi.",
+     "yanlisNeden": "Hattuşa 1986, Nemrut 1987'dir."
+    },
+    {
+     "id": "i3",
+     "olay": "\"Anadolu'nun Elhamrası\" denen yapı hangisidir?",
      "soru": "",
      "dogru": "Divriği Ulu Camii ve Darüşşifası",
-     "yanlis": "Afyonkarahisar Ulu Camii",
+     "yanlis": "Selimiye Camii",
      "dogruSolda": true,
-     "tabela": "Eser eser: ne, kim, neyle",
-     "aciklama": "Sivas'taki Divriği Ulu Camii ve Darüşşifası 1228-1229'da Mengücekliler döneminde yapıldı ve 1985'te listeye giren ilk alanlardandır.",
-     "yanlisNeden": "\"Ulu Camii\" tuzağı: Afyon Ulu Camii ahşap hipostil camidir.",
-     "anlat": [
-      "**Eser eser: ne, kim, neyle ünlü?**\n\n**İstanbul'un Tarihî Alanları (1985):** Dört bölgeden oluşur: Sultanahmet (Ayasofya, Topkapı Sarayı, Sultanahmet Camii), Süleymaniye, Zeyrek ve kara surları. Bizans ve Osmanlı'nın başkenti.\n**Göreme Millî Parkı ve Kapadokya (1985, karma):** Volkanik tüflerin aşınmasıyla oluşan **peri bacaları**, kayaya oyulmuş kiliseler ve **yeraltı şehirleri** (Derinkuyu, Kaymaklı). Doğa ve kültür bir arada olduğu için karma alandır.",
-      "**Eser eser: ne, kim, neyle ünlü?**\n\n**Divriği Ulu Camii ve Darüşşifası (1985):** **Mengücekliler** döneminde, **1228-1229**'da **Ahmet Şah ve eşi Turan Melek Hatun** yaptırdı. Taş kapılarındaki eşsiz oymalarla ünlüdür; \"Anadolu'nun Elhamrası\" denir.\n**Hattuşa (1986):** **Hititlerin başkenti** (Çorum, Boğazkale). Aslanlı Kapı, Yazılıkaya açık hava tapınağı. Kadeş Antlaşması'nın Hititçe tabletleri burada bulundu."
-     ]
+     "tabela": "Divriği Ulu Camii",
+     "aciklama": "Divriği'ye bu ad verilir.",
+     "yanlisNeden": "Selimiye Sinan'ın ustalık eseridir."
     },
     {
-     "id": "q05",
-     "olay": "Kommagene Kralı I. Antiokhos'un tümülüsü ve dev taş heykelleriyle ünlü UNESCO Dünya Mirası alanı hangisidir?",
+     "id": "i4",
+     "olay": "Divriği Ulu Camii'ni kimler yaptırdı?",
      "soru": "",
-     "dogru": "Nemrut Dağı",
+     "dogru": "Ahmet Şah ve Turan Melek Hatun",
+     "yanlis": "Alaeddin Keykubat",
+     "dogruSolda": false,
+     "tabela": "Ahmet Şah ve Turan Melek",
+     "aciklama": "Ahmet Şah ve eşi Turan Melek Hatun yaptırdı.",
+     "yanlisNeden": "Keykubat Anadolu Selçuklu sultanıdır."
+    },
+    {
+     "id": "i5",
+     "olay": "Kadeş Antlaşması'nın Hititçe tabletleri nerede bulundu?",
+     "soru": "",
+     "dogru": "Hattuşa (Çorum)",
+     "yanlis": "Kültepe (Kayseri)",
+     "dogruSolda": true,
+     "tabela": "Hattuşa (Çorum)",
+     "aciklama": "Tabletler Hattuşa'da bulundu.",
+     "yanlisNeden": "Kültepe Asur kolonisidir."
+    },
+    {
+     "id": "i6",
+     "olay": "Nemrut Dağı'ndaki tümülüs kime aittir?",
+     "soru": "",
+     "dogru": "Kommagene Kralı I. Antiokhos",
+     "yanlis": "Frig Kralı Midas",
+     "dogruSolda": false,
+     "tabela": "Kommagene Kralı I. Antiokhos",
+     "aciklama": "Nemrut I. Antiokhos'undur.",
+     "yanlisNeden": "Midas Tümülüsü Gordion'dadır."
+    },
+    {
+     "id": "i7",
+     "olay": "Üç dilli yazıtın bulunduğu Likya kutsal alanı hangisidir?",
+     "soru": "",
+     "dogru": "Letoon",
+     "yanlis": "Hierapolis",
+     "dogruSolda": true,
+     "tabela": "Letoon",
+     "aciklama": "Üç dilli yazıt Letoon'dadır.",
+     "yanlisNeden": "Hierapolis Pamukkale'dedir."
+    },
+    {
+     "id": "i8",
+     "olay": "Türkiye'nin iki karma alanı hangileridir?",
+     "soru": "",
+     "dogru": "Kapadokya ve Pamukkale",
+     "yanlis": "Kapadokya ve Nemrut",
+     "dogruSolda": false,
+     "tabela": "Kapadokya ve Pamukkale",
+     "aciklama": "Karma alanlar Kapadokya ve Pamukkale'dir.",
+     "yanlisNeden": "Nemrut kültürel alandır."
+    },
+    {
+     "id": "i9",
+     "olay": "Osmanlı kent dokusunu en iyi koruyan alan hangisidir?",
+     "soru": "",
+     "dogru": "Safranbolu",
+     "yanlis": "Cumalıkızık",
+     "dogruSolda": true,
+     "tabela": "Safranbolu",
+     "aciklama": "Safranbolu Osmanlı kent dokusuyla listededir (1994).",
+     "yanlisNeden": "Cumalıkızık Bursa alanının parçası olan bir köydür."
+    },
+    {
+     "id": "i10",
+     "olay": "Truva hangi ildedir ve listeye hangi yıl girdi?",
+     "soru": "",
+     "dogru": "Çanakkale, 1998",
+     "yanlis": "Balıkesir, 1994",
+     "dogruSolda": true,
+     "tabela": "Çanakkale, 1998",
+     "aciklama": "Truva Çanakkale'dedir, 1998.",
+     "yanlisNeden": "1994 Safranbolu'dur."
+    },
+    {
+     "id": "i11",
+     "olay": "Derinkuyu ve Kaymaklı yeraltı şehirleri hangi alanın içindedir?",
+     "soru": "",
+     "dogru": "Göreme ve Kapadokya",
+     "yanlis": "Hattuşa",
+     "dogruSolda": false,
+     "tabela": "Göreme ve Kapadokya",
+     "aciklama": "Yeraltı şehirleri Kapadokya'dadır.",
+     "yanlisNeden": "Hattuşa Hitit başkentidir."
+    },
+    {
+     "id": "i12",
+     "olay": "Hattuşa listeye hangi yılda girdi?",
+     "soru": "",
+     "dogru": "1986",
+     "yanlis": "1985",
+     "dogruSolda": true,
+     "tabela": "1986",
+     "aciklama": "Hattuşa 1986'dadır.",
+     "yanlisNeden": "1985 ilk üç alandır."
+    },
+    {
+     "id": "i13",
+     "olay": "Nemrut Dağı listeye hangi yılda girdi?",
+     "soru": "",
+     "dogru": "1987",
+     "yanlis": "1988",
+     "dogruSolda": false,
+     "tabela": "1987",
+     "aciklama": "Nemrut 1987'dir.",
+     "yanlisNeden": "1988 Xanthos ve Pamukkale'dir."
+    }
+   ]
+  },
+  {
+   "id": "orta",
+   "ad": "Dünya Mirası 2011-2017 yolu",
+   "alt": "Selimiye'den Afrodisias'a",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "o1",
+     "olay": "Evlere çatıdan girilen Neolitik yerleşim hangisidir?",
+     "soru": "",
+     "dogru": "Çatalhöyük",
      "yanlis": "Göbeklitepe",
-     "dogruSolda": false,
-     "tabela": "Nemrut Dağı",
-     "aciklama": "Adıyaman'daki Nemrut Dağı 1987'de listeye girdi. Gordion'da Frig kralı Midas'ın, Bin Tepe'de Lidya krallarının tümülüsleri vardır.",
-     "yanlisNeden": "Taş heykel tuzağı: Göbeklitepe'de taş dikilitaşlar vardır.",
+     "dogruSolda": true,
+     "tabela": "Çatalhöyük",
+     "aciklama": "Çatalhöyük'te evlere çatıdan girilirdi.",
+     "yanlisNeden": "Göbeklitepe tapınak alanıdır.",
      "anlat": [
-      "**Eser eser: ne, kim, neyle ünlü?**\n\n**Nemrut Dağı (1987):** **Kommagene Kralı I. Antiokhos**'un tümülüsü (yapay tepe mezar) ve dev taş heykelleri. Gün doğumu ve gün batımıyla ünlüdür.\n**Xanthos-Letoon (1988):** **Likya**'nın başkenti Xanthos ve kutsal alanı Letoon. Letoon'da Likçe, Yunanca ve Aramice yazılmış **üç dilli yazıt** bulundu."
+      "• **Selimiye** (Edirne, **2011**): Sinan'ın **ustalık eseri**; **II. Selim** için **1568-1575**; tek büyük kubbe.\n• **Çatalhöyük** (Konya, **2012**): **Neolitik**; evlere **çatıdan** girilirdi; duvar resimleri, ana tanrıça heykelcikleri.\n• **Bursa ve Cumalıkızık** (**2014**): **Osmanlı'nın doğuşu**; külliyeler, hanlar bölgesi, Cumalıkızık köyü.\n• **Bergama** (İzmir, **2014**): **Bergama Krallığı** başkenti; **parşömen**; Asklepion; **Zeus Sunağı bugün Berlin'de**.",
+      "• **Diyarbakır Kalesi ve Hevsel Bahçeleri** (**2015**): surlar ve Dicle vadisindeki bahçeler; **kültürel peyzaj**.\n• **Efes** (İzmir, **2015**): İyonya liman kenti; **Artemis Tapınağı** (yedi harikadan), **Celsus Kütüphanesi**, Meryem Ana Evi.\n• **Ani** (Kars, **2016**): \"**bin bir kilise**\" kenti; **Ebu'l-Menuçehr Camii** Anadolu'daki **ilk Türk camisi**.\n• **Afrodisias** (Aydın, **2017**): **Afrodit**'e adanmış; mermer ocakları ve **heykel okulu**."
      ]
     },
     {
-     "id": "q10",
-     "olay": "Likçe, Yunanca ve Aramice yazılmış üç dilli yazıtın bulunduğu UNESCO Dünya Mirası alanı hangisidir?",
-     "soru": "",
-     "dogru": "Xanthos-Letoon",
-     "yanlis": "Afrodisias",
-     "dogruSolda": false,
-     "tabela": "Xanthos-Letoon",
-     "aciklama": "Likya'nın başkenti Xanthos ve kutsal alanı Letoon birlikte 1988'de listeye girdi; üç dilli yazıt Letoon'da bulundu.",
-     "yanlisNeden": "Antik kent tuzağı: Afrodisias heykel okuluyla bilinir."
-    },
-    {
-     "id": "q11",
-     "olay": "Parşömenin geliştirildiği kent olarak bilinen ve sağlık merkezi Asklepion'u ile ünlü UNESCO Dünya Mirası alanı hangisidir?",
+     "id": "o2",
+     "olay": "Parşömenin geliştirildiği antik kent hangisidir?",
      "soru": "",
      "dogru": "Bergama",
-     "yanlis": "Sardes",
-     "dogruSolda": true,
+     "yanlis": "Efes",
+     "dogruSolda": false,
      "tabela": "Bergama",
-     "aciklama": "İzmir'deki Bergama 2014'te listeye girdi. Efes Artemis Tapınağı ve Celsus Kütüphanesi ile bilinir.",
-     "yanlisNeden": "\"İlk\" karıştırıldı: Sardes ilk parayla bilinir.",
-     "anlat": [
-      "**Eser eser: ne, kim, neyle ünlü?**\n\n**Hierapolis-Pamukkale (1988, karma):** Kalsiyum karbonatlı sıcak suların oluşturduğu beyaz **travertenler** ve üstündeki Hierapolis antik kenti.\n**Safranbolu (1994):** **Osmanlı kent dokusunu** en iyi koruyan yerlerden; ahşap konaklar, çarşı, kervansaray.\n**Truva (1998):** **Homeros'un İlyada'sındaki** Truva Savaşı'nın kenti; üst üste kurulmuş çok sayıda yerleşim katmanı; Truva atı.",
-      "**Eser eser: ne, kim, neyle ünlü?**\n\n**Selimiye Camii ve Külliyesi (2011):** **Mimar Sinan**'ın kendi deyişiyle **\"ustalık eseri\"**; **II. Selim** için **1568-1575** arasında yapıldı. Tek büyük kubbesiyle Osmanlı mimarisinin zirvesi.\n**Çatalhöyük (2012):** **Neolitik** döneme ait büyük yerleşim (Konya). Evlere çatıdan girilirdi; duvar resimleri ve ana tanrıça heykelcikleriyle bilinir.",
-      "**Eser eser: ne, kim, neyle ünlü?**\n\n**Bursa ve Cumalıkızık (2014):** **Osmanlı'nın doğuşu**; ilk başkentin külliyeleri, hanlar bölgesi ve kırsal yerleşim örneği Cumalıkızık köyü.\n**Bergama (2014):** **Bergama Krallığı**'nın başkenti; **parşömenin** geliştirildiği kent; Asklepion (sağlık merkezi) ve akropol. Zeus Sunağı bugün Berlin'dedir."
-     ]
+     "aciklama": "Parşömen Bergama'da geliştirildi.",
+     "yanlisNeden": "Efes Celsus Kütüphanesi'yle bilinir."
     },
     {
-     "id": "q09",
-     "olay": "Bilinen en eski anıtsal tapınak alanı olarak kabul edilen ve \"tarihin sıfır noktası\" olarak anılan UNESCO Dünya Mirası alanı hangisidir?",
+     "id": "o3",
+     "olay": "Zeus Sunağı bugün nerededir?",
+     "soru": "",
+     "dogru": "Berlin",
+     "yanlis": "Bergama",
+     "dogruSolda": true,
+     "tabela": "Berlin",
+     "aciklama": "Zeus Sunağı Berlin'dedir.",
+     "yanlisNeden": "Sunak Bergama'dan götürüldü."
+    },
+    {
+     "id": "o4",
+     "olay": "Celsus Kütüphanesi ve Artemis Tapınağı hangi alandadır?",
+     "soru": "",
+     "dogru": "Efes",
+     "yanlis": "Afrodisias",
+     "dogruSolda": false,
+     "tabela": "Efes",
+     "aciklama": "Bunlar Efes'tedir.",
+     "yanlisNeden": "Afrodisias heykel okuluyla ünlüdür."
+    },
+    {
+     "id": "o5",
+     "olay": "Anadolu'daki ilk Türk camisi sayılan Ebu'l-Menuçehr Camii nerededir?",
+     "soru": "",
+     "dogru": "Ani (Kars)",
+     "yanlis": "Diyarbakır",
+     "dogruSolda": true,
+     "tabela": "Ani (Kars)",
+     "aciklama": "Ebu'l-Menuçehr Ani'dedir.",
+     "yanlisNeden": "Diyarbakır'da sur ve bahçeler listededir."
+    },
+    {
+     "id": "o6",
+     "olay": "Heykel okuluyla ünlü, Afrodit'e adanmış kent hangisidir?",
+     "soru": "",
+     "dogru": "Afrodisias (Aydın)",
+     "yanlis": "Efes",
+     "dogruSolda": false,
+     "tabela": "Afrodisias (Aydın)",
+     "aciklama": "Afrodisias heykel okuludur.",
+     "yanlisNeden": "Efes İyon liman kentidir."
+    },
+    {
+     "id": "o7",
+     "olay": "\"Osmanlı'nın doğuşu\" adıyla listede olan alan hangisidir?",
+     "soru": "",
+     "dogru": "Bursa ve Cumalıkızık",
+     "yanlis": "Safranbolu",
+     "dogruSolda": true,
+     "tabela": "Bursa ve Cumalıkızık",
+     "aciklama": "Bursa ve Cumalıkızık 2014'te bu adla girdi.",
+     "yanlisNeden": "Safranbolu kent dokusudur."
+    },
+    {
+     "id": "o8",
+     "olay": "İki ayrı Dünya Mirası alanı olan il hangisidir?",
+     "soru": "",
+     "dogru": "İzmir (Bergama, Efes)",
+     "yanlis": "Konya",
+     "dogruSolda": false,
+     "tabela": "İzmir (Bergama, Efes)",
+     "aciklama": "İzmir'de Bergama ve Efes vardır.",
+     "yanlisNeden": "Konya'da Çatalhöyük var; hipostil camiler beş ili kapsar."
+    },
+    {
+     "id": "o9",
+     "olay": "Hevsel Bahçeleri hangi alanın parçasıdır?",
+     "soru": "",
+     "dogru": "Diyarbakır Kalesi",
+     "yanlis": "Hierapolis",
+     "dogruSolda": true,
+     "tabela": "Diyarbakır Kalesi",
+     "aciklama": "Hevsel Bahçeleri Diyarbakır'dadır.",
+     "yanlisNeden": "Hierapolis Pamukkale'dedir."
+    },
+    {
+     "id": "o10",
+     "olay": "Selimiye listeye hangi yılda girdi?",
+     "soru": "",
+     "dogru": "2011",
+     "yanlis": "2012",
+     "dogruSolda": true,
+     "tabela": "2011",
+     "aciklama": "Selimiye 2011'dir.",
+     "yanlisNeden": "2012 Çatalhöyük'tür."
+    },
+    {
+     "id": "o11",
+     "olay": "\"Bin bir kilise\" kenti diye anılan alan hangisidir?",
+     "soru": "",
+     "dogru": "Ani",
+     "yanlis": "Kapadokya",
+     "dogruSolda": false,
+     "tabela": "Ani",
+     "aciklama": "Ani bin bir kilise kentidir.",
+     "yanlisNeden": "Kapadokya kaya kiliseleriyle bilinir ama bu ad Ani'nindir."
+    },
+    {
+     "id": "o12",
+     "olay": "Selimiye kimin için, hangi yıllarda yapıldı?",
+     "soru": "",
+     "dogru": "II. Selim, 1568-1575",
+     "yanlis": "Kanuni, 1550-1557",
+     "dogruSolda": true,
+     "tabela": "II. Selim, 1568-1575",
+     "aciklama": "Selimiye II. Selim içindir.",
+     "yanlisNeden": "Kanuni için Süleymaniye yapıldı."
+    }
+   ]
+  },
+  {
+   "id": "son",
+   "ad": "Dünya Mirası 2018-2025 yolu",
+   "alt": "Göbeklitepe'den Sardes'e",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "s1",
+     "olay": "\"Tarihin sıfır noktası\" denen alan hangisidir?",
      "soru": "",
      "dogru": "Göbeklitepe",
      "yanlis": "Çatalhöyük",
      "dogruSolda": true,
      "tabela": "Göbeklitepe",
-     "aciklama": "Şanlıurfa'daki Göbeklitepe yaklaşık 12 bin yıllıktır. Çatalhöyük Neolitik bir yerleşimdir; Arslantepe devlet örgütlenmesinin ilk izlerini taşır.",
-     "yanlisNeden": "Eskilik tuzağı: Çatalhöyük çok eski bir yerleşimdir ama tapınak alanı değildir.",
+     "aciklama": "Göbeklitepe bilinen en eski tapınak alanıdır.",
+     "yanlisNeden": "Çatalhöyük Neolitik köy-kenttir.",
      "anlat": [
-      "**Eser eser: ne, kim, neyle ünlü?**\n\n**Diyarbakır Kalesi ve Hevsel Bahçeleri (2015):** Kent surları ile Dicle vadisindeki tarihî **bahçeler** birlikte bir kültürel peyzaj olarak listede.\n**Efes (2015):** İyonya'nın büyük liman kenti; **Artemis Tapınağı** (dünyanın yedi harikasından), **Celsus Kütüphanesi**, Meryem Ana Evi.\n**Ani (2016):** Kars'ta Orta Çağ kenti; \"bin bir kilise\" kenti diye anılır. Ebu'l-Menuçehr Camii **Anadolu'daki ilk Türk camisi** sayılır.",
-      "**Eser eser: ne, kim, neyle ünlü?**\n\n**Afrodisias (2017):** Tanrıça **Afrodit**'e adanmış kent (Aydın); mermer ocakları ve **heykel okulu** ile ünlüdür.\n**Göbeklitepe (2018):** Yaklaşık **12 bin yıllık**; T biçimli dikilitaşları olan **bilinen en eski anıtsal tapınak alanı**. \"Tarihin sıfır noktası\" denir.\n**Arslantepe (2021):** Malatya'da höyük; **devlet örgütlenmesinin ilk izleri** ve bilinen en eski kılıçlar burada bulundu."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Eser eser: ne, kim, neyle ünlü?",
-   "alt": "Dünya Mirasında \"en\"ler",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q03",
-     "olay": "Aşağıdaki UNESCO Dünya Mirası alanı - il eşleştirmelerinden hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Gordion - Eskişehir",
-     "yanlis": "Arslantepe - Malatya",
-     "dogruSolda": true,
-     "tabela": "Gordion - Eskişehir",
-     "aciklama": "Frig başkenti Gordion Ankara'nın Polatlı ilçesindedir. Eskişehir'den Sivrihisar Ulu Camii, ahşap hipostil camiler alanının bir parçası olarak listededir.",
-     "yanlisNeden": "Doğru bilgi: Arslantepe Malatya'dadır.",
-     "anlat": [
-      "**Eser eser: ne, kim, neyle ünlü?**\n\n**Gordion (2023):** **Frig** başkenti (Ankara, Polatlı); **Midas Tümülüsü** ve \"Gordion düğümü\" efsanesi.\n**Ahşap hipostil camiler (2023):** Ahşap direklerle taşınan düz tavanlı beş Orta Çağ camisi: **Afyonkarahisar Ulu Camii**, **Ankara Ahi Şerafettin (Arslanhane) Camii**, **Konya Beyşehir Eşrefoğlu Camii**, **Kastamonu Kasabaköy Mahmut Bey Camii**, **Eskişehir Sivrihisar Ulu Camii**."
+      "• **Göbeklitepe** (Şanlıurfa, **2018**): yaklaşık **12 bin yıllık**; **T biçimli** dikilitaşlar; **bilinen en eski anıtsal tapınak alanı**; \"**tarihin sıfır noktası**\".\n• **Arslantepe** (Malatya, **2021**): **devlet örgütlenmesinin ilk izleri**; **bilinen en eski kılıçlar**.\n• **Gordion** (Ankara Polatlı, **2023**): **Frig** başkenti; **Midas Tümülüsü**; Gordion düğümü.\n• **Ahşap hipostil camiler** (**2023**, beş il): **Afyonkarahisar Ulu**, **Ankara Ahi Şerafettin (Arslanhane)**, **Beyşehir Eşrefoğlu**, **Kastamonu Kasabaköy Mahmut Bey**, **Sivrihisar Ulu**.\n• **Sardes ve Bin Tepe** (Manisa, **2025**): **Lidya** başkenti; **parayı ilk basan** Lidyalılar; Pers **Kral Yolu**'nun başlangıcı; Bin Tepe kral tümülüsleri."
      ]
     },
     {
-     "id": "q14",
-     "olay": "2023 yılında \"Orta Çağ Anadolu'sunun ahşap hipostil camileri\" adıyla bir grup cami UNESCO Dünya Mirası Listesi'ne girmiştir.",
-     "soru": "Hangisi bu camiler arasında yer almaz?",
-     "dogru": "Selimiye Camii",
+     "id": "s2",
+     "olay": "Bilinen en eski kılıçların bulunduğu höyük hangisidir?",
+     "soru": "",
+     "dogru": "Arslantepe (Malatya)",
+     "yanlis": "Çatalhöyük",
+     "dogruSolda": false,
+     "tabela": "Arslantepe (Malatya)",
+     "aciklama": "En eski kılıçlar Arslantepe'dedir.",
+     "yanlisNeden": "Çatalhöyük'te kılıç bulunmadı."
+    },
+    {
+     "id": "s3",
+     "olay": "Midas Tümülüsü hangi alandadır?",
+     "soru": "",
+     "dogru": "Gordion",
+     "yanlis": "Sardes",
+     "dogruSolda": true,
+     "tabela": "Gordion",
+     "aciklama": "Midas Tümülüsü Gordion'dadır.",
+     "yanlisNeden": "Sardes Lidya'dır."
+    },
+    {
+     "id": "s4",
+     "olay": "Parayı ilk basan uygarlığın başkenti hangisidir?",
+     "soru": "",
+     "dogru": "Sardes",
+     "yanlis": "Gordion",
+     "dogruSolda": false,
+     "tabela": "Sardes",
+     "aciklama": "Lidya başkenti Sardes'tir.",
+     "yanlisNeden": "Gordion Frig başkentidir."
+    },
+    {
+     "id": "s5",
+     "olay": "Dünya Mirası Listesi'ne en son giren Türk alanı hangisidir?",
+     "soru": "",
+     "dogru": "Sardes ve Bin Tepe (2025)",
+     "yanlis": "Gordion (2023)",
+     "dogruSolda": true,
+     "tabela": "Sardes ve Bin Tepe (2025)",
+     "aciklama": "En son Sardes ve Bin Tepe girdi.",
+     "yanlisNeden": "Gordion 2023'tedir."
+    },
+    {
+     "id": "s6",
+     "olay": "Hangisi ahşap hipostil camiler arasında değildir?",
+     "soru": "",
+     "dogru": "Bursa Ulu Camii",
+     "yanlis": "Sivrihisar Ulu Camii",
+     "dogruSolda": false,
+     "tabela": "Bursa Ulu Camii",
+     "aciklama": "Bursa Ulu Camii çok kubbeli taş yapıdır.",
+     "yanlisNeden": "Sivrihisar Ulu Camii ahşap hipostildir."
+    },
+    {
+     "id": "s7",
+     "olay": "Ankara'daki ahşap hipostil cami hangisidir?",
+     "soru": "",
+     "dogru": "Ahi Şerafettin (Arslanhane) Camii",
+     "yanlis": "Hacı Bayram Camii",
+     "dogruSolda": true,
+     "tabela": "Ahi Şerafettin (Arslanhane)",
+     "aciklama": "Arslanhane Camii listededir.",
+     "yanlisNeden": "Hacı Bayram listede değildir."
+    },
+    {
+     "id": "s8",
+     "olay": "Kastamonu'daki ahşap hipostil cami hangisidir?",
+     "soru": "",
+     "dogru": "Kasabaköy Mahmut Bey Camii",
+     "yanlis": "Eşrefoğlu Camii",
+     "dogruSolda": false,
+     "tabela": "Kasabaköy Mahmut Bey Camii",
+     "aciklama": "Kastamonu'da Mahmut Bey Camii vardır.",
+     "yanlisNeden": "Eşrefoğlu Beyşehir'dedir."
+    },
+    {
+     "id": "s9",
+     "olay": "Arslantepe listeye hangi yılda girdi?",
+     "soru": "",
+     "dogru": "2021",
+     "yanlis": "2018",
+     "dogruSolda": true,
+     "tabela": "2021",
+     "aciklama": "Arslantepe 2021'dir.",
+     "yanlisNeden": "2018 Göbeklitepe'dir."
+    },
+    {
+     "id": "s10",
+     "olay": "Göbeklitepe yaklaşık kaç yıllıktır?",
+     "soru": "",
+     "dogru": "12 bin",
+     "yanlis": "9 bin",
+     "dogruSolda": true,
+     "tabela": "12 bin",
+     "aciklama": "Göbeklitepe yaklaşık 12 bin yıllıktır.",
+     "yanlisNeden": "9 bin yıl Çatalhöyük'e yakındır."
+    },
+    {
+     "id": "s11",
+     "olay": "Pers Kral Yolu'nun başlangıcı olan kent hangisidir?",
+     "soru": "",
+     "dogru": "Sardes",
+     "yanlis": "Hattuşa",
+     "dogruSolda": false,
+     "tabela": "Sardes",
+     "aciklama": "Kral Yolu Sardes'ten başlar.",
+     "yanlisNeden": "Hattuşa Hitit başkentidir."
+    },
+    {
+     "id": "s12",
+     "olay": "Afyonkarahisar'daki ahşap hipostil cami hangisidir?",
+     "soru": "",
+     "dogru": "Afyonkarahisar Ulu Camii",
      "yanlis": "Sivrihisar Ulu Camii",
      "dogruSolda": true,
-     "tabela": "Selimiye Camii",
-     "aciklama": "Ahşap hipostil camiler Afyonkarahisar Ulu, Ankara Ahi Şerafettin (Arslanhane), Beyşehir Eşrefoğlu, Kastamonu Kasabaköy Mahmut Bey ve Sivrihisar Ulu camileridir. Selimiye ayrı bir alan olarak 2011'de listeye girdi.",
-     "yanlisNeden": "Doğru bilgi: Sivrihisar Ulu Camii bu gruptadır."
-    },
-    {
-     "id": "q08",
-     "olay": "Aşağıdaki UNESCO Dünya Mirası alanı - uygarlık eşleştirmelerinden hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Sardes - Frigler",
-     "yanlis": "Gordion - Frigler",
-     "dogruSolda": false,
-     "tabela": "Sardes - Frigler",
-     "aciklama": "Sardes Lidya Krallığı'nın başkentidir; parayı ilk basan Lidyalılardır. Frig başkenti Gordion'dur.",
-     "yanlisNeden": "Doğru bilgi: Gordion Frig başkentidir.",
-     "anlat": [
-      "**Eser eser: ne, kim, neyle ünlü?**\n\n**Sardes ve Bin Tepe (2025):** **Lidya** başkenti (Manisa). **Parayı ilk basan** Lidyalılar; Pers **Kral Yolu**'nun başlangıcı. Bin Tepe, Lidya krallarının tümülüslerinin bulunduğu alandır."
-     ]
-    },
-    {
-     "id": "q02",
-     "olay": "UNESCO Dünya Mirası Listesi'ndeki alanlar kültürel, doğal ve karma olmak üzere üçe ayrılır.",
-     "soru": "Türkiye'nin bu listedeki karma (hem doğal hem kültürel) alanları hangisinde birlikte verilmiştir?",
-     "dogru": "Kapadokya ve Pamukkale",
-     "yanlis": "Nemrut ve Pamukkale",
-     "dogruSolda": true,
-     "tabela": "Kapadokya ve Pamukkale",
-     "aciklama": "Türkiye'nin karma alanları Göreme Millî Parkı ve Kapadokya ile Hierapolis-Pamukkale'dir; Türkiye'nin doğal alanı yoktur.",
-     "yanlisNeden": "Bir öğe değiştirildi: Nemrut kültürel alandır.",
-     "anlat": [
-      "**Dünya Mirasında \"en\"ler**\n\n• **İlk girenler**: **1985**: İstanbul, Kapadokya, Divriği\n• **En son giren**: **Sardes ve Bin Tepe** (Manisa, 2025)\n• **Karma alanlar**: **Kapadokya** ve **Pamukkale**\n• **Doğal alan**: **Yok**\n• **Listedeki en eski yapılar**: **Göbeklitepe**\n• **İki ayrı alanı olan il**: **İzmir** (Bergama, Efes)\n• **Mimar Sinan eseri olan alan**: **Selimiye** (Edirne)"
-     ]
-    },
-    {
-     "id": "q07",
-     "olay": "Mimar Sinan'ın \"ustalık eserim\" dediği ve UNESCO Dünya Mirası Listesi'nde yer alan yapı hangisidir?",
-     "soru": "",
-     "dogru": "Selimiye Camii ve Külliyesi",
-     "yanlis": "Edirne Üç Şerefeli Camii",
-     "dogruSolda": false,
-     "tabela": "Selimiye Camii ve Külliyesi",
-     "aciklama": "Selimiye (Edirne, 2011) Sinan'ın ustalık eseridir. Süleymaniye kalfalık, Şehzade çıraklık eseridir; Süleymaniye ayrıca İstanbul'un Tarihî Alanları içinde yer alır.",
-     "yanlisNeden": "Şehir tuzağı: Üç Şerefeli de Edirne'dedir ama Sinan'ın değildir."
-    },
-    {
-     "id": "q22",
-     "olay": "Dünya Mirası Listesi'nde iki ayrı alanı bulunan il hangisidir?",
-     "soru": "",
-     "dogru": "İzmir",
-     "yanlis": "Çorum",
-     "dogruSolda": true,
-     "tabela": "İzmir",
-     "aciklama": "İzmir'in listede iki alanı vardır: Bergama ve Efes."
-    },
-    {
-     "id": "q01",
-     "olay": "Türkiye'nin pek çok tarihî ve doğal alanı UNESCO Dünya Mirası Listesi'nde yer almaktadır.",
-     "soru": "Hangisi Türkiye'nin UNESCO Dünya Mirası Listesi'nde yer almaz?",
-     "dogru": "Sümela Manastırı",
-     "yanlis": "Safranbolu Şehri",
-     "dogruSolda": false,
-     "tabela": "Sümela Manastırı",
-     "aciklama": "Sümela Manastırı UNESCO'nun geçici (aday) listesindedir, asıl listede değildir. Ani (Kars), Afrodisias (Aydın), Arslantepe (Malatya) ve Safranbolu (Karabük) asıl listededir.",
-     "yanlisNeden": "Doğru bilgi: Safranbolu asıl listededir.",
-     "anlat": [
-      "**Dünya Mirasında \"en\"ler**\n\n• **Başkentler**: Hitit **Hattuşa**, Frig **Gordion**, Lidya **Sardes**, Likya **Xanthos**, Bergama Krallığı **Bergama**\nSakın düşme: Listede **olmayan** ama çeldirici yapılan yerler: **Sümela Manastırı, İshak Paşa Sarayı, Harran, Ahlat mezar taşları, Mardin, Zeugma, Karain Mağarası**. Bunlar **geçici (aday) listededir**. Türkiye'nin geçici listesinde 80 alan vardır."
-     ]
+     "tabela": "Afyonkarahisar Ulu Camii",
+     "aciklama": "Afyon'da Ulu Camii listededir.",
+     "yanlisNeden": "Sivrihisar Eskişehir'dedir."
     }
    ]
   },
   {
-   "id": "y4",
-   "ad": "4. Dünya Mirasında \"en\"ler",
-   "alt": "Somut Olmayan Kültürel Miras (32 unsur), Dünyadan UNESCO mirası",
+   "id": "en",
+   "ad": "Enler ve listede olmayanlar yolu",
+   "alt": "Başkentler, tuzak yerler",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q17",
-     "olay": "Hangisi UNESCO Somut Olmayan Kültürel Miras Listesi'nde yer alan unsurlarımızdan biri değildir?",
+     "id": "n1",
+     "olay": "Hangisi Dünya Mirası Listesi'nde değildir?",
      "soru": "",
-     "dogru": "Sümela Manastırı",
-     "yanlis": "Keşkek geleneği",
-     "dogruSolda": true,
-     "tabela": "Sümela Manastırı",
-     "aciklama": "Sümela bir yapıdır ve Dünya Mirası geçici listesindedir; somut olmayan listede değildir. Meddahlık, keşkek, Hıdrellez ve minyatür somut olmayan miras listesindedir.",
-     "yanlisNeden": "Doğru bilgi: Keşkek listededir."
-    },
-    {
-     "id": "q19",
-     "olay": "Hangisi Türkiye'nin UNESCO Dünya Mirası Listesi'nde yer almayıp geçici (aday) listede bulunan alanlardandır?",
-     "soru": "",
-     "dogru": "Sümela Manastırı",
-     "yanlis": "Safranbolu Şehri",
+     "dogru": "İshak Paşa Sarayı",
+     "yanlis": "Ani",
      "dogruSolda": false,
-     "tabela": "Sümela Manastırı",
-     "aciklama": "Sümela, İshak Paşa Sarayı, Harran, Zeugma gibi yerler geçici (aday) listededir; Dünya Mirası Listesi'nde değildir."
-    },
-    {
-     "id": "q15",
-     "olay": "Türkiye'nin UNESCO Somut Olmayan Kültürel Miras Listesi'ne 2025 yılında giren unsuru hangisidir?",
-     "soru": "",
-     "dogru": "Antep işi",
-     "yanlis": "Hüsn-i Hat",
-     "dogruSolda": false,
-     "tabela": "Antep işi",
-     "aciklama": "Gaziantep'e özgü Antep işi nakışı 2025'te listeye girdi. Türk kahvesi 2013, ebru 2014, okçuluk 2019, hüsn-i hat 2021'dedir.",
-     "yanlisNeden": "Yıl kaydırıldı: Hüsn-i hat 2021'dedir.",
+     "tabela": "İshak Paşa Sarayı",
+     "aciklama": "İshak Paşa Sarayı aday listededir.",
+     "yanlisNeden": "Ani 2016'da listeye girdi.",
      "anlat": [
-      "**Somut Olmayan Kültürel Miras (32 unsur)**\n\n• **Meddahlık, Mevlevi Sema Töreni**: **2008**\n• **Âşıklık geleneği, Karagöz**: **2009**\n• **Kırkpınar Yağlı Güreşleri, Geleneksel Sohbet Toplantıları, Alevi-Bektaşi Semahı**: **2010**\n• **Keşkek geleneği**: **2011**\n• **Mesir Macunu Festivali**: **2012**\n• **Türk kahvesi kültürü ve geleneği**: **2013**\n• **Ebru**: **2014**\n• **Geleneksel çini sanatı; yufka yapma ve paylaşma kültürü**: **2016**\n• **Hıdrellez bahar bayramı**: **2017**",
-      "**Somut Olmayan Kültürel Miras (32 unsur)**\n\n• **Dede Korkut mirası**: **2018**\n• **Geleneksel Türk okçuluğu**: **2019**\n• **Minyatür sanatı; mangala oyunu**: **2020**\n• **Hüsn-i Hat (hat sanatı)**: **2021**\n• **Nasreddin Hoca fıkra anlatma geleneği; çay kültürü; ipek böcekçiliği**: **2022**\n• **Tezhip; sedef kakmacılığı; balaban/mey; iftar gelenekleri**: **2023**\n• **Nevruz (2009'dan beri listede, 2024'te genişletildi); gayda/tulum**: **2024**",
-      "**Somut Olmayan Kültürel Miras (32 unsur)**\n\n• **Antep işi** (Gaziantep): **2025**\n**Acil koruma gerektiren liste:** **Islık dili** (2017), **Ahlat taş işçiliği** (2022), **zeytin yetiştiriciliği bilgisi** (2023).\nBak hocam: Somut olmayan mirasta ilk girenler **2008: Meddahlık ve Mevlevi Sema**; en son **2025: Antep işi**. Aralık 2026'daki UNESCO oturumunda **keçe yapımı, yoğurt, baklava ve mevsimlik hayvan göçü** dosyaları görüşülüyor; sınavdan önce sonucuna bak."
+      "• İlk girenler: **1985** (İstanbul, Kapadokya, Divriği) · En son: **Sardes ve Bin Tepe** (2025)\n• Karma: **Kapadokya, Pamukkale** · Doğal alan: **yok**\n• Listedeki en eski: **Göbeklitepe** · Sinan eseri: **Selimiye**\n• Başkentler: Hitit **Hattuşa**, Frig **Gordion**, Lidya **Sardes**, Likya **Xanthos**, Bergama Krallığı **Bergama**\n\n**Listede olmayan** ama çeldirici yapılan yerler: **Sümela Manastırı, İshak Paşa Sarayı, Harran, Ahlat mezar taşları, Mardin, Zeugma, Karain Mağarası**. Bunlar **geçici (aday) listededir**. Türkiye'nin geçici listesinde **80** alan vardır."
      ]
     },
     {
-     "id": "q16",
-     "olay": "UNESCO, yok olma tehlikesi taşıyan kültürel unsurları \"acilen korunması gereken somut olmayan kültürel miras\" listesine almaktadır.",
-     "soru": "Hangisi bu listedeki unsurlarımızdan biridir?",
+     "id": "n2",
+     "olay": "Hangisi Dünya Mirası Listesi'nde değildir?",
+     "soru": "",
+     "dogru": "Sümela Manastırı",
+     "yanlis": "Safranbolu",
+     "dogruSolda": true,
+     "tabela": "Sümela Manastırı",
+     "aciklama": "Sümela aday listededir.",
+     "yanlisNeden": "Safranbolu 1994'te girdi."
+    },
+    {
+     "id": "n3",
+     "olay": "Hangisi Dünya Mirası Listesi'ndedir?",
+     "soru": "",
+     "dogru": "Arslantepe",
+     "yanlis": "Zeugma",
+     "dogruSolda": false,
+     "tabela": "Arslantepe",
+     "aciklama": "Arslantepe 2021'de girdi.",
+     "yanlisNeden": "Zeugma aday listededir."
+    },
+    {
+     "id": "n4",
+     "olay": "Hangisi Dünya Mirası Listesi'ndedir?",
+     "soru": "",
+     "dogru": "Afrodisias",
+     "yanlis": "Harran",
+     "dogruSolda": true,
+     "tabela": "Afrodisias",
+     "aciklama": "Afrodisias 2017'de girdi.",
+     "yanlisNeden": "Harran aday listededir."
+    },
+    {
+     "id": "n5",
+     "olay": "Hangisi aday (geçici) listededir?",
+     "soru": "",
+     "dogru": "Karain Mağarası",
+     "yanlis": "Çatalhöyük",
+     "dogruSolda": false,
+     "tabela": "Karain Mağarası",
+     "aciklama": "Karain aday listededir.",
+     "yanlisNeden": "Çatalhöyük 2012'de girdi."
+    },
+    {
+     "id": "n6",
+     "olay": "Türkiye'nin geçici listesinde kaç alan vardır?",
+     "soru": "",
+     "dogru": "80",
+     "yanlis": "22",
+     "dogruSolda": true,
+     "tabela": "80",
+     "aciklama": "Geçici listede 80 alan vardır.",
+     "yanlisNeden": "22 asıl listedeki alan sayısıdır."
+    },
+    {
+     "id": "n7",
+     "olay": "Hangi başkent eşleştirmesi yanlıştır?",
+     "soru": "",
+     "dogru": "Likya - Gordion",
+     "yanlis": "Hitit - Hattuşa",
+     "dogruSolda": false,
+     "tabela": "Likya - Gordion",
+     "aciklama": "Likya başkenti Xanthos'tur; Gordion Frig'dir.",
+     "yanlisNeden": "Hitit-Hattuşa doğrudur."
+    },
+    {
+     "id": "n8",
+     "olay": "Hangisi Dünya Mirası Listesi'nde değildir?",
+     "soru": "",
+     "dogru": "Mardin",
+     "yanlis": "Diyarbakır Kalesi",
+     "dogruSolda": true,
+     "tabela": "Mardin",
+     "aciklama": "Mardin aday listededir.",
+     "yanlisNeden": "Diyarbakır Kalesi 2015'te girdi."
+    },
+    {
+     "id": "n9",
+     "olay": "Ahlat mezar taşları hangi listededir?",
+     "soru": "",
+     "dogru": "Aday listede (Dünya Mirası'nda değil)",
+     "yanlis": "Dünya Mirası Listesi'nde",
+     "dogruSolda": false,
+     "tabela": "Aday listede (Dünya",
+     "aciklama": "Ahlat mezar taşları aday listededir.",
+     "yanlisNeden": "Asıl listeye girmemiştir."
+    }
+   ]
+  },
+  {
+   "id": "somut",
+   "ad": "Somut olmayan miras 2008-2016 yolu",
+   "alt": "Meddahlıktan yufkaya",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "m1",
+     "olay": "Somut olmayan mirasa ilk giren unsurlar hangileridir?",
+     "soru": "",
+     "dogru": "Meddahlık ve Mevlevi Sema (2008)",
+     "yanlis": "Karagöz ve Âşıklık (2009)",
+     "dogruSolda": true,
+     "tabela": "Meddahlık ve Mevlevi Sema",
+     "aciklama": "İlk girenler 2008'de Meddahlık ve Sema'dır.",
+     "yanlisNeden": "Karagöz ve Âşıklık 2009'dadır.",
+     "anlat": [
+      "• **2008:** **Meddahlık**, **Mevlevi Sema Töreni**\n• **2009:** **Âşıklık geleneği**, **Karagöz**\n• **2010:** **Kırkpınar Yağlı Güreşleri**, **Geleneksel Sohbet Toplantıları**, **Alevi-Bektaşi Semahı**\n• **2011:** **Keşkek** geleneği\n• **2012:** **Mesir Macunu Festivali**\n• **2013:** **Türk kahvesi** kültürü ve geleneği\n• **2014:** **Ebru**\n• **2016:** **Geleneksel çini** sanatı; **yufka** yapma ve paylaşma kültürü"
+     ]
+    },
+    {
+     "id": "m2",
+     "olay": "Karagöz hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2009",
+     "yanlis": "2008",
+     "dogruSolda": false,
+     "tabela": "2009",
+     "aciklama": "Karagöz 2009'dadır.",
+     "yanlisNeden": "2008 Meddahlık ve Sema'dır."
+    },
+    {
+     "id": "m3",
+     "olay": "Kırkpınar Yağlı Güreşleri hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2010",
+     "yanlis": "2011",
+     "dogruSolda": true,
+     "tabela": "2010",
+     "aciklama": "Kırkpınar 2010'dadır.",
+     "yanlisNeden": "2011 Keşkek'tir."
+    },
+    {
+     "id": "m4",
+     "olay": "Keşkek geleneği hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2011",
+     "yanlis": "2012",
+     "dogruSolda": false,
+     "tabela": "2011",
+     "aciklama": "Keşkek 2011'dir.",
+     "yanlisNeden": "2012 Mesir Macunu'dur."
+    },
+    {
+     "id": "m5",
+     "olay": "Mesir Macunu Festivali hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2012",
+     "yanlis": "2013",
+     "dogruSolda": true,
+     "tabela": "2012",
+     "aciklama": "Mesir 2012'dir.",
+     "yanlisNeden": "2013 Türk kahvesidir."
+    },
+    {
+     "id": "m6",
+     "olay": "Türk kahvesi kültürü hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2013",
+     "yanlis": "2022",
+     "dogruSolda": false,
+     "tabela": "2013",
+     "aciklama": "Türk kahvesi 2013'tür.",
+     "yanlisNeden": "2022 çay kültürüdür."
+    },
+    {
+     "id": "m7",
+     "olay": "Ebru hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2014",
+     "yanlis": "2016",
+     "dogruSolda": true,
+     "tabela": "2014",
+     "aciklama": "Ebru 2014'tür.",
+     "yanlisNeden": "2016 çini ve yufkadır."
+    },
+    {
+     "id": "m8",
+     "olay": "2016'da listeye giren iki unsur hangileridir?",
+     "soru": "",
+     "dogru": "Geleneksel çini ve yufka kültürü",
+     "yanlis": "Ebru ve hat",
+     "dogruSolda": false,
+     "tabela": "Geleneksel çini ve yufka",
+     "aciklama": "2016'da çini ve yufka girdi.",
+     "yanlisNeden": "Ebru 2014, hat 2021'dir."
+    },
+    {
+     "id": "m9",
+     "olay": "Alevi-Bektaşi Semahı hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2010",
+     "yanlis": "2008",
+     "dogruSolda": true,
+     "tabela": "2010",
+     "aciklama": "Semah 2010'dadır.",
+     "yanlisNeden": "2008 Mevlevi Sema'dır."
+    },
+    {
+     "id": "m10",
+     "olay": "Geleneksel Sohbet Toplantıları hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2010",
+     "yanlis": "2009",
+     "dogruSolda": true,
+     "tabela": "2010",
+     "aciklama": "Sohbet Toplantıları 2010'dadır.",
+     "yanlisNeden": "2009 Âşıklık ve Karagöz'dür."
+    },
+    {
+     "id": "m11",
+     "olay": "Âşıklık geleneği hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2009",
+     "yanlis": "2010",
+     "dogruSolda": false,
+     "tabela": "2009",
+     "aciklama": "Âşıklık 2009'dadır.",
+     "yanlisNeden": "2010 Kırkpınar'dır."
+    }
+   ]
+  },
+  {
+   "id": "somut2",
+   "ad": "Somut olmayan miras 2017-2025 yolu",
+   "alt": "Hıdrellez'den Antep işine",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "m12",
+     "olay": "Hıdrellez hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2017",
+     "yanlis": "2018",
+     "dogruSolda": true,
+     "tabela": "2017",
+     "aciklama": "Hıdrellez 2017'dir.",
+     "yanlisNeden": "2018 Dede Korkut'tur.",
+     "anlat": [
+      "• **2017:** **Hıdrellez**\n• **2018:** **Dede Korkut** mirası\n• **2019:** **Geleneksel Türk okçuluğu**\n• **2020:** **Minyatür**; **mangala** oyunu\n• **2021:** **Hüsn-i Hat** (hat sanatı)\n• **2022:** **Nasreddin Hoca** fıkra anlatma; **çay kültürü**; **ipek böcekçiliği**\n• **2023:** **Tezhip**; **sedef kakmacılığı**; **balaban/mey**; **iftar** gelenekleri\n• **2024:** **Nevruz** (2009'dan beri listede, 2024'te genişletildi); **gayda/tulum**\n• **2025:** **Antep işi** (Gaziantep), en son giren",
+      "**Acil koruma gerektiren liste:** **Islık dili** (2017), **Ahlat taş işçiliği** (2022), **zeytin yetiştiriciliği bilgisi** (2023).\n\nAralık 2026 UNESCO oturumunda **keçe yapımı, yoğurt, baklava ve mevsimlik hayvan göçü** dosyaları görüşülüyor; sınavdan önce sonucuna bak."
+     ]
+    },
+    {
+     "id": "m13",
+     "olay": "Geleneksel Türk okçuluğu hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2019",
+     "yanlis": "2020",
+     "dogruSolda": false,
+     "tabela": "2019",
+     "aciklama": "Okçuluk 2019'dur.",
+     "yanlisNeden": "2020 minyatür ve mangaladır."
+    },
+    {
+     "id": "m14",
+     "olay": "Minyatür sanatı ve mangala oyunu hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2020",
+     "yanlis": "2021",
+     "dogruSolda": true,
+     "tabela": "2020",
+     "aciklama": "Minyatür ve mangala 2020'dir.",
+     "yanlisNeden": "2021 hat sanatıdır."
+    },
+    {
+     "id": "m15",
+     "olay": "Hat sanatı (Hüsn-i Hat) hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2021",
+     "yanlis": "2023",
+     "dogruSolda": false,
+     "tabela": "2021",
+     "aciklama": "Hat 2021'dir.",
+     "yanlisNeden": "2023 tezhiptir."
+    },
+    {
+     "id": "m16",
+     "olay": "Nasreddin Hoca fıkra anlatma geleneği hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2022",
+     "yanlis": "2018",
+     "dogruSolda": true,
+     "tabela": "2022",
+     "aciklama": "Nasreddin Hoca 2022'dir.",
+     "yanlisNeden": "2018 Dede Korkut'tur."
+    },
+    {
+     "id": "m17",
+     "olay": "Tezhip ve sedef kakmacılığı hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2023",
+     "yanlis": "2021",
+     "dogruSolda": false,
+     "tabela": "2023",
+     "aciklama": "Tezhip ve sedef 2023'tür.",
+     "yanlisNeden": "2021 hattır."
+    },
+    {
+     "id": "m18",
+     "olay": "Somut olmayan mirasa en son giren unsur hangisidir?",
+     "soru": "",
+     "dogru": "Antep işi (2025)",
+     "yanlis": "Nevruz",
+     "dogruSolda": true,
+     "tabela": "Antep işi (2025)",
+     "aciklama": "En son Antep işi girdi.",
+     "yanlisNeden": "Nevruz 2009'dan beri listede, 2024'te genişletildi."
+    },
+    {
+     "id": "m19",
+     "olay": "Hangisi acil koruma gerektiren listededir?",
+     "soru": "",
      "dogru": "Islık dili",
      "yanlis": "Karagöz",
-     "dogruSolda": true,
+     "dogruSolda": false,
      "tabela": "Islık dili",
-     "aciklama": "Islık dili (2017), Ahlat taş işçiliği (2022) ve zeytin yetiştiriciliği bilgisi (2023) acil koruma listesindedir. Diğerleri temsilî listededir.",
-     "yanlisNeden": "Liste karıştırıldı: Karagöz temsilî listededir."
+     "aciklama": "Islık dili acil koruma listesindedir (2017).",
+     "yanlisNeden": "Karagöz olağan listededir."
     },
     {
-     "id": "q21",
-     "olay": "Türkiye'den UNESCO Somut Olmayan Kültürel Miras listesine ilk giren unsurlar hangisidir?",
+     "id": "m20",
+     "olay": "Ahlat taş işçiliği hangi listededir?",
      "soru": "",
-     "dogru": "Meddahlık ve Mevlevi Sema Töreni",
-     "yanlis": "Âşıklık geleneği ve Kırkpınar",
-     "dogruSolda": true,
-     "tabela": "Somut Olmayan Kültürel Miras",
-     "aciklama": "İlk girenler 2008'de Meddahlık ve Mevlevi Sema Töreni'dir; en son giren 2025'te Antep işidir."
+     "dogru": "Acil koruma gerektiren liste (2022)",
+     "yanlis": "Dünya Mirası Listesi",
+     "dogruSolda": false,
+     "tabela": "Acil koruma gerektiren",
+     "aciklama": "Taş işçiliği acil koruma listesindedir.",
+     "yanlisNeden": "Ahlat mezar taşları Dünya Mirası'nda değil, aday listededir."
     },
     {
-     "id": "q18",
-     "olay": "Peru'daki Machu Picchu ile Ürdün'deki Petra aşağıdaki listelerden hangisinde yer alır?",
+     "id": "m21",
+     "olay": "Zeytin yetiştiriciliği bilgisi hangi listededir?",
      "soru": "",
-     "dogru": "UNESCO Dünya Mirası Listesi",
-     "yanlis": "UNESCO geçici listesi",
+     "dogru": "Acil koruma gerektiren liste (2023)",
+     "yanlis": "Olağan liste (2016)",
      "dogruSolda": true,
-     "tabela": "UNESCO Dünya Mirası Listesi",
-     "aciklama": "Machu Picchu, Petra, Taç Mahal ve Çin Seddi UNESCO Dünya Mirası Listesi'ndedir. Antik yedi harikadan günümüze yalnız Giza piramitleri ulaşmıştır.",
-     "yanlisNeden": "Liste karıştırıldı: Geçici liste aday alanlardır.",
-     "anlat": [
-      "**Dünyadan UNESCO mirası**\n\n• **Machu Picchu**: **Peru**\n• **Taç Mahal**: **Hindistan**\n• **Çin Seddi**: **Çin**\n• **Petra**: **Ürdün**\n• **Angkor**: **Kamboçya**\n• **Giza piramitleri**: **Mısır**\n• **Akropolis**: **Yunanistan**\n• **Pompei**: **İtalya**\n• **Stonehenge**: **İngiltere**\n• **Paskalya Adası (Rapa Nui)**: **Şili**\nUNESCO'nun merkezi **Paris**'tir."
-     ]
+     "tabela": "Acil koruma gerektiren",
+     "aciklama": "Zeytin bilgisi acil korumadadır.",
+     "yanlisNeden": "2016 çini ve yufkadır."
+    },
+    {
+     "id": "m22",
+     "olay": "Çay kültürü ve ipek böcekçiliği hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2022",
+     "yanlis": "2013",
+     "dogruSolda": false,
+     "tabela": "2022",
+     "aciklama": "Çay ve ipek böcekçiliği 2022'dir.",
+     "yanlisNeden": "2013 Türk kahvesidir."
+    },
+    {
+     "id": "m23",
+     "olay": "Balaban/mey ve iftar gelenekleri hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2023",
+     "yanlis": "2024",
+     "dogruSolda": true,
+     "tabela": "2023",
+     "aciklama": "Balaban ve iftar 2023'tür.",
+     "yanlisNeden": "2024 Nevruz ve gaydadır."
+    },
+    {
+     "id": "m24",
+     "olay": "Gayda/tulum hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2024",
+     "yanlis": "2025",
+     "dogruSolda": false,
+     "tabela": "2024",
+     "aciklama": "Gayda/tulum 2024'tür.",
+     "yanlisNeden": "2025 Antep işidir."
+    },
+    {
+     "id": "m25",
+     "olay": "Nevruz listeye ilk hangi yılda girdi?",
+     "soru": "",
+     "dogru": "2009",
+     "yanlis": "2024",
+     "dogruSolda": true,
+     "tabela": "2009",
+     "aciklama": "Nevruz 2009'dan beri listede.",
+     "yanlisNeden": "2024'te yalnız genişletildi."
+    },
+    {
+     "id": "m26",
+     "olay": "Aralık 2026 oturumunda görüşülen Türk dosyalarından biri hangisidir?",
+     "soru": "",
+     "dogru": "Baklava",
+     "yanlis": "Antep işi",
+     "dogruSolda": false,
+     "tabela": "Baklava",
+     "aciklama": "Baklava, yoğurt, keçe ve mevsimlik göç dosyaları görüşülüyor.",
+     "yanlisNeden": "Antep işi 2025'te zaten girdi."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Bir öğretmen öğrencilerini İzmir'deki iki Dünya Mirası alanına götürecek.",
+   "soru": "Hangileridir?",
+   "dogru": "Bergama ve Efes",
+   "yanlis": "Efes ve Afrodisias",
+   "dogruSolda": true,
+   "tabela": "Bergama ve Efes",
+   "aciklama": "İzmir'de Bergama ve Efes vardır.",
+   "yanlisNeden": "Afrodisias Aydın'dadır."
+  },
+  {
+   "id": "e2",
+   "olay": "Bir gezi Frig, Lidya ve Hitit başkentlerini dolaşıyor.",
+   "soru": "Sırasıyla hangileridir?",
+   "dogru": "Gordion, Sardes, Hattuşa",
+   "yanlis": "Sardes, Gordion, Xanthos",
+   "dogruSolda": false,
+   "tabela": "Gordion, Sardes, Hattuşa",
+   "aciklama": "Frig Gordion, Lidya Sardes, Hitit Hattuşa.",
+   "yanlisNeden": "Xanthos Likya'dır."
+  },
+  {
+   "id": "e3",
+   "olay": "Hangisi somut olmayan miras değil, Dünya Mirası'dır?",
+   "soru": "",
+   "dogru": "Safranbolu",
+   "yanlis": "Ebru",
+   "dogruSolda": true,
+   "tabela": "Safranbolu",
+   "aciklama": "Safranbolu yerdir, Dünya Mirası'dır.",
+   "yanlisNeden": "Ebru bir sanat, somut olmayan mirastır."
+  },
+  {
+   "id": "e4",
+   "olay": "Travertenleriyle ünlü karma alan hangisidir?",
+   "soru": "",
+   "dogru": "Hierapolis-Pamukkale",
+   "yanlis": "Kapadokya",
+   "dogruSolda": false,
+   "tabela": "Hierapolis-Pamukkale",
+   "aciklama": "Travertenler Pamukkale'dedir.",
+   "yanlisNeden": "Kapadokya peri bacalarıdır."
+  },
+  {
+   "id": "e5",
+   "olay": "Dünya Mirası'ndaki Mimar Sinan eseri hangisidir?",
+   "soru": "",
+   "dogru": "Selimiye",
+   "yanlis": "Süleymaniye",
+   "dogruSolda": true,
+   "tabela": "Selimiye",
+   "aciklama": "Ayrı alan olarak Selimiye listededir.",
+   "yanlisNeden": "Süleymaniye İstanbul'un tarihî alanlarının parçasıdır; ayrı alan değildir."
+  },
+  {
+   "id": "e6",
+   "olay": "Hangisi aynı yılda listeye girmiştir?",
+   "soru": "",
+   "dogru": "Bergama ve Bursa-Cumalıkızık (2014)",
+   "yanlis": "Efes ve Ani",
+   "dogruSolda": false,
+   "tabela": "Bergama",
+   "aciklama": "Bergama ve Bursa 2014'tedir.",
+   "yanlisNeden": "Efes 2015, Ani 2016'dır."
+  }
+ ]
 }

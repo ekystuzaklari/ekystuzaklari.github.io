@@ -1,378 +1,649 @@
 {
  "konu": "gk-b15",
  "ad": "Osmanlı Devleti: Duraklama, Gerileme ve Dağılma",
- "alt": "12 anlatım, 29 çatal.",
+ "alt": "Osmanlı duraklama, gerileme ve dağılma dönemleri; antlaşmalar, ıslahatlar, Tanzimat, Meşrutiyet, eğitimde ilkler.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Duraklama Dönemi (17. Yüzyıl)",
-   "alt": "Gerileme Dönemi (18. Yüzyıl)",
+   "id": "kisa",
+   "ad": "Kısa yol: kayıp ve yenileşme",
+   "alt": "Üç dönem",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "1606 yılında imzalanan bir antlaşmayla Avusturya arşidükü protokolde Osmanlı padişahına eşit sayılmış, Osmanlı'nın Batı karşısındaki üstünlüğü sarsılmaya başlamıştır.",
-     "soru": "Bu antlaşma hangisidir?",
-     "dogru": "Zitvatorok",
-     "yanlis": "Karlofça",
+     "id": "k1",
+     "olay": "Osmanlı'da duraklama dönemi hangi yüzyıldır?",
+     "soru": "",
+     "dogru": "17. yüzyıl",
+     "yanlis": "18. yüzyıl",
      "dogruSolda": true,
-     "tabela": "Zitvatorok",
-     "aciklama": "1606 Zitvatorok Antlaşması ile Avusturya arşidükü protokolde Osmanlı padişahına eşit sayıldı.",
-     "yanlisNeden": "Karlofça 1699 ilk büyük toprak kaybıdır.",
+     "tabela": "17. yüzyıl",
+     "aciklama": "Duraklama 17. yüzyıldır.",
+     "yanlisNeden": "18. yüzyıl gerilemedir.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Osmanlı duraklama ve gerilemede toprak kaybetti; dağılma döneminde Tanzimat ve Meşrutiyet'le yenileşmeye çalıştı.",
-      "**Duraklama Dönemi (17. Yüzyıl)**\n\n• **Zitvatorok Antlaşması (1606):** Avusturya ile; Avusturya arşidükü **Osmanlı padişahıyla eşit** sayıldı. Osmanlı'nın Batı karşısındaki üstünlüğünün sarsılmasının ilk işareti.\n• **Kasr-ı Şirin Antlaşması (1639):** İran ile; **bugünkü Türkiye-İran sınırının** büyük ölçüde temeli."
+      "Osmanlı **duraklama** (17. yy) ve **gerilemede** (18. yy) toprak kaybetti; **dağılma** döneminde (19. yy) **Tanzimat** ve **Meşrutiyet**'le yenileşmeye çalıştı."
      ]
     },
     {
-     "id": "q21",
-     "olay": "Bugünkü Türkiye-İran sınırının büyük ölçüde temelini oluşturan antlaşma hangisidir?",
+     "id": "k2",
+     "olay": "Tanzimat ve Meşrutiyet hangi dönemde ilan edildi?",
      "soru": "",
-     "dogru": "Kasr-ı Şirin",
-     "yanlis": "Zitvatorok",
+     "dogru": "Dağılma (19. yy)",
+     "yanlis": "Gerileme (18. yy)",
      "dogruSolda": false,
-     "tabela": "Kasr-ı Şirin",
-     "aciklama": "Kasr-ı Şirin 1639'da İran ile imzalandı."
-    },
+     "tabela": "Dağılma (19. yy)",
+     "aciklama": "Tanzimat ve Meşrutiyet 19. yüzyılda, dağılma dönemindedir.",
+     "yanlisNeden": "18. yüzyıl gerilemedir."
+    }
+   ]
+  },
+  {
+   "id": "duraklama",
+   "ad": "Duraklama yolu",
+   "alt": "Zitvatorok'tan II. Viyana'ya",
+   "varis": "Okul",
+   "duraklar": [
     {
-     "id": "q25",
+     "id": "d1",
      "olay": "Avusturya arşidükünün Osmanlı padişahıyla eşit sayıldığı antlaşma hangisidir?",
      "soru": "",
-     "dogru": "Zitvatorok Antlaşması",
-     "yanlis": "Pasarofça Antlaşması",
-     "dogruSolda": true,
-     "tabela": "Zitvatorok Antlaşması",
-     "aciklama": "1606 Zitvatorok Antlaşması ile Avusturya arşidükü padişahla eşit sayıldı."
-    },
-    {
-     "id": "q02",
-     "olay": "Osmanlı Devleti'nin ilk büyük toprak kaybını yaşadığı antlaşma hangisidir?",
-     "soru": "",
-     "dogru": "Karlofça",
-     "yanlis": "Belgrat",
+     "dogru": "Zitvatorok (1606)",
+     "yanlis": "Karlofça (1699)",
      "dogruSolda": false,
-     "tabela": "Karlofça",
-     "aciklama": "1699 Karlofça Antlaşması ile Osmanlı ilk büyük toprak kaybını yaşadı ve gerileme dönemi başladı.",
-     "yanlisNeden": "Belgrad 1739'da Osmanlı lehine bir antlaşmadır.",
+     "tabela": "Zitvatorok (1606)",
+     "aciklama": "Zitvatorok'ta eşitlik kabul edildi.",
+     "yanlisNeden": "Karlofça ilk büyük toprak kaybıdır.",
      "anlat": [
-      "**Duraklama Dönemi (17. Yüzyıl)**\n\n• **Islahatçılar:** Kuyucu Murat Paşa, **Genç Osman** (Yeniçeri Ocağı'nı kaldırma girişimi), **IV. Murat**, **Köprülü Mehmet Paşa**. Islahatlar **baskı ve şiddete** dayalıydı, kalıcı olmadı.\n• **II. Viyana Kuşatması (1683):** Merzifonlu Kara Mustafa Paşa; başarısızlık → **Kutsal İttifak** savaşları.",
-      "**Gerileme Dönemi (18. Yüzyıl)**\n\n• **Karlofça (1699)**: **Osmanlı'nın ilk büyük toprak kaybı**; Macaristan Avusturya'ya; duraklamanın sonu, gerilemenin başı\n• **Pasarofça (1718)**: **Lale Devri**'nin başlangıcı (1718–1730); Batı'ya yönelme; **ilk Türk matbaası (İbrahim Müteferrika, 1727)**; ilk geçici elçilikler\n• **Belgrat (1739)**: Fransa'nın arabuluculuğuyla; **\"Osmanlı'nın son kazançlı antlaşması\"**; Fransa'ya kapitülasyonların sürekli verilmesi (1740)"
+      "• **Zitvatorok (1606):** Avusturya ile; Avusturya arşidükü **Osmanlı padişahıyla eşit** sayıldı. Osmanlı'nın Batı karşısındaki üstünlüğünün sarsılmasının **ilk işareti**.\n• **Kasr-ı Şirin (1639):** **İran** ile; **bugünkü Türkiye-İran sınırının** büyük ölçüde temeli.\n• **Islahatçılar:** Kuyucu Murat Paşa, **Genç Osman** (Yeniçeri Ocağı'nı kaldırma girişimi), **IV. Murat**, **Köprülü Mehmet Paşa**. Islahatlar **baskı ve şiddete** dayalıydı, **kalıcı olmadı**.\n• **II. Viyana Kuşatması (1683):** **Merzifonlu Kara Mustafa Paşa**; başarısızlık → **Kutsal İttifak** savaşları."
      ]
     },
     {
-     "id": "q07",
-     "olay": "Osmanlı Devleti'nde barışçı bir dış politikanın izlendiği, Batı ile kültürel ilişkilerin geliştiği Lale Devri aşağıdaki antlaşmalardan hangisinin ardından başlamıştır?",
+     "id": "d2",
+     "olay": "Bugünkü Türkiye-İran sınırının temelini oluşturan antlaşma hangisidir?",
      "soru": "",
-     "dogru": "Pasarofça",
-     "yanlis": "Karlofça",
-     "dogruSolda": false,
-     "tabela": "Pasarofça",
-     "aciklama": "1718 Pasarofça Antlaşması'nın ardından barış ortamında Lale Devri başladı.",
-     "yanlisNeden": "Karlofça 1699'dur."
+     "dogru": "Kasr-ı Şirin (1639)",
+     "yanlis": "Zitvatorok",
+     "dogruSolda": true,
+     "tabela": "Kasr-ı Şirin (1639)",
+     "aciklama": "Kasr-ı Şirin İran'la yapıldı.",
+     "yanlisNeden": "Zitvatorok Avusturya iledir."
     },
     {
-     "id": "q11",
-     "olay": "İlk Türk matbaasının kurulduğu dönem ve kurucusu hangisinde doğru olarak verilmiştir?",
+     "id": "d3",
+     "olay": "Yeniçeri Ocağı'nı kaldırmayı ilk deneyen padişah kimdir?",
      "soru": "",
-     "dogru": "Lale Devri, İbrahim Müteferrika",
-     "yanlis": "II. Mahmut dönemi, Takvim-i Vekayi",
+     "dogru": "Genç Osman",
+     "yanlis": "II. Mahmut",
      "dogruSolda": false,
-     "tabela": "Gerileme Dönemi (18. Yüzyıl)",
-     "aciklama": "İbrahim Müteferrika ilk Türk matbaasını 1727'de, Lale Devri'nde kurdu.",
-     "yanlisNeden": "Takvim-i Vekayi ilk resmî gazetedir."
+     "tabela": "Genç Osman",
+     "aciklama": "Genç Osman ilk girişimi yaptı.",
+     "yanlisNeden": "II. Mahmut 1826'da ocağı kaldırdı."
     },
     {
-     "id": "q13",
-     "olay": "Aşağıdaki antlaşmalardan hangisiyle Osmanlı Devleti ilk büyük toprak kaybını yaşamıştır?",
+     "id": "d4",
+     "olay": "Duraklama dönemi ıslahatlarının kalıcı olmamasının nedeni nedir?",
      "soru": "",
-     "dogru": "Karlofça (1699)",
-     "yanlis": "Belgrat (1739)",
+     "dogru": "Baskı ve şiddete dayanması",
+     "yanlis": "Batı'yı örnek alması",
+     "dogruSolda": true,
+     "tabela": "Baskı ve şiddete dayanması",
+     "aciklama": "Islahatlar baskıyla yapıldı; kişiye bağlı kaldı.",
+     "yanlisNeden": "Duraklama ıslahatları Batı'yı örnek almadı."
+    },
+    {
+     "id": "d5",
+     "olay": "II. Viyana Kuşatması'nı kim yönetti?",
+     "soru": "",
+     "dogru": "Merzifonlu Kara Mustafa Paşa",
+     "yanlis": "Köprülü Mehmet Paşa",
      "dogruSolda": false,
-     "tabela": "Karlofça (1699)",
-     "aciklama": "Küçük Kaynarca ilk Müslüman toprağın kaybıdır; ilk büyük toprak kaybı Karlofça'dır.",
-     "yanlisNeden": "\"Son\" karıştırıldı: Belgrat son kazançlı antlaşmadır."
+     "tabela": "Merzifonlu Kara Mustafa Paşa",
+     "aciklama": "II. Viyana'yı Merzifonlu yönetti (1683).",
+     "yanlisNeden": "Köprülü Mehmet Paşa ıslahatçıdır."
+    },
+    {
+     "id": "d6",
+     "olay": "II. Viyana Kuşatması'nın başarısızlığından sonra ne başladı?",
+     "soru": "",
+     "dogru": "Kutsal İttifak savaşları",
+     "yanlis": "Lale Devri",
+     "dogruSolda": true,
+     "tabela": "Kutsal İttifak savaşları",
+     "aciklama": "Başarısızlık Kutsal İttifak savaşlarını başlattı.",
+     "yanlisNeden": "Lale Devri 1718'de başladı."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Gerileme Dönemi (18. Yüzyıl)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "gerileme",
+   "ad": "Gerileme yolu",
+   "alt": "Karlofça'dan Yaş'a",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q14",
-     "olay": "Osmanlı Devleti'nin son kazançlı antlaşması olarak kabul edilen antlaşma hangisidir?",
+     "id": "g1",
+     "olay": "Osmanlı'nın ilk büyük toprak kaybı hangi antlaşmayladır?",
+     "soru": "",
+     "dogru": "Karlofça (1699)",
+     "yanlis": "Küçük Kaynarca (1774)",
+     "dogruSolda": true,
+     "tabela": "Karlofça (1699)",
+     "aciklama": "İlk büyük toprak kaybı Karlofça'dır.",
+     "yanlisNeden": "Küçük Kaynarca ilk Müslüman toprak kaybıdır.",
+     "anlat": [
+      "• **Karlofça (1699):** **ilk büyük toprak kaybı**; **Macaristan** Avusturya'ya; duraklamanın sonu, gerilemenin başı.\n• **Pasarofça (1718):** **Lale Devri**'nin başlangıcı (1718-1730); Batı'ya yönelme; **ilk Türk matbaası (İbrahim Müteferrika, 1727)**; ilk **geçici** elçilikler.\n• **Belgrat (1739):** **Fransa**'nın arabuluculuğuyla; \"**son kazançlı antlaşma**\"; Fransa'ya kapitülasyonların **sürekli** verilmesi (1740).",
+      "• **Küçük Kaynarca (1774):** Rusya ile; **Kırım'a bağımsızlık** (1783'te Rusya ilhak etti); Rusya'ya **Ortodoksları koruma** hakkı; **ilk kez savaş tazminatı**; **Müslüman nüfusun** yaşadığı bir toprağı **ilk kez** kaybetmek.\n• **Yaş (1792):** Kırım'ın Rusya'ya ait olduğu tanındı.\n• **III. Selim - Nizam-ı Cedit (1793):** Batı tarzı yeni ordu; **Kabakçı Mustafa İsyanı** ile kaldırıldı. **Mühendishane-i Berr-i Hümayun (1795)**; ilk **daimi** elçilikler."
+     ]
+    },
+    {
+     "id": "g2",
+     "olay": "Karlofça Antlaşması'yla Macaristan kime geçti?",
+     "soru": "",
+     "dogru": "Avusturya",
+     "yanlis": "Rusya",
+     "dogruSolda": false,
+     "tabela": "Avusturya",
+     "aciklama": "Macaristan Avusturya'ya geçti.",
+     "yanlisNeden": "Rusya Küçük Kaynarca'nın tarafıdır."
+    },
+    {
+     "id": "g3",
+     "olay": "Lale Devri hangi antlaşmayla başladı?",
+     "soru": "",
+     "dogru": "Pasarofça (1718)",
+     "yanlis": "Belgrat (1739)",
+     "dogruSolda": true,
+     "tabela": "Pasarofça (1718)",
+     "aciklama": "Lale Devri Pasarofça'yla başladı.",
+     "yanlisNeden": "Belgrat son kazançlı antlaşmadır."
+    },
+    {
+     "id": "g4",
+     "olay": "İlk Türk matbaasını kim, hangi yılda kurdu?",
+     "soru": "",
+     "dogru": "İbrahim Müteferrika, 1727",
+     "yanlis": "Şinasi, 1860",
+     "dogruSolda": false,
+     "tabela": "İbrahim Müteferrika, 1727",
+     "aciklama": "İlk Türk matbaası Müteferrika'nındır (1727).",
+     "yanlisNeden": "Şinasi gazeteci ve yazardır."
+    },
+    {
+     "id": "g5",
+     "olay": "Osmanlı'nın \"son kazançlı antlaşması\" hangisidir?",
      "soru": "",
      "dogru": "Belgrat (1739)",
-     "yanlis": "Prut (1711)",
-     "dogruSolda": true,
-     "tabela": "Belgrat (1739)",
-     "aciklama": "Prut da kazançlıdır ama son değildir; son kazançlı antlaşma Belgrat'tır.",
-     "yanlisNeden": "Kazançlı ama son değil: Prut da kazançlıdır; en çok düşülen şık budur."
-    },
-    {
-     "id": "q19",
-     "olay": "Lale Devri'nin başlangıcı kabul edilen antlaşma hangisidir?",
-     "soru": "",
-     "dogru": "Pasarofça",
-     "yanlis": "Karlofça",
-     "dogruSolda": true,
-     "tabela": "Pasarofça",
-     "aciklama": "Lale Devri Pasarofça (1718) ile başlar; ilk Türk matbaası bu dönemdedir (1727)."
-    },
-    {
-     "id": "q20",
-     "olay": "I. Kırım'a bağımsızlık verilmiştir.\nII. Osmanlı Devleti ilk kez savaş tazminatı ödemiştir.\nIII. Osmanlı Devleti'nin son kazançlı antlaşmasıdır.",
-     "soru": "Küçük Kaynarca Antlaşması ile ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": false,
-     "tabela": "Gerileme Dönemi (18. Yüzyıl)",
-     "aciklama": "Son kazançlı antlaşma Belgrat'tır (1739)."
-    },
-    {
-     "id": "q27",
-     "olay": "Osmanlı Devleti'nin ilk kez büyük toprak kaybettiği antlaşma hangisidir?",
-     "soru": "",
-     "dogru": "Karlofça (1699)",
      "yanlis": "Pasarofça (1718)",
      "dogruSolda": true,
-     "tabela": "Karlofça (1699)",
-     "aciklama": "1699 Karlofça Antlaşması ile Osmanlı Devleti ilk kez büyük toprak kaybetti."
+     "tabela": "Belgrat (1739)",
+     "aciklama": "Belgrat son kazançlı antlaşmadır.",
+     "yanlisNeden": "Pasarofça toprak kaybıdır."
     },
     {
-     "id": "q28",
-     "olay": "Lale Devri hangi olayla sona ermiştir?",
+     "id": "g6",
+     "olay": "Belgrat Antlaşması'nda kimin arabuluculuğu vardı?",
      "soru": "",
-     "dogru": "Patrona Halil İsyanı",
-     "yanlis": "Kabakçı Mustafa İsyanı",
-     "dogruSolda": true,
-     "tabela": "Patrona Halil İsyanı",
-     "aciklama": "Lale Devri 1730 Patrona Halil İsyanı ile sona erdi."
+     "dogru": "Fransa",
+     "yanlis": "İngiltere",
+     "dogruSolda": false,
+     "tabela": "Fransa",
+     "aciklama": "Fransa arabulucu oldu.",
+     "yanlisNeden": "İngiltere arabulucu değildir."
     },
     {
-     "id": "q17",
-     "olay": "Osmanlı Devleti'nin ilk kez savaş tazminatı ödediği ve Müslüman nüfusun yaşadığı bir toprağı ilk kez kaybettiği antlaşma hangisidir?",
+     "id": "g7",
+     "olay": "Fransa'ya kapitülasyonların sürekli verilmesi hangi yıldadır?",
+     "soru": "",
+     "dogru": "1740",
+     "yanlis": "1774",
+     "dogruSolda": true,
+     "tabela": "1740",
+     "aciklama": "Kapitülasyonlar 1740'ta sürekli hâle geldi.",
+     "yanlisNeden": "1774 Küçük Kaynarca'dır."
+    },
+    {
+     "id": "g8",
+     "olay": "Osmanlı'nın ilk kez savaş tazminatı ödediği antlaşma hangisidir?",
+     "soru": "",
+     "dogru": "Küçük Kaynarca (1774)",
+     "yanlis": "Karlofça",
+     "dogruSolda": false,
+     "tabela": "Küçük Kaynarca (1774)",
+     "aciklama": "İlk savaş tazminatı Küçük Kaynarca'dadır.",
+     "yanlisNeden": "Karlofça'da tazminat yoktu."
+    },
+    {
+     "id": "g9",
+     "olay": "Rusya'ya Osmanlı'daki Ortodoksları koruma hakkı veren antlaşma hangisidir?",
      "soru": "",
      "dogru": "Küçük Kaynarca",
-     "yanlis": "Pasarofça",
+     "yanlis": "Yaş",
+     "dogruSolda": true,
+     "tabela": "Küçük Kaynarca",
+     "aciklama": "Ortodoksları koruma hakkı Küçük Kaynarca'dadır.",
+     "yanlisNeden": "Yaş Kırım'ın Rusya'ya ait olduğunu tanıdı."
+    },
+    {
+     "id": "g10",
+     "olay": "Kırım'ın Rusya'ya ait olduğu hangi antlaşmayla tanındı?",
+     "soru": "",
+     "dogru": "Yaş (1792)",
+     "yanlis": "Küçük Kaynarca",
+     "dogruSolda": true,
+     "tabela": "Yaş (1792)",
+     "aciklama": "Yaş'ta Kırım Rusya'ya bırakıldı.",
+     "yanlisNeden": "Küçük Kaynarca Kırım'a bağımsızlık verdi."
+    },
+    {
+     "id": "g11",
+     "olay": "Osmanlı'nın Müslüman nüfusun yaşadığı bir toprağı ilk kez kaybettiği antlaşma hangisidir?",
+     "soru": "",
+     "dogru": "Küçük Kaynarca",
+     "yanlis": "Karlofça",
      "dogruSolda": false,
      "tabela": "Küçük Kaynarca",
-     "aciklama": "Küçük Kaynarca (1774) ile Kırım'a bağımsızlık verildi ve ilk kez savaş tazminatı ödendi. İlk büyük toprak kaybı ise Karlofça'dır.",
-     "anlat": [
-      "**Gerileme Dönemi (18. Yüzyıl)**\n\n• **Küçük Kaynarca (1774)**: Rusya ile; **Kırım'a bağımsızlık** (1783'te Rusya ilhak etti); Rusya'ya Osmanlı'daki Ortodoksları koruma hakkı; **ilk kez savaş tazminatı ödendi**; Osmanlı'nın **Müslüman nüfusun yaşadığı bir toprağı** ilk kez kaybetmesi\n• **Yaş (1792)**: Kırım'ın Rusya'ya ait olduğu tanındı"
-     ]
+     "aciklama": "Kırım'ın kaybıyla ilk Müslüman toprak kaybı yaşandı.",
+     "yanlisNeden": "Karlofça'da kaybedilen yerler Hristiyan nüfusluydu."
     },
     {
-     "id": "q26",
-     "olay": "Aşağıdaki antlaşma - önem eşleştirmelerinden hangisi yanlıştır?",
+     "id": "g12",
+     "olay": "Nizam-ı Cedit ordusunu kuran padişah kimdir?",
      "soru": "",
-     "dogru": "Yaş – Kırım'a bağımsızlık verilmesi",
-     "yanlis": "Karlofça – İlk büyük toprak kaybı",
+     "dogru": "III. Selim",
+     "yanlis": "II. Mahmut",
+     "dogruSolda": true,
+     "tabela": "III. Selim",
+     "aciklama": "Nizam-ı Cedit III. Selim'indir (1793).",
+     "yanlisNeden": "II. Mahmut Asakir-i Mansure'yi kurdu."
+    },
+    {
+     "id": "g13",
+     "olay": "Nizam-ı Cedit hangi isyanla kaldırıldı?",
+     "soru": "",
+     "dogru": "Kabakçı Mustafa İsyanı",
+     "yanlis": "Patrona Halil İsyanı",
      "dogruSolda": false,
-     "tabela": "Gerileme Dönemi (18. Yüzyıl)",
-     "aciklama": "Kırım'a bağımsızlık Küçük Kaynarca (1774) ile verildi. Yaş (1792) ile Kırım'ın Rusya'ya ait olduğu tanındı."
+     "tabela": "Kabakçı Mustafa İsyanı",
+     "aciklama": "Kabakçı Mustafa İsyanı Nizam-ı Cedit'i kaldırdı.",
+     "yanlisNeden": "Patrona Halil Lale Devri'ni bitirdi."
+    },
+    {
+     "id": "g14",
+     "olay": "İlk daimi elçilikler kimin döneminde açıldı?",
+     "soru": "",
+     "dogru": "III. Selim",
+     "yanlis": "Lale Devri",
+     "dogruSolda": true,
+     "tabela": "III. Selim",
+     "aciklama": "Daimi elçilikler III. Selim dönemindedir.",
+     "yanlisNeden": "Lale Devri'nde geçici elçilikler vardı."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Gerileme Dönemi (18. Yüzyıl) (2)",
-   "alt": "Dağılma Dönemi (19. Yüzyıl)",
+   "id": "dagilma",
+   "ad": "Dağılma yolu",
+   "alt": "Sened-i İttifak'tan Berlin'e",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q16",
-     "olay": "Askerî alanda yapılacak ıslahatların önünde engel olarak görülen Yeniçeri Ocağı'nı 1826 yılında kaldıran padişah hangisidir?",
-     "soru": "",
-     "dogru": "II. Mahmut",
-     "yanlis": "III. Selim",
-     "dogruSolda": false,
-     "tabela": "II. Mahmut",
-     "aciklama": "III. Selim Nizam-ı Cedit ile ordu kurmak isterken tahttan indirildi; Yeniçeri Ocağı'nı 1826'da II. Mahmut kaldırdı.",
-     "yanlisNeden": "Deneyen ile yapan karıştırıldı: III. Selim denedi ama tahttan indirildi.",
-     "anlat": [
-      "**Gerileme Dönemi (18. Yüzyıl)**\n\n• **III. Selim – Nizam-ı Cedit (1793):** Batı tarzı yeni ordu; **Kabakçı Mustafa İsyanı** ile kaldırıldı. **Mühendishane-i Berr-i Hümayun (1795)**; ilk **daimi elçilikler**."
-     ]
-    },
-    {
-     "id": "q04",
-     "olay": "II. Mahmut döneminde âyanlarla imzalanan ve Osmanlı tarihinde padişahın yetkilerinin ilk kez sınırlandığı belge hangisidir?",
-     "soru": "",
-     "dogru": "Sened-i İttifak",
-     "yanlis": "Tanzimat Fermanı",
-     "dogruSolda": true,
-     "tabela": "Sened-i İttifak",
-     "aciklama": "1808'de ayanlarla imzalanan Sened-i İttifak ile padişahın yetkileri ilk kez sınırlandı.",
-     "yanlisNeden": "Tanzimat Fermanı 1839'dur.",
-     "anlat": [
-      "**Dağılma Dönemi (19. Yüzyıl)**\n\n• **Sened-i İttifak (1808):** II. Mahmut ile ayanlar arasında; **padişahın yetkilerinin ilk kez sınırlanması**; Osmanlı'da **ilk anayasal hareket** kabul edilir."
-     ]
-    },
-    {
-     "id": "q15",
-     "olay": "Osmanlı Devleti'nde padişahın yetkilerini ilk kez sınırlayan belge hangisidir?",
+     "id": "a1",
+     "olay": "Padişahın yetkilerinin ilk kez sınırlandığı belge hangisidir?",
      "soru": "",
      "dogru": "Sened-i İttifak (1808)",
-     "yanlis": "Islahat Fermanı (1856)",
+     "yanlis": "Tanzimat Fermanı",
      "dogruSolda": true,
      "tabela": "Sened-i İttifak (1808)",
-     "aciklama": "Tanzimat padişahın kendini kanunla bağlamasıdır ama ilk değildir; yetkileri ilk sınırlayan belge Sened-i İttifak'tır.",
-     "yanlisNeden": "Sonraki belge: Islahat azınlık haklarını genişletir."
-    },
-    {
-     "id": "q18",
-     "olay": "Padişahın yetkilerinin ilk kez sınırlandığı ve Osmanlı'da ilk anayasal hareket kabul edilen belge hangisidir?",
-     "soru": "",
-     "dogru": "Sened-i İttifak",
-     "yanlis": "Islahat Fermanı",
-     "dogruSolda": false,
-     "tabela": "Sened-i İttifak",
-     "aciklama": "Padişahın yetkisini ilk sınırlayan Sened-i İttifak (1808); ilk anayasa Kanun-i Esasi (1876)."
-    },
-    {
-     "id": "q23",
-     "olay": "Yeniçeri Ocağı aşağıdaki olaylardan hangisiyle kaldırılmıştır?",
-     "soru": "",
-     "dogru": "Vaka-i Hayriye",
-     "yanlis": "31 Mart Olayı",
-     "dogruSolda": false,
-     "tabela": "Vaka-i Hayriye",
-     "aciklama": "Vaka-i Hayriye 1826'da II. Mahmut döneminde gerçekleşti.",
+     "aciklama": "Sened-i İttifak ilk anayasal harekettir.",
+     "yanlisNeden": "Tanzimat kanun üstünlüğünü getirdi.",
      "anlat": [
-      "**Dağılma Dönemi (19. Yüzyıl)**\n\n• **II. Mahmut:** **Yeniçeri Ocağı'nın kaldırılması (Vaka-i Hayriye, 1826)**, **Asakir-i Mansure-i Muhammediye**; **ilk nüfus sayımı (1831)**; **Takvim-i Vekayi** (ilk resmî gazete, 1831); **ilköğretimin zorunlu** hâle getirilmesi (İstanbul'da, 1824); **Rüştiyeler (1838)**; Tıbbiye, Harbiye."
+      "• **Sened-i İttifak (1808):** II. Mahmut ile **ayanlar** arasında; **padişahın yetkilerinin ilk kez sınırlanması**; **ilk anayasal hareket**.\n• **II. Mahmut:** **Yeniçeri Ocağı'nın kaldırılması (Vaka-i Hayriye, 1826)**, **Asakir-i Mansure-i Muhammediye**; **ilk nüfus sayımı (1831)**; **Takvim-i Vekayi** (ilk resmî gazete, 1831); İstanbul'da **ilköğretim zorunlu** (1824); **Rüştiyeler (1838)**; Tıbbiye, Harbiye.\n• **Bağımsızlığını kazanan ilk devlet:** **Yunanistan** (**1829 Edirne Antlaşması**).",
+      "• **Tanzimat Fermanı (1839):** **Abdülmecit**; **Mustafa Reşit Paşa** okudu; **can, mal, namus güvencesi**; **kanun üstünlüğü** ilk kez kabul edildi.\n• **Islahat Fermanı (1856):** **gayrimüslimlere geniş haklar**; Avrupa devletlerinin baskısı; **Paris Antlaşması**.\n• **I. Meşrutiyet (1876):** **Kanun-i Esasi** (ilk anayasa), **Meclis-i Mebusan** ve **Ayan**; **1878**'de meclis kapatıldı. **93 Harbi (1877-78)** ve **Berlin Antlaşması (1878)**."
      ]
     },
     {
-     "id": "q24",
-     "olay": "Osmanlı Devleti'nde ilk nüfus sayımının yapılması ve ilk resmî gazete Takvim-i Vekayi'nin çıkarılması aşağıdaki padişahlardan hangisinin döneminde gerçekleşmiştir?",
+     "id": "a2",
+     "olay": "Sened-i İttifak kimler arasında imzalandı?",
      "soru": "",
-     "dogru": "II. Mahmut",
-     "yanlis": "III. Selim",
+     "dogru": "II. Mahmut ve ayanlar",
+     "yanlis": "Abdülmecit ve Avrupa devletleri",
      "dogruSolda": false,
-     "tabela": "II. Mahmut",
-     "aciklama": "İlk nüfus sayımı ve Takvim-i Vekayi 1831'de II. Mahmut dönemindedir."
+     "tabela": "II. Mahmut ve ayanlar",
+     "aciklama": "Sened-i İttifak padişah ile ayanlar arasındadır.",
+     "yanlisNeden": "Avrupa baskısı Islahat Fermanı'dır."
     },
     {
-     "id": "q06",
-     "olay": "Kırım Savaşı'nı sona erdiren ve Osmanlı Devleti'nin Avrupa devleti sayıldığı antlaşma hangisidir?",
+     "id": "a3",
+     "olay": "Yeniçeri Ocağı'nın kaldırılmasına ne ad verilir?",
      "soru": "",
-     "dogru": "Paris Antlaşması (1856)",
-     "yanlis": "Edirne Antlaşması (1829)",
+     "dogru": "Vaka-i Hayriye (1826)",
+     "yanlis": "Kabakçı Mustafa İsyanı",
      "dogruSolda": true,
-     "tabela": "Paris Antlaşması (1856)",
-     "aciklama": "1856 Paris Antlaşması ile Kırım Savaşı sona erdi ve Osmanlı Devleti Avrupa devleti sayıldı.",
-     "yanlisNeden": "Edirne 1829 Yunanistan'ın bağımsızlığıdır.",
-     "anlat": [
-      "**Dağılma Dönemi (19. Yüzyıl)**\n\n• **Tanzimat Fermanı (1839):** Abdülmecit; Mustafa Reşit Paşa okudu; **can, mal, namus güvencesi**; **kanun üstünlüğü** ilk kez kabul edildi.\n• **Islahat Fermanı (1856):** Gayrimüslimlere geniş haklar; Avrupa devletlerinin baskısı; Paris Antlaşması.\n• **I. Meşrutiyet (1876):** **Kanun-i Esasi** (ilk anayasa), Meclis-i Mebusan ve Ayan; 1878'de meclis kapatıldı. **93 Harbi** (1877–78) ve **Berlin Antlaşması (1878)**."
-     ]
+     "tabela": "Vaka-i Hayriye (1826)",
+     "aciklama": "Yeniçeri Ocağı'nın kaldırılması Vaka-i Hayriye'dir.",
+     "yanlisNeden": "Kabakçı Mustafa Nizam-ı Cedit'i kaldıran isyandır."
     },
     {
-     "id": "q22",
-     "olay": "Can, mal ve namus güvencesi getiren ve kanun üstünlüğünü ilk kez kabul eden belge hangisidir?",
+     "id": "a4",
+     "olay": "Yeniçeri Ocağı'nın yerine kurulan ordu hangisidir?",
      "soru": "",
-     "dogru": "Tanzimat Fermanı",
-     "yanlis": "Islahat Fermanı",
+     "dogru": "Asakir-i Mansure-i Muhammediye",
+     "yanlis": "Nizam-ı Cedit",
+     "dogruSolda": false,
+     "tabela": "Asakir-i Mansure-i",
+     "aciklama": "Yerine Asakir-i Mansure kuruldu.",
+     "yanlisNeden": "Nizam-ı Cedit III. Selim'in ordusudur."
+    },
+    {
+     "id": "a5",
+     "olay": "Osmanlı'da ilk nüfus sayımı hangi yılda yapıldı?",
+     "soru": "",
+     "dogru": "1831",
+     "yanlis": "1927",
      "dogruSolda": true,
-     "tabela": "Tanzimat Fermanı",
-     "aciklama": "Tanzimat 1839'da Mustafa Reşit Paşa tarafından okundu."
+     "tabela": "1831",
+     "aciklama": "İlk Osmanlı sayımı 1831'dedir.",
+     "yanlisNeden": "1927 Cumhuriyetin ilk sayımıdır."
+    },
+    {
+     "id": "a6",
+     "olay": "İlk resmî Osmanlı gazetesi hangisidir?",
+     "soru": "",
+     "dogru": "Takvim-i Vekayi (1831)",
+     "yanlis": "Tercüman-ı Ahval",
+     "dogruSolda": false,
+     "tabela": "Takvim-i Vekayi (1831)",
+     "aciklama": "Takvim-i Vekayi ilk resmî gazetedir.",
+     "yanlisNeden": "Tercüman-ı Ahval ilk özel gazetedir."
+    },
+    {
+     "id": "a7",
+     "olay": "Osmanlı'dan bağımsızlığını kazanan ilk devlet hangisidir?",
+     "soru": "",
+     "dogru": "Yunanistan (1829)",
+     "yanlis": "Sırbistan",
+     "dogruSolda": true,
+     "tabela": "Yunanistan (1829)",
+     "aciklama": "İlk bağımsız olan Yunanistan'dır.",
+     "yanlisNeden": "Sırbistan 1878'de bağımsız oldu."
+    },
+    {
+     "id": "a8",
+     "olay": "Tanzimat Fermanı'nı kim okudu?",
+     "soru": "",
+     "dogru": "Mustafa Reşit Paşa",
+     "yanlis": "Mithat Paşa",
+     "dogruSolda": false,
+     "tabela": "Mustafa Reşit Paşa",
+     "aciklama": "Ferman Mustafa Reşit Paşa tarafından okundu.",
+     "yanlisNeden": "Mithat Paşa Kanun-i Esasi'yle anılır."
+    },
+    {
+     "id": "a9",
+     "olay": "Kanun üstünlüğünün ilk kez kabul edildiği belge hangisidir?",
+     "soru": "",
+     "dogru": "Tanzimat Fermanı (1839)",
+     "yanlis": "Sened-i İttifak",
+     "dogruSolda": true,
+     "tabela": "Tanzimat Fermanı (1839)",
+     "aciklama": "Kanun üstünlüğü Tanzimat'la kabul edildi.",
+     "yanlisNeden": "Sened-i İttifak padişahın yetkisini sınırladı."
+    },
+    {
+     "id": "a10",
+     "olay": "Gayrimüslimlere geniş haklar tanıyan ferman hangisidir?",
+     "soru": "",
+     "dogru": "Islahat Fermanı (1856)",
+     "yanlis": "Tanzimat Fermanı",
+     "dogruSolda": true,
+     "tabela": "Islahat Fermanı (1856)",
+     "aciklama": "Islahat Fermanı gayrimüslimlere haklar verdi.",
+     "yanlisNeden": "Tanzimat herkese can ve mal güvencesi verdi."
+    },
+    {
+     "id": "a11",
+     "olay": "Osmanlı'nın ilk anayasası hangisidir?",
+     "soru": "",
+     "dogru": "Kanun-i Esasi (1876)",
+     "yanlis": "Sened-i İttifak",
+     "dogruSolda": false,
+     "tabela": "Kanun-i Esasi (1876)",
+     "aciklama": "İlk anayasa Kanun-i Esasi'dir.",
+     "yanlisNeden": "Sened-i İttifak anayasa değil, ilk anayasal harekettir."
+    },
+    {
+     "id": "a12",
+     "olay": "I. Meşrutiyet meclisi hangi yılda kapatıldı?",
+     "soru": "",
+     "dogru": "1878",
+     "yanlis": "1908",
+     "dogruSolda": true,
+     "tabela": "1878",
+     "aciklama": "Meclis 1878'de kapatıldı.",
+     "yanlisNeden": "1908 II. Meşrutiyet'in ilanıdır."
+    },
+    {
+     "id": "a13",
+     "olay": "93 Harbi'nden sonra imzalanan antlaşma hangisidir?",
+     "soru": "",
+     "dogru": "Berlin (1878)",
+     "yanlis": "Paris (1856)",
+     "dogruSolda": false,
+     "tabela": "Berlin (1878)",
+     "aciklama": "93 Harbi'nden sonra Berlin Antlaşması imzalandı.",
+     "yanlisNeden": "Paris Kırım Savaşı'ndan sonradır."
     }
    ]
   },
   {
-   "id": "y4",
-   "ad": "4. Dağılma Dönemi (19. Yüzyıl)",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "divan",
+   "ad": "Divan üyeleri ve bilim insanları yolu",
+   "alt": "Kazasker, nişancı, Piri Reis",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q29",
-     "olay": "Osmanlı tarihinde kanun üstünlüğü fikrinin ilk kez kabul edildiği belge hangisidir?",
-     "soru": "",
-     "dogru": "Tanzimat Fermanı",
-     "yanlis": "Islahat Fermanı",
-     "dogruSolda": true,
-     "tabela": "Tanzimat Fermanı",
-     "aciklama": "1839 Tanzimat Fermanı ile kanun üstünlüğü ilkesi ilk kez kabul edildi."
-    },
-    {
-     "id": "q03",
-     "olay": "1774 yılında Rusya ile imzalanan Küçük Kaynarca Antlaşması, Osmanlı Devleti için ağır sonuçlar doğurmuştur.",
-     "soru": "Hangisi bu antlaşmanın sonuçlarından biri değildir?",
-     "dogru": "Yunanistan'ın bağımsızlığını kazanması",
-     "yanlis": "Kırım'ın bağımsız olması",
-     "dogruSolda": true,
-     "tabela": "Dağılma Dönemi (19. Yüzyıl)",
-     "aciklama": "Yunanistan 1829 Edirne Antlaşması ile bağımsız oldu. Diğer üçü Küçük Kaynarca'nın sonuçlarıdır.",
-     "yanlisNeden": "Kırım'ın bağımsızlığı bu antlaşmanın sonucudur.",
-     "anlat": [
-      "**Dağılma Dönemi (19. Yüzyıl)**\n\n**Eğitimle ilgili \"ilk\"ler** İlk matbaa: **İbrahim Müteferrika (1727)**. İlk Batı tarzı teknik okul: **Mühendishane-i Bahr-i Hümayun (1773)**. İlk zorunlu ilköğretim kararı: **II. Mahmut (1824)**. İlk ortaöğretim kurumları: **Rüştiyeler (1838)**. İlk öğretmen okulu: **Darülmuallimin (1848)**.\n• **Bağımsızlığını kazanan ilk devlet:** **Yunanistan** (1829 Edirne Antlaşması)."
-     ]
-    },
-    {
-     "id": "q05",
-     "olay": "Fransız İhtilali'nin yaydığı milliyetçilik fikrinden etkilenerek isyan eden ve Osmanlı Devleti'nden bağımsızlığını kazanan ilk devlet hangisidir?",
-     "soru": "",
-     "dogru": "Yunanistan",
-     "yanlis": "Sırbistan",
-     "dogruSolda": false,
-     "tabela": "Yunanistan",
-     "aciklama": "Yunanistan 1829 Edirne Antlaşması ile bağımsızlığını kazanan ilk devlettir.",
-     "yanlisNeden": "Sırbistan ilk isyan eden, ama bağımsızlığı 1878'dedir."
-    },
-    {
-     "id": "q08",
-     "olay": "Osmanlı Devleti'nde Divan-ı Hümayun üyelerinden hangisi kadı ve müderrislerin atanmasıyla görevlidir?",
+     "id": "v1",
+     "olay": "Kadı ve müderrisleri atayan Divan üyesi kimdir?",
      "soru": "",
      "dogru": "Kazasker",
-     "yanlis": "Sadrazam",
+     "yanlis": "Nişancı",
      "dogruSolda": false,
      "tabela": "Kazasker",
-     "aciklama": "Adalet ve eğitim işlerinden sorumlu kazasker, kadı ve müderrisleri atardı.",
-     "yanlisNeden": "Sadrazam Divan'a başkanlık ederdi.",
+     "aciklama": "Adalet ve eğitim kazaskerindir.",
+     "yanlisNeden": "Nişancı tuğra ve yazışmaya bakar.",
      "anlat": [
-      "**Dağılma Dönemi (19. Yüzyıl)**\n\n• **Divan-ı Hümayun üyeleri:** **Kazasker** adalet ve eğitim işlerine bakar, kadı ve müderrisleri atardı. **Nişancı** padişahın tuğrasını çeker, yazışmaları ve tapu kayıtlarını tutardı. Defterdar maliyeden, sadrazam bütün işlerden sorumluydu."
+      "• **Kazasker:** **adalet ve eğitim** işleri; **kadı ve müderrisleri** atar.\n• **Nişancı:** padişahın **tuğrasını** çeker; yazışmalar ve **tapu kayıtları**.\n• **Defterdar:** **maliye**. **Sadrazam:** bütün işler.\n• **Piri Reis:** dünya haritası (**1513**), **Kitab-ı Bahriye**.\n• **Katip Çelebi:** **Cihannüma** (coğrafya), **Keşfü'z-Zunun** (kitaplar ansiklopedisi)."
      ]
     },
     {
-     "id": "q09",
-     "olay": "Osmanlı Devleti'nde fermanlara padişahın tuğrasını çeken ve tapu kayıtlarını tutan Divan-ı Hümayun üyesi hangisidir?",
+     "id": "v2",
+     "olay": "Padişahın tuğrasını çeken ve tapu kayıtlarını tutan Divan üyesi kimdir?",
      "soru": "",
      "dogru": "Nişancı",
-     "yanlis": "Kazasker",
-     "dogruSolda": false,
+     "yanlis": "Defterdar",
+     "dogruSolda": true,
      "tabela": "Nişancı",
-     "aciklama": "Nişancı tuğra çekme, yazışmalar ve tapu kayıtlarından sorumluydu.",
-     "yanlisNeden": "Kazasker adalet ve eğitimden sorumludur."
+     "aciklama": "Tuğra ve tapu nişancının işidir.",
+     "yanlisNeden": "Defterdar maliyedir."
     },
     {
-     "id": "q10",
-     "olay": "Amerika kıtasını gösteren ünlü dünya haritasını çizen ve denizcilik bilgilerini Kitab-ı Bahriye adlı eserde toplayan Osmanlı denizcisi hangisidir?",
+     "id": "v3",
+     "olay": "Divan-ı Hümayun'da maliyeden sorumlu üye kimdir?",
+     "soru": "",
+     "dogru": "Defterdar",
+     "yanlis": "Kazasker",
+     "dogruSolda": false,
+     "tabela": "Defterdar",
+     "aciklama": "Maliye defterdarındır.",
+     "yanlisNeden": "Kazasker adalet ve eğitimdir."
+    },
+    {
+     "id": "v4",
+     "olay": "Kitab-ı Bahriye'nin yazarı kimdir?",
      "soru": "",
      "dogru": "Piri Reis",
-     "yanlis": "Seydi Ali Reis",
+     "yanlis": "Katip Çelebi",
      "dogruSolda": true,
      "tabela": "Piri Reis",
-     "aciklama": "Piri Reis 1513'te dünya haritasını çizdi ve Kitab-ı Bahriye'yi yazdı.",
-     "yanlisNeden": "Seydi Ali Reis Mirat-ül Memalik'in yazarıdır.",
+     "aciklama": "Kitab-ı Bahriye Piri Reis'indir.",
+     "yanlisNeden": "Katip Çelebi Cihannüma'yı yazdı."
+    },
+    {
+     "id": "v5",
+     "olay": "Cihannüma ve Keşfü'z-Zunun'un yazarı kimdir?",
+     "soru": "",
+     "dogru": "Katip Çelebi",
+     "yanlis": "Piri Reis",
+     "dogruSolda": false,
+     "tabela": "Katip Çelebi",
+     "aciklama": "Bu eserler Katip Çelebi'nindir.",
+     "yanlisNeden": "Piri Reis dünya haritası ve Kitab-ı Bahriye'yi hazırladı."
+    },
+    {
+     "id": "v6",
+     "olay": "Piri Reis dünya haritasını hangi yılda çizdi?",
+     "soru": "",
+     "dogru": "1513",
+     "yanlis": "1727",
+     "dogruSolda": true,
+     "tabela": "1513",
+     "aciklama": "Harita 1513'te çizildi.",
+     "yanlisNeden": "1727 ilk matbaanın yılıdır."
+    }
+   ]
+  },
+  {
+   "id": "ilkler",
+   "ad": "Eğitimde ilkler yolu",
+   "alt": "Matbaadan öğretmen okuluna",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "l1",
+     "olay": "İlk Batı tarzı teknik okul hangisidir?",
+     "soru": "",
+     "dogru": "Mühendishane-i Bahr-i Hümayun (1773)",
+     "yanlis": "Mühendishane-i Berr-i Hümayun (1795)",
+     "dogruSolda": false,
+     "tabela": "Mühendishane-i Bahr-i",
+     "aciklama": "İlk teknik okul Bahrî Mühendishane'dir.",
+     "yanlisNeden": "Berrî Mühendishane sonradır.",
      "anlat": [
-      "**Dağılma Dönemi (19. Yüzyıl)**\n\n• **Bilim insanları:** **Piri Reis** dünya haritasını (1513) çizdi, **Kitab-ı Bahriye**'yi yazdı. **Katip Çelebi** **Cihannüma** (coğrafya) ve **Keşfü'z-Zunun** (kitaplar ansiklopedisi) eserlerini yazdı."
+      "• İlk matbaa: **İbrahim Müteferrika (1727)**\n• İlk Batı tarzı teknik okul: **Mühendishane-i Bahr-i Hümayun (1773)**\n• İlk zorunlu ilköğretim kararı: **II. Mahmut (1824)**\n• İlk ortaöğretim kurumları: **Rüştiyeler (1838)**\n• İlk öğretmen okulu: **Darülmuallimin (1848)**"
      ]
     },
     {
-     "id": "q12",
-     "olay": "Cihannüma ve Keşfü'z-Zunun adlı eserlerin yazarı hangisidir?",
+     "id": "l2",
+     "olay": "İlk ortaöğretim kurumları hangileridir?",
      "soru": "",
-     "dogru": "Katip Çelebi",
-     "yanlis": "Evliya Çelebi",
+     "dogru": "Rüştiyeler (1838)",
+     "yanlis": "İdadiler",
      "dogruSolda": true,
-     "tabela": "Katip Çelebi",
-     "aciklama": "Katip Çelebi coğrafya kitabı Cihannüma'yı ve kitaplar ansiklopedisi Keşfü'z-Zunun'u yazdı.",
-     "yanlisNeden": "Evliya Çelebi Seyahatname'nin yazarıdır."
+     "tabela": "Rüştiyeler (1838)",
+     "aciklama": "İlk ortaöğretim rüştiyelerdir.",
+     "yanlisNeden": "İdadiler sonradır."
+    },
+    {
+     "id": "l3",
+     "olay": "İlk zorunlu ilköğretim kararı kimin dönemindedir?",
+     "soru": "",
+     "dogru": "II. Mahmut (1824)",
+     "yanlis": "Abdülmecit",
+     "dogruSolda": false,
+     "tabela": "II. Mahmut (1824)",
+     "aciklama": "Zorunlu ilköğretim II. Mahmut'undur.",
+     "yanlisNeden": "Abdülmecit Tanzimat'ı ilan etti."
+    },
+    {
+     "id": "l4",
+     "olay": "İlk öğretmen okulu hangisidir?",
+     "soru": "",
+     "dogru": "Darülmuallimin (1848)",
+     "yanlis": "Darülfünun",
+     "dogruSolda": true,
+     "tabela": "Darülmuallimin (1848)",
+     "aciklama": "İlk öğretmen okulu Darülmuallimindir.",
+     "yanlisNeden": "Darülfünun üniversitedir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Hangi sıralama doğrudur?",
+   "soru": "",
+   "dogru": "Karlofça, Pasarofça, Belgrat, Küçük Kaynarca",
+   "yanlis": "Pasarofça, Karlofça, Küçük Kaynarca, Belgrat",
+   "dogruSolda": true,
+   "tabela": "Karlofça, Pasarofça",
+   "aciklama": "Yıllar: 1699, 1718, 1739, 1774.",
+   "yanlisNeden": "Karlofça Pasarofça'dan öncedir."
+  },
+  {
+   "id": "e2",
+   "olay": "Lale Devri'ni bitiren isyan hangisidir?",
+   "soru": "",
+   "dogru": "Patrona Halil İsyanı (1730)",
+   "yanlis": "Kabakçı Mustafa İsyanı",
+   "dogruSolda": false,
+   "tabela": "Patrona Halil İsyanı (1730)",
+   "aciklama": "Lale Devri 1730 Patrona Halil İsyanı'yla bitti.",
+   "yanlisNeden": "Kabakçı Mustafa III. Selim dönemindedir."
+  },
+  {
+   "id": "e3",
+   "olay": "Bir antlaşmada \"Osmanlı ilk kez savaş tazminatı ödedi\" deniyor.",
+   "soru": "Bu hangisidir?",
+   "dogru": "Küçük Kaynarca",
+   "yanlis": "Yaş",
+   "dogruSolda": true,
+   "tabela": "Küçük Kaynarca",
+   "aciklama": "İlk tazminat Küçük Kaynarca'dadır.",
+   "yanlisNeden": "Yaş Kırım'ın Rusya'ya bırakılmasıdır."
+  },
+  {
+   "id": "e4",
+   "olay": "Islahat Fermanı hangi antlaşmayla bağlantılıdır?",
+   "soru": "",
+   "dogru": "Paris (1856)",
+   "yanlis": "Berlin (1878)",
+   "dogruSolda": false,
+   "tabela": "Paris (1856)",
+   "aciklama": "Islahat Fermanı Paris Antlaşması öncesi Avrupa baskısıyla ilan edildi.",
+   "yanlisNeden": "Berlin 93 Harbi'nden sonradır."
+  },
+  {
+   "id": "e5",
+   "olay": "Tanzimat Fermanı hangi padişah döneminde ilan edildi?",
+   "soru": "",
+   "dogru": "Abdülmecit",
+   "yanlis": "II. Mahmut",
+   "dogruSolda": true,
+   "tabela": "Abdülmecit",
+   "aciklama": "Tanzimat Abdülmecit dönemindedir (1839).",
+   "yanlisNeden": "II. Mahmut 1839'da öldü."
+  },
+  {
+   "id": "e6",
+   "olay": "Hangisi II. Mahmut'un yeniliklerinden değildir?",
+   "soru": "",
+   "dogru": "Kanun-i Esasi",
+   "yanlis": "Takvim-i Vekayi",
+   "dogruSolda": false,
+   "tabela": "Kanun-i Esasi",
+   "aciklama": "Kanun-i Esasi 1876'da, II. Abdülhamit dönemindedir.",
+   "yanlisNeden": "Takvim-i Vekayi II. Mahmut dönemindedir."
+  },
+  {
+   "id": "e7",
+   "olay": "Duraklama döneminde Batı karşısındaki üstünlüğün sarsılmasının ilk işareti hangisidir?",
+   "soru": "",
+   "dogru": "Zitvatorok'ta eşitlik",
+   "yanlis": "Karlofça'da toprak kaybı",
+   "dogruSolda": true,
+   "tabela": "Zitvatorok'ta eşitlik",
+   "aciklama": "İlk işaret Zitvatorok'tur.",
+   "yanlisNeden": "Karlofça gerilemenin başlangıcıdır."
+  }
+ ]
 }

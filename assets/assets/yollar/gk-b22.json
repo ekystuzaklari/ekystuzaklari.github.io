@@ -1,451 +1,982 @@
 {
  "konu": "gk-b22",
  "ad": "Hukukun Temelleri, Yönetim Biçimleri ve İnsan Hakları Belgeleri",
- "alt": "23 anlatım, 32 çatal.",
+ "alt": "Yurttaşlığın hukuk tarafı: düzen kuralları ve yaptırımlar, hukukun kaynakları ve dalları, kişi ve ehliyet, aile, devlet şekilleri, hükümet sistemleri, insan hakları belgeleri.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Toplumsal düzen kuralları ve yaptırım",
-   "alt": "Hukukun kaynakları, Hukukun dalları",
+   "id": "kisa",
+   "ad": "Kısa yol: hukuk neden ayrı?",
+   "alt": "Devlet gücüyle yaptırım",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "Hukuk kurallarını din, ahlak, örf ve âdet ile görgü kurallarından ayıran temel özellik hangisidir?",
+     "id": "k1",
+     "olay": "Hukuk kurallarını öteki düzen kurallarından ayıran özellik nedir?",
      "soru": "",
-     "dogru": "Devlet gücüyle desteklenen maddi yaptırımının olması",
-     "yanlis": "Toplum tarafından benimsenmesi",
+     "dogru": "Devlet gücüne dayanan maddi yaptırım",
+     "yanlis": "Toplumun kınaması",
      "dogruSolda": true,
-     "tabela": "Toplumsal düzen kuralları",
-     "aciklama": "Hukuk kurallarının yaptırımı devlet gücüne dayanır; diğer kuralların yaptırımı manevi ya da toplumsaldır.",
-     "yanlisNeden": "Diğer kurallar da toplumca benimsenir.",
+     "tabela": "Devlet gücüne dayanan maddi",
+     "aciklama": "Hukukun yaptırımı devlet gücüne dayanır.",
+     "yanlisNeden": "Toplumun kınaması ahlak ve görgüdür.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Temel yurttaşlık bilgisinin hukuk tarafı: toplumsal düzen kuralları ve yaptırımlar, hukukun kaynakları ve dalları, kişi ve ehliyet, aile hukuku, devlet şekilleri ve hükümet sistemleri, tarihî insan hakları belgeleri.",
-      "**Toplumsal düzen kuralları ve yaptırım**\n\n• **Din kuralları**: Yaptırımı: Manevi (günah, uhrevi ceza); Örnek: İbadet\n• **Ahlak kuralları**: Yaptırımı: Vicdan azabı, toplumun kınaması; Örnek: Dürüstlük\n• **Örf ve âdet (gelenek)**: Yaptırımı: Toplumun dışlaması; Örnek: Bayram ziyareti\n• **Görgü kuralları**: Yaptırımı: Ayıplanma; Örnek: Selamlaşma\n• **Hukuk kuralları**: Yaptırımı: **Devlet gücüyle desteklenen maddi yaptırım**; Örnek: Trafik cezası"
-     ]
-    },
-    {
-     "id": "q13",
-     "olay": "Borcunu ödemeyen kişinin malına devlet gücüyle el konularak alacaklının alacağının ödenmesi hangi hukuki yaptırım türüdür?",
-     "soru": "",
-     "dogru": "Cebri icra",
-     "yanlis": "Hükümsüzlük",
-     "dogruSolda": false,
-     "tabela": "Cebri icra",
-     "aciklama": "Cebri icra, yükümlülüğün devlet gücüyle zorla yerine getirilmesidir.",
-     "yanlisNeden": "Hükümsüzlük işlemin baştan geçersiz sayılmasıdır.",
-     "anlat": [
-      "**Toplumsal düzen kuralları ve yaptırım**\n\nSakın düşme: Hukuku öbür kurallardan ayıran özellik **devlet gücüne dayanan maddi yaptırımdır**. \"Toplumun kınaması\" ahlak ve görgünün yaptırımıdır.\n**Hukuki yaptırım türleri:**\n• **Ceza:** Hapis, adli para cezası.\n• **Cebri icra:** Borcunu ödemeyenin malına devlet gücüyle el konması.\n• **Tazminat:** Verilen zararın parayla karşılanması (maddi ve manevi tazminat)."
-     ]
-    },
-    {
-     "id": "q22",
-     "olay": "Borcunu ödemeyen bir kişinin malları, alacaklının başvurusu üzerine haczedilip satılmış ve alacak bu yolla tahsil edilmiştir.",
-     "soru": "Bu durum aşağıdaki yaptırım türlerinden hangisine örnektir?",
-     "dogru": "Cebri icra",
-     "yanlis": "Hükümsüzlük",
-     "dogruSolda": true,
-     "tabela": "Cebri icra",
-     "aciklama": "Borcun devlet zoruyla yerine getirilmesi cebri icradır.",
-     "yanlisNeden": "Hükümsüzlük işlemin baştan geçersiz sayılmasıdır."
-    },
-    {
-     "id": "q03",
-     "olay": "Hangisi hukukun yardımcı kaynaklarındandır?",
-     "soru": "",
-     "dogru": "Yargı kararları",
-     "yanlis": "Örf ve âdet hukuku",
-     "dogruSolda": true,
-     "tabela": "Yargı kararları",
-     "aciklama": "Yargı kararları (içtihat) ve bilimsel görüşler (doktrin) yardımcı kaynaktır; örf ve âdet asli yazısız kaynaktır.",
-     "yanlisNeden": "Örf ve âdet asli yazısız kaynaktır.",
-     "anlat": [
-      "**Toplumsal düzen kuralları ve yaptırım**\n\n• **Hükümsüzlük:** Hukuka aykırı işlemin sonuç doğurmaması (kesin hükümsüzlük/butlan, iptal edilebilirlik).\n• **İptal:** İdari işlemin mahkeme kararıyla ortadan kaldırılması.\n• **Disiplin cezası:** Kamu görevlisine görev kurallarını çiğnediğinde verilir.",
-      "**Hukukun kaynakları**\n\n• **Asli (yazılı) kaynaklar:** Anayasa, **kanun**, **Cumhurbaşkanlığı kararnamesi**, yönetmelik, milletlerarası antlaşma.\n• **Asli yazısız kaynak:** **Örf ve âdet hukuku**.\n• **Yardımcı kaynaklar:** **Yargı kararları (içtihat)** ve **bilimsel görüşler (doktrin, öğreti)**."
-     ]
-    },
-    {
-     "id": "q17",
-     "olay": "Hukukun kaynaklarıyla ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Yargı kararları ve bilimsel görüşler yardımcı kaynaklardır",
-     "yanlis": "Bilimsel görüşler asli kaynaktır",
-     "dogruSolda": true,
-     "tabela": "Hukukun kaynakları",
-     "aciklama": "Örf ve âdet yazısız da olsa asli kaynaktır; yardımcı kaynaklar içtihat ve doktrindir.",
-     "yanlisNeden": "Tersine çevrildi: Doktrin yardımcı kaynaktır."
-    },
-    {
-     "id": "q02",
-     "olay": "Hangisi özel hukuk dallarından biridir?",
-     "soru": "",
-     "dogru": "Devletler özel hukuku",
-     "yanlis": "Anayasa hukuku",
-     "dogruSolda": false,
-     "tabela": "Devletler özel hukuku",
-     "aciklama": "Devletler özel hukuku, yabancılık unsuru taşıyan özel hukuk ilişkilerini düzenleyen bir özel hukuk dalıdır.",
-     "yanlisNeden": "Anayasa hukuku kamu hukukudur.",
-     "anlat": [
-      "**Hukukun kaynakları**\n\nBak hocam: Normlar hiyerarşisinde en üstte **Anayasa**, sonra **kanun ve milletlerarası antlaşma**, sonra **Cumhurbaşkanlığı kararnamesi**, en altta **yönetmelik** vardır. CBK ile kanun çatışırsa **kanun** uygulanır (Anayasa md. 104).",
-      "**Hukukun dalları**\n\n• **Anayasa hukuku**: **Medeni hukuk** (kişiler, aile, eşya, miras)\n• **İdare hukuku**: **Borçlar hukuku**\n• **Ceza hukuku**: **Ticaret hukuku**\n• **Vergi (mali) hukuku**: **Devletler özel hukuku**\n• **Yargılama hukuku**: \n• **Devletler genel hukuku**: \n• **Karma dallar:** **İş hukuku** ve **sosyal güvenlik hukuku** hem kamu hem özel hukuk özelliği taşır.",
-      "**Hukukun dalları**\n\nBurada çok kişi yanılıyor: **Devletler özel hukuku** adında \"devlet\" geçse de **özel hukuk** dalıdır (yabancılık unsuru taşıyan özel ilişkiler). **Devletler genel hukuku** ise kamu hukukudur."
+      "Toplumda beş tür kural vardır: **din, ahlak, örf ve âdet, görgü, hukuk**.\n\nHukuku öbürlerinden ayıran: **devlet gücüne dayanan maddi yaptırım**. \"Toplumun kınaması\" ahlak ve görgünün yaptırımıdır.\n\nAkılda tut: **Din-Ahlak-Örf-Görgü-Hukuk; yaptırım devletinse hukuk.**"
      ]
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Hukukun dalları",
-   "alt": "Kişi ve ehliyet, Aile hukuku",
+   "id": "kural",
+   "ad": "Düzen kuralları ve yaptırımlar yolu",
+   "alt": "Dinden hukuka, cezadan iptale",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q14",
-     "olay": "Hangisi kamu hukuku dallarından biri değildir?",
-     "soru": "",
-     "dogru": "Devletler özel hukuku",
-     "yanlis": "Devletler genel hukuku",
+     "id": "r1",
+     "olay": "Bayramda büyüklerini ziyaret etmeyen biri akrabalarınca dışlandı.",
+     "soru": "Hangi kuralın yaptırımıdır?",
+     "dogru": "Örf ve âdet",
+     "yanlis": "Hukuk",
      "dogruSolda": false,
-     "tabela": "Devletler özel hukuku",
-     "aciklama": "Adında \"devlet\" geçse de devletler özel hukuku özel hukuk dalıdır.",
-     "yanlisNeden": "İsim benzerliği: Devletler genel hukuku kamu hukukudur."
-    },
-    {
-     "id": "q10",
-     "olay": "Türk Medeni Kanunu'na göre kişilik ile ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Kişilik sağ ve tam doğumla başlar, ölümle sona erer",
-     "yanlis": "Kişilik doğumla başlar, ergin olmakla tamamlanır",
-     "dogruSolda": true,
-     "tabela": "Kişi ve ehliyet",
-     "aciklama": "Kişilik sağ ve tam doğumla başlar, ölümle sona erer; cenin sağ doğmak şartıyla hak ehliyetine sahiptir; herkes hak ehliyetine sahiptir.",
-     "yanlisNeden": "Kişilik erginlikle değil, doğumla tamamlanır.",
+     "tabela": "Örf ve âdet",
+     "aciklama": "Toplumun dışlaması örf ve âdetin yaptırımıdır.",
+     "yanlisNeden": "Hukukun yaptırımı devlet gücüne dayanır.",
      "anlat": [
-      "**Kişi ve ehliyet**\n\n• **Gerçek kişi:** Kişilik **sağ ve tam doğumla** başlar, **ölümle** sona erer. **Cenin**, **sağ doğmak şartıyla** ana rahmine düştüğü andan itibaren hak ehliyetine sahiptir.\n• **Tüzel kişi:** Kişi ve mal toplulukları; özel hukuk tüzel kişileri **dernek ve vakıf**, kamu tüzel kişileri **Devlet, il özel idaresi, belediye, üniversite** gibi."
+      "• **Din:** manevi yaptırım (günah, uhrevi ceza); örnek: ibadet\n• **Ahlak:** **vicdan azabı**, toplumun kınaması; örnek: dürüstlük\n• **Örf ve âdet:** toplumun **dışlaması**; örnek: bayram ziyareti\n• **Görgü:** **ayıplanma**; örnek: selamlaşma\n• **Hukuk:** devlet gücüyle **maddi yaptırım**; örnek: trafik cezası",
+      "**Hukuki yaptırım türleri:**\n• **Ceza:** hapis, adli para cezası\n• **Cebri icra:** borcunu ödemeyenin malına **devlet gücüyle el konması**\n• **Tazminat:** zararın **parayla** karşılanması (maddi ve manevi)\n• **Hükümsüzlük:** hukuka aykırı işlemin **sonuç doğurmaması** (kesin hükümsüzlük/butlan, iptal edilebilirlik)\n• **İptal:** idari işlemin **mahkeme kararıyla** ortadan kaldırılması\n• **Disiplin cezası:** kamu görevlisine görev kurallarını çiğnediğinde"
      ]
     },
     {
-     "id": "q25",
-     "olay": "Türk Medeni Kanunu'na göre cenin (ana rahmindeki çocuk) ile ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Sağ doğmak koşuluyla ana rahmine düştüğü andan itibaren hak ehliyetine sahiptir.",
-     "yanlis": "Fiil ehliyetine sahiptir",
-     "dogruSolda": false,
-     "tabela": "Kişi ve ehliyet",
-     "aciklama": "Cenin sağ doğmak şartıyla ana rahmine düştüğü andan itibaren hak ehliyetine sahiptir; örneğin mirasçı olabilir.",
-     "yanlisNeden": "Ceninin fiil ehliyeti yoktur."
+     "id": "r2",
+     "olay": "Selam vermeyen biri çevresince ayıplandı.",
+     "soru": "Hangi kural çiğnendi?",
+     "dogru": "Görgü kuralı",
+     "yanlis": "Din kuralı",
+     "dogruSolda": true,
+     "tabela": "Görgü kuralı",
+     "aciklama": "Ayıplanma görgünün yaptırımıdır.",
+     "yanlisNeden": "Din kuralının yaptırımı manevidir."
     },
     {
-     "id": "q04",
-     "olay": "Türk Medeni Kanunu'na göre fiil ehliyetinin şartlarından biri değildir?",
+     "id": "r3",
+     "olay": "Yalan söyleyen biri vicdan azabı çekiyor.",
+     "soru": "Hangi kuralın yaptırımıdır?",
+     "dogru": "Ahlak",
+     "yanlis": "Örf ve âdet",
+     "dogruSolda": false,
+     "tabela": "Ahlak",
+     "aciklama": "Vicdan azabı ahlakın yaptırımıdır.",
+     "yanlisNeden": "Örf ve âdetin yaptırımı dışlanmadır."
+    },
+    {
+     "id": "r4",
+     "olay": "İbadetini yapmayan kişinin karşılaştığı yaptırım nedir?",
+     "soru": "",
+     "dogru": "Manevi yaptırım (günah)",
+     "yanlis": "Para cezası",
+     "dogruSolda": true,
+     "tabela": "Manevi yaptırım (günah)",
+     "aciklama": "Din kurallarının yaptırımı manevidir.",
+     "yanlisNeden": "Para cezası hukukidir."
+    },
+    {
+     "id": "r5",
+     "olay": "Borcunu ödemeyen kişinin evine icra yoluyla el kondu.",
+     "soru": "Bu hangi yaptırımdır?",
+     "dogru": "Cebri icra",
+     "yanlis": "Tazminat",
+     "dogruSolda": false,
+     "tabela": "Cebri icra",
+     "aciklama": "Devlet gücüyle mala el koymak cebri icradır.",
+     "yanlisNeden": "Tazminat zararın parayla karşılanmasıdır."
+    },
+    {
+     "id": "r6",
+     "olay": "Kaza yapan sürücü, karşı tarafın aracının zararını ödemeye mahkûm edildi.",
+     "soru": "Bu hangi yaptırımdır?",
+     "dogru": "Tazminat",
+     "yanlis": "Ceza",
+     "dogruSolda": true,
+     "tabela": "Tazminat",
+     "aciklama": "Zararın parayla karşılanması tazminattır.",
+     "yanlisNeden": "Ceza hapis ya da adli para cezasıdır."
+    },
+    {
+     "id": "r7",
+     "olay": "Ehliyetsiz kişinin yaptığı sözleşme hiç sonuç doğurmadı.",
+     "soru": "Bu hangi yaptırımdır?",
+     "dogru": "Hükümsüzlük",
+     "yanlis": "İptal",
+     "dogruSolda": false,
+     "tabela": "Hükümsüzlük",
+     "aciklama": "Sonuç doğurmama hükümsüzlüktür.",
+     "yanlisNeden": "İptal idari işlemin mahkemece kaldırılmasıdır."
+    },
+    {
+     "id": "r8",
+     "olay": "Öğretmenin atama kararı idare mahkemesince kaldırıldı.",
+     "soru": "Bu hangi yaptırımdır?",
+     "dogru": "İptal",
+     "yanlis": "Hükümsüzlük",
+     "dogruSolda": true,
+     "tabela": "İptal",
+     "aciklama": "İdari işlemin mahkemece kaldırılması iptaldir.",
+     "yanlisNeden": "Hükümsüzlük özel hukuk işlemlerinde sonuç doğurmamadır."
+    },
+    {
+     "id": "r9",
+     "olay": "Göreve geç gelen memura uyarma cezası verildi.",
+     "soru": "Bu hangi yaptırımdır?",
+     "dogru": "Disiplin cezası",
+     "yanlis": "Ceza (hapis)",
+     "dogruSolda": false,
+     "tabela": "Disiplin cezası",
+     "aciklama": "Görev kuralını çiğneyen memura disiplin cezası verilir.",
+     "yanlisNeden": "Hapis ceza hukukunun yaptırımıdır."
+    },
+    {
+     "id": "r10",
+     "olay": "Hırsızlık yapan kişiye hapis cezası verildi.",
+     "soru": "Bu hangi yaptırımdır?",
+     "dogru": "Ceza",
+     "yanlis": "Cebri icra",
+     "dogruSolda": false,
+     "tabela": "Ceza",
+     "aciklama": "Hapis cezadır.",
+     "yanlisNeden": "Cebri icra borç için mala el koymaktır."
+    }
+   ]
+  },
+  {
+   "id": "kaynak",
+   "ad": "Hukukun kaynakları yolu",
+   "alt": "Asli, yazısız, yardımcı",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "a1",
+     "olay": "Hangisi hukukun yardımcı kaynağıdır?",
+     "soru": "",
+     "dogru": "Yargı kararları (içtihat)",
+     "yanlis": "Yönetmelik",
+     "dogruSolda": true,
+     "tabela": "Yargı kararları (içtihat)",
+     "aciklama": "İçtihat ve doktrin yardımcı kaynaktır.",
+     "yanlisNeden": "Yönetmelik asli yazılı kaynaktır.",
+     "anlat": [
+      "• **Asli (yazılı) kaynaklar:** Anayasa, **kanun**, **Cumhurbaşkanlığı kararnamesi**, yönetmelik, milletlerarası antlaşma\n• **Asli yazısız kaynak:** **örf ve âdet hukuku**\n• **Yardımcı kaynaklar:** **yargı kararları (içtihat)**, **bilimsel görüşler (doktrin, öğreti)**\n\n**Normlar hiyerarşisi:** en üstte **Anayasa**, sonra **kanun ve milletlerarası antlaşma**, sonra **Cumhurbaşkanlığı kararnamesi**, en altta **yönetmelik**. CBK ile kanun çatışırsa **kanun** uygulanır (**md. 104**).\n\n**Md. 90:** **temel hak ve özgürlüklere ilişkin** milletlerarası antlaşma ile kanun çatışırsa **antlaşma** esas alınır."
+     ]
+    },
+    {
+     "id": "a2",
+     "olay": "Hukukun asli yazısız kaynağı hangisidir?",
+     "soru": "",
+     "dogru": "Örf ve âdet hukuku",
+     "yanlis": "Doktrin",
+     "dogruSolda": false,
+     "tabela": "Örf ve âdet hukuku",
+     "aciklama": "Örf ve âdet asli yazısız kaynaktır.",
+     "yanlisNeden": "Doktrin yardımcı kaynaktır."
+    },
+    {
+     "id": "a3",
+     "olay": "Normlar hiyerarşisinde en altta ne vardır?",
+     "soru": "",
+     "dogru": "Yönetmelik",
+     "yanlis": "Cumhurbaşkanlığı kararnamesi",
+     "dogruSolda": true,
+     "tabela": "Yönetmelik",
+     "aciklama": "En altta yönetmelik vardır.",
+     "yanlisNeden": "CBK yönetmeliğin üstündedir."
+    },
+    {
+     "id": "a4",
+     "olay": "Cumhurbaşkanlığı kararnamesi ile kanun çatışırsa hangisi uygulanır?",
+     "soru": "",
+     "dogru": "Kanun (md. 104)",
+     "yanlis": "Cumhurbaşkanlığı kararnamesi",
+     "dogruSolda": false,
+     "tabela": "Kanun (md. 104)",
+     "aciklama": "Çatışmada kanun uygulanır.",
+     "yanlisNeden": "CBK kanunun altındadır."
+    },
+    {
+     "id": "a5",
+     "olay": "Temel haklara ilişkin milletlerarası antlaşma ile kanun çatışırsa hangisi esas alınır?",
+     "soru": "",
+     "dogru": "Milletlerarası antlaşma (md. 90)",
+     "yanlis": "Kanun",
+     "dogruSolda": true,
+     "tabela": "Milletlerarası antlaşma",
+     "aciklama": "Md. 90'a göre antlaşma esas alınır.",
+     "yanlisNeden": "Kanun bu durumda geri çekilir."
+    },
+    {
+     "id": "a6",
+     "olay": "Bilim insanlarının görüşlerine hukukta ne denir?",
+     "soru": "",
+     "dogru": "Doktrin (öğreti)",
+     "yanlis": "İçtihat",
+     "dogruSolda": false,
+     "tabela": "Doktrin (öğreti)",
+     "aciklama": "Bilimsel görüşler doktrindir.",
+     "yanlisNeden": "İçtihat yargı kararlarıdır."
+    },
+    {
+     "id": "a7",
+     "olay": "Normlar hiyerarşisinde kanunla aynı basamakta olan hangisidir?",
+     "soru": "",
+     "dogru": "Milletlerarası antlaşma",
+     "yanlis": "Yönetmelik",
+     "dogruSolda": true,
+     "tabela": "Milletlerarası antlaşma",
+     "aciklama": "Kanun ve milletlerarası antlaşma aynı basamaktadır.",
+     "yanlisNeden": "Yönetmelik en alttadır."
+    }
+   ]
+  },
+  {
+   "id": "dal",
+   "ad": "Hukukun dalları yolu",
+   "alt": "Kamu, özel, karma",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "d1",
+     "olay": "Devletler özel hukuku hangi daldadır?",
+     "soru": "",
+     "dogru": "Özel hukuk",
+     "yanlis": "Kamu hukuku",
+     "dogruSolda": false,
+     "tabela": "Özel hukuk",
+     "aciklama": "Adında devlet geçse de özel hukuktur.",
+     "yanlisNeden": "Devletler genel hukuku kamudur.",
+     "anlat": [
+      "**Kamu hukuku** (devlet tarafta, üstün yetkiyle): **anayasa**, **idare**, **ceza**, **vergi (mali)**, **yargılama**, **devletler genel hukuku**.\n\n**Özel hukuk** (kişiler eşit): **medeni** (kişiler, aile, eşya, miras), **borçlar**, **ticaret**, **devletler özel hukuku**.\n\n**Karma dallar:** **iş hukuku** ve **sosyal güvenlik hukuku**.\n\n**Devletler özel hukuku özel, devletler genel hukuku kamu.** Devletler özel hukuku yabancılık unsuru taşıyan özel ilişkilerdir."
+     ]
+    },
+    {
+     "id": "d2",
+     "olay": "Devletler genel hukuku hangi daldadır?",
+     "soru": "",
+     "dogru": "Kamu hukuku",
+     "yanlis": "Özel hukuk",
+     "dogruSolda": true,
+     "tabela": "Kamu hukuku",
+     "aciklama": "Devletler genel hukuku kamudur.",
+     "yanlisNeden": "Devletler özel hukuku özeldir."
+    },
+    {
+     "id": "d3",
+     "olay": "Hangisi karma hukuk dalıdır?",
+     "soru": "",
+     "dogru": "İş hukuku",
+     "yanlis": "Ticaret hukuku",
+     "dogruSolda": false,
+     "tabela": "İş hukuku",
+     "aciklama": "İş hukuku karmadır.",
+     "yanlisNeden": "Ticaret hukuku özel hukuktur."
+    },
+    {
+     "id": "d4",
+     "olay": "Miras hukuku hangi dalın içindedir?",
+     "soru": "",
+     "dogru": "Medeni hukuk (özel hukuk)",
+     "yanlis": "İdare hukuku",
+     "dogruSolda": true,
+     "tabela": "Medeni hukuk (özel hukuk)",
+     "aciklama": "Miras medeni hukuktadır.",
+     "yanlisNeden": "İdare hukuku kamudur."
+    },
+    {
+     "id": "d5",
+     "olay": "Vergi hukuku hangi daldadır?",
+     "soru": "",
+     "dogru": "Kamu hukuku",
+     "yanlis": "Özel hukuk",
+     "dogruSolda": false,
+     "tabela": "Kamu hukuku",
+     "aciklama": "Vergi hukuku kamudur.",
+     "yanlisNeden": "Özel hukukta kişiler eşittir."
+    },
+    {
+     "id": "d6",
+     "olay": "Sosyal güvenlik hukuku hangi daldadır?",
+     "soru": "",
+     "dogru": "Karma",
+     "yanlis": "Özel hukuk",
+     "dogruSolda": true,
+     "tabela": "Karma",
+     "aciklama": "Sosyal güvenlik karmadır.",
+     "yanlisNeden": "Yalnız özel hukuk değildir."
+    },
+    {
+     "id": "d7",
+     "olay": "Borçlar hukuku hangi daldadır?",
+     "soru": "",
+     "dogru": "Özel hukuk",
+     "yanlis": "Kamu hukuku",
+     "dogruSolda": false,
+     "tabela": "Özel hukuk",
+     "aciklama": "Borçlar özel hukuktur.",
+     "yanlisNeden": "Kamu hukukunda devlet üstündür."
+    },
+    {
+     "id": "d8",
+     "olay": "Yargılama hukuku hangi daldadır?",
+     "soru": "",
+     "dogru": "Kamu hukuku",
+     "yanlis": "Özel hukuk",
+     "dogruSolda": true,
+     "tabela": "Kamu hukuku",
+     "aciklama": "Yargılama hukuku kamudur.",
+     "yanlisNeden": "Özel hukukta kişiler eşittir."
+    },
+    {
+     "id": "d9",
+     "olay": "Ceza hukuku hangi daldadır?",
+     "soru": "",
+     "dogru": "Kamu hukuku",
+     "yanlis": "Karma",
+     "dogruSolda": false,
+     "tabela": "Kamu hukuku",
+     "aciklama": "Ceza hukuku kamudur.",
+     "yanlisNeden": "Karma dallar iş ve sosyal güvenliktir."
+    }
+   ]
+  },
+  {
+   "id": "kisi",
+   "ad": "Kişi ve ehliyet yolu",
+   "alt": "Doğumdan erginliğe",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "p1",
+     "olay": "Kişilik ne zaman başlar?",
+     "soru": "",
+     "dogru": "Sağ ve tam doğumla",
+     "yanlis": "Ana rahmine düşmekle",
+     "dogruSolda": false,
+     "tabela": "Sağ ve tam doğumla",
+     "aciklama": "Kişilik sağ ve tam doğumla başlar.",
+     "yanlisNeden": "Cenin yalnız sağ doğmak şartıyla hak ehliyetine sahiptir.",
+     "anlat": [
+      "• **Gerçek kişi:** kişilik **sağ ve tam doğumla** başlar, **ölümle** biter. **Cenin**, **sağ doğmak şartıyla** ana rahmine düştüğü andan itibaren hak ehliyetine sahiptir.\n• **Tüzel kişi:** özel hukuk: **dernek, vakıf**; kamu: **Devlet, il özel idaresi, belediye, üniversite**.\n• **Hak ehliyeti:** haklara ve borçlara sahip olabilme; **her insan**.\n• **Fiil ehliyeti:** kendi fiilleriyle hak edinme, borç altına girme. Şartlar: **ayırt etme gücü**, **ergin olmak**, **kısıtlı olmamak**.",
+      "• **Erginlik:** **18 yaş**. **Evlenme** ergin kılar. **15 yaşını doldurmuş** küçük, **kendi isteği ve velisinin rızasıyla** mahkeme kararıyla ergin kılınabilir.\n• **Mutlak hak** (mülkiyet) herkese karşı; **nispi hak** (alacak) yalnız **borçluya** karşı ileri sürülür."
+     ]
+    },
+    {
+     "id": "p2",
+     "olay": "Cenin hangi şartla hak ehliyetine sahiptir?",
+     "soru": "",
+     "dogru": "Sağ doğmak şartıyla",
+     "yanlis": "Hiçbir şartla",
+     "dogruSolda": true,
+     "tabela": "Sağ doğmak şartıyla",
+     "aciklama": "Cenin sağ doğarsa ana rahmine düştüğü andan itibaren hak sahibidir.",
+     "yanlisNeden": "Şartsız değildir."
+    },
+    {
+     "id": "p3",
+     "olay": "Hangisi özel hukuk tüzel kişisidir?",
+     "soru": "",
+     "dogru": "Vakıf",
+     "yanlis": "Belediye",
+     "dogruSolda": false,
+     "tabela": "Vakıf",
+     "aciklama": "Dernek ve vakıf özel hukuk tüzel kişisidir.",
+     "yanlisNeden": "Belediye kamu tüzel kişisidir."
+    },
+    {
+     "id": "p4",
+     "olay": "Hangisi kamu tüzel kişisidir?",
+     "soru": "",
+     "dogru": "Üniversite",
+     "yanlis": "Dernek",
+     "dogruSolda": true,
+     "tabela": "Üniversite",
+     "aciklama": "Üniversite kamu tüzel kişisidir.",
+     "yanlisNeden": "Dernek özel hukuktur."
+    },
+    {
+     "id": "p5",
+     "olay": "Kimler hak ehliyetine sahiptir?",
+     "soru": "",
+     "dogru": "Her insan",
+     "yanlis": "Yalnız ergin olanlar",
+     "dogruSolda": false,
+     "tabela": "Her insan",
+     "aciklama": "Hak ehliyeti her insandadır.",
+     "yanlisNeden": "Erginlik fiil ehliyetinin şartıdır."
+    },
+    {
+     "id": "p6",
+     "olay": "Hangisi fiil ehliyetinin şartlarından değildir?",
      "soru": "",
      "dogru": "Evli olmak",
-     "yanlis": "Ergin olmak",
-     "dogruSolda": false,
+     "yanlis": "Ayırt etme gücü",
+     "dogruSolda": true,
      "tabela": "Evli olmak",
-     "aciklama": "Fiil ehliyetinin şartları ayırt etme gücü, erginlik ve kısıtlı olmamaktır; evlilik şart değildir, yalnız ergin kılar.",
-     "yanlisNeden": "Erginlik şarttır.",
-     "anlat": [
-      "**Kişi ve ehliyet**\n\n• **Hak ehliyeti:** Haklara ve borçlara sahip olabilme; **her insan** hak ehliyetine sahiptir.\n• **Fiil ehliyeti:** Kendi fiilleriyle hak edinip borç altına girebilme. Şartları: **ayırt etme gücü**, **ergin olmak**, **kısıtlı olmamak**.\n• **Erginlik:** **18 yaşın doldurulmasıyla** başlar. **Evlenme** kişiyi ergin kılar. **15 yaşını doldurmuş** küçük, **kendi isteği ve velisinin rızasıyla** mahkeme kararıyla ergin kılınabilir."
-     ]
+     "aciklama": "Şartlar ayırt etme gücü, erginlik ve kısıtlı olmamaktır.",
+     "yanlisNeden": "Ayırt etme gücü şarttır."
     },
     {
-     "id": "q19",
-     "olay": "Türk Medeni Kanunu'na göre kaç yaşını doldurmuş küçük, kendi isteği ve velisinin rızasıyla mahkeme kararıyla ergin kılınabilir?",
+     "id": "p7",
+     "olay": "Erginlik kaç yaşında başlar?",
      "soru": "",
-     "dogru": "15",
-     "yanlis": "14",
-     "dogruSolda": false,
-     "tabela": "15",
-     "aciklama": "On beş yaşını doldurmuş küçük, kendi isteği ve velisinin rızasıyla mahkeme kararıyla ergin kılınabilir."
-    },
-    {
-     "id": "q24",
-     "olay": "Türk Medeni Kanunu'na göre kişinin kendi fiilleriyle hak edinebilmesi ve borç altına girebilmesi fiil ehliyetine sahip olmasına bağlıdır.",
-     "soru": "Hangisi fiil ehliyetinin şartlarından biri değildir?",
-     "dogru": "Türk vatandaşı olmak",
-     "yanlis": "Ergin ve kısıtsız olmak",
-     "dogruSolda": false,
-     "tabela": "Türk vatandaşı olmak",
-     "aciklama": "Fiil ehliyetinin şartları ayırt etme gücü, erginlik ve kısıtlı olmamaktır; vatandaşlık aranmaz.",
-     "yanlisNeden": "Ergin ve kısıtsız olmak şarttır."
-    },
-    {
-     "id": "q05",
-     "olay": "Türk Medeni Kanunu'na göre olağanüstü durumlarda ve pek önemli bir sebeple hâkim, kaç yaşını doldurmuş olanın evlenmesine izin verebilir?",
-     "soru": "",
-     "dogru": "16",
-     "yanlis": "17",
-     "dogruSolda": false,
-     "tabela": "16",
-     "aciklama": "Evlenme yaşı 17'dir; olağanüstü durumda hâkim 16 yaşını doldurmuş olanın evlenmesine izin verebilir.",
-     "yanlisNeden": "17 olağan evlenme yaşıdır.",
-     "anlat": [
-      "**Aile hukuku**\n\n• **Nişanlanma:** Evlenme vaadiyle olur. **Nişanlanma, evlenmeye zorlamak için dava hakkı vermez.**\n• **Evlenme yaşı:** Erkek veya kadın **17 yaşını** doldurmadıkça evlenemez. Hâkim, olağanüstü durumlarda ve pek önemli bir sebeple **16 yaşını** doldurmuş olanın evlenmesine izin verebilir."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Aile hukuku",
-   "alt": "Devlet şekilleri ve hükümet sistemleri",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q15",
-     "olay": "Türk Medeni Kanunu'na göre olağan durumda evlenme yaşı hangisidir?",
-     "soru": "",
-     "dogru": "17",
+     "dogru": "18",
      "yanlis": "15",
      "dogruSolda": false,
-     "tabela": "17",
-     "aciklama": "18 erginlik yaşıdır; evlenme yaşı 17'dir.",
-     "yanlisNeden": "Kavram karıştırıldı: 15 mahkeme kararıyla ergin kılınma yaşıdır."
+     "tabela": "18",
+     "aciklama": "Erginlik 18 yaşla başlar.",
+     "yanlisNeden": "15 mahkeme kararıyla erginlik yaşıdır."
     },
     {
-     "id": "q09",
-     "olay": "Yasama ve yürütme yetkilerinin mecliste toplandığı \"meclis hükümeti sistemi\" Türk tarihinde hangi anayasa döneminde uygulanmıştır?",
+     "id": "p8",
+     "olay": "16 yaşında evlenen kişinin erginliği nedir?",
      "soru": "",
-     "dogru": "1921 Teşkilât-ı Esasiye",
-     "yanlis": "1876 Kanun-i Esasi",
+     "dogru": "Evlenmeyle ergin olur",
+     "yanlis": "18 yaşına kadar ergin olmaz",
+     "dogruSolda": true,
+     "tabela": "Evlenmeyle ergin olur",
+     "aciklama": "Evlenme kişiyi ergin kılar.",
+     "yanlisNeden": "Evlenen 18'i beklemez."
+    },
+    {
+     "id": "p9",
+     "olay": "Mahkeme kararıyla ergin kılınmak için en az kaç yaş gerekir?",
+     "soru": "",
+     "dogru": "15",
+     "yanlis": "16",
      "dogruSolda": false,
-     "tabela": "1921 Teşkilât-ı Esasiye",
-     "aciklama": "1921 Teşkilât-ı Esasiye Kanunu güçler birliği ilkesine dayanan meclis hükümeti sistemini benimsemiştir.",
-     "yanlisNeden": "1876 Kanun-i Esasi meşruti monarşidir.",
+     "tabela": "15",
+     "aciklama": "15 yaşını doldurmuş küçük ergin kılınabilir.",
+     "yanlisNeden": "16 hâkim izniyle evlenme yaşıdır."
+    },
+    {
+     "id": "p10",
+     "olay": "Mahkeme kararıyla erginlik için kimin rızası gerekir?",
+     "soru": "",
+     "dogru": "Kendi isteği ve velisinin rızası",
+     "yanlis": "Yalnız velisinin isteği",
+     "dogruSolda": false,
+     "tabela": "Kendi isteği ve velisinin",
+     "aciklama": "Küçüğün isteği ve velinin rızası gerekir.",
+     "yanlisNeden": "Veli tek başına isteyemez."
+    },
+    {
+     "id": "p11",
+     "olay": "Alacak hakkı kime karşı ileri sürülür?",
+     "soru": "",
+     "dogru": "Yalnız borçluya (nispi hak)",
+     "yanlis": "Herkese (mutlak hak)",
+     "dogruSolda": true,
+     "tabela": "Yalnız borçluya (nispi hak)",
+     "aciklama": "Alacak nispi haktır.",
+     "yanlisNeden": "Mülkiyet mutlak haktır."
+    },
+    {
+     "id": "p12",
+     "olay": "Mülkiyet hakkı kime karşı ileri sürülür?",
+     "soru": "",
+     "dogru": "Herkese (mutlak hak)",
+     "yanlis": "Yalnız borçluya",
+     "dogruSolda": false,
+     "tabela": "Herkese (mutlak hak)",
+     "aciklama": "Mülkiyet mutlak haktır.",
+     "yanlisNeden": "Alacak nispi haktır."
+    },
+    {
+     "id": "p13",
+     "olay": "Kişilik ne zaman sona erer?",
+     "soru": "",
+     "dogru": "Ölümle",
+     "yanlis": "Kısıtlanmayla",
+     "dogruSolda": true,
+     "tabela": "Ölümle",
+     "aciklama": "Kişilik ölümle biter.",
+     "yanlisNeden": "Kısıtlanma fiil ehliyetini etkiler, kişiliği bitirmez."
+    }
+   ]
+  },
+  {
+   "id": "aile",
+   "ad": "Aile hukuku yolu",
+   "alt": "Nişandan mal rejimine",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "f1",
+     "olay": "Nişanlısı evlenmekten vazgeçen kişi, evlenmeye zorlamak için dava açabilir mi?",
+     "soru": "",
+     "dogru": "Açamaz",
+     "yanlis": "Açabilir",
+     "dogruSolda": false,
+     "tabela": "Açamaz",
+     "aciklama": "Nişanlanma evlenmeye zorlamak için dava hakkı vermez.",
+     "yanlisNeden": "Nişan evlenme borcu doğurmaz.",
      "anlat": [
-      "**Aile hukuku**\n\n• **Resmî nikâh:** Evlenme, **evlendirme memuru** önünde yapılır; dinî tören resmî nikâhtan önce yapılamaz. Medeni nikâh esası **Anayasa md. 174** ile korunan inkılap kanunlarındandır.\n• **Yasal mal rejimi:** **Edinilmiş mallara katılma** (2002 Türk Medeni Kanunu).",
-      "**Devlet şekilleri ve hükümet sistemleri**\n\n**Devlet şekilleri:**\n• **Üniter (tekli) devlet:** Tek anayasa, tek yasama, tek yürütme, tek yargı. **Türkiye** üniter devlettir.\n• **Federal devlet:** Federe devletlerin kendi anayasa, meclis ve hükümetleri vardır. **ABD, Almanya** örnektir.\n**Hükümet sistemleri:**\n• **Kuvvetler birliği: Meclis hükümeti**: Özelliği: Yasama ve yürütme mecliste toplanır; Örnek: **1921 Teşkilât-ı Esasiye** dönemi"
+      "• **Nişanlanma:** evlenme vaadiyle olur; **evlenmeye zorlamak için dava hakkı vermez**.\n• **Evlenme yaşı:** **17**. Hâkim, olağanüstü durumda ve pek önemli sebeple **16 yaşını** doldurmuşa izin verebilir.\n• **Resmî nikâh:** **evlendirme memuru** önünde; **dinî tören resmî nikâhtan önce yapılamaz**. Medeni nikâh esası **md. 174** ile korunan inkılap kanunlarındandır.\n• **Yasal mal rejimi:** **edinilmiş mallara katılma** (2002 Türk Medeni Kanunu).\n\nAkılda tut: **18 ergin, 17 evlenir, 16 hâkim izni, 15 mahkemeyle ergin.**"
      ]
     },
     {
-     "id": "q11",
-     "olay": "Aşağıdaki ülkelerden hangisi federal devlet yapısına sahiptir?",
+     "id": "f2",
+     "olay": "Olağan evlenme yaşı kaçtır?",
+     "soru": "",
+     "dogru": "17",
+     "yanlis": "18",
+     "dogruSolda": true,
+     "tabela": "17",
+     "aciklama": "Evlenme yaşı 17'dir.",
+     "yanlisNeden": "18 erginlik yaşıdır."
+    },
+    {
+     "id": "f3",
+     "olay": "Hâkim olağanüstü durumda kaç yaşındakine evlenme izni verebilir?",
+     "soru": "",
+     "dogru": "16",
+     "yanlis": "15",
+     "dogruSolda": false,
+     "tabela": "16",
+     "aciklama": "Hâkim 16 yaşını doldurmuşa izin verebilir.",
+     "yanlisNeden": "15 mahkeme kararıyla erginliktir."
+    },
+    {
+     "id": "f4",
+     "olay": "Dinî nikâh resmî nikâhtan önce yapılabilir mi?",
+     "soru": "",
+     "dogru": "Yapılamaz",
+     "yanlis": "Yapılabilir",
+     "dogruSolda": true,
+     "tabela": "Yapılamaz",
+     "aciklama": "Dinî tören resmî nikâhtan önce yapılamaz.",
+     "yanlisNeden": "Medeni nikâh esastır."
+    },
+    {
+     "id": "f5",
+     "olay": "Medeni nikâh esası Anayasa'nın hangi maddesiyle korunur?",
+     "soru": "",
+     "dogru": "174 (inkılap kanunları)",
+     "yanlis": "42",
+     "dogruSolda": false,
+     "tabela": "174 (inkılap kanunları)",
+     "aciklama": "Md. 174 inkılap kanunlarını korur.",
+     "yanlisNeden": "Md. 42 eğitim hakkıdır."
+    },
+    {
+     "id": "f6",
+     "olay": "Türk Medeni Kanunu'nda yasal mal rejimi hangisidir?",
+     "soru": "",
+     "dogru": "Edinilmiş mallara katılma",
+     "yanlis": "Mal ayrılığı",
+     "dogruSolda": true,
+     "tabela": "Edinilmiş mallara katılma",
+     "aciklama": "Yasal rejim edinilmiş mallara katılmadır.",
+     "yanlisNeden": "Mal ayrılığı sözleşmeyle seçilebilir."
+    },
+    {
+     "id": "f7",
+     "olay": "Evlenme kimin önünde yapılır?",
+     "soru": "",
+     "dogru": "Evlendirme memuru",
+     "yanlis": "İmam",
+     "dogruSolda": false,
+     "tabela": "Evlendirme memuru",
+     "aciklama": "Evlenme evlendirme memuru önünde yapılır.",
+     "yanlisNeden": "Dinî tören resmî nikâh değildir."
+    }
+   ]
+  },
+  {
+   "id": "devlet",
+   "ad": "Devlet şekilleri ve hükümet sistemleri yolu",
+   "alt": "Üniterden cumhurbaşkanlığına",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "v1",
+     "olay": "Türkiye hangi devlet şeklindedir?",
+     "soru": "",
+     "dogru": "Üniter",
+     "yanlis": "Federal",
+     "dogruSolda": false,
+     "tabela": "Üniter",
+     "aciklama": "Türkiye üniter devlettir.",
+     "yanlisNeden": "Federal devletler ABD ve Almanya'dır.",
+     "anlat": [
+      "• **Üniter (tekli) devlet:** tek anayasa, tek yasama, tek yürütme, tek yargı. **Türkiye**.\n• **Federal devlet:** federe devletlerin kendi anayasa, meclis ve hükümetleri. **ABD, Almanya**.",
+      "• **Meclis hükümeti (kuvvetler birliği):** yasama ve yürütme mecliste; **1921 Teşkilât-ı Esasiye**.\n• **Başkanlık (sert ayrılık):** yürütme halkın seçtiği başkanda; meclis hükümeti düşüremez, başkan meclisi feshedemez; **ABD**.\n• **Parlamenter (yumuşak ayrılık):** hükümet meclisten çıkar, meclise sorumludur; **güvensizlik oyu ve fesih**; **İngiltere**.\n• **Yarı başkanlık:** güçlü cumhurbaşkanı + meclise sorumlu başbakan; **Fransa**.\n• **Cumhurbaşkanlığı hükümet sistemi:** yürütme halkın seçtiği Cumhurbaşkanında; **Bakanlar Kurulu yoktur**; **Türkiye** (2017 değişikliği, **2018**'den beri). Cumhurbaşkanı **beş yıl**, en fazla **iki kez**.\n• **Kuvvetler ayrılığı** kuramı: **Montesquieu**, \"**Kanunların Ruhu**\".",
+      "• **Doğrudan demokrasi:** halk kararı kendisi alır (Antik Atina, bazı İsviçre kantonları).\n• **Temsilî demokrasi:** halk temsilcilerini seçer.\n• **Yarı doğrudan demokrasi:** temsilî sisteme **halkoylaması, halk teşebbüsü, halk vetosu** eklenir."
+     ]
+    },
+    {
+     "id": "v2",
+     "olay": "Federal devlete örnek hangisidir?",
      "soru": "",
      "dogru": "Almanya",
-     "yanlis": "İtalya",
-     "dogruSolda": false,
+     "yanlis": "Fransa",
+     "dogruSolda": true,
      "tabela": "Almanya",
-     "aciklama": "Almanya federal devlettir; Türkiye, Fransa, Japonya ve İtalya üniter devletlerdir.",
-     "yanlisNeden": "İtalya bölgesel özerklikleri olsa da üniterdir."
+     "aciklama": "Almanya federaldir.",
+     "yanlisNeden": "Fransa üniterdir."
     },
     {
-     "id": "q30",
-     "olay": "Yasama, yürütme ve yargı güçlerinin yasama organında toplandığı hükümet sistemi hangisidir?",
+     "id": "v3",
+     "olay": "Yasama ve yürütmenin mecliste toplandığı sistem hangisidir?",
      "soru": "",
-     "dogru": "Meclis hükümeti sistemi",
+     "dogru": "Meclis hükümeti (1921)",
      "yanlis": "Parlamenter sistem",
      "dogruSolda": false,
-     "tabela": "Meclis hükümeti sistemi",
-     "aciklama": "Meclis hükümeti sisteminde güçler birliği vardır; 1921 TBMM bu sisteme örnektir.",
-     "yanlisNeden": "Parlamenter sistemde yumuşak ayrılık vardır."
+     "tabela": "Meclis hükümeti (1921)",
+     "aciklama": "Kuvvetler birliği meclis hükümetidir.",
+     "yanlisNeden": "Parlamenter sistemde kuvvetler yumuşak ayrıdır."
     },
     {
-     "id": "q08",
-     "olay": "Yürütme yetkisinin halk tarafından seçilen başkanda toplandığı, meclisin hükümeti düşüremediği ve başkanın meclisi feshedemediği hükümet sistemi hangisidir?",
+     "id": "v4",
+     "olay": "Meclisin hükümeti düşüremediği, başkanın meclisi feshedemediği sistem hangisidir?",
      "soru": "",
-     "dogru": "Başkanlık sistemi",
-     "yanlis": "Yarı başkanlık sistemi",
-     "dogruSolda": false,
-     "tabela": "Başkanlık sistemi",
-     "aciklama": "Sert kuvvetler ayrılığına dayanan başkanlık sisteminin en bilinen örneği ABD'dir.",
-     "yanlisNeden": "Yarı başkanlıkta hükümet meclise de sorumludur.",
-     "anlat": [
-      "**Devlet şekilleri ve hükümet sistemleri**\n\n• **Sert kuvvetler ayrılığı: Başkanlık**: Özelliği: Yürütme halkın seçtiği başkandadır; meclis hükümeti düşüremez, başkan meclisi feshedemez; Örnek: **ABD**\n• **Yumuşak kuvvetler ayrılığı: Parlamenter sistem**: Özelliği: Hükümet meclisten çıkar ve meclise karşı sorumludur; güvensizlik oyu ve fesih vardır; Örnek: **İngiltere**"
-     ]
-    },
-    {
-     "id": "q18",
-     "olay": "Hükümetin meclisten çıktığı ve meclise karşı sorumlu olduğu, güvensizlik oyu ve fesih yetkisinin bulunduğu hükümet sistemine en uygun örnek hangisidir?",
-     "soru": "",
-     "dogru": "İngiltere",
-     "yanlis": "İsviçre",
+     "dogru": "Başkanlık (ABD)",
+     "yanlis": "Parlamenter",
      "dogruSolda": true,
-     "tabela": "İngiltere",
-     "aciklama": "Parlamenter sistemin klasik örneği İngiltere'dir; ABD başkanlık, Fransa yarı başkanlık sistemidir."
-    }
-   ]
-  },
-  {
-   "id": "y4",
-   "ad": "4. Devlet şekilleri ve hükümet sistemleri",
-   "alt": "Tarihî insan hakları belgeleri",
-   "varis": "Okul",
-   "duraklar": [
+     "tabela": "Başkanlık (ABD)",
+     "aciklama": "Sert ayrılık başkanlıktır.",
+     "yanlisNeden": "Parlamenterde güvensizlik oyu ve fesih vardır."
+    },
     {
-     "id": "q29",
-     "olay": "Yürütme organının yasama organının içinden çıktığı ve ona karşı sorumlu olduğu hükümet sistemi hangisidir?",
+     "id": "v5",
+     "olay": "Hükümetin meclisten çıktığı ve meclise sorumlu olduğu sistem hangisidir?",
      "soru": "",
-     "dogru": "Parlamenter sistem",
-     "yanlis": "Başkanlık sistemi",
+     "dogru": "Parlamenter (İngiltere)",
+     "yanlis": "Başkanlık",
+     "dogruSolda": false,
+     "tabela": "Parlamenter (İngiltere)",
+     "aciklama": "Parlamenter sistemde hükümet meclise sorumludur.",
+     "yanlisNeden": "Başkanlıkta yürütme halktan gelir."
+    },
+    {
+     "id": "v6",
+     "olay": "Güçlü cumhurbaşkanı ile meclise sorumlu başbakanın birlikte olduğu sistem hangisidir?",
+     "soru": "",
+     "dogru": "Yarı başkanlık (Fransa)",
+     "yanlis": "Cumhurbaşkanlığı hükümet sistemi",
      "dogruSolda": true,
-     "tabela": "Parlamenter sistem",
-     "aciklama": "Parlamenter sistemde hükümet meclisten çıkar ve meclise karşı sorumludur.",
-     "yanlisNeden": "Başkanlık sisteminde yürütme halk tarafından seçilir."
+     "tabela": "Yarı başkanlık (Fransa)",
+     "aciklama": "Yarı başkanlıkta başbakan da vardır.",
+     "yanlisNeden": "Türkiye'nin sisteminde başbakan ve Bakanlar Kurulu yoktur."
     },
     {
-     "id": "q31",
-     "olay": "Sert kuvvetler ayrılığının uygulandığı ve devlet başkanının halk tarafından seçildiği başkanlık sistemine en tipik örnek aşağıdaki ülkelerden hangisidir?",
+     "id": "v7",
+     "olay": "Bakanlar Kurulu'nun olmadığı sistem hangisidir?",
      "soru": "",
-     "dogru": "ABD",
-     "yanlis": "Fransa",
+     "dogru": "Cumhurbaşkanlığı hükümet sistemi",
+     "yanlis": "Parlamenter sistem",
      "dogruSolda": false,
-     "tabela": "ABD",
-     "aciklama": "Başkanlık sisteminin tipik örneği ABD'dir.",
-     "yanlisNeden": "Fransa yarı başkanlık sisteminin örneğidir."
+     "tabela": "Cumhurbaşkanlığı hükümet",
+     "aciklama": "Türkiye'nin sisteminde Bakanlar Kurulu yoktur.",
+     "yanlisNeden": "Parlamenter sistemde Bakanlar Kurulu vardır."
     },
     {
-     "id": "q20",
-     "olay": "Halkın temsilcilerini seçtiği sisteme halkoylaması, halk teşebbüsü ve halk vetosu gibi araçların eklendiği demokrasi türü hangisidir?",
+     "id": "v8",
+     "olay": "Cumhurbaşkanlığı hükümet sistemi hangi yıldan beri uygulanıyor?",
      "soru": "",
-     "dogru": "Yarı doğrudan demokrasi",
-     "yanlis": "Doğrudan demokrasi",
-     "dogruSolda": false,
-     "tabela": "Yarı doğrudan demokrasi",
-     "aciklama": "Yarı doğrudan demokrasi, temsilî sisteme halkın doğrudan katıldığı araçlar ekler.",
-     "anlat": [
-      "**Devlet şekilleri ve hükümet sistemleri**\n\n• **Yarı başkanlık**: Özelliği: Halkın seçtiği güçlü bir cumhurbaşkanı ile meclise karşı sorumlu bir başbakan birlikte vardır; Örnek: **Fransa**\n• **Cumhurbaşkanlığı hükümet sistemi**: Özelliği: Yürütme yetkisi halkın seçtiği Cumhurbaşkanındadır; Bakanlar Kurulu yoktur; Örnek: **Türkiye** (2017 değişikliği, 2018'den beri)\n**Demokrasi türleri:**\n• **Doğrudan demokrasi:** Halk kararları kendisi alır (Antik Atina, bazı İsviçre kantonları).",
-      "**Devlet şekilleri ve hükümet sistemleri**\n\n• **Temsilî demokrasi:** Halk temsilcilerini seçer.\n• **Yarı doğrudan demokrasi:** Temsilî sisteme halkoylaması (referandum), halk teşebbüsü, halk vetosu gibi araçlar eklenir."
-     ]
-    },
-    {
-     "id": "q06",
-     "olay": "İngiltere'de kralın yetkilerini sınırlayan ve ilk insan hakları belgesi kabul edilen belge hangisidir?",
-     "soru": "",
-     "dogru": "Magna Carta",
-     "yanlis": "Virginia Haklar Bildirgesi",
-     "dogruSolda": false,
-     "tabela": "Magna Carta",
-     "aciklama": "Magna Carta 1215'te İngiltere'de kralın yetkilerini sınırlamıştır.",
-     "yanlisNeden": "Virginia Bildirgesi 1776'dır.",
-     "anlat": [
-      "**Tarihî insan hakları belgeleri**\n\n• **Magna Carta**: Yıl: **1215**; Ülke / kuruluş: İngiltere; Önemi: Kralın yetkilerini ilk kez sınırlayan belge\n• **Habeas Corpus**: Yıl: 1679; Ülke / kuruluş: İngiltere; Önemi: Keyfî tutuklamaya karşı güvence\n• **Haklar Bildirgesi (Bill of Rights)**: Yıl: 1689; Ülke / kuruluş: İngiltere; Önemi: Parlamentonun üstünlüğü\n• **Virginia Haklar Bildirgesi**: Yıl: 1776; Ülke / kuruluş: ABD; Önemi: İlk yazılı haklar bildirgesi sayılır"
-     ]
-    },
-    {
-     "id": "q07",
-     "olay": "Birleşmiş Milletler İnsan Hakları Evrensel Beyannamesi hangi yıl kabul edilmiştir?",
-     "soru": "",
-     "dogru": "1948",
-     "yanlis": "1950",
+     "dogru": "2018",
+     "yanlis": "2017",
      "dogruSolda": true,
-     "tabela": "1948",
-     "aciklama": "Beyanname 10 Aralık 1948'de kabul edildi; 10 Aralık İnsan Hakları Günü'dür.",
-     "yanlisNeden": "1950 Avrupa İnsan Hakları Sözleşmesi'nin imzalandığı yıldır.",
-     "anlat": [
-      "**Tarihî insan hakları belgeleri**\n\n• **Bağımsızlık Bildirgesi**: Yıl: 1776; Ülke / kuruluş: ABD; Önemi: Yaşama, özgürlük, mutluluğu arama hakkı\n• **İnsan ve Yurttaş Hakları Bildirgesi**: Yıl: **1789**; Ülke / kuruluş: Fransa; Önemi: Fransız İhtilali'nin ürünü\n• **İnsan Hakları Evrensel Beyannamesi**: Yıl: **10 Aralık 1948**; Ülke / kuruluş: Birleşmiş Milletler; Önemi: Evrensel ilk belge; 10 Aralık İnsan Hakları Günü"
-     ]
+     "tabela": "2018",
+     "aciklama": "Sistem 2018'den beri uygulanıyor.",
+     "yanlisNeden": "2017 anayasa değişikliğinin yılıdır."
     },
     {
-     "id": "q12",
-     "olay": "Avrupa İnsan Hakları Sözleşmesi'nin uygulanmasını denetleyen yargı organı hangisidir?",
-     "soru": "",
-     "dogru": "Avrupa İnsan Hakları Mahkemesi",
-     "yanlis": "BM İnsan Hakları Konseyi",
-     "dogruSolda": false,
-     "tabela": "Tarihî insan hakları",
-     "aciklama": "Avrupa Konseyi bünyesinde 1950'de imzalanan Sözleşme'nin denetim organı Avrupa İnsan Hakları Mahkemesidir (AİHM).",
-     "yanlisNeden": "BM İnsan Hakları Konseyi yargı organı değildir.",
-     "anlat": [
-      "**Tarihî insan hakları belgeleri**\n\n• **Avrupa İnsan Hakları Sözleşmesi**: Yıl: 1950; Ülke / kuruluş: Avrupa Konseyi; Önemi: Türkiye 1954'te onayladı; denetim organı AİHM\n• **Çocuk Hakları Sözleşmesi**: Yıl: **1989**; Ülke / kuruluş: Birleşmiş Milletler; Önemi: Türkiye 1990'da imzaladı"
-     ]
-    },
-    {
-     "id": "q21",
-     "olay": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Avrupa İnsan Hakları Sözleşmesi – 1919",
-     "yanlis": "Çocuk Hakları Sözleşmesi – 1989",
-     "dogruSolda": true,
-     "tabela": "Tarihî insan hakları",
-     "aciklama": "Avrupa İnsan Hakları Sözleşmesi 1950'de imzalanmıştır; Türkiye 1954'te onaylamıştır."
-    }
-   ]
-  },
-  {
-   "id": "y5",
-   "ad": "5. Tarihî insan hakları belgeleri",
-   "alt": "Sık sorulan hukuk ayrıntıları",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q16",
-     "olay": "Aşağıdaki insan hakları belgelerinden hangisi kronolojik olarak en eskidir?",
-     "soru": "",
-     "dogru": "Magna Carta",
-     "yanlis": "Haklar Bildirgesi (Bill of Rights)",
-     "dogruSolda": false,
-     "tabela": "Magna Carta",
-     "aciklama": "Fransız bildirgesi en bilinendir ama en eskisi 1215 tarihli Magna Carta'dır.",
-     "yanlisNeden": "İngiltere benzerliği: 1689'dur.",
-     "anlat": [
-      "**Tarihî insan hakları belgeleri**\n\nSakın düşme: **Magna Carta 1215, İngiltere**; Fransız bildirgesi **1789**; BM Evrensel Beyannamesi **1948**. \"İlk insan hakları belgesi\" sorusunda Magna Carta, \"evrensel ilk belge\" sorusunda 1948 Beyannamesi.\nZihin kodu: **\"Din-Ahlak-Örf-Görgü-Hukuk; yaptırım devletinse hukuk.\"**\n**\"Devletler özel hukuku özel, devletler genel hukuku kamu.\"**\n**\"18 ergin, 17 evlenir, 16 hâkim izni, 15 mahkemeyle ergin.\"**",
-      "**Tarihî insan hakları belgeleri**\n\n**\"1215 Magna, 1789 Fransa, 1948 BM, 1989 Çocuk.\"**"
-     ]
-    },
-    {
-     "id": "q23",
-     "olay": "Alacak hakkıyla ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Yalnız borçluya karşı ileri sürülebilen nispi bir haktır",
-     "yanlis": "Herkese karşı ileri sürülebilir",
-     "dogruSolda": true,
-     "tabela": "Sık sorulan hukuk",
-     "aciklama": "Alacak hakkı yalnız borçluya karşı ileri sürülebilir; nispi haktır.",
-     "yanlisNeden": "Herkese karşı ileri sürülen mutlak haktır.",
-     "anlat": [
-      "**Sık sorulan hukuk ayrıntıları**\n\n• **Mutlak hak – nispi hak:** Mülkiyet gibi **mutlak haklar** herkese karşı ileri sürülür. **Alacak hakkı** gibi **nispi haklar** yalnız **borçluya** karşı ileri sürülebilir.\n• **Kuvvetler ayrılığı** kuramını **Montesquieu** \"Kanunların Ruhu\" adlı eserinde geliştirdi."
-     ]
-    },
-    {
-     "id": "q28",
-     "olay": "Devlet iktidarının yasama, yürütme ve yargı olarak ayrı organlara bölünmesini savunan kuvvetler ayrılığı kuramını \"Kanunların Ruhu\" adlı eserinde geliştiren düşünür hangisidir?",
-     "soru": "",
-     "dogru": "Montesquieu",
-     "yanlis": "Machiavelli",
-     "dogruSolda": false,
-     "tabela": "Montesquieu",
-     "aciklama": "Kuvvetler ayrılığı kuramını Montesquieu geliştirdi.",
-     "yanlisNeden": "Machiavelli \"Hükümdar\"ın yazarıdır."
-    },
-    {
-     "id": "q26",
-     "olay": "1982 Anayasası'na göre temel hak ve özgürlüklere ilişkin usulüne göre yürürlüğe konulmuş bir milletlerarası antlaşma ile bir kanunun aynı konuda farklı hükümler içermesi hâlinde hangisi gerçekleşir?",
-     "soru": "",
-     "dogru": "Milletlerarası antlaşma esas alınır",
-     "yanlis": "Cumhurbaşkanlığı kararnamesi uygulanır",
-     "dogruSolda": false,
-     "tabela": "Sık sorulan hukuk",
-     "aciklama": "Anayasa md. 90'a göre bu durumda milletlerarası antlaşma hükümleri esas alınır.",
-     "yanlisNeden": "CBK çatışmanın tarafı değildir.",
-     "anlat": [
-      "**Sık sorulan hukuk ayrıntıları**\n\n• **Anayasa md. 90:** Usulüne göre yürürlüğe konmuş **temel hak ve özgürlüklere ilişkin** milletlerarası antlaşma ile kanun aynı konuda farklı hükümler içerirse **milletlerarası antlaşma** esas alınır.\n• **Devlet şekli:** Türkiye tek yasama, yürütme ve yargı merkezine sahip **tekçi (üniter)** devlettir; ABD ve Almanya federal devlettir.\n• **Cumhurbaşkanı:** Görev süresi **beş yıl**; bir kişi en fazla **iki kez** seçilebilir."
-     ]
-    },
-    {
-     "id": "q27",
-     "olay": "Devletler, yapıları bakımından tekçi (üniter) ve birleşik devletler olarak sınıflandırılır.",
-     "soru": "Türkiye devlet şekli bakımından hangisine örnektir?",
-     "dogru": "Tekçi (üniter) devlet",
-     "yanlis": "Federal devlet",
-     "dogruSolda": true,
-     "tabela": "Tekçi (üniter) devlet",
-     "aciklama": "Türkiye tek bir yasama, yürütme ve yargı merkezine sahip tekçi devlettir.",
-     "yanlisNeden": "Federal devlette birden çok yasama merkezi vardır."
-    },
-    {
-     "id": "q32",
-     "olay": "1982 Anayasası'na göre bir kişinin Cumhurbaşkanı seçilebileceği en fazla dönem sayısı hangisidir?",
+     "id": "v9",
+     "olay": "Bir kişi en fazla kaç kez Cumhurbaşkanı seçilebilir?",
      "soru": "",
      "dogru": "İki",
      "yanlis": "Bir",
      "dogruSolda": false,
      "tabela": "İki",
-     "aciklama": "Cumhurbaşkanının görev süresi beş yıldır ve bir kişi en fazla iki kez seçilebilir.",
-     "yanlisNeden": "Bir dönemle sınırlı değildir."
+     "aciklama": "En fazla iki kez seçilebilir.",
+     "yanlisNeden": "Tek dönem sınırı yoktur."
+    },
+    {
+     "id": "v10",
+     "olay": "Kuvvetler ayrılığı kuramını kim geliştirdi?",
+     "soru": "",
+     "dogru": "Montesquieu",
+     "yanlis": "Rousseau",
+     "dogruSolda": false,
+     "tabela": "Montesquieu",
+     "aciklama": "Kuramı Montesquieu, Kanunların Ruhu'nda geliştirdi.",
+     "yanlisNeden": "Rousseau Toplum Sözleşmesi'yle bilinir."
+    },
+    {
+     "id": "v11",
+     "olay": "Halkın kararları kendisinin aldığı demokrasi hangisidir?",
+     "soru": "",
+     "dogru": "Doğrudan demokrasi",
+     "yanlis": "Temsilî demokrasi",
+     "dogruSolda": true,
+     "tabela": "Doğrudan demokrasi",
+     "aciklama": "Halk kararı kendisi alırsa doğrudan demokrasidir.",
+     "yanlisNeden": "Temsilîde halk temsilci seçer."
+    },
+    {
+     "id": "v12",
+     "olay": "Temsilî sisteme halkoylaması ve halk vetosu eklenirse hangi demokrasi olur?",
+     "soru": "",
+     "dogru": "Yarı doğrudan demokrasi",
+     "yanlis": "Doğrudan demokrasi",
+     "dogruSolda": false,
+     "tabela": "Yarı doğrudan demokrasi",
+     "aciklama": "Bu araçlar yarı doğrudan demokrasidir.",
+     "yanlisNeden": "Doğrudan demokrasi temsilci kullanmaz."
+    },
+    {
+     "id": "v13",
+     "olay": "Halkın temsilcilerini seçtiği demokrasi hangisidir?",
+     "soru": "",
+     "dogru": "Temsilî demokrasi",
+     "yanlis": "Yarı doğrudan demokrasi",
+     "dogruSolda": true,
+     "tabela": "Temsilî demokrasi",
+     "aciklama": "Temsilci seçmek temsilî demokrasidir.",
+     "yanlisNeden": "Yarı doğrudan demokraside ek araçlar da vardır."
+    },
+    {
+     "id": "v14",
+     "olay": "Cumhurbaşkanının görev süresi kaç yıldır?",
+     "soru": "",
+     "dogru": "5",
+     "yanlis": "7",
+     "dogruSolda": false,
+     "tabela": "5",
+     "aciklama": "Görev süresi beş yıldır.",
+     "yanlisNeden": "7 yıl eski süredir."
+    }
+   ]
+  },
+  {
+   "id": "belge",
+   "ad": "İnsan hakları belgeleri yolu",
+   "alt": "Magna Carta'dan Çocuk Haklarına",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "h1",
+     "olay": "Kralın yetkilerini ilk kez sınırlayan belge hangisidir?",
+     "soru": "",
+     "dogru": "Magna Carta (1215)",
+     "yanlis": "Bill of Rights (1689)",
+     "dogruSolda": false,
+     "tabela": "Magna Carta (1215)",
+     "aciklama": "İlk sınırlama Magna Carta'dır.",
+     "yanlisNeden": "Bill of Rights parlamentonun üstünlüğüdür.",
+     "anlat": [
+      "• **Magna Carta (1215, İngiltere):** kralın yetkilerini **ilk kez** sınırlayan belge\n• **Habeas Corpus (1679, İngiltere):** **keyfî tutuklamaya** karşı güvence\n• **Haklar Bildirgesi (Bill of Rights, 1689, İngiltere):** **parlamentonun üstünlüğü**\n• **Virginia Haklar Bildirgesi (1776, ABD):** **ilk yazılı haklar bildirgesi**\n• **Bağımsızlık Bildirgesi (1776, ABD):** yaşama, özgürlük, **mutluluğu arama** hakkı",
+      "• **İnsan ve Yurttaş Hakları Bildirgesi (1789, Fransa):** Fransız İhtilali'nin ürünü\n• **İnsan Hakları Evrensel Beyannamesi (10 Aralık 1948, BM):** **evrensel ilk belge**; 10 Aralık İnsan Hakları Günü\n• **Avrupa İnsan Hakları Sözleşmesi (1950, Avrupa Konseyi):** Türkiye **1954**'te onayladı; denetim organı **AİHM**\n• **Çocuk Hakları Sözleşmesi (1989, BM):** Türkiye **1990**'da imzaladı\n\nAkılda tut: **1215 Magna, 1789 Fransa, 1948 BM, 1989 Çocuk.** \"İlk belge\" Magna Carta, \"evrensel ilk belge\" 1948."
+     ]
+    },
+    {
+     "id": "h2",
+     "olay": "Keyfî tutuklamaya karşı güvence getiren belge hangisidir?",
+     "soru": "",
+     "dogru": "Habeas Corpus (1679)",
+     "yanlis": "Magna Carta",
+     "dogruSolda": true,
+     "tabela": "Habeas Corpus (1679)",
+     "aciklama": "Habeas Corpus keyfî tutuklamaya karşıdır.",
+     "yanlisNeden": "Magna Carta kralın yetkisini sınırladı."
+    },
+    {
+     "id": "h3",
+     "olay": "Parlamentonun üstünlüğünü kabul eden İngiliz belgesi hangisidir?",
+     "soru": "",
+     "dogru": "Haklar Bildirgesi (Bill of Rights, 1689)",
+     "yanlis": "Habeas Corpus",
+     "dogruSolda": false,
+     "tabela": "Haklar Bildirgesi (Bill of",
+     "aciklama": "Bill of Rights parlamentonun üstünlüğüdür.",
+     "yanlisNeden": "Habeas Corpus tutuklamayla ilgilidir."
+    },
+    {
+     "id": "h4",
+     "olay": "İlk yazılı haklar bildirgesi sayılan belge hangisidir?",
+     "soru": "",
+     "dogru": "Virginia Haklar Bildirgesi (1776)",
+     "yanlis": "Bağımsızlık Bildirgesi",
+     "dogruSolda": true,
+     "tabela": "Virginia Haklar Bildirgesi",
+     "aciklama": "İlk yazılı bildirge Virginia'dır.",
+     "yanlisNeden": "Bağımsızlık Bildirgesi aynı yıl ama ayrı belgedir."
+    },
+    {
+     "id": "h5",
+     "olay": "\"Mutluluğu arama hakkı\"nı içeren belge hangisidir?",
+     "soru": "",
+     "dogru": "ABD Bağımsızlık Bildirgesi (1776)",
+     "yanlis": "Fransız bildirgesi",
+     "dogruSolda": false,
+     "tabela": "ABD Bağımsızlık Bildirgesi",
+     "aciklama": "Mutluluğu arama Bağımsızlık Bildirgesi'ndedir.",
+     "yanlisNeden": "Fransız bildirgesi 1789'dur."
+    },
+    {
+     "id": "h6",
+     "olay": "Fransız İhtilali'nin ürünü olan belge hangisidir?",
+     "soru": "",
+     "dogru": "İnsan ve Yurttaş Hakları Bildirgesi (1789)",
+     "yanlis": "Magna Carta",
+     "dogruSolda": true,
+     "tabela": "İnsan ve Yurttaş Hakları",
+     "aciklama": "1789 bildirgesi İhtilal'in ürünüdür.",
+     "yanlisNeden": "Magna Carta İngiliz belgesidir."
+    },
+    {
+     "id": "h7",
+     "olay": "Evrensel ilk insan hakları belgesi hangisidir?",
+     "soru": "",
+     "dogru": "İnsan Hakları Evrensel Beyannamesi (1948)",
+     "yanlis": "Magna Carta",
+     "dogruSolda": false,
+     "tabela": "İnsan Hakları Evrensel",
+     "aciklama": "Evrensel ilk belge 1948 Beyannamesi'dir.",
+     "yanlisNeden": "Magna Carta ilk belgedir ama evrensel değildir."
+    },
+    {
+     "id": "h8",
+     "olay": "İnsan Hakları Günü hangi tarihtir?",
+     "soru": "",
+     "dogru": "10 Aralık",
+     "yanlis": "20 Kasım",
+     "dogruSolda": true,
+     "tabela": "10 Aralık",
+     "aciklama": "10 Aralık 1948 Beyannamesi'nin tarihidir.",
+     "yanlisNeden": "20 Kasım Dünya Çocuk Hakları Günü'dür."
+    },
+    {
+     "id": "h9",
+     "olay": "Türkiye Avrupa İnsan Hakları Sözleşmesi'ni hangi yılda onayladı?",
+     "soru": "",
+     "dogru": "1954",
+     "yanlis": "1950",
+     "dogruSolda": false,
+     "tabela": "1954",
+     "aciklama": "Türkiye 1954'te onayladı.",
+     "yanlisNeden": "1950 sözleşmenin imzalandığı yıldır."
+    },
+    {
+     "id": "h10",
+     "olay": "Avrupa İnsan Hakları Sözleşmesi'nin denetim organı hangisidir?",
+     "soru": "",
+     "dogru": "AİHM",
+     "yanlis": "Uluslararası Adalet Divanı",
+     "dogruSolda": false,
+     "tabela": "AİHM",
+     "aciklama": "Denetim organı AİHM'dir.",
+     "yanlisNeden": "Adalet Divanı BM organıdır."
+    },
+    {
+     "id": "h11",
+     "olay": "Çocuk Hakları Sözleşmesi hangi yıldadır?",
+     "soru": "",
+     "dogru": "1989",
+     "yanlis": "1948",
+     "dogruSolda": true,
+     "tabela": "1989",
+     "aciklama": "Çocuk Hakları Sözleşmesi 1989'dur.",
+     "yanlisNeden": "1948 Evrensel Beyanname'dir."
+    },
+    {
+     "id": "h12",
+     "olay": "Türkiye Çocuk Hakları Sözleşmesi'ni hangi yılda imzaladı?",
+     "soru": "",
+     "dogru": "1990",
+     "yanlis": "1989",
+     "dogruSolda": false,
+     "tabela": "1990",
+     "aciklama": "Türkiye 1990'da imzaladı.",
+     "yanlisNeden": "1989 sözleşmenin kabul yılıdır."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Bir öğrenci \"Devletler özel hukuku kamu hukukudur\" dedi.",
+   "soru": "Doğru mu?",
+   "dogru": "Yanlış, özel hukuktur",
+   "yanlis": "Doğru",
+   "dogruSolda": true,
+   "tabela": "Yanlış, özel hukuktur",
+   "aciklama": "Devletler özel hukuku özel hukuktur.",
+   "yanlisNeden": "Adındaki \"devlet\" yanıltıcıdır."
+  },
+  {
+   "id": "e2",
+   "olay": "17 yaşındaki bir öğrenci evlendi.",
+   "soru": "Ergin sayılır mı?",
+   "dogru": "Evet, evlenme ergin kılar",
+   "yanlis": "Hayır, 18'i beklemeli",
+   "dogruSolda": false,
+   "tabela": "Evet, evlenme ergin kılar",
+   "aciklama": "Evlenme kişiyi ergin kılar.",
+   "yanlisNeden": "18 yaş yalnız evlenmeyenler içindir."
+  },
+  {
+   "id": "e3",
+   "olay": "Hangi eşleştirme yanlıştır?",
+   "soru": "",
+   "dogru": "Parlamenter sistem - ABD",
+   "yanlis": "Yarı başkanlık - Fransa",
+   "dogruSolda": true,
+   "tabela": "Parlamenter sistem - ABD",
+   "aciklama": "ABD başkanlık sistemidir; parlamenter örnek İngiltere'dir.",
+   "yanlisNeden": "Fransa yarı başkanlıktır, doğrudur."
+  },
+  {
+   "id": "e4",
+   "olay": "Okul müdürünün öğretmeni görevlendirme işlemi mahkemece kaldırıldı.",
+   "soru": "Bu hangi hukuk dalının konusudur?",
+   "dogru": "İdare hukuku",
+   "yanlis": "Borçlar hukuku",
+   "dogruSolda": false,
+   "tabela": "İdare hukuku",
+   "aciklama": "İdari işlemin iptali idare hukukudur.",
+   "yanlisNeden": "Borçlar hukuku özel hukuktur."
+  },
+  {
+   "id": "e5",
+   "olay": "Hangi sıralama doğrudur?",
+   "soru": "",
+   "dogru": "Magna Carta, Habeas Corpus, Fransız bildirgesi, BM Beyannamesi",
+   "yanlis": "Habeas Corpus, Magna Carta, BM Beyannamesi, Fransız bildirgesi",
+   "dogruSolda": true,
+   "tabela": "Magna Carta, Habeas Corpus",
+   "aciklama": "1215, 1679, 1789, 1948.",
+   "yanlisNeden": "Magna Carta en eskisidir."
+  },
+  {
+   "id": "e6",
+   "olay": "Bir derneğin kişiliği hangi türdendir?",
+   "soru": "",
+   "dogru": "Özel hukuk tüzel kişisi",
+   "yanlis": "Kamu tüzel kişisi",
+   "dogruSolda": false,
+   "tabela": "Özel hukuk tüzel kişisi",
+   "aciklama": "Dernek özel hukuk tüzel kişisidir.",
+   "yanlisNeden": "Kamu tüzel kişileri devlet, belediye, üniversite gibidir."
+  },
+  {
+   "id": "e7",
+   "olay": "Hukukun asli yazılı kaynaklarından hangisi normlar hiyerarşisinde Anayasa'nın hemen altındadır?",
+   "soru": "",
+   "dogru": "Kanun",
+   "yanlis": "Yönetmelik",
+   "dogruSolda": true,
+   "tabela": "Kanun",
+   "aciklama": "Anayasa'nın altında kanun ve milletlerarası antlaşma vardır.",
+   "yanlisNeden": "Yönetmelik en alttadır."
+  }
+ ]
 }

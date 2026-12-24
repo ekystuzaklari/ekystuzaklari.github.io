@@ -1,283 +1,639 @@
 {
  "konu": "gk-b18",
  "ad": "Genel Kültür Haritası ve Türk Tarihi Zaman Çizelgesi",
- "alt": "10 anlatım, 21 çatal.",
+ "alt": "Genel Kültür haritası: üç kutu ve Türk tarihi tek çizgide.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Bu bölüm neden var?",
-   "alt": "Üç kutu, Türk tarihi: büyük çizgi",
+   "id": "kisa",
+   "ad": "Kısa yol: üç kutu",
+   "alt": "Tarih, coğrafya, kültür-yurttaşlık",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q07",
-     "olay": "Hangisi Genel Kültür alanının coğrafya konuları arasında yer alır?",
+     "id": "k1",
+     "olay": "Sınavda Genel Kültür'den kaç soru gelir?",
      "soru": "",
-     "dogru": "Toprak tipleri ve maden yatakları",
-     "yanlis": "Avrupa İnsan Hakları Mahkemesi",
-     "dogruSolda": true,
-     "tabela": "Üç kutu",
-     "aciklama": "Toprak tipleri ve madenler coğrafyanın konusudur. Kanun-i Esasi tarih, AİHM uluslararası kuruluşlar, Köy Enstitüleri eğitim tarihi, Kutadgu Bilig kültür-edebiyat konusudur.",
-     "yanlisNeden": "Kutu karıştırıldı: AİHM uluslararası kuruluşlar konusudur.",
-     "anlat": [
-      "**Bu bölüm neden var?**\n\nGenel Kültür aslında **üç ayrı dersin** karışımıdır: tarih, coğrafya, kültür-yurttaşlık. Sınavda 16 soru gelir ve hangi dersten geleceği belli değildir. Bu bölüm önce üç kutuyu, sonra en çok sıra sorusu çıkan **Türk tarihini tek çizgide** gösterir.",
-      "**Üç kutu**\n\n• **Tarih**: İslamiyet öncesi Türk devletleri, Türk-İslam devletleri, Anadolu Selçukluları, Osmanlı'nın dört dönemi\n• **Coğrafya**: Konum ve sınırlar, yer şekilleri ve sular, iklim-bitki-toprak, nüfus-ekonomi-maden\n• **Kültür ve yurttaşlık**: Temel yurttaşlık bilgisi, Türk eğitim tarihi, uluslararası kuruluşlar, kültür-sanat, eserler ve ödüller, güncel gelişmeler"
-     ]
-    },
-    {
-     "id": "q21",
-     "olay": "Genel Kültür alanında \"Kültür ve yurttaşlık\" kutusunda yer alan konu hangisidir?",
-     "soru": "",
-     "dogru": "Uluslararası kuruluşlar",
-     "yanlis": "Yer şekilleri ve sular",
-     "dogruSolda": true,
-     "tabela": "Uluslararası kuruluşlar",
-     "aciklama": "Tarih, coğrafya ve kültür-yurttaşlık olmak üzere üç kutu vardır."
-    },
-    {
-     "id": "q15",
-     "olay": "Osmanlı Devleti'nin duraklama, gerileme ve dağılma dönemlerinin denk geldiği yüzyıllar sırasıyla hangisinde doğru olarak verilmiştir?",
-     "soru": "",
-     "dogru": "17, 18, 19",
-     "yanlis": "17, 19, 20",
-     "dogruSolda": true,
-     "tabela": "17, 18, 19",
-     "aciklama": "Duraklama 17., gerileme 18., dağılma 19. yüzyıl - 1922.",
-     "anlat": [
-      "**Türk tarihi: büyük çizgi**\n\n• **İslamiyet öncesi Türk devletleri**: **MÖ 3. yüzyıl - 8. yüzyıl**\n• **Türk-İslam devletleri**: **10.-12. yüzyıl**\n• **Anadolu Selçukluları**: **1075-1308** (1243'ten sonra Moğol egemenliğinde)\n• **Osmanlı: kuruluş**: **1299-1453**\n• **Osmanlı: yükselme**: **1453-1579**\n• **Osmanlı: duraklama**: **17. yüzyıl**\n• **Osmanlı: gerileme**: **18. yüzyıl**\n• **Osmanlı: dağılma**: **19. yüzyıl - 1922**"
-     ]
-    },
-    {
-     "id": "q19",
-     "olay": "Osmanlı yükselme döneminin yılları hangisidir?",
-     "soru": "",
-     "dogru": "1453-1579",
-     "yanlis": "1299-1453",
-     "dogruSolda": true,
-     "tabela": "1453-1579",
-     "aciklama": "Kuruluş 1299-1453, yükselme 1453-1579."
-    },
-    {
-     "id": "q12",
-     "olay": "Büyük Selçuklu Devleti aşağıdaki savaşlardan hangisiyle kurulmuştur?",
-     "soru": "",
-     "dogru": "Dandanakan",
-     "yanlis": "Malazgirt",
-     "dogruSolda": true,
-     "tabela": "Dandanakan",
-     "aciklama": "Selçuklular 1040 Dandanakan Savaşı'nda Gaznelileri yenerek devletlerini kurdu.",
-     "yanlisNeden": "Ünlü savaş tuzağı: Malazgirt Anadolu'nun kapısını açtı.",
-     "anlat": [
-      "**İlk Türk devletlerinden Selçuklulara**\n\n• **Asya Hun Devleti**: **MÖ 3. yüzyıl**\n• **Kavimler Göçü (Avrupa Hunları)**: **375**\n• **I. Kök Türk Devleti**: **552**\n• **II. Kök Türk (Kutluk) Devleti**: **682**\n• **Uygur Devleti**: **745**\n• **Talas Savaşı**: **751**\n• **Dandanakan Savaşı (Büyük Selçuklu)**: **1040**\n• **Tuğrul Bey'in Bağdat'a girişi**: **1055**\n• **Malazgirt Savaşı**: **26 Ağustos 1071**\n• **Anadolu Selçuklu Devleti'nin kuruluşu**: **1075**"
-     ]
-    },
-    {
-     "id": "q16",
-     "olay": "Aşağıdaki olaylardan hangisi kronolojik olarak en önce gerçekleşmiştir?",
-     "soru": "",
-     "dogru": "Kavimler Göçü",
-     "yanlis": "Talas Savaşı",
+     "dogru": "16",
+     "yanlis": "12",
      "dogruSolda": false,
-     "tabela": "Kavimler Göçü",
-     "aciklama": "Sıra: Kavimler Göçü (375), I. Kök Türk (552), Uygur (745), Talas (751), Dandanakan (1040)."
+     "tabela": "16",
+     "aciklama": "Genel Kültür 16 sorudur.",
+     "yanlisNeden": "12 İnkılap ve Eğitim Bilimleri'nin soru sayısıdır.",
+     "anlat": [
+      "Genel Kültür aslında **üç ayrı dersin** karışımıdır. Sınavda **16** soru gelir; hangi dersten geleceği belli değildir.\n\n• **Tarih:** İslamiyet öncesi Türk devletleri, Türk-İslam devletleri, Anadolu Selçukluları, Osmanlı'nın dört dönemi\n• **Coğrafya:** konum ve sınırlar, yer şekilleri ve sular, iklim-bitki-toprak, nüfus-ekonomi-maden\n• **Kültür ve yurttaşlık:** yurttaşlık bilgisi, Türk eğitim tarihi, uluslararası kuruluşlar, kültür-sanat, eserler ve ödüller, güncel gelişmeler\n\nÇalışma yolu: haritayı oku, sesli dersi dinle; tarih tablolarında **Kendimi sına** ile tarihleri çalış; en sonda **İlkler, Enler ve Nerede?** bölümünü çalış."
+     ]
     },
     {
-     "id": "q18",
-     "olay": "Aşağıdaki olaylardan hangisi diğerlerinden önce gerçekleşmiştir?",
+     "id": "k2",
+     "olay": "Uluslararası kuruluşlar hangi kutudadır?",
      "soru": "",
-     "dogru": "II. Kök Türk (Kutluk) Devleti'nin kuruluşu",
-     "yanlis": "Uygur Devleti'nin kuruluşu",
+     "dogru": "Kültür ve yurttaşlık",
+     "yanlis": "Coğrafya",
      "dogruSolda": true,
-     "tabela": "İlk Türk devletlerinden",
-     "aciklama": "Sıra 682 II. Kök Türk, 745 Uygur, 751 Talas, 1040 Dandanakan, 1055 Bağdat'a giriş şeklindedir."
+     "tabela": "Kültür ve yurttaşlık",
+     "aciklama": "Uluslararası kuruluşlar kültür-yurttaşlık kutusundadır.",
+     "yanlisNeden": "Coğrafya yer, iklim ve ekonomidir."
+    },
+    {
+     "id": "k3",
+     "olay": "Nüfus, ekonomi ve madenler hangi kutudadır?",
+     "soru": "",
+     "dogru": "Coğrafya",
+     "yanlis": "Kültür ve yurttaşlık",
+     "dogruSolda": false,
+     "tabela": "Coğrafya",
+     "aciklama": "Nüfus ve ekonomi coğrafyadadır.",
+     "yanlisNeden": "Kültür kutusunda eserler, ödüller, kuruluşlar vardır."
+    },
+    {
+     "id": "k4",
+     "olay": "Türk eğitim tarihi hangi kutudadır?",
+     "soru": "",
+     "dogru": "Kültür ve yurttaşlık",
+     "yanlis": "Tarih",
+     "dogruSolda": true,
+     "tabela": "Kültür ve yurttaşlık",
+     "aciklama": "Eğitim tarihi kültür-yurttaşlık kutusundadır.",
+     "yanlisNeden": "Tarih kutusu devletlerin siyasi tarihidir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. İlk Türk devletlerinden Selçuklulara",
-   "alt": "Osmanlı: kuruluş ve yükselme",
+   "id": "donem",
+   "ad": "Büyük çizgi yolu",
+   "alt": "Dönemler ve yıllar",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "Türk tarihinde önemli sonuçlar doğuran savaşlar kronolojik olarak bilinmelidir.",
-     "soru": "Aşağıdaki savaşlardan hangisi diğerlerinden önce yapılmıştır?",
-     "dogru": "Dandanakan",
-     "yanlis": "Malazgirt",
-     "dogruSolda": false,
-     "tabela": "Dandanakan",
-     "aciklama": "Dandanakan 1040, Malazgirt 1071, Miryokefalon 1176, Kösedağ 1243, Ankara 1402'dedir.",
-     "yanlisNeden": "Ünlü savaş tuzağı: Malazgirt en bilinen savaş olduğu için ilk sanılır.",
+     "id": "p1",
+     "olay": "Anadolu Selçukluları hangi yıllar arasındadır?",
+     "soru": "",
+     "dogru": "1075-1308",
+     "yanlis": "1040-1157",
+     "dogruSolda": true,
+     "tabela": "1075-1308",
+     "aciklama": "Anadolu Selçukluları 1075-1308'dir.",
+     "yanlisNeden": "1040-1157 Büyük Selçuklu'dur.",
      "anlat": [
-      "**İlk Türk devletlerinden Selçuklulara**\n\n• **Katvan Savaşı**: **1141**\n• **Miryokefalon Savaşı**: **1176**\n• **Kösedağ Savaşı**: **1243**"
+      "• İslamiyet öncesi Türk devletleri: **MÖ 3. yüzyıl - 8. yüzyıl**\n• Türk-İslam devletleri: **10.-12. yüzyıl**\n• Anadolu Selçukluları: **1075-1308** (**1243**'ten sonra Moğol egemenliğinde)\n• Osmanlı kuruluş **1299-1453** · yükselme **1453-1579** · duraklama **17. yy** · gerileme **18. yy** · dağılma **19. yy - 1922**"
      ]
     },
     {
-     "id": "q08",
-     "olay": "Aşağıdaki savaş - sonuç eşleştirmelerinden hangisi yanlıştır?",
+     "id": "p2",
+     "olay": "Anadolu Selçukluları hangi yıldan sonra Moğol egemenliğine girdi?",
      "soru": "",
-     "dogru": "Kösedağ - Anadolu'nun kapılarının açılması",
-     "yanlis": "Preveze - Akdeniz'in Türk gölü olması",
-     "dogruSolda": true,
-     "tabela": "İlk Türk devletlerinden",
-     "aciklama": "Anadolu'nun kapılarını açan Malazgirt'tir. Kösedağ (1243) Anadolu Selçuklularını Moğol egemenliğine sokmuştur.",
-     "yanlisNeden": "Doğru bilgi: Preveze Akdeniz'i Türk gölü yaptı."
-    },
-    {
-     "id": "q14",
-     "olay": "Anadolu Selçuklu Devleti aşağıdaki savaşlardan hangisinden sonra Moğol egemenliğine girmiştir?",
-     "soru": "",
-     "dogru": "Kösedağ (1243)",
-     "yanlis": "Katvan (1141)",
-     "dogruSolda": true,
-     "tabela": "Kösedağ (1243)",
-     "aciklama": "Kösedağ'dan sonra beylikler dönemi başladı."
-    },
-    {
-     "id": "q17",
-     "olay": "I. II. Kök Türk Devleti – 682\nII. Uygur Devleti – 745\nIII. Malazgirt Savaşı – 1176",
-     "soru": "Yukarıdaki olay - tarih eşleştirmelerinden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "I ve III",
-     "dogruSolda": true,
-     "tabela": "İlk Türk devletlerinden",
-     "aciklama": "Malazgirt 1071'dir; 1176 Miryokefalon'dur."
-    },
-    {
-     "id": "q20",
-     "olay": "Aşağıdaki olaylardan hangisi kronolojik olarak en son gerçekleşmiştir?",
-     "soru": "",
-     "dogru": "Kösedağ Savaşı",
-     "yanlis": "Katvan Savaşı",
+     "dogru": "1243",
+     "yanlis": "1308",
      "dogruSolda": false,
-     "tabela": "Kösedağ Savaşı",
-     "aciklama": "Dandanakan 1040, Malazgirt 1071, Katvan 1141, Miryokefalon 1176, Kösedağ 1243."
+     "tabela": "1243",
+     "aciklama": "Kösedağ'dan (1243) sonra Moğol egemenliği başladı.",
+     "yanlisNeden": "1308 devletin sona erişidir."
     },
     {
-     "id": "q09",
-     "olay": "Fatih Sultan Mehmet döneminde gerçekleşen ve Orta Çağ'ın sona erdiği kabul edilen İstanbul'un fethi aşağıdaki yıllardan hangisindedir?",
+     "id": "p3",
+     "olay": "Türk-İslam devletleri hangi yüzyıllardadır?",
      "soru": "",
-     "dogru": "1453",
+     "dogru": "10.-12. yüzyıl",
+     "yanlis": "MÖ 3. - 8. yüzyıl",
+     "dogruSolda": true,
+     "tabela": "10.-12. yüzyıl",
+     "aciklama": "Türk-İslam devletleri 10.-12. yüzyıldadır.",
+     "yanlisNeden": "MÖ 3. - 8. yüzyıl İslamiyet öncesidir."
+    },
+    {
+     "id": "p4",
+     "olay": "Osmanlı dağılma dönemi hangi yılda sona erer?",
+     "soru": "",
+     "dogru": "1922",
+     "yanlis": "1908",
+     "dogruSolda": false,
+     "tabela": "1922",
+     "aciklama": "Dağılma dönemi 1922'de saltanatın kaldırılmasıyla biter.",
+     "yanlisNeden": "1908 II. Meşrutiyet'tir."
+    },
+    {
+     "id": "p5",
+     "olay": "Osmanlı gerileme dönemi hangi yüzyıldır?",
+     "soru": "",
+     "dogru": "18. yüzyıl",
+     "yanlis": "17. yüzyıl",
+     "dogruSolda": true,
+     "tabela": "18. yüzyıl",
+     "aciklama": "Gerileme 18. yüzyıldır.",
+     "yanlisNeden": "17. yüzyıl duraklamadır."
+    }
+   ]
+  },
+  {
+   "id": "ilk",
+   "ad": "İlk Türk devletlerinden Selçuklulara yolu",
+   "alt": "MÖ 3. yy - 1243",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "i1",
+     "olay": "Kavimler Göçü hangi yılda başladı?",
+     "soru": "",
+     "dogru": "375",
+     "yanlis": "552",
+     "dogruSolda": false,
+     "tabela": "375",
+     "aciklama": "Kavimler Göçü 375'tir.",
+     "yanlisNeden": "552 I. Kök Türk'ün kuruluşudur.",
+     "anlat": [
+      "• Asya Hun Devleti: **MÖ 3. yüzyıl**\n• Kavimler Göçü (Avrupa Hunları): **375**\n• I. Kök Türk: **552** · II. Kök Türk (Kutluk): **682** · Uygur: **745**\n• Talas: **751**\n• Dandanakan (Büyük Selçuklu): **1040** · Tuğrul Bey Bağdat'ta: **1055**",
+      "• Malazgirt: **26 Ağustos 1071**\n• Anadolu Selçuklu kuruluşu: **1075**\n• Katvan: **1141** · Miryokefalon: **1176** · Kösedağ: **1243**\n\n**Malazgirt** (1071) Anadolu'nun **kapılarını açtı**; **Miryokefalon** (1176) Anadolu'nun Türk yurdu olduğunu **kesinleştirdi**."
+     ]
+    },
+    {
+     "id": "i2",
+     "olay": "I. Kök Türk Devleti hangi yılda kuruldu?",
+     "soru": "",
+     "dogru": "552",
+     "yanlis": "682",
+     "dogruSolda": true,
+     "tabela": "552",
+     "aciklama": "I. Kök Türk 552'dedir.",
+     "yanlisNeden": "682 II. Kök Türk'tür."
+    },
+    {
+     "id": "i3",
+     "olay": "II. Kök Türk (Kutluk) Devleti hangi yılda kuruldu?",
+     "soru": "",
+     "dogru": "682",
+     "yanlis": "745",
+     "dogruSolda": false,
+     "tabela": "682",
+     "aciklama": "II. Kök Türk 682'dedir.",
+     "yanlisNeden": "745 Uygur Devleti'dir."
+    },
+    {
+     "id": "i4",
+     "olay": "Uygur Devleti hangi yılda kuruldu?",
+     "soru": "",
+     "dogru": "745",
+     "yanlis": "751",
+     "dogruSolda": true,
+     "tabela": "745",
+     "aciklama": "Uygurlar 745'te kuruldu.",
+     "yanlisNeden": "751 Talas'tır."
+    },
+    {
+     "id": "i5",
+     "olay": "Hangi sıralama doğrudur?",
+     "soru": "",
+     "dogru": "Talas, Dandanakan, Malazgirt, Miryokefalon",
+     "yanlis": "Dandanakan, Talas, Malazgirt, Miryokefalon",
+     "dogruSolda": false,
+     "tabela": "Talas, Dandanakan",
+     "aciklama": "751, 1040, 1071, 1176.",
+     "yanlisNeden": "Talas Dandanakan'dan çok öncedir."
+    },
+    {
+     "id": "i6",
+     "olay": "Tuğrul Bey hangi yılda Bağdat'a girdi?",
+     "soru": "",
+     "dogru": "1055",
+     "yanlis": "1040",
+     "dogruSolda": true,
+     "tabela": "1055",
+     "aciklama": "Bağdat'a giriş 1055'tir.",
+     "yanlisNeden": "1040 Dandanakan'dır."
+    },
+    {
+     "id": "i7",
+     "olay": "Katvan Savaşı hangi yıldadır?",
+     "soru": "",
+     "dogru": "1141",
+     "yanlis": "1176",
+     "dogruSolda": false,
+     "tabela": "1141",
+     "aciklama": "Katvan 1141'dir.",
+     "yanlisNeden": "1176 Miryokefalon'dur."
+    },
+    {
+     "id": "i8",
+     "olay": "Anadolu'nun Türk yurdu olduğunu kesinleştiren savaş ve yılı hangisidir?",
+     "soru": "",
+     "dogru": "Miryokefalon, 1176",
+     "yanlis": "Malazgirt, 1071",
+     "dogruSolda": true,
+     "tabela": "Miryokefalon, 1176",
+     "aciklama": "Kesinleşme Miryokefalon'dur.",
+     "yanlisNeden": "Malazgirt kapıyı açtı."
+    },
+    {
+     "id": "i9",
+     "olay": "Malazgirt'ten kaç yıl sonra Anadolu Selçuklu Devleti kuruldu?",
+     "soru": "",
+     "dogru": "4 yıl (1075)",
+     "yanlis": "105 yıl",
+     "dogruSolda": false,
+     "tabela": "4 yıl (1075)",
+     "aciklama": "1071'den 4 yıl sonra, 1075'te kuruldu.",
+     "yanlisNeden": "105 yıl Miryokefalon'a kadar geçen süreye yakındır."
+    },
+    {
+     "id": "i10",
+     "olay": "Asya Hun Devleti hangi dönemde kuruldu?",
+     "soru": "",
+     "dogru": "MÖ 3. yüzyıl",
+     "yanlis": "MS 375",
+     "dogruSolda": false,
+     "tabela": "MÖ 3. yüzyıl",
+     "aciklama": "Asya Hun MÖ 3. yüzyıldadır.",
+     "yanlisNeden": "375 Kavimler Göçü'dür."
+    },
+    {
+     "id": "i11",
+     "olay": "Kösedağ Savaşı hangi yıldadır?",
+     "soru": "",
+     "dogru": "1243",
+     "yanlis": "1176",
+     "dogruSolda": true,
+     "tabela": "1243",
+     "aciklama": "Kösedağ 1243'tür.",
+     "yanlisNeden": "1176 Miryokefalon'dur."
+    }
+   ]
+  },
+  {
+   "id": "osmanli",
+   "ad": "Osmanlı kuruluş ve yükselme yolu",
+   "alt": "1299 - 1571",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "o1",
+     "olay": "Hangi sıralama doğrudur?",
+     "soru": "",
+     "dogru": "I. Kosova, Niğbolu, Ankara, Varna",
+     "yanlis": "Niğbolu, I. Kosova, Varna, Ankara",
+     "dogruSolda": false,
+     "tabela": "I. Kosova, Niğbolu, Ankara",
+     "aciklama": "1389, 1396, 1402, 1444.",
+     "yanlisNeden": "Varna Ankara'dan sonradır.",
+     "anlat": [
+      "• Kuruluş **1299** · Koyunhisar **1302** · İznik medresesi **1331** · Rumeli'ye geçiş (Çimpe) **1353**\n• I. Kosova **1389** · Niğbolu **1396** · Ankara (Timur) **1402** · Varna **1444** · II. Kosova **1448**",
+      "• İstanbul'un fethi **29 Mayıs 1453** · Otlukbeli **1473** · Çaldıran **1514**\n• Mercidabık **1516** · Ridaniye **1517** · Mohaç **1526** · I. Viyana **1529** · Preveze **1538**\n• Kıbrıs'ın fethi ve İnebahtı **1571**"
+     ]
+    },
+    {
+     "id": "o2",
+     "olay": "İlk Osmanlı medresesi hangi yılda açıldı?",
+     "soru": "",
+     "dogru": "1331",
+     "yanlis": "1353",
+     "dogruSolda": true,
+     "tabela": "1331",
+     "aciklama": "İznik medresesi 1331'dir.",
+     "yanlisNeden": "1353 Rumeli'ye geçiştir."
+    },
+    {
+     "id": "o3",
+     "olay": "Rumeli'ye geçiş hangi yıldadır?",
+     "soru": "",
+     "dogru": "1353",
      "yanlis": "1389",
-     "dogruSolda": true,
-     "tabela": "1453",
-     "aciklama": "İstanbul 29 Mayıs 1453'te II. Mehmet tarafından fethedildi; bu olay Orta Çağ'ın sonu kabul edilir.",
-     "yanlisNeden": "Başka olay: 1389 I. Kosova'dır.",
-     "anlat": [
-      "**Osmanlı: kuruluş ve yükselme**\n\n• **Osmanlı Beyliği'nin kuruluşu**: **1299**\n• **Koyunhisar (Bafeus) Savaşı**: **1302**\n• **İlk Osmanlı medresesi (İznik)**: **1331**\n• **Rumeli'ye geçiş (Çimpe)**: **1353**\n• **I. Kosova Savaşı**: **1389**\n• **Niğbolu Savaşı**: **1396**\n• **Ankara Savaşı (Timur)**: **1402**\n• **Varna / II. Kosova**: **1444 / 1448**\n• **İstanbul'un fethi**: **29 Mayıs 1453**\n• **Otlukbeli Savaşı**: **1473**\n• **Çaldıran Savaşı**: **1514**"
-     ]
+     "dogruSolda": false,
+     "tabela": "1353",
+     "aciklama": "Çimpe ile geçiş 1353'tür.",
+     "yanlisNeden": "1389 I. Kosova'dır."
     },
     {
-     "id": "q04",
-     "olay": "Aşağıdaki savaşlardan hangisi Osmanlı Devleti'nin kuruluş döneminde (1299-1453) gerçekleşmemiştir?",
+     "id": "o4",
+     "olay": "Koyunhisar Savaşı hangi yıldadır?",
      "soru": "",
-     "dogru": "Mohaç Savaşı",
-     "yanlis": "Varna Savaşı",
+     "dogru": "1302",
+     "yanlis": "1299",
      "dogruSolda": true,
-     "tabela": "Mohaç Savaşı",
-     "aciklama": "Mohaç Savaşı 1526'da, Kanuni döneminde yani yükselme döneminde yapılmıştır.",
-     "yanlisNeden": "Doğru bilgi: Varna 1444'tedir; tarihi 1453'e yakın olduğu için elenir.",
-     "anlat": [
-      "**Osmanlı: kuruluş ve yükselme**\n\n• **Mercidabık / Ridaniye**: **1516 / 1517**\n• **Mohaç Savaşı**: **1526**\n• **I. Viyana Kuşatması**: **1529**\n• **Preveze Deniz Savaşı**: **1538**\n• **Kıbrıs'ın fethi ve İnebahtı**: **1571**"
-     ]
+     "tabela": "1302",
+     "aciklama": "Koyunhisar 1302'dir.",
+     "yanlisNeden": "1299 kuruluş yılıdır."
+    },
+    {
+     "id": "o5",
+     "olay": "Niğbolu Savaşı hangi yıldadır?",
+     "soru": "",
+     "dogru": "1396",
+     "yanlis": "1402",
+     "dogruSolda": false,
+     "tabela": "1396",
+     "aciklama": "Niğbolu 1396'dır.",
+     "yanlisNeden": "1402 Ankara Savaşı'dır."
+    },
+    {
+     "id": "o6",
+     "olay": "II. Kosova Savaşı hangi yıldadır?",
+     "soru": "",
+     "dogru": "1448",
+     "yanlis": "1444",
+     "dogruSolda": true,
+     "tabela": "1448",
+     "aciklama": "II. Kosova 1448'dir.",
+     "yanlisNeden": "1444 Varna'dır."
+    },
+    {
+     "id": "o7",
+     "olay": "Otlukbeli Savaşı hangi yıldadır?",
+     "soru": "",
+     "dogru": "1473",
+     "yanlis": "1514",
+     "dogruSolda": false,
+     "tabela": "1473",
+     "aciklama": "Otlukbeli 1473'tür.",
+     "yanlisNeden": "1514 Çaldıran'dır."
+    },
+    {
+     "id": "o8",
+     "olay": "Hangi sıralama doğrudur?",
+     "soru": "",
+     "dogru": "Çaldıran, Mercidabık, Ridaniye, Mohaç",
+     "yanlis": "Mercidabık, Çaldıran, Mohaç, Ridaniye",
+     "dogruSolda": true,
+     "tabela": "Çaldıran, Mercidabık",
+     "aciklama": "1514, 1516, 1517, 1526.",
+     "yanlisNeden": "Çaldıran Mercidabık'tan öncedir."
+    },
+    {
+     "id": "o9",
+     "olay": "Preveze Deniz Savaşı hangi yıldadır?",
+     "soru": "",
+     "dogru": "1538",
+     "yanlis": "1571",
+     "dogruSolda": false,
+     "tabela": "1538",
+     "aciklama": "Preveze 1538'dir.",
+     "yanlisNeden": "1571 İnebahtı'dır."
+    },
+    {
+     "id": "o10",
+     "olay": "Kıbrıs'ın fethi ile aynı yılda olan yenilgi hangisidir?",
+     "soru": "",
+     "dogru": "İnebahtı (1571)",
+     "yanlis": "Preveze",
+     "dogruSolda": false,
+     "tabela": "İnebahtı (1571)",
+     "aciklama": "Kıbrıs ve İnebahtı 1571'dedir.",
+     "yanlisNeden": "Preveze 1538 zaferidir."
+    },
+    {
+     "id": "o11",
+     "olay": "Mohaç Savaşı ile I. Viyana Kuşatması arasında kaç yıl vardır?",
+     "soru": "",
+     "dogru": "3 (1526-1529)",
+     "yanlis": "10",
+     "dogruSolda": true,
+     "tabela": "3 (1526-1529)",
+     "aciklama": "Mohaç 1526, Viyana 1529'dur.",
+     "yanlisNeden": "10 yanlıştır."
+    },
+    {
+     "id": "o12",
+     "olay": "İstanbul'un fethi hangi tarihtedir?",
+     "soru": "",
+     "dogru": "29 Mayıs 1453",
+     "yanlis": "26 Ağustos 1453",
+     "dogruSolda": false,
+     "tabela": "29 Mayıs 1453",
+     "aciklama": "Fetih 29 Mayıs 1453'tür.",
+     "yanlisNeden": "26 Ağustos Malazgirt'in günüdür."
+    },
+    {
+     "id": "o13",
+     "olay": "Ridaniye Savaşı hangi yıldadır?",
+     "soru": "",
+     "dogru": "1517",
+     "yanlis": "1516",
+     "dogruSolda": true,
+     "tabela": "1517",
+     "aciklama": "Ridaniye 1517'dir.",
+     "yanlisNeden": "1516 Mercidabık'tır."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Osmanlı: kuruluş ve yükselme",
-   "alt": "Osmanlı: duraklama, gerileme, dağılma, Nasıl çalışmalısın?",
+   "id": "son",
+   "ad": "Duraklama, gerileme, dağılma yolu",
+   "alt": "1606 - 1908",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q10",
-     "olay": "Hangisi Osmanlı Devleti'nin yükselme döneminde gerçekleşmiştir?",
+     "id": "s1",
+     "olay": "Hangi sıralama doğrudur?",
      "soru": "",
-     "dogru": "Preveze Deniz Savaşı",
-     "yanlis": "Karlofça Antlaşması",
+     "dogru": "Zitvatorok, Kasr-ı Şirin, Karlofça, Pasarofça",
+     "yanlis": "Kasr-ı Şirin, Zitvatorok, Pasarofça, Karlofça",
      "dogruSolda": false,
-     "tabela": "Preveze Deniz Savaşı",
-     "aciklama": "Preveze 1538'de, Kanuni döneminde yükselme döneminde yapılmıştır. Zitvatorok ve Kasr-ı Şirin duraklama, Karlofça gerilemenin başı, Sened-i İttifak dağılma dönemindedir.",
-     "yanlisNeden": "Dönem kaydırıldı: Karlofça gerilemenin başıdır."
-    },
-    {
-     "id": "q03",
-     "olay": "Osmanlı Devleti'nin imzaladığı Zitvatorok, Karlofça, Belgrat ve Küçük Kaynarca antlaşmalarının kronolojik sıralaması hangisinde doğru olarak verilmiştir?",
-     "soru": "",
-     "dogru": "Zitvatorok - Karlofça - Belgrat - Küçük Kaynarca",
-     "yanlis": "Zitvatorok - Belgrat - Karlofça - Küçük Kaynarca",
-     "dogruSolda": false,
-     "tabela": "Osmanlı: duraklama",
-     "aciklama": "Zitvatorok 1606, Karlofça 1699, Belgrat 1739, Küçük Kaynarca 1774'tür.",
-     "yanlisNeden": "Orta ikisi yer değiştirdi.",
+     "tabela": "Zitvatorok, Kasr-ı Şirin",
+     "aciklama": "1606, 1639, 1699, 1718.",
+     "yanlisNeden": "Zitvatorok Kasr-ı Şirin'den öncedir.",
      "anlat": [
-      "**Osmanlı: duraklama, gerileme, dağılma**\n\n• **Zitvatorok Antlaşması**: **1606**\n• **Kasr-ı Şirin Antlaşması**: **1639**\n• **II. Viyana Kuşatması**: **1683**\n• **Karlofça Antlaşması**: **1699**\n• **Pasarofça ve Lale Devri'nin başlangıcı**: **1718**\n• **İlk Türk matbaası (İbrahim Müteferrika)**: **1727**\n• **Belgrat Antlaşması**: **1739**\n• **Küçük Kaynarca Antlaşması**: **1774**\n• **Nizam-ı Cedit**: **1793**\n• **Sened-i İttifak**: **1808**"
+      "• Zitvatorok **1606** · Kasr-ı Şirin **1639** · II. Viyana **1683** · Karlofça **1699**\n• Pasarofça ve Lale Devri **1718** · İlk Türk matbaası **1727** · Belgrat **1739** · Küçük Kaynarca **1774**",
+      "• Nizam-ı Cedit **1793** · Sened-i İttifak **1808** · Yeniçeri Ocağı'nın kaldırılması **1826**\n• İlk nüfus sayımı ve Takvim-i Vekayi **1831** · Tanzimat **1839** · Islahat **1856**\n• I. Meşrutiyet ve Kanun-i Esasi **1876** · II. Meşrutiyet **1908**"
      ]
     },
     {
-     "id": "q06",
-     "olay": "Aşağıdaki antlaşmalardan hangisinin ardından Lale Devri başlamıştır?",
+     "id": "s2",
+     "olay": "II. Viyana Kuşatması hangi yıldadır?",
      "soru": "",
-     "dogru": "Pasarofça",
-     "yanlis": "Karlofça",
+     "dogru": "1683",
+     "yanlis": "1529",
      "dogruSolda": true,
-     "tabela": "Pasarofça",
-     "aciklama": "Lale Devri 1718 Pasarofça Antlaşması ile başlamış, 1730 Patrona Halil İsyanı'na kadar sürmüştür.",
-     "yanlisNeden": "Önceki antlaşma: Karlofça 1699'dadır."
+     "tabela": "1683",
+     "aciklama": "II. Viyana 1683'tür.",
+     "yanlisNeden": "1529 I. Viyana'dır."
     },
     {
-     "id": "q11",
-     "olay": "İlk Türk matbaasının kurulduğu dönem hangisidir?",
+     "id": "s3",
+     "olay": "Karlofça Antlaşması hangi yıldadır?",
      "soru": "",
-     "dogru": "Lale Devri",
-     "yanlis": "I. Meşrutiyet",
+     "dogru": "1699",
+     "yanlis": "1718",
      "dogruSolda": false,
-     "tabela": "Lale Devri",
-     "aciklama": "İbrahim Müteferrika ilk Türk matbaasını 1727'de, Lale Devri'nde (1718-1730) kurdu.",
-     "yanlisNeden": "Yenilik çağrışımı: Meşrutiyet basın ile anılır."
+     "tabela": "1699",
+     "aciklama": "Karlofça 1699'dur.",
+     "yanlisNeden": "1718 Pasarofça'dır."
     },
     {
-     "id": "q02",
-     "olay": "Aşağıdaki savaşlardan hangisiyle Anadolu'nun Türk yurdu olduğu kesinleşmiştir?",
+     "id": "s4",
+     "olay": "İlk Türk matbaası hangi yıldadır?",
      "soru": "",
-     "dogru": "Miryokefalon Savaşı",
-     "yanlis": "Dandanakan Savaşı",
-     "dogruSolda": false,
-     "tabela": "Miryokefalon Savaşı",
-     "aciklama": "Malazgirt (1071) Anadolu'nun kapılarını açmış, Miryokefalon (1176) Bizans'ın Anadolu'yu geri alma umudunu bitirerek Türk yurdu olduğunu kesinleştirmiştir.",
-     "yanlisNeden": "Kuruluş savaşı: Dandanakan Selçuklu'yu kurdu.",
-     "anlat": [
-      "**Osmanlı: duraklama, gerileme, dağılma**\n\n• **Yeniçeri Ocağı'nın kaldırılması**: **1826**\n• **İlk nüfus sayımı, Takvim-i Vekayi**: **1831**\n• **Tanzimat Fermanı**: **1839**\n• **Islahat Fermanı**: **1856**\n• **I. Meşrutiyet, Kanun-i Esasi**: **1876**\n• **II. Meşrutiyet**: **1908**\nSakın düşme: **Malazgirt** (1071) Anadolu'nun kapılarını açtı; **Miryokefalon** (1176) Anadolu'nun Türk yurdu olduğunu **kesinleştirdi**. \"Kapı\" Malazgirt, \"kesinleşme\" Miryokefalon."
-     ]
-    },
-    {
-     "id": "q05",
-     "olay": "Osmanlı Devleti'nde yenileşme hareketleri farklı dönemlerde gerçekleştirilmiştir.",
-     "soru": "Aşağıdaki gelişmelerden hangisi diğerlerinden sonra gerçekleşmiştir?",
-     "dogru": "Islahat Fermanı",
-     "yanlis": "Tanzimat Fermanı",
+     "dogru": "1727",
+     "yanlis": "1739",
      "dogruSolda": true,
-     "tabela": "Islahat Fermanı",
-     "aciklama": "Nizam-ı Cedit 1793, Sened-i İttifak 1808, Yeniçeri Ocağı'nın kaldırılması 1826, Tanzimat 1839, Islahat Fermanı 1856'dır.",
-     "yanlisNeden": "Bir önceki: Tanzimat 1839'dadır; en çok düşülen şık budur."
+     "tabela": "1727",
+     "aciklama": "Matbaa 1727'dir.",
+     "yanlisNeden": "1739 Belgrat'tır."
     },
     {
-     "id": "q13",
-     "olay": "Osmanlı Devleti'nin ilk anayasası olan ve I. Meşrutiyet'in başlangıcı kabul edilen Kanun-i Esasi aşağıdaki yıllardan hangisinde ilan edilmiştir?",
+     "id": "s5",
+     "olay": "Küçük Kaynarca Antlaşması hangi yıldadır?",
      "soru": "",
-     "dogru": "1876",
+     "dogru": "1774",
+     "yanlis": "1739",
+     "dogruSolda": false,
+     "tabela": "1774",
+     "aciklama": "Küçük Kaynarca 1774'tür.",
+     "yanlisNeden": "1739 Belgrat'tır."
+    },
+    {
+     "id": "s6",
+     "olay": "Nizam-ı Cedit hangi yıldadır?",
+     "soru": "",
+     "dogru": "1793",
      "yanlis": "1808",
      "dogruSolda": true,
-     "tabela": "1876",
-     "aciklama": "Kanun-i Esasi I. Meşrutiyet ile 1876'da ilan edildi. 1839 Tanzimat, 1856 Islahat, 1908 II. Meşrutiyet, 1808 Sened-i İttifak'tır.",
-     "yanlisNeden": "Yakın belge: 1808 Sened-i İttifak'tır.",
-     "anlat": [
-      "**Nasıl çalışmalısın?**\n\n1. Bu haritayı bir kez oku, sesli dersi dinle.\n2. Tarih tablolarında **Kendimi sına** ile tarihleri çalış.\n3. Bütün bölümleri bitirince en sondaki **İlkler, Enler ve Nerede?** bölümünü çalış."
-     ]
+     "tabela": "1793",
+     "aciklama": "Nizam-ı Cedit 1793'tür.",
+     "yanlisNeden": "1808 Sened-i İttifak'tır."
+    },
+    {
+     "id": "s7",
+     "olay": "Yeniçeri Ocağı hangi yılda kaldırıldı?",
+     "soru": "",
+     "dogru": "1826",
+     "yanlis": "1831",
+     "dogruSolda": false,
+     "tabela": "1826",
+     "aciklama": "Ocak 1826'da kaldırıldı.",
+     "yanlisNeden": "1831 ilk nüfus sayımıdır."
+    },
+    {
+     "id": "s8",
+     "olay": "Hangi sıralama doğrudur?",
+     "soru": "",
+     "dogru": "Sened-i İttifak, Tanzimat, Islahat, I. Meşrutiyet",
+     "yanlis": "Tanzimat, Sened-i İttifak, I. Meşrutiyet, Islahat",
+     "dogruSolda": true,
+     "tabela": "Sened-i İttifak, Tanzimat",
+     "aciklama": "1808, 1839, 1856, 1876.",
+     "yanlisNeden": "Sened-i İttifak Tanzimat'tan öncedir."
+    },
+    {
+     "id": "s9",
+     "olay": "Islahat Fermanı hangi yıldadır?",
+     "soru": "",
+     "dogru": "1856",
+     "yanlis": "1839",
+     "dogruSolda": false,
+     "tabela": "1856",
+     "aciklama": "Islahat 1856'dır.",
+     "yanlisNeden": "1839 Tanzimat'tır."
+    },
+    {
+     "id": "s10",
+     "olay": "II. Meşrutiyet hangi yıldadır?",
+     "soru": "",
+     "dogru": "1908",
+     "yanlis": "1876",
+     "dogruSolda": false,
+     "tabela": "1908",
+     "aciklama": "II. Meşrutiyet 1908'dir.",
+     "yanlisNeden": "1876 I. Meşrutiyet'tir."
+    },
+    {
+     "id": "s11",
+     "olay": "Kasr-ı Şirin Antlaşması hangi yıldadır?",
+     "soru": "",
+     "dogru": "1639",
+     "yanlis": "1606",
+     "dogruSolda": true,
+     "tabela": "1639",
+     "aciklama": "Kasr-ı Şirin 1639'dur.",
+     "yanlisNeden": "1606 Zitvatorok'tur."
+    },
+    {
+     "id": "s12",
+     "olay": "Belgrat Antlaşması hangi yıldadır?",
+     "soru": "",
+     "dogru": "1739",
+     "yanlis": "1774",
+     "dogruSolda": false,
+     "tabela": "1739",
+     "aciklama": "Belgrat 1739'dur.",
+     "yanlisNeden": "1774 Küçük Kaynarca'dır."
+    },
+    {
+     "id": "s13",
+     "olay": "İlk nüfus sayımı ve Takvim-i Vekayi hangi yıldadır?",
+     "soru": "",
+     "dogru": "1831",
+     "yanlis": "1826",
+     "dogruSolda": true,
+     "tabela": "1831",
+     "aciklama": "İkisi de 1831'dedir.",
+     "yanlisNeden": "1826 Yeniçeri Ocağı'nın kaldırılışıdır."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "26 Ağustos hangi iki olayla anılır?",
+   "soru": "",
+   "dogru": "Malazgirt (1071) ve Büyük Taarruz (1922)",
+   "yanlis": "İstanbul'un fethi ve Malazgirt",
+   "dogruSolda": false,
+   "tabela": "Malazgirt (1071) ve Büyük",
+   "aciklama": "Malazgirt 26 Ağustos 1071'dir.",
+   "yanlisNeden": "İstanbul'un fethi 29 Mayıs'tır."
+  },
+  {
+   "id": "e2",
+   "olay": "Hangisi 18. yüzyıl olayı değildir?",
+   "soru": "",
+   "dogru": "Karlofça",
+   "yanlis": "Pasarofça",
+   "dogruSolda": true,
+   "tabela": "Karlofça",
+   "aciklama": "Karlofça 1699, yani 17. yüzyıl sonudur.",
+   "yanlisNeden": "Pasarofça 1718'dir."
+  },
+  {
+   "id": "e3",
+   "olay": "Hangisi yükselme döneminde değildir?",
+   "soru": "",
+   "dogru": "Varna",
+   "yanlis": "Preveze",
+   "dogruSolda": false,
+   "tabela": "Varna",
+   "aciklama": "Varna 1444'te, kuruluş dönemindedir.",
+   "yanlisNeden": "Preveze 1538'dir."
+  },
+  {
+   "id": "e4",
+   "olay": "Talas ile Dandanakan arasında yaklaşık ne kadar zaman vardır?",
+   "soru": "",
+   "dogru": "Yaklaşık üç yüzyıl",
+   "yanlis": "Yaklaşık bir yüzyıl",
+   "dogruSolda": true,
+   "tabela": "Yaklaşık üç yüzyıl",
+   "aciklama": "751'den 1040'a yaklaşık üç yüzyıl geçti.",
+   "yanlisNeden": "Bir yüzyıl çok azdır."
+  },
+  {
+   "id": "e5",
+   "olay": "Hangi olay Lale Devri'nin başlangıcıdır?",
+   "soru": "",
+   "dogru": "Pasarofça (1718)",
+   "yanlis": "Karlofça (1699)",
+   "dogruSolda": false,
+   "tabela": "Pasarofça (1718)",
+   "aciklama": "Lale Devri 1718'de başladı.",
+   "yanlisNeden": "Karlofça gerilemenin başlangıcıdır."
+  },
+  {
+   "id": "e6",
+   "olay": "Hangisi Kök Türklerden sonra kurulmuştur?",
+   "soru": "",
+   "dogru": "Uygur Devleti",
+   "yanlis": "Asya Hun Devleti",
+   "dogruSolda": true,
+   "tabela": "Uygur Devleti",
+   "aciklama": "Uygurlar 745'te, Kök Türklerden sonra kuruldu.",
+   "yanlisNeden": "Asya Hun en eskisidir."
+  }
+ ]
 }

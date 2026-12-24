@@ -1,370 +1,785 @@
 {
  "konu": "gk-b8",
  "ad": "Kültür, Sanat ve Millî Değerler",
- "alt": "15 anlatım, 27 çatal.",
+ "alt": "Millî semboller, kültür ve sanattan büyük isimler, UNESCO mirası, ilkler, halk edebiyatı, Cumhuriyet yazarları.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Millî Semboller",
-   "alt": "Türk Kültür ve Sanatından Önemli İsimler",
+   "id": "kisa",
+   "ad": "Kısa yol: millî değerler ve büyük isimler",
+   "alt": "Sembol, sanat, miras",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q03",
-     "olay": "Mehmet Âkif Ersoy'un yazdığı İstiklal Marşı, Türkiye Büyük Millet Meclisinde aşağıdaki tarihlerin hangisinde kabul edilmiştir?",
+     "id": "k1",
+     "olay": "Türkiye'ye Nobel Edebiyat Ödülü'nü kazandıran yazar kimdir?",
+     "soru": "",
+     "dogru": "Orhan Pamuk (2006)",
+     "yanlis": "Yaşar Kemal",
+     "dogruSolda": true,
+     "tabela": "Orhan Pamuk (2006)",
+     "aciklama": "Nobel Edebiyat 2006'da Orhan Pamuk'a verildi.",
+     "yanlisNeden": "Yaşar Kemal aday gösterildi ama almadı.",
+     "anlat": [
+      "Türk kültürünün **edebiyat, bilim, müzik ve mimarideki** büyük isimleri ile **millî değerler**.\n\n• İstiklal Marşı: söz **Mehmet Akif Ersoy**, beste **Osman Zeki Üngör**\n• Nobel: **Orhan Pamuk (Edebiyat 2006)**, **Aziz Sancar (Kimya 2015)**"
+     ]
+    },
+    {
+     "id": "k2",
+     "olay": "Nobel Kimya Ödülü'nü kazanan Türk bilim insanı kimdir?",
+     "soru": "",
+     "dogru": "Aziz Sancar (2015)",
+     "yanlis": "Cahit Arf",
+     "dogruSolda": false,
+     "tabela": "Aziz Sancar (2015)",
+     "aciklama": "Aziz Sancar 2015 Nobel Kimya ödülünü aldı.",
+     "yanlisNeden": "Cahit Arf matematikçidir."
+    }
+   ]
+  },
+  {
+   "id": "sembol",
+   "ad": "Millî semboller yolu",
+   "alt": "Marş, bayrak, bayramlar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "s1",
+     "olay": "İstiklal Marşı hangi tarihte kabul edildi?",
      "soru": "",
      "dogru": "12 Mart 1921",
-     "yanlis": "20 Ocak 1921",
+     "yanlis": "29 Ekim 1923",
      "dogruSolda": true,
      "tabela": "12 Mart 1921",
      "aciklama": "İstiklal Marşı 12 Mart 1921'de kabul edildi.",
-     "yanlisNeden": "20 Ocak 1921 Teşkilat-ı Esasiye'nin kabulüdür.",
+     "yanlisNeden": "29 Ekim 1923 Cumhuriyetin ilanıdır.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Türk kültürünün edebiyat, bilim, müzik ve mimarideki büyük isimleri ile millî değerler.",
-      "**Millî Semboller**\n\n• **İstiklal Marşı:** Söz **Mehmet Akif Ersoy**, kabul **12 Mart 1921**; beste **Osman Zeki Üngör** (1930). Akif şiirini **Safahat**'a almamış, \"Bu şiir milletimindir\" demiştir.\n• **Türk Bayrağı Kanunu (1936):** Bayrağın şekil ve ölçüleri."
+      "• **İstiklal Marşı:** söz **Mehmet Akif Ersoy**, kabul **12 Mart 1921**; beste **Osman Zeki Üngör (1930)**. Akif şiirini **Safahat**'a almamış, \"**Bu şiir milletimindir**\" demiştir.\n• **Türk Bayrağı Kanunu (1936):** bayrağın şekil ve ölçüleri.\n• **Millî bayramlar:** 23 Nisan Ulusal Egemenlik ve Çocuk Bayramı, 19 Mayıs Atatürk'ü Anma Gençlik ve Spor Bayramı, 30 Ağustos Zafer Bayramı, 29 Ekim Cumhuriyet Bayramı. **15 Temmuz Demokrasi ve Millî Birlik Günü**.\n• **23 Nisan**'ın çocuklara armağan edilmesi: **1929** (**Himaye-i Etfal Cemiyeti**'nin girişimiyle)."
      ]
     },
     {
-     "id": "q21",
-     "olay": "İstiklal Marşı için farklı besteler yapılmış, 1930 yılından itibaren tek beste resmî olarak kullanılmaya başlanmıştır.",
-     "soru": "İstiklal Marşı'nın bugün kullanılan bestesi hangisine aittir?",
-     "dogru": "Osman Zeki Üngör",
-     "yanlis": "Ulvi Cemal Erkin",
-     "dogruSolda": true,
-     "tabela": "Osman Zeki Üngör",
-     "aciklama": "Ahmet Adnan Saygun Türk Beşleri'ndendir; bugünkü besteyi Osman Zeki Üngör yaptı.",
-     "yanlisNeden": "Ünlü besteci tuzağı: Ulvi Cemal Erkin Türk Beşleri'ndendir."
-    },
-    {
-     "id": "q25",
-     "olay": "İstiklal Marşı'nın bugün kullanılan bestesinin sahibi hangisidir?",
+     "id": "s2",
+     "olay": "İstiklal Marşı'nın bugünkü bestesi kimindir?",
      "soru": "",
-     "dogru": "Osman Zeki Üngör",
-     "yanlis": "Ulvi Cemal Erkin",
-     "dogruSolda": true,
-     "tabela": "Osman Zeki Üngör",
-     "aciklama": "Sözleri Mehmet Akif Ersoy'a ait İstiklal Marşı'nın bestesi Osman Zeki Üngör'ündür (1930)."
+     "dogru": "Osman Zeki Üngör (1930)",
+     "yanlis": "Ahmet Adnan Saygun",
+     "dogruSolda": false,
+     "tabela": "Osman Zeki Üngör (1930)",
+     "aciklama": "Beste Osman Zeki Üngör'ündür.",
+     "yanlisNeden": "Saygun Yunus Emre Oratoryosu'nu besteledi."
     },
     {
-     "id": "q28",
-     "olay": "23 Nisan'ın çocuklara armağan edilmesi aşağıdaki kuruluşlardan hangisinin girişimiyle gerçekleşmiştir?",
+     "id": "s3",
+     "olay": "Mehmet Akif İstiklal Marşı'nı Safahat'a neden almadı?",
+     "soru": "",
+     "dogru": "\"Bu şiir milletimindir\" dediği için",
+     "yanlis": "Şiiri beğenmediği için",
+     "dogruSolda": true,
+     "tabela": "\"Bu şiir milletimindir\"",
+     "aciklama": "Akif marşı milletin malı saydı.",
+     "yanlisNeden": "Şiiri beğenmemesi söz konusu değildir."
+    },
+    {
+     "id": "s4",
+     "olay": "Bayrağın şekil ve ölçülerini belirleyen Türk Bayrağı Kanunu hangi yılda çıktı?",
+     "soru": "",
+     "dogru": "1936",
+     "yanlis": "1923",
+     "dogruSolda": false,
+     "tabela": "1936",
+     "aciklama": "Türk Bayrağı Kanunu 1936'dadır.",
+     "yanlisNeden": "1923 Cumhuriyetin ilanıdır."
+    },
+    {
+     "id": "s5",
+     "olay": "23 Nisan hangi yılda çocuklara armağan edildi?",
+     "soru": "",
+     "dogru": "1929",
+     "yanlis": "1920",
+     "dogruSolda": true,
+     "tabela": "1929",
+     "aciklama": "23 Nisan 1929'da çocuklara armağan edildi.",
+     "yanlisNeden": "1920 TBMM'nin açılışıdır."
+    },
+    {
+     "id": "s6",
+     "olay": "23 Nisan'ın çocuklara armağan edilmesi hangi kurumun girişimiyledir?",
      "soru": "",
      "dogru": "Himaye-i Etfal Cemiyeti",
-     "yanlis": "Kızılay (Hilal-i Ahmer)",
+     "yanlis": "Türk Ocakları",
      "dogruSolda": false,
      "tabela": "Himaye-i Etfal Cemiyeti",
-     "aciklama": "23 Nisan 1929'da Himaye-i Etfal Cemiyeti'nin girişimiyle çocuklara armağan edildi.",
-     "anlat": [
-      "**Millî Semboller**\n\n• **Millî bayramlar:** 23 Nisan Ulusal Egemenlik ve Çocuk Bayramı, 19 Mayıs Atatürk'ü Anma Gençlik ve Spor Bayramı, 30 Ağustos Zafer Bayramı, 29 Ekim Cumhuriyet Bayramı. **15 Temmuz Demokrasi ve Millî Birlik Günü.**\n• **23 Nisan**'ın çocuklara armağan edilmesi: 1929 (Himaye-i Etfal Cemiyeti'nin girişimiyle)."
-     ]
+     "aciklama": "Girişim Himaye-i Etfal Cemiyeti'nindir.",
+     "yanlisNeden": "Türk Ocakları kültür kurumudur."
     },
     {
-     "id": "q05",
-     "olay": "2006 yılında edebiyat dalında Nobel Ödülü'nü alarak Türkiye'ye ilk Nobel ödülünü kazandıran kişi hangisidir?",
+     "id": "s7",
+     "olay": "15 Temmuz hangi adla anılır?",
      "soru": "",
-     "dogru": "Orhan Pamuk",
-     "yanlis": "Yaşar Kemal",
+     "dogru": "Demokrasi ve Millî Birlik Günü",
+     "yanlis": "Zafer Bayramı",
      "dogruSolda": true,
-     "tabela": "Orhan Pamuk",
-     "aciklama": "Orhan Pamuk 2006'da Nobel Edebiyat Ödülü'nü aldı.",
-     "yanlisNeden": "Yaşar Kemal Nobel'e aday gösterildi ama almadı.",
-     "anlat": [
-      "**Türk Kültür ve Sanatından Önemli İsimler**\n\n• **Edebiyat**: **Yunus Emre** (UNESCO 1991 Yunus Emre Yılı), **Mevlânâ**, **Fuzuli**, **Baki**, Namık Kemal, Ziya Gökalp, Ömer Seyfettin, **Halide Edib** (Ateşten Gömlek), **Yakup Kadri** (Yaban), **Reşat Nuri** (Çalıkuşu), **Sabahattin Ali**, **Orhan Pamuk** (**Nobel Edebiyat 2006**)"
-     ]
+     "tabela": "Demokrasi ve Millî Birlik",
+     "aciklama": "15 Temmuz Demokrasi ve Millî Birlik Günüdür.",
+     "yanlisNeden": "Zafer Bayramı 30 Ağustos'tur."
     },
     {
-     "id": "q07",
-     "olay": "Cumhuriyet döneminde Atatürk'ün isteğiyle bestelenen ilk Türk operası Özsoy'un bestecisi hangisidir?",
+     "id": "s8",
+     "olay": "19 Mayıs'ın resmî adı nedir?",
      "soru": "",
-     "dogru": "Ahmet Adnan Saygun",
-     "yanlis": "Necil Kazım Akses",
-     "dogruSolda": true,
-     "tabela": "Ahmet Adnan Saygun",
-     "aciklama": "Özsoy operası 1934'te Ahmet Adnan Saygun tarafından bestelendi.",
-     "yanlisNeden": "Necil Kazım Akses Türk Beşleri'ndendir.",
-     "anlat": [
-      "**Türk Kültür ve Sanatından Önemli İsimler**\n\n• **Bilim**: **Uluğ Bey** (astronomi), **Ali Kuşçu**, **Cahit Arf** (matematik), **Aziz Sancar** (**Nobel Kimya 2015**), Gazi Yaşargil (beyin cerrahisi)\n• **Müzik**: **Türk Beşleri:** Cemal Reşit Rey, Ahmet Adnan Saygun (Yunus Emre Oratoryosu), Ulvi Cemal Erkin, Hasan Ferit Alnar, Necil Kazım Akses; Itri, Dede Efendi; Âşık Veysel"
-     ]
-    },
-    {
-     "id": "q13",
-     "olay": "I. Türk Beşleri - Müzik\nII. Mimar Kemaleddin - Birinci Ulusal Mimarlık Akımı\nIII. Aziz Sancar - Nobel Edebiyat Ödülü",
-     "soru": "Yukarıda verilen kişi/topluluk - alan eşleştirmelerinden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
+     "dogru": "Atatürk'ü Anma Gençlik ve Spor Bayramı",
+     "yanlis": "Ulusal Egemenlik ve Çocuk Bayramı",
      "dogruSolda": false,
-     "tabela": "Türk Kültür ve Sanatından",
-     "aciklama": "III yanlıştır: Aziz Sancar 2015'te Nobel Kimya Ödülü'nü aldı.",
-     "yanlisNeden": "II de doğrudur."
+     "tabela": "Atatürk'ü Anma Gençlik",
+     "aciklama": "19 Mayıs Atatürk'ü Anma Gençlik ve Spor Bayramıdır.",
+     "yanlisNeden": "Ulusal Egemenlik 23 Nisan'dır."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Türk Kültür ve Sanatından Önemli İsimler",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "isim",
+   "ad": "Büyük isimler yolu",
+   "alt": "Edebiyat, bilim, müzik, mimari",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q22",
-     "olay": "DNA onarımı üzerine yaptığı çalışmalarla 2015 yılında kimya alanında Nobel Ödülü kazanan Türk bilim insanı hangisidir?",
+     "id": "i1",
+     "olay": "UNESCO hangi yılı \"Yunus Emre Yılı\" ilan etti?",
      "soru": "",
-     "dogru": "Aziz Sancar",
-     "yanlis": "Oktay Sinanoğlu",
-     "dogruSolda": false,
-     "tabela": "Aziz Sancar",
-     "aciklama": "Cahit Arf matematikçidir; 2015 Nobel Kimya Ödülü'nü Aziz Sancar aldı.",
-     "yanlisNeden": "Alan benzerliği: Sinanoğlu kimyacıdır ama Nobel almamıştır; en çok düşülen şık budur."
+     "dogru": "1991",
+     "yanlis": "2021",
+     "dogruSolda": true,
+     "tabela": "1991",
+     "aciklama": "UNESCO 1991'i Yunus Emre Yılı ilan etti.",
+     "yanlisNeden": "2021 yanlıştır.",
+     "anlat": [
+      "• **Edebiyat:** **Yunus Emre** (UNESCO **1991** Yunus Emre Yılı), Mevlânâ, Fuzuli, Baki, Namık Kemal, Ziya Gökalp, Ömer Seyfettin, **Halide Edib (Ateşten Gömlek)**, **Yakup Kadri (Yaban)**, **Reşat Nuri (Çalıkuşu)**, Sabahattin Ali, **Orhan Pamuk (Nobel 2006)**\n• **Bilim:** **Uluğ Bey** (astronomi), Ali Kuşçu, **Cahit Arf** (matematik), **Aziz Sancar (Nobel Kimya 2015)**, **Gazi Yaşargil** (beyin cerrahisi)"
+     ]
     },
     {
-     "id": "q23",
-     "olay": "Cumhuriyet döneminde çok sesli Türk müziğinin öncüsü olan besteciler \"Türk Beşleri\" olarak anılmaktadır.",
-     "soru": "Hangisi Türk Beşleri'nden biri değildir?",
-     "dogru": "Dede Efendi",
+     "id": "i2",
+     "olay": "Ateşten Gömlek romanının yazarı kimdir?",
+     "soru": "",
+     "dogru": "Halide Edib",
+     "yanlis": "Yakup Kadri",
+     "dogruSolda": false,
+     "tabela": "Halide Edib",
+     "aciklama": "Ateşten Gömlek Halide Edib'indir.",
+     "yanlisNeden": "Yakup Kadri Yaban'ı yazdı."
+    },
+    {
+     "id": "i3",
+     "olay": "Yaban romanının yazarı kimdir?",
+     "soru": "",
+     "dogru": "Yakup Kadri",
+     "yanlis": "Reşat Nuri",
+     "dogruSolda": true,
+     "tabela": "Yakup Kadri",
+     "aciklama": "Yaban Yakup Kadri'nindir.",
+     "yanlisNeden": "Reşat Nuri Çalıkuşu'nu yazdı."
+    },
+    {
+     "id": "i4",
+     "olay": "Çalıkuşu romanının yazarı kimdir?",
+     "soru": "",
+     "dogru": "Reşat Nuri",
+     "yanlis": "Halide Edib",
+     "dogruSolda": false,
+     "tabela": "Reşat Nuri",
+     "aciklama": "Çalıkuşu Reşat Nuri'nindir.",
+     "yanlisNeden": "Halide Edib Ateşten Gömlek'i yazdı."
+    },
+    {
+     "id": "i5",
+     "olay": "Astronomi çalışmalarıyla bilinen Timurlu hükümdar kimdir?",
+     "soru": "",
+     "dogru": "Uluğ Bey",
+     "yanlis": "Ali Kuşçu",
+     "dogruSolda": true,
+     "tabela": "Uluğ Bey",
+     "aciklama": "Uluğ Bey astronomdur.",
+     "yanlisNeden": "Ali Kuşçu onun öğrencisi ve çalışma arkadaşıdır."
+    },
+    {
+     "id": "i6",
+     "olay": "Matematikteki \"Arf değişmezi\" ile bilinen Türk matematikçi kimdir?",
+     "soru": "",
+     "dogru": "Cahit Arf",
+     "yanlis": "Gazi Yaşargil",
+     "dogruSolda": false,
+     "tabela": "Cahit Arf",
+     "aciklama": "Cahit Arf matematikçidir.",
+     "yanlisNeden": "Gazi Yaşargil beyin cerrahıdır."
+    },
+    {
+     "id": "i7",
+     "olay": "Beyin cerrahisinde öncü Türk hekim kimdir?",
+     "soru": "",
+     "dogru": "Gazi Yaşargil",
+     "yanlis": "Aziz Sancar",
+     "dogruSolda": true,
+     "tabela": "Gazi Yaşargil",
+     "aciklama": "Gazi Yaşargil beyin cerrahisinin öncüsüdür.",
+     "yanlisNeden": "Aziz Sancar kimyacıdır."
+    },
+    {
+     "id": "i8",
+     "olay": "Yunus Emre Oratoryosu'nun bestecisi kimdir?",
+     "soru": "",
+     "dogru": "Ahmet Adnan Saygun",
      "yanlis": "Cemal Reşit Rey",
      "dogruSolda": false,
-     "tabela": "Dede Efendi",
-     "aciklama": "Dede Efendi klasik Türk müziği bestekârıdır; Türk Beşleri Cumhuriyet döneminin çok sesli müzik bestecileridir.",
-     "yanlisNeden": "Doğru bilgi: Cemal Reşit Rey Türk Beşleri'ndendir."
+     "tabela": "Ahmet Adnan Saygun",
+     "aciklama": "Yunus Emre Oratoryosu Saygun'undur.",
+     "yanlisNeden": "Cemal Reşit Rey Türk Beşleri'nin bir başka üyesidir.",
+     "anlat": [
+      "• **Müzik:** **Türk Beşleri**: **Cemal Reşit Rey, Ahmet Adnan Saygun (Yunus Emre Oratoryosu), Ulvi Cemal Erkin, Hasan Ferit Alnar, Necil Kazım Akses**; Itri, Dede Efendi; Âşık Veysel\n• **Mimari ve resim:** **Mimar Sinan** (**Süleymaniye: \"kalfalık eseri\"**; **Selimiye: \"ustalık eseri\"**); **Osman Hamdi Bey** (**Kaplumbağa Terbiyecisi**; **Sanayi-i Nefise Mektebi** kurucusu)"
+     ]
     },
     {
-     "id": "q26",
-     "olay": "Hangisi Türk Beşleri arasında yer almaz?",
+     "id": "i9",
+     "olay": "Hangisi Türk Beşleri'nden değildir?",
      "soru": "",
-     "dogru": "Dede Efendi",
-     "yanlis": "Cemal Reşit Rey",
-     "dogruSolda": false,
-     "tabela": "Dede Efendi",
-     "aciklama": "Türk Beşleri Cemal Reşit Rey, Ahmet Adnan Saygun, Ulvi Cemal Erkin, Hasan Ferit Alnar ve Necil Kazım Akses'tir. Dede Efendi klasik Türk müziği bestecisidir."
+     "dogru": "Itri",
+     "yanlis": "Ulvi Cemal Erkin",
+     "dogruSolda": true,
+     "tabela": "Itri",
+     "aciklama": "Türk Beşleri: Rey, Saygun, Erkin, Alnar, Akses. Itri klasik Türk müziği bestecisidir.",
+     "yanlisNeden": "Ulvi Cemal Erkin Türk Beşleri'ndendir."
     },
     {
-     "id": "q06",
-     "olay": "Kaplumbağa Terbiyecisi tablosunun ressamı olan ve Sanayi-i Nefise Mektebi'ni kuran sanatçı hangisidir?",
+     "id": "i10",
+     "olay": "Mimar Sinan'ın \"ustalık eserim\" dediği yapı hangisidir?",
+     "soru": "",
+     "dogru": "Selimiye",
+     "yanlis": "Süleymaniye",
+     "dogruSolda": true,
+     "tabela": "Selimiye",
+     "aciklama": "Selimiye ustalık eseridir.",
+     "yanlisNeden": "Süleymaniye kalfalık eseridir."
+    },
+    {
+     "id": "i11",
+     "olay": "Mimar Sinan'ın \"kalfalık eserim\" dediği yapı hangisidir?",
+     "soru": "",
+     "dogru": "Süleymaniye",
+     "yanlis": "Şehzade",
+     "dogruSolda": false,
+     "tabela": "Süleymaniye",
+     "aciklama": "Süleymaniye kalfalık eseridir.",
+     "yanlisNeden": "Şehzade Camii çıraklık eseridir."
+    },
+    {
+     "id": "i12",
+     "olay": "Kaplumbağa Terbiyecisi tablosunun ressamı kimdir?",
      "soru": "",
      "dogru": "Osman Hamdi Bey",
      "yanlis": "Şeker Ahmet Paşa",
+     "dogruSolda": true,
+     "tabela": "Osman Hamdi Bey",
+     "aciklama": "Kaplumbağa Terbiyecisi Osman Hamdi Bey'indir.",
+     "yanlisNeden": "Şeker Ahmet Paşa başka bir ressamdır."
+    },
+    {
+     "id": "i13",
+     "olay": "Sanayi-i Nefise Mektebi'nin kurucusu kimdir?",
+     "soru": "",
+     "dogru": "Osman Hamdi Bey",
+     "yanlis": "Mimar Sinan",
      "dogruSolda": false,
      "tabela": "Osman Hamdi Bey",
-     "aciklama": "Osman Hamdi Bey hem ressam hem müzeci ve arkeologdur; Sanayi-i Nefise Mektebi'ni kurdu.",
-     "yanlisNeden": "Şeker Ahmet Paşa asker kökenli ressamdır.",
-     "anlat": [
-      "**Türk Kültür ve Sanatından Önemli İsimler**\n\n• **Mimari ve resim**: **Mimar Sinan** (Süleymaniye: \"kalfalık eseri\"; **Selimiye**: \"ustalık eseri\"), Osman Hamdi Bey (Kaplumbağa Terbiyecisi; Sanayi-i Nefise Mektebi kurucusu)"
-     ]
-    },
-    {
-     "id": "q15",
-     "olay": "Mimar Sinan, eserlerini \"çıraklık\", \"kalfalık\" ve \"ustalık\" dönemi eserleri olarak nitelendirmiştir.",
-     "soru": "Mimar Sinan'ın \"ustalık eserim\" dediği yapı hangisidir?",
-     "dogru": "Selimiye Camii",
-     "yanlis": "Şehzade Camii",
-     "dogruSolda": false,
-     "tabela": "Selimiye Camii",
-     "aciklama": "Edirne'deki Selimiye Camii Sinan'ın ustalık eseridir; Süleymaniye kalfalık, Şehzade çıraklık eseridir.",
-     "yanlisNeden": "Şehzade çıraklık eseridir."
-    },
-    {
-     "id": "q24",
-     "olay": "Edirne'de bulunan ve UNESCO Dünya Mirası Listesi'nde yer alan, Mimar Sinan'ın \"ustalık eserim\" dediği yapı hangisidir?",
-     "soru": "",
-     "dogru": "Selimiye Camii",
-     "yanlis": "Şehzade Camii",
-     "dogruSolda": false,
-     "tabela": "Selimiye Camii",
-     "aciklama": "Süleymaniye kalfalık eseridir; ustalık eseri Edirne'deki Selimiye'dir. Sultanahmet Sinan'ın değildir.",
-     "yanlisNeden": "Sıra kaydırıldı: Şehzade çıraklık eseridir."
-    },
-    {
-     "id": "q27",
-     "olay": "Mimar Sinan'ın \"ustalık eserim\" dediği yapı ve bulunduğu şehir hangisinde birlikte verilmiştir?",
-     "soru": "",
-     "dogru": "Selimiye Camii – Edirne",
-     "yanlis": "Selimiye Camii – Konya",
-     "dogruSolda": false,
-     "tabela": "Selimiye Camii – Edirne",
-     "aciklama": "Şehzade çıraklık, Süleymaniye kalfalık, Edirne'deki Selimiye ustalık eseridir."
+     "aciklama": "Sanayi-i Nefise'yi Osman Hamdi Bey kurdu.",
+     "yanlisNeden": "Mimar Sinan 16. yüzyıldadır."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. UNESCO Mirası ve Türkiye",
-   "alt": "Kültür ve sanatta \"ilk\"ler",
+   "id": "unesco",
+   "ad": "UNESCO mirası yolu",
+   "alt": "Dünya mirası ve somut olmayan miras",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q18",
-     "olay": "UNESCO Dünya Mirası Listesi'ndeki alanlar kültürel, doğal ve karma olmak üzere üçe ayrılır.",
-     "soru": "Hangisi Türkiye'nin bu listedeki karma (hem kültürel hem doğal) alanlarından biridir?",
-     "dogru": "Hierapolis-Pamukkale",
-     "yanlis": "Selimiye Camii",
-     "dogruSolda": false,
-     "tabela": "Hierapolis-Pamukkale",
-     "aciklama": "Göreme-Kapadokya ile Hierapolis-Pamukkale karma alanlardır.",
-     "yanlisNeden": "Selimiye kültürel alandır.",
-     "anlat": [
-      "**UNESCO Mirası ve Türkiye**\n\n**Tam liste, her eserin anlatımı ve \"en\"ler için:** Genel Kültür listesindeki **UNESCO Mirası: Türkiye ve Dünya** bölümüne bak.",
-      "**UNESCO Mirası ve Türkiye**\n\n• **Dünya Mirası Listesi**'ndeki Türkiye varlıklarından bazıları: İstanbul'un Tarihî Alanları, **Göreme Millî Parkı ve Kapadokya**, **Divriği Ulu Camii ve Darüşşifası**, **Hattuşa**, **Nemrut Dağı**, **Safranbolu**, **Pamukkale-Hierapolis**, **Truva**, **Selimiye Camii**, **Çatalhöyük**, **Efes**, **Göbeklitepe**, Afrodisias, Gordion."
-     ]
-    },
-    {
-     "id": "q20",
-     "olay": "I. Arslantepe - Malatya\nII. Gordion - Ankara\nIII. Çatalhöyük - Konya\nIV. Ani - Erzurum",
-     "soru": "Yukarıda verilen UNESCO Dünya Mirası alanı - il eşleştirmelerinden hangileri doğrudur?",
-     "dogru": "I, II ve III",
-     "yanlis": "II, III ve IV",
-     "dogruSolda": true,
-     "tabela": "UNESCO Mirası ve Türkiye",
-     "aciklama": "IV yanlıştır: Ani Kars'tadır.",
-     "yanlisNeden": "IV yanlıştır."
-    },
-    {
-     "id": "q01",
-     "olay": "Tanzimat Dönemi'nde yazılan ve ilk yerli tiyatro eseri kabul edilen Şair Evlenmesi'nin yazarı hangisidir?",
+     "id": "u1",
+     "olay": "Hangisi somut olmayan kültürel miras listesindedir?",
      "soru": "",
-     "dogru": "Şinasi",
-     "yanlis": "Ziya Paşa",
+     "dogru": "Mevlevi Sema Töreni",
+     "yanlis": "Selimiye Camii",
      "dogruSolda": true,
-     "tabela": "Şinasi",
-     "aciklama": "Şair Evlenmesi 1860'ta Şinasi tarafından yazıldı.",
-     "yanlisNeden": "Ziya Paşa Terkib-i Bend ve Harabat ile bilinir.",
+     "tabela": "Mevlevi Sema Töreni",
+     "aciklama": "Sema Töreni somut olmayan mirastır.",
+     "yanlisNeden": "Selimiye bir yapıdır; Dünya Mirası Listesi'ndedir.",
      "anlat": [
-      "**UNESCO Mirası ve Türkiye**\n\n• **Somut olmayan kültürel miras** listesinde: Nasreddin Hoca fıkraları, **Âşıklık geleneği**, **Mevlevi Sema Töreni**, **Karagöz**, **Nevruz**, Türk kahvesi kültürü, Kırkpınar yağlı güreşleri, ebru, geleneksel çini sanatı gibi unsurlar.",
-      "**Kültür ve sanatta \"ilk\"ler**\n\n• **İlk yerli tiyatro eseri**: **Şair Evlenmesi** (Şinasi, 1860)\n• **İlk yerli roman**: **Taaşşuk-ı Talat ve Fıtnat** (Şemsettin Sami, 1872)\n• **İlk özel Türk gazetesi**: **Tercüman-ı Ahval** (1860); Takvim-i Vekayi ise ilk **resmî** gazetedir\n• **İlk millî park**: **Yozgat Çamlığı** (1958)\n• **İstanbul Rasathanesi**: **Takiyüddin** (1577)"
+      "**Dünya Mirası Listesi**'ndeki Türkiye varlıklarından bazıları: İstanbul'un Tarihî Alanları, **Göreme Millî Parkı ve Kapadokya**, **Divriği Ulu Camii ve Darüşşifası**, **Hattuşa**, **Nemrut Dağı**, **Safranbolu**, **Pamukkale-Hierapolis**, **Truva**, **Selimiye Camii**, **Çatalhöyük**, **Efes**, **Göbeklitepe**, Afrodisias, Gordion.\n\n**Somut olmayan kültürel miras:** Nasreddin Hoca fıkraları, **Âşıklık geleneği**, **Mevlevi Sema Töreni**, **Karagöz**, **Nevruz**, Türk kahvesi kültürü, Kırkpınar yağlı güreşleri, ebru, geleneksel çini sanatı.\n\nTam liste için **UNESCO Mirası: Türkiye ve Dünya** bölümüne bak."
      ]
     },
     {
-     "id": "q02",
-     "olay": "Türk edebiyatında ilk yerli roman olarak kabul edilen eser hangisidir?",
+     "id": "u2",
+     "olay": "Hangisi Dünya Mirası Listesi'nde bir yapı ya da alandır?",
+     "soru": "",
+     "dogru": "Divriği Ulu Camii ve Darüşşifası",
+     "yanlis": "Karagöz",
+     "dogruSolda": false,
+     "tabela": "Divriği Ulu Camii",
+     "aciklama": "Divriği Ulu Camii Dünya Mirası'ndadır.",
+     "yanlisNeden": "Karagöz somut olmayan mirastır."
+    },
+    {
+     "id": "u3",
+     "olay": "Kırkpınar yağlı güreşleri UNESCO'nun hangi listesindedir?",
+     "soru": "",
+     "dogru": "Somut olmayan kültürel miras",
+     "yanlis": "Dünya Mirası",
+     "dogruSolda": true,
+     "tabela": "Somut olmayan kültürel miras",
+     "aciklama": "Kırkpınar somut olmayan mirastır.",
+     "yanlisNeden": "Dünya Mirası yapı ve alanları kapsar."
+    },
+    {
+     "id": "u4",
+     "olay": "Hattuşa hangi uygarlığın başkentidir ve UNESCO'nun hangi listesindedir?",
+     "soru": "",
+     "dogru": "Hititler, Dünya Mirası",
+     "yanlis": "Frigler, somut olmayan miras",
+     "dogruSolda": false,
+     "tabela": "Hititler, Dünya Mirası",
+     "aciklama": "Hattuşa Hitit başkenti, Dünya Mirası'ndadır.",
+     "yanlisNeden": "Friglerin başkenti Gordion'dur."
+    }
+   ]
+  },
+  {
+   "id": "ilk",
+   "ad": "Kültür ve sanatta ilkler yolu",
+   "alt": "Tiyatro, roman, gazete, park",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "l1",
+     "olay": "İlk yerli tiyatro eseri hangisidir?",
+     "soru": "",
+     "dogru": "Şair Evlenmesi (Şinasi)",
+     "yanlis": "Vatan yahut Silistre",
+     "dogruSolda": false,
+     "tabela": "Şair Evlenmesi (Şinasi)",
+     "aciklama": "İlk yerli tiyatro Şinasi'nin Şair Evlenmesi'dir.",
+     "yanlisNeden": "Vatan yahut Silistre Namık Kemal'in sonraki oyunudur.",
+     "anlat": [
+      "• İlk yerli **tiyatro** eseri: **Şair Evlenmesi** (Şinasi, 1860)\n• İlk yerli **roman**: **Taaşşuk-ı Talat ve Fıtnat** (Şemsettin Sami, 1872)\n• İlk **özel** Türk gazetesi: **Tercüman-ı Ahval** (1860); **Takvim-i Vekayi** ilk **resmî** gazete\n• İlk **millî park**: **Yozgat Çamlığı** (1958)\n• **İstanbul Rasathanesi:** **Takiyüddin** (1577)\n• **Garip Akımı** (1941): **Orhan Veli, Oktay Rifat, Melih Cevdet Anday**; şiiri sade halk diline taşıdı.\n• **Servet-i Fünun:** **Halit Ziya Uşaklıgil** (Mai ve Siyah, Aşk-ı Memnu)."
+     ]
+    },
+    {
+     "id": "l2",
+     "olay": "İlk yerli roman hangisidir?",
      "soru": "",
      "dogru": "Taaşşuk-ı Talat ve Fıtnat",
-     "yanlis": "Araba Sevdası",
-     "dogruSolda": false,
+     "yanlis": "Mai ve Siyah",
+     "dogruSolda": true,
      "tabela": "Taaşşuk-ı Talat ve Fıtnat",
-     "aciklama": "Şemsettin Sami'nin Taaşşuk-ı Talat ve Fıtnat'ı (1872) ilk yerli roman kabul edilir.",
-     "yanlisNeden": "Araba Sevdası ilk realist roman kabul edilir."
+     "aciklama": "İlk yerli roman Şemsettin Sami'nindir (1872).",
+     "yanlisNeden": "Mai ve Siyah Servet-i Fünun romanıdır."
     },
     {
-     "id": "q11",
-     "olay": "Türk basın tarihinde ilk özel Türk gazetesi hangisidir?",
+     "id": "l3",
+     "olay": "İlk özel Türk gazetesi hangisidir?",
      "soru": "",
      "dogru": "Tercüman-ı Ahval",
-     "yanlis": "Ceride-i Havadis",
+     "yanlis": "Takvim-i Vekayi",
      "dogruSolda": false,
      "tabela": "Tercüman-ı Ahval",
-     "aciklama": "Tercüman-ı Ahval (1860) ilk özel Türk gazetesidir. Takvim-i Vekayi resmî gazetedir.",
-     "yanlisNeden": "Ceride-i Havadis bir İngiliz'in çıkardığı gazetedir."
+     "aciklama": "Tercüman-ı Ahval ilk özel gazetedir.",
+     "yanlisNeden": "Takvim-i Vekayi ilk resmî gazetedir."
     },
     {
-     "id": "q14",
-     "olay": "16. yüzyılda kurulan ve dönemin en gelişmiş gözlem araçlarıyla donatılan İstanbul Rasathanesi'ni kuran bilim insanı hangisidir?",
+     "id": "l4",
+     "olay": "Türkiye'nin ilk millî parkı hangisidir?",
      "soru": "",
-     "dogru": "Takiyüddin",
-     "yanlis": "Ali Kuşçu",
+     "dogru": "Yozgat Çamlığı (1958)",
+     "yanlis": "Göreme Millî Parkı",
+     "dogruSolda": true,
+     "tabela": "Yozgat Çamlığı (1958)",
+     "aciklama": "İlk millî park Yozgat Çamlığı'dır.",
+     "yanlisNeden": "Göreme sonradır."
+    },
+    {
+     "id": "l5",
+     "olay": "İstanbul Rasathanesi'ni kim kurdu?",
+     "soru": "",
+     "dogru": "Takiyüddin (1577)",
+     "yanlis": "Uluğ Bey",
      "dogruSolda": false,
-     "tabela": "Takiyüddin",
-     "aciklama": "İstanbul Rasathanesi 1577'de Takiyüddin tarafından kuruldu.",
-     "yanlisNeden": "Ali Kuşçu Uluğ Bey'in öğrencisi, astronom ve matematikçidir."
+     "tabela": "Takiyüddin (1577)",
+     "aciklama": "İstanbul Rasathanesi Takiyüddin'indir.",
+     "yanlisNeden": "Uluğ Bey Semerkant'ta çalıştı."
+    },
+    {
+     "id": "l6",
+     "olay": "Şiiri sade halk diline taşıyan Garip Akımı'nın şairleri kimlerdir?",
+     "soru": "",
+     "dogru": "Orhan Veli, Oktay Rifat, Melih Cevdet Anday",
+     "yanlis": "Namık Kemal, Şinasi, Ziya Paşa",
+     "dogruSolda": true,
+     "tabela": "Orhan Veli, Oktay Rifat",
+     "aciklama": "Garip Akımı bu üç şairindir (1941).",
+     "yanlisNeden": "Namık Kemal ve Şinasi Tanzimat şairleridir."
+    },
+    {
+     "id": "l7",
+     "olay": "Mai ve Siyah ile Aşk-ı Memnu'nun yazarı kimdir?",
+     "soru": "",
+     "dogru": "Halit Ziya Uşaklıgil",
+     "yanlis": "Reşat Nuri",
+     "dogruSolda": false,
+     "tabela": "Halit Ziya Uşaklıgil",
+     "aciklama": "Bu romanlar Halit Ziya'nındır (Servet-i Fünun).",
+     "yanlisNeden": "Reşat Nuri Çalıkuşu'nu yazdı."
     }
    ]
   },
   {
-   "id": "y4",
-   "ad": "4. Kültür ve sanatta \"ilk\"ler",
-   "alt": "Halk Edebiyatı, Cumhuriyet Dönemi Yazarları",
+   "id": "halk",
+   "ad": "Halk edebiyatı yolu",
+   "alt": "Âşık, dinî-tasavvufi, anonim",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q16",
-     "olay": "Türkiye'nin ilk millî parkı hangisidir?",
+     "id": "h1",
+     "olay": "Sevgi ve doğayı konu alan âşık kimdir?",
      "soru": "",
-     "dogru": "Yozgat Çamlığı",
-     "yanlis": "Dilek Yarımadası",
+     "dogru": "Karacaoğlan",
+     "yanlis": "Köroğlu",
      "dogruSolda": false,
-     "tabela": "Yozgat Çamlığı",
-     "aciklama": "Yozgat Çamlığı 1958'de Türkiye'nin ilk millî parkı ilan edildi.",
-     "yanlisNeden": "Dilek Yarımadası ilk değildir."
-    },
-    {
-     "id": "q04",
-     "olay": "Türk şiirinde ölçü ve uyağı reddederek günlük konuşma dilini ve sıradan insanı şiire taşıyan Garip Akımı'nın temsilcileri hangisinde birlikte verilmiştir?",
-     "soru": "",
-     "dogru": "Orhan Veli, Oktay Rifat, Melih Cevdet Anday",
-     "yanlis": "Cemal Süreya, Edip Cansever, Turgut Uyar",
-     "dogruSolda": true,
-     "tabela": "Kültür ve sanatta \"ilk\"ler",
-     "aciklama": "Garip Akımı 1941'de Orhan Veli, Oktay Rifat ve Melih Cevdet Anday tarafından başlatıldı.",
-     "yanlisNeden": "Cemal Süreya, Edip Cansever, Turgut Uyar İkinci Yeni şairleridir.",
+     "tabela": "Karacaoğlan",
+     "aciklama": "Karacaoğlan sevgi ve doğa şairidir.",
+     "yanlisNeden": "Köroğlu yiğitlik şairidir.",
      "anlat": [
-      "**Kültür ve sanatta \"ilk\"ler**\n\n• **Garip Akımı** (1941): Orhan Veli, Oktay Rifat, Melih Cevdet Anday; şiiri sade halk diline taşıdı.\n• **Servet-i Fünun:** Halit Ziya Uşaklıgil (Mai ve Siyah, Aşk-ı Memnu) bu dönemin romancısıdır."
+      "• **Âşık edebiyatı:** **Karacaoğlan** (sevgi, doğa), **Köroğlu** (yiğitlik), **Dadaloğlu** (iskâna karşı çıkış), Âşık Veysel. Türler: **koşma, semai, varsağı, destan**.\n• **Dinî-tasavvufi:** Yunus Emre, Hacı Bektaş Veli, Pir Sultan Abdal, Kaygusuz Abdal. Türler: **ilahi, nefes, nutuk, şathiye**.\n• **Anonim:** söyleyeni belli değil. Türler: **mani, türkü, ninni, bilmece, atasözü**."
      ]
     },
     {
-     "id": "q12",
-     "olay": "Mai ve Siyah ile Aşk-ı Memnu romanlarının yazarı aşağıdaki edebî dönemlerden hangisine aittir?",
+     "id": "h2",
+     "olay": "Aşiretlerin iskânına karşı çıkışıyla bilinen âşık kimdir?",
      "soru": "",
-     "dogru": "Servet-i Fünun",
-     "yanlis": "Millî Edebiyat",
+     "dogru": "Dadaloğlu",
+     "yanlis": "Karacaoğlan",
      "dogruSolda": true,
-     "tabela": "Servet-i Fünun",
-     "aciklama": "Bu romanların yazarı Halit Ziya Uşaklıgil Servet-i Fünun döneminin temsilcisidir.",
-     "yanlisNeden": "Millî Edebiyat Servet-i Fünun'dan sonradır."
+     "tabela": "Dadaloğlu",
+     "aciklama": "İskâna karşı çıkış Dadaloğlu'dur.",
+     "yanlisNeden": "Karacaoğlan sevgi ve doğadır."
     },
     {
-     "id": "q29",
-     "olay": "Âşıkların, dudak ünsüzlerini kullanmadan ve çoğu zaman dudaklarının arasına iğne koyarak söyledikleri şiir hangisidir?",
+     "id": "h3",
+     "olay": "Yiğitlik şiirleriyle bilinen âşık kimdir?",
+     "soru": "",
+     "dogru": "Köroğlu",
+     "yanlis": "Âşık Veysel",
+     "dogruSolda": false,
+     "tabela": "Köroğlu",
+     "aciklama": "Yiğitlik Köroğlu'dur.",
+     "yanlisNeden": "Âşık Veysel Cumhuriyet dönemi âşığıdır."
+    },
+    {
+     "id": "h4",
+     "olay": "İlahi, nefes ve şathiye hangi edebiyat kolunun türleridir?",
+     "soru": "",
+     "dogru": "Dinî-tasavvufi",
+     "yanlis": "Âşık",
+     "dogruSolda": true,
+     "tabela": "Dinî-tasavvufi",
+     "aciklama": "Bu türler dinî-tasavvufi edebiyatındır.",
+     "yanlisNeden": "Âşık edebiyatında koşma, semai, varsağı vardır."
+    },
+    {
+     "id": "h5",
+     "olay": "Mani, türkü ve ninni hangi edebiyat kolunun türleridir?",
+     "soru": "",
+     "dogru": "Anonim",
+     "yanlis": "Dinî-tasavvufi",
+     "dogruSolda": false,
+     "tabela": "Anonim",
+     "aciklama": "Söyleyeni belli olmayan türler anonimdir.",
+     "yanlisNeden": "Dinî-tasavvufide ilahi ve nefes vardır."
+    },
+    {
+     "id": "h6",
+     "olay": "Pir Sultan Abdal ve Kaygusuz Abdal hangi koldandır?",
+     "soru": "",
+     "dogru": "Dinî-tasavvufi",
+     "yanlis": "Âşık",
+     "dogruSolda": true,
+     "tabela": "Dinî-tasavvufi",
+     "aciklama": "İkisi de dinî-tasavvufi şairdir.",
+     "yanlisNeden": "Âşık kolunda Karacaoğlan ve Köroğlu vardır."
+    },
+    {
+     "id": "h7",
+     "olay": "Sevgiyi ve doğa güzelliğini anlatan koşma türü hangisidir?",
+     "soru": "",
+     "dogru": "Güzelleme",
+     "yanlis": "Koçaklama",
+     "dogruSolda": false,
+     "tabela": "Güzelleme",
+     "aciklama": "Sevgi güzellemedir.",
+     "yanlisNeden": "Koçaklama yiğitliktir.",
+     "anlat": [
+      "**Koşmanın konusuna göre türleri:** **güzelleme** (sevgi), **koçaklama** (yiğitlik), **taşlama** (yergi), **ağıt** (ölüm).\n\n**Lebdeğmez:** âşıkların **dudak ünsüzlerini (b, p, m, v, f)** kullanmadan söylediği şiir; dudaklarının arasına iğne koyarlar."
+     ]
+    },
+    {
+     "id": "h8",
+     "olay": "Yiğitliği anlatan koşma türü hangisidir?",
+     "soru": "",
+     "dogru": "Koçaklama",
+     "yanlis": "Taşlama",
+     "dogruSolda": true,
+     "tabela": "Koçaklama",
+     "aciklama": "Yiğitlik koçaklamadır.",
+     "yanlisNeden": "Taşlama yergidir."
+    },
+    {
+     "id": "h9",
+     "olay": "Toplumdaki aksaklıkları eleştiren, yergi içeren koşma türü hangisidir?",
+     "soru": "",
+     "dogru": "Taşlama",
+     "yanlis": "Ağıt",
+     "dogruSolda": false,
+     "tabela": "Taşlama",
+     "aciklama": "Yergi taşlamadır.",
+     "yanlisNeden": "Ağıt ölüm üzerine yazılır."
+    },
+    {
+     "id": "h10",
+     "olay": "Ölüm üzerine söylenen koşma türü hangisidir?",
+     "soru": "",
+     "dogru": "Ağıt",
+     "yanlis": "Güzelleme",
+     "dogruSolda": false,
+     "tabela": "Ağıt",
+     "aciklama": "Ölüm ağıttır.",
+     "yanlisNeden": "Güzelleme sevgidir."
+    },
+    {
+     "id": "h11",
+     "olay": "Âşığın dudaklarının arasına iğne koyarak b, p, m, v, f sesleri olmadan söylediği şiir hangisidir?",
      "soru": "",
      "dogru": "Lebdeğmez",
-     "yanlis": "Muamma",
+     "yanlis": "Varsağı",
      "dogruSolda": true,
      "tabela": "Lebdeğmez",
-     "aciklama": "\"Leb\" dudak demektir. Lebdeğmezde b, p, m, v, f sesleri kullanılmaz.",
-     "yanlisNeden": "Bilmece niteliğindeki âşık şiiridir.",
+     "aciklama": "Dudak ünsüzü kullanmadan söylenen şiir lebdeğmezdir.",
+     "yanlisNeden": "Varsağı âşık edebiyatı nazım biçimidir."
+    }
+   ]
+  },
+  {
+   "id": "yazar",
+   "ad": "Cumhuriyet dönemi yazarları yolu",
+   "alt": "Eser, yazar eşleştirme",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "y1",
+     "olay": "Saatleri Ayarlama Enstitüsü'nün yazarı kimdir?",
+     "soru": "",
+     "dogru": "Ahmet Hamdi Tanpınar",
+     "yanlis": "Oğuz Atay",
+     "dogruSolda": true,
+     "tabela": "Ahmet Hamdi Tanpınar",
+     "aciklama": "Saatleri Ayarlama Enstitüsü Tanpınar'ındır.",
+     "yanlisNeden": "Oğuz Atay Tutunamayanlar'ı yazdı.",
      "anlat": [
-      "**Halk Edebiyatı**\n\n• **Âşık edebiyatı**: İsimler: **Karacaoğlan** (sevgi, doğa), **Köroğlu** (yiğitlik), **Dadaloğlu** (iskâna karşı çıkış), Âşık Veysel; Tür: **Koşma, semai, varsağı, destan**\n• **Dinî-tasavvufi**: İsimler: Yunus Emre, Hacı Bektaş Veli, Pir Sultan Abdal, Kaygusuz Abdal; Tür: **İlahi, nefes, nutuk, şathiye**\n• **Anonim**: İsimler: Söyleyeni belli değil; Tür: **Mani, türkü, ninni, bilmece, atasözü**",
-      "**Halk Edebiyatı**\n\n• Koşmanın konusuna göre türleri: **güzelleme** (sevgi), **koçaklama** (yiğitlik), **taşlama** (yergi), **ağıt** (ölüm).\n• **Lebdeğmez:** Âşıkların dudak ünsüzlerini (**b, p, m, v, f**) kullanmadan söylediği şiir; dudaklarının arasına iğne koyarlar."
+      "• **Ahmet Hamdi Tanpınar:** Huzur, **Saatleri Ayarlama Enstitüsü**, Beş Şehir; zaman, Doğu-Batı\n• **Yaşar Kemal:** **İnce Memed**, Yer Demir Gök Bakır; Çukurova\n• **Orhan Kemal:** **Bereketli Topraklar Üzerinde**, Murtaza; işçi, gurbetçi\n• **Kemal Tahir:** **Devlet Ana**, Yorgun Savaşçı; Osmanlı'nın kuruluşu, Millî Mücadele\n• **Oğuz Atay:** **Tutunamayanlar**; aydın yalnızlığı\n• **Cengiz Aytmatov (Kırgız):** **Selvi Boylum Al Yazmalım**, Gün Olur Asra Bedel, Beyaz Gemi\n\nSelvi Boylum Al Yazmalım'ın yazarı Yaşar Kemal **değil**, **Cengiz Aytmatov**'dur. Film uyarlamasının yönetmeni **Atıf Yılmaz**'dır."
      ]
     },
     {
-     "id": "q08",
-     "olay": "Çukurova'da ağaların zulmüne karşı dağa çıkan bir eşkıyanın hikâyesini anlatan İnce Memed romanının yazarı hangisidir?",
+     "id": "y2",
+     "olay": "İnce Memed'in yazarı kimdir?",
      "soru": "",
      "dogru": "Yaşar Kemal",
      "yanlis": "Orhan Kemal",
-     "dogruSolda": true,
+     "dogruSolda": false,
      "tabela": "Yaşar Kemal",
-     "aciklama": "İnce Memed Yaşar Kemal'in romanıdır.",
-     "yanlisNeden": "Orhan Kemal Bereketli Topraklar Üzerinde ile bilinir.",
-     "anlat": [
-      "**Cumhuriyet Dönemi Yazarları**\n\n• **Ahmet Hamdi Tanpınar**: Eserleri: Huzur, Saatleri Ayarlama Enstitüsü, Beş Şehir; Anahtar: Zaman, Doğu-Batı\n• **Yaşar Kemal**: Eserleri: **İnce Memed**, Yer Demir Gök Bakır; Anahtar: Çukurova\n• **Orhan Kemal**: Eserleri: Bereketli Topraklar Üzerinde, Murtaza; Anahtar: İşçi, gurbetçi\n• **Kemal Tahir**: Eserleri: Devlet Ana, Yorgun Savaşçı; Anahtar: Osmanlı'nın kuruluşu, Millî Mücadele"
-     ]
+     "aciklama": "İnce Memed Yaşar Kemal'indir.",
+     "yanlisNeden": "Orhan Kemal Bereketli Topraklar Üzerinde'yi yazdı."
     },
     {
-     "id": "q09",
-     "olay": "Huzur ve Saatleri Ayarlama Enstitüsü adlı romanların yazarı hangisidir?",
+     "id": "y3",
+     "olay": "Bereketli Topraklar Üzerinde romanının yazarı kimdir?",
      "soru": "",
-     "dogru": "Ahmet Hamdi Tanpınar",
-     "yanlis": "Halit Ziya Uşaklıgil",
+     "dogru": "Orhan Kemal",
+     "yanlis": "Kemal Tahir",
      "dogruSolda": true,
-     "tabela": "Ahmet Hamdi Tanpınar",
-     "aciklama": "Bu iki roman Ahmet Hamdi Tanpınar'a aittir.",
-     "yanlisNeden": "Halit Ziya Aşk-ı Memnu ile bilinir."
+     "tabela": "Orhan Kemal",
+     "aciklama": "Bereketli Topraklar Üzerinde Orhan Kemal'indir.",
+     "yanlisNeden": "Kemal Tahir Devlet Ana'yı yazdı."
     },
     {
-     "id": "q30",
-     "olay": "Aşağıdaki eser-yazar eşleştirmelerinden hangisi yanlıştır?",
+     "id": "y4",
+     "olay": "Devlet Ana romanının yazarı kimdir?",
      "soru": "",
-     "dogru": "Beyaz Gemi – Orhan Kemal",
-     "yanlis": "İnce Memed – Yaşar Kemal",
+     "dogru": "Kemal Tahir",
+     "yanlis": "Yaşar Kemal",
+     "dogruSolda": false,
+     "tabela": "Kemal Tahir",
+     "aciklama": "Devlet Ana Kemal Tahir'indir.",
+     "yanlisNeden": "Yaşar Kemal İnce Memed'i yazdı."
+    },
+    {
+     "id": "y5",
+     "olay": "Tutunamayanlar romanının yazarı kimdir?",
+     "soru": "",
+     "dogru": "Oğuz Atay",
+     "yanlis": "Ahmet Hamdi Tanpınar",
      "dogruSolda": true,
-     "tabela": "Beyaz Gemi – Orhan Kemal",
-     "aciklama": "Orhan Kemal ile Kemal Tahir ve Yaşar Kemal adları karışır. Beyaz Gemi Cengiz Aytmatov'undur.",
-     "yanlisNeden": "Doğru eşleşme.",
-     "anlat": [
-      "**Cumhuriyet Dönemi Yazarları**\n\n• **Oğuz Atay**: Eserleri: Tutunamayanlar; Anahtar: Aydın yalnızlığı\n• **Cengiz Aytmatov** (Kırgız): Eserleri: **Selvi Boylum Al Yazmalım**, Gün Olur Asra Bedel, Beyaz Gemi; Anahtar: Filme de uyarlandı\nSakın düşme: Selvi Boylum Al Yazmalım'ın yazarı Yaşar Kemal değil, **Cengiz Aytmatov**'dur. Film uyarlamasının yönetmeni Atıf Yılmaz'dır."
-     ]
+     "tabela": "Oğuz Atay",
+     "aciklama": "Tutunamayanlar Oğuz Atay'ındır.",
+     "yanlisNeden": "Tanpınar Huzur'u yazdı."
+    },
+    {
+     "id": "y6",
+     "olay": "Selvi Boylum Al Yazmalım'ın yazarı kimdir?",
+     "soru": "",
+     "dogru": "Cengiz Aytmatov",
+     "yanlis": "Yaşar Kemal",
+     "dogruSolda": false,
+     "tabela": "Cengiz Aytmatov",
+     "aciklama": "Selvi Boylum Al Yazmalım Aytmatov'undur.",
+     "yanlisNeden": "Yaşar Kemal bu eserin yazarı değildir."
+    },
+    {
+     "id": "y7",
+     "olay": "Selvi Boylum Al Yazmalım filminin yönetmeni kimdir?",
+     "soru": "",
+     "dogru": "Atıf Yılmaz",
+     "yanlis": "Yılmaz Güney",
+     "dogruSolda": true,
+     "tabela": "Atıf Yılmaz",
+     "aciklama": "Filmin yönetmeni Atıf Yılmaz'dır.",
+     "yanlisNeden": "Yılmaz Güney başka filmlerin yönetmenidir."
+    },
+    {
+     "id": "y8",
+     "olay": "Çukurova'yı anlatan Yer Demir Gök Bakır kimin eseridir?",
+     "soru": "",
+     "dogru": "Yaşar Kemal",
+     "yanlis": "Orhan Kemal",
+     "dogruSolda": false,
+     "tabela": "Yaşar Kemal",
+     "aciklama": "Yer Demir Gök Bakır Yaşar Kemal'indir.",
+     "yanlisNeden": "Orhan Kemal Murtaza'yı yazdı."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Takvim-i Vekayi ile Tercüman-ı Ahval arasındaki fark nedir?",
+   "soru": "",
+   "dogru": "İlki ilk resmî, ikincisi ilk özel gazetedir",
+   "yanlis": "İkisi de ilk resmî gazetedir",
+   "dogruSolda": true,
+   "tabela": "İlki ilk resmî, ikincisi",
+   "aciklama": "Takvim-i Vekayi resmî, Tercüman-ı Ahval özeldir.",
+   "yanlisNeden": "Tercüman-ı Ahval özel gazetedir."
+  },
+  {
+   "id": "e2",
+   "olay": "Beş Şehir kimin eseridir?",
+   "soru": "",
+   "dogru": "Ahmet Hamdi Tanpınar",
+   "yanlis": "Yakup Kadri",
+   "dogruSolda": false,
+   "tabela": "Ahmet Hamdi Tanpınar",
+   "aciklama": "Beş Şehir Tanpınar'ındır.",
+   "yanlisNeden": "Yakup Kadri Yaban'ı yazdı."
+  },
+  {
+   "id": "e3",
+   "olay": "Bir âşık şiirinde köyünün güzelliğini ve sevdiğini anlatıyor.",
+   "soru": "Bu hangi koşma türüdür?",
+   "dogru": "Güzelleme",
+   "yanlis": "Taşlama",
+   "dogruSolda": true,
+   "tabela": "Güzelleme",
+   "aciklama": "Sevgi ve doğa güzellemedir.",
+   "yanlisNeden": "Taşlama yergidir."
+  },
+  {
+   "id": "e4",
+   "olay": "Necil Kazım Akses hangi grubun üyesidir?",
+   "soru": "",
+   "dogru": "Türk Beşleri",
+   "yanlis": "Garip Akımı",
+   "dogruSolda": false,
+   "tabela": "Türk Beşleri",
+   "aciklama": "Akses Türk Beşleri'ndendir.",
+   "yanlisNeden": "Garip Akımı şairlerdir."
+  },
+  {
+   "id": "e5",
+   "olay": "Gün Olur Asra Bedel kimin eseridir?",
+   "soru": "",
+   "dogru": "Cengiz Aytmatov",
+   "yanlis": "Kemal Tahir",
+   "dogruSolda": true,
+   "tabela": "Cengiz Aytmatov",
+   "aciklama": "Gün Olur Asra Bedel Aytmatov'undur.",
+   "yanlisNeden": "Kemal Tahir Devlet Ana'yı yazdı."
+  },
+  {
+   "id": "e6",
+   "olay": "Nevruz UNESCO'nun hangi listesindedir?",
+   "soru": "",
+   "dogru": "Somut olmayan kültürel miras",
+   "yanlis": "Dünya Mirası",
+   "dogruSolda": false,
+   "tabela": "Somut olmayan kültürel miras",
+   "aciklama": "Nevruz somut olmayan mirastır.",
+   "yanlisNeden": "Dünya Mirası yapı ve alanlardır."
+  },
+  {
+   "id": "e7",
+   "olay": "Atasözü hangi halk edebiyatı kolunun ürünüdür?",
+   "soru": "",
+   "dogru": "Anonim",
+   "yanlis": "Âşık",
+   "dogruSolda": true,
+   "tabela": "Anonim",
+   "aciklama": "Atasözünün söyleyeni belli değildir: anonim.",
+   "yanlisNeden": "Âşık edebiyatında söyleyen bellidir."
+  },
+  {
+   "id": "e8",
+   "olay": "İstiklal Marşı'nın kabulü ile bestesinin kabulü arasında kaç yıl vardır?",
+   "soru": "",
+   "dogru": "Dokuz yıl (1921-1930)",
+   "yanlis": "İki yıl",
+   "dogruSolda": false,
+   "tabela": "Dokuz yıl (1921-1930)",
+   "aciklama": "Söz 1921'de, beste 1930'da kabul edildi.",
+   "yanlisNeden": "İki yıl yanlıştır."
+  },
+  {
+   "id": "e9",
+   "olay": "Gazi Yaşargil hangi alanda öncüdür?",
+   "soru": "",
+   "dogru": "Beyin cerrahisi",
+   "yanlis": "Astronomi",
+   "dogruSolda": true,
+   "tabela": "Beyin cerrahisi",
+   "aciklama": "Yaşargil beyin cerrahıdır.",
+   "yanlisNeden": "Astronomi Uluğ Bey'dir."
+  },
+  {
+   "id": "e10",
+   "olay": "Sabahattin Ali hangi alanda anılır?",
+   "soru": "",
+   "dogru": "Edebiyat",
+   "yanlis": "Müzik",
+   "dogruSolda": true,
+   "tabela": "Edebiyat",
+   "aciklama": "Sabahattin Ali edebiyatçıdır.",
+   "yanlisNeden": "Müzikte Türk Beşleri anılır."
+  }
+ ]
 }

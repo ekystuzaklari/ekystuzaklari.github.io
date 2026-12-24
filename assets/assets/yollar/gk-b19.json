@@ -1,276 +1,858 @@
 {
  "konu": "gk-b19",
  "ad": "İlkler, Enler ve Nerede? Genel Kültür Tekrarı",
- "alt": "14 anlatım, 19 çatal.",
+ "alt": "İlkler, enler ve nerede: Genel Kültür'ün en çok sorulan bilgileri yan yana.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Tarihte \"ilk\"ler: Türk devletleri",
-   "alt": "Tarihte \"ilk\"ler: Osmanlı",
+   "id": "kisa",
+   "ad": "Kısa yol: ilk mi, en mi, nerede mi?",
+   "alt": "Soru tipini tanı",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "Aşağıdaki Türk devletlerinden hangisi \"Türk\" adını resmî devlet adı olarak kullanan ilk devlettir?",
+     "id": "k1",
+     "olay": "\"Bilinen ilk Türk devleti hangisidir?\" sorusu hangi tiptedir?",
      "soru": "",
-     "dogru": "I. Kök Türk Devleti",
-     "yanlis": "II. Kök Türk Devleti",
+     "dogru": "\"İlk\" sorusu",
+     "yanlis": "\"Nerede\" sorusu",
      "dogruSolda": true,
-     "tabela": "I. Kök Türk Devleti",
-     "aciklama": "Bilinen ilk Türk devleti Asya Hun'dur; Türk adını resmî devlet adı olarak ilk kullanan ise Bumin Kağan'ın kurduğu I. Kök Türk Devleti'dir.",
-     "yanlisNeden": "Numara değiştirildi: II. Kök Türk, Türk adının geçtiği yazıtları bıraktı ama ilk kullanan değildir.",
+     "tabela": "\"İlk\" sorusu",
+     "aciklama": "Soru bir ilki soruyor.",
+     "yanlisNeden": "\"Nerede\" yer sorar.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Genel Kültür sorularının çoğu bir \"ilk\", bir \"en\" ya da bir \"nerede\" sorusudur; bunları yan yana çalış.",
-      "**Tarihte \"ilk\"ler: Türk devletleri**\n\n• **Bilinen ilk Türk devleti**: **Asya Hun Devleti**\n• **İlk düzenli Türk ordusu (onlu sistem)**: **Mete Han** (Asya Hun)\n• **\"Türk\" adını resmî devlet adı olarak kullanan ilk devlet**: **I. Kök Türk**\n• **Türk adının geçtiği ilk Türk yazılı belgesi**: **Orhun Yazıtları**\n• **Yerleşik hayata geçen ilk Türk devleti**: **Uygurlar**\n• **İlk Müslüman Türk devleti**: **Karahanlılar**"
+      "Genel Kültür sorularının çoğu bir \"**ilk**\", bir \"**en**\" ya da bir \"**nerede**\" sorusudur; bunları **yan yana** çalış."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "turk",
+   "ad": "İlkler: Türk devletleri yolu",
+   "alt": "Asya Hun'dan Kutadgu Bilig'e",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "t1",
+     "olay": "Bilinen ilk Türk devleti hangisidir?",
+     "soru": "",
+     "dogru": "Asya Hun",
+     "yanlis": "I. Kök Türk",
+     "dogruSolda": false,
+     "tabela": "Asya Hun",
+     "aciklama": "İlk Türk devleti Asya Hun'dur.",
+     "yanlisNeden": "Kök Türk \"Türk\" adını ilk kullanan devlettir.",
+     "anlat": [
+      "• Bilinen ilk Türk devleti: **Asya Hun**\n• İlk düzenli Türk ordusu (**onlu sistem**): **Mete Han**\n• \"Türk\" adını resmî devlet adı olarak kullanan ilk devlet: **I. Kök Türk**\n• Türk adının geçtiği ilk Türk yazılı belgesi: **Orhun Yazıtları**\n• Yerleşik hayata geçen ilk Türk devleti: **Uygurlar**\n• İlk Müslüman Türk devleti: **Karahanlılar**\n• \"Sultan\" unvanını ilk kullanan: **Gazneli Mahmud**\n• İlk Türk-İslam siyasetnamesi: **Kutadgu Bilig**"
      ]
     },
     {
-     "id": "q02",
-     "olay": "Maniheizmi benimseyerek hayvancılığa dayalı göçebe yaşamdan uzaklaşan ve yerleşik hayata geçen ilk Türk devleti hangisidir?",
+     "id": "t2",
+     "olay": "Onlu sisteme dayalı ilk düzenli Türk ordusunu kim kurdu?",
+     "soru": "",
+     "dogru": "Mete Han",
+     "yanlis": "Bilge Kağan",
+     "dogruSolda": true,
+     "tabela": "Mete Han",
+     "aciklama": "Onlu sistem Mete Han'ındır.",
+     "yanlisNeden": "Bilge Kağan Kök Türk hükümdarıdır."
+    },
+    {
+     "id": "t3",
+     "olay": "\"Türk\" adını resmî devlet adı olarak ilk kullanan devlet hangisidir?",
+     "soru": "",
+     "dogru": "I. Kök Türk",
+     "yanlis": "Asya Hun",
+     "dogruSolda": false,
+     "tabela": "I. Kök Türk",
+     "aciklama": "Türk adını ilk Kök Türkler kullandı.",
+     "yanlisNeden": "Asya Hun ilk devlettir ama adı Türk değildir."
+    },
+    {
+     "id": "t4",
+     "olay": "Türk adının geçtiği ilk Türk yazılı belgesi hangisidir?",
+     "soru": "",
+     "dogru": "Orhun Yazıtları",
+     "yanlis": "Divanü Lügati't-Türk",
+     "dogruSolda": true,
+     "tabela": "Orhun Yazıtları",
+     "aciklama": "İlk yazılı belge Orhun Yazıtları'dır.",
+     "yanlisNeden": "Divanü Lügati't-Türk 11. yüzyıldadır."
+    },
+    {
+     "id": "t5",
+     "olay": "Yerleşik hayata geçen ilk Türk devleti hangisidir?",
      "soru": "",
      "dogru": "Uygurlar",
-     "yanlis": "Hazarlar",
-     "dogruSolda": true,
+     "yanlis": "Karahanlılar",
+     "dogruSolda": false,
      "tabela": "Uygurlar",
-     "aciklama": "Uygurlar yerleşik hayata geçen, kalıcı mimari eserler bırakan ilk Türk devletidir; Maniheizm'i benimsemişlerdir.",
-     "yanlisNeden": "Ticaret çağrışımı: Hazarlar ticaretle anılır."
+     "aciklama": "Uygurlar yerleşik hayata geçti.",
+     "yanlisNeden": "Karahanlılar ilk Müslüman Türk devletidir."
     },
     {
-     "id": "q03",
-     "olay": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "id": "t6",
+     "olay": "İlk Müslüman Türk devleti hangisidir?",
      "soru": "",
-     "dogru": "Gazneli Mahmud - İlk Müslüman Türk devletinin kurucusu",
-     "yanlis": "Karahanlılar - İlk Müslüman Türk devleti",
+     "dogru": "Karahanlılar",
+     "yanlis": "Gazneliler",
      "dogruSolda": true,
-     "tabela": "Tarihte \"ilk\"ler: Türk",
-     "aciklama": "İlk Müslüman Türk devleti Karahanlılardır (Satuk Buğra Han). Gazneli Mahmud sultan unvanını ilk kullanan Türk hükümdarıdır.",
-     "yanlisNeden": "Doğru bilgi: Karahanlılar ilk Müslüman Türk devletidir.",
+     "tabela": "Karahanlılar",
+     "aciklama": "İlk Müslüman Türk devleti Karahanlılardır.",
+     "yanlisNeden": "Gazneliler sonradır."
+    },
+    {
+     "id": "t7",
+     "olay": "\"Sultan\" unvanını ilk kullanan Türk hükümdarı kimdir?",
+     "soru": "",
+     "dogru": "Gazneli Mahmud",
+     "yanlis": "Tuğrul Bey",
+     "dogruSolda": false,
+     "tabela": "Gazneli Mahmud",
+     "aciklama": "Sultan unvanı ilk Gazneli Mahmud'dadır.",
+     "yanlisNeden": "Tuğrul Bey sonradır."
+    },
+    {
+     "id": "t8",
+     "olay": "İlk Türk-İslam siyasetnamesi hangisidir?",
+     "soru": "",
+     "dogru": "Kutadgu Bilig",
+     "yanlis": "Siyasetname",
+     "dogruSolda": true,
+     "tabela": "Kutadgu Bilig",
+     "aciklama": "İlk siyasetname Kutadgu Bilig'dir.",
+     "yanlisNeden": "Nizamülmülk'ünki sonradır."
+    }
+   ]
+  },
+  {
+   "id": "osm",
+   "ad": "İlkler: Osmanlı yolu",
+   "alt": "Medreseden anayasaya",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "o1",
+     "olay": "İlk Osmanlı medresesi nerede açıldı?",
+     "soru": "",
+     "dogru": "İznik (1331)",
+     "yanlis": "Bursa",
+     "dogruSolda": true,
+     "tabela": "İznik (1331)",
+     "aciklama": "İlk medrese İznik'tedir.",
+     "yanlisNeden": "Bursa başkent oldu ama ilk medrese İznik'tedir.",
      "anlat": [
-      "**Tarihte \"ilk\"ler: Türk devletleri**\n\n• **\"Sultan\" unvanını ilk kullanan Türk hükümdarı**: **Gazneli Mahmud**\n• **İlk Türk-İslam siyasetnamesi**: **Kutadgu Bilig** (Yusuf Has Hacib)"
+      "• İlk Osmanlı medresesi: **İznik, 1331** (Orhan Bey)\n• İlk düzenli Osmanlı ordusu: **yaya ve müsellem** (Orhan Bey)\n• İlk büyük toprak kaybı: **Karlofça, 1699**\n• İlk Türk matbaası: **İbrahim Müteferrika, 1727**\n• İlk savaş tazminatı: **Küçük Kaynarca, 1774**\n• Padişahın yetkilerinin ilk kez sınırlanması: **Sened-i İttifak, 1808**\n• İlk resmî gazete, ilk nüfus sayımı: **Takvim-i Vekayi**, **1831**\n• İlk anayasa: **Kanun-i Esasi, 1876**"
      ]
     },
     {
-     "id": "q13",
-     "olay": "Hangisi Osmanlı Devleti'nde padişahın yetkilerinin ilk kez sınırlandırıldığı belgedir?",
+     "id": "o2",
+     "olay": "İlk düzenli Osmanlı ordusu hangisidir?",
      "soru": "",
-     "dogru": "Sened-i İttifak",
-     "yanlis": "Islahat Fermanı",
-     "dogruSolda": true,
-     "tabela": "Sened-i İttifak",
-     "aciklama": "II. Mahmut ile ayanlar arasında imzalanan Sened-i İttifak (1808) padişahın yetkilerini ilk kez sınırlamış ve ilk anayasal hareket sayılmıştır. Kanun-i Esasi ilk anayasadır.",
-     "yanlisNeden": "Sonraki belge: Islahat azınlık haklarını genişletir.",
-     "anlat": [
-      "**Tarihte \"ilk\"ler: Osmanlı**\n\n• **İlk Osmanlı medresesi**: **İznik, 1331** (Orhan Bey)\n• **İlk düzenli Osmanlı ordusu**: **Yaya ve müsellem** (Orhan Bey)\n• **İlk büyük toprak kaybı**: **Karlofça, 1699**\n• **İlk Türk matbaası**: **İbrahim Müteferrika, 1727**\n• **İlk kez savaş tazminatı ödenmesi**: **Küçük Kaynarca, 1774**\n• **Padişahın yetkilerinin ilk kez sınırlanması**: **Sened-i İttifak, 1808**"
-     ]
+     "dogru": "Yaya ve müsellem",
+     "yanlis": "Yeniçeri Ocağı",
+     "dogruSolda": false,
+     "tabela": "Yaya ve müsellem",
+     "aciklama": "İlk düzenli ordu yaya ve müsellemdir.",
+     "yanlisNeden": "Yeniçeri Ocağı I. Murat dönemindedir."
     },
     {
-     "id": "q16",
-     "olay": "İlk Türk matbaasını kuran kişi ve kuruluş yılı hangisinde birlikte verilmiştir?",
+     "id": "o3",
+     "olay": "Osmanlı'nın ilk büyük toprak kaybı hangisidir?",
      "soru": "",
-     "dogru": "İbrahim Müteferrika – 1727",
-     "yanlis": "İbrahim Müteferrika – 1831",
+     "dogru": "Karlofça (1699)",
+     "yanlis": "Küçük Kaynarca (1774)",
      "dogruSolda": true,
-     "tabela": "İbrahim Müteferrika – 1727",
-     "aciklama": "İlk Türk matbaası 1727'de İbrahim Müteferrika tarafından kuruldu."
+     "tabela": "Karlofça (1699)",
+     "aciklama": "İlk büyük toprak kaybı Karlofça'dır.",
+     "yanlisNeden": "Küçük Kaynarca ilk tazminattır."
     },
     {
-     "id": "q18",
-     "olay": "Osmanlı Devleti'nde çıkarılan ilk resmî gazete hangisidir?",
+     "id": "o4",
+     "olay": "İlk kez savaş tazminatı ödenen antlaşma hangisidir?",
      "soru": "",
-     "dogru": "Takvim-i Vekayi",
+     "dogru": "Küçük Kaynarca (1774)",
+     "yanlis": "Karlofça",
+     "dogruSolda": false,
+     "tabela": "Küçük Kaynarca (1774)",
+     "aciklama": "İlk tazminat Küçük Kaynarca'dadır.",
+     "yanlisNeden": "Karlofça toprak kaybıdır."
+    },
+    {
+     "id": "o5",
+     "olay": "Padişahın yetkilerini ilk kez sınırlayan belge hangisidir?",
+     "soru": "",
+     "dogru": "Sened-i İttifak (1808)",
+     "yanlis": "Kanun-i Esasi",
+     "dogruSolda": true,
+     "tabela": "Sened-i İttifak (1808)",
+     "aciklama": "İlk sınırlama Sened-i İttifak'tır.",
+     "yanlisNeden": "Kanun-i Esasi ilk anayasadır."
+    },
+    {
+     "id": "o6",
+     "olay": "İlk Osmanlı anayasası hangisidir?",
+     "soru": "",
+     "dogru": "Kanun-i Esasi (1876)",
+     "yanlis": "Tanzimat Fermanı",
+     "dogruSolda": false,
+     "tabela": "Kanun-i Esasi (1876)",
+     "aciklama": "İlk anayasa Kanun-i Esasi'dir.",
+     "yanlisNeden": "Tanzimat bir fermandır."
+    },
+    {
+     "id": "o7",
+     "olay": "İlk Türk matbaası kimindir?",
+     "soru": "",
+     "dogru": "İbrahim Müteferrika (1727)",
+     "yanlis": "Kâtip Çelebi",
+     "dogruSolda": true,
+     "tabela": "İbrahim Müteferrika (1727)",
+     "aciklama": "İlk matbaa Müteferrika'nındır.",
+     "yanlisNeden": "Kâtip Çelebi yazardır."
+    },
+    {
+     "id": "o8",
+     "olay": "İlk resmî gazete hangisidir?",
+     "soru": "",
+     "dogru": "Takvim-i Vekayi (1831)",
      "yanlis": "Tercüman-ı Ahval",
      "dogruSolda": false,
-     "tabela": "Takvim-i Vekayi",
-     "aciklama": "İlk resmî gazete Takvim-i Vekayi'dir (1831); ilk nüfus sayımı da aynı yıldır.",
-     "anlat": [
-      "**Tarihte \"ilk\"ler: Osmanlı**\n\n• **İlk resmî gazete, ilk nüfus sayımı**: **Takvim-i Vekayi**, **1831**\n• **İlk anayasa**: **Kanun-i Esasi, 1876**"
-     ]
+     "tabela": "Takvim-i Vekayi (1831)",
+     "aciklama": "İlk resmî gazete Takvim-i Vekayi'dir.",
+     "yanlisNeden": "Tercüman-ı Ahval ilk özel gazetedir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Savaş ve antlaşma → sonuç",
-   "alt": "Coğrafyada \"en\"ler",
+   "id": "sonuc",
+   "ad": "Savaş ve antlaşma sonuçları yolu",
+   "alt": "Olay ve sonucu",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q15",
-     "olay": "Anadolu'da Moğol egemenliğinin başlamasına ve beylikler döneminin açılmasına yol açan savaş hangisidir?",
+     "id": "s1",
+     "olay": "Halifeliğin Osmanlı'ya geçmesini sağlayan savaşlar hangileridir?",
      "soru": "",
-     "dogru": "Kösedağ",
-     "yanlis": "Ankara",
-     "dogruSolda": false,
-     "tabela": "Kösedağ",
-     "aciklama": "1243 Kösedağ Savaşı Anadolu'da Moğol egemenliğini başlattı. Ankara Savaşı (1402) Fetret Devri'ne yol açtı.",
+     "dogru": "Mercidabık ve Ridaniye",
+     "yanlis": "Çaldıran",
+     "dogruSolda": true,
+     "tabela": "Mercidabık ve Ridaniye",
+     "aciklama": "Memlüklerin yıkılmasıyla halifelik geçti.",
+     "yanlisNeden": "Çaldıran Safevilere karşıdır.",
      "anlat": [
-      "**Savaş ve antlaşma → sonuç**\n\n• **Talas (751)**: Türklerin İslamiyet'e geçişi hızlandı; kâğıt İslam dünyasına geçti\n• **Malazgirt (1071)**: **Anadolu'nun kapıları açıldı**\n• **Miryokefalon (1176)**: Anadolu'nun Türk yurdu olduğu **kesinleşti**\n• **Kösedağ (1243)**: **Moğol** egemenliği, beylikler dönemi\n• **Ankara (1402)**: **Fetret Devri**\n• **Çaldıran (1514)**: **Safevilere** karşı zafer"
+      "• **Talas (751):** İslamiyet'e geçiş hızlandı; kâğıt geçti\n• **Malazgirt (1071):** Anadolu'nun **kapıları** açıldı\n• **Miryokefalon (1176):** Türk yurdu olmak **kesinleşti**\n• **Kösedağ (1243):** **Moğol** egemenliği, beylikler\n• **Ankara (1402):** **Fetret Devri**\n• **Çaldıran (1514):** **Safevilere** karşı zafer\n• **Mercidabık-Ridaniye (1516-1517):** Memlükler yıkıldı, **halifelik** geçti\n• **Preveze (1538):** **Akdeniz bir Türk gölü**",
+      "• **Zitvatorok (1606):** arşidük padişahla **eşit**\n• **Kasr-ı Şirin (1639):** **Türkiye-İran sınırının** temeli\n• **Karlofça (1699):** **ilk büyük toprak kaybı**\n• **Belgrat (1739):** **son kazançlı**\n• **Küçük Kaynarca (1774):** **Kırım'a bağımsızlık**, ilk tazminat\n• **Yaş (1792):** Kırım Rusya'nın"
      ]
     },
     {
-     "id": "q19",
-     "olay": "Türkiye'nin ilk kadın pilotu hangisidir?",
+     "id": "s2",
+     "olay": "Fetret Devri'ni başlatan savaş hangisidir?",
      "soru": "",
-     "dogru": "Bedriye Tahir Gökmen",
-     "yanlis": "Halide Edib Adıvar",
+     "dogru": "Ankara (1402)",
+     "yanlis": "Kösedağ (1243)",
      "dogruSolda": false,
-     "tabela": "Bedriye Tahir Gökmen",
-     "aciklama": "Türkiye'nin ilk kadın pilotu Bedriye Tahir Gökmen'dir; Sabiha Gökçen dünyanın ilk kadın savaş pilotudur.",
-     "anlat": [
-      "**Savaş ve antlaşma → sonuç**\n\n• **Mercidabık-Ridaniye (1516-1517)**: Memlükler yıkıldı, **halifelik** Osmanlı'ya geçti\n• **Preveze (1538)**: **Akdeniz bir Türk gölü** oldu\n• **Zitvatorok (1606)**: Avusturya arşidükü padişahla **eşit** sayıldı\n• **Kasr-ı Şirin (1639)**: Bugünkü **Türkiye-İran sınırının** temeli\n• **Karlofça (1699)**: **İlk büyük toprak kaybı**\n• **Belgrat (1739)**: **Son kazançlı** antlaşma"
-     ]
+     "tabela": "Ankara (1402)",
+     "aciklama": "Ankara yenilgisi Fetret Devri'ni başlattı.",
+     "yanlisNeden": "Kösedağ Selçuklu'yu Moğollara bağladı."
     },
     {
-     "id": "q04",
-     "olay": "Osmanlı Devleti'nin ilk kez savaş tazminatı ödemeyi kabul ettiği antlaşma hangisidir?",
+     "id": "s3",
+     "olay": "Akdeniz'i Türk gölü yapan savaş hangisidir?",
+     "soru": "",
+     "dogru": "Preveze",
+     "yanlis": "Çaldıran",
+     "dogruSolda": true,
+     "tabela": "Preveze",
+     "aciklama": "Preveze deniz zaferidir.",
+     "yanlisNeden": "Çaldıran kara savaşıdır."
+    },
+    {
+     "id": "s4",
+     "olay": "Kırım'a bağımsızlık veren antlaşma hangisidir?",
      "soru": "",
      "dogru": "Küçük Kaynarca",
-     "yanlis": "Pasarofça",
-     "dogruSolda": true,
+     "yanlis": "Yaş",
+     "dogruSolda": false,
      "tabela": "Küçük Kaynarca",
-     "aciklama": "Rusya ile imzalanan Küçük Kaynarca (1774) ile Osmanlı ilk kez savaş tazminatı ödedi; Kırım'a bağımsızlık verildi.",
-     "yanlisNeden": "Dönem çağrışımı: Pasarofça Lale Devri'ni başlatır.",
-     "anlat": [
-      "**Savaş ve antlaşma → sonuç**\n\n• **Küçük Kaynarca (1774)**: **Kırım'a bağımsızlık**, ilk savaş tazminatı\n• **Yaş (1792)**: Kırım'ın Rusya'ya ait olduğu tanındı"
-     ]
+     "aciklama": "Küçük Kaynarca Kırım'ı bağımsız yaptı.",
+     "yanlisNeden": "Yaş Kırım'ı Rusya'ya bıraktı."
     },
     {
-     "id": "q05",
-     "olay": "Aşağıdaki akarsulardan hangisi sınırlarımız içinde doğup yine sınırlarımız içinde denize dökülen en uzun akarsudur?",
+     "id": "s5",
+     "olay": "Son kazançlı Osmanlı antlaşması hangisidir?",
      "soru": "",
-     "dogru": "Kızılırmak",
-     "yanlis": "Yeşilırmak",
-     "dogruSolda": false,
-     "tabela": "Kızılırmak",
-     "aciklama": "Kızılırmak sınırlarımız içindeki en uzun akarsudur ve Karadeniz'e dökülür. Fırat ve Dicle Basra Körfezi'ne dökülür.",
-     "yanlisNeden": "Komşu akarsu: Yeşilırmak daha kısadır.",
-     "anlat": [
-      "**Coğrafyada \"en\"ler**\n\n• **En yüksek dağ**: **Ağrı Dağı** (5137 m)\n• **Sınırlarımız içinde doğup dökülen en uzun akarsu**: **Kızılırmak**\n• **En büyük göl**: **Van Gölü**\n• **En büyük baraj**: **Atatürk Barajı**\n• **En çok yağış alan yer**: **Rize**\n• **En az yağış alan yer**: **İç Anadolu, Tuz Gölü çevresi**\n• **En soğuk bölge**: **Doğu Anadolu**\n• **En uzun kıyılar**: **Ege**\n• **En uzun kara sınırı / en kısa kara sınırı**: **Suriye** / **Nahçıvan**"
-     ]
-    },
-    {
-     "id": "q06",
-     "olay": "Türkiye'de yağış miktarı yer şekilleri ve nemli hava kütlelerine açıklığa göre büyük farklılıklar gösterir.",
-     "soru": "Türkiye'nin en çok yağış alan yeri ile en az yağış alan yeri sırasıyla hangisinde verilmiştir?",
-     "dogru": "Rize - Tuz Gölü çevresi",
-     "yanlis": "Tuz Gölü çevresi - Rize",
+     "dogru": "Belgrat",
+     "yanlis": "Zitvatorok",
      "dogruSolda": true,
-     "tabela": "Rize - Tuz Gölü çevresi",
-     "aciklama": "Karadeniz kıyısındaki Rize en çok yağış alan yerdir; dağlarla çevrili İç Anadolu'daki Tuz Gölü çevresi en az yağış alan yerdir.",
-     "yanlisNeden": "Sıra ters çevrildi: Doğru iki yer yer değiştirmiş."
+     "tabela": "Belgrat",
+     "aciklama": "Belgrat son kazançlı antlaşmadır.",
+     "yanlisNeden": "Zitvatorok eşitlik antlaşmasıdır."
     },
     {
-     "id": "q09",
-     "olay": "Türkiye'nin en uzun ve en kısa kara sınırları sırasıyla aşağıdaki ülke ya da bölgelerin hangisiyledir?",
+     "id": "s6",
+     "olay": "Kösedağ Savaşı'nın sonucu nedir?",
      "soru": "",
-     "dogru": "Suriye - Nahçıvan (Azerbaycan)",
-     "yanlis": "Nahçıvan - Suriye",
-     "dogruSolda": true,
-     "tabela": "Coğrafyada \"en\"ler",
-     "aciklama": "En uzun kara sınırımız Suriye ile, en kısa kara sınırımız Azerbaycan'a bağlı Nahçıvan iledir.",
-     "yanlisNeden": "Sıra ters çevrildi: Doğru iki ülke yer değiştirmiş."
-    },
-    {
-     "id": "q17",
-     "olay": "Türkiye'de en çok sınır kapısına sahip il hangisidir?",
-     "soru": "",
-     "dogru": "Edirne",
-     "yanlis": "Artvin",
+     "dogru": "Moğol egemenliği ve beylikler dönemi",
+     "yanlis": "Fetret Devri",
      "dogruSolda": false,
-     "tabela": "Edirne",
-     "aciklama": "En çok sınır kapısına sahip il Edirne'dir.",
-     "anlat": [
-      "**Coğrafyada \"en\"ler**\n\n• **En kuzey / en güney nokta**: **Sinop İnceburun** / **Hatay Beysun**\n• **En çok sınır kapısı olan il**: **Edirne**\n• **En kalabalık / en az nüfuslu il**: **İstanbul** / **Bayburt**\n• **Nüfus yoğunluğu en fazla / en az bölge**: **Marmara** / **Doğu Anadolu**\n• **En verimli toprak**: **Alüvyal**\n• **Sanayide en gelişmiş bölge**: **Marmara**"
-     ]
+     "tabela": "Moğol egemenliği",
+     "aciklama": "Kösedağ Moğol egemenliğini getirdi.",
+     "yanlisNeden": "Fetret Devri Ankara Savaşı'ndan sonradır."
+    },
+    {
+     "id": "s7",
+     "olay": "Çaldıran Savaşı kime karşı kazanıldı?",
+     "soru": "",
+     "dogru": "Safeviler",
+     "yanlis": "Memlükler",
+     "dogruSolda": true,
+     "tabela": "Safeviler",
+     "aciklama": "Çaldıran Safevilere karşıdır.",
+     "yanlisNeden": "Memlüklere karşı Mercidabık ve Ridaniye yapıldı."
+    },
+    {
+     "id": "s8",
+     "olay": "Yaş Antlaşması'nın sonucu nedir?",
+     "soru": "",
+     "dogru": "Kırım'ın Rusya'ya ait olduğu tanındı",
+     "yanlis": "Kırım bağımsız oldu",
+     "dogruSolda": false,
+     "tabela": "Kırım'ın Rusya'ya ait",
+     "aciklama": "Yaş'ta Kırım Rusya'ya bırakıldı.",
+     "yanlisNeden": "Bağımsızlık Küçük Kaynarca'dadır."
+    },
+    {
+     "id": "s9",
+     "olay": "Avusturya arşidükünün padişahla eşit sayıldığı antlaşma hangisidir?",
+     "soru": "",
+     "dogru": "Zitvatorok",
+     "yanlis": "Karlofça",
+     "dogruSolda": true,
+     "tabela": "Zitvatorok",
+     "aciklama": "Eşitlik Zitvatorok'tadır.",
+     "yanlisNeden": "Karlofça toprak kaybıdır."
+    },
+    {
+     "id": "s10",
+     "olay": "Türkiye-İran sınırının temeli olan antlaşma hangisidir?",
+     "soru": "",
+     "dogru": "Kasr-ı Şirin",
+     "yanlis": "Zitvatorok",
+     "dogruSolda": true,
+     "tabela": "Kasr-ı Şirin",
+     "aciklama": "Kasr-ı Şirin İran'la yapıldı.",
+     "yanlisNeden": "Zitvatorok Avusturya iledir."
+    },
+    {
+     "id": "s11",
+     "olay": "Talas Savaşı'nın kültürel sonucu nedir?",
+     "soru": "",
+     "dogru": "Kâğıdın İslam dünyasına geçmesi",
+     "yanlis": "Matbaanın gelmesi",
+     "dogruSolda": false,
+     "tabela": "Kâğıdın İslam dünyasına",
+     "aciklama": "Talas'tan sonra kâğıt geçti.",
+     "yanlisNeden": "Matbaa 1727'dedir."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Nerede? Maden ve enerji",
-   "alt": "Nerede? Göl, toprak, bitki, Nerede? Uluslararası kuruluşlar",
+   "id": "en",
+   "ad": "Coğrafyada enler yolu",
+   "alt": "Dağ, akarsu, göl, yağış, sınır, nüfus",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q07",
-     "olay": "Aşağıdaki maden - yer eşleştirmelerinden hangisi yanlıştır?",
+     "id": "e1",
+     "olay": "Türkiye'de en çok yağış alan yer neresidir?",
      "soru": "",
-     "dogru": "Boksit - Zonguldak",
-     "yanlis": "Taş kömürü - Zonguldak",
+     "dogru": "Rize",
+     "yanlis": "Antalya",
      "dogruSolda": true,
-     "tabela": "Boksit - Zonguldak",
-     "aciklama": "Boksit (alüminyum) Konya Seydişehir'dedir. Zonguldak taş kömürünün tek önemli havzasıdır.",
-     "yanlisNeden": "Doğru bilgi: Zonguldak taş kömürüdür.",
+     "tabela": "Rize",
+     "aciklama": "En çok yağış Rize'dedir.",
+     "yanlisNeden": "Antalya Akdeniz'dedir, Rize kadar yağış almaz.",
      "anlat": [
-      "**Nerede? Maden ve enerji**\n\n• **Taş kömürü (tek önemli havza)**: **Zonguldak**\n• **Linyit**: **Afşin-Elbistan, Soma**, Tunçbilek\n• **Demir**: **Divriği** (Sivas), Hekimhan\n• **Bakır**: **Murgul** (Artvin), Küre, Maden\n• **Krom**: **Guleman** (Elazığ), Fethiye\n• **Boksit (alüminyum)**: **Seydişehir** (Konya)\n• **Bor**: **Eskişehir, Balıkesir, Kütahya**\n• **Jeotermal**: **Denizli, Aydın**"
+      "• En yüksek dağ: **Ağrı** (5137 m) · En uzun iç akarsu: **Kızılırmak** · En büyük göl: **Van** · En büyük baraj: **Atatürk**\n• En çok yağış: **Rize** · En az yağış: **İç Anadolu, Tuz Gölü çevresi**\n• En soğuk bölge: **Doğu Anadolu** · En uzun kıyılar: **Ege**",
+      "• En uzun kara sınırı: **Suriye** · En kısa: **Nahçıvan**\n• En kuzey: **Sinop İnceburun** · En güney: **Hatay Beysun**\n• En çok sınır kapısı olan il: **Edirne**\n• En kalabalık il: **İstanbul** · En az nüfuslu: **Bayburt**\n• Nüfus yoğunluğu en fazla: **Marmara** · en az: **Doğu Anadolu**\n• En verimli toprak: **alüvyal** · Sanayide en gelişmiş: **Marmara**"
      ]
     },
     {
-     "id": "q08",
-     "olay": "Nemrut Volkanı'ndan çıkan lavların bir çanağın önünü kapatmasıyla oluşan Van Gölü, aşağıdaki göl türlerinden hangisine örnektir?",
+     "id": "e2",
+     "olay": "Türkiye'de en az yağış alan yer neresidir?",
      "soru": "",
-     "dogru": "Volkanik set gölü",
-     "yanlis": "Heyelan set gölü",
+     "dogru": "Tuz Gölü çevresi (İç Anadolu)",
+     "yanlis": "Doğu Anadolu",
+     "dogruSolda": false,
+     "tabela": "Tuz Gölü çevresi (İç",
+     "aciklama": "En az yağış Tuz Gölü çevresindedir.",
+     "yanlisNeden": "Doğu Anadolu en soğuk bölgedir."
+    },
+    {
+     "id": "e3",
+     "olay": "En soğuk bölge hangisidir?",
+     "soru": "",
+     "dogru": "Doğu Anadolu",
+     "yanlis": "İç Anadolu",
      "dogruSolda": true,
-     "tabela": "Volkanik set gölü",
-     "aciklama": "Van Gölü, Nemrut Dağı'nın lavlarının önünü kapatmasıyla oluşmuş volkanik set gölüdür. Tuz Gölü tektonik, Salda karstik, Tortum heyelan set gölüdür.",
-     "yanlisNeden": "Set türü değiştirildi: Tortum heyelan set gölüdür.",
+     "tabela": "Doğu Anadolu",
+     "aciklama": "En soğuk bölge Doğu Anadolu'dur.",
+     "yanlisNeden": "İç Anadolu en az yağış alır."
+    },
+    {
+     "id": "e4",
+     "olay": "En uzun kıyılara sahip bölge hangisidir?",
+     "soru": "",
+     "dogru": "Ege",
+     "yanlis": "Karadeniz",
+     "dogruSolda": false,
+     "tabela": "Ege",
+     "aciklama": "En uzun kıyılar Ege'dedir (girintili-çıkıntılı).",
+     "yanlisNeden": "Karadeniz kıyıları düzdür."
+    },
+    {
+     "id": "e5",
+     "olay": "En uzun kara sınırımız hangi ülkeyledir?",
+     "soru": "",
+     "dogru": "Suriye",
+     "yanlis": "İran",
+     "dogruSolda": true,
+     "tabela": "Suriye",
+     "aciklama": "En uzun kara sınırı Suriye'dir.",
+     "yanlisNeden": "İran ikinci uzun sınırdır."
+    },
+    {
+     "id": "e6",
+     "olay": "En kısa kara sınırımız neresidir?",
+     "soru": "",
+     "dogru": "Nahçıvan",
+     "yanlis": "Gürcistan",
+     "dogruSolda": false,
+     "tabela": "Nahçıvan",
+     "aciklama": "En kısa sınır Nahçıvan'dır.",
+     "yanlisNeden": "Gürcistan sınırı daha uzundur."
+    },
+    {
+     "id": "e7",
+     "olay": "Türkiye'nin en kuzey noktası neresidir?",
+     "soru": "",
+     "dogru": "Sinop İnceburun",
+     "yanlis": "Hatay Beysun",
+     "dogruSolda": true,
+     "tabela": "Sinop İnceburun",
+     "aciklama": "En kuzey İnceburun'dur.",
+     "yanlisNeden": "Beysun en güneydir."
+    },
+    {
+     "id": "e8",
+     "olay": "Türkiye'nin en güney noktası neresidir?",
+     "soru": "",
+     "dogru": "Hatay Beysun",
+     "yanlis": "Sinop İnceburun",
+     "dogruSolda": false,
+     "tabela": "Hatay Beysun",
+     "aciklama": "En güney Beysun'dur.",
+     "yanlisNeden": "İnceburun en kuzeydir."
+    },
+    {
+     "id": "e9",
+     "olay": "En çok sınır kapısı olan il hangisidir?",
+     "soru": "",
+     "dogru": "Edirne",
+     "yanlis": "Hatay",
+     "dogruSolda": true,
+     "tabela": "Edirne",
+     "aciklama": "En çok sınır kapısı Edirne'dedir.",
+     "yanlisNeden": "Hatay'ın da kapıları var ama Edirne'den azdır."
+    },
+    {
+     "id": "e10",
+     "olay": "En az nüfuslu il hangisidir?",
+     "soru": "",
+     "dogru": "Bayburt",
+     "yanlis": "Tunceli",
+     "dogruSolda": true,
+     "tabela": "Bayburt",
+     "aciklama": "En az nüfuslu il Bayburt'tur.",
+     "yanlisNeden": "Tunceli de az nüfusludur ama Bayburt'tan fazladır."
+    },
+    {
+     "id": "e11",
+     "olay": "Nüfus yoğunluğu en az olan bölge hangisidir?",
+     "soru": "",
+     "dogru": "Doğu Anadolu",
+     "yanlis": "İç Anadolu",
+     "dogruSolda": false,
+     "tabela": "Doğu Anadolu",
+     "aciklama": "Nüfus yoğunluğu en az Doğu Anadolu'dadır.",
+     "yanlisNeden": "İç Anadolu daha yoğundur."
+    },
+    {
+     "id": "e12",
+     "olay": "En verimli toprak türü hangisidir?",
+     "soru": "",
+     "dogru": "Alüvyal",
+     "yanlis": "Terra rossa",
+     "dogruSolda": true,
+     "tabela": "Alüvyal",
+     "aciklama": "En verimli toprak alüvyaldir.",
+     "yanlisNeden": "Terra rossa kireçtaşı üzerindeki kırmızı topraktır."
+    },
+    {
+     "id": "e13",
+     "olay": "Sanayide en gelişmiş bölge hangisidir?",
+     "soru": "",
+     "dogru": "Marmara",
+     "yanlis": "Ege",
+     "dogruSolda": false,
+     "tabela": "Marmara",
+     "aciklama": "Sanayide en gelişmiş Marmara'dır.",
+     "yanlisNeden": "Ege ikinci sıradadır."
+    },
+    {
+     "id": "e14",
+     "olay": "En yüksek dağ ve yüksekliği hangisidir?",
+     "soru": "",
+     "dogru": "Ağrı, 5137 m",
+     "yanlis": "Erciyes, 5137 m",
+     "dogruSolda": true,
+     "tabela": "Ağrı, 5137 m",
+     "aciklama": "Ağrı 5137 m'dir.",
+     "yanlisNeden": "Erciyes daha alçaktır."
+    },
+    {
+     "id": "e15",
+     "olay": "En büyük baraj hangisidir?",
+     "soru": "",
+     "dogru": "Atatürk Barajı",
+     "yanlis": "Keban Barajı",
+     "dogruSolda": false,
+     "tabela": "Atatürk Barajı",
+     "aciklama": "En büyük baraj Atatürk Barajı'dır.",
+     "yanlisNeden": "Keban daha küçüktür."
+    }
+   ]
+  },
+  {
+   "id": "maden",
+   "ad": "Nerede: maden ve enerji yolu",
+   "alt": "Zonguldak'tan Denizli'ye",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "m1",
+     "olay": "Türkiye'nin tek önemli taş kömürü havzası neresidir?",
+     "soru": "",
+     "dogru": "Zonguldak",
+     "yanlis": "Soma",
+     "dogruSolda": true,
+     "tabela": "Zonguldak",
+     "aciklama": "Taş kömürü Zonguldak'tadır.",
+     "yanlisNeden": "Soma linyittir.",
      "anlat": [
-      "**Nerede? Göl, toprak, bitki**\n\n• **Tuz, Beyşehir, Eğirdir**: **Tektonik göl**\n• **Van Gölü**: **Volkanik set gölü**\n• **Tortum**: **Heyelan set gölü**\n• **Bafa**: **Alüvyal set gölü**\n• **Salda**: **Karstik göl**\n• **Akdeniz kıyıları, kireçtaşı üzeri kırmızı toprak**: **Terra rossa**\n• **Doğu Anadolu yüksek platoları**: **Çayır toprakları**\n• **Akdeniz iklimi / karasal iklim bitki örtüsü**: **Maki** / **bozkır**"
+      "• Taş kömürü (tek önemli havza): **Zonguldak**\n• Linyit: **Afşin-Elbistan, Soma**, Tunçbilek\n• Demir: **Divriği** (Sivas), Hekimhan\n• Bakır: **Murgul** (Artvin), Küre, Maden\n• Krom: **Guleman** (Elazığ), Fethiye\n• Boksit (alüminyum): **Seydişehir** (Konya)\n• Bor: **Eskişehir, Balıkesir, Kütahya**\n• Jeotermal: **Denizli, Aydın**"
      ]
     },
     {
-     "id": "q12",
-     "olay": "Aşağıdaki toprak türü - yaygın olduğu yer eşleştirmelerinden hangisi doğrudur?",
+     "id": "m2",
+     "olay": "Afşin-Elbistan hangi madenle bilinir?",
      "soru": "",
-     "dogru": "Terra rossa - Akdeniz kıyıları",
-     "yanlis": "Çayır toprakları - Akdeniz kıyıları",
-     "dogruSolda": true,
-     "tabela": "Nerede? Göl, toprak, bitki",
-     "aciklama": "Terra rossa kireçtaşı üzerinde oluşan kırmızı Akdeniz toprağıdır. Çayır toprakları Doğu Anadolu'nun yüksek platolarında, podzol Karadeniz'in nemli yüksek kesimlerinde görülür; alüvyal ovalarda ve deltalardadır.",
-     "yanlisNeden": "Yer değiştirildi: Çayır toprakları Doğu Anadolu'dadır."
+     "dogru": "Linyit",
+     "yanlis": "Taş kömürü",
+     "dogruSolda": false,
+     "tabela": "Linyit",
+     "aciklama": "Afşin-Elbistan linyittir.",
+     "yanlisNeden": "Taş kömürü Zonguldak'tadır."
     },
     {
-     "id": "q10",
-     "olay": "Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü'nün (UNESCO) merkezi hangisidir?",
+     "id": "m3",
+     "olay": "Divriği hangi madenle bilinir?",
      "soru": "",
-     "dogru": "Paris",
-     "yanlis": "Brüksel",
+     "dogru": "Demir",
+     "yanlis": "Bakır",
      "dogruSolda": true,
-     "tabela": "Paris",
-     "aciklama": "UNESCO BM'nin eğitim, bilim ve kültür kuruluşudur; merkezi Paris'tir. BM'nin merkezi New York, Avrupa İnsan Hakları Mahkemesi Strazburg'dadır.",
-     "yanlisNeden": "Kuruluş karıştırıldı: Brüksel AB ve NATO'nun merkezidir.",
+     "tabela": "Demir",
+     "aciklama": "Divriği demirdir.",
+     "yanlisNeden": "Bakır Murgul'dadır."
+    },
+    {
+     "id": "m4",
+     "olay": "Murgul (Artvin) hangi madenle bilinir?",
+     "soru": "",
+     "dogru": "Bakır",
+     "yanlis": "Krom",
+     "dogruSolda": false,
+     "tabela": "Bakır",
+     "aciklama": "Murgul bakırdır.",
+     "yanlisNeden": "Krom Guleman'dadır."
+    },
+    {
+     "id": "m5",
+     "olay": "Guleman (Elazığ) hangi madenle bilinir?",
+     "soru": "",
+     "dogru": "Krom",
+     "yanlis": "Boksit",
+     "dogruSolda": true,
+     "tabela": "Krom",
+     "aciklama": "Guleman kromdur.",
+     "yanlisNeden": "Boksit Seydişehir'dedir."
+    },
+    {
+     "id": "m6",
+     "olay": "Seydişehir'deki alüminyum tesisleri hangi madene dayanır?",
+     "soru": "",
+     "dogru": "Boksit",
+     "yanlis": "Bor",
+     "dogruSolda": false,
+     "tabela": "Boksit",
+     "aciklama": "Seydişehir boksittir.",
+     "yanlisNeden": "Bor Eskişehir, Balıkesir, Kütahya'dadır."
+    },
+    {
+     "id": "m7",
+     "olay": "Bor madeni hangi illerde çıkar?",
+     "soru": "",
+     "dogru": "Eskişehir, Balıkesir, Kütahya",
+     "yanlis": "Denizli, Aydın",
+     "dogruSolda": true,
+     "tabela": "Eskişehir, Balıkesir",
+     "aciklama": "Bor bu üç ildedir.",
+     "yanlisNeden": "Denizli ve Aydın jeotermaldir."
+    },
+    {
+     "id": "m8",
+     "olay": "Jeotermal enerjide öne çıkan iller hangileridir?",
+     "soru": "",
+     "dogru": "Denizli ve Aydın",
+     "yanlis": "Zonguldak ve Bartın",
+     "dogruSolda": false,
+     "tabela": "Denizli ve Aydın",
+     "aciklama": "Jeotermal Denizli ve Aydın'dadır.",
+     "yanlisNeden": "Zonguldak taş kömürüdür."
+    }
+   ]
+  },
+  {
+   "id": "gol",
+   "ad": "Nerede: göl, toprak, bitki yolu",
+   "alt": "Oluşum ve tür",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "g1",
+     "olay": "Akdeniz kıyılarında kireçtaşı üzerinde oluşan kırmızı toprak hangisidir?",
+     "soru": "",
+     "dogru": "Terra rossa",
+     "yanlis": "Alüvyal",
+     "dogruSolda": true,
+     "tabela": "Terra rossa",
+     "aciklama": "Terra rossa kırmızı topraktır.",
+     "yanlisNeden": "Alüvyal akarsuların taşıdığı topraktır.",
      "anlat": [
-      "**Nerede? Uluslararası kuruluşlar**\n\n• **Birleşmiş Milletler**: **New York**; Türkiye kurucu üye (1945)\n• **UNESCO**: **Paris**\n• **Avrupa İnsan Hakları Mahkemesi**: **Strazburg**\n• **NATO**: Türkiye **1952**'de üye\n• **OECD**: Türkiye kurucu üye (1961); **PISA**'yı düzenler\n• **İslam İşbirliği Teşkilatı**: **Cidde**\n• **Karadeniz Ekonomik İşbirliği**: **İstanbul** (1992)\n• **Türk Devletleri Teşkilatı**: 2009'da Türk Konseyi; **2021**'de bugünkü adı"
+      "• **Tektonik göl:** Tuz, Beyşehir, Eğirdir\n• **Volkanik set:** Van · **Heyelan set:** Tortum · **Alüvyal set:** Bafa · **Karstik:** Salda\n• **Terra rossa:** Akdeniz kıyıları, kireçtaşı üzeri kırmızı toprak\n• **Çayır toprakları:** Doğu Anadolu yüksek platoları\n• **Maki:** Akdeniz iklimi bitki örtüsü · **Bozkır:** karasal iklim bitki örtüsü"
      ]
     },
     {
-     "id": "q14",
-     "olay": "Bir okul müdürü, öğrencilerin okuma, matematik ve fen okuryazarlığını ölçen uluslararası bir sınavın sonuçlarını öğretmenlerle paylaşmaktadır.",
-     "soru": "Türkiye'nin kurucu üyesi olduğu ve PISA sınavlarını düzenleyen uluslararası kuruluş hangisidir?",
+     "id": "g2",
+     "olay": "Doğu Anadolu'nun yüksek platolarında hangi toprak yaygındır?",
+     "soru": "",
+     "dogru": "Çayır toprakları",
+     "yanlis": "Terra rossa",
+     "dogruSolda": false,
+     "tabela": "Çayır toprakları",
+     "aciklama": "Yüksek platolarda çayır toprakları vardır.",
+     "yanlisNeden": "Terra rossa Akdeniz'dedir."
+    },
+    {
+     "id": "g3",
+     "olay": "Akdeniz ikliminin bitki örtüsü hangisidir?",
+     "soru": "",
+     "dogru": "Maki",
+     "yanlis": "Bozkır",
+     "dogruSolda": true,
+     "tabela": "Maki",
+     "aciklama": "Akdeniz iklimi makidir.",
+     "yanlisNeden": "Bozkır karasal iklimdir."
+    },
+    {
+     "id": "g4",
+     "olay": "Karasal iklimin bitki örtüsü hangisidir?",
+     "soru": "",
+     "dogru": "Bozkır",
+     "yanlis": "Maki",
+     "dogruSolda": false,
+     "tabela": "Bozkır",
+     "aciklama": "Karasal iklim bozkırdır.",
+     "yanlisNeden": "Maki Akdeniz iklimidir."
+    },
+    {
+     "id": "g5",
+     "olay": "Beyşehir ve Eğirdir gölleri nasıl oluşmuştur?",
+     "soru": "",
+     "dogru": "Tektonik",
+     "yanlis": "Karstik",
+     "dogruSolda": true,
+     "tabela": "Tektonik",
+     "aciklama": "Beyşehir ve Eğirdir tektoniktir.",
+     "yanlisNeden": "Salda karstiktir."
+    },
+    {
+     "id": "g6",
+     "olay": "Tortum Gölü hangi türdendir?",
+     "soru": "",
+     "dogru": "Heyelan set",
+     "yanlis": "Volkanik set",
+     "dogruSolda": false,
+     "tabela": "Heyelan set",
+     "aciklama": "Tortum heyelan settir.",
+     "yanlisNeden": "Van volkanik settir."
+    }
+   ]
+  },
+  {
+   "id": "kurulus",
+   "ad": "Nerede: uluslararası kuruluşlar yolu",
+   "alt": "Merkezler ve üyelikler",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "u1",
+     "olay": "Avrupa İnsan Hakları Mahkemesi nerededir?",
+     "soru": "",
+     "dogru": "Strazburg",
+     "yanlis": "Lahey",
+     "dogruSolda": true,
+     "tabela": "Strazburg",
+     "aciklama": "AİHM Strazburg'dadır.",
+     "yanlisNeden": "Lahey Uluslararası Adalet Divanı'dır.",
+     "anlat": [
+      "• **BM:** New York; Türkiye kurucu (1945) · **UNESCO:** Paris · **AİHM:** Strazburg\n• **NATO:** Türkiye **1952** · **OECD:** Türkiye kurucu (1961); **PISA**\n• **İİT:** Cidde · **KEİ:** İstanbul (1992) · **TDT:** 2009 Türk Konseyi, **2021** bugünkü adı\n\n**Nobel Barış Ödülü Oslo'da**, öteki Nobel ödülleri İsveç'te verilir. Eser ve ödül eşleştirmeleri için **Eserler, Sanatçılar ve Ödüller** bölümüne de bak."
+     ]
+    },
+    {
+     "id": "u2",
+     "olay": "Merkezi İstanbul olan kuruluş hangisidir?",
+     "soru": "",
+     "dogru": "Karadeniz Ekonomik İşbirliği",
+     "yanlis": "İslam İşbirliği Teşkilatı",
+     "dogruSolda": false,
+     "tabela": "Karadeniz Ekonomik İşbirliği",
+     "aciklama": "KEİ'nin merkezi İstanbul'dur.",
+     "yanlisNeden": "İİT Cidde'dedir."
+    },
+    {
+     "id": "u3",
+     "olay": "PISA'yı düzenleyen ve Türkiye'nin kurucusu olduğu kuruluş hangisidir?",
+     "soru": "",
      "dogru": "OECD",
-     "yanlis": "IEA",
+     "yanlis": "NATO",
      "dogruSolda": true,
      "tabela": "OECD",
-     "aciklama": "OECD 1961'de kurulmuş, Türkiye kurucu üyesidir; 15 yaşındaki öğrencilere yönelik PISA sınavlarını düzenler.",
-     "yanlisNeden": "Sınav karıştırıldı: IEA TIMSS ve PIRLS'i düzenler."
+     "aciklama": "PISA OECD'nindir.",
+     "yanlisNeden": "NATO askerî ittifaktır."
     },
     {
-     "id": "q11",
-     "olay": "Nobel Barış Ödülü aşağıdaki ülkelerden hangisinde verilir?",
+     "id": "u4",
+     "olay": "Türk Devletleri Teşkilatı bugünkü adını hangi yılda aldı?",
      "soru": "",
-     "dogru": "Norveç",
-     "yanlis": "İsveç",
+     "dogru": "2021",
+     "yanlis": "2009",
+     "dogruSolda": false,
+     "tabela": "2021",
+     "aciklama": "Ad 2021'de değişti.",
+     "yanlisNeden": "2009 kuruluştur."
+    },
+    {
+     "id": "u5",
+     "olay": "UNESCO'nun merkezi neresidir?",
+     "soru": "",
+     "dogru": "Paris",
+     "yanlis": "New York",
      "dogruSolda": true,
-     "tabela": "Norveç",
-     "aciklama": "Nobel Barış Ödülü Oslo'da (Norveç), diğer Nobel ödülleri İsveç'te verilir.",
-     "yanlisNeden": "Genel kural konuldu: Diğer Nobel ödülleri İsveç'te verilir; en çok düşülen şık budur.",
-     "anlat": [
-      "**Nerede? Uluslararası kuruluşlar**\n\nSakın düşme: **Nobel Barış Ödülü Oslo'da (Norveç)**, diğer Nobel ödülleri İsveç'te verilir. Eser-yazar ve ödül eşleştirmeleri için **Eserler, Sanatçılar ve Ödüller** bölümündeki tabloları da Kendimi sına ile çalış."
-     ]
+     "tabela": "Paris",
+     "aciklama": "UNESCO Paris'tedir.",
+     "yanlisNeden": "New York BM'dir."
+    },
+    {
+     "id": "u6",
+     "olay": "Nobel Barış Ödülü nerede verilir?",
+     "soru": "",
+     "dogru": "Oslo",
+     "yanlis": "Stockholm",
+     "dogruSolda": false,
+     "tabela": "Oslo",
+     "aciklama": "Barış ödülü Oslo'dadır.",
+     "yanlisNeden": "Stockholm öteki ödüllerin yeridir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "x1",
+   "olay": "Hangi eşleştirme yanlıştır?",
+   "soru": "",
+   "dogru": "Bor - Zonguldak",
+   "yanlis": "Krom - Guleman",
+   "dogruSolda": false,
+   "tabela": "Bor - Zonguldak",
+   "aciklama": "Zonguldak taş kömürüdür; bor Eskişehir, Balıkesir, Kütahya'dadır.",
+   "yanlisNeden": "Krom-Guleman doğrudur."
+  },
+  {
+   "id": "x2",
+   "olay": "Hangi eşleştirme yanlıştır?",
+   "soru": "",
+   "dogru": "Yerleşik hayata geçen ilk Türk devleti - Karahanlılar",
+   "yanlis": "İlk Müslüman Türk devleti - Karahanlılar",
+   "dogruSolda": true,
+   "tabela": "Yerleşik hayata geçen ilk",
+   "aciklama": "Yerleşik hayata ilk geçen Uygurlardır.",
+   "yanlisNeden": "Karahanlılar ilk Müslüman Türk devletidir, doğrudur."
+  },
+  {
+   "id": "x3",
+   "olay": "Bir öğretmen Türkiye'nin en kuzeyinden en güneyine yolculuk planlıyor.",
+   "soru": "Hangi iki noktadır?",
+   "dogru": "Sinop İnceburun ve Hatay Beysun",
+   "yanlis": "Edirne ve Hatay",
+   "dogruSolda": false,
+   "tabela": "Sinop İnceburun ve Hatay",
+   "aciklama": "En kuzey İnceburun, en güney Beysun'dur.",
+   "yanlisNeden": "Edirne en batıdadır."
+  },
+  {
+   "id": "x4",
+   "olay": "Hangi sonuç Malazgirt'e aittir?",
+   "soru": "",
+   "dogru": "Anadolu'nun kapıları açıldı",
+   "yanlis": "Anadolu'nun Türk yurdu olduğu kesinleşti",
+   "dogruSolda": true,
+   "tabela": "Anadolu'nun kapıları açıldı",
+   "aciklama": "Malazgirt kapıyı açtı.",
+   "yanlisNeden": "Kesinleşme Miryokefalon'dur."
+  },
+  {
+   "id": "x5",
+   "olay": "Hangi eşleştirme doğrudur?",
+   "soru": "",
+   "dogru": "En kalabalık il - İstanbul",
+   "yanlis": "En az nüfuslu il - Ardahan",
+   "dogruSolda": false,
+   "tabela": "En kalabalık il - İstanbul",
+   "aciklama": "En kalabalık il İstanbul'dur.",
+   "yanlisNeden": "En az nüfuslu il Bayburt'tur."
+  },
+  {
+   "id": "x6",
+   "olay": "Fethiye hangi madenle bilinir?",
+   "soru": "",
+   "dogru": "Krom",
+   "yanlis": "Bakır",
+   "dogruSolda": true,
+   "tabela": "Krom",
+   "aciklama": "Fethiye'de krom çıkar.",
+   "yanlisNeden": "Bakır Murgul, Küre ve Maden'dedir."
+  }
+ ]
 }

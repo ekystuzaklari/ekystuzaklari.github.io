@@ -1,354 +1,662 @@
 {
  "konu": "gk-b2",
  "ad": "İklim ve Bitki Örtüsü",
- "alt": "14 anlatım, 26 çatal.",
+ "alt": "İklim tipleri, iklimi etkileyen etmenler, toprak tipleri, yerel rüzgârlar, erozyon ve deprem.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. İklim Tipleri",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kisa",
+   "ad": "Kısa yol: dağ ve yükselti iklimi belirler",
+   "alt": "İklim, bitki, toprak",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q03",
-     "olay": "Türkiye'de görülen iklim tiplerinden hangisi her mevsim yağışlıdır?",
+     "id": "k1",
+     "olay": "Maki bitki örtüsü hangi iklimin bitkisidir?",
      "soru": "",
-     "dogru": "Karadeniz iklimi",
-     "yanlis": "Akdeniz iklimi",
+     "dogru": "Akdeniz",
+     "yanlis": "Karadeniz",
      "dogruSolda": true,
-     "tabela": "Karadeniz iklimi",
-     "aciklama": "Karadeniz iklimi her mevsim yağışlıdır; yağış en çok sonbaharda düşer.",
-     "yanlisNeden": "Akdeniz ikliminde yaz kuraktır.",
+     "tabela": "Akdeniz",
+     "aciklama": "Maki Akdeniz ikliminin bitkisidir.",
+     "yanlisNeden": "Karadeniz'in bitkisi ormandır.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Dağların uzanışı ve yükselti iklimi belirler; her iklimin kendi bitki örtüsü ve toprağı vardır.",
-      "**İklim Tipleri**\n\n• **Karadeniz iklimi**: Özellikleri: Her mevsim yağışlı; **en çok yağış sonbaharda**; yazlar serin, kışlar ılık. Türkiye'nin **en çok yağış alan** yeri **Rize**; Bitki örtüsü: **Orman** (kayın, ladin, gürgen); bitki örtüsü en gür"
+      "Dağların uzanışı ve yükselti **iklimi** belirler; her iklimin kendi **bitki örtüsü** ve **toprağı** vardır.\n\n• Karadeniz → **orman** · Akdeniz → **maki** · Karasal → **bozkır** · Marmara → **geçiş**"
      ]
     },
     {
-     "id": "q14",
-     "olay": "Karadeniz ikliminde en çok yağış aşağıdaki mevsimlerden hangisinde düşer?",
+     "id": "k2",
+     "olay": "Bozkır (step) hangi iklimin bitkisidir?",
+     "soru": "",
+     "dogru": "Karasal",
+     "yanlis": "Akdeniz",
+     "dogruSolda": false,
+     "tabela": "Karasal",
+     "aciklama": "Bozkır karasal iklimin bitkisidir.",
+     "yanlisNeden": "Akdeniz'in bitkisi makidir."
+    },
+    {
+     "id": "k3",
+     "olay": "Orman, maki ve bozkırın bir arada görüldüğü iklim hangisidir?",
+     "soru": "",
+     "dogru": "Marmara (geçiş)",
+     "yanlis": "Karadeniz",
+     "dogruSolda": true,
+     "tabela": "Marmara (geçiş)",
+     "aciklama": "Üç bitki örtüsü geçiş ikliminde bir aradadır.",
+     "yanlisNeden": "Karadeniz'de ağırlıklı orman vardır."
+    }
+   ]
+  },
+  {
+   "id": "iklim",
+   "ad": "İklim tipleri yolu",
+   "alt": "Dört iklim",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "i1",
+     "olay": "Karadeniz ikliminde en çok yağış hangi mevsimde düşer?",
      "soru": "",
      "dogru": "Sonbahar",
-     "yanlis": "İlkbahar",
+     "yanlis": "Kış",
      "dogruSolda": true,
      "tabela": "Sonbahar",
-     "aciklama": "Akdeniz ikliminde en çok yağış kışın düşer; Karadeniz ikliminde en yağışlı mevsim sonbahardır.",
-     "yanlisNeden": "İklim karıştırıldı: İlkbahar İç Anadolu'nun en yağışlı mevsimidir."
+     "aciklama": "Karadeniz'de en çok yağış sonbahardadır.",
+     "yanlisNeden": "Kış yağışı Akdeniz'in özelliğidir.",
+     "anlat": [
+      "• **Karadeniz iklimi:** her mevsim yağışlı; **en çok yağış sonbaharda**; yazlar serin, kışlar ılık. **En çok yağış alan yer Rize**. Bitki: **orman** (kayın, ladin, gürgen), en gür bitki örtüsü.\n• **Akdeniz iklimi:** yazlar **sıcak ve kurak**, kışlar **ılık ve yağışlı**; en çok yağış **kışın**. Bitki: **maki** (zeytin, defne, mersin); maki tahrip edilirse **garig**; yükseklerde **kızılçam**.",
+      "• **Karasal iklim:** yazlar sıcak ve kurak, kışlar soğuk ve kar yağışlı; **en çok yağış ilkbaharda**; sıcaklık farkı fazla. Bitki: **bozkır**; Doğu Anadolu'da yaz yağışlarıyla **çayır**.\n• **Marmara (geçiş) iklimi:** Karadeniz, Akdeniz ve karasal iklim arasında geçiş; orman, maki ve bozkır bir arada."
+     ]
     },
     {
-     "id": "q20",
-     "olay": "Aşağıdaki iklim - en çok yağış alınan mevsim eşleştirmelerinden hangisi doğrudur?",
+     "id": "i2",
+     "olay": "Akdeniz ikliminde en çok yağış hangi mevsimde düşer?",
      "soru": "",
-     "dogru": "Karadeniz iklimi – Sonbahar",
-     "yanlis": "Karadeniz iklimi – Yaz",
-     "dogruSolda": true,
-     "tabela": "Karadeniz iklimi – Sonbahar",
-     "aciklama": "Karadeniz ikliminde en çok yağış sonbaharda, Akdeniz ikliminde kışın, karasal iklimde ilkbaharda düşer."
-    },
-    {
-     "id": "q25",
-     "olay": "Her mevsim yağışlı olan ve doğal bitki örtüsü orman olan iklim tipi hangisidir?",
-     "soru": "",
-     "dogru": "Karadeniz iklimi",
-     "yanlis": "Akdeniz iklimi",
+     "dogru": "Kış",
+     "yanlis": "İlkbahar",
      "dogruSolda": false,
-     "tabela": "Karadeniz iklimi",
-     "aciklama": "Karadeniz ikliminde her mevsim yağış görülür; doğal bitki örtüsü ormandır."
+     "tabela": "Kış",
+     "aciklama": "Akdeniz'de en çok yağış kışındır.",
+     "yanlisNeden": "İlkbahar karasal iklimin yağış mevsimidir."
     },
     {
-     "id": "q04",
-     "olay": "Karasal iklimin görüldüğü İç Anadolu Bölgesi'nde yağışların en çok düştüğü mevsim hangisidir?",
+     "id": "i3",
+     "olay": "Karasal iklimde en çok yağış hangi mevsimde düşer?",
      "soru": "",
      "dogru": "İlkbahar",
      "yanlis": "Sonbahar",
      "dogruSolda": true,
      "tabela": "İlkbahar",
-     "aciklama": "İç Anadolu'da yağış en çok ilkbaharda düşer; bozkır bitki örtüsü bu yağışlarla yeşerir.",
-     "yanlisNeden": "Sonbahar yağış maksimumu Karadeniz'dedir.",
-     "anlat": [
-      "**İklim Tipleri**\n\n• **Akdeniz iklimi**: Özellikleri: Yazlar **sıcak ve kurak**, kışlar **ılık ve yağışlı**; en çok yağış kışın; Bitki örtüsü: **Maki** (zeytin, defne, mersin); tahrip edilirse **garig**; yükseklerde kızılçam\n• **Karasal iklim**: Özellikleri: Yazlar sıcak ve kurak, kışlar soğuk ve kar yağışlı; **en çok yağış ilkbaharda**; sıcaklık farkı fazla; Bitki örtüsü: **Bozkır (step)**; Doğu Anadolu'da yaz yağışlarıyla **çayır**"
-     ]
+     "aciklama": "Karasal iklimde en çok yağış ilkbahardadır.",
+     "yanlisNeden": "Sonbahar Karadeniz'in yağış mevsimidir."
     },
     {
-     "id": "q07",
-     "olay": "Akdeniz ikliminin görüldüğü bir bölgede maki bitki örtüsünün tahrip edilmesi sonucunda daha cılız ve seyrek bir bitki topluluğu ortaya çıkmıştır.",
-     "soru": "Bu bitki topluluğu hangisidir?",
+     "id": "i4",
+     "olay": "Türkiye'nin en çok yağış alan yeri neresidir?",
+     "soru": "",
+     "dogru": "Rize",
+     "yanlis": "Antalya",
+     "dogruSolda": false,
+     "tabela": "Rize",
+     "aciklama": "En çok yağışı Rize alır.",
+     "yanlisNeden": "Antalya Akdeniz'dedir; yazları kuraktır."
+    },
+    {
+     "id": "i5",
+     "olay": "Kayın, ladin ve gürgen ağaçlarının oluşturduğu gür ormanlar hangi iklimdedir?",
+     "soru": "",
+     "dogru": "Karadeniz",
+     "yanlis": "Akdeniz",
+     "dogruSolda": true,
+     "tabela": "Karadeniz",
+     "aciklama": "Gür ormanlar Karadeniz ikliminin bitkisidir.",
+     "yanlisNeden": "Akdeniz'de maki ve kızılçam vardır."
+    },
+    {
+     "id": "i6",
+     "olay": "Zeytin, defne ve mersin hangi bitki örtüsünün türleridir?",
+     "soru": "",
+     "dogru": "Maki",
+     "yanlis": "Bozkır",
+     "dogruSolda": false,
+     "tabela": "Maki",
+     "aciklama": "Zeytin, defne, mersin makidir.",
+     "yanlisNeden": "Bozkır otsu bitkilerdir."
+    },
+    {
+     "id": "i7",
+     "olay": "Maki tahrip edilince yerini alan bodur bitki örtüsü hangisidir?",
+     "soru": "",
      "dogru": "Garig",
      "yanlis": "Çayır",
      "dogruSolda": true,
      "tabela": "Garig",
-     "aciklama": "Maki tahrip edilince yerini garig adı verilen cılız bitki topluluğuna bırakır.",
-     "yanlisNeden": "Çayır nemli yüksek alanlarda görülür."
+     "aciklama": "Tahrip edilen makinin yerini garig alır.",
+     "yanlisNeden": "Çayır Doğu Anadolu'nun yaz yağışlı bitkisidir."
+    },
+    {
+     "id": "i8",
+     "olay": "Akdeniz ikliminde yükseklerde görülen ağaç hangisidir?",
+     "soru": "",
+     "dogru": "Kızılçam",
+     "yanlis": "Kayın",
+     "dogruSolda": false,
+     "tabela": "Kızılçam",
+     "aciklama": "Akdeniz'in yüksek kesimlerinde kızılçam vardır.",
+     "yanlisNeden": "Kayın Karadeniz ağacıdır."
+    },
+    {
+     "id": "i9",
+     "olay": "Doğu Anadolu'nun yüksek kesimlerinde yaz yağışlarıyla gelişen bitki örtüsü hangisidir?",
+     "soru": "",
+     "dogru": "Çayır",
+     "yanlis": "Maki",
+     "dogruSolda": true,
+     "tabela": "Çayır",
+     "aciklama": "Yaz yağışlarıyla çayır gelişir.",
+     "yanlisNeden": "Maki Akdeniz bitkisidir."
+    },
+    {
+     "id": "i10",
+     "olay": "Yazları sıcak ve kurak, kışları soğuk ve kar yağışlı; sıcaklık farkı çok fazla olan iklim hangisidir?",
+     "soru": "",
+     "dogru": "Karasal",
+     "yanlis": "Akdeniz",
+     "dogruSolda": true,
+     "tabela": "Karasal",
+     "aciklama": "Soğuk kar yağışlı kış karasal iklimdir.",
+     "yanlisNeden": "Akdeniz'de kışlar ılıktır."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. İklim Tipleri (2)",
-   "alt": "İklimi Etkileyen Etmenler",
+   "id": "etmen",
+   "ad": "İklimi etkileyen etmenler yolu",
+   "alt": "Enlem, yükselti, denizellik, dağlar, bakı",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q10",
-     "olay": "Akdeniz iklimiyle ilgili hangisi doğrudur?",
+     "id": "t1",
+     "olay": "Türkiye'nin en soğuk bölgesi hangisidir?",
      "soru": "",
-     "dogru": "Yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır",
-     "yanlis": "Kışlar soğuk ve karlıdır",
+     "dogru": "Doğu Anadolu",
+     "yanlis": "İç Anadolu",
      "dogruSolda": false,
-     "tabela": "İklim Tipleri",
-     "aciklama": "Akdeniz ikliminde yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır.",
-     "yanlisNeden": "Kış soğuk ve karlı değildir; bu karasal iklimdir."
-    },
-    {
-     "id": "q11",
-     "olay": "Karasal iklimin görüldüğü İç Anadolu Bölgesi'nde ilkbahar yağışlarıyla yeşeren, yaz kuraklığıyla sararan otsu bitkiler yaygındır.",
-     "soru": "Bu bölgenin doğal bitki örtüsü hangisidir?",
-     "dogru": "Bozkır (step)",
-     "yanlis": "Orman",
-     "dogruSolda": false,
-     "tabela": "Bozkır (step)",
-     "aciklama": "İç Anadolu'nun bitki örtüsü ilkbaharda yeşerip yazın kuruyan bozkırdır.",
-     "yanlisNeden": "Orman nemli bölgelerde görülür."
-    },
-    {
-     "id": "q15",
-     "olay": "Akdeniz kıyılarında makilerin tahrip edildiği alanlarda ortaya çıkan bitki örtüsü hangisidir?",
-     "soru": "",
-     "dogru": "Garig",
-     "yanlis": "Çayır",
-     "dogruSolda": true,
-     "tabela": "Garig",
-     "aciklama": "Bozkır İç Anadolu'nun bitki örtüsüdür; makilerin tahrip edildiği alanlarda garig oluşur.",
-     "yanlisNeden": "Benzer kavram: Çayır nemli yüksek alanların otlarıdır."
-    },
-    {
-     "id": "q16",
-     "olay": "Doğu Anadolu Bölgesi, kışları uzun ve sert geçen, Türkiye'nin en soğuk bölgesidir.",
-     "soru": "Bu durumun temel nedeni hangisidir?",
-     "dogru": "Yükseltinin fazla olması",
-     "yanlis": "En kuzeyde olması",
-     "dogruSolda": true,
-     "tabela": "Yükseltinin fazla olması",
-     "aciklama": "En kuzeyde olan bölge Karadeniz'dir; Doğu Anadolu'yu en soğuk yapan yükseltinin fazla olmasıdır.",
-     "yanlisNeden": "Yanlış bilgi: En kuzeydeki bölge Karadeniz'dir."
-    },
-    {
-     "id": "q24",
-     "olay": "Türkiye'de yazları sıcak ve kurak, kışları ılık ve yağışlı geçen iklim tipi hangisidir?",
-     "soru": "",
-     "dogru": "Akdeniz iklimi",
-     "yanlis": "Tundra iklimi",
-     "dogruSolda": true,
-     "tabela": "Akdeniz iklimi",
-     "aciklama": "Akdeniz ikliminde yazlar sıcak-kurak, kışlar ılık-yağışlıdır; bitki örtüsü makidir."
-    },
-    {
-     "id": "q01",
-     "olay": "Seviye: evet",
-     "soru": "Yazları sıcak ve kurak, kışları ılık ve yağışlı geçen Akdeniz ikliminin doğal bitki örtüsü hangisidir?",
-     "dogru": "Maki",
-     "yanlis": "Çayır",
-     "dogruSolda": true,
-     "tabela": "Maki",
-     "aciklama": "Akdeniz ikliminin bitki örtüsü kısa boylu, her zaman yeşil çalılardan oluşan makidir.",
-     "yanlisNeden": "Çayır nemli yüksek alanlarda görülür.",
+     "tabela": "Doğu Anadolu",
+     "aciklama": "Yükselti nedeniyle Doğu Anadolu en soğuktur.",
+     "yanlisNeden": "İç Anadolu en kurak bölgedir.",
      "anlat": [
-      "**İklim Tipleri**\n\n• **Marmara (geçiş) iklimi**: Özellikleri: Karadeniz, Akdeniz ve karasal iklim arasında geçiş; Bitki örtüsü: Orman, maki ve bozkır bir arada"
+      "• **Enlem:** güneyden kuzeye sıcaklık azalır.\n• **Yükselti:** doğudan batıya yükselti azaldığı için sıcaklık artar; **Doğu Anadolu en soğuk** bölge (**Erzurum-Kars**).\n• **Denizellik-karasallık:** kıyılardan içerilere gidildikçe **sıcaklık farkı artar**.\n• **Dağların uzanışı:** kuzey ve güneydeki dağlar deniz etkisinin içeri girmesini engeller; **İç Anadolu en az yağış alan** bölge (**Tuz Gölü çevresi** en kurak yer).\n• **Bakı:** **güneye bakan** yamaçlar daha sıcaktır; **kuzeye bakan** yamaçlar nemli ve ormanlıktır."
      ]
     },
     {
-     "id": "q02",
-     "olay": "Türkiye'de yağış miktarı, yer şekilleri ve nemli hava kütlelerine açıklık durumuna göre bölgeden bölgeye değişmektedir.",
-     "soru": "Türkiye'de en az yağış alan yer hangisidir?",
+     "id": "t2",
+     "olay": "Türkiye'nin en az yağış alan yeri neresidir?",
+     "soru": "",
      "dogru": "Tuz Gölü çevresi",
-     "yanlis": "Antalya kıyıları",
+     "yanlis": "Erzurum-Kars",
      "dogruSolda": true,
      "tabela": "Tuz Gölü çevresi",
-     "aciklama": "Tuz Gölü çevresi dağlarla çevrili olduğundan nemli hava kütleleri ulaşamaz; en az yağış alan yerdir.",
-     "yanlisNeden": "Antalya kıyıları kışın bol yağış alır.",
-     "anlat": [
-      "**İklimi Etkileyen Etmenler**\n\n• **Enlem:** Güneyden kuzeye sıcaklık azalır.\n• **Yükselti:** Doğudan batıya yükselti azaldığı için sıcaklık artar; **Doğu Anadolu en soğuk** bölgemizdir (Erzurum-Kars).\n• **Denizellik-karasallık:** Kıyılardan içerilere gidildikçe sıcaklık farkı artar.",
-      "**İklimi Etkileyen Etmenler**\n\n• **Dağların uzanışı:** Kuzey ve güneydeki dağlar deniz etkisinin iç kesimlere girmesini engeller; **İç Anadolu** bu yüzden **en az yağış alan** bölgedir (**Tuz Gölü çevresi** en kurak yer).\n• **Bakı:** Güneye bakan yamaçlar daha sıcaktır; kuzeye bakan yamaçlar nemli ve ormanlıktır."
-     ]
+     "aciklama": "En kurak yer Tuz Gölü çevresidir.",
+     "yanlisNeden": "Erzurum-Kars en soğuk yerdir."
+    },
+    {
+     "id": "t3",
+     "olay": "İç Anadolu'nun az yağış almasının temel nedeni nedir?",
+     "soru": "",
+     "dogru": "Dağların deniz etkisini engellemesi",
+     "yanlis": "Enlemin yüksek olması",
+     "dogruSolda": false,
+     "tabela": "Dağların deniz etkisini",
+     "aciklama": "Kıyıya paralel dağlar nemli havayı içeri sokmaz.",
+     "yanlisNeden": "İç Anadolu'nun enlemi kıyılardan çok farklı değildir."
+    },
+    {
+     "id": "t4",
+     "olay": "Ankara'da günlük sıcaklık farkı İzmir'den fazladır.",
+     "soru": "Bunun nedeni hangi etmendir?",
+     "dogru": "Karasallık",
+     "yanlis": "Bakı",
+     "dogruSolda": true,
+     "tabela": "Karasallık",
+     "aciklama": "Denizden uzaklaştıkça sıcaklık farkı artar.",
+     "yanlisNeden": "Bakı yamacın yönüyle ilgilidir."
+    },
+    {
+     "id": "t5",
+     "olay": "Aynı dağın güneye bakan yamacında üzüm bağları, kuzeye bakan yamacında orman var.",
+     "soru": "Bu hangi etmendir?",
+     "dogru": "Bakı",
+     "yanlis": "Enlem",
+     "dogruSolda": false,
+     "tabela": "Bakı",
+     "aciklama": "Yamacın Güneş'e göre yönü bakıdır.",
+     "yanlisNeden": "Enlem iki yamaçta aynıdır."
+    },
+    {
+     "id": "t6",
+     "olay": "Antalya, Samsun'dan daha sıcaktır.",
+     "soru": "Buna yol açan başlıca etmen nedir?",
+     "dogru": "Enlem",
+     "yanlis": "Yükselti",
+     "dogruSolda": true,
+     "tabela": "Enlem",
+     "aciklama": "Güneye inildikçe sıcaklık artar: enlem.",
+     "yanlisNeden": "İki şehir de kıyıdadır; yükselti farkı yoktur."
+    },
+    {
+     "id": "t7",
+     "olay": "Aynı enlemde olmalarına karşın Erzurum, Sivas'tan daha soğuktur.",
+     "soru": "Buna yol açan etmen nedir?",
+     "dogru": "Yükselti",
+     "yanlis": "Bakı",
+     "dogruSolda": false,
+     "tabela": "Yükselti",
+     "aciklama": "Erzurum daha yüksektir; yükselti sıcaklığı düşürür.",
+     "yanlisNeden": "Bakı yamaç yönüdür."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. İklimi Etkileyen Etmenler",
-   "alt": "Toprak ve Doğal Afetler, Toprak Tipleri",
+   "id": "toprak",
+   "ad": "Toprak tipleri yolu",
+   "alt": "Terra rossa'dan halomorfiğe",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q22",
-     "olay": "Türkiye'de en az yağışın İç Anadolu'da, özellikle Tuz Gölü çevresinde görülmesinin temel nedeni hangisidir?",
+     "id": "p1",
+     "olay": "Kireçtaşı üzerinde oluşan kırmızı renkli Akdeniz toprağı hangisidir?",
      "soru": "",
-     "dogru": "Kuzey ve güneydeki dağların deniz etkisinin iç kesimlere girmesini engellemesi",
-     "yanlis": "Güneye bakan yamaçların daha sıcak olması",
-     "dogruSolda": true,
-     "tabela": "İklimi Etkileyen Etmenler",
-     "aciklama": "Kıyıya paralel dağlar nemli hava kütlelerinin iç kesimlere girmesini engeller; bu yüzden İç Anadolu en az yağış alan bölgedir."
-    },
-    {
-     "id": "q17",
-     "olay": "6 Şubat 2023'te meydana gelen ve on bir ili etkileyen Kahramanmaraş merkezli depremler aşağıdaki fay hatlarından hangisi üzerinde gerçekleşmiştir?",
-     "soru": "",
-     "dogru": "Doğu Anadolu Fay Hattı",
-     "yanlis": "Batı Anadolu Fay Hattı",
-     "dogruSolda": false,
-     "tabela": "Doğu Anadolu Fay Hattı",
-     "aciklama": "Kuzey Anadolu Fayı en bilinen faydır; 6 Şubat depremleri Doğu Anadolu Fay Hattı üzerinde oldu.",
-     "yanlisNeden": "Bölge çağrışımı: Batı Anadolu fayları başka bir sistemdir.",
-     "anlat": [
-      "**Toprak ve Doğal Afetler**\n\n• **Erozyon** Türkiye'nin en önemli çevre sorunlarındandır; nedenleri eğim, bitki örtüsünün tahribi, yanlış tarım. **TEMA** vakfı ve ağaçlandırma çalışmaları.\n• Türkiye **Alp-Himalaya kuşağı**nda yer aldığı için **deprem** riski yüksektir; Kuzey Anadolu Fay Hattı ve Doğu Anadolu Fay Hattı en önemli fay hatlarıdır. **6 Şubat 2023 Kahramanmaraş depremleri** Doğu Anadolu Fay Hattı üzerindedir."
-     ]
-    },
-    {
-     "id": "q23",
-     "olay": "6 Şubat 2023 Kahramanmaraş depremlerinin meydana geldiği fay hattı hangisidir?",
-     "soru": "",
-     "dogru": "Doğu Anadolu Fay Hattı",
-     "yanlis": "Batı Anadolu Fay Hattı",
-     "dogruSolda": false,
-     "tabela": "Doğu Anadolu Fay Hattı",
-     "aciklama": "6 Şubat 2023 Kahramanmaraş depremleri Doğu Anadolu Fay Hattı üzerinde meydana geldi."
-    },
-    {
-     "id": "q19",
-     "olay": "Antalya ve Mersin kıyılarında, kireçtaşı üzerinde oluşan kırmızı renkli topraklar yaygın olarak görülmektedir.",
-     "soru": "Bu toprak türü hangisidir?",
      "dogru": "Terra rossa",
      "yanlis": "Laterit",
      "dogruSolda": false,
      "tabela": "Terra rossa",
-     "aciklama": "Laterit de kırmızımsıdır ama sıcak ve çok yağışlı iklimin toprağıdır; kireçtaşı üzerindeki Akdeniz toprağı terra rossadır.",
-     "yanlisNeden": "Renk tuzağı: Laterit de kırmızıdır ama ekvatoral iklimin toprağıdır.",
+     "aciklama": "Kireçtaşı üzerinde kırmızı toprak terra rossadır.",
+     "yanlisNeden": "Laterit sıcak-çok yağışlı iklimin kırmızı-sarı toprağıdır.",
      "anlat": [
-      "**Toprak ve Doğal Afetler**\n\n• Okullarda **afet bilinci**, AFAD ile iş birliği ve tatbikatlar bu yüzden önemlidir.",
-      "**Toprak Tipleri**\n\n• **Terra rossa**: Kireçtaşı üzerinde oluşan **kırmızı Akdeniz toprağı**; Akdeniz kıyıları\n• **Kahverengi orman toprakları**: Orman örtüsü altında; Karadeniz ve Marmara\n• **Podzol**: Yağışla **yıkanmış**, besince fakir, asitli; Karadeniz'in nemli yüksek kesimleri\n• **Laterit**: Sıcak ve çok yağışlı iklimin kırmızı-sarı toprağı; Türkiye'de Doğu Karadeniz'de sınırlı"
+      "• **Terra rossa:** kireçtaşı üzerinde oluşan **kırmızı Akdeniz toprağı**; Akdeniz kıyıları\n• **Kahverengi orman toprakları:** orman örtüsü altında; Karadeniz ve Marmara\n• **Podzol:** yağışla **yıkanmış**, besince fakir, **asitli**; Karadeniz'in nemli yüksek kesimleri\n• **Laterit:** sıcak ve çok yağışlı iklimin **kırmızı-sarı** toprağı; Türkiye'de **Doğu Karadeniz**'de sınırlı\n• **Kahverengi bozkır toprakları:** bozkır altında; İç Anadolu ve Güneydoğu"
      ]
     },
     {
-     "id": "q08",
-     "olay": "Akdeniz kıyılarında kireçtaşlarının üzerinde oluşan kırmızı renkli toprak hangisidir?",
+     "id": "p2",
+     "olay": "Yağışla yıkanmış, besince fakir ve asitli toprak hangisidir?",
      "soru": "",
-     "dogru": "Terra rossa",
-     "yanlis": "Çernozyom",
+     "dogru": "Podzol",
+     "yanlis": "Alüvyal",
      "dogruSolda": true,
-     "tabela": "Terra rossa",
-     "aciklama": "Terra rossa (kırmızı toprak) Akdeniz ikliminde kireçtaşı üzerinde oluşur.",
-     "yanlisNeden": "Çernozyom kara topraktır, Ardahan-Kars çevresinde görülür.",
+     "tabela": "Podzol",
+     "aciklama": "Yıkanmış asitli toprak podzoldür.",
+     "yanlisNeden": "Alüvyal en verimli topraktır."
+    },
+    {
+     "id": "p3",
+     "olay": "Sıcak ve çok yağışlı iklimde oluşan, Türkiye'de yalnız Doğu Karadeniz'de sınırlı görülen kırmızı-sarı toprak hangisidir?",
+     "soru": "",
+     "dogru": "Laterit",
+     "yanlis": "Terra rossa",
+     "dogruSolda": false,
+     "tabela": "Laterit",
+     "aciklama": "Laterit Doğu Karadeniz'de sınırlıdır.",
+     "yanlisNeden": "Terra rossa Akdeniz'in kireçtaşı toprağıdır."
+    },
+    {
+     "id": "p4",
+     "olay": "İç Anadolu'da bozkır örtüsü altında gelişen toprak hangisidir?",
+     "soru": "",
+     "dogru": "Kahverengi bozkır toprağı",
+     "yanlis": "Kahverengi orman toprağı",
+     "dogruSolda": true,
+     "tabela": "Kahverengi bozkır toprağı",
+     "aciklama": "Bozkır altında kahverengi bozkır toprağı gelişir.",
+     "yanlisNeden": "Orman toprağı orman örtüsü altındadır."
+    },
+    {
+     "id": "p5",
+     "olay": "Karadeniz ve Marmara'da orman örtüsü altında gelişen toprak hangisidir?",
+     "soru": "",
+     "dogru": "Kahverengi orman toprağı",
+     "yanlis": "Podzol",
+     "dogruSolda": false,
+     "tabela": "Kahverengi orman toprağı",
+     "aciklama": "Orman altında kahverengi orman toprağı gelişir.",
+     "yanlisNeden": "Podzol nemli yükseklerde yıkanmış topraktır."
+    },
+    {
+     "id": "p6",
+     "olay": "Koyu renkli, humusça zengin, çayır altında gelişen toprak nerede yaygındır?",
+     "soru": "",
+     "dogru": "Doğu Anadolu (Erzurum-Kars)",
+     "yanlis": "Akdeniz kıyıları",
+     "dogruSolda": true,
+     "tabela": "Doğu Anadolu (Erzurum-Kars)",
+     "aciklama": "Çayır toprakları Doğu Anadolu'dadır.",
+     "yanlisNeden": "Akdeniz'de terra rossa vardır.",
      "anlat": [
-      "**Toprak Tipleri**\n\n• **Kahverengi bozkır toprakları**: Bozkır altında; İç Anadolu ve Güneydoğu\n• **Çayır toprakları**: **Çayır bitki örtüsü** altında gelişen, **koyu renkli** ve **humusça zengin** topraklar; **Doğu Anadolu**'nun yüksek plato ve dağları (Erzurum-Kars)\n• **Alüvyal**: Akarsuların taşıyıp biriktirdiği; delta ve ovalar; **en verimli**\n• **Kolüvyal**: Yamaç eteklerinde birikmiş toprak",
-      "**Toprak Tipleri**\n\nBak hocam: Koyu renkli, humusça zengin, çayır altında gelişen toprak sorulursa cevap **Doğu Anadolu**'dur; kırmızı ve kireçtaşı üzerindeyse **terra rossa**, yani Akdeniz."
+      "• **Çayır toprakları:** çayır altında, **koyu renkli**, **humusça zengin**; **Doğu Anadolu** (Erzurum-Kars)\n• **Alüvyal:** akarsuların taşıyıp biriktirdiği; delta ve ovalar; **en verimli**\n• **Kolüvyal:** **yamaç eteklerinde** birikmiş toprak\n• **Tuzlu (halomorfik):** kurak ve **kapalı havzalarda** buharlaşmayla tuz yüzeyde birikir; **Tuz Gölü** çevresi, Konya Ovası'nın çukurları, **Iğdır Ovası**. Verimsizdir; **yıkama ve drenaj** gerekir."
      ]
     },
     {
-     "id": "q18",
-     "olay": "Çayır bitki örtüsü altında gelişen, koyu renkli ve humusça zengin topraklar Türkiye'de en çok aşağıdaki bölgelerden hangisinde görülür?",
+     "id": "p7",
+     "olay": "Akarsuların taşıyıp delta ve ovalarda biriktirdiği en verimli toprak hangisidir?",
      "soru": "",
-     "dogru": "Doğu Anadolu",
-     "yanlis": "İç Anadolu",
-     "dogruSolda": true,
-     "tabela": "Doğu Anadolu",
-     "aciklama": "Akdeniz'in kırmızı toprağı terra rossa, İç Anadolu'nunki kahverengi bozkır toprağıdır; koyu renkli çayır toprakları Doğu Anadolu'nun yüksek platolarındadır.",
-     "yanlisNeden": "Toprak karıştırıldı: İç Anadolu'nun toprağı kahverengi bozkır toprağıdır."
+     "dogru": "Alüvyal",
+     "yanlis": "Kolüvyal",
+     "dogruSolda": false,
+     "tabela": "Alüvyal",
+     "aciklama": "Akarsu birikintisi alüvyaldır.",
+     "yanlisNeden": "Kolüvyal yamaç eteğinde birikir."
     },
     {
-     "id": "q05",
-     "olay": "Marmara ve Ege kıyılarında etkili olan, güneybatıdan esen ılık ve nemli rüzgâr hangisidir?",
+     "id": "p8",
+     "olay": "Yamaç eteklerinde birikmiş toprak hangisidir?",
      "soru": "",
-     "dogru": "Lodos",
-     "yanlis": "Karayel",
+     "dogru": "Kolüvyal",
+     "yanlis": "Alüvyal",
      "dogruSolda": true,
-     "tabela": "Lodos",
-     "aciklama": "Lodos güneybatıdan eser. Poyraz kuzeydoğudan, karayel kuzeybatıdan, yıldız kuzeyden eser.",
-     "yanlisNeden": "Karayel kuzeybatıdan eser.",
-     "anlat": [
-      "**Yerel rüzgârlar**\n\n• **Lodos**: **Güneybatıdan**; ılık ve nemli\n• **Poyraz**: **Kuzeydoğudan**; soğuk, sıcaklığı düşürür\n• **Karayel**: Kuzeybatıdan; soğuk\n• **Yıldız**: Kuzeyden; soğuk\n• **Fön (föhn)**: Dağ yamacından **inerken ısınan**, sıcak ve kuru rüzgâr; karları eritir"
-     ]
+     "tabela": "Kolüvyal",
+     "aciklama": "Yamaç eteği birikintisi kolüvyaldir.",
+     "yanlisNeden": "Alüvyal akarsuyun biriktirdiğidir."
+    },
+    {
+     "id": "p9",
+     "olay": "Tuz Gölü çevresinde buharlaşma yüzünden tuzun yüzeyde birikmesiyle oluşan toprak hangisidir?",
+     "soru": "",
+     "dogru": "Halomorfik (tuzlu)",
+     "yanlis": "Terra rossa",
+     "dogruSolda": false,
+     "tabela": "Halomorfik (tuzlu)",
+     "aciklama": "Kapalı havzada tuz birikimi halomorfik topraktır.",
+     "yanlisNeden": "Terra rossa kireçtaşı üzerinde oluşur."
+    },
+    {
+     "id": "p10",
+     "olay": "Tuzlu toprakları tarıma kazandırmak için ne yapılır?",
+     "soru": "",
+     "dogru": "Yıkama ve drenaj",
+     "yanlis": "Gübreleme",
+     "dogruSolda": false,
+     "tabela": "Yıkama ve drenaj",
+     "aciklama": "Tuzlu toprak yıkanıp drene edilir.",
+     "yanlisNeden": "Gübre tuzu gidermez."
+    },
+    {
+     "id": "p11",
+     "olay": "Hangi ova tuzlu toprak örneğidir?",
+     "soru": "",
+     "dogru": "Iğdır Ovası",
+     "yanlis": "Çukurova",
+     "dogruSolda": true,
+     "tabela": "Iğdır Ovası",
+     "aciklama": "Iğdır Ovası tuzlu toprak örneğidir.",
+     "yanlisNeden": "Çukurova alüvyal ve verimlidir."
     }
    ]
   },
   {
-   "id": "y4",
-   "ad": "4. Yerel rüzgârlar",
-   "alt": "Tuzlu Topraklar",
+   "id": "ruzgar",
+   "ad": "Yerel rüzgârlar yolu",
+   "alt": "Lodos, poyraz, karayel, yıldız, fön",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q06",
-     "olay": "Kuzeydoğudan esen ve genellikle sıcaklığı düşüren rüzgâr hangisidir?",
+     "id": "r1",
+     "olay": "İstanbul'da güneybatıdan esen ılık ve nemli rüzgâr hangisidir?",
      "soru": "",
-     "dogru": "Poyraz",
-     "yanlis": "Lodos",
-     "dogruSolda": true,
-     "tabela": "Poyraz",
-     "aciklama": "Poyraz kuzeydoğudan esen soğuk bir rüzgârdır.",
-     "yanlisNeden": "Lodos güneybatıdan eser, ılıktır."
+     "dogru": "Lodos",
+     "yanlis": "Poyraz",
+     "dogruSolda": false,
+     "tabela": "Lodos",
+     "aciklama": "Güneybatıdan esen ılık rüzgâr lodostur.",
+     "yanlisNeden": "Poyraz kuzeydoğudan soğuk eser.",
+     "anlat": [
+      "• **Lodos:** **güneybatıdan**; ılık ve nemli\n• **Poyraz:** **kuzeydoğudan**; soğuk, sıcaklığı düşürür\n• **Karayel:** **kuzeybatıdan**; soğuk\n• **Yıldız:** **kuzeyden**; soğuk\n• **Fön (föhn):** dağ yamacından **inerken ısınan**, sıcak ve kuru rüzgâr; **karları eritir**"
+     ]
     },
     {
-     "id": "q12",
-     "olay": "Doğu Karadeniz'de dağlardan aşağı inen hava kütlesinin alçalırken ısınmasıyla oluşan sıcak ve kuru rüzgâr hangisidir?",
+     "id": "r2",
+     "olay": "Kuzeydoğudan esip sıcaklığı düşüren rüzgâr hangisidir?",
      "soru": "",
-     "dogru": "Fön (föhn)",
+     "dogru": "Poyraz",
      "yanlis": "Karayel",
-     "dogruSolda": false,
-     "tabela": "Fön (föhn)",
-     "aciklama": "Dağın yamacından inerken ısınan sıcak ve kuru rüzgâra fön denir.",
+     "dogruSolda": true,
+     "tabela": "Poyraz",
+     "aciklama": "Kuzeydoğu rüzgârı poyrazdır.",
      "yanlisNeden": "Karayel kuzeybatıdan eser."
     },
     {
-     "id": "q13",
-     "olay": "I. Karayel - Kuzeybatı\nII. Keşişleme - Güneydoğu\nIII. Yıldız - Güney",
-     "soru": "Yukarıda verilen rüzgâr - esiş yönü eşleştirmelerinden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
+     "id": "r3",
+     "olay": "Kuzeybatıdan esen soğuk rüzgâr hangisidir?",
+     "soru": "",
+     "dogru": "Karayel",
+     "yanlis": "Yıldız",
      "dogruSolda": false,
-     "tabela": "Yerel rüzgârlar",
-     "aciklama": "III yanlıştır: Yıldız kuzeyden, kıble güneyden eser.",
-     "yanlisNeden": "II de doğrudur."
+     "tabela": "Karayel",
+     "aciklama": "Kuzeybatı rüzgârı karayeldir.",
+     "yanlisNeden": "Yıldız kuzeyden eser."
     },
     {
-     "id": "q26",
-     "olay": "Kurak ve kapalı havzalarda buharlaşmanın etkisiyle tuzun yüzeyde birikmesi sonucu oluşan topraklar en yaygın olarak aşağıdaki yerlerin hangisinde görülür?",
+     "id": "r4",
+     "olay": "Kuzeyden esen soğuk rüzgâr hangisidir?",
      "soru": "",
-     "dogru": "Tuz Gölü çevresi",
-     "yanlis": "Antalya kıyıları",
+     "dogru": "Yıldız",
+     "yanlis": "Lodos",
      "dogruSolda": true,
-     "tabela": "Tuz Gölü çevresi",
-     "aciklama": "Halomorfik (tuzlu) topraklar kapalı havza olan Tuz Gölü çevresinde yaygındır.",
-     "yanlisNeden": "Antalya kıyılarında kireçtaşı üzerinde terra rossa görülür.",
+     "tabela": "Yıldız",
+     "aciklama": "Kuzey rüzgârı yıldızdır.",
+     "yanlisNeden": "Lodos güneybatıdan ılık eser."
+    },
+    {
+     "id": "r5",
+     "olay": "Dağdan inerken ısınıp karları eriten sıcak ve kuru rüzgâr hangisidir?",
+     "soru": "",
+     "dogru": "Fön",
+     "yanlis": "Lodos",
+     "dogruSolda": false,
+     "tabela": "Fön",
+     "aciklama": "Yamaçtan inerken ısınan rüzgâr föndür.",
+     "yanlisNeden": "Lodos nemli bir rüzgârdır."
+    }
+   ]
+  },
+  {
+   "id": "afet",
+   "ad": "Erozyon ve deprem yolu",
+   "alt": "Çevre sorunu ve afet bilinci",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "a1",
+     "olay": "Hangisi erozyonun nedenlerinden değildir?",
+     "soru": "",
+     "dogru": "Ağaçlandırma",
+     "yanlis": "Bitki örtüsünün tahribi",
+     "dogruSolda": true,
+     "tabela": "Ağaçlandırma",
+     "aciklama": "Ağaçlandırma erozyonu önler.",
+     "yanlisNeden": "Bitki örtüsünün tahribi erozyonun nedenidir.",
      "anlat": [
-      "**Tuzlu Topraklar**\n\n**Tuzlu (halomorfik) topraklar:** Kurak ve **kapalı havzalarda**, buharlaşma yüzünden tuzun yüzeyde birikmesiyle oluşur; **Tuz Gölü** çevresi, Konya Ovası'nın çukur kesimleri ve Iğdır Ovası örnektir. Tarım için verimsizdir; yıkama ve drenaj gerekir."
+      "• **Erozyon** Türkiye'nin en önemli çevre sorunlarındandır. Nedenleri: **eğim, bitki örtüsünün tahribi, yanlış tarım**. **TEMA** vakfı ve ağaçlandırma çalışmaları.\n• Türkiye **Alp-Himalaya kuşağında**; **deprem** riski yüksek. En önemli fay hatları **Kuzey Anadolu** ve **Doğu Anadolu** fay hatları.\n• **6 Şubat 2023 Kahramanmaraş depremleri** **Doğu Anadolu Fay Hattı** üzerindedir.\n• Okullarda **afet bilinci**, **AFAD** ile iş birliği ve tatbikatlar bu yüzden önemlidir."
      ]
     },
     {
-     "id": "q09",
-     "olay": "Türkiye'de en verimli toprak türü ve bu toprakların yaygın olarak bulunduğu yerler hangisinde doğru olarak verilmiştir?",
+     "id": "a2",
+     "olay": "Erozyonla mücadelesiyle bilinen vakıf hangisidir?",
      "soru": "",
-     "dogru": "Alüvyal topraklar; akarsu ovaları ve deltalar",
-     "yanlis": "Kahverengi bozkır; İç Anadolu",
-     "dogruSolda": true,
-     "tabela": "Tuzlu Topraklar",
-     "aciklama": "Akarsuların taşıdığı alüvyonlardan oluşan alüvyal topraklar ova ve deltalarda bulunur ve en verimli topraklardır.",
-     "yanlisNeden": "Kahverengi bozkır toprağı orta verimlidir.",
-     "anlat": [
-      "**Tuzlu Topraklar**\n\nSakın düşme: Kırmızı ve kireçtaşı üzerinde → **terra rossa** (Akdeniz). Koyu, humuslu, çayır altında → **çayır toprakları** (Erzurum-Kars). Tuzlu ve kapalı havzada → **halomorfik** (Tuz Gölü çevresi). Akarsu biriktirmiş, en verimli → **alüvyal** (delta ve ovalar)."
-     ]
+     "dogru": "TEMA",
+     "yanlis": "AFAD",
+     "dogruSolda": false,
+     "tabela": "TEMA",
+     "aciklama": "TEMA erozyonla mücadele vakfıdır.",
+     "yanlisNeden": "AFAD afet ve acil durum başkanlığıdır."
     },
     {
-     "id": "q21",
-     "olay": "Erzurum-Kars Platosu'nda yaz yağışlarıyla yeşeren gür çayırların altında oluşan, humus bakımından zengin siyah renkli toprak hangisidir?",
+     "id": "a3",
+     "olay": "6 Şubat 2023 Kahramanmaraş depremleri hangi fay hattındadır?",
      "soru": "",
-     "dogru": "Çernozyom",
-     "yanlis": "Terra rossa",
+     "dogru": "Doğu Anadolu Fay Hattı",
+     "yanlis": "Kuzey Anadolu Fay Hattı",
      "dogruSolda": true,
-     "tabela": "Çernozyom",
-     "aciklama": "Terra rossa kireçtaşı üzerindeki kırmızı Akdeniz toprağıdır. Çayır altında oluşan verimli kara toprak çernozyomdur."
+     "tabela": "Doğu Anadolu Fay Hattı",
+     "aciklama": "Kahramanmaraş depremleri Doğu Anadolu Fay Hattı üzerindedir.",
+     "yanlisNeden": "Kuzey Anadolu Fay Hattı 1999 depremleriyle bilinir."
+    },
+    {
+     "id": "a4",
+     "olay": "Okul, deprem tatbikatı için hangi kurumla iş birliği yapar?",
+     "soru": "",
+     "dogru": "AFAD",
+     "yanlis": "TEMA",
+     "dogruSolda": false,
+     "tabela": "AFAD",
+     "aciklama": "Afet bilinci ve tatbikatta iş birliği AFAD iledir.",
+     "yanlisNeden": "TEMA erozyonla mücadele eder."
+    },
+    {
+     "id": "a5",
+     "olay": "Dik bir yamaçta ormanı kesip yamaç boyunca sürüm yapmak neye yol açar?",
+     "soru": "",
+     "dogru": "Erozyona",
+     "yanlis": "Tuzlanmaya",
+     "dogruSolda": true,
+     "tabela": "Erozyona",
+     "aciklama": "Eğim, tahrip ve yanlış tarım erozyon yaratır.",
+     "yanlisNeden": "Tuzlanma kapalı havzada olur."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Rize'de her mevsim yağış görülmesi hangi iklimin özelliğidir?",
+   "soru": "",
+   "dogru": "Karadeniz",
+   "yanlis": "Marmara",
+   "dogruSolda": true,
+   "tabela": "Karadeniz",
+   "aciklama": "Her mevsim yağışlı iklim Karadeniz'dir.",
+   "yanlisNeden": "Marmara geçiş iklimidir."
+  },
+  {
+   "id": "e2",
+   "olay": "Antalya'da yazların kurak olması hangi iklimin özelliğidir?",
+   "soru": "",
+   "dogru": "Akdeniz",
+   "yanlis": "Karasal",
+   "dogruSolda": false,
+   "tabela": "Akdeniz",
+   "aciklama": "Akdeniz'de yazlar sıcak ve kuraktır.",
+   "yanlisNeden": "Karasalda kışlar soğuk ve karlıdır."
+  },
+  {
+   "id": "e3",
+   "olay": "Konya'da yağışın en çok ilkbaharda düşmesi hangi iklimin özelliğidir?",
+   "soru": "",
+   "dogru": "Karasal",
+   "yanlis": "Akdeniz",
+   "dogruSolda": true,
+   "tabela": "Karasal",
+   "aciklama": "İlkbahar yağışı karasal iklimdir.",
+   "yanlisNeden": "Akdeniz'de en çok yağış kışın düşer."
+  },
+  {
+   "id": "e4",
+   "olay": "Edirne'de hem bozkır hem orman görülmesi hangi iklimin özelliğidir?",
+   "soru": "",
+   "dogru": "Marmara (geçiş)",
+   "yanlis": "Karadeniz",
+   "dogruSolda": false,
+   "tabela": "Marmara (geçiş)",
+   "aciklama": "Bitki örtülerinin bir arada olması geçiş iklimidir.",
+   "yanlisNeden": "Karadeniz'de ağırlıklı orman vardır."
+  },
+  {
+   "id": "e5",
+   "olay": "Kars'ta karasal iklime rağmen çayırların gelişmesi neyle açıklanır?",
+   "soru": "",
+   "dogru": "Yaz yağışları",
+   "yanlis": "Kış yağışları",
+   "dogruSolda": true,
+   "tabela": "Yaz yağışları",
+   "aciklama": "Doğu Anadolu'da yaz yağışlarıyla çayır gelişir.",
+   "yanlisNeden": "Kış yağışı kar olarak düşer; çayırı yaz yağışı besler."
+  },
+  {
+   "id": "e6",
+   "olay": "Hangi toprak en verimlidir?",
+   "soru": "",
+   "dogru": "Alüvyal",
+   "yanlis": "Podzol",
+   "dogruSolda": false,
+   "tabela": "Alüvyal",
+   "aciklama": "Alüvyal en verimli topraktır.",
+   "yanlisNeden": "Podzol besince fakirdir."
+  },
+  {
+   "id": "e7",
+   "olay": "Mersin'de kireçtaşı arazide kırmızı toprak görülüyor.",
+   "soru": "Bu toprak hangisidir?",
+   "dogru": "Terra rossa",
+   "yanlis": "Laterit",
+   "dogruSolda": true,
+   "tabela": "Terra rossa",
+   "aciklama": "Kireçtaşı üzerinde kırmızı toprak terra rossadır.",
+   "yanlisNeden": "Laterit Doğu Karadeniz'de sınırlıdır."
+  },
+  {
+   "id": "e8",
+   "olay": "Rize'nin yüksek ve nemli kesimlerinde görülen yıkanmış, asitli toprak hangisidir?",
+   "soru": "",
+   "dogru": "Podzol",
+   "yanlis": "Kahverengi bozkır",
+   "dogruSolda": false,
+   "tabela": "Podzol",
+   "aciklama": "Podzol nemli yüksek kesimlerde görülür.",
+   "yanlisNeden": "Kahverengi bozkır İç Anadolu'dadır."
+  },
+  {
+   "id": "e9",
+   "olay": "İstanbul'da lodos estiğinde hava nasıl olur?",
+   "soru": "",
+   "dogru": "Ilık ve nemli",
+   "yanlis": "Soğuk ve kuru",
+   "dogruSolda": true,
+   "tabela": "Ilık ve nemli",
+   "aciklama": "Lodos ılık ve nemlidir.",
+   "yanlisNeden": "Soğuk rüzgârlar poyraz, karayel, yıldızdır."
+  },
+  {
+   "id": "e10",
+   "olay": "Kuzeye bakan yamaçta ormanın daha gür olmasının nedeni nedir?",
+   "soru": "",
+   "dogru": "Daha nemli ve serin olması",
+   "yanlis": "Daha sıcak olması",
+   "dogruSolda": true,
+   "tabela": "Daha nemli ve serin olması",
+   "aciklama": "Kuzey yamaçlar nemli ve ormanlıktır.",
+   "yanlisNeden": "Güneye bakan yamaçlar daha sıcaktır."
+  },
+  {
+   "id": "e11",
+   "olay": "Türkiye'de deprem riskinin yüksek olmasının nedeni nedir?",
+   "soru": "",
+   "dogru": "Alp-Himalaya kuşağında olması",
+   "yanlis": "Orta kuşakta olması",
+   "dogruSolda": false,
+   "tabela": "Alp-Himalaya kuşağında",
+   "aciklama": "Türkiye Alp-Himalaya deprem kuşağındadır.",
+   "yanlisNeden": "Orta kuşak iklimle ilgilidir."
+  },
+  {
+   "id": "e12",
+   "olay": "Doğudan batıya gidildikçe sıcaklık neden artar?",
+   "soru": "",
+   "dogru": "Yükselti azalır",
+   "yanlis": "Enlem artar",
+   "dogruSolda": true,
+   "tabela": "Yükselti azalır",
+   "aciklama": "Doğudan batıya yükselti azalır, sıcaklık artar.",
+   "yanlisNeden": "Doğu-batı yönünde enlem değişmez."
+  }
+ ]
 }

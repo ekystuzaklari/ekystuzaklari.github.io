@@ -1,379 +1,442 @@
 {
  "konu": "gk-b10",
  "ad": "Temel Yurttaşlık Bilgisi",
- "alt": "8 anlatım, 30 çatal.",
+ "alt": "Yurttaşlık bilgisi: devlet ve nitelikleri, hak kuşakları, eğitim hakkı, seçimler ve katılım.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Devlet ve Temel Kavramlar",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kisa",
+   "ad": "Kısa yol: devlet, hak, katılım",
+   "alt": "Yurttaşlık bilgisi",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "Toplum hayatını düzenleyen sosyal düzen kurallarının her birinin farklı yaptırımları vardır.",
-     "soru": "Aşağıdaki sosyal düzen kurallarından hangisi devletin zorlayıcı gücüyle desteklenen maddi yaptırıma sahiptir?",
-     "dogru": "Hukuk kuralları",
-     "yanlis": "Ahlak kuralları",
+     "id": "k1",
+     "olay": "Hangisi devletin temel unsurlarından değildir?",
+     "soru": "",
+     "dogru": "Resmî din",
+     "yanlis": "Egemenlik",
      "dogruSolda": false,
-     "tabela": "Hukuk kuralları",
-     "aciklama": "Devlet zoruyla uygulanan maddi yaptırım yalnız hukuk kurallarında vardır.",
-     "yanlisNeden": "Ahlakın yaptırımı vicdanidir.",
+     "tabela": "Resmî din",
+     "aciklama": "Devletin unsurları ülke, millet ve egemenliktir.",
+     "yanlisNeden": "Egemenlik temel unsurdur.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Yurttaşlık bilgisi devlet, hak ve sorumluluklar ile demokratik katılımı anlatır.",
-      "**Devlet ve Temel Kavramlar**\n\n• **Devletin unsurları:** **ülke, millet (insan topluluğu), egemenlik**; bunlara siyasi organizasyon da eklenir.\n• **Egemenlik:** Türkiye'de egemenlik **kayıtsız şartsız Milletindir**; millet egemenliğini **yetkili organlar** eliyle kullanır (Anayasa md. 6).\n• **Hukuk devleti:** Devletin bütün işlem ve eylemlerinin **yargı denetimine** açık olması; kanunların anayasaya uygun olması."
+      "Yurttaşlık bilgisi **devlet**, **hak ve sorumluluklar** ile **demokratik katılımı** anlatır.\n\n• **Devletin unsurları:** **ülke, millet (insan topluluğu), egemenlik**; bunlara siyasi organizasyon da eklenir.\n• **Egemenlik** kayıtsız şartsız **Milletindir**; millet egemenliğini **yetkili organlar** eliyle kullanır (**Anayasa md. 6**)."
      ]
     },
     {
-     "id": "q08",
-     "olay": "Hukuk düzeninde hukuk kuralları belirli bir sıralama içinde yer alır ve alt basamaktaki kurallar üst basamaktakilere aykırı olamaz.",
-     "soru": "Normlar hiyerarşisinin en üst basamağında hangisi yer alır?",
-     "dogru": "Anayasa",
-     "yanlis": "Kanun",
-     "dogruSolda": false,
-     "tabela": "Anayasa",
-     "aciklama": "Anayasa normlar hiyerarşisinin en üstündedir.",
-     "yanlisNeden": "Kanun Anayasa'nın altındadır."
-    },
-    {
-     "id": "q11",
-     "olay": "Bir hayırsever, sahip olduğu malvarlığını kimsesiz çocukların eğitimine sürekli olarak tahsis etmek amacıyla bir vakıf kurmuştur.",
-     "soru": "Vakıf aşağıdaki tüzel kişi türlerinden hangisine örnektir?",
-     "dogru": "Mal topluluğu",
-     "yanlis": "Kişi topluluğu",
-     "dogruSolda": false,
-     "tabela": "Mal topluluğu",
-     "aciklama": "Vakıf bir amaca özgülenmiş mal topluluğudur; dernek ise kişi topluluğudur.",
-     "yanlisNeden": "Kişi topluluğu derneklerdir."
-    },
-    {
-     "id": "q12",
-     "olay": "Hukuk, düzenlediği ilişkilerin niteliğine göre kamu hukuku ve özel hukuk olarak ikiye ayrılır.",
-     "soru": "Hangisi kamu hukuku dallarından biridir?",
-     "dogru": "İdare hukuku",
-     "yanlis": "Miras hukuku",
-     "dogruSolda": false,
-     "tabela": "İdare hukuku",
-     "aciklama": "İdare hukuku kamu hukukudur; diğerleri özel hukuk dallarıdır.",
-     "yanlisNeden": "Miras hukuku özel hukuktur."
-    },
-    {
-     "id": "q14",
-     "olay": "Bir devletin varlığından söz edebilmek için bazı unsurların bir arada bulunması gerekir.",
-     "soru": "Hangisi devletin unsurlarından biri değildir?",
-     "dogru": "Siyasi parti",
-     "yanlis": "Siyasi organizasyon (teşkilat)",
-     "dogruSolda": false,
-     "tabela": "Siyasi parti",
-     "aciklama": "Devletin unsurları ülke, millet ve egemenliktir.",
-     "yanlisNeden": "Siyasi teşkilat egemenliğin kullanılmasıyla ilgilidir."
-    },
-    {
-     "id": "q26",
-     "olay": "I. ABD - Federal devlet, başkanlık sistemi\nII. İngiltere - Parlamenter sistem\nIII. Türkiye - Federal devlet",
-     "soru": "Yukarıda verilen ülke - devlet yapısı/hükümet sistemi eşleştirmelerinden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": false,
-     "tabela": "Devlet ve Temel Kavramlar",
-     "aciklama": "III yanlıştır: Türkiye tekçi (üniter) bir devlettir.",
-     "yanlisNeden": "II de doğrudur."
-    },
-    {
-     "id": "q27",
-     "olay": "1982 Anayasası'na göre millet egemenliğini hangisi yoluyla kullanır?",
+     "id": "k2",
+     "olay": "Anayasa md. 6'ya göre egemenlik kime aittir?",
      "soru": "",
-     "dogru": "Anayasanın koyduğu esaslara göre yetkili organlar eliyle",
-     "yanlis": "Yetkili organlar eliyle; gerektiğinde kanunla belirli bir zümreye devredilerek",
-     "dogruSolda": false,
-     "tabela": "Devlet ve Temel Kavramlar",
-     "aciklama": "\"Doğrudan\" ifadesi çeldiricidir; millet egemenliğini Anayasanın koyduğu esaslara göre yetkili organlar eliyle kullanır.",
-     "yanlisNeden": "Doğruya yanlış ekleme yapıldı: Egemenlik hiçbir kişiye, zümreye bırakılamaz."
+     "dogru": "Kayıtsız şartsız Millete",
+     "yanlis": "Cumhurbaşkanına",
+     "dogruSolda": true,
+     "tabela": "Kayıtsız şartsız Millete",
+     "aciklama": "Egemenlik kayıtsız şartsız Milletindir.",
+     "yanlisNeden": "Cumhurbaşkanı egemenliği millet adına kullanan organlardan biridir."
     },
     {
-     "id": "q37",
-     "olay": "Devletin bütün işlem ve eylemlerinin yargı denetimine açık olması aşağıdaki kavramlardan hangisiyle ifade edilir?",
+     "id": "k3",
+     "olay": "Millet egemenliğini nasıl kullanır?",
+     "soru": "",
+     "dogru": "Yetkili organlar eliyle",
+     "yanlis": "Doğrudan her konuda oylamayla",
+     "dogruSolda": false,
+     "tabela": "Yetkili organlar eliyle",
+     "aciklama": "Millet egemenliğini yetkili organlar eliyle kullanır.",
+     "yanlisNeden": "Her konu halkoyuna gitmez."
+    }
+   ]
+  },
+  {
+   "id": "nitelik",
+   "ad": "Devletin nitelikleri yolu",
+   "alt": "Hukuk, sosyal, laik",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "n1",
+     "olay": "Vatandaş, idarenin kendisi hakkındaki kararına karşı mahkemeye gidip kararı iptal ettirdi.",
+     "soru": "Bu hangi niteliğin gereğidir?",
+     "dogru": "Hukuk devleti",
+     "yanlis": "Sosyal devlet",
+     "dogruSolda": true,
+     "tabela": "Hukuk devleti",
+     "aciklama": "İdarenin işlemlerinin yargı denetimine açık olması hukuk devletidir.",
+     "yanlisNeden": "Sosyal devlet yaşam düzeyiyle ilgilidir.",
+     "anlat": [
+      "• **Hukuk devleti:** devletin bütün işlem ve eylemlerinin **yargı denetimine** açık olması; kanunların **anayasaya uygun** olması.\n• **Sosyal devlet:** bireylere **insan onuruna yaraşır bir yaşam düzeyi** sağlamayı amaçlaması.\n• **Laik devlet:** **din ve devlet işlerinin ayrılması**; din ve vicdan özgürlüğü."
+     ]
+    },
+    {
+     "id": "n2",
+     "olay": "Devlet, dar gelirli ailelerin çocuklarına ücretsiz yemek ve burs veriyor.",
+     "soru": "Bu hangi niteliğin gereğidir?",
+     "dogru": "Sosyal devlet",
+     "yanlis": "Laik devlet",
+     "dogruSolda": false,
+     "tabela": "Sosyal devlet",
+     "aciklama": "İnsan onuruna yaraşır yaşam düzeyi sosyal devlettir.",
+     "yanlisNeden": "Laiklik din ve devlet ayrılığıdır."
+    },
+    {
+     "id": "n3",
+     "olay": "Devlet, din işlerini devlet işlerinden ayırıyor, herkesin inancını özgürce yaşamasını güvenceye alıyor.",
+     "soru": "Bu hangi nitelik?",
+     "dogru": "Laik devlet",
+     "yanlis": "Hukuk devleti",
+     "dogruSolda": true,
+     "tabela": "Laik devlet",
+     "aciklama": "Din ve devlet işlerinin ayrılığı laikliktir.",
+     "yanlisNeden": "Hukuk devleti yargı denetimidir."
+    },
+    {
+     "id": "n4",
+     "olay": "Kanunların anayasaya uygun olması hangi niteliğin gereğidir?",
      "soru": "",
      "dogru": "Hukuk devleti",
-     "yanlis": "Üniter devlet",
+     "yanlis": "Sosyal devlet",
      "dogruSolda": false,
      "tabela": "Hukuk devleti",
-     "aciklama": "Yargı denetimi hukuk devletinin gereğidir; sosyal devlet insan onuruna yaraşır yaşam düzeyini amaçlar.",
-     "anlat": [
-      "**Devlet ve Temel Kavramlar**\n\n• **Sosyal devlet:** Devletin bireylere insan onuruna yaraşır bir yaşam düzeyi sağlamayı amaçlaması.\n• **Laik devlet:** Din ve devlet işlerinin ayrılması; din ve vicdan özgürlüğü."
-     ]
+     "aciklama": "Kanunların anayasaya uygunluğu hukuk devletidir.",
+     "yanlisNeden": "Sosyal devlet refah sağlamaktır."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Hak ve Özgürlükler",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "hak",
+   "ad": "Hak kuşakları yolu",
+   "alt": "Negatif, pozitif, aktif statü, dayanışma",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q28",
-     "olay": "Eğitim hakkı aşağıdaki hak türlerinden hangisine girer?",
+     "id": "h1",
+     "olay": "Konut dokunulmazlığı hangi hak grubundadır?",
      "soru": "",
-     "dogru": "Sosyal ve ekonomik haklar",
-     "yanlis": "Dayanışma hakları",
+     "dogru": "Kişi hakları (negatif statü)",
+     "yanlis": "Sosyal haklar (pozitif statü)",
+     "dogruSolda": true,
+     "tabela": "Kişi hakları (negatif statü)",
+     "aciklama": "Konut dokunulmazlığı kişi hakkıdır.",
+     "yanlisNeden": "Konut hakkı (ev sahibi olma) sosyal haktır; dokunulmazlık değildir.",
+     "anlat": [
+      "• **Birinci kuşak: kişi hakları (negatif statü):** yaşama hakkı, kişi dokunulmazlığı, özel hayatın gizliliği, konut dokunulmazlığı, din ve vicdan özgürlüğü, düşünce özgürlüğü\n• **İkinci kuşak: sosyal ve ekonomik haklar (pozitif statü):** **eğitim hakkı**, sağlık, sosyal güvenlik, çalışma, konut hakkı; devletin **olumlu edimini** gerektirir\n• **Siyasi haklar (aktif statü):** seçme-seçilme, siyasi parti kurma, kamu hizmetine girme, **dilekçe hakkı**\n• **Üçüncü kuşak: dayanışma hakları:** barış hakkı, sağlıklı çevre hakkı, gelişme hakkı"
+     ]
+    },
+    {
+     "id": "h2",
+     "olay": "Eğitim hakkı hangi hak grubundadır?",
+     "soru": "",
+     "dogru": "Sosyal ve ekonomik haklar (pozitif statü)",
+     "yanlis": "Siyasi haklar",
      "dogruSolda": false,
      "tabela": "Sosyal ve ekonomik haklar",
-     "aciklama": "Eğitim kişinin gelişimiyle ilgili olduğu için kişi hakkı sanılır; Devletten hizmet istenen sosyal ve ekonomik haktır.",
-     "yanlisNeden": "Kavram karıştırıldı: Dayanışma hakları çevre, barış gibi üçüncü kuşak haklardır.",
-     "anlat": [
-      "**Hak ve Özgürlükler**\n\n• **Birinci kuşak: Kişi hakları (negatif statü)**: Yaşama hakkı, kişi dokunulmazlığı, özel hayatın gizliliği, konut dokunulmazlığı, din ve vicdan özgürlüğü, düşünce özgürlüğü\n• **İkinci kuşak: Sosyal ve ekonomik haklar (pozitif statü)**: **Eğitim hakkı**, sağlık, sosyal güvenlik, çalışma, konut hakkı; devletin olumlu edimini gerektirir"
-     ]
+     "aciklama": "Eğitim hakkı sosyal haktır.",
+     "yanlisNeden": "Siyasi haklar seçme-seçilme gibi haklardır."
     },
     {
-     "id": "q31",
-     "olay": "Eğitim hakkı, devletin olumlu bir edimde bulunmasını gerektirir.",
-     "soru": "Bu yönüyle eğitim hakkı hangisinin içinde yer alır?",
-     "dogru": "Sosyal ve ekonomik haklar (pozitif statü)",
-     "yanlis": "Kişi hakları (negatif statü)",
-     "dogruSolda": true,
-     "tabela": "Hak ve Özgürlükler",
-     "aciklama": "Eğitim, sağlık, sosyal güvenlik devletin olumlu edimini gerektiren sosyal haklardır."
-    },
-    {
-     "id": "q03",
-     "olay": "Herkese karşı ileri sürülebilen haklar mutlak, yalnızca belirli kişilere karşı ileri sürülebilen haklar ise nispi haklar olarak adlandırılır.",
-     "soru": "Buna göre mülkiyet hakkı aşağıdaki hak türlerinden hangisine örnektir?",
-     "dogru": "Mutlak hak",
-     "yanlis": "Siyasi hak",
-     "dogruSolda": false,
-     "tabela": "Mutlak hak",
-     "aciklama": "Mülkiyet hakkı herkese karşı ileri sürülebilen mutlak bir haktır.",
-     "yanlisNeden": "Siyasi haklar devlet yönetimine katılmayla ilgilidir.",
-     "anlat": [
-      "**Hak ve Özgürlükler**\n\n• **Siyasi haklar (aktif statü)**: Seçme-seçilme, siyasi parti kurma, kamu hizmetine girme, dilekçe hakkı\n• **Üçüncü kuşak: Dayanışma hakları**: Barış hakkı, sağlıklı çevre hakkı, gelişme hakkı"
-     ]
-    },
-    {
-     "id": "q05",
-     "olay": "Türk Medeni Kanunu'na göre haklara ve borçlara sahip olabilme yeteneği hangisiyle ifade edilir?",
+     "id": "h3",
+     "olay": "Dilekçe hakkı hangi hak grubundadır?",
      "soru": "",
-     "dogru": "Hak ehliyeti",
-     "yanlis": "Fiil ehliyeti",
-     "dogruSolda": true,
-     "tabela": "Hak ehliyeti",
-     "aciklama": "Hak ehliyeti her insanda vardır; haklara ve borçlara sahip olabilmektir.",
-     "yanlisNeden": "Fiil ehliyeti kendi fiilleriyle hak edinmektir."
-    },
-    {
-     "id": "q13",
-     "olay": "Türk Medeni Kanunu'na göre\nI. Erginlik 18 yaşın doldurulmasıyla başlar.\nII. Evlenme kişiyi ergin kılar.\nIII. Hak ehliyeti yalnız ergin kişilerde bulunur.",
-     "soru": "ifadelerinden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": true,
-     "tabela": "Hak ve Özgürlükler",
-     "aciklama": "III yanlıştır: Hak ehliyeti her insanda vardır; erginlik fiil ehliyetinin şartıdır.",
-     "yanlisNeden": "II de doğrudur."
-    },
-    {
-     "id": "q32",
-     "olay": "Dilekçe hakkı hangisinin içinde yer alır?",
-     "soru": "",
-     "dogru": "Siyasi haklar",
+     "dogru": "Siyasi haklar (aktif statü)",
      "yanlis": "Kişi hakları",
      "dogruSolda": true,
-     "tabela": "Siyasi haklar",
-     "aciklama": "Seçme-seçilme, parti kurma, kamu hizmetine girme ve dilekçe hakkı siyasi haklardır."
+     "tabela": "Siyasi haklar (aktif statü)",
+     "aciklama": "Dilekçe hakkı siyasi haktır.",
+     "yanlisNeden": "Kişi hakları devlete karşı korunan alandır."
     },
     {
-     "id": "q34",
-     "olay": "Üçüncü kuşak (dayanışma) haklarına örnek hangisidir?",
+     "id": "h4",
+     "olay": "Sağlıklı çevre hakkı hangi kuşak haktır?",
      "soru": "",
-     "dogru": "Sağlıklı çevre hakkı",
-     "yanlis": "Eğitim hakkı",
+     "dogru": "Üçüncü kuşak (dayanışma)",
+     "yanlis": "Birinci kuşak",
+     "dogruSolda": false,
+     "tabela": "Üçüncü kuşak (dayanışma)",
+     "aciklama": "Sağlıklı çevre dayanışma hakkıdır.",
+     "yanlisNeden": "Birinci kuşak kişi haklarıdır."
+    },
+    {
+     "id": "h5",
+     "olay": "Devletin olumlu edimini, yani bir şey yapmasını gerektiren haklar hangisidir?",
+     "soru": "",
+     "dogru": "Sosyal ve ekonomik haklar",
+     "yanlis": "Kişi hakları",
      "dogruSolda": true,
-     "tabela": "Sağlıklı çevre hakkı",
-     "aciklama": "Barış, sağlıklı çevre ve gelişme hakları üçüncü kuşaktır."
+     "tabela": "Sosyal ve ekonomik haklar",
+     "aciklama": "Sosyal haklar devletin hizmet vermesini gerektirir.",
+     "yanlisNeden": "Kişi hakları devletin karışmamasını ister."
+    },
+    {
+     "id": "h6",
+     "olay": "Kamu hizmetine girme hakkı hangi gruptadır?",
+     "soru": "",
+     "dogru": "Siyasi haklar (aktif statü)",
+     "yanlis": "Dayanışma hakları",
+     "dogruSolda": false,
+     "tabela": "Siyasi haklar (aktif statü)",
+     "aciklama": "Kamu hizmetine girme siyasi haktır.",
+     "yanlisNeden": "Dayanışma hakları barış ve çevredir."
+    },
+    {
+     "id": "h7",
+     "olay": "Özel hayatın gizliliği hangi gruptadır?",
+     "soru": "",
+     "dogru": "Kişi hakları (negatif statü)",
+     "yanlis": "Sosyal haklar",
+     "dogruSolda": true,
+     "tabela": "Kişi hakları (negatif statü)",
+     "aciklama": "Özel hayatın gizliliği kişi hakkıdır.",
+     "yanlisNeden": "Sosyal haklar devletin hizmetidir."
+    },
+    {
+     "id": "h8",
+     "olay": "Barış hakkı hangi kuşaktadır?",
+     "soru": "",
+     "dogru": "Üçüncü kuşak",
+     "yanlis": "İkinci kuşak",
+     "dogruSolda": false,
+     "tabela": "Üçüncü kuşak",
+     "aciklama": "Barış hakkı dayanışma hakkıdır.",
+     "yanlisNeden": "İkinci kuşak sosyal haklardır."
+    },
+    {
+     "id": "h9",
+     "olay": "Eğitim hakkı Anayasa'nın hangi maddesindedir?",
+     "soru": "",
+     "dogru": "42",
+     "yanlis": "10",
+     "dogruSolda": true,
+     "tabela": "42",
+     "aciklama": "Eğitim hakkı md. 42'dedir.",
+     "yanlisNeden": "Md. 10 eşitlik ilkesidir.",
+     "anlat": [
+      "**Eğitim hakkı (Anayasa md. 42):**\n• Kimse **eğitim ve öğrenim hakkından yoksun bırakılamaz**.\n• **İlköğretim** kız ve erkek bütün vatandaşlar için **zorunludur** ve devlet okullarında **parasızdır**.\n• Eğitim hakkı bir **sosyal haktır**; okul yöneticisinin temel sorumluluk alanıdır."
+     ]
+    },
+    {
+     "id": "h10",
+     "olay": "Anayasa'ya göre ilköğretim devlet okullarında nasıldır?",
+     "soru": "",
+     "dogru": "Zorunlu ve parasız",
+     "yanlis": "İsteğe bağlı ve ücretli",
+     "dogruSolda": true,
+     "tabela": "Zorunlu ve parasız",
+     "aciklama": "İlköğretim zorunlu ve parasızdır.",
+     "yanlisNeden": "İsteğe bağlı değildir."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Hak ve Özgürlükler (2)",
-   "alt": "Demokrasi ve Seçimler",
+   "id": "secim",
+   "ad": "Seçimler ve katılım yolu",
+   "alt": "İlkeler, yaşlar, araçlar",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q38",
-     "olay": "Seçme ve seçilme hakkının hak kuşakları açısından yer aldığı statü hangisidir?",
+     "id": "s1",
+     "olay": "Seçimlerin yönetim ve denetimi kime aittir?",
      "soru": "",
-     "dogru": "Aktif statü (siyasi haklar)",
-     "yanlis": "Negatif statü (kişi hakları)",
+     "dogru": "Yargı (Yüksek Seçim Kurulu)",
+     "yanlis": "İçişleri Bakanlığı",
      "dogruSolda": false,
-     "tabela": "Aktif statü (siyasi haklar)",
-     "aciklama": "Siyasi haklar aktif statü haklarıdır."
-    },
-    {
-     "id": "q39",
-     "olay": "Türk Medeni Kanunu'na göre ayırt etme gücüne sahip, ergin ve kısıtlı olmayan kişinin kendi fiilleriyle hak edinip borç altına girebilme yeteneği hangisidir?",
-     "soru": "",
-     "dogru": "Fiil ehliyeti",
-     "yanlis": "Hak ehliyeti",
-     "dogruSolda": false,
-     "tabela": "Fiil ehliyeti",
-     "aciklama": "Haklara ve borçlara sahip olabilme hak ehliyetidir. Kendi fiilleriyle hak edinip borç altına girebilmek fiil ehliyetidir."
-    },
-    {
-     "id": "q09",
-     "olay": "1982 Anayasası'na göre bir Cumhurbaşkanlığı kararnamesi ile bir kanun arasında farklı hükümler bulunması hâlinde hangisi uygulanır?",
-     "soru": "",
-     "dogru": "Kanun",
-     "yanlis": "Yönetmelik",
-     "dogruSolda": false,
-     "tabela": "Kanun",
-     "aciklama": "Cumhurbaşkanlığı kararnamesi ile kanun çatışırsa kanun hükümleri uygulanır.",
-     "yanlisNeden": "Yönetmelik çatışmanın tarafı değildir.",
+     "tabela": "Yargı (Yüksek Seçim Kurulu)",
+     "aciklama": "Seçimler yargı yönetim ve denetimi altında, YSK eliyle yapılır.",
+     "yanlisNeden": "İçişleri Bakanlığı seçimleri yönetmez.",
      "anlat": [
-      "**Hak ve Özgürlükler**\n\n**Eğitim hakkı** Anayasa md. 42: Kimse **eğitim ve öğrenim hakkından yoksun bırakılamaz**. **İlköğretim kız ve erkek bütün vatandaşlar için zorunludur ve devlet okullarında parasızdır.** Eğitim hakkı bir **sosyal haktır**; aynı zamanda okul yöneticisinin temel sorumluluk alanıdır.",
-      "**Demokrasi ve Seçimler**\n\n• **Seçimlerin temel ilkeleri:** **Serbest, eşit, gizli, tek dereceli, genel oy, açık sayım ve döküm**; seçimler **yargı yönetim ve denetimi** altında yapılır (**Yüksek Seçim Kurulu**).\n• **Seçme yaşı 18**; **milletvekili seçilme yaşı 18** (2017 değişikliği). TBMM **600** milletvekilinden oluşur. Milletvekili ve Cumhurbaşkanı seçimleri **beş yılda bir** aynı gün yapılır."
+      "• **Seçimlerin temel ilkeleri:** **serbest, eşit, gizli, tek dereceli, genel oy, açık sayım ve döküm**; seçimler **yargı yönetim ve denetimi** altında (**Yüksek Seçim Kurulu**).\n• **Seçme yaşı 18**; **milletvekili seçilme yaşı 18** (**2017** değişikliği).\n• TBMM **600** milletvekili.\n• Milletvekili ve Cumhurbaşkanı seçimleri **beş yılda bir** **aynı gün**.",
+      "• **Doğrudan demokrasi aracı:** **halkoylaması (referandum)**\n• **Kamu Denetçiliği Kurumu (Ombudsman):** idarenin işleyişiyle ilgili **şikâyetleri inceler**.\n• **Bilgi edinme hakkı (4982)** ve **dilekçe hakkı (3071)**: okul yöneticisinin günlük olarak karşılaştığı vatandaşlık hakları."
      ]
     },
     {
-     "id": "q22",
-     "olay": "1982 Anayasası'na göre Türkiye Büyük Millet Meclisinin milletvekili sayısı hangisidir?",
+     "id": "s2",
+     "olay": "Hangisi seçimlerin temel ilkelerinden değildir?",
      "soru": "",
-     "dogru": "600",
-     "yanlis": "550",
-     "dogruSolda": false,
-     "tabela": "600",
-     "aciklama": "2017 Anayasa değişikliğiyle milletvekili sayısı 600'e çıkarıldı.",
-     "yanlisNeden": "550 eski sayıdır."
-    },
-    {
-     "id": "q23",
-     "olay": "1982 Anayasası'na göre milletvekili ve Cumhurbaşkanı seçimleri ile ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Beş yılda bir, aynı gün yapılır",
-     "yanlis": "Yedi yılda bir, aynı gün yapılır",
+     "dogru": "Açık oy, gizli sayım",
+     "yanlis": "Tek dereceli seçim",
      "dogruSolda": true,
-     "tabela": "Demokrasi ve Seçimler",
-     "aciklama": "Milletvekili ve Cumhurbaşkanı seçimleri beş yılda bir aynı gün yapılır. TBMM 600 milletvekilinden oluşur.",
-     "yanlisNeden": "Yedi yıl eski Cumhurbaşkanı süresiydi."
+     "tabela": "Açık oy, gizli sayım",
+     "aciklama": "İlke gizli oy, açık sayım ve dökümdür.",
+     "yanlisNeden": "Tek dereceli seçim temel ilkedir."
     },
     {
-     "id": "q25",
-     "olay": "Türkiye'de Cumhurbaşkanlığı Hükümet Sistemi'ne geçişi sağlayan Anayasa değişikliği için yapılan halkoylaması aşağıdaki tarihlerin hangisinde gerçekleştirilmiştir?",
-     "soru": "",
-     "dogru": "16 Nisan 2017",
-     "yanlis": "12 Eylül 2010",
-     "dogruSolda": false,
-     "tabela": "16 Nisan 2017",
-     "aciklama": "16 Nisan 2017 halkoylamasıyla kabul edildi; 24 Haziran 2018 seçimleriyle uygulamaya geçti.",
-     "yanlisNeden": "12 Eylül 2010 başka bir anayasa referandumudur."
-    },
-    {
-     "id": "q29",
-     "olay": "1982 Anayasası'na göre milletvekili seçilme yaşı hangisidir?",
+     "id": "s3",
+     "olay": "Milletvekili seçilme yaşı kaçtır?",
      "soru": "",
      "dogru": "18",
      "yanlis": "25",
      "dogruSolda": false,
      "tabela": "18",
-     "aciklama": "25 eski seçilme yaşıdır; 2017 Anayasa değişikliğiyle milletvekili seçilme yaşı 18'e indi.",
-     "yanlisNeden": "Eski mevzuat: 25 eski seçilme yaşıdır."
-    }
-   ]
-  },
-  {
-   "id": "y4",
-   "ad": "4. Demokrasi ve Seçimler",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
+     "aciklama": "2017 değişikliğiyle seçilme yaşı 18 oldu.",
+     "yanlisNeden": "25 eski seçilme yaşıdır."
+    },
     {
-     "id": "q30",
-     "olay": "1982 Anayasası'na göre seçimler belirli temel ilkelere göre yapılır.",
-     "soru": "Hangisi seçimlerin temel ilkelerinden biri değildir?",
-     "dogru": "İki dereceli seçim",
-     "yanlis": "Serbest seçim",
+     "id": "s4",
+     "olay": "TBMM kaç milletvekilinden oluşur?",
+     "soru": "",
+     "dogru": "600",
+     "yanlis": "550",
      "dogruSolda": true,
-     "tabela": "İki dereceli seçim",
-     "aciklama": "İki dereceli seçim Osmanlı ve erken Cumhuriyet uygulamasıdır; bugün seçimler tek derecelidir.",
-     "yanlisNeden": "Doğru bilgi: Serbest seçim temel ilkedir."
+     "tabela": "600",
+     "aciklama": "TBMM 600 milletvekilidir.",
+     "yanlisNeden": "550 eski sayıdır."
     },
     {
-     "id": "q33",
-     "olay": "I. Gizli oy\nII. Tek dereceli seçim\nIII. Açık sayım ve döküm\nIV. Açık oy",
-     "soru": "Yukarıdakilerden hangileri Türkiye'de seçimlerin temel ilkeleri arasında yer alır?",
-     "dogru": "I, II ve III",
-     "yanlis": "I, III ve IV",
-     "dogruSolda": false,
-     "tabela": "Demokrasi ve Seçimler",
-     "aciklama": "Oy gizlidir; sayım ve döküm açıktır."
-    },
-    {
-     "id": "q35",
-     "olay": "Türkiye'de seçimlerin başından sonuna kadar yönetim ve denetimini yapan kurum hangisidir?",
+     "id": "s5",
+     "olay": "Milletvekili ve Cumhurbaşkanı seçimleri ne sıklıkla yapılır?",
      "soru": "",
-     "dogru": "Yüksek Seçim Kurulu",
-     "yanlis": "İçişleri Bakanlığı",
+     "dogru": "Beş yılda bir, aynı gün",
+     "yanlis": "Dört yılda bir, ayrı günlerde",
      "dogruSolda": false,
-     "tabela": "Yüksek Seçim Kurulu",
-     "aciklama": "Seçimler yargı yönetim ve denetimi altında, YSK'nın gözetiminde yapılır."
+     "tabela": "Beş yılda bir, aynı gün",
+     "aciklama": "Seçimler beş yılda bir aynı gün yapılır.",
+     "yanlisNeden": "Dört yıl eski milletvekili seçim dönemidir."
     },
     {
-     "id": "q40",
-     "olay": "Türk Medeni Kanunu'na göre erginlik yaşı hangisidir?",
+     "id": "s6",
+     "olay": "Vatandaşların bir anayasa değişikliğini doğrudan oylaması hangi araçtır?",
      "soru": "",
-     "dogru": "18",
-     "yanlis": "15",
-     "dogruSolda": false,
-     "tabela": "18",
-     "aciklama": "Erginlik on sekiz yaşın doldurulmasıyla başlar."
-    },
-    {
-     "id": "q41",
-     "olay": "Hangisi demokrasinin temel ilkelerinden biri değildir?",
-     "soru": "",
-     "dogru": "Kuvvetler birliğinin tek kişide toplanması",
-     "yanlis": "Seçimlerin serbest ve gizli oyla yapılması",
-     "dogruSolda": false,
-     "tabela": "Demokrasi ve Seçimler",
-     "aciklama": "Demokraside güçler ayrılığı ve denetim esastır; yetkilerin tek kişide toplanması demokrasiye aykırıdır."
-    },
-    {
-     "id": "q20",
-     "olay": "Halkın, yönetimde kendisini temsil edecek kişileri seçerek yönetime katıldığı demokrasi türü hangisidir?",
-     "soru": "",
-     "dogru": "Temsilî demokrasi",
-     "yanlis": "Doğrudan demokrasi",
-     "dogruSolda": false,
-     "tabela": "Temsilî demokrasi",
-     "aciklama": "Temsilî demokrasi halkın seçtiği temsilciler aracılığıyla işler.",
-     "yanlisNeden": "Doğrudan demokraside temsilci yoktur.",
-     "anlat": [
-      "**Demokrasi ve Seçimler**\n\n• **Doğrudan demokrasi araçları:** Halkoylaması (referandum).\n• **Kamu Denetçiliği Kurumu (Ombudsman):** İdarenin işleyişiyle ilgili şikâyetleri inceler.\n• **Bilgi edinme hakkı (4982 sayılı Kanun)** ve **dilekçe hakkı (3071 sayılı Kanun)**: Okul yöneticisinin günlük olarak karşılaştığı vatandaşlık hakları (bkz. M-6)."
-     ]
-    },
-    {
-     "id": "q21",
-     "olay": "Yarı doğrudan demokrasilerde halk, temsilciler aracılığıyla yönetilmenin yanı sıra bazı konularda doğrudan karar verme imkânına sahiptir.",
-     "soru": "Hangisi yarı doğrudan demokrasinin araçlarından biridir?",
      "dogru": "Halkoylaması (referandum)",
-     "yanlis": "Meclis soruşturması",
-     "dogruSolda": false,
+     "yanlis": "Dilekçe",
+     "dogruSolda": true,
      "tabela": "Halkoylaması (referandum)",
-     "aciklama": "Halkoylaması, halk girişimi ve halk vetosu yarı doğrudan demokrasinin araçlarıdır.",
-     "yanlisNeden": "Meclis soruşturması meclis denetim aracıdır."
+     "aciklama": "Halkoylaması doğrudan demokrasi aracıdır.",
+     "yanlisNeden": "Dilekçe bir talep yoludur."
     },
     {
-     "id": "q36",
-     "olay": "İdarenin işleyişiyle ilgili şikâyetleri inceleyen kurum hangisidir?",
-     "soru": "",
-     "dogru": "Kamu Denetçiliği Kurumu",
-     "yanlis": "Devlet Denetleme Kurulu",
+     "id": "s7",
+     "olay": "Veli, il müdürlüğünün işlemine ilişkin şikâyetini idari başvuru yolunu tükettikten sonra inceletmek istiyor.",
+     "soru": "Hangi kuruma gider?",
+     "dogru": "Kamu Denetçiliği Kurumu (Ombudsman)",
+     "yanlis": "Yüksek Seçim Kurulu",
      "dogruSolda": false,
      "tabela": "Kamu Denetçiliği Kurumu",
-     "aciklama": "Kamu Denetçiliği Kurumu (Ombudsman) idareye ilişkin şikâyetleri inceler."
+     "aciklama": "İdareyle ilgili şikâyetleri Ombudsman inceler.",
+     "yanlisNeden": "YSK seçimlerle ilgilidir."
+    },
+    {
+     "id": "s8",
+     "olay": "Veli, okuldan bir bilgi ya da belge istedi.",
+     "soru": "Hangi kanuna dayanır?",
+     "dogru": "4982 sayılı Bilgi Edinme Kanunu",
+     "yanlis": "3071 sayılı Dilekçe Kanunu",
+     "dogruSolda": true,
+     "tabela": "4982 sayılı Bilgi Edinme",
+     "aciklama": "Bilgi ve belge istemek bilgi edinme hakkıdır.",
+     "yanlisNeden": "3071 dilekçe hakkıdır."
+    },
+    {
+     "id": "s9",
+     "olay": "Veli, okul hakkında bir istek ve şikâyetini yazılı olarak iletti.",
+     "soru": "Hangi kanuna dayanır?",
+     "dogru": "3071 sayılı Dilekçe Kanunu",
+     "yanlis": "4982 sayılı Bilgi Edinme Kanunu",
+     "dogruSolda": false,
+     "tabela": "3071 sayılı Dilekçe Kanunu",
+     "aciklama": "İstek ve şikâyet dilekçe hakkıdır.",
+     "yanlisNeden": "4982 bilgi ve belge istemektir."
+    },
+    {
+     "id": "s10",
+     "olay": "Seçme yaşı kaçtır?",
+     "soru": "",
+     "dogru": "18",
+     "yanlis": "21",
+     "dogruSolda": false,
+     "tabela": "18",
+     "aciklama": "Seçme yaşı 18'dir.",
+     "yanlisNeden": "21 eski seçme yaşıdır."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Polis, mahkeme kararı olmadan bir eve girdi.",
+   "soru": "Hangi hak çiğnendi?",
+   "dogru": "Konut dokunulmazlığı",
+   "yanlis": "Eğitim hakkı",
+   "dogruSolda": false,
+   "tabela": "Konut dokunulmazlığı",
+   "aciklama": "İzinsiz eve girmek konut dokunulmazlığını çiğner.",
+   "yanlisNeden": "Eğitim hakkı sosyal haktır."
+  },
+  {
+   "id": "e2",
+   "olay": "Devlet, köydeki çocuklar için taşımalı eğitim yapıyor.",
+   "soru": "Bu hangi hakkın gereğidir?",
+   "dogru": "Eğitim hakkı (sosyal hak)",
+   "yanlis": "Dilekçe hakkı",
+   "dogruSolda": true,
+   "tabela": "Eğitim hakkı (sosyal hak)",
+   "aciklama": "Çocukların okula ulaşmasını sağlamak eğitim hakkıdır.",
+   "yanlisNeden": "Dilekçe siyasi haktır."
+  },
+  {
+   "id": "e3",
+   "olay": "Bir vatandaş siyasi parti kurdu.",
+   "soru": "Bu hangi hak grubundadır?",
+   "dogru": "Siyasi haklar",
+   "yanlis": "Dayanışma hakları",
+   "dogruSolda": false,
+   "tabela": "Siyasi haklar",
+   "aciklama": "Parti kurmak siyasi haktır.",
+   "yanlisNeden": "Dayanışma hakları barış ve çevredir."
+  },
+  {
+   "id": "e4",
+   "olay": "Hukuk devletinin özü nedir?",
+   "soru": "",
+   "dogru": "Devletin bütün işlemlerinin yargı denetimine açık olması",
+   "yanlis": "Devletin dine dayanması",
+   "dogruSolda": true,
+   "tabela": "Devletin bütün işlemlerinin",
+   "aciklama": "Hukuk devletinde idare yargı denetimindedir.",
+   "yanlisNeden": "Devletin dine dayanması laikliğe aykırıdır."
+  },
+  {
+   "id": "e5",
+   "olay": "Yaşama hakkı hangi kuşak haktır?",
+   "soru": "",
+   "dogru": "Birinci kuşak",
+   "yanlis": "Üçüncü kuşak",
+   "dogruSolda": false,
+   "tabela": "Birinci kuşak",
+   "aciklama": "Yaşama hakkı kişi hakkıdır.",
+   "yanlisNeden": "Üçüncü kuşak dayanışma haklarıdır."
+  },
+  {
+   "id": "e6",
+   "olay": "Sosyal güvenlik hakkı hangi gruptadır?",
+   "soru": "",
+   "dogru": "Sosyal ve ekonomik haklar",
+   "yanlis": "Kişi hakları",
+   "dogruSolda": true,
+   "tabela": "Sosyal ve ekonomik haklar",
+   "aciklama": "Sosyal güvenlik sosyal haktır.",
+   "yanlisNeden": "Kişi hakları dokunulmazlıklardır."
+  },
+  {
+   "id": "e7",
+   "olay": "Seçmenin oyunu kimsenin görmeden kullanması hangi ilkedir?",
+   "soru": "",
+   "dogru": "Gizli oy",
+   "yanlis": "Açık sayım",
+   "dogruSolda": false,
+   "tabela": "Gizli oy",
+   "aciklama": "Oyu kimsenin görmemesi gizli oydur.",
+   "yanlisNeden": "Açık sayım oyların herkesin önünde sayılmasıdır."
+  },
+  {
+   "id": "e8",
+   "olay": "Seçmenin doğrudan adayı seçmesi, aracı seçici olmaması hangi ilkedir?",
+   "soru": "",
+   "dogru": "Tek dereceli seçim",
+   "yanlis": "Genel oy",
+   "dogruSolda": true,
+   "tabela": "Tek dereceli seçim",
+   "aciklama": "Aracısız seçim tek derecelidir.",
+   "yanlisNeden": "Genel oy herkesin oy kullanabilmesidir."
+  }
+ ]
 }

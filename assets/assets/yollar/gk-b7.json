@@ -1,429 +1,845 @@
 {
  "konu": "gk-b7",
  "ad": "Türk Eğitim Tarihi",
- "alt": "15 anlatım, 32 çatal.",
+ "alt": "Türk eğitim tarihi: Osmanlı okulları, ıslahat okulları, \"Dâr\" kurumları, Cumhuriyet reformları, Halkevleri, imam hatip, YÖK.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Osmanlı'da Eğitim",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kisa",
+   "ad": "Kısa yol: reformlar zinciri",
+   "alt": "Maarif Kongresi'nden Maarif Modeli'ne",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q03",
-     "olay": "Osmanlı Devleti'nde Batı tarzında açılan ilk mühendislik okulu hangisidir?",
+     "id": "k1",
+     "olay": "Cumhuriyet döneminin ilk büyük eğitim toplantısı hangisidir?",
      "soru": "",
-     "dogru": "Mühendishane-i Bahr-i Hümayun",
-     "yanlis": "Mühendishane-i Berr-i Hümayun",
+     "dogru": "1921 Maarif Kongresi",
+     "yanlis": "1939 I. Millî Eğitim Şûrası",
      "dogruSolda": false,
-     "tabela": "Osmanlı'da Eğitim",
-     "aciklama": "1773'te deniz mühendisi yetiştirmek için Mühendishane-i Bahr-i Hümayun açıldı. Kara mühendishanesi 1795'tedir.",
-     "yanlisNeden": "Kara mühendishanesi 1795'tedir.",
+     "tabela": "1921 Maarif Kongresi",
+     "aciklama": "Maarif Kongresi 1921'de, Sakarya öncesi toplandı.",
+     "yanlisNeden": "Şûra 1939'dadır.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Türk eğitim tarihi Maarif Kongresi'nden Maarif Modeli'ne uzanan reformlar zinciridir.",
-      "**Osmanlı'da Eğitim**\n\n• **Sıbyan mektepleri:** Temel eğitim; din ağırlıklı.\n• **Medreseler:** Yükseköğretim; ilk medrese **Orhan Bey** döneminde **İznik** (1331); **Sahn-ı Seman** (Fatih), **Süleymaniye** (Kanuni) medreseleri.\n• **Enderun:** Devlet adamı yetiştiren saray okulu; liyakat esaslı.\n• **Islahat dönemi okulları:** **Mühendishane-i Bahr-i Hümayun (1773)**, **Mühendishane-i Berr-i Hümayun (1795)**, **Tıbbiye (1827)**, **Harbiye (1834)**."
+      "Türk eğitim tarihi **1921 Maarif Kongresi**'nden **2024 Türkiye Yüzyılı Maarif Modeli**'ne uzanan reformlar zinciridir.\n\n• Osmanlı: sıbyan mektebi, medrese, Enderun → ıslahat okulları → Tanzimat okulları\n• Cumhuriyet: Tevhid-i Tedrisat, Harf İnkılabı, Köy Enstitüleri, 1739, 8 yıl, 4+4+4, Maarif Modeli"
      ]
     },
     {
-     "id": "q22",
-     "olay": "Osmanlı Devleti'nde ilk medresenin açıldığı yer ve dönemin hükümdarı hangisinde doğru olarak verilmiştir?",
+     "id": "k2",
+     "olay": "Türkiye Yüzyılı Maarif Modeli programları hangi yıl uygulamaya girdi?",
      "soru": "",
-     "dogru": "İznik, Orhan Bey",
-     "yanlis": "Bursa, Osman Bey",
+     "dogru": "2024",
+     "yanlis": "2012",
      "dogruSolda": true,
-     "tabela": "İznik, Orhan Bey",
-     "aciklama": "İlk medrese 1331'de İznik'te, Orhan Bey dönemindedir."
-    },
-    {
-     "id": "q23",
-     "olay": "Osmanlı'da ilk Batı tarzı teknik okul hangisidir?",
-     "soru": "",
-     "dogru": "Mühendishane-i Bahr-i Hümayun",
-     "yanlis": "Mühendishane-i Berr-i Hümayun",
-     "dogruSolda": false,
-     "tabela": "Osmanlı'da Eğitim",
-     "aciklama": "Bahr-i Hümayun 1773, Berr-i Hümayun 1795'tir."
-    },
-    {
-     "id": "q01",
-     "olay": "Osmanlı Devleti'nde sıbyan mekteplerine ve rüştiyelere öğretmen yetiştirmek amacıyla ilk erkek öğretmen okulu olan Darülmuallimin açılmıştır.",
-     "soru": "Darülmuallimin aşağıdaki yıllardan hangisinde açılmıştır?",
-     "dogru": "1848",
-     "yanlis": "1773",
-     "dogruSolda": false,
-     "tabela": "1848",
-     "aciklama": "Darülmuallimin 1848'de açıldı; kız öğretmen okulu Darülmuallimat ise 1870'te açıldı.",
-     "yanlisNeden": "1773 deniz mühendishanesinin açılışıdır.",
-     "anlat": [
-      "**Osmanlı'da Eğitim**\n\n• **Tanzimat dönemi:** **Rüştiyeler (1838)**; **Darülmuallimin (1848)**: ilk erkek öğretmen okulu; **Darülmuallimat (1870)**: ilk kız öğretmen okulu; **Mekteb-i Sultani (Galatasaray, 1868)**; **Maarif-i Umumiye Nizamnamesi (1869)**: eğitimi düzenleyen ilk kapsamlı düzenleme; **Darülfünun** (üniversite) girişimleri.\n• **II. Abdülhamit dönemi:** İdadilerin yaygınlaşması, mesleki okullar, **Darülfünun-ı Şahane (1900)**."
-     ]
-    },
-    {
-     "id": "q02",
-     "olay": "Osmanlı Devleti'nde kız okullarına öğretmen yetiştirmek amacıyla kurulan ilk kız öğretmen okulu hangisidir?",
-     "soru": "",
-     "dogru": "Darülmuallimat",
-     "yanlis": "Darülmuallimin",
-     "dogruSolda": true,
-     "tabela": "Darülmuallimat",
-     "aciklama": "Darülmuallimat 1870'te kız öğretmen yetiştirmek için açıldı.",
-     "yanlisNeden": "Darülmuallimin erkek öğretmen okuludur."
-    },
-    {
-     "id": "q04",
-     "olay": "Osmanlı Devleti'nde 1869 yılında yapılan bir düzenlemeyle eğitim kademelere ayrılmış ve okulların türleri belirlenmiştir.",
-     "soru": "Eğitimi kademelere ayıran bu ilk kapsamlı düzenleme hangisidir?",
-     "dogru": "Maarif-i Umumiye Nizamnamesi",
-     "yanlis": "Maarif Teşkilatı Hakkında Kanun",
-     "dogruSolda": true,
-     "tabela": "Maarif-i Umumiye Nizamnamesi",
-     "aciklama": "1869 Maarif-i Umumiye Nizamnamesi eğitimi kademelere ayıran ilk kapsamlı düzenlemedir.",
-     "yanlisNeden": "Maarif Teşkilatı Kanunu Cumhuriyet dönemidir."
+     "tabela": "2024",
+     "aciklama": "Maarif Modeli 2024'te uygulamaya girdi.",
+     "yanlisNeden": "2012 4+4+4 düzenlemesidir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Osmanlı'da Eğitim (2)",
-   "alt": "Cumhuriyet Döneminde Eğitim",
+   "id": "osmanli",
+   "ad": "Osmanlı'da eğitim yolu",
+   "alt": "Sıbyandan Darülfünun'a",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q11",
-     "olay": "1868 yılında Fransız eğitim sistemi örnek alınarak açılan ve öğretim dili Fransızca olan okul, bugünkü Galatasaray Lisesi'nin temelini oluşturur.",
-     "soru": "Bu okul hangisidir?",
-     "dogru": "Mekteb-i Sultani",
-     "yanlis": "Mekteb-i Mülkiye",
+     "id": "o1",
+     "olay": "Osmanlı'nın ilk medresesi nerede, kimin döneminde açıldı?",
+     "soru": "",
+     "dogru": "İznik, Orhan Bey",
+     "yanlis": "Bursa, Osman Bey",
      "dogruSolda": false,
-     "tabela": "Mekteb-i Sultani",
-     "aciklama": "1868'de açılan Mekteb-i Sultani bugünkü Galatasaray Lisesi'nin temelidir.",
-     "yanlisNeden": "Mekteb-i Mülkiye yönetici yetiştiren okuldur."
+     "tabela": "İznik, Orhan Bey",
+     "aciklama": "İlk medrese 1331'de İznik'te, Orhan Bey döneminde açıldı.",
+     "yanlisNeden": "Osman Bey döneminde medrese açılmadı.",
+     "anlat": [
+      "• **Sıbyan mektepleri:** temel eğitim; din ağırlıklı.\n• **Medreseler:** yükseköğretim; ilk medrese **Orhan Bey** döneminde **İznik (1331)**; **Sahn-ı Seman (Fatih)**, **Süleymaniye (Kanuni)**.\n• **Enderun:** devlet adamı yetiştiren **saray okulu**; **liyakat** esaslı."
+     ]
     },
     {
-     "id": "q14",
-     "olay": "Osmanlı Devleti'nde açılan ilk erkek öğretmen okulu hangisidir?",
+     "id": "o2",
+     "olay": "Sahn-ı Seman medreseleri kimin döneminde kuruldu?",
+     "soru": "",
+     "dogru": "Fatih",
+     "yanlis": "Kanuni",
+     "dogruSolda": true,
+     "tabela": "Fatih",
+     "aciklama": "Sahn-ı Seman Fatih'indir.",
+     "yanlisNeden": "Kanuni Süleymaniye medreselerini kurdu."
+    },
+    {
+     "id": "o3",
+     "olay": "Süleymaniye medreseleri kimin döneminde kuruldu?",
+     "soru": "",
+     "dogru": "Kanuni",
+     "yanlis": "Fatih",
+     "dogruSolda": false,
+     "tabela": "Kanuni",
+     "aciklama": "Süleymaniye Kanuni'nindir.",
+     "yanlisNeden": "Fatih Sahn-ı Seman'ı kurdu."
+    },
+    {
+     "id": "o4",
+     "olay": "Devlet adamı yetiştiren, liyakat esaslı saray okulu hangisidir?",
+     "soru": "",
+     "dogru": "Enderun",
+     "yanlis": "Sıbyan mektebi",
+     "dogruSolda": true,
+     "tabela": "Enderun",
+     "aciklama": "Enderun saray okuludur.",
+     "yanlisNeden": "Sıbyan mektebi temel eğitimdir."
+    },
+    {
+     "id": "o5",
+     "olay": "Osmanlı'da temel eğitimi veren din ağırlıklı okul hangisidir?",
+     "soru": "",
+     "dogru": "Sıbyan mektebi",
+     "yanlis": "Medrese",
+     "dogruSolda": false,
+     "tabela": "Sıbyan mektebi",
+     "aciklama": "Temel eğitim sıbyan mektebidir.",
+     "yanlisNeden": "Medrese yükseköğretimdir."
+    },
+    {
+     "id": "o6",
+     "olay": "İstanbul'da ilköğretimi zorunlu kılan ferman kimin döneminde, hangi yıl çıktı?",
+     "soru": "",
+     "dogru": "II. Mahmut, 1824",
+     "yanlis": "Abdülmecit, 1839",
+     "dogruSolda": true,
+     "tabela": "II. Mahmut, 1824",
+     "aciklama": "Zorunlu ilköğretim fermanı 1824'te II. Mahmut dönemindedir.",
+     "yanlisNeden": "1839 Tanzimat Fermanıdır.",
+     "anlat": [
+      "**II. Mahmut:** **1824**'te İstanbul'da **ilköğretimi zorunlu** kılan ferman; **rüştiyeler (1838-1839)**.\n\n**Tanzimat dönemi:**\n• **Darülmuallimin (1848):** ilk **erkek** öğretmen okulu\n• **Mekteb-i Sultani (Galatasaray, 1868)**\n• **Maarif-i Umumiye Nizamnamesi (1869):** eğitimi düzenleyen **ilk kapsamlı** düzenleme\n• **Darülmuallimat (1870):** ilk **kız** öğretmen okulu\n• **Darülfünun** (üniversite) girişimleri\n\n**II. Abdülhamit:** idadilerin yaygınlaşması, mesleki okullar, **Darülfünun-ı Şahane (1900)**."
+     ]
+    },
+    {
+     "id": "o7",
+     "olay": "Rüştiyeler kimin döneminde açıldı?",
+     "soru": "",
+     "dogru": "II. Mahmut",
+     "yanlis": "II. Abdülhamit",
+     "dogruSolda": false,
+     "tabela": "II. Mahmut",
+     "aciklama": "Rüştiyeler 1838-1839'da II. Mahmut döneminde açıldı.",
+     "yanlisNeden": "II. Abdülhamit idadileri yaygınlaştırdı."
+    },
+    {
+     "id": "o8",
+     "olay": "İlk erkek öğretmen okulu hangisidir?",
      "soru": "",
      "dogru": "Darülmuallimin (1848)",
      "yanlis": "Darülmuallimat (1870)",
      "dogruSolda": true,
      "tabela": "Darülmuallimin (1848)",
-     "aciklama": "Darülmuallimat ilk kız öğretmen okuludur; ilk erkek öğretmen okulu 1848'de açılan Darülmuallimin'dir.",
-     "yanlisNeden": "Tek ek değiştirildi: \"-at\" eki kız okulunu gösterir; ilk kız öğretmen okuludur."
+     "aciklama": "İlk erkek öğretmen okulu Darülmuallimindir.",
+     "yanlisNeden": "Darülmuallimat kız öğretmen okuludur."
     },
     {
-     "id": "q18",
+     "id": "o9",
      "olay": "İlk kız öğretmen okulu hangisidir?",
      "soru": "",
-     "dogru": "Darülmuallimat",
-     "yanlis": "Darülmuallimin",
+     "dogru": "Darülmuallimat (1870)",
+     "yanlis": "Darülmuallimin (1848)",
      "dogruSolda": false,
-     "tabela": "Darülmuallimat",
-     "aciklama": "Darülmuallimin (1848) erkek, Darülmuallimat (1870) kız öğretmen okuludur."
+     "tabela": "Darülmuallimat (1870)",
+     "aciklama": "İlk kız öğretmen okulu Darülmuallimattır.",
+     "yanlisNeden": "Darülmuallimin erkek öğretmen okuludur."
     },
     {
-     "id": "q24",
-     "olay": "Eğitimi düzenleyen ilk kapsamlı düzenleme kabul edilen belge hangisidir?",
+     "id": "o10",
+     "olay": "Eğitimi düzenleyen ilk kapsamlı düzenleme hangisidir?",
      "soru": "",
-     "dogru": "Maarif-i Umumiye Nizamnamesi",
-     "yanlis": "Maarif Teşkilatı Kanunu",
-     "dogruSolda": true,
-     "tabela": "Maarif-i Umumiye Nizamnamesi",
-     "aciklama": "Maarif-i Umumiye Nizamnamesi 1869'dur."
-    },
-    {
-     "id": "q05",
-     "olay": "Sakarya Savaşı öncesinde, cephe gerisinde eğitim sorunlarının ele alınması amacıyla Ankara'da toplanan ve Mustafa Kemal'in açılışını yaptığı eğitim kongresi hangisidir?",
-     "soru": "",
-     "dogru": "Maarif Kongresi",
-     "yanlis": "Erzurum Kongresi",
+     "dogru": "Maarif-i Umumiye Nizamnamesi (1869)",
+     "yanlis": "Tevhid-i Tedrisat (1924)",
      "dogruSolda": false,
-     "tabela": "Maarif Kongresi",
-     "aciklama": "Maarif Kongresi 16 Temmuz 1921'de, Sakarya Savaşı öncesinde toplandı.",
-     "yanlisNeden": "Erzurum Kongresi 1919'dur.",
-     "anlat": [
-      "**Cumhuriyet Döneminde Eğitim**\n\n• **1921**: **Maarif Kongresi** (Sakarya öncesi)\n• **1924**: **Tevhid-i Tedrisat**; John Dewey raporu\n• **1926**: **Maarif Teşkilatı Kanunu**; Talim ve Terbiye Dairesi\n• **1928–1929**: **Harf İnkılabı**, **Millet Mektepleri**\n• **1933**: Üniversite Reformu (İstanbul Üniversitesi)\n• **1937**: Köy eğitmen kursları (Saffet Arıkan)\n• **1939**: **I. Millî Eğitim Şûrası**"
-     ]
+     "tabela": "Maarif-i Umumiye",
+     "aciklama": "İlk kapsamlı düzenleme 1869 Nizamnamesidir.",
+     "yanlisNeden": "Tevhid-i Tedrisat Cumhuriyet dönemidir."
     },
     {
-     "id": "q07",
-     "olay": "Cumhuriyetin ilk yıllarında Türk eğitim sistemini incelemek üzere Türkiye'ye davet edilen ve 1924 yılında bir rapor hazırlayan Amerikalı eğitimci hangisidir?",
+     "id": "o11",
+     "olay": "Mekteb-i Sultani (Galatasaray) hangi yılda açıldı?",
      "soru": "",
-     "dogru": "John Dewey",
-     "yanlis": "Kemerer",
+     "dogru": "1868",
+     "yanlis": "1848",
      "dogruSolda": true,
-     "tabela": "John Dewey",
-     "aciklama": "John Dewey 1924'te Türkiye'ye davet edildi ve eğitim sistemiyle ilgili rapor hazırladı.",
-     "yanlisNeden": "Kemerer ekonomi alanında rapor yazdı."
+     "tabela": "1868",
+     "aciklama": "Galatasaray Mekteb-i Sultanisi 1868'de açıldı.",
+     "yanlisNeden": "1848 Darülmuallimin'in yılıdır."
     },
     {
-     "id": "q13",
-     "olay": "I. Köy Enstitülerinin açılması\nII. Tevhid-i Tedrisat Kanunu'nun kabulü\nIII. I. Millî Eğitim Şûrası'nın toplanması\nIV. Maarif Kongresi'nin toplanması",
-     "soru": "Yukarıdaki gelişmelerin kronolojik sıralaması hangisinde doğru olarak verilmiştir?",
-     "dogru": "IV - II - III - I",
-     "yanlis": "II - IV - III - I",
+     "id": "o12",
+     "olay": "Darülfünun-ı Şahane kimin döneminde açıldı?",
+     "soru": "",
+     "dogru": "II. Abdülhamit (1900)",
+     "yanlis": "II. Mahmut",
+     "dogruSolda": false,
+     "tabela": "II. Abdülhamit (1900)",
+     "aciklama": "Darülfünun-ı Şahane 1900'de II. Abdülhamit dönemindedir.",
+     "yanlisNeden": "II. Mahmut rüştiyeleri açtı."
+    },
+    {
+     "id": "o13",
+     "olay": "İdadilerin yaygınlaştığı dönem hangisidir?",
+     "soru": "",
+     "dogru": "II. Abdülhamit",
+     "yanlis": "Tanzimat",
      "dogruSolda": true,
-     "tabela": "Cumhuriyet Döneminde Eğitim",
-     "aciklama": "Maarif Kongresi 1921, Tevhid-i Tedrisat 1924, I. Millî Eğitim Şûrası 1939, Köy Enstitüleri 1940.",
-     "yanlisNeden": "Maarif Kongresi Tevhid-i Tedrisat'tan öncedir."
+     "tabela": "II. Abdülhamit",
+     "aciklama": "İdadiler II. Abdülhamit döneminde yaygınlaştı.",
+     "yanlisNeden": "Tanzimat'ta rüştiye ve öğretmen okulları öne çıkar."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Cumhuriyet Döneminde Eğitim",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "islahat",
+   "ad": "Islahat okulları yolu",
+   "alt": "Bahrî deniz, berrî kara",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q16",
-     "olay": "Birinci Millî Eğitim Şûrası aşağıdaki yıllardan hangisinde toplanmıştır?",
+     "id": "i1",
+     "olay": "Deniz subayı ve mühendis yetiştirmek için açılan okul hangisidir?",
+     "soru": "",
+     "dogru": "Mühendishane-i Bahri-i Hümayun",
+     "yanlis": "Mühendishane-i Berri-i Hümayun",
+     "dogruSolda": false,
+     "tabela": "Mühendishane-i Bahri-i",
+     "aciklama": "Bahrî denizdir.",
+     "yanlisNeden": "Berrî karadır.",
+     "anlat": [
+      "• **Mühendishane-i Bahri-i Hümayun (1773):** **III. Mustafa**; **deniz** subayı ve mühendis\n• **Mühendishane-i Berri-i Hümayun (1795):** **III. Selim**; **kara** mühendis ve topçu; bugünkü **İTÜ**'nün temeli\n• **Tıbhane-i Âmire (1827):** **II. Mahmut**; Batı tarzı **hekim**; modern tıp eğitiminin başlangıcı\n• **Mekteb-i Harbiye (1834):** **II. Mahmut**; Batı tarzı **subay**\n• **Mekteb-i Mülkiye (1859):** **Abdülmecit** (Tanzimat); **kaymakam, mal müdürü** gibi sivil yönetici; bugünkü **Siyasal Bilgiler Fakültesi**'nin temeli\n\n**Bahrî deniz, berrî kara.** Tanzimat dönemi (1839-1876) okulu sorulursa listedekilerden yalnız **Mülkiye** o döneme girer."
+     ]
+    },
+    {
+     "id": "i2",
+     "olay": "Bugünkü İTÜ'nün temeli sayılan, kara mühendisi ve topçu yetiştiren okul hangisidir?",
+     "soru": "",
+     "dogru": "Mühendishane-i Berri-i Hümayun (1795)",
+     "yanlis": "Mekteb-i Harbiye",
+     "dogruSolda": true,
+     "tabela": "Mühendishane-i Berri-i",
+     "aciklama": "Berrî Mühendishane İTÜ'nün temelidir.",
+     "yanlisNeden": "Harbiye subay yetiştirir."
+    },
+    {
+     "id": "i3",
+     "olay": "Mühendishane-i Bahri-i Hümayun kimin döneminde açıldı?",
+     "soru": "",
+     "dogru": "III. Mustafa (1773)",
+     "yanlis": "III. Selim",
+     "dogruSolda": false,
+     "tabela": "III. Mustafa (1773)",
+     "aciklama": "Bahrî Mühendishane III. Mustafa dönemindedir.",
+     "yanlisNeden": "III. Selim Berrî Mühendishane'yi açtı."
+    },
+    {
+     "id": "i4",
+     "olay": "Mühendishane-i Berri-i Hümayun kimin döneminde açıldı?",
+     "soru": "",
+     "dogru": "III. Selim (1795)",
+     "yanlis": "II. Mahmut",
+     "dogruSolda": true,
+     "tabela": "III. Selim (1795)",
+     "aciklama": "Berrî Mühendishane III. Selim dönemindedir.",
+     "yanlisNeden": "II. Mahmut Tıbhane ve Harbiye'yi açtı."
+    },
+    {
+     "id": "i5",
+     "olay": "Modern tıp eğitimini başlatan okul hangisidir?",
+     "soru": "",
+     "dogru": "Tıbhane-i Âmire (1827)",
+     "yanlis": "Darülfünun",
+     "dogruSolda": false,
+     "tabela": "Tıbhane-i Âmire (1827)",
+     "aciklama": "Tıbhane modern tıp eğitiminin başlangıcıdır.",
+     "yanlisNeden": "Darülfünun üniversite girişimidir."
+    },
+    {
+     "id": "i6",
+     "olay": "Batı tarzında subay yetiştirmek için 1834'te açılan okul hangisidir?",
+     "soru": "",
+     "dogru": "Mekteb-i Harbiye",
+     "yanlis": "Mekteb-i Mülkiye",
+     "dogruSolda": true,
+     "tabela": "Mekteb-i Harbiye",
+     "aciklama": "Harbiye subay yetiştirir.",
+     "yanlisNeden": "Mülkiye sivil yönetici yetiştirir."
+    },
+    {
+     "id": "i7",
+     "olay": "Kaymakam ve mal müdürü gibi sivil yöneticileri yetiştiren okul hangisidir?",
+     "soru": "",
+     "dogru": "Mekteb-i Mülkiye (1859)",
+     "yanlis": "Enderun",
+     "dogruSolda": false,
+     "tabela": "Mekteb-i Mülkiye (1859)",
+     "aciklama": "Mülkiye sivil yönetici yetiştirir.",
+     "yanlisNeden": "Enderun saray okuludur."
+    },
+    {
+     "id": "i8",
+     "olay": "Bu ıslahat okullarından hangisi Tanzimat dönemindedir?",
+     "soru": "",
+     "dogru": "Mekteb-i Mülkiye",
+     "yanlis": "Tıbhane-i Âmire",
+     "dogruSolda": true,
+     "tabela": "Mekteb-i Mülkiye",
+     "aciklama": "Yalnız Mülkiye (1859) Tanzimat dönemindedir.",
+     "yanlisNeden": "Tıbhane 1827'dir, Tanzimat'tan öncedir."
+    },
+    {
+     "id": "i9",
+     "olay": "Bugünkü Siyasal Bilgiler Fakültesi'nin temeli hangi okuldur?",
+     "soru": "",
+     "dogru": "Mekteb-i Mülkiye",
+     "yanlis": "Mekteb-i Harbiye",
+     "dogruSolda": false,
+     "tabela": "Mekteb-i Mülkiye",
+     "aciklama": "Mülkiye Siyasal Bilgiler'in temelidir.",
+     "yanlisNeden": "Harbiye askerî okuldur."
+    }
+   ]
+  },
+  {
+   "id": "dar",
+   "ad": "\"Dâr\" kurumları yolu",
+   "alt": "Darülfünun'dan Darülharb'e",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "r1",
+     "olay": "Yetim ve öksüz çocuklar için açılan okul hangisidir?",
+     "soru": "",
+     "dogru": "Darüşşafaka (1873)",
+     "yanlis": "Darülaceze",
+     "dogruSolda": true,
+     "tabela": "Darüşşafaka (1873)",
+     "aciklama": "Darüşşafaka yetimler için okuldur.",
+     "yanlisNeden": "Darülaceze düşkünler yurdudur.",
+     "anlat": [
+      "• **Darülfünun:** üniversite; **1933**'te İstanbul Üniversitesi oldu\n• **Darülmuallimin / Darülmuallimat:** erkek / kız öğretmen okulu\n• **Darüşşafaka (1873):** **yetim ve öksüz** çocuklar için okul\n• **Darülbedayi (1914):** **tiyatro** okulu ve topluluğu; bugünkü **İstanbul Şehir Tiyatroları**'nın ilk adı\n• **Darülelhan (1917):** **musiki** okulu",
+      "• **Darülkurra:** **Kur'an okuma ve hafızlık** eğitimi veren medrese\n• **Darülhadis:** **hadis** ilminin okutulduğu medrese\n• **Darülaceze (1895):** **kimsesizler ve düşkünler** yurdu\n• **Darülharb:** eğitim kurumu **değil**; **gayrimüslim yönetimindeki ülke** için kullanılan terim"
+     ]
+    },
+    {
+     "id": "r2",
+     "olay": "İstanbul Şehir Tiyatroları'nın ilk adı nedir?",
+     "soru": "",
+     "dogru": "Darülbedayi",
+     "yanlis": "Darülelhan",
+     "dogruSolda": false,
+     "tabela": "Darülbedayi",
+     "aciklama": "Darülbedayi tiyatro okulu ve topluluğudur.",
+     "yanlisNeden": "Darülelhan musiki okuludur."
+    },
+    {
+     "id": "r3",
+     "olay": "Musiki okulu olarak açılan kurum hangisidir?",
+     "soru": "",
+     "dogru": "Darülelhan (1917)",
+     "yanlis": "Darülbedayi",
+     "dogruSolda": true,
+     "tabela": "Darülelhan (1917)",
+     "aciklama": "Darülelhan musiki okuludur.",
+     "yanlisNeden": "Darülbedayi tiyatrodur."
+    },
+    {
+     "id": "r4",
+     "olay": "Kur'an okuma ve hafızlık eğitimi veren medrese hangisidir?",
+     "soru": "",
+     "dogru": "Darülkurra",
+     "yanlis": "Darülhadis",
+     "dogruSolda": false,
+     "tabela": "Darülkurra",
+     "aciklama": "Darülkurra Kur'an okuma eğitimidir.",
+     "yanlisNeden": "Darülhadis hadis ilmidir."
+    },
+    {
+     "id": "r5",
+     "olay": "Hadis ilminin okutulduğu medrese hangisidir?",
+     "soru": "",
+     "dogru": "Darülhadis",
+     "yanlis": "Darülkurra",
+     "dogruSolda": true,
+     "tabela": "Darülhadis",
+     "aciklama": "Darülhadis hadis medresesidir.",
+     "yanlisNeden": "Darülkurra Kur'an okumadır."
+    },
+    {
+     "id": "r6",
+     "olay": "Kimsesizler ve düşkünler için açılan yurt hangisidir?",
+     "soru": "",
+     "dogru": "Darülaceze (1895)",
+     "yanlis": "Darüşşafaka",
+     "dogruSolda": false,
+     "tabela": "Darülaceze (1895)",
+     "aciklama": "Darülaceze düşkünler yurdudur.",
+     "yanlisNeden": "Darüşşafaka yetimler için okuldur."
+    },
+    {
+     "id": "r7",
+     "olay": "Hangisi bir eğitim kurumu değildir?",
+     "soru": "",
+     "dogru": "Darülharb",
+     "yanlis": "Darülfünun",
+     "dogruSolda": true,
+     "tabela": "Darülharb",
+     "aciklama": "Darülharb gayrimüslim yönetimindeki ülke anlamında bir terimdir.",
+     "yanlisNeden": "Darülfünun üniversitedir."
+    },
+    {
+     "id": "r8",
+     "olay": "Darülfünun hangi yılda İstanbul Üniversitesi'ne dönüştü?",
+     "soru": "",
+     "dogru": "1933",
+     "yanlis": "1900",
+     "dogruSolda": false,
+     "tabela": "1933",
+     "aciklama": "1933 Üniversite Reformu ile İstanbul Üniversitesi oldu.",
+     "yanlisNeden": "1900 Darülfünun-ı Şahane'nin açılışıdır."
+    }
+   ]
+  },
+  {
+   "id": "cumhuriyet",
+   "ad": "Cumhuriyet dönemi yolu",
+   "alt": "1921'den 2024'e",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "c1",
+     "olay": "Tevhid-i Tedrisat hangi yılda kabul edildi?",
+     "soru": "",
+     "dogru": "1924",
+     "yanlis": "1926",
+     "dogruSolda": false,
+     "tabela": "1924",
+     "aciklama": "Tevhid-i Tedrisat 1924'tedir.",
+     "yanlisNeden": "1926 Maarif Teşkilatı Kanunudur.",
+     "anlat": [
+      "• **1921:** **Maarif Kongresi** (Sakarya öncesi)\n• **1924:** **Tevhid-i Tedrisat**; **John Dewey raporu**\n• **1926:** **Maarif Teşkilatı Kanunu**; Talim ve Terbiye Dairesi\n• **1928-1929:** **Harf İnkılabı**, **Millet Mektepleri**\n• **1933:** **Üniversite Reformu** (İstanbul Üniversitesi)\n• **1937:** köy eğitmen kursları (**Saffet Arıkan**)\n• **1939:** **I. Millî Eğitim Şûrası**",
+      "• **1940:** **Köy Enstitüleri** (Hasan Âli Yücel, **İsmail Hakkı Tonguç**); **1954**'te kapatıldı\n• **1973:** **1739 sayılı Millî Eğitim Temel Kanunu**\n• **1997:** **kesintisiz 8 yıllık** zorunlu ilköğretim\n• **2012:** **12 yıllık kesintili** zorunlu eğitim (**4+4+4**)\n• **2024:** **Türkiye Yüzyılı Maarif Modeli** programları"
+     ]
+    },
+    {
+     "id": "c2",
+     "olay": "Türkiye'ye gelip eğitim raporu hazırlayan Amerikalı eğitimci kimdir, hangi yıl?",
+     "soru": "",
+     "dogru": "John Dewey, 1924",
+     "yanlis": "John Dewey, 1933",
+     "dogruSolda": true,
+     "tabela": "John Dewey, 1924",
+     "aciklama": "Dewey raporu 1924'tedir.",
+     "yanlisNeden": "1933 Üniversite Reformudur."
+    },
+    {
+     "id": "c3",
+     "olay": "Maarif Teşkilatı Kanunu ve Talim ve Terbiye Dairesi hangi yıla aittir?",
+     "soru": "",
+     "dogru": "1926",
+     "yanlis": "1924",
+     "dogruSolda": false,
+     "tabela": "1926",
+     "aciklama": "Maarif Teşkilatı Kanunu 1926'dadır.",
+     "yanlisNeden": "1924 Tevhid-i Tedrisattır."
+    },
+    {
+     "id": "c4",
+     "olay": "Okuma yazma bilmeyen yetişkinleri eğitmek için açılan okullar hangisidir?",
+     "soru": "",
+     "dogru": "Millet Mektepleri (1928-1929)",
+     "yanlis": "Köy Enstitüleri",
+     "dogruSolda": true,
+     "tabela": "Millet Mektepleri",
+     "aciklama": "Millet Mektepleri Harf İnkılabıyla açıldı.",
+     "yanlisNeden": "Köy Enstitüleri 1940'ta öğretmen yetiştirdi."
+    },
+    {
+     "id": "c5",
+     "olay": "Köy eğitmen kursları kimin döneminde başladı?",
+     "soru": "",
+     "dogru": "Saffet Arıkan (1937)",
+     "yanlis": "Hasan Âli Yücel",
+     "dogruSolda": false,
+     "tabela": "Saffet Arıkan (1937)",
+     "aciklama": "Eğitmen kursları 1937'de Saffet Arıkan dönemindedir.",
+     "yanlisNeden": "Yücel Köy Enstitülerini kurdu."
+    },
+    {
+     "id": "c6",
+     "olay": "I. Millî Eğitim Şûrası hangi yılda toplandı?",
      "soru": "",
      "dogru": "1939",
      "yanlis": "1921",
      "dogruSolda": true,
      "tabela": "1939",
-     "aciklama": "1921 Maarif Kongresi ile karıştırılır; Birinci Millî Eğitim Şûrası 1939'da toplandı.",
-     "yanlisNeden": "Benzer toplantı: 1921 Maarif Kongresi'dir."
+     "aciklama": "Birinci Şûra 1939'dadır.",
+     "yanlisNeden": "1921 Maarif Kongresidir."
     },
     {
-     "id": "q25",
-     "olay": "Köy eğitmen kursları ile ilişkilendirilen isim hangisidir?",
+     "id": "c7",
+     "olay": "Köy Enstitüleri hangi yılda kuruldu, hangi yılda kapatıldı?",
      "soru": "",
-     "dogru": "Saffet Arıkan",
-     "yanlis": "Mustafa Necati",
-     "dogruSolda": true,
-     "tabela": "Saffet Arıkan",
-     "aciklama": "Köy eğitmen kursları 1937'de Saffet Arıkan dönemindedir."
+     "dogru": "1940, 1954",
+     "yanlis": "1932, 1951",
+     "dogruSolda": false,
+     "tabela": "1940, 1954",
+     "aciklama": "Köy Enstitüleri 1940'ta kuruldu, 1954'te kapatıldı.",
+     "yanlisNeden": "1932-1951 Halkevlerinin yıllarıdır."
     },
     {
-     "id": "q06",
-     "olay": "Köy Enstitüleri'nin kurulmasında öncü olan isimler hangisinde birlikte verilmiştir?",
+     "id": "c8",
+     "olay": "1739 sayılı Millî Eğitim Temel Kanunu hangi yıla aittir?",
      "soru": "",
-     "dogru": "Hasan Âli Yücel - İsmail Hakkı Tonguç",
-     "yanlis": "Mustafa Necati - Vasıf Çınar",
+     "dogru": "1973",
+     "yanlis": "1997",
      "dogruSolda": true,
-     "tabela": "Cumhuriyet Döneminde Eğitim",
-     "aciklama": "Köy Enstitüleri 1940'ta Maarif Vekili Hasan Âli Yücel ve İsmail Hakkı Tonguç öncülüğünde kuruldu.",
-     "yanlisNeden": "Mustafa Necati ve Vasıf Çınar 1920'lerin Maarif Vekilleridir.",
-     "anlat": [
-      "**Cumhuriyet Döneminde Eğitim**\n\n• **1940**: **Köy Enstitüleri** (Hasan Âli Yücel, **İsmail Hakkı Tonguç**); 1954'te kapatıldı\n• **1973**: **1739 sayılı Millî Eğitim Temel Kanunu**\n• **1997**: **Kesintisiz 8 yıllık zorunlu ilköğretim**\n• **2012**: **12 yıllık kesintili zorunlu eğitim (4+4+4)**\n• **2024**: **Türkiye Yüzyılı Maarif Modeli** programları uygulamaya girdi"
-     ]
+     "tabela": "1973",
+     "aciklama": "1739 sayılı Kanun 1973'tedir.",
+     "yanlisNeden": "1997 8 yıllık zorunlu eğitimdir."
     },
     {
-     "id": "q08",
-     "olay": "Cumhuriyetin ilk yıllarında köylerdeki öğretmen açığını kapatmak için askerliğini çavuş olarak yapmış köylü gençler kısa bir eğitimden geçirilerek köylerde öğretmenlik yapmıştır.",
-     "soru": "Bu uygulama hangisidir?",
-     "dogru": "Köy eğitmenleri",
-     "yanlis": "Köy Enstitüleri",
-     "dogruSolda": true,
-     "tabela": "Köy eğitmenleri",
-     "aciklama": "Köy eğitmenleri uygulaması 1936'da başladı; Köy Enstitüleri'nin öncülüdür.",
-     "yanlisNeden": "Köy Enstitüleri 1940'ta kuruldu."
-    },
-    {
-     "id": "q10",
-     "olay": "Türk eğitim sisteminde sekiz yıllık kesintisiz zorunlu eğitime aşağıdaki yıllardan hangisinde geçilmiştir?",
+     "id": "c9",
+     "olay": "Kesintisiz 8 yıllık zorunlu ilköğretim hangi yılda başladı?",
      "soru": "",
      "dogru": "1997",
-     "yanlis": "1973",
-     "dogruSolda": true,
+     "yanlis": "2012",
+     "dogruSolda": false,
      "tabela": "1997",
-     "aciklama": "Sekiz yıllık kesintisiz zorunlu eğitim 1997'de getirildi; 4+4+4 sistemi 2012'dedir.",
-     "yanlisNeden": "1973 1739 sayılı Kanun'un yılıdır."
+     "aciklama": "8 yıllık kesintisiz eğitim 1997'dedir.",
+     "yanlisNeden": "2012 4+4+4'tür."
     },
     {
-     "id": "q17",
-     "olay": "Türk eğitim sisteminde 12 yıllık kesintili zorunlu eğitime aşağıdaki yıllardan hangisinde geçilmiştir?",
+     "id": "c10",
+     "olay": "12 yıllık kesintili zorunlu eğitim (4+4+4) hangi yılda başladı?",
      "soru": "",
      "dogru": "2012",
      "yanlis": "1997",
-     "dogruSolda": true,
+     "dogruSolda": false,
      "tabela": "2012",
-     "aciklama": "1997'de 8 yıllık kesintisiz zorunlu eğitime geçildi; 4+4+4 sistemi 2012'de geldi.",
-     "yanlisNeden": "Önceki reform: 1997'de 8 yıllık kesintisiz eğitime geçildi."
-    }
-   ]
-  },
-  {
-   "id": "y4",
-   "ad": "4. Cumhuriyet Döneminde Eğitim (2)",
-   "alt": "Halkevleri, İmam Hatip Okulları ve YÖK",
-   "varis": "Okul",
-   "duraklar": [
+     "aciklama": "4+4+4 2012'dedir.",
+     "yanlisNeden": "1997 kesintisiz 8 yıldır."
+    },
     {
-     "id": "q20",
-     "olay": "Türkiye'de kesintisiz 8 yıllık zorunlu ilköğretime aşağıdaki yıllardan hangisinde geçilmiştir?",
+     "id": "c11",
+     "olay": "1933'te ne yapıldı?",
      "soru": "",
-     "dogru": "1997",
-     "yanlis": "2004",
+     "dogru": "Üniversite Reformu: Darülfünun kapatılıp İstanbul Üniversitesi kuruldu",
+     "yanlis": "YÖK kuruldu",
      "dogruSolda": true,
-     "tabela": "1997",
-     "aciklama": "1997 kesintisiz 8 yıl, 2012 kesintili 12 yıldır (4+4+4)."
+     "tabela": "Üniversite Reformu",
+     "aciklama": "1933 Üniversite Reformudur.",
+     "yanlisNeden": "YÖK 1981'de kuruldu."
     },
     {
-     "id": "q21",
-     "olay": "I. I. Millî Eğitim Şûrası 1939'da toplanmıştır.\nII. 1739 sayılı Millî Eğitim Temel Kanunu 1973'te çıkarılmıştır.\nIII. Köy Enstitüleri 1954'te kurulmuştur.",
-     "soru": "Cumhuriyet dönemi eğitim gelişmeleriyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "I ve III",
-     "dogruSolda": true,
-     "tabela": "Cumhuriyet Döneminde Eğitim",
-     "aciklama": "Köy Enstitüleri 1940'ta kuruldu, 1954'te kapatıldı."
-    },
-    {
-     "id": "q19",
-     "olay": "Köy Enstitülerinin fikir babası olarak bilinen eğitimci hangisidir?",
+     "id": "c12",
+     "olay": "Köy Enstitülerinin fikir babası kimdir?",
      "soru": "",
      "dogru": "İsmail Hakkı Tonguç",
-     "yanlis": "Hasan Âli Yücel",
-     "dogruSolda": true,
-     "tabela": "İsmail Hakkı Tonguç",
-     "aciklama": "Fikir babası Tonguç, kurucu bakan Hasan Âli Yücel'dir.",
-     "anlat": [
-      "**Cumhuriyet Döneminde Eğitim**\n\n**Önemli eğitimciler ve bakanlar** **Hasan Âli Yücel:** Köy Enstitüleri, Tercüme Bürosu (dünya klasikleri), **en uzun süre görev yapan millî eğitim bakanlarından**. **İsmail Hakkı Tonguç:** Köy Enstitülerinin fikir babası. **Mustafa Necati:** Harf İnkılabı döneminin Maarif Vekili. **Satı Bey, İsmail Hakkı Baltacıoğlu:** Osmanlı'nın son dönemi ve Cumhuriyet'in ilk yıllarında eğitim düşünürleri."
-     ]
-    },
-    {
-     "id": "q26",
-     "olay": "Halkevleri hangi yıl açılmıştır?",
-     "soru": "",
-     "dogru": "1932",
-     "yanlis": "1928",
+     "yanlis": "Mustafa Necati",
      "dogruSolda": false,
-     "tabela": "1932",
-     "aciklama": "Halkevleri 19 Şubat 1932'de Cumhuriyet Halk Fırkasına bağlı olarak açıldı; 1951'de kapatıldı.",
-     "yanlisNeden": "1928 harf devrimi ve Millet Mektepleri yılıdır.",
+     "tabela": "İsmail Hakkı Tonguç",
+     "aciklama": "Fikir babası Tonguç'tur.",
+     "yanlisNeden": "Mustafa Necati Harf İnkılabı dönemi bakanıdır.",
      "anlat": [
-      "**Halkevleri, İmam Hatip Okulları ve YÖK**\n\n**Halkevleri ve Halkodaları:**\n• **Türk Ocakları**'nın 1931'de kapatılmasının ardından **19 Şubat 1932**'de **Cumhuriyet Halk Fırkası**na bağlı olarak açıldı.\n• Amaç: halkı eğitmek, inkılapları halka benimsetmek, millî kültürü yaymak. **Dokuz şube** vardı (dil-edebiyat, güzel sanatlar, temsil, spor, sosyal yardım, halk dershaneleri ve kurslar, kütüphane ve yayın, köycülük, tarih ve müze)."
+      "**Önemli eğitimciler ve bakanlar:**\n• **Hasan Âli Yücel:** Köy Enstitüleri, **Tercüme Bürosu** (dünya klasikleri); **en uzun süre görev yapan** millî eğitim bakanlarından\n• **İsmail Hakkı Tonguç:** Köy Enstitülerinin **fikir babası**\n• **Mustafa Necati:** **Harf İnkılabı** döneminin Maarif Vekili\n• **Satı Bey, İsmail Hakkı Baltacıoğlu:** Osmanlı'nın son dönemi ve Cumhuriyet'in ilk yıllarında eğitim düşünürleri"
      ]
     },
     {
-     "id": "q29",
-     "olay": "İmam hatip okullarının Cumhuriyet döneminde yeniden açılması hangi yıl gerçekleşmiştir?",
+     "id": "c13",
+     "olay": "Dünya klasiklerini Türkçeye kazandıran Tercüme Bürosu'nu kuran bakan kimdir?",
      "soru": "",
-     "dogru": "1951",
-     "yanlis": "1930",
+     "dogru": "Hasan Âli Yücel",
+     "yanlis": "Saffet Arıkan",
      "dogruSolda": true,
-     "tabela": "1951",
-     "aciklama": "1924'te açılan İmam ve Hatip Mektepleri 1930'da kapanmış; İmam Hatip Okulları 1951'de yedi ilde yeniden açılmıştır.",
-     "anlat": [
-      "**Halkevleri, İmam Hatip Okulları ve YÖK**\n\n• Küçük yerleşim yerleri ve köyler için **1940**'tan itibaren **Halkodaları** açıldı.\n• **1951**'de kapatıldı.\n**İmam hatip okulları:**\n• **1924** Tevhid-i Tedrisat ile medreseler kapatıldı; din görevlisi yetiştirmek için **İmam ve Hatip Mektepleri** açıldı. Öğrenci azlığı nedeniyle **1930**'da kapandı.\n• **1951**'de yedi ilde **İmam Hatip Okulları** yeniden açıldı."
-     ]
+     "tabela": "Hasan Âli Yücel",
+     "aciklama": "Tercüme Bürosu Hasan Âli Yücel'indir.",
+     "yanlisNeden": "Saffet Arıkan eğitmen kurslarını başlattı."
     },
     {
-     "id": "q30",
-     "olay": "Köy ve küçük yerleşim yerlerinde Halkevlerinin işlevini sürdürmek amacıyla 1940'tan itibaren açılan kurumlar hangisidir?",
+     "id": "c14",
+     "olay": "Harf İnkılabı döneminin Maarif Vekili kimdir?",
      "soru": "",
-     "dogru": "Halkodaları",
-     "yanlis": "Türk Ocakları",
-     "dogruSolda": true,
-     "tabela": "Halkodaları",
-     "aciklama": "Halkodaları 1940'tan itibaren köy ve küçük yerleşimlerde Halkevlerinin işlevini sürdürmek için açıldı."
+     "dogru": "Mustafa Necati",
+     "yanlis": "Hasan Âli Yücel",
+     "dogruSolda": false,
+     "tabela": "Mustafa Necati",
+     "aciklama": "Harf İnkılabı döneminin bakanı Mustafa Necati'dir.",
+     "yanlisNeden": "Yücel 1940'ların bakanıdır."
     },
     {
-     "id": "q27",
-     "olay": "Yükseköğretim Kurulu (YÖK) aşağıdaki kanunlardan hangisiyle kurulmuştur?",
+     "id": "c15",
+     "olay": "Osmanlı'nın son dönemi ve Cumhuriyet'in ilk yıllarının eğitim düşünürlerinden ikisi kimdir?",
      "soru": "",
-     "dogru": "2547 sayılı Yükseköğretim Kanunu",
-     "yanlis": "2252 sayılı Darülfünun Kanunu",
+     "dogru": "Satı Bey ve İsmail Hakkı Baltacıoğlu",
+     "yanlis": "John Dewey ve Saffet Arıkan",
      "dogruSolda": true,
-     "tabela": "Halkevleri, İmam Hatip",
-     "aciklama": "YÖK 6 Kasım 1981 tarihli 2547 sayılı Yükseköğretim Kanunu ile kuruldu.",
-     "yanlisNeden": "2252 Darülfünun'un kaldırılmasıyla ilgili 1933 kanunudur.",
-     "anlat": [
-      "**Halkevleri, İmam Hatip Okulları ve YÖK**\n\n• **1973** tarihli 1739 sayılı Kanun ile **imam-hatip liseleri** meslekî ve teknik ortaöğretim kurumu olarak tanımlandı.\n• **2012** düzenlemesiyle (4+4+4) **imam hatip ortaokulları** açıldı.\n**Yükseköğretim Kurulu (YÖK):**\n• **6 Kasım 1981** tarihli **2547 sayılı Yükseköğretim Kanunu** ile kuruldu.\n• 1982 Anayasası (md. 131) YÖK'ü Anayasal kurum olarak düzenledi."
-     ]
+     "tabela": "Satı Bey ve İsmail Hakkı",
+     "aciklama": "Satı Bey ve Baltacıoğlu eğitim düşünürleridir.",
+     "yanlisNeden": "Dewey yabancı bir eğitimcidir."
     }
    ]
   },
   {
-   "id": "y5",
-   "ad": "5. Halkevleri, İmam Hatip Okulları ve YÖK",
-   "alt": "Islahat Okulları ve \"Dâr\" ile Başlayan Kurumlar",
+   "id": "halkevi",
+   "ad": "Halkevleri, imam hatip, YÖK yolu",
+   "alt": "Üç kurum",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q15",
-     "olay": "Köy çocuklarından öğretmen ve köye yararlı meslek elemanları yetiştirmek amacıyla kurulan Köy Enstitüleri aşağıdaki yıllardan hangisinde açılmıştır?",
+     "id": "h1",
+     "olay": "Halkevleri hangi tarihte açıldı?",
      "soru": "",
-     "dogru": "1940",
-     "yanlis": "1937",
-     "dogruSolda": false,
-     "tabela": "1940",
-     "aciklama": "1937 köy eğitmen kurslarının, 1954 enstitülerin kapatılışının yılıdır; Köy Enstitüleri 1940'ta açıldı.",
-     "yanlisNeden": "Öncül olay: 1937 köy eğitmen kurslarının yılıdır.",
-     "anlat": [
-      "**Halkevleri, İmam Hatip Okulları ve YÖK**\n\n• Yükseköğretim kurumlarının planlanması, düzenlenmesi, yönetimi ve denetiminden sorumludur.\nSakın düşme: **1933** üniversite reformudur (Darülfünun kapatılıp İstanbul Üniversitesi kuruldu); **1981** YÖK'ün kuruluşudur. **Halkevleri 1932**'de açıldı, **Köy Enstitüleri 1940**'ta kuruldu; ikisi aynı şey değildir."
-     ]
-    },
-    {
-     "id": "q28",
-     "olay": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Yükseköğretim Kurulu – 1933",
-     "yanlis": "Üniversite Reformu – 1933",
-     "dogruSolda": false,
-     "tabela": "Yükseköğretim Kurulu – 1933",
-     "aciklama": "1933 üniversite reformudur; YÖK 1981'de kurulmuştur.",
-     "yanlisNeden": "Doğru eşleştirme: Üniversite reformu 1933."
-    },
-    {
-     "id": "q09",
-     "olay": "Osmanlı Devleti'nde sıbyan mekteplerinin üzerinde yer alan ve ortaöğretim düzeyinde eğitim veren rüştiyeler aşağıdaki padişahlardan hangisinin döneminde açılmıştır?",
-     "soru": "",
-     "dogru": "II. Mahmut",
-     "yanlis": "III. Selim",
-     "dogruSolda": false,
-     "tabela": "II. Mahmut",
-     "aciklama": "Rüştiyeler II. Mahmut döneminde, 1838-39'da açıldı.",
-     "yanlisNeden": "III. Selim Nizam-ı Cedid dönemidir.",
-     "anlat": [
-      "**Halkevleri, İmam Hatip Okulları ve YÖK**\n\n**II. Mahmut dönemi:** **1824**'te İstanbul'da ilköğretimi zorunlu kılan ferman yayımlandı. Ortaöğretim düzeyinde eğitim veren **rüştiyeler** de II. Mahmut döneminde (1838-1839) açıldı."
-     ]
-    },
-    {
-     "id": "q12",
-     "olay": "İstanbul'da ilköğretimi zorunlu kılan 1824 tarihli fermanı yayımlayan padişah hangisidir?",
-     "soru": "",
-     "dogru": "II. Mahmut",
-     "yanlis": "III. Selim",
-     "dogruSolda": false,
-     "tabela": "II. Mahmut",
-     "aciklama": "II. Mahmut 1824'te İstanbul'da ilköğretimi zorunlu kılan fermanı yayımladı.",
-     "yanlisNeden": "III. Selim böyle bir ferman yayımlamadı."
-    },
-    {
-     "id": "q31",
-     "olay": "Aşağıdaki eğitim kurumlarından hangisi Tanzimat Dönemi'nde açılmıştır?",
-     "soru": "",
-     "dogru": "Mekteb-i Mülkiye",
-     "yanlis": "Mekteb-i Harbiye",
+     "dogru": "19 Şubat 1932",
+     "yanlis": "17 Nisan 1940",
      "dogruSolda": true,
-     "tabela": "Mekteb-i Mülkiye",
-     "aciklama": "Mekteb-i Mülkiye 1859'da Abdülmecit döneminde, yani Tanzimat Dönemi'nde açıldı.",
-     "yanlisNeden": "Harbiye 1834'te, II. Mahmut döneminde açıldı.",
+     "tabela": "19 Şubat 1932",
+     "aciklama": "Halkevleri 19 Şubat 1932'de açıldı.",
+     "yanlisNeden": "1940 Köy Enstitülerinin kuruluşudur.",
      "anlat": [
-      "**Islahat Okulları ve \"Dâr\" ile Başlayan Kurumlar**\n\n• **Mühendishane-i Bahri-i Hümayun (1773)**: III. Mustafa; **deniz** (bahrî) subayı ve mühendis\n• **Mühendishane-i Berri-i Hümayun (1795)**: **III. Selim**; **kara** (berrî) mühendis ve topçu; bugünkü İTÜ'nün temeli\n• **Tıbhane-i Âmire (1827)**: **II. Mahmut**; Batı tarzında **hekim** yetiştirme; modern tıp eğitiminin başlangıcı\n• **Mekteb-i Harbiye (1834)**: **II. Mahmut**; Batı tarzı **subay**",
-      "**Islahat Okulları ve \"Dâr\" ile Başlayan Kurumlar**\n\n• **Mekteb-i Mülkiye (1859)**: **Abdülmecit** (Tanzimat); **kaymakam, mal müdürü** gibi sivil yönetici; bugünkü Siyasal Bilgiler Fakültesi'nin temeli\nSakın düşme: **Bahrî deniz, berrî kara.** Tanzimat dönemi (1839-1876) okulu sorulursa listedekilerden yalnız **Mülkiye** o döneme girer.\n• **Darülfünun**: Üniversite; 1933'te İstanbul Üniversitesi oldu\n• **Darülmuallimin / Darülmuallimat**: Erkek / kız öğretmen okulu"
+      "**Halkevleri:**\n• **Türk Ocakları**'nın 1931'de kapatılmasının ardından **19 Şubat 1932**'de **Cumhuriyet Halk Fırkası**na bağlı açıldı.\n• Amaç: halkı eğitmek, inkılapları benimsetmek, millî kültürü yaymak. **Dokuz şube** vardı.\n• Köyler ve küçük yerler için **1940**'tan itibaren **Halkodaları**.\n• **1951**'de kapatıldı."
      ]
     },
     {
-     "id": "q32",
-     "olay": "Aşağıdaki kurum - işlev eşleştirmelerinden hangisi yanlıştır?",
+     "id": "h2",
+     "olay": "Halkevleri hangi kurumun kapatılmasından sonra açıldı?",
      "soru": "",
-     "dogru": "Darülharb - Askerî okul",
-     "yanlis": "Darülbedayi - Tiyatro",
+     "dogru": "Türk Ocakları",
+     "yanlis": "Köy Enstitüleri",
+     "dogruSolda": false,
+     "tabela": "Türk Ocakları",
+     "aciklama": "Türk Ocakları 1931'de kapatıldı, yerine Halkevleri açıldı.",
+     "yanlisNeden": "Köy Enstitüleri 1940'ta açıldı."
+    },
+    {
+     "id": "h3",
+     "olay": "Halkevleri hangi partiye bağlıydı?",
+     "soru": "",
+     "dogru": "Cumhuriyet Halk Fırkası",
+     "yanlis": "Serbest Cumhuriyet Fırkası",
      "dogruSolda": true,
-     "tabela": "Darülharb - Askerî okul",
-     "aciklama": "Darülharb bir okul değildir; gayrimüslim yönetimindeki ülkeler için kullanılan bir terimdir.",
-     "yanlisNeden": "Darülbedayi tiyatro kurumudur; bugünkü İstanbul Şehir Tiyatroları'nın ilk adıdır.",
+     "tabela": "Cumhuriyet Halk Fırkası",
+     "aciklama": "Halkevleri CHF'ye bağlıydı.",
+     "yanlisNeden": "Serbest Fırka 1930'da kısa süre yaşadı."
+    },
+    {
+     "id": "h4",
+     "olay": "Halkevlerinin kaç şubesi vardı?",
+     "soru": "",
+     "dogru": "Dokuz",
+     "yanlis": "Beş",
+     "dogruSolda": false,
+     "tabela": "Dokuz",
+     "aciklama": "Halkevlerinin dokuz şubesi vardı.",
+     "yanlisNeden": "Beş yanlıştır."
+    },
+    {
+     "id": "h5",
+     "olay": "Köyler ve küçük yerleşim yerleri için açılan kurum hangisidir?",
+     "soru": "",
+     "dogru": "Halkodaları (1940)",
+     "yanlis": "Millet Mektepleri",
+     "dogruSolda": true,
+     "tabela": "Halkodaları (1940)",
+     "aciklama": "Halkodaları küçük yerler içindir.",
+     "yanlisNeden": "Millet Mektepleri okuma yazma kurslarıdır."
+    },
+    {
+     "id": "h6",
+     "olay": "Halkevleri hangi yılda kapatıldı?",
+     "soru": "",
+     "dogru": "1951",
+     "yanlis": "1954",
+     "dogruSolda": false,
+     "tabela": "1951",
+     "aciklama": "Halkevleri 1951'de kapatıldı.",
+     "yanlisNeden": "1954 Köy Enstitülerinin kapanışıdır."
+    },
+    {
+     "id": "h7",
+     "olay": "İlk İmam ve Hatip Mektepleri hangi yılda kapandı?",
+     "soru": "",
+     "dogru": "1930",
+     "yanlis": "1951",
+     "dogruSolda": true,
+     "tabela": "1930",
+     "aciklama": "Öğrenci azlığından 1930'da kapandı.",
+     "yanlisNeden": "1951 yeniden açılış yılıdır.",
      "anlat": [
-      "**Islahat Okulları ve \"Dâr\" ile Başlayan Kurumlar**\n\n• **Darüşşafaka (1873)**: Yetim ve öksüz çocuklar için okul\n• **Darülbedayi (1914)**: Tiyatro okulu ve topluluğu; bugünkü **İstanbul Şehir Tiyatroları**'nın ilk adı\n• **Darülelhan (1917)**: Musiki okulu\n• **Darülkurra**: Kur'an okuma ve hafızlık eğitimi verilen medrese\n• **Darülhadis**: Hadis ilminin okutulduğu medrese\n• **Darülaceze (1895)**: Kimsesizler ve düşkünler yurdu",
-      "**Islahat Okulları ve \"Dâr\" ile Başlayan Kurumlar**\n\n• **Darülharb**: Eğitim kurumu değil; **gayrimüslim yönetimindeki ülke** için kullanılan terim"
+      "**İmam hatip okulları:**\n• **1924:** medreseler kapatıldı, **İmam ve Hatip Mektepleri** açıldı; öğrenci azlığından **1930**'da kapandı.\n• **1951:** yedi ilde **İmam Hatip Okulları** yeniden açıldı.\n• **1973:** 1739 ile **imam-hatip liseleri** meslekî ve teknik ortaöğretim kurumu.\n• **2012:** **imam hatip ortaokulları**.\n\n**YÖK:** **6 Kasım 1981** tarihli **2547 sayılı Yükseköğretim Kanunu** ile kuruldu; **1982 Anayasası md. 131** Anayasal kurum yaptı. Yükseköğretimin planlanması, düzenlenmesi, yönetimi ve denetiminden sorumlu."
      ]
+    },
+    {
+     "id": "h8",
+     "olay": "İmam Hatip Okulları hangi yılda yeniden açıldı?",
+     "soru": "",
+     "dogru": "1951",
+     "yanlis": "1973",
+     "dogruSolda": false,
+     "tabela": "1951",
+     "aciklama": "1951'de yedi ilde yeniden açıldı.",
+     "yanlisNeden": "1973 lise olarak tanımlandığı yıldır."
+    },
+    {
+     "id": "h9",
+     "olay": "İmam hatip ortaokulları hangi düzenlemeyle açıldı?",
+     "soru": "",
+     "dogru": "2012 (4+4+4)",
+     "yanlis": "1997 (8 yıl)",
+     "dogruSolda": true,
+     "tabela": "2012 (4+4+4)",
+     "aciklama": "İmam hatip ortaokulları 2012'de açıldı.",
+     "yanlisNeden": "1997'de ortaokul kısmı kapanmıştı."
+    },
+    {
+     "id": "h10",
+     "olay": "YÖK hangi kanunla, hangi tarihte kuruldu?",
+     "soru": "",
+     "dogru": "2547 sayılı Kanun, 6 Kasım 1981",
+     "yanlis": "1739 sayılı Kanun, 1973",
+     "dogruSolda": true,
+     "tabela": "2547 sayılı Kanun, 6 Kasım",
+     "aciklama": "YÖK 6 Kasım 1981'de 2547 sayılı Kanunla kuruldu.",
+     "yanlisNeden": "1739 Millî Eğitim Temel Kanunudur."
+    },
+    {
+     "id": "h11",
+     "olay": "YÖK'ü Anayasal kurum olarak düzenleyen madde hangisidir?",
+     "soru": "",
+     "dogru": "1982 Anayasası md. 131",
+     "yanlis": "1961 Anayasası md. 120",
+     "dogruSolda": false,
+     "tabela": "1982 Anayasası md. 131",
+     "aciklama": "YÖK 1982 Anayasası md. 131'dedir.",
+     "yanlisNeden": "1961 Anayasası YÖK'ü düzenlemedi."
+    },
+    {
+     "id": "h12",
+     "olay": "1924'te medreseler kapatılınca din görevlisi yetiştirmek için ne açıldı?",
+     "soru": "",
+     "dogru": "İmam ve Hatip Mektepleri",
+     "yanlis": "Darülhadis",
+     "dogruSolda": true,
+     "tabela": "İmam ve Hatip Mektepleri",
+     "aciklama": "1924'te İmam ve Hatip Mektepleri açıldı.",
+     "yanlisNeden": "Darülhadis Osmanlı medresesidir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Halkevleri ile Köy Enstitüleri aynı kurum mudur?",
+   "soru": "",
+   "dogru": "Hayır; Halkevleri 1932, Köy Enstitüleri 1940",
+   "yanlis": "Evet",
+   "dogruSolda": false,
+   "tabela": "Hayır; Halkevleri 1932, Köy",
+   "aciklama": "İki ayrı kurumdur.",
+   "yanlisNeden": "Halkevleri halk eğitimi, Köy Enstitüleri öğretmen yetiştirmedir."
+  },
+  {
+   "id": "e2",
+   "olay": "Sıralama: Tıbhane, Harbiye, Rüştiye. Doğru yıl sırası hangisidir?",
+   "soru": "",
+   "dogru": "1827, 1834, 1838",
+   "yanlis": "1834, 1827, 1838",
+   "dogruSolda": true,
+   "tabela": "1827, 1834, 1838",
+   "aciklama": "Tıbhane 1827, Harbiye 1834, Rüştiye 1838.",
+   "yanlisNeden": "Harbiye Tıbhane'den sonradır."
+  },
+  {
+   "id": "e3",
+   "olay": "Tanzimat döneminde hangisi açılmadı?",
+   "soru": "",
+   "dogru": "Mühendishane-i Berri-i Hümayun",
+   "yanlis": "Darülmuallimin",
+   "dogruSolda": false,
+   "tabela": "Mühendishane-i Berri-i",
+   "aciklama": "Berrî Mühendishane 1795'tedir, Tanzimat'tan öncedir.",
+   "yanlisNeden": "Darülmuallimin 1848'de, Tanzimat'tadır."
+  },
+  {
+   "id": "e4",
+   "olay": "1981 ile 1933'ü karıştırmamak için hangisi doğrudur?",
+   "soru": "",
+   "dogru": "1933 Üniversite Reformu, 1981 YÖK",
+   "yanlis": "1933 YÖK, 1981 Üniversite Reformu",
+   "dogruSolda": true,
+   "tabela": "1933 Üniversite Reformu",
+   "aciklama": "1933 reform, 1981 YÖK'tür.",
+   "yanlisNeden": "Tersi yanlıştır."
+  },
+  {
+   "id": "e5",
+   "olay": "Hasan Âli Yücel hangi kurumla anılır?",
+   "soru": "",
+   "dogru": "Köy Enstitüleri ve Tercüme Bürosu",
+   "yanlis": "Halkevleri",
+   "dogruSolda": false,
+   "tabela": "Köy Enstitüleri ve Tercüme",
+   "aciklama": "Yücel Köy Enstitüleri ve Tercüme Bürosu'yla anılır.",
+   "yanlisNeden": "Halkevleri CHF'ye bağlı açıldı."
+  },
+  {
+   "id": "e6",
+   "olay": "Galatasaray Lisesi'nin kökeni hangi okuldur?",
+   "soru": "",
+   "dogru": "Mekteb-i Sultani",
+   "yanlis": "Mekteb-i Mülkiye",
+   "dogruSolda": true,
+   "tabela": "Mekteb-i Sultani",
+   "aciklama": "Galatasaray Mekteb-i Sultanisidir (1868).",
+   "yanlisNeden": "Mülkiye sivil yönetici okuludur."
+  },
+  {
+   "id": "e7",
+   "olay": "Darülbedayi hangi alanda kurulmuştur?",
+   "soru": "",
+   "dogru": "Tiyatro",
+   "yanlis": "Musiki",
+   "dogruSolda": false,
+   "tabela": "Tiyatro",
+   "aciklama": "Darülbedayi tiyatrodur.",
+   "yanlisNeden": "Musiki Darülelhan'dır."
+  },
+  {
+   "id": "e8",
+   "olay": "Bir soruda \"berrî\" ifadesi geçiyorsa hangi anlamdadır?",
+   "soru": "",
+   "dogru": "Kara",
+   "yanlis": "Deniz",
+   "dogruSolda": true,
+   "tabela": "Kara",
+   "aciklama": "Berrî karadır.",
+   "yanlisNeden": "Bahrî denizdir."
+  },
+  {
+   "id": "e9",
+   "olay": "1739 sayılı Kanunla imam-hatip liseleri nasıl tanımlandı?",
+   "soru": "",
+   "dogru": "Meslekî ve teknik ortaöğretim kurumu",
+   "yanlis": "Yükseköğretim kurumu",
+   "dogruSolda": false,
+   "tabela": "Meslekî ve teknik",
+   "aciklama": "İmam-hatip liseleri meslekî ve teknik ortaöğretimdir.",
+   "yanlisNeden": "Yükseköğretim YÖK'ün alanıdır."
+  },
+  {
+   "id": "e10",
+   "olay": "Darülfünun-ı Şahane kaç yılında açıldı?",
+   "soru": "",
+   "dogru": "1900",
+   "yanlis": "1933",
+   "dogruSolda": false,
+   "tabela": "1900",
+   "aciklama": "Darülfünun-ı Şahane 1900'de açıldı.",
+   "yanlisNeden": "1933 İstanbul Üniversitesi'ne dönüşümdür."
+  }
+ ]
 }

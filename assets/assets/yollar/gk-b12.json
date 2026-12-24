@@ -1,320 +1,707 @@
 {
  "konu": "gk-b12",
  "ad": "Güncel Gelişmeler (2026)",
- "alt": "15 anlatım, 23 çatal.",
+ "alt": "Güncel bilgiler (2026): zirveler, anlaşmalar, yeni kanunlar, aile yılı, spor, uzay ve teknoloji.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Bu bölüm hakkında",
-   "alt": "Türkiye'nin ev sahipliği yaptığı iki büyük zirve, Uluslararası anlaşmalar",
+   "id": "kisa",
+   "ad": "Kısa yol: sınav yılının gündemi",
+   "alt": "Sınavdan önce son hâline bak",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "2026 yılında düzenlenen NATO Liderler Zirvesi aşağıdaki şehirlerden hangisinde yapılmıştır?",
+     "id": "k1",
+     "olay": "Güncel bilgiler sorularının çoğu nereden gelir?",
      "soru": "",
-     "dogru": "Ankara",
-     "yanlis": "Lahey",
-     "dogruSolda": true,
-     "tabela": "Ankara",
-     "aciklama": "36. NATO zirvesi 7-8 Temmuz 2026'da Ankara'da, Cumhurbaşkanlığı Külliyesi'nde yapıldı.",
-     "yanlisNeden": "Lahey 2025 zirvesine ev sahipliği yaptı.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Sınav yılının güncel gelişmeleri; sınavdan önce mutlaka son hâline bakılır.",
-      "**Bu bölüm hakkında**\n\nBu bölüm **25 Kasım 2026** itibarıyla hazırlandı ve sınava yakın yeniden güncellenecek. Güncel sorular çoğunlukla Türkiye'nin ev sahipliği yaptığı zirveler, yeni kanunlar ve uluslararası başarılardan gelir.",
-      "**Türkiye'nin ev sahipliği yaptığı iki büyük zirve**\n\n• **Tarih**: NATO Ankara Zirvesi: **7-8 Temmuz 2026**; COP31 İklim Zirvesi: **9-20 Kasım 2026**\n• **Yer**: NATO Ankara Zirvesi: **Ankara**, Cumhurbaşkanlığı Külliyesi; COP31 İklim Zirvesi: **Antalya**\n• **Ne?**: NATO Ankara Zirvesi: 36. NATO zirvesi; COP31 İklim Zirvesi: BM İklim Değişikliği Çerçeve Sözleşmesi 31. Taraflar Konferansı"
-     ]
-    },
-    {
-     "id": "q03",
-     "olay": "Birleşmiş Milletler İklim Değişikliği 31. Taraflar Konferansı (COP31) aşağıdaki şehirlerimizden hangisinde düzenlenmiştir?",
-     "soru": "",
-     "dogru": "Antalya",
-     "yanlis": "Ankara",
-     "dogruSolda": true,
-     "tabela": "Antalya",
-     "aciklama": "COP31, 9-20 Kasım 2026 tarihlerinde Antalya'da düzenlendi.",
-     "yanlisNeden": "Ankara 2026 NATO zirvesine ev sahipliği yaptı."
-    },
-    {
-     "id": "q19",
-     "olay": "Kasım 2026'da Türkiye'nin ev sahipliğinde yapılan BM İklim Değişikliği Çerçeve Sözleşmesi 31. Taraflar Konferansı'nın (COP31) yapıldığı şehir hangisidir?",
-     "soru": "",
-     "dogru": "Antalya",
-     "yanlis": "İstanbul",
+     "dogru": "Zirveler, yeni kanunlar, uluslararası başarılar",
+     "yanlis": "Yalnız tarih konuları",
      "dogruSolda": false,
-     "tabela": "Antalya",
-     "aciklama": "COP31, 9-20 Kasım 2026'da Antalya'da yapıldı; Türkiye'nin ev sahipliğindeki ilk BM iklim zirvesidir."
-    },
-    {
-     "id": "q11",
-     "olay": "Türkiye'nin ev sahipliği yaptığı COP31 İklim Zirvesi'nde müzakereleri yürüten ülke hangisidir?",
-     "soru": "",
-     "dogru": "Avustralya",
-     "yanlis": "Azerbaycan",
-     "dogruSolda": false,
-     "tabela": "Avustralya",
-     "aciklama": "COP31'e Antalya ev sahipliği yaptı ve başkanlık Türkiye'deydi; müzakereleri Avustralya yürüttü.",
-     "yanlisNeden": "Azerbaycan COP29'a (Bakü) ev sahipliği yaptı.",
+     "tabela": "Zirveler, yeni kanunlar",
+     "aciklama": "Güncel sorular zirve, kanun ve başarılardan gelir.",
+     "yanlisNeden": "Tarih konuları güncel değildir.",
      "anlat": [
-      "**Türkiye'nin ev sahipliği yaptığı iki büyük zirve**\n\n• **Önemi**: NATO Ankara Zirvesi: Türkiye'de yapılan **ikinci** NATO zirvesi (ilki **2004 İstanbul**); COP31 İklim Zirvesi: Türkiye'nin ev sahipliği yaptığı **ilk** BM iklim zirvesi\n• **Not**: NATO Ankara Zirvesi: NATO Genel Sekreteri: **Mark Rutte**; bir sonraki zirve 2027'de Arnavutluk'ta; COP31 İklim Zirvesi: Başkanlık Türkiye'de; müzakereleri **Avustralya** yürüttü"
-     ]
-    },
-    {
-     "id": "q02",
-     "olay": "Türkiye, NATO üyeliği süresince bu örgütün zirvelerine ev sahipliği de yapmıştır.",
-     "soru": "Türkiye'nin ev sahipliği yaptığı ilk NATO zirvesi hangisidir?",
-     "dogru": "2004 İstanbul zirvesi",
-     "yanlis": "2018 Brüksel zirvesi",
-     "dogruSolda": true,
-     "tabela": "2004 İstanbul zirvesi",
-     "aciklama": "Türkiye ilk NATO zirvesine 2004'te İstanbul'da ev sahipliği yaptı; 2026 Ankara zirvesi ikincisidir.",
-     "yanlisNeden": "Brüksel Türkiye'de değildir.",
-     "anlat": [
-      "**Türkiye'nin ev sahipliği yaptığı iki büyük zirve**\n\nSakın düşme: Türkiye ilk NATO zirvesine 2004'te İstanbul'da ev sahipliği yaptı. 2026 Ankara zirvesi ikincisidir. COP31 ise Türkiye'nin ev sahipliğindeki ilk iklim zirvesidir."
-     ]
-    },
-    {
-     "id": "q15",
-     "olay": "COP31 İklim Zirvesi'yle ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Türkiye'nin ev sahipliği yaptığı ilk BM iklim zirvesidir",
-     "yanlis": "Türkiye'nin ev sahipliği yaptığı ikinci BM iklim zirvesidir.",
-     "dogruSolda": true,
-     "tabela": "Türkiye'nin ev sahipliği",
-     "aciklama": "\"İkinci\" bilgisi NATO zirvesi içindir; COP31 Türkiye'deki ilk BM iklim zirvesidir, Antalya'da yapıldı, müzakereleri Avustralya yürüttü.",
-     "yanlisNeden": "Sayı değiştirildi: \"İkinci\" bilgisi başka bir zirveye aittir."
-    },
-    {
-     "id": "q18",
-     "olay": "Temmuz 2026'da Ankara'da yapılan NATO zirvesiyle ilgili hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Türkiye'de yapılan ikinci NATO zirvesidir; ilki 2004'te İstanbul'da yapılmıştır.",
-     "yanlis": "Türkiye'de yapılan ilk NATO zirvesidir",
-     "dogruSolda": false,
-     "tabela": "Türkiye'nin ev sahipliği",
-     "aciklama": "7-8 Temmuz 2026 Ankara Zirvesi, Türkiye'nin ev sahipliğindeki ikinci NATO zirvesidir; ilki 2004 İstanbul'dadır."
-    },
-    {
-     "id": "q04",
-     "olay": "7 Ağustos 2026 tarihinde imzalanan Mekke Ortak Savunma Anlaşması'nın tarafları hangisinde doğru olarak verilmiştir?",
-     "soru": "",
-     "dogru": "Türkiye, Suudi Arabistan, Pakistan",
-     "yanlis": "Türkiye, Azerbaycan, Pakistan",
-     "dogruSolda": false,
-     "tabela": "Uluslararası anlaşmalar",
-     "aciklama": "Anlaşma Türkiye, Suudi Arabistan ve Pakistan arasında Mekke'de imzalandı; taraflardan birine saldırı hepsine yapılmış sayılır.",
-     "yanlisNeden": "Azerbaycan taraf değildir.",
-     "anlat": [
-      "**Uluslararası anlaşmalar**\n\n• **Mekke Ortak Savunma Anlaşması (7 Ağustos 2026)**: **Türkiye, Suudi Arabistan ve Pakistan** arasında Mekke'de imzalandı. Taraflardan birine yapılan silahlı saldırı hepsine yapılmış sayılır. TBMM Genel Kurulu Kasım 2026'da onayladı."
+      "Bu bölüm **25 Kasım 2026** itibarıyla hazırlandı ve sınava yakın yeniden güncellenecek.\n\nGüncel sorular çoğunlukla Türkiye'nin **ev sahipliği yaptığı zirveler**, **yeni kanunlar** ve **uluslararası başarılardan** gelir."
      ]
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Uluslararası anlaşmalar",
-   "alt": "Yeni kanunlar, Aile ve nüfus",
+   "id": "zirve",
+   "ad": "Zirveler ve anlaşmalar yolu",
+   "alt": "NATO Ankara, COP31, Mekke",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q13",
-     "olay": "I. 2026 NATO zirvesi Türkiye'de yapılan ikinci NATO zirvesidir.\nII. COP31, Türkiye'nin ev sahipliği yaptığı ilk BM iklim zirvesidir.\nIII. Mekke Ortak Savunma Anlaşması'na Azerbaycan da taraftır.",
-     "soru": "Yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": false,
-     "tabela": "Uluslararası anlaşmalar",
-     "aciklama": "III yanlıştır: Anlaşmanın tarafları Türkiye, Suudi Arabistan ve Pakistan'dır.",
-     "yanlisNeden": "II de doğrudur."
+     "id": "z1",
+     "olay": "2026 NATO Zirvesi nerede yapıldı?",
+     "soru": "",
+     "dogru": "Ankara",
+     "yanlis": "İstanbul",
+     "dogruSolda": true,
+     "tabela": "Ankara",
+     "aciklama": "2026 NATO Zirvesi Ankara'dadır.",
+     "yanlisNeden": "İstanbul 2004 zirvesinin yeridir.",
+     "anlat": [
+      "**NATO Ankara Zirvesi:** **7-8 Temmuz 2026**, **Ankara**, Cumhurbaşkanlığı Külliyesi. **36.** NATO zirvesi. Türkiye'de yapılan **ikinci** NATO zirvesi (**ilki 2004 İstanbul**). NATO Genel Sekreteri **Mark Rutte**; bir sonraki zirve **2027'de Arnavutluk**'ta.\n\n**COP31 İklim Zirvesi:** **9-20 Kasım 2026**, **Antalya**. BM İklim Değişikliği Çerçeve Sözleşmesi **31. Taraflar Konferansı**. Türkiye'nin ev sahipliği yaptığı **ilk BM iklim zirvesi**. Başkanlık Türkiye'de; müzakereleri **Avustralya** yürüttü."
+     ]
     },
     {
-     "id": "q05",
-     "olay": "2026 yılında 657 sayılı Devlet Memurları Kanunu'nda yapılan düzenlemeyle memurların analık izninin çıkarıldığı toplam süre (hafta) hangisidir?",
+     "id": "z2",
+     "olay": "Türkiye'de yapılan ilk NATO zirvesi hangisidir?",
+     "soru": "",
+     "dogru": "2004 İstanbul",
+     "yanlis": "2026 Ankara",
+     "dogruSolda": false,
+     "tabela": "2004 İstanbul",
+     "aciklama": "İlk zirve 2004'te İstanbul'dadır.",
+     "yanlisNeden": "2026 Ankara ikincisidir."
+    },
+    {
+     "id": "z3",
+     "olay": "COP31 İklim Zirvesi nerede yapıldı?",
+     "soru": "",
+     "dogru": "Antalya",
+     "yanlis": "İstanbul",
+     "dogruSolda": true,
+     "tabela": "Antalya",
+     "aciklama": "COP31 Antalya'dadır.",
+     "yanlisNeden": "İstanbul'da yapılmadı."
+    },
+    {
+     "id": "z4",
+     "olay": "COP31'de müzakereleri hangi ülke yürüttü?",
+     "soru": "",
+     "dogru": "Avustralya",
+     "yanlis": "Brezilya",
+     "dogruSolda": false,
+     "tabela": "Avustralya",
+     "aciklama": "Müzakereleri Avustralya yürüttü; başkanlık Türkiye'deydi.",
+     "yanlisNeden": "Brezilya COP30'un ev sahibidir."
+    },
+    {
+     "id": "z5",
+     "olay": "2026 NATO zirvesinde NATO Genel Sekreteri kimdir?",
+     "soru": "",
+     "dogru": "Mark Rutte",
+     "yanlis": "Jens Stoltenberg",
+     "dogruSolda": true,
+     "tabela": "Mark Rutte",
+     "aciklama": "Genel Sekreter Mark Rutte'dir.",
+     "yanlisNeden": "Stoltenberg önceki genel sekreterdir."
+    },
+    {
+     "id": "z6",
+     "olay": "Bir sonraki NATO zirvesi nerede yapılacak?",
+     "soru": "",
+     "dogru": "Arnavutluk (2027)",
+     "yanlis": "Polonya",
+     "dogruSolda": false,
+     "tabela": "Arnavutluk (2027)",
+     "aciklama": "2027 zirvesi Arnavutluk'tadır.",
+     "yanlisNeden": "Polonya yanlıştır."
+    },
+    {
+     "id": "z7",
+     "olay": "COP31 hangi tarihlerde yapıldı?",
+     "soru": "",
+     "dogru": "9-20 Kasım 2026",
+     "yanlis": "7-8 Temmuz 2026",
+     "dogruSolda": true,
+     "tabela": "9-20 Kasım 2026",
+     "aciklama": "COP31 9-20 Kasım'dadır.",
+     "yanlisNeden": "7-8 Temmuz NATO zirvesidir."
+    },
+    {
+     "id": "z8",
+     "olay": "Ankara Zirvesi kaçıncı NATO zirvesidir?",
+     "soru": "",
+     "dogru": "36.",
+     "yanlis": "31.",
+     "dogruSolda": false,
+     "tabela": "36",
+     "aciklama": "Ankara 36. NATO zirvesidir.",
+     "yanlisNeden": "31 COP'un sayısıdır."
+    },
+    {
+     "id": "z9",
+     "olay": "Mekke Ortak Savunma Anlaşması'nın tarafları kimlerdir?",
+     "soru": "",
+     "dogru": "Türkiye, Suudi Arabistan, Pakistan",
+     "yanlis": "Türkiye, Azerbaycan, Pakistan",
+     "dogruSolda": true,
+     "tabela": "Türkiye, Suudi Arabistan",
+     "aciklama": "Taraflar Türkiye, Suudi Arabistan ve Pakistan'dır.",
+     "yanlisNeden": "Azerbaycan taraf değildir.",
+     "anlat": [
+      "**Mekke Ortak Savunma Anlaşması (7 Ağustos 2026):** **Türkiye, Suudi Arabistan ve Pakistan** arasında **Mekke**'de imzalandı. Taraflardan birine yapılan silahlı saldırı **hepsine yapılmış** sayılır. **TBMM** Genel Kurulu **Kasım 2026**'da onayladı."
+     ]
+    },
+    {
+     "id": "z10",
+     "olay": "Mekke Ortak Savunma Anlaşması'na göre taraflardan birine saldırı ne sayılır?",
+     "soru": "",
+     "dogru": "Hepsine yapılmış",
+     "yanlis": "Yalnız o ülkeye yapılmış",
+     "dogruSolda": true,
+     "tabela": "Hepsine yapılmış",
+     "aciklama": "Bir tarafa saldırı hepsine yapılmış sayılır.",
+     "yanlisNeden": "Ortak savunmanın özü budur."
+    },
+    {
+     "id": "z11",
+     "olay": "Mekke Ortak Savunma Anlaşması hangi tarihte imzalandı?",
+     "soru": "",
+     "dogru": "7 Ağustos 2026",
+     "yanlis": "7 Temmuz 2026",
+     "dogruSolda": false,
+     "tabela": "7 Ağustos 2026",
+     "aciklama": "Anlaşma 7 Ağustos 2026'da imzalandı.",
+     "yanlisNeden": "Temmuz NATO zirvesi ayıdır."
+    }
+   ]
+  },
+  {
+   "id": "kanun",
+   "ad": "Yeni kanunlar ve aile yolu",
+   "alt": "7578 sayılı Kanun",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "n1",
+     "olay": "7578 sayılı Kanun'a göre sosyal medya hesabı kaç yaş altındaki çocuklara kısıtlandı?",
+     "soru": "",
+     "dogru": "15",
+     "yanlis": "13",
+     "dogruSolda": true,
+     "tabela": "15",
+     "aciklama": "Sınır 15 yaştır.",
+     "yanlisNeden": "13 birçok platformun kendi sınırıdır.",
+     "anlat": [
+      "**7578 sayılı Kanun** (TBMM kabul **22 Nisan 2026**, Resmî Gazete **1 Mayıs 2026**):\n• **Sosyal medyada yaş sınırı:** **15 yaş altındaki** çocuklara sosyal medya hesabı kısıtlandı; platformlara **yaş doğrulama** yükümlülüğü.\n• **Memurlarda analık izni:** doğum sonrası izin **8 haftadan 16 haftaya**, toplam izin **16 haftadan 24 haftaya** çıktı. Yeni süre: doğumdan önce **8**, sonra **16**, toplam **24** hafta.\n\n**Aile ve nüfus:** **2025** \"**Aile Yılı**\" ilan edildi; ardından **2026-2035** dönemi Cumhurbaşkanlığı genelgesiyle \"**Aile ve Nüfus On Yılı**\"."
+     ]
+    },
+    {
+     "id": "n2",
+     "olay": "7578 sayılı Kanun'la memurlarda doğum sonrası analık izni kaç haftaya çıktı?",
+     "soru": "",
+     "dogru": "16",
+     "yanlis": "24",
+     "dogruSolda": false,
+     "tabela": "16",
+     "aciklama": "Doğum sonrası izin 16 haftadır.",
+     "yanlisNeden": "24 toplam izindir."
+    },
+    {
+     "id": "n3",
+     "olay": "7578 sayılı Kanun'a göre memurlarda toplam analık izni kaç haftadır?",
      "soru": "",
      "dogru": "24",
      "yanlis": "16",
      "dogruSolda": true,
      "tabela": "24",
-     "aciklama": "7578 sayılı Kanunla doğum sonrası izin 16 haftaya çıktı; doğum öncesi 8 haftayla toplam 24 hafta oldu.",
-     "yanlisNeden": "16 hafta eski toplamdır, şimdi doğum sonrası süredir.",
-     "anlat": [
-      "**Yeni kanunlar**\n\n**7578 sayılı Kanun** (TBMM'de kabul 22 Nisan 2026, Resmî Gazete 1 Mayıs 2026) iki önemli düzenleme getirdi:\n• **Sosyal medyada yaş sınırı**: **15 yaş altındaki** çocuklara sosyal medya hesabı kısıtlandı; platformlara yaş doğrulama yükümlülüğü getirildi\n• **Memurlarda analık izni**: Doğum sonrası izin 8 haftadan **16 haftaya**, toplam izin 16 haftadan **24 haftaya** çıktı"
-     ]
+     "aciklama": "Toplam izin 24 haftadır.",
+     "yanlisNeden": "16 doğum sonrası iznidir."
     },
     {
-     "id": "q06",
-     "olay": "2026 yılında kabul edilen bir düzenlemeyle çocukların sosyal medya kullanımına yaş sınırlaması getirilmiştir.",
-     "soru": "Bu düzenlemeye göre aşağıdaki yaşlardan hangisinin altındaki çocuklar için kısıtlama getirilmiştir?",
-     "dogru": "15",
-     "yanlis": "12",
-     "dogruSolda": true,
-     "tabela": "15",
-     "aciklama": "7578 sayılı Kanunla 15 yaş altındaki çocuklara sosyal medya kısıtlaması ve platformlara yaş doğrulama yükümlülüğü getirildi.",
-     "yanlisNeden": "12 yaş değil."
-    },
-    {
-     "id": "q21",
-     "olay": "7578 sayılı Kanun'la sosyal medya hesabı kısıtlanan çocukların yaş sınırı hangisidir?",
+     "id": "n4",
+     "olay": "Yeni düzenlemede doğumdan önceki analık izni kaç haftadır?",
      "soru": "",
-     "dogru": "15 yaş altı",
-     "yanlis": "12 yaş altı",
-     "dogruSolda": true,
-     "tabela": "15 yaş altı",
-     "aciklama": "7578 sayılı Kanun'la 15 yaş altındaki çocuklara sosyal medya hesabı kısıtlandı ve platformlara yaş doğrulama yükümlülüğü getirildi."
+     "dogru": "8",
+     "yanlis": "16",
+     "dogruSolda": false,
+     "tabela": "8",
+     "aciklama": "Doğumdan önce 8 hafta izin vardır.",
+     "yanlisNeden": "16 doğum sonrasıdır."
     },
     {
-     "id": "q07",
-     "olay": "2025 yılının \"Aile Yılı\" ilan edilmesinin ardından 2026-2035 dönemi hangisi olarak ilan edilmiştir?",
+     "id": "n5",
+     "olay": "7578 sayılı Kanun Resmî Gazete'de hangi tarihte yayımlandı?",
+     "soru": "",
+     "dogru": "1 Mayıs 2026",
+     "yanlis": "22 Nisan 2026",
+     "dogruSolda": true,
+     "tabela": "1 Mayıs 2026",
+     "aciklama": "Resmî Gazete tarihi 1 Mayıs 2026'dır.",
+     "yanlisNeden": "22 Nisan TBMM'de kabul tarihidir."
+    },
+    {
+     "id": "n6",
+     "olay": "2026-2035 dönemi hangi adla ilan edildi?",
      "soru": "",
      "dogru": "Aile ve Nüfus On Yılı",
-     "yanlis": "Gençlik On Yılı",
+     "yanlis": "Aile Yılı",
      "dogruSolda": false,
      "tabela": "Aile ve Nüfus On Yılı",
-     "aciklama": "2026-2035 dönemi Cumhurbaşkanlığı genelgesiyle \"Aile ve Nüfus On Yılı\" ilan edildi.",
-     "yanlisNeden": "Gençlik On Yılı ilan edilmedi.",
-     "anlat": [
-      "**Yeni kanunlar**\n\nBak hocam: Analık izni sorusu hem Mevzuat'tan hem güncelden gelebilir. Yeni süre doğumdan önce 8, sonra 16, toplam 24 haftadır.",
-      "**Aile ve nüfus**\n\n• **2025** \"Aile Yılı\" ilan edilmişti.\n• Ardından **2026-2035** dönemi Cumhurbaşkanlığı genelgesiyle **\"Aile ve Nüfus On Yılı\"** ilan edildi."
-     ]
+     "aciklama": "2026-2035 Aile ve Nüfus On Yılı'dır.",
+     "yanlisNeden": "Aile Yılı 2025'tir."
     },
     {
-     "id": "q09",
-     "olay": "A Millî Futbol Takımı'nın 2026 Dünya Kupası'ndaki durumuyla ilgili hangisi doğrudur?",
+     "id": "n7",
+     "olay": "Hangi yıl \"Aile Yılı\" ilan edilmişti?",
      "soru": "",
-     "dogru": "2026 Dünya Kupası'na 24 yıl sonra katıldı, gruptan çıkamadı.",
-     "yanlis": "2026 Dünya Kupası'na doğrudan grup birincisi olarak katıldı.",
+     "dogru": "2025",
+     "yanlis": "2026",
      "dogruSolda": true,
-     "tabela": "Spor",
-     "aciklama": "Türkiye play-off finalinde Kosova'yı 1-0 yenerek 24 yıl sonra Dünya Kupası'na katıldı; grupta ABD'yi yendi ama gruptan çıkamadı.",
-     "yanlisNeden": "Play-off yoluyla katıldı.",
-     "anlat": [
-      "**Spor**\n\n• **2026 FIFA Dünya Kupası** (ABD, Kanada, Meksika): A Millî Futbol Takımı play-off finalinde Kosova'yı 1-0 yenerek **24 yıl sonra** Dünya Kupası'na katıldı; grupta ABD'yi 3-2 yendi ama gruptan çıkamadı"
-     ]
+     "tabela": "2025",
+     "aciklama": "2025 Aile Yılı'dır.",
+     "yanlisNeden": "2026 on yıllık dönemin başlangıcıdır."
     },
     {
-     "id": "q08",
-     "olay": "Kadın Voleybol Millî Takımı (Filenin Sultanları), 2026 Avrupa Şampiyonası'nda şampiyon olmuştur.",
-     "soru": "Filenin Sultanları'nın bu şampiyonanın finalinde yendiği takım hangisidir?",
-     "dogru": "İtalya",
-     "yanlis": "Hollanda",
+     "id": "n8",
+     "olay": "7578 sayılı Kanun sosyal medya platformlarına hangi yükümlülüğü getirdi?",
+     "soru": "",
+     "dogru": "Yaş doğrulama",
+     "yanlis": "Ücretsiz içerik",
      "dogruSolda": false,
-     "tabela": "İtalya",
-     "aciklama": "Türkiye, İstanbul'daki finalde İtalya'yı 3-2 yenerek üst üste ikinci kez Avrupa şampiyonu oldu. 2023 finalinde ise rakip Sırbistan'dı.",
-     "yanlisNeden": "Hollanda finalist değildi.",
-     "anlat": [
-      "**Spor**\n\n• **Filenin Sultanları**: 2026 **Milletler Ligi** şampiyonu; **Avrupa şampiyonu** (İstanbul'daki finalde İtalya'yı 3-2 yendi, 6 Eylül 2026); Avrupa'da **üst üste ikinci** şampiyonluk; turnuvanın en değerli oyuncusu Melissa Vargas\n• **Akdeniz Oyunları** (Taranto, İtalya): Türkiye 41 altın dahil **111 madalyayla** ev sahibi İtalya'nın ardından **ikinci** oldu\n• **Kadın basketbol**: Fenerbahçe, 2025-26 EuroLeague Women şampiyonu"
-     ]
+     "tabela": "Yaş doğrulama",
+     "aciklama": "Platformlara yaş doğrulama yükümlülüğü getirildi.",
+     "yanlisNeden": "Ücretsiz içerik yükümlülüğü yoktur."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Spor",
-   "alt": "Diğer gelişmeler, Uzay ve teknoloji",
+   "id": "spor",
+   "ad": "Spor yolu",
+   "alt": "Dünya Kupası, Filenin Sultanları, Akdeniz Oyunları",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q10",
-     "olay": "2026 Akdeniz Oyunları ile ilgili hangisi doğrudur?",
+     "id": "p1",
+     "olay": "A Millî Futbol Takımı 2026 Dünya Kupası'na kaç yıl sonra katıldı?",
      "soru": "",
-     "dogru": "İtalya'nın Taranto şehrinde yapıldı; Türkiye genel sıralamada ikinci oldu.",
-     "yanlis": "Mersin'de yapıldı; Türkiye birinci oldu",
-     "dogruSolda": false,
-     "tabela": "Spor",
-     "aciklama": "Taranto 2026'da Türkiye 41 altın dahil 111 madalyayla ev sahibi İtalya'nın ardından ikinci oldu.",
-     "yanlisNeden": "Mersin 2013 oyunlarına ev sahipliği yaptı."
+     "dogru": "24",
+     "yanlis": "20",
+     "dogruSolda": true,
+     "tabela": "24",
+     "aciklama": "Son katılım 2002'ydi; 24 yıl sonra katıldı.",
+     "yanlisNeden": "20 yanlıştır.",
+     "anlat": [
+      "• **2026 FIFA Dünya Kupası** (ABD, Kanada, Meksika): A Millî Futbol Takımı play-off finalinde **Kosova'yı 1-0** yenerek **24 yıl sonra** Dünya Kupası'na katıldı; grupta **ABD'yi 3-2** yendi ama **gruptan çıkamadı**. Son katılım **2002**; o turnuvada Türkiye **dünya üçüncüsü** olmuştu.\n• **Filenin Sultanları:** 2026 **Milletler Ligi** şampiyonu; **Avrupa şampiyonu** (İstanbul'daki finalde **İtalya'yı 3-2** yendi, **6 Eylül 2026**); Avrupa'da **üst üste ikinci** şampiyonluk; en değerli oyuncu **Melissa Vargas**.",
+      "• **Akdeniz Oyunları (Taranto, İtalya):** Türkiye **41 altın** dahil **111 madalyayla** ev sahibi İtalya'nın ardından **ikinci**.\n• **Kadın basketbol:** **Fenerbahçe**, 2025-26 EuroLeague Women şampiyonu.\n• **Satranç:** 14 yaşındaki **Yağız Kaan Erdoğmuş**, 2700 ELO barajını aşan **en genç** satranççı."
+     ]
     },
     {
-     "id": "q17",
-     "olay": "2025-2026 sezonunda kadın basketbolunda EuroLeague Women şampiyonu olan takım hangisidir?",
+     "id": "p2",
+     "olay": "Türkiye 2026 Dünya Kupası'nda ne başardı?",
+     "soru": "",
+     "dogru": "Katıldı ama gruptan çıkamadı",
+     "yanlis": "Dünya üçüncüsü oldu",
+     "dogruSolda": false,
+     "tabela": "Katıldı ama gruptan çıkamadı",
+     "aciklama": "2026'da gruptan çıkamadı.",
+     "yanlisNeden": "Dünya üçüncülüğü 2002'dedir."
+    },
+    {
+     "id": "p3",
+     "olay": "Türkiye 2026 Dünya Kupası play-off finalinde hangi takımı yendi?",
+     "soru": "",
+     "dogru": "Kosova (1-0)",
+     "yanlis": "ABD (3-2)",
+     "dogruSolda": true,
+     "tabela": "Kosova (1-0)",
+     "aciklama": "Play-off finalinde Kosova yenildi.",
+     "yanlisNeden": "ABD grup maçında yenildi."
+    },
+    {
+     "id": "p4",
+     "olay": "Filenin Sultanları 2026 Avrupa Şampiyonası finalinde hangi takımı yendi?",
+     "soru": "",
+     "dogru": "İtalya (3-2)",
+     "yanlis": "Sırbistan",
+     "dogruSolda": false,
+     "tabela": "İtalya (3-2)",
+     "aciklama": "Finalde İtalya 3-2 yenildi.",
+     "yanlisNeden": "Sırbistan finalde değildi."
+    },
+    {
+     "id": "p5",
+     "olay": "Filenin Sultanları'nın 2026 Avrupa şampiyonluğu kaçıncı üst üste şampiyonluktur?",
+     "soru": "",
+     "dogru": "İkinci",
+     "yanlis": "Üçüncü",
+     "dogruSolda": true,
+     "tabela": "İkinci",
+     "aciklama": "Avrupa'da üst üste ikinci şampiyonluktur.",
+     "yanlisNeden": "Üçüncü yanlıştır."
+    },
+    {
+     "id": "p6",
+     "olay": "2026 Avrupa Şampiyonası'nın en değerli oyuncusu kimdir?",
+     "soru": "",
+     "dogru": "Melissa Vargas",
+     "yanlis": "Ebrar Karakurt",
+     "dogruSolda": false,
+     "tabela": "Melissa Vargas",
+     "aciklama": "En değerli oyuncu Melissa Vargas'tır.",
+     "yanlisNeden": "Ebrar Karakurt takımın başka bir oyuncusudur."
+    },
+    {
+     "id": "p7",
+     "olay": "Türkiye Akdeniz Oyunları'nda kaçıncı oldu?",
+     "soru": "",
+     "dogru": "İkinci",
+     "yanlis": "Birinci",
+     "dogruSolda": true,
+     "tabela": "İkinci",
+     "aciklama": "Türkiye ev sahibi İtalya'nın ardından ikinci oldu.",
+     "yanlisNeden": "Birinci İtalya'dır."
+    },
+    {
+     "id": "p8",
+     "olay": "Akdeniz Oyunları nerede yapıldı?",
+     "soru": "",
+     "dogru": "Taranto, İtalya",
+     "yanlis": "Oran, Cezayir",
+     "dogruSolda": false,
+     "tabela": "Taranto, İtalya",
+     "aciklama": "Oyunlar Taranto'dadır.",
+     "yanlisNeden": "Oran 2022 oyunlarının yeridir."
+    },
+    {
+     "id": "p9",
+     "olay": "2025-26 EuroLeague Women şampiyonu Türk takımı hangisidir?",
      "soru": "",
      "dogru": "Fenerbahçe",
-     "yanlis": "ÇBK Mersin",
+     "yanlis": "Galatasaray",
      "dogruSolda": true,
      "tabela": "Fenerbahçe",
-     "aciklama": "Voleybolda kadın takımlarımızın başarıları akla gelir; kadın basketbolunda 2025-26 EuroLeague Women şampiyonu Fenerbahçe'dir.",
-     "yanlisNeden": "Aynı lig: ÇBK Mersin de Avrupa kupalarında oynayan bir Türk takımıdır."
+     "aciklama": "Şampiyon Fenerbahçe'dir.",
+     "yanlisNeden": "Galatasaray değildir."
     },
     {
-     "id": "q20",
-     "olay": "14 yaşında 2700 ELO barajını aşarak bu barajı geçen en genç satranççı olan Türk sporcu hangisidir?",
+     "id": "p10",
+     "olay": "2700 ELO barajını aşan en genç satranççı kimdir?",
      "soru": "",
      "dogru": "Yağız Kaan Erdoğmuş",
-     "yanlis": "Mustafa Yılmaz",
+     "yanlis": "Ediz Gürel",
      "dogruSolda": true,
      "tabela": "Yağız Kaan Erdoğmuş",
-     "aciklama": "Yağız Kaan Erdoğmuş 14 yaşında 2700 ELO barajını aşan en genç satranççı oldu. Güncel bilgidir; sınava yakın yeniden kontrol edilir.",
+     "aciklama": "Yağız Kaan Erdoğmuş 14 yaşında barajı aştı.",
+     "yanlisNeden": "Ediz Gürel başka bir Türk satranççıdır."
+    },
+    {
+     "id": "p11",
+     "olay": "Türkiye Akdeniz Oyunları'nda toplam kaç madalya kazandı?",
+     "soru": "",
+     "dogru": "111",
+     "yanlis": "41",
+     "dogruSolda": false,
+     "tabela": "111",
+     "aciklama": "Toplam 111 madalya; 41'i altındır.",
+     "yanlisNeden": "41 altın sayısıdır."
+    }
+   ]
+  },
+  {
+   "id": "diger",
+   "ad": "Öteki gelişmeler yolu",
+   "alt": "5G, bakanlar, UNESCO",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "d1",
+     "olay": "Türkiye'de 5G hizmeti hangi tarihte başladı?",
+     "soru": "",
+     "dogru": "31 Mart 2026",
+     "yanlis": "1 Ocak 2026",
+     "dogruSolda": true,
+     "tabela": "31 Mart 2026",
+     "aciklama": "5G 31 Mart 2026'da başladı.",
+     "yanlisNeden": "1 Ocak yanlıştır.",
      "anlat": [
-      "**Spor**\n\n• **Satranç**: 14 yaşındaki **Yağız Kaan Erdoğmuş**, 2700 ELO barajını aşan en genç satranççı oldu\nBurada çok kişi yanılıyor: 2026 Dünya Kupası'na Türkiye katıldı ama gruptan çıkamadı. Son katılım 2002'deydi ve o turnuvada Türkiye dünya üçüncüsü olmuştu."
+      "• **31 Mart 2026:** Türkiye'de **5G** hizmeti başladı.\n• **Bakan değişiklikleri (11 Şubat 2026):** Adalet Bakanlığına **Akın Gürlek**, İçişleri Bakanlığına **Mustafa Çiftçi**. Millî Eğitim Bakanı **Yusuf Tekin**.\n• **TBMM Başkanı:** **Numan Kurtulmuş**.\n• **UNESCO:** Türkiye'nin Dünya Mirası Listesi'nde **22** alanı var. Son eklenen **2025**'te **Sardes ve Bin Tepe Lidya Tümülüsleri** (**Manisa**)."
      ]
     },
     {
-     "id": "q12",
-     "olay": "Türkiye'de beşinci nesil mobil iletişim (5G) hizmetine aşağıdaki yıllardan hangisinde geçilmiştir?",
+     "id": "d2",
+     "olay": "11 Şubat 2026'da Adalet Bakanlığına kim getirildi?",
      "soru": "",
-     "dogru": "2026",
-     "yanlis": "2024",
-     "dogruSolda": true,
-     "tabela": "2026",
-     "aciklama": "Türkiye'de 5G hizmeti 31 Mart 2026'da başladı.",
-     "yanlisNeden": "2024 değil.",
-     "anlat": [
-      "**Diğer gelişmeler**\n\n• **31 Mart 2026**: Türkiye'de **5G** hizmeti başladı.\n• **Bakan değişiklikleri (11 Şubat 2026)**: Adalet Bakanlığına **Akın Gürlek**, İçişleri Bakanlığına **Mustafa Çiftçi** getirildi. Millî Eğitim Bakanı **Yusuf Tekin**'dir.\n• **TBMM Başkanı**: Numan Kurtulmuş.\n• **UNESCO**: Türkiye'nin Dünya Mirası Listesi'nde **22** alanı var. Son eklenen 2025'te **Sardes ve Bin Tepe Lidya Tümülüsleri** (Manisa) oldu."
-     ]
+     "dogru": "Akın Gürlek",
+     "yanlis": "Mustafa Çiftçi",
+     "dogruSolda": false,
+     "tabela": "Akın Gürlek",
+     "aciklama": "Adalet Bakanı Akın Gürlek oldu.",
+     "yanlisNeden": "Mustafa Çiftçi İçişleri Bakanı oldu."
     },
     {
-     "id": "q14",
-     "olay": "Türkiye'nin UNESCO Dünya Mirası Listesi'ne 2025 yılında eklenen alanı hangisidir?",
-     "soru": "",
-     "dogru": "Sardes ve Bin Tepe Lidya Tümülüsleri",
-     "yanlis": "Ani Arkeolojik Alanı",
-     "dogruSolda": true,
-     "tabela": "Diğer gelişmeler",
-     "aciklama": "Göbeklitepe, Arslantepe ve Gordion listeye daha önce girmiştir; 2025'te eklenen Manisa'daki Sardes ve Bin Tepe Lidya Tümülüsleridir.",
-     "yanlisNeden": "Yıl kaydırıldı: Ani daha önce girdi."
-    },
-    {
-     "id": "q16",
-     "olay": "11 Şubat 2026 tarihinde İçişleri Bakanlığı görevine hangisi getirilmiştir?",
+     "id": "d3",
+     "olay": "11 Şubat 2026'da İçişleri Bakanlığına kim getirildi?",
      "soru": "",
      "dogru": "Mustafa Çiftçi",
-     "yanlis": "Numan Kurtulmuş",
+     "yanlis": "Akın Gürlek",
      "dogruSolda": true,
      "tabela": "Mustafa Çiftçi",
-     "aciklama": "Akın Gürlek aynı gün Adalet Bakanlığına getirildi; İçişleri Bakanlığına Mustafa Çiftçi atandı.",
-     "yanlisNeden": "Farklı görevle anılan isim: Numan Kurtulmuş TBMM Başkanlığıyla bilinir."
+     "aciklama": "İçişleri Bakanı Mustafa Çiftçi oldu.",
+     "yanlisNeden": "Akın Gürlek Adalet Bakanı oldu."
     },
     {
-     "id": "q23",
-     "olay": "Türkiye'nin uzay çalışmalarıyla ilgili hangisi doğrudur?",
+     "id": "d4",
+     "olay": "Millî Eğitim Bakanı kimdir?",
      "soru": "",
-     "dogru": "Gezeravcı Uluslararası Uzay İstasyonu'na gitmiştir",
-     "yanlis": "Atasever altı ay uzay istasyonunda kalmıştır",
+     "dogru": "Yusuf Tekin",
+     "yanlis": "Mahmut Özer",
+     "dogruSolda": false,
+     "tabela": "Yusuf Tekin",
+     "aciklama": "Millî Eğitim Bakanı Yusuf Tekin'dir.",
+     "yanlisNeden": "Mahmut Özer önceki bakandır."
+    },
+    {
+     "id": "d5",
+     "olay": "TBMM Başkanı kimdir?",
+     "soru": "",
+     "dogru": "Numan Kurtulmuş",
+     "yanlis": "Mustafa Şentop",
      "dogruSolda": true,
-     "tabela": "Uzay ve teknoloji",
-     "aciklama": "İki astronotun görevi yer değiştirilir. Gezeravcı istasyona gitti; Atasever yörünge altı uçuş yaptı.",
-     "yanlisNeden": "Görev uyduruldu: Yörünge altı uçuş yaptı.",
+     "tabela": "Numan Kurtulmuş",
+     "aciklama": "TBMM Başkanı Numan Kurtulmuş'tur.",
+     "yanlisNeden": "Mustafa Şentop önceki başkandır."
+    },
+    {
+     "id": "d6",
+     "olay": "Türkiye'nin UNESCO Dünya Mirası Listesi'nde kaç alanı var?",
+     "soru": "",
+     "dogru": "22",
+     "yanlis": "19",
+     "dogruSolda": false,
+     "tabela": "22",
+     "aciklama": "Türkiye'nin 22 alanı var.",
+     "yanlisNeden": "19 eski sayıdır."
+    },
+    {
+     "id": "d7",
+     "olay": "UNESCO Dünya Mirası Listesi'ne 2025'te eklenen Türk alanı hangisidir?",
+     "soru": "",
+     "dogru": "Sardes ve Bin Tepe Lidya Tümülüsleri (Manisa)",
+     "yanlis": "Göbeklitepe",
+     "dogruSolda": true,
+     "tabela": "Sardes ve Bin Tepe Lidya",
+     "aciklama": "2025'te Sardes ve Bin Tepe eklendi.",
+     "yanlisNeden": "Göbeklitepe 2018'de eklendi."
+    }
+   ]
+  },
+  {
+   "id": "uzay",
+   "ad": "Uzay ve teknoloji yolu",
+   "alt": "TUA, astronotlar, uydular, Togg, KAAN",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "u1",
+     "olay": "Türkiye'nin ilk astronotu kimdir?",
+     "soru": "",
+     "dogru": "Alper Gezeravcı",
+     "yanlis": "Tuva Cihangir Atasever",
+     "dogruSolda": false,
+     "tabela": "Alper Gezeravcı",
+     "aciklama": "İlk astronot Alper Gezeravcı'dır.",
+     "yanlisNeden": "Atasever ikinci astronottur.",
      "anlat": [
-      "**Uzay ve teknoloji**\n\n• Türkiye Uzay Ajansı (**TUA**): **13 Aralık 2018**'de çalışmaya başladı\n• **Millî Uzay Programı**: 9 Şubat 2021'de açıklandı\n• Türkiye'nin **ilk** astronotu **Alper Gezeravcı**: **Ocak 2024**; Uluslararası Uzay İstasyonu'na gitti, **13 deney** yaptı\n• **İkinci** astronot **Tuva Cihangir Atasever**: **8 Haziran 2024**; **yörünge altı** uçuş, 7 deney\n• **İMECE**: Yerli, yüksek çözünürlüklü **gözlem** uydusu (2023)"
+      "• **Türkiye Uzay Ajansı (TUA):** **13 Aralık 2018**'de çalışmaya başladı.\n• **Millî Uzay Programı:** **9 Şubat 2021**.\n• **İlk astronot Alper Gezeravcı:** **Ocak 2024**; **Uluslararası Uzay İstasyonu**'na gitti, **13 deney**.\n• **İkinci astronot Tuva Cihangir Atasever:** **8 Haziran 2024**; **yörünge altı** uçuş, **7 deney**.",
+      "• **İMECE:** yerli, yüksek çözünürlüklü **gözlem** uydusu (**2023**).\n• **TÜRKSAT 6A:** ilk yerli ve millî **haberleşme** uydusu (**Temmuz 2024**).\n• **Togg:** Gemlik kampüsü **29 Ekim 2022**; modeller **T10X** (SUV) ve **T10F** (2025).\n• **KAAN:** millî muharip uçak; ilk uçuş **21 Şubat 2024**.\n\n**İMECE gözlem, TÜRKSAT 6A haberleşme** uydusudur. Uzay İstasyonu'na giden **Gezeravcı**'dır; **Atasever yörünge altı** uçuş yaptı."
      ]
     },
     {
-     "id": "q22",
-     "olay": "Türkiye'nin 2024'te uzaya gönderdiği ilk yerli ve millî haberleşme uydusu hangisidir?",
+     "id": "u2",
+     "olay": "Uluslararası Uzay İstasyonu'na giden Türk astronot kimdir?",
+     "soru": "",
+     "dogru": "Alper Gezeravcı",
+     "yanlis": "Tuva Cihangir Atasever",
+     "dogruSolda": true,
+     "tabela": "Alper Gezeravcı",
+     "aciklama": "Gezeravcı Uzay İstasyonu'na gitti.",
+     "yanlisNeden": "Atasever yörünge altı uçuş yaptı."
+    },
+    {
+     "id": "u3",
+     "olay": "Tuva Cihangir Atasever nasıl bir uçuş yaptı?",
+     "soru": "",
+     "dogru": "Yörünge altı uçuş",
+     "yanlis": "Uzay İstasyonu görevi",
+     "dogruSolda": false,
+     "tabela": "Yörünge altı uçuş",
+     "aciklama": "Atasever yörünge altı uçuş yaptı.",
+     "yanlisNeden": "Uzay İstasyonu'na Gezeravcı gitti."
+    },
+    {
+     "id": "u4",
+     "olay": "Alper Gezeravcı uzayda kaç deney yaptı?",
+     "soru": "",
+     "dogru": "13",
+     "yanlis": "7",
+     "dogruSolda": true,
+     "tabela": "13",
+     "aciklama": "Gezeravcı 13 deney yaptı.",
+     "yanlisNeden": "7 Atasever'in deney sayısıdır."
+    },
+    {
+     "id": "u5",
+     "olay": "İMECE nasıl bir uydudur?",
+     "soru": "",
+     "dogru": "Gözlem uydusu",
+     "yanlis": "Haberleşme uydusu",
+     "dogruSolda": false,
+     "tabela": "Gözlem uydusu",
+     "aciklama": "İMECE yüksek çözünürlüklü gözlem uydusudur.",
+     "yanlisNeden": "Haberleşme uydusu TÜRKSAT 6A'dır."
+    },
+    {
+     "id": "u6",
+     "olay": "İlk yerli ve millî haberleşme uydusu hangisidir?",
      "soru": "",
      "dogru": "TÜRKSAT 6A",
-     "yanlis": "GÖKTÜRK-2",
-     "dogruSolda": false,
+     "yanlis": "İMECE",
+     "dogruSolda": true,
      "tabela": "TÜRKSAT 6A",
-     "aciklama": "Hepsi Türk uydusudur; türünü ayırt et. Haberleşme uydusu TÜRKSAT 6A'dır, diğerleri gözlem uydusudur.",
-     "yanlisNeden": "Gözlem uydusu (2012).",
-     "anlat": [
-      "**Uzay ve teknoloji**\n\n• **TÜRKSAT 6A**: İlk yerli ve millî **haberleşme** uydusu (Temmuz 2024)\n• **Togg**: Gemlik kampüsü **29 Ekim 2022**'de açıldı; modeller T10X (SUV) ve T10F (2025)\n• **KAAN**: Millî muharip uçak; ilk uçuş 21 Şubat 2024\nSakın düşme: İMECE **gözlem**, TÜRKSAT 6A **haberleşme** uydusudur. Uluslararası Uzay İstasyonu'na giden Gezeravcı'dır; Atasever yörünge altı uçuş yaptı."
-     ]
+     "aciklama": "TÜRKSAT 6A ilk yerli haberleşme uydusudur.",
+     "yanlisNeden": "İMECE gözlem uydusudur."
+    },
+    {
+     "id": "u7",
+     "olay": "Türkiye Uzay Ajansı hangi tarihte çalışmaya başladı?",
+     "soru": "",
+     "dogru": "13 Aralık 2018",
+     "yanlis": "9 Şubat 2021",
+     "dogruSolda": false,
+     "tabela": "13 Aralık 2018",
+     "aciklama": "TUA 13 Aralık 2018'de çalışmaya başladı.",
+     "yanlisNeden": "9 Şubat 2021 Millî Uzay Programı'nın açıklanmasıdır."
+    },
+    {
+     "id": "u8",
+     "olay": "Millî Uzay Programı hangi tarihte açıklandı?",
+     "soru": "",
+     "dogru": "9 Şubat 2021",
+     "yanlis": "13 Aralık 2018",
+     "dogruSolda": true,
+     "tabela": "9 Şubat 2021",
+     "aciklama": "Program 9 Şubat 2021'de açıklandı.",
+     "yanlisNeden": "2018 TUA'nın kuruluşudur."
+    },
+    {
+     "id": "u9",
+     "olay": "Togg Gemlik kampüsü hangi tarihte açıldı?",
+     "soru": "",
+     "dogru": "29 Ekim 2022",
+     "yanlis": "29 Ekim 2023",
+     "dogruSolda": false,
+     "tabela": "29 Ekim 2022",
+     "aciklama": "Togg kampüsü 29 Ekim 2022'de açıldı.",
+     "yanlisNeden": "2023 Cumhuriyetin 100. yılıdır."
+    },
+    {
+     "id": "u10",
+     "olay": "KAAN nedir?",
+     "soru": "",
+     "dogru": "Millî muharip uçak",
+     "yanlis": "Gözlem uydusu",
+     "dogruSolda": false,
+     "tabela": "Millî muharip uçak",
+     "aciklama": "KAAN millî muharip uçaktır.",
+     "yanlisNeden": "Gözlem uydusu İMECE'dir."
+    },
+    {
+     "id": "u11",
+     "olay": "KAAN ilk uçuşunu ne zaman yaptı?",
+     "soru": "",
+     "dogru": "21 Şubat 2024",
+     "yanlis": "8 Haziran 2024",
+     "dogruSolda": true,
+     "tabela": "21 Şubat 2024",
+     "aciklama": "KAAN 21 Şubat 2024'te uçtu.",
+     "yanlisNeden": "8 Haziran 2024 Atasever'in uçuşudur."
+    },
+    {
+     "id": "u12",
+     "olay": "Togg'un SUV modeli hangisidir?",
+     "soru": "",
+     "dogru": "T10X",
+     "yanlis": "T10F",
+     "dogruSolda": false,
+     "tabela": "T10X",
+     "aciklama": "SUV model T10X'tir.",
+     "yanlisNeden": "T10F 2025'te çıkan sedan modeldir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Türkiye'nin ev sahipliği yaptığı ilk BM iklim zirvesi hangisidir?",
+   "soru": "",
+   "dogru": "COP31 (Antalya, 2026)",
+   "yanlis": "COP29",
+   "dogruSolda": false,
+   "tabela": "COP31 (Antalya, 2026)",
+   "aciklama": "COP31 Türkiye'nin ilk iklim zirvesidir.",
+   "yanlisNeden": "COP29 Azerbaycan'dadır."
+  },
+  {
+   "id": "e2",
+   "olay": "Bir memur 2026'da doğum yaptı.",
+   "soru": "Toplam analık izni kaç hafta olur?",
+   "dogru": "24 hafta",
+   "yanlis": "16 hafta",
+   "dogruSolda": true,
+   "tabela": "24 hafta",
+   "aciklama": "Yeni düzenlemeyle toplam 24 haftadır.",
+   "yanlisNeden": "16 hafta eski toplam süredir."
+  },
+  {
+   "id": "e3",
+   "olay": "2002 Dünya Kupası'nda Türkiye kaçıncı oldu?",
+   "soru": "",
+   "dogru": "Üçüncü",
+   "yanlis": "Dördüncü",
+   "dogruSolda": false,
+   "tabela": "Üçüncü",
+   "aciklama": "2002'de Türkiye dünya üçüncüsü oldu.",
+   "yanlisNeden": "Dördüncü yanlıştır."
+  },
+  {
+   "id": "e4",
+   "olay": "2026 Dünya Kupası hangi ülkelerin ortak ev sahipliğindedir?",
+   "soru": "",
+   "dogru": "ABD, Kanada, Meksika",
+   "yanlis": "Katar",
+   "dogruSolda": true,
+   "tabela": "ABD, Kanada, Meksika",
+   "aciklama": "2026 Dünya Kupası üç ülkededir.",
+   "yanlisNeden": "Katar 2022'nin ev sahibidir."
+  },
+  {
+   "id": "e5",
+   "olay": "Filenin Sultanları 2026'da hangi iki kupayı kazandı?",
+   "soru": "",
+   "dogru": "Milletler Ligi ve Avrupa Şampiyonası",
+   "yanlis": "Olimpiyat ve Dünya Şampiyonası",
+   "dogruSolda": false,
+   "tabela": "Milletler Ligi ve Avrupa",
+   "aciklama": "2026'da Milletler Ligi ve Avrupa şampiyonu oldular.",
+   "yanlisNeden": "Olimpiyat 2026'da yapılmadı."
+  },
+  {
+   "id": "e6",
+   "olay": "Sardes ve Bin Tepe tümülüsleri hangi uygarlığa aittir?",
+   "soru": "",
+   "dogru": "Lidya",
+   "yanlis": "Frigya",
+   "dogruSolda": true,
+   "tabela": "Lidya",
+   "aciklama": "Bin Tepe Lidya tümülüsleridir.",
+   "yanlisNeden": "Frig başkenti Gordion'dur."
+  },
+  {
+   "id": "e7",
+   "olay": "Mekke Ortak Savunma Anlaşması'nı TBMM ne zaman onayladı?",
+   "soru": "",
+   "dogru": "Kasım 2026",
+   "yanlis": "Ağustos 2026",
+   "dogruSolda": false,
+   "tabela": "Kasım 2026",
+   "aciklama": "TBMM Kasım 2026'da onayladı.",
+   "yanlisNeden": "Ağustos imza ayıdır."
+  }
+ ]
 }

@@ -1,418 +1,1111 @@
 {
  "konu": "gk-b17",
  "ad": "Eserler, Sanatçılar ve Ödüller",
- "alt": "20 anlatım, 30 çatal.",
+ "alt": "Eser-yazar, yapı-mimar, eser-sanatçı eşleştirmeleri; UNESCO mirası ve uluslararası ödüller.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Bu bölüm hakkında",
-   "alt": "Türk-İslam dünyasının eserleri, Osmanlı dönemi eserleri",
+   "id": "kisa",
+   "ad": "Kısa yol: eşleştir",
+   "alt": "Eser, yapı, ödül",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q26",
-     "olay": "\"Nutuk\" adlı eser kime aittir?",
+     "id": "k1",
+     "olay": "Bu bölümde en sık sorulan soru türü hangisidir?",
      "soru": "",
-     "dogru": "Mustafa Kemal Atatürk",
-     "yanlis": "Namık Kemal",
+     "dogru": "Eşleştirme (eser-yazar, yapı-mimar)",
+     "yanlis": "Tarih sıralama",
      "dogruSolda": true,
-     "tabela": "Mustafa Kemal Atatürk",
-     "aciklama": "Nutuk, Mustafa Kemal Atatürk'ün 1927'de okuduğu ve Millî Mücadele'yi anlattığı eseridir.",
+     "tabela": "Eşleştirme (eser-yazar",
+     "aciklama": "Bu bölüm eşleştirme sorularına dayanır.",
+     "yanlisNeden": "Tarih sıralama tarih bölümlerindedir.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Eser-yazar, yapı-mimar ve ödül-kazanan eşleştirmeleri; Kendimi sına ile en verimli çalışılan bölüm.",
-      "**Bu bölüm hakkında**\n\nGenel kültürde eser-yazar, eser-sanatçı ve yapı-mimar eşleştirmeleri ile UNESCO listeleri ve uluslararası ödüller sık sorulur. Ödül bilgileri **30 Kasım 2026** itibarıyla hazırlandı; sınava yakın güncellenecek."
+      "Genel kültürde **eser-yazar**, **eser-sanatçı** ve **yapı-mimar** eşleştirmeleri, **UNESCO** listeleri ve **uluslararası ödüller** sık sorulur.\n\nÖdül bilgileri **30 Kasım 2026** itibarıyla hazırlandı; sınava yakın güncellenecek."
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "turk",
+   "ad": "Türk-İslam eserleri yolu",
+   "alt": "Kutadgu Bilig'den Dede Korkut'a",
+   "varis": "Okul",
+   "duraklar": [
     {
-     "id": "q02",
-     "olay": "Kaşgarlı Mahmud tarafından yazılan Divanü Lügati't-Türk'ün yazılış amacı hangisidir?",
+     "id": "t1",
+     "olay": "Divanü Lügati't-Türk hangi amaçla yazıldı?",
      "soru": "",
      "dogru": "Araplara Türkçe öğretmek",
-     "yanlis": "Türklere Arapça öğretmek",
-     "dogruSolda": true,
-     "tabela": "Araplara Türkçe öğretmek",
-     "aciklama": "Eser Arapça yazıldı ama amacı Araplara Türkçeyi öğretmekti; devlet yönetimini anlatan Kutadgu Bilig'dir.",
-     "yanlisNeden": "Yön ters çevrildi: Eser Arapça yazıldığı için ters yorum yapılır.",
-     "anlat": [
-      "**Türk-İslam dünyasının eserleri**\n\n• **Kutadgu Bilig**: Yazarı: **Yusuf Has Hacib**; Not: Karahanlı; ilk Türk-İslam siyasetnamesi\n• **Divanü Lügati't-Türk**: Yazarı: **Kaşgarlı Mahmud**; Not: Araplara Türkçe öğretmek için; ilk Türkçe sözlük\n• **Atabetü'l-Hakayık**: Yazarı: **Edip Ahmet Yükneki**; Not: Ahlak ve öğüt kitabı\n• **Divan-ı Hikmet**: Yazarı: **Hoca Ahmet Yesevi**; Not: Tasavvufi şiirler"
-     ]
-    },
-    {
-     "id": "q06",
-     "olay": "Türk-İslam edebiyatının ilk büyük eserlerinden biri olan ve devlet yönetimini konu alan Kutadgu Bilig'in yazarı hangisidir?",
-     "soru": "",
-     "dogru": "Yusuf Has Hacib",
-     "yanlis": "Kaşgarlı Mahmud",
+     "yanlis": "Hükümdara öğüt vermek",
      "dogruSolda": false,
-     "tabela": "Yusuf Has Hacib",
-     "aciklama": "Kutadgu Bilig Karahanlı döneminde Yusuf Has Hacib tarafından yazılan ilk Türk-İslam siyasetnamesidir.",
-     "yanlisNeden": "Kaşgarlı Mahmud Divanü Lügati't-Türk'ün yazarıdır."
-    },
-    {
-     "id": "q20",
-     "olay": "Türkçenin Farsçadan üstün olduğunu savunan Muhakemetü'l-Lügateyn adlı eserin yazarı hangisidir?",
-     "soru": "",
-     "dogru": "Ali Şir Nevai",
-     "yanlis": "Yusuf Has Hacib",
-     "dogruSolda": true,
-     "tabela": "Ali Şir Nevai",
-     "aciklama": "Muhakemetü'l-Lügateyn Ali Şir Nevai'nin eseridir.",
-     "yanlisNeden": "Yusuf Has Hacib Kutadgu Bilig'in yazarıdır.",
+     "tabela": "Araplara Türkçe öğretmek",
+     "aciklama": "Kaşgarlı Mahmud Araplara Türkçe öğretmek için yazdı.",
+     "yanlisNeden": "Hükümdara öğüt Kutadgu Bilig'dir.",
      "anlat": [
-      "**Türk-İslam dünyasının eserleri**\n\n• **Siyasetname**: Yazarı: **Nizamülmülk**; Not: Büyük Selçuklu veziri; devlet yönetimi\n• **Mesnevi**: Yazarı: **Mevlânâ**; Not: Farsça; tasavvuf\n• **Muhakemetü'l-Lügateyn**: Yazarı: **Ali Şir Nevai**; Not: Türkçenin Farsçadan üstün olduğunu savunur\n• **Dede Korkut Hikâyeleri**: Yazarı: Anonim; Not: Oğuz Türklerinin hikâyeleri"
+      "• **Kutadgu Bilig:** **Yusuf Has Hacib**; Karahanlı; ilk Türk-İslam siyasetnamesi\n• **Divanü Lügati't-Türk:** **Kaşgarlı Mahmud**; **Araplara Türkçe öğretmek** için; ilk Türkçe sözlük\n• **Atabetü'l-Hakayık:** **Edip Ahmet Yükneki**; ahlak ve öğüt\n• **Divan-ı Hikmet:** **Hoca Ahmet Yesevi**; tasavvufi şiirler\n• **Siyasetname:** **Nizamülmülk**; devlet yönetimi\n• **Mesnevi:** **Mevlânâ**; Farsça; tasavvuf\n• **Muhakemetü'l-Lügateyn:** **Ali Şir Nevai**; **Türkçenin Farsçadan üstün** olduğunu savunur\n• **Dede Korkut Hikâyeleri:** **anonim**; Oğuz Türklerinin hikâyeleri\n\n**İslam bilginleri:** **Harezmi** cebirin kurucusu. **Farabi**'ye \"**ikinci öğretmen**\" (Muallim-i Sani) denir. **İbn Sina**'nın **El-Kanun fi't-Tıb**'ı Avrupa'da yüzyıllarca okutuldu."
      ]
     },
     {
-     "id": "q18",
-     "olay": "Aristoteles'ten sonra \"ikinci öğretmen\" (Muallim-i Sani) olarak anılan İslam bilgini hangisidir?",
+     "id": "t2",
+     "olay": "Divan-ı Hikmet kimin eseridir?",
+     "soru": "",
+     "dogru": "Hoca Ahmet Yesevi",
+     "yanlis": "Yunus Emre",
+     "dogruSolda": true,
+     "tabela": "Hoca Ahmet Yesevi",
+     "aciklama": "Divan-ı Hikmet Ahmet Yesevi'nindir.",
+     "yanlisNeden": "Yunus Emre'nin eseri Risaletü'n-Nushiyye'dir."
+    },
+    {
+     "id": "t3",
+     "olay": "Türkçenin Farsçadan üstün olduğunu savunan eser hangisidir?",
+     "soru": "",
+     "dogru": "Muhakemetü'l-Lügateyn (Ali Şir Nevai)",
+     "yanlis": "Divanü Lügati't-Türk",
+     "dogruSolda": false,
+     "tabela": "Muhakemetü'l-Lügateyn (Ali",
+     "aciklama": "Muhakemetü'l-Lügateyn bunu savunur.",
+     "yanlisNeden": "Divanü Lügati't-Türk sözlüktür."
+    },
+    {
+     "id": "t4",
+     "olay": "İlk Türk-İslam siyasetnamesi hangisidir?",
+     "soru": "",
+     "dogru": "Kutadgu Bilig",
+     "yanlis": "Siyasetname",
+     "dogruSolda": true,
+     "tabela": "Kutadgu Bilig",
+     "aciklama": "İlk Türk-İslam siyasetnamesi Kutadgu Bilig'dir.",
+     "yanlisNeden": "Nizamülmülk'ün Siyasetname'si daha sonradır."
+    },
+    {
+     "id": "t5",
+     "olay": "Dede Korkut Hikâyeleri'nin yazarı kimdir?",
+     "soru": "",
+     "dogru": "Anonim (bilinmiyor)",
+     "yanlis": "Yusuf Has Hacib",
+     "dogruSolda": false,
+     "tabela": "Anonim (bilinmiyor)",
+     "aciklama": "Dede Korkut anonimdir.",
+     "yanlisNeden": "Yusuf Has Hacib Kutadgu Bilig'i yazdı."
+    },
+    {
+     "id": "t6",
+     "olay": "Atabetü'l-Hakayık nasıl bir eserdir?",
+     "soru": "",
+     "dogru": "Ahlak ve öğüt kitabı",
+     "yanlis": "Sözlük",
+     "dogruSolda": true,
+     "tabela": "Ahlak ve öğüt kitabı",
+     "aciklama": "Atabetü'l-Hakayık öğüt kitabıdır.",
+     "yanlisNeden": "Sözlük Divanü Lügati't-Türk'tür."
+    },
+    {
+     "id": "t7",
+     "olay": "Cebirin kurucusu sayılan bilgin kimdir?",
+     "soru": "",
+     "dogru": "Harezmi",
+     "yanlis": "Farabi",
+     "dogruSolda": false,
+     "tabela": "Harezmi",
+     "aciklama": "Cebir Harezmi'yle anılır.",
+     "yanlisNeden": "Farabi filozoftur."
+    },
+    {
+     "id": "t8",
+     "olay": "\"İkinci öğretmen\" (Muallim-i Sani) olarak anılan kimdir?",
      "soru": "",
      "dogru": "Farabi",
-     "yanlis": "Biruni",
+     "yanlis": "İbn Sina",
      "dogruSolda": true,
      "tabela": "Farabi",
-     "aciklama": "Farabi'ye ikinci öğretmen denir; El-Kanun fi't-Tıb İbn Sina'nın, cebir Harezmi'nin adıyla anılır.",
-     "yanlisNeden": "Biruni astronomi ve coğrafya bilginidir.",
-     "anlat": [
-      "**Türk-İslam dünyasının eserleri**\n\n**İslam bilginleri:** **Harezmi** cebirin kurucusu sayılır. **Farabi**'ye Aristoteles'ten sonra \"**ikinci öğretmen**\" (Muallim-i Sani) denir. **İbn Sina**'nın tıp kitabı **El-Kanun fi't-Tıb** Avrupa'da yüzyıllarca okutuldu."
-     ]
+     "aciklama": "Aristoteles'ten sonra ikinci öğretmen Farabi'dir.",
+     "yanlisNeden": "İbn Sina tıpçıdır."
     },
     {
-     "id": "q25",
-     "olay": "Avrupa'da yüzyıllarca tıp kitabı olarak okutulan \"El-Kanun fi't-Tıb\" adlı eserin yazarı hangisidir?",
+     "id": "t9",
+     "olay": "Avrupa'da yüzyıllarca okutulan El-Kanun fi't-Tıb kimin eseridir?",
      "soru": "",
      "dogru": "İbn Sina",
-     "yanlis": "İbn Haldun",
+     "yanlis": "Harezmi",
      "dogruSolda": false,
      "tabela": "İbn Sina",
-     "aciklama": "El-Kanun fi't-Tıb İbn Sina'nındır. Farabi \"ikinci öğretmen\", Harezmi cebirin kurucusu olarak bilinir."
+     "aciklama": "El-Kanun İbn Sina'nındır.",
+     "yanlisNeden": "Harezmi matematikçidir."
     },
     {
-     "id": "q01",
-     "olay": "17. yüzyılda Osmanlı ülkesini ve komşu ülkeleri gezerek gördüklerini anlatan on ciltlik Seyahatname adlı eserin yazarı hangisidir?",
+     "id": "t10",
+     "olay": "Mesnevi hangi dilde yazılmıştır?",
+     "soru": "",
+     "dogru": "Farsça",
+     "yanlis": "Türkçe",
+     "dogruSolda": false,
+     "tabela": "Farsça",
+     "aciklama": "Mevlânâ Mesnevi'yi Farsça yazdı.",
+     "yanlisNeden": "Türkçe divan Yunus Emre'nindir."
+    }
+   ]
+  },
+  {
+   "id": "osmanli",
+   "ad": "Osmanlı eserleri yolu",
+   "alt": "Seyahatname'den Tarih-i Naima'ya",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "o1",
+     "olay": "On ciltlik Seyahatname'nin yazarı kimdir?",
      "soru": "",
      "dogru": "Evliya Çelebi",
      "yanlis": "Kâtip Çelebi",
      "dogruSolda": true,
      "tabela": "Evliya Çelebi",
-     "aciklama": "Kâtip Çelebi Cihannüma'yı, Piri Reis Kitab-ı Bahriye'yi yazdı; Seyahatname Evliya Çelebi'nindir.",
-     "yanlisNeden": "Unvan tuzağı: \"Çelebi\" ortak; Kâtip Çelebi Cihannüma'yı yazdı.",
+     "aciklama": "Seyahatname Evliya Çelebi'nindir.",
+     "yanlisNeden": "Kâtip Çelebi Cihannüma'yı yazdı.",
      "anlat": [
-      "**Osmanlı dönemi eserleri**\n\n• **Seyahatname**: Yazarı: **Evliya Çelebi**; Not: On ciltlik gezi kitabı\n• **Kitab-ı Bahriye**: Yazarı: **Piri Reis**; Not: Denizcilik kitabı; 1513 tarihli dünya haritası da Piri Reis'indir\n• **Cihannüma**, **Keşfü'z-Zunun**: Yazarı: **Kâtip Çelebi**; Not: Coğrafya ve kitaplar ansiklopedisi\n• **Mevlid** (Vesiletü'n-Necat): Yazarı: **Süleyman Çelebi**; Not: Hz. Muhammed'in doğumu"
+      "• **Seyahatname:** **Evliya Çelebi**; on ciltlik gezi kitabı\n• **Kitab-ı Bahriye:** **Piri Reis**; denizcilik; 1513 dünya haritası da onun\n• **Cihannüma, Keşfü'z-Zunun:** **Kâtip Çelebi**\n• **Mevlid (Vesiletü'n-Necat):** **Süleyman Çelebi**; Hz. Muhammed'in doğumu\n• **Muhammediye:** **Yazıcıoğlu Mehmed**; dinî eser\n• **Leyla ile Mecnun:** **Fuzuli**; aşk mesnevisi\n• **Hüsn ü Aşk:** **Şeyh Galip**; divan edebiyatının **son büyük mesnevisi**\n• **Tarih-i Naima:** **Naima**; **ilk resmî vakanüvis**"
      ]
     },
     {
-     "id": "q07",
-     "olay": "Akdeniz kıyılarına ilişkin ayrıntılı haritalar ve denizcilik bilgileri içeren Kitab-ı Bahriye adlı eser hangisine aittir?",
+     "id": "o2",
+     "olay": "Mevlid'in (Vesiletü'n-Necat) yazarı kimdir?",
+     "soru": "",
+     "dogru": "Süleyman Çelebi",
+     "yanlis": "Yazıcıoğlu Mehmed",
+     "dogruSolda": false,
+     "tabela": "Süleyman Çelebi",
+     "aciklama": "Mevlid Süleyman Çelebi'nindir.",
+     "yanlisNeden": "Yazıcıoğlu Muhammediye'yi yazdı."
+    },
+    {
+     "id": "o3",
+     "olay": "Muhammediye kimin eseridir?",
+     "soru": "",
+     "dogru": "Yazıcıoğlu Mehmed",
+     "yanlis": "Süleyman Çelebi",
+     "dogruSolda": true,
+     "tabela": "Yazıcıoğlu Mehmed",
+     "aciklama": "Muhammediye Yazıcıoğlu'nundur.",
+     "yanlisNeden": "Süleyman Çelebi Mevlid'i yazdı."
+    },
+    {
+     "id": "o4",
+     "olay": "Leyla ile Mecnun mesnevisinin yazarı kimdir?",
+     "soru": "",
+     "dogru": "Fuzuli",
+     "yanlis": "Şeyh Galip",
+     "dogruSolda": false,
+     "tabela": "Fuzuli",
+     "aciklama": "Leyla ile Mecnun Fuzuli'nindir.",
+     "yanlisNeden": "Şeyh Galip Hüsn ü Aşk'ı yazdı."
+    },
+    {
+     "id": "o5",
+     "olay": "Divan edebiyatının son büyük mesnevisi hangisidir?",
+     "soru": "",
+     "dogru": "Hüsn ü Aşk (Şeyh Galip)",
+     "yanlis": "Leyla ile Mecnun",
+     "dogruSolda": true,
+     "tabela": "Hüsn ü Aşk (Şeyh Galip)",
+     "aciklama": "Son büyük mesnevi Hüsn ü Aşk'tır.",
+     "yanlisNeden": "Leyla ile Mecnun Fuzuli'nin, daha eskidir."
+    },
+    {
+     "id": "o6",
+     "olay": "İlk resmî vakanüvis (devlet tarihçisi) kimdir?",
+     "soru": "",
+     "dogru": "Naima",
+     "yanlis": "Evliya Çelebi",
+     "dogruSolda": false,
+     "tabela": "Naima",
+     "aciklama": "İlk resmî vakanüvis Naima'dır.",
+     "yanlisNeden": "Evliya Çelebi gezgindir."
+    },
+    {
+     "id": "o7",
+     "olay": "1513 tarihli dünya haritası kimindir?",
      "soru": "",
      "dogru": "Piri Reis",
-     "yanlis": "Turgut Reis",
+     "yanlis": "Kâtip Çelebi",
      "dogruSolda": true,
      "tabela": "Piri Reis",
-     "aciklama": "Kitab-ı Bahriye Piri Reis'in eseridir; 1513 tarihli dünya haritası da ona aittir.",
-     "yanlisNeden": "Turgut Reis denizcidir, bu eserin yazarı değildir."
+     "aciklama": "Harita Piri Reis'indir.",
+     "yanlisNeden": "Kâtip Çelebi coğrafya kitabı yazdı."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Osmanlı dönemi eserleri",
-   "alt": "Yapılar ve mimarları, Dünya edebiyatının eserleri",
+   "id": "yapi",
+   "ad": "Yapılar ve mimarlar yolu",
+   "alt": "Sinan'dan Balyanlara",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q22",
-     "olay": "1513 tarihli dünya haritasının da sahibi olan denizcinin yazdığı denizcilik kitabı hangisidir?",
+     "id": "y1",
+     "olay": "Mimar Sinan'ın ustalık eseri hangisidir?",
      "soru": "",
-     "dogru": "Kitab-ı Bahriye",
-     "yanlis": "Keşfü'z-Zunun",
-     "dogruSolda": false,
-     "tabela": "Kitab-ı Bahriye",
-     "aciklama": "Kitab-ı Bahriye ve 1513 dünya haritası Piri Reis'indir. Cihannüma Kâtip Çelebi'nin, Seyahatname Evliya Çelebi'nindir."
-    },
-    {
-     "id": "q28",
-     "olay": "Aşağıdaki eser - yazar eşleştirmelerinden hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Muhammediye – Süleyman Çelebi",
-     "yanlis": "Cihannüma – Kâtip Çelebi",
+     "dogru": "Selimiye",
+     "yanlis": "Süleymaniye",
      "dogruSolda": true,
-     "tabela": "Osmanlı dönemi eserleri",
-     "aciklama": "Muhammediye Yazıcıoğlu Mehmed'in eseridir; Süleyman Çelebi'nin eseri Mevlid'dir.",
-     "yanlisNeden": "Doğrudur; Cihannüma ve Keşfü'z-Zunun Kâtip Çelebi'nindir."
-    },
-    {
-     "id": "q09",
-     "olay": "Aşağıdaki eser - yazar eşleştirmelerinden hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Mevlid - Yazıcıoğlu Mehmed",
-     "yanlis": "Leyla ile Mecnun - Fuzuli",
-     "dogruSolda": false,
-     "tabela": "Mevlid - Yazıcıoğlu Mehmed",
-     "aciklama": "Mevlid Süleyman Çelebi'nindir; Yazıcıoğlu Mehmed'in eseri Muhammediye'dir.",
-     "yanlisNeden": "Leyla ile Mecnun - Fuzuli doğrudur.",
+     "tabela": "Selimiye",
+     "aciklama": "Selimiye ustalık eseridir.",
+     "yanlisNeden": "Süleymaniye kalfalık eseridir.",
      "anlat": [
-      "**Osmanlı dönemi eserleri**\n\n• **Muhammediye**: Yazarı: **Yazıcıoğlu Mehmed**; Not: Dinî eser\n• **Leyla ile Mecnun**: Yazarı: **Fuzuli**; Not: Aşk mesnevisi\n• **Hüsn ü Aşk**: Yazarı: **Şeyh Galip**; Not: Divan edebiyatının son büyük mesnevisi\n• **Tarih-i Naima**: Yazarı: **Naima**; Not: İlk resmî vakanüvis (devlet tarihçisi)"
+      "• **Şehzade, Süleymaniye, Selimiye:** **Mimar Sinan**'ın **çıraklık, kalfalık, ustalık** eserleri; Selimiye **Edirne**'de\n• **Sultanahmet Camii:** **Sedefkâr Mehmed Ağa** (I. Ahmet dönemi)\n• **Bursa Ulu Camii:** Yıldırım Bayezid dönemi; **çok kubbeli**\n• **Edirne Üç Şerefeli Camii:** **II. Murat** dönemi\n• **Divriği Ulu Camii ve Darüşşifası:** **Mengücekliler**; Sivas\n• **Topkapı Sarayı:** Fatih dönemi\n• **Dolmabahçe Sarayı:** **Abdülmecit** dönemi; **Balyan** ailesi"
      ]
     },
     {
-     "id": "q24",
-     "olay": "Divan edebiyatının son büyük mesnevisi kabul edilen \"Hüsn ü Aşk\" adlı eserin yazarı hangisidir?",
+     "id": "y2",
+     "olay": "Mimar Sinan'ın çıraklık eseri hangisidir?",
      "soru": "",
-     "dogru": "Şeyh Galip",
-     "yanlis": "Fuzuli",
+     "dogru": "Şehzade Camii",
+     "yanlis": "Selimiye",
      "dogruSolda": false,
-     "tabela": "Şeyh Galip",
-     "aciklama": "Hüsn ü Aşk Şeyh Galip'indir. Leyla ile Mecnun mesnevisi Fuzuli'nindir."
+     "tabela": "Şehzade Camii",
+     "aciklama": "Şehzade çıraklık eseridir.",
+     "yanlisNeden": "Selimiye ustalık eseridir."
     },
     {
-     "id": "q08",
-     "olay": "İstanbul'da I. Ahmet döneminde yaptırılan ve altı minaresiyle dikkat çeken Sultanahmet Camii'nin mimarı hangisidir?",
+     "id": "y3",
+     "olay": "Süleymaniye Camii Sinan'ın hangi dönem eseridir?",
+     "soru": "",
+     "dogru": "Kalfalık",
+     "yanlis": "Çıraklık",
+     "dogruSolda": true,
+     "tabela": "Kalfalık",
+     "aciklama": "Süleymaniye kalfalık eseridir.",
+     "yanlisNeden": "Şehzade çıraklık eseridir."
+    },
+    {
+     "id": "y4",
+     "olay": "Sultanahmet Camii'nin mimarı kimdir?",
      "soru": "",
      "dogru": "Sedefkâr Mehmed Ağa",
-     "yanlis": "Davut Ağa",
-     "dogruSolda": true,
+     "yanlis": "Mimar Sinan",
+     "dogruSolda": false,
      "tabela": "Sedefkâr Mehmed Ağa",
-     "aciklama": "Sultanahmet Camii I. Ahmet döneminde Sedefkâr Mehmed Ağa tarafından yapıldı.",
-     "yanlisNeden": "Davut Ağa Sinan'ın ardılıdır ama bu caminin mimarı değildir.",
-     "anlat": [
-      "**Yapılar ve mimarları**\n\n• **Şehzade**, **Süleymaniye**, **Selimiye**: **Mimar Sinan**: çıraklık, kalfalık, ustalık eseri; Selimiye **Edirne**'dedir\n• **Sultanahmet Camii**: **Sedefkâr Mehmed Ağa** (I. Ahmet dönemi)\n• **Bursa Ulu Camii**: Yıldırım Bayezid dönemi; çok kubbeli\n• **Edirne Üç Şerefeli Camii**: II. Murat dönemi\n• **Divriği Ulu Camii ve Darüşşifası**: Mengücekliler; Sivas\n• **Topkapı Sarayı**: Fatih dönemi"
-     ]
+     "aciklama": "Sultanahmet'i Sedefkâr Mehmed Ağa yaptı.",
+     "yanlisNeden": "Sinan, I. Ahmet döneminden önce öldü."
     },
     {
-     "id": "q10",
-     "olay": "Aşağıdaki dünya edebiyatı eser - yazar eşleştirmelerinden hangisi doğrudur?",
+     "id": "y5",
+     "olay": "Dolmabahçe Sarayı'nı hangi aile yaptı?",
      "soru": "",
-     "dogru": "Don Kişot - Cervantes",
-     "yanlis": "Suç ve Ceza - Tolstoy",
+     "dogru": "Balyan ailesi",
+     "yanlis": "Fossati kardeşler",
      "dogruSolda": true,
-     "tabela": "Don Kişot - Cervantes",
-     "aciklama": "Suç ve Ceza Dostoyevski'nin, Faust Goethe'nin, Sefiller Victor Hugo'nundur.",
-     "yanlisNeden": "Suç ve Ceza Dostoyevski'nindir; Tolstoy Savaş ve Barış'ın yazarıdır.",
-     "anlat": [
-      "**Yapılar ve mimarları**\n\n• **Dolmabahçe Sarayı**: Abdülmecit dönemi; **Balyan** ailesi",
-      "**Dünya edebiyatının eserleri**\n\n• **İlyada**, **Odysseia**: **Homeros**\n• **İlahi Komedya**: **Dante**\n• **Don Kişot**: **Cervantes**\n• **Hamlet**, **Romeo ve Juliet**: **Shakespeare**\n• **Faust**: **Goethe**\n• **Sefiller**: **Victor Hugo**\n• **Savaş ve Barış**: **Tolstoy**\n• **Suç ve Ceza**: **Dostoyevski**\n• **Dönüşüm**: **Kafka**\n• **Yüzyıllık Yalnızlık**: **Gabriel García Márquez**\n• **Küçük Prens**: **Antoine de Saint-Exupéry**"
-     ]
+     "tabela": "Balyan ailesi",
+     "aciklama": "Dolmabahçe Balyanların eseridir.",
+     "yanlisNeden": "Fossatiler Ayasofya onarımıyla bilinir."
     },
     {
-     "id": "q29",
-     "olay": "Aşağıdaki eser - yazar eşleştirmeleri veriliyor:\nI. Faust – Goethe\nII. Suç ve Ceza – Tolstoy\nIII. Dönüşüm – Kafka\nIV. İlahi Komedya – Dante",
-     "soru": "Bu eşleştirmelerden hangileri doğrudur?",
-     "dogru": "I, III ve IV",
-     "yanlis": "II, III ve IV",
+     "id": "y6",
+     "olay": "Divriği Ulu Camii ve Darüşşifası'nı hangi devlet yaptırdı?",
+     "soru": "",
+     "dogru": "Mengücekliler",
+     "yanlis": "Osmanlılar",
+     "dogruSolda": false,
+     "tabela": "Mengücekliler",
+     "aciklama": "Divriği Mengüceklilerindir.",
+     "yanlisNeden": "Osmanlı yapısı değildir."
+    },
+    {
+     "id": "y7",
+     "olay": "Edirne Üç Şerefeli Camii kimin döneminde yapıldı?",
+     "soru": "",
+     "dogru": "II. Murat",
+     "yanlis": "II. Selim",
      "dogruSolda": true,
-     "tabela": "Dünya edebiyatının eserleri",
-     "aciklama": "Suç ve Ceza Dostoyevski'nindir; Tolstoy'un eseri Savaş ve Barış'tır. I, III ve IV doğrudur.",
-     "yanlisNeden": "II yanlıştır; I de doğrudur."
+     "tabela": "II. Murat",
+     "aciklama": "Üç Şerefeli II. Murat dönemindedir.",
+     "yanlisNeden": "Edirne'deki II. Selim yapısı Selimiye'dir."
+    },
+    {
+     "id": "y8",
+     "olay": "Çok kubbeli Bursa Ulu Camii kimin dönemindedir?",
+     "soru": "",
+     "dogru": "Yıldırım Bayezid",
+     "yanlis": "Orhan Bey",
+     "dogruSolda": false,
+     "tabela": "Yıldırım Bayezid",
+     "aciklama": "Bursa Ulu Camii Yıldırım dönemindedir.",
+     "yanlisNeden": "Orhan Bey Bursa'yı aldı ama Ulu Camii sonradır."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Resim, heykel ve müzik",
-   "alt": "Dünyadan UNESCO mirası, Uluslararası ödüller ve Türkiye",
+   "id": "dunya",
+   "ad": "Dünya edebiyatı yolu",
+   "alt": "Homeros'tan Saint-Exupéry'ye",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q03",
-     "olay": "Rönesans döneminin önemli eserlerinden biri olan Son Akşam Yemeği tablosu aşağıdaki sanatçılardan hangisine aittir?",
+     "id": "w1",
+     "olay": "İlyada ve Odysseia'nın yazarı kimdir?",
+     "soru": "",
+     "dogru": "Homeros",
+     "yanlis": "Dante",
+     "dogruSolda": true,
+     "tabela": "Homeros",
+     "aciklama": "İlyada ve Odysseia Homeros'undur.",
+     "yanlisNeden": "Dante İlahi Komedya'yı yazdı.",
+     "anlat": [
+      "• **İlyada, Odysseia:** **Homeros**\n• **İlahi Komedya:** **Dante**\n• **Don Kişot:** **Cervantes**\n• **Hamlet, Romeo ve Juliet:** **Shakespeare**\n• **Faust:** **Goethe**\n• **Sefiller:** **Victor Hugo**\n• **Savaş ve Barış:** **Tolstoy**\n• **Suç ve Ceza:** **Dostoyevski**\n• **Dönüşüm:** **Kafka**\n• **Yüzyıllık Yalnızlık:** **Gabriel García Márquez**\n• **Küçük Prens:** **Antoine de Saint-Exupéry**"
+     ]
+    },
+    {
+     "id": "w2",
+     "olay": "İlahi Komedya kimin eseridir?",
+     "soru": "",
+     "dogru": "Dante",
+     "yanlis": "Goethe",
+     "dogruSolda": false,
+     "tabela": "Dante",
+     "aciklama": "İlahi Komedya Dante'nindir.",
+     "yanlisNeden": "Goethe Faust'u yazdı."
+    },
+    {
+     "id": "w3",
+     "olay": "Don Kişot kimin eseridir?",
+     "soru": "",
+     "dogru": "Cervantes",
+     "yanlis": "Shakespeare",
+     "dogruSolda": true,
+     "tabela": "Cervantes",
+     "aciklama": "Don Kişot Cervantes'indir.",
+     "yanlisNeden": "Shakespeare Hamlet'i yazdı."
+    },
+    {
+     "id": "w4",
+     "olay": "Hamlet ve Romeo ve Juliet kimin eserleridir?",
+     "soru": "",
+     "dogru": "Shakespeare",
+     "yanlis": "Cervantes",
+     "dogruSolda": false,
+     "tabela": "Shakespeare",
+     "aciklama": "Bunlar Shakespeare'indir.",
+     "yanlisNeden": "Cervantes Don Kişot'u yazdı."
+    },
+    {
+     "id": "w5",
+     "olay": "Faust kimin eseridir?",
+     "soru": "",
+     "dogru": "Goethe",
+     "yanlis": "Dante",
+     "dogruSolda": true,
+     "tabela": "Goethe",
+     "aciklama": "Faust Goethe'nindir.",
+     "yanlisNeden": "Dante İlahi Komedya'yı yazdı."
+    },
+    {
+     "id": "w6",
+     "olay": "Sefiller kimin eseridir?",
+     "soru": "",
+     "dogru": "Victor Hugo",
+     "yanlis": "Tolstoy",
+     "dogruSolda": false,
+     "tabela": "Victor Hugo",
+     "aciklama": "Sefiller Victor Hugo'nundur.",
+     "yanlisNeden": "Tolstoy Savaş ve Barış'ı yazdı."
+    },
+    {
+     "id": "w7",
+     "olay": "Savaş ve Barış kimin eseridir?",
+     "soru": "",
+     "dogru": "Tolstoy",
+     "yanlis": "Dostoyevski",
+     "dogruSolda": true,
+     "tabela": "Tolstoy",
+     "aciklama": "Savaş ve Barış Tolstoy'undur.",
+     "yanlisNeden": "Dostoyevski Suç ve Ceza'yı yazdı."
+    },
+    {
+     "id": "w8",
+     "olay": "Suç ve Ceza kimin eseridir?",
+     "soru": "",
+     "dogru": "Dostoyevski",
+     "yanlis": "Tolstoy",
+     "dogruSolda": false,
+     "tabela": "Dostoyevski",
+     "aciklama": "Suç ve Ceza Dostoyevski'nindir.",
+     "yanlisNeden": "Tolstoy Savaş ve Barış'ı yazdı."
+    },
+    {
+     "id": "w9",
+     "olay": "Dönüşüm kimin eseridir?",
+     "soru": "",
+     "dogru": "Kafka",
+     "yanlis": "Márquez",
+     "dogruSolda": true,
+     "tabela": "Kafka",
+     "aciklama": "Dönüşüm Kafka'nındır.",
+     "yanlisNeden": "Márquez Yüzyıllık Yalnızlık'ı yazdı."
+    },
+    {
+     "id": "w10",
+     "olay": "Yüzyıllık Yalnızlık kimin eseridir?",
+     "soru": "",
+     "dogru": "Gabriel García Márquez",
+     "yanlis": "Kafka",
+     "dogruSolda": true,
+     "tabela": "Gabriel García Márquez",
+     "aciklama": "Yüzyıllık Yalnızlık Márquez'indir.",
+     "yanlisNeden": "Kafka Dönüşüm'ü yazdı."
+    },
+    {
+     "id": "w11",
+     "olay": "Küçük Prens kimin eseridir?",
+     "soru": "",
+     "dogru": "Antoine de Saint-Exupéry",
+     "yanlis": "Victor Hugo",
+     "dogruSolda": false,
+     "tabela": "Antoine de Saint-Exupéry",
+     "aciklama": "Küçük Prens Saint-Exupéry'nindir.",
+     "yanlisNeden": "Victor Hugo Sefiller'i yazdı."
+    }
+   ]
+  },
+  {
+   "id": "sanat",
+   "ad": "Resim, heykel, müzik yolu",
+   "alt": "Da Vinci'den Çaykovski'ye",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "r1",
+     "olay": "Son Akşam Yemeği kimin eseridir?",
      "soru": "",
      "dogru": "Leonardo da Vinci",
      "yanlis": "Michelangelo",
      "dogruSolda": false,
      "tabela": "Leonardo da Vinci",
-     "aciklama": "Michelangelo Sistina Şapeli tavanını ve Davut heykelini yaptı; Son Akşam Yemeği ve Mona Lisa Leonardo da Vinci'nindir.",
-     "yanlisNeden": "Rönesans tuzağı: Michelangelo Sistina tavanını yaptı.",
+     "aciklama": "Son Akşam Yemeği da Vinci'nindir.",
+     "yanlisNeden": "Michelangelo Sistina tavanını yaptı.",
      "anlat": [
-      "**Resim, heykel ve müzik**\n\n• **Mona Lisa**, **Son Akşam Yemeği**: **Leonardo da Vinci**\n• **Sistina Şapeli tavanı**, **Davut heykeli**: **Michelangelo**\n• **Gece Devriyesi**: **Rembrandt**\n• **İnci Küpeli Kız**: **Vermeer**\n• **Yıldızlı Gece**, **Ayçiçekleri**: **Van Gogh**\n• **Çığlık**: **Edvard Munch**\n• **Guernica**: **Picasso**\n• **Belleğin Azmi**: **Salvador Dalí**\n• **Düşünen Adam**: **Rodin** (heykel)\n• **9. Senfoni** (Neşeye Övgü): **Beethoven**"
+      "• **Mona Lisa, Son Akşam Yemeği:** **Leonardo da Vinci**\n• **Sistina Şapeli tavanı, Davut heykeli:** **Michelangelo**\n• **Gece Devriyesi:** **Rembrandt** · **İnci Küpeli Kız:** **Vermeer**\n• **Yıldızlı Gece, Ayçiçekleri:** **Van Gogh** · **Çığlık:** **Edvard Munch**\n• **Guernica:** **Picasso** · **Belleğin Azmi:** **Salvador Dalí**\n• **Düşünen Adam:** **Rodin** (heykel)",
+      "**Müzik:**\n• **9. Senfoni (Neşeye Övgü):** **Beethoven**\n• **Dört Mevsim:** **Vivaldi**\n• **Sihirli Flüt:** **Mozart**\n• **Kuğu Gölü:** **Çaykovski**"
      ]
     },
     {
-     "id": "q11",
-     "olay": "İspanya İç Savaşı sırasında bombalanan bir kasabanın acısını anlatan Guernica tablosu aşağıdaki ressamlardan hangisine aittir?",
+     "id": "r2",
+     "olay": "Sistina Şapeli tavanını kim boyadı?",
      "soru": "",
-     "dogru": "Pablo Picasso",
+     "dogru": "Michelangelo",
+     "yanlis": "Leonardo da Vinci",
+     "dogruSolda": true,
+     "tabela": "Michelangelo",
+     "aciklama": "Sistina tavanı Michelangelo'nundur.",
+     "yanlisNeden": "Da Vinci Mona Lisa'yı yaptı."
+    },
+    {
+     "id": "r3",
+     "olay": "Davut heykeli kimin eseridir?",
+     "soru": "",
+     "dogru": "Michelangelo",
+     "yanlis": "Rodin",
+     "dogruSolda": false,
+     "tabela": "Michelangelo",
+     "aciklama": "Davut Michelangelo'nundur.",
+     "yanlisNeden": "Rodin Düşünen Adam'ı yaptı."
+    },
+    {
+     "id": "r4",
+     "olay": "Gece Devriyesi kimin eseridir?",
+     "soru": "",
+     "dogru": "Rembrandt",
+     "yanlis": "Vermeer",
+     "dogruSolda": true,
+     "tabela": "Rembrandt",
+     "aciklama": "Gece Devriyesi Rembrandt'ındır.",
+     "yanlisNeden": "Vermeer İnci Küpeli Kız'ı yaptı."
+    },
+    {
+     "id": "r5",
+     "olay": "İnci Küpeli Kız kimin eseridir?",
+     "soru": "",
+     "dogru": "Vermeer",
+     "yanlis": "Rembrandt",
+     "dogruSolda": false,
+     "tabela": "Vermeer",
+     "aciklama": "İnci Küpeli Kız Vermeer'indir.",
+     "yanlisNeden": "Rembrandt Gece Devriyesi'ni yaptı."
+    },
+    {
+     "id": "r6",
+     "olay": "Yıldızlı Gece kimin eseridir?",
+     "soru": "",
+     "dogru": "Van Gogh",
+     "yanlis": "Munch",
+     "dogruSolda": true,
+     "tabela": "Van Gogh",
+     "aciklama": "Yıldızlı Gece Van Gogh'undur.",
+     "yanlisNeden": "Munch Çığlık'ı yaptı."
+    },
+    {
+     "id": "r7",
+     "olay": "Çığlık tablosu kimin eseridir?",
+     "soru": "",
+     "dogru": "Edvard Munch",
+     "yanlis": "Van Gogh",
+     "dogruSolda": false,
+     "tabela": "Edvard Munch",
+     "aciklama": "Çığlık Munch'undur.",
+     "yanlisNeden": "Van Gogh Ayçiçekleri'ni yaptı."
+    },
+    {
+     "id": "r8",
+     "olay": "Guernica kimin eseridir?",
+     "soru": "",
+     "dogru": "Picasso",
      "yanlis": "Salvador Dalí",
      "dogruSolda": true,
-     "tabela": "Pablo Picasso",
-     "aciklama": "Guernica Picasso'nundur; Dalí Belleğin Azmi'ni, Van Gogh Yıldızlı Gece'yi, Munch Çığlık'ı yaptı.",
-     "yanlisNeden": "Dalí Belleğin Azmi'nin ressamıdır."
+     "tabela": "Picasso",
+     "aciklama": "Guernica Picasso'nundur.",
+     "yanlisNeden": "Dalí Belleğin Azmi'ni yaptı."
     },
     {
-     "id": "q17",
-     "olay": "Barok dönemin önemli eserlerinden biri olan Dört Mevsim adlı eserin bestecisi hangisidir?",
+     "id": "r9",
+     "olay": "Belleğin Azmi kimin eseridir?",
      "soru": "",
-     "dogru": "Vivaldi",
+     "dogru": "Salvador Dalí",
+     "yanlis": "Picasso",
+     "dogruSolda": false,
+     "tabela": "Salvador Dalí",
+     "aciklama": "Belleğin Azmi Dalí'nindir.",
+     "yanlisNeden": "Picasso Guernica'yı yaptı."
+    },
+    {
+     "id": "r10",
+     "olay": "Düşünen Adam heykeli kimin eseridir?",
+     "soru": "",
+     "dogru": "Rodin",
+     "yanlis": "Michelangelo",
+     "dogruSolda": false,
+     "tabela": "Rodin",
+     "aciklama": "Düşünen Adam Rodin'indir.",
+     "yanlisNeden": "Michelangelo Davut'u yaptı."
+    },
+    {
+     "id": "r11",
+     "olay": "Neşeye Övgü bölümüyle bilinen 9. Senfoni kimin eseridir?",
+     "soru": "",
+     "dogru": "Beethoven",
      "yanlis": "Mozart",
      "dogruSolda": true,
-     "tabela": "Vivaldi",
-     "aciklama": "Dört Mevsim Vivaldi'nindir; Beethoven 9. Senfoni'yi, Mozart Sihirli Flüt'ü besteledi.",
-     "yanlisNeden": "Mozart Sihirli Flüt'ün bestecisidir.",
-     "anlat": [
-      "**Resim, heykel ve müzik**\n\n• **Dört Mevsim**: **Vivaldi**\n• **Sihirli Flüt**: **Mozart**\n• **Kuğu Gölü**: **Çaykovski**\nSakın düşme: Son Akşam Yemeği Leonardo da Vinci'nin, Sistina Şapeli tavanı Michelangelo'nundur. Guernica Picasso'nun, Yıldızlı Gece Van Gogh'undur."
-     ]
+     "tabela": "Beethoven",
+     "aciklama": "9. Senfoni Beethoven'ındır.",
+     "yanlisNeden": "Mozart Sihirli Flüt'ü besteledi."
     },
     {
-     "id": "q12",
-     "olay": "İnka uygarlığından kalan ve UNESCO Dünya Mirası Listesi'nde yer alan Machu Picchu aşağıdaki ülkelerden hangisindedir?",
+     "id": "r12",
+     "olay": "Dört Mevsim kimin eseridir?",
+     "soru": "",
+     "dogru": "Vivaldi",
+     "yanlis": "Çaykovski",
+     "dogruSolda": false,
+     "tabela": "Vivaldi",
+     "aciklama": "Dört Mevsim Vivaldi'nindir.",
+     "yanlisNeden": "Çaykovski Kuğu Gölü'nü besteledi."
+    },
+    {
+     "id": "r13",
+     "olay": "Sihirli Flüt operası kimin eseridir?",
+     "soru": "",
+     "dogru": "Mozart",
+     "yanlis": "Beethoven",
+     "dogruSolda": true,
+     "tabela": "Mozart",
+     "aciklama": "Sihirli Flüt Mozart'ındır.",
+     "yanlisNeden": "Beethoven 9. Senfoni'yi besteledi."
+    },
+    {
+     "id": "r14",
+     "olay": "Kuğu Gölü balesi kimin eseridir?",
+     "soru": "",
+     "dogru": "Çaykovski",
+     "yanlis": "Vivaldi",
+     "dogruSolda": false,
+     "tabela": "Çaykovski",
+     "aciklama": "Kuğu Gölü Çaykovski'nindir.",
+     "yanlisNeden": "Vivaldi Dört Mevsim'i besteledi."
+    },
+    {
+     "id": "r15",
+     "olay": "Mona Lisa kimin eseridir?",
+     "soru": "",
+     "dogru": "Leonardo da Vinci",
+     "yanlis": "Vermeer",
+     "dogruSolda": true,
+     "tabela": "Leonardo da Vinci",
+     "aciklama": "Mona Lisa da Vinci'nindir.",
+     "yanlisNeden": "Vermeer İnci Küpeli Kız'ı yaptı."
+    }
+   ]
+  },
+  {
+   "id": "unesco",
+   "ad": "UNESCO mirası yolu",
+   "alt": "Machu Picchu'dan Paskalya Adası'na",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "u1",
+     "olay": "Machu Picchu hangi ülkededir?",
      "soru": "",
      "dogru": "Peru",
      "yanlis": "Şili",
      "dogruSolda": true,
      "tabela": "Peru",
-     "aciklama": "Machu Picchu Peru'dadır; Şili'deki dünya mirası örneği Paskalya Adası'dır.",
-     "yanlisNeden": "Şili Paskalya Adası ile bilinir.",
+     "aciklama": "Machu Picchu Peru'dadır.",
+     "yanlisNeden": "Şili'de Paskalya Adası vardır.",
      "anlat": [
-      "**Dünyadan UNESCO mirası**\n\n• **Machu Picchu**: Peru\n• **Taç Mahal**: Hindistan\n• **Çin Seddi**: Çin\n• **Petra**: Ürdün\n• **Angkor**: Kamboçya\n• **Giza piramitleri**: Mısır\n• **Akropolis**: Yunanistan\n• **Pompei**: İtalya\n• **Stonehenge**: İngiltere\n• **Paskalya Adası (Rapa Nui)**: Şili"
+      "• **Machu Picchu:** Peru · **Taç Mahal:** Hindistan · **Çin Seddi:** Çin\n• **Petra:** Ürdün · **Angkor:** Kamboçya · **Giza piramitleri:** Mısır\n• **Akropolis:** Yunanistan · **Pompei:** İtalya · **Stonehenge:** İngiltere\n• **Paskalya Adası (Rapa Nui):** Şili\n\nTürkiye'nin Dünya Mirası Listesi'nde **22** alanı var. **2026** toplantısında Türkiye'den yeni alan **eklenmedi**. Bir sonraki (**49.**) toplantıya **Türkiye ev sahipliği** yapacak. **Dede Korkut mirası** **somut olmayan** kültürel miras listesindedir."
      ]
     },
     {
-     "id": "q13",
-     "olay": "I. Petra - Ürdün\nII. Angkor - Kamboçya\nIII. Taç Mahal - Hindistan\nIV. Stonehenge - İrlanda",
-     "soru": "Yukarıda verilen tarihî yapı - ülke eşleştirmelerinden hangileri doğrudur?",
-     "dogru": "I, II ve III",
-     "yanlis": "II, III ve IV",
+     "id": "u2",
+     "olay": "Petra hangi ülkededir?",
+     "soru": "",
+     "dogru": "Ürdün",
+     "yanlis": "Mısır",
      "dogruSolda": false,
-     "tabela": "Dünyadan UNESCO mirası",
-     "aciklama": "IV yanlıştır: Stonehenge İngiltere'dedir.",
-     "yanlisNeden": "IV yanlıştır."
+     "tabela": "Ürdün",
+     "aciklama": "Petra Ürdün'dedir.",
+     "yanlisNeden": "Mısır'da Giza piramitleri vardır."
     },
     {
-     "id": "q04",
-     "olay": "Semih Kaplanoğlu'nun yönettiği Bal filmi, 2010 yılında aşağıdaki ödüllerden hangisini kazanmıştır?",
+     "id": "u3",
+     "olay": "Angkor hangi ülkededir?",
      "soru": "",
-     "dogru": "Berlin Altın Ayı",
-     "yanlis": "Venedik Altın Aslan",
-     "dogruSolda": false,
-     "tabela": "Berlin Altın Ayı",
-     "aciklama": "Türk filmlerinin Altın Palmiyeleri Yol ve Kış Uykusu'dur; Bal Berlin'de Altın Ayı kazandı.",
-     "yanlisNeden": "Festival karıştırıldı: Venedik'in ödülü Altın Aslan'dır.",
-     "anlat": [
-      "**Dünyadan UNESCO mirası**\n\n• Türkiye'nin Dünya Mirası Listesi'nde **22** alanı vardır. **2026**'daki komite toplantısında Türkiye'den yeni alan eklenmedi. Bir sonraki (49.) toplantıya **Türkiye ev sahipliği yapacak**.\n• **Dede Korkut mirası** somut olmayan kültürel miras listesindedir.",
-      "**Uluslararası ödüller ve Türkiye**\n\n• **Nobel**: Nerede?: İsveç (Barış ödülü Norveç, Oslo); Türkiye'den kazananlar: **Orhan Pamuk** edebiyat **2006**; **Aziz Sancar** kimya **2015**\n• **Altın Palmiye**: Nerede?: **Cannes** (Fransa); Türkiye'den kazananlar: **Yılmaz Güney**, **Yol** (**1982**, ortak); **Nuri Bilge Ceylan**, **Kış Uykusu** (**2014**)\n• **Altın Ayı**: Nerede?: **Berlin** (Almanya); Türkiye'den kazananlar: **Semih Kaplanoğlu**, **Bal** (**2010**)"
-     ]
+     "dogru": "Kamboçya",
+     "yanlis": "Hindistan",
+     "dogruSolda": true,
+     "tabela": "Kamboçya",
+     "aciklama": "Angkor Kamboçya'dadır.",
+     "yanlisNeden": "Hindistan'da Taç Mahal vardır."
     },
     {
-     "id": "q16",
-     "olay": "Aşağıdaki Türk filmlerinden hangisi Cannes Film Festivali'nde Altın Palmiye ödülü kazanmıştır?",
+     "id": "u4",
+     "olay": "Paskalya Adası (Rapa Nui) hangi ülkenindir?",
      "soru": "",
-     "dogru": "Kış Uykusu",
-     "yanlis": "Ahlat Ağacı",
+     "dogru": "Şili",
+     "yanlis": "Peru",
      "dogruSolda": false,
-     "tabela": "Kış Uykusu",
-     "aciklama": "Kış Uykusu 2014'te Altın Palmiye kazandı; Bal 2010'da Berlin'de Altın Ayı aldı.",
-     "yanlisNeden": "Ahlat Ağacı Altın Palmiye almadı."
+     "tabela": "Şili",
+     "aciklama": "Paskalya Adası Şili'nindir.",
+     "yanlisNeden": "Peru'da Machu Picchu vardır."
+    },
+    {
+     "id": "u5",
+     "olay": "Stonehenge hangi ülkededir?",
+     "soru": "",
+     "dogru": "İngiltere",
+     "yanlis": "İrlanda",
+     "dogruSolda": true,
+     "tabela": "İngiltere",
+     "aciklama": "Stonehenge İngiltere'dedir.",
+     "yanlisNeden": "İrlanda yanlıştır."
+    },
+    {
+     "id": "u6",
+     "olay": "Pompei hangi ülkededir?",
+     "soru": "",
+     "dogru": "İtalya",
+     "yanlis": "Yunanistan",
+     "dogruSolda": false,
+     "tabela": "İtalya",
+     "aciklama": "Pompei İtalya'dadır.",
+     "yanlisNeden": "Yunanistan'da Akropolis vardır."
+    },
+    {
+     "id": "u7",
+     "olay": "Dede Korkut mirası hangi UNESCO listesindedir?",
+     "soru": "",
+     "dogru": "Somut olmayan kültürel miras",
+     "yanlis": "Dünya Mirası (somut)",
+     "dogruSolda": true,
+     "tabela": "Somut olmayan kültürel miras",
+     "aciklama": "Dede Korkut somut olmayan mirastır.",
+     "yanlisNeden": "Somut listede yapılar ve alanlar vardır."
+    },
+    {
+     "id": "u8",
+     "olay": "UNESCO Dünya Mirası Komitesi'nin 49. toplantısına hangi ülke ev sahipliği yapacak?",
+     "soru": "",
+     "dogru": "Türkiye",
+     "yanlis": "İtalya",
+     "dogruSolda": false,
+     "tabela": "Türkiye",
+     "aciklama": "49. toplantı Türkiye'de olacak.",
+     "yanlisNeden": "İtalya yanlıştır."
+    },
+    {
+     "id": "u9",
+     "olay": "2026 komite toplantısında Türkiye'den kaç yeni alan eklendi?",
+     "soru": "",
+     "dogru": "Hiç eklenmedi",
+     "yanlis": "Bir alan",
+     "dogruSolda": true,
+     "tabela": "Hiç eklenmedi",
+     "aciklama": "2026'da yeni Türk alanı eklenmedi; sayı 22'de kaldı.",
+     "yanlisNeden": "Son ekleme 2025'teydi."
+    },
+    {
+     "id": "u10",
+     "olay": "Taç Mahal hangi ülkededir?",
+     "soru": "",
+     "dogru": "Hindistan",
+     "yanlis": "Kamboçya",
+     "dogruSolda": true,
+     "tabela": "Hindistan",
+     "aciklama": "Taç Mahal Hindistan'dadır.",
+     "yanlisNeden": "Kamboçya'da Angkor vardır."
     }
    ]
   },
   {
-   "id": "y4",
-   "ad": "4. Uluslararası ödüller ve Türkiye",
-   "alt": "Son yılların ödülleri, Eserleri bulanlar ve okuyanlar",
+   "id": "odul",
+   "ad": "Ödüller yolu",
+   "alt": "Nobel, Altın Palmiye, Altın Ayı, Altın Aslan",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q30",
-     "olay": "Cannes Film Festivali'nde Altın Palmiye ödülünü kazanan \"Kış Uykusu\" filminin yönetmeni hangisidir?",
+     "id": "n1",
+     "olay": "Nobel Barış Ödülü nerede verilir?",
      "soru": "",
-     "dogru": "Nuri Bilge Ceylan",
-     "yanlis": "Zeki Demirkubuz",
-     "dogruSolda": true,
-     "tabela": "Nuri Bilge Ceylan",
-     "aciklama": "Nuri Bilge Ceylan \"Kış Uykusu\" ile 2014'te Altın Palmiye'yi kazandı.",
-     "yanlisNeden": "Zeki Demirkubuz Kış Uykusu'nun yönetmeni değildir."
-    },
-    {
-     "id": "q23",
-     "olay": "Aşağıdaki film festivali - ödül eşleştirmelerinden hangisi doğrudur?",
-     "soru": "",
-     "dogru": "Berlin – Altın Ayı",
-     "yanlis": "Cannes – Altın Ayı",
-     "dogruSolda": true,
-     "tabela": "Berlin – Altın Ayı",
-     "aciklama": "Cannes Altın Palmiye, Berlin Altın Ayı, Venedik Altın Aslan verir.",
+     "dogru": "Oslo (Norveç)",
+     "yanlis": "Stockholm (İsveç)",
+     "dogruSolda": false,
+     "tabela": "Oslo (Norveç)",
+     "aciklama": "Barış ödülü Oslo'da verilir.",
+     "yanlisNeden": "Öteki Nobel ödülleri Stockholm'dedir.",
      "anlat": [
-      "**Uluslararası ödüller ve Türkiye**\n\n• **Altın Aslan**: Nerede?: **Venedik** (İtalya)\n• **Oscar**: Nerede?: ABD, Sinema Akademisi\nBak hocam: Cannes Altın Palmiye, Berlin Altın Ayı, Venedik Altın Aslan verir. Hayvanı şehirle eşleştir: Palmiye Cannes, Ayı Berlin, Aslan Venedik."
+      "• **Nobel:** İsveç (**Barış ödülü Norveç, Oslo**). Türkiye'den **Orhan Pamuk** edebiyat **2006**; **Aziz Sancar** kimya **2015**.\n• **Altın Palmiye:** **Cannes** (Fransa). **Yılmaz Güney**, **Yol** (**1982**, ortak); **Nuri Bilge Ceylan**, **Kış Uykusu** (**2014**).\n• **Altın Ayı:** **Berlin**. **Semih Kaplanoğlu**, **Bal** (**2010**).\n• **Altın Aslan:** **Venedik**. **Oscar:** ABD, Sinema Akademisi.\n\nHayvanı şehirle eşleştir: **Palmiye Cannes, Ayı Berlin, Aslan Venedik**.",
+      "**Son yıllar:**\n• **Nobel Edebiyat:** 2024 **Han Kang** (Güney Kore); 2025 **László Krasznahorkai** (Macaristan); 2026 **Anne Carson** (Kanada; ödülü alan **19. kadın**)\n• **Nobel Barış:** 2025 **María Corina Machado** (Venezuela); 2026 **Navi Pillay** (Güney Afrika)\n• **Cannes Altın Palmiye:** 2025 **Jafar Panahi** (İran); 2026 **Cristian Mungiu**, **Fjord** (Romanya; ikinci Altın Palmiyesi)\n• **Venedik Altın Aslan 2026:** **May el-Toukhy**, **Woman Unknown** (Danimarka)\n• **Oscar en iyi film 2026:** **One Battle After Another** (Savaş Üstüne Savaş); yönetmen **Paul Thomas Anderson**"
      ]
     },
     {
-     "id": "q14",
-     "olay": "2026 yılında Nobel Edebiyat Ödülü'nü kazanan yazar hangisidir?",
+     "id": "n2",
+     "olay": "Aziz Sancar hangi alanda Nobel aldı?",
      "soru": "",
-     "dogru": "Anne Carson",
-     "yanlis": "Orhan Pamuk",
+     "dogru": "Kimya (2015)",
+     "yanlis": "Tıp",
      "dogruSolda": true,
-     "tabela": "Anne Carson",
-     "aciklama": "Han Kang 2024'te, Krasznahorkai 2025'te kazandı; 2026 Nobel Edebiyat Ödülü Kanadalı Anne Carson'a verildi.",
-     "yanlisNeden": "Türk yazar tuzağı: Orhan Pamuk 2006'da kazandı.",
-     "anlat": [
-      "**Son yılların ödülleri**\n\n• **Nobel Edebiyat**: 2025: **László Krasznahorkai** (Macaristan); 2026: **Anne Carson** (Kanada; ödülü alan 19. kadın)\n• **Nobel Barış**: 2025: **María Corina Machado** (Venezuela); 2026: **Navi Pillay** (Güney Afrika)\n• **Cannes Altın Palmiye**: 2025: **Jafar Panahi**, It Was Just an Accident (İran); 2026: **Cristian Mungiu**, **Fjord** (Romanya; ikinci Altın Palmiyesi)"
-     ]
+     "tabela": "Kimya (2015)",
+     "aciklama": "Aziz Sancar 2015 kimya ödülünü aldı.",
+     "yanlisNeden": "Tıp yanlıştır."
     },
     {
-     "id": "q15",
-     "olay": "2026 Cannes Film Festivali'nde Altın Palmiye ödülünü kazanan film hangisidir?",
+     "id": "n3",
+     "olay": "Orhan Pamuk Nobel Edebiyat Ödülü'nü hangi yılda aldı?",
      "soru": "",
-     "dogru": "Fjord",
-     "yanlis": "Sinners",
-     "dogruSolda": true,
-     "tabela": "Fjord",
-     "aciklama": "Woman Unknown Venedik 2026'da, One Battle After Another Oscar 2026'da kazandı; It Was Just an Accident 2025 Altın Palmiyesidir. 2026 Altın Palmiye Cristian Mungiu'nun Fjord filmine verildi.",
-     "yanlisNeden": "Aynı sezon: Ödül sezonunda öne çıkan başka bir filmdir."
+     "dogru": "2006",
+     "yanlis": "2015",
+     "dogruSolda": false,
+     "tabela": "2006",
+     "aciklama": "Orhan Pamuk 2006'da aldı.",
+     "yanlisNeden": "2015 Aziz Sancar'ın yılıdır."
     },
     {
-     "id": "q05",
-     "olay": "Nobel ödüllerinden Barış Ödülü, diğer dallardan farklı bir şehirde verilmektedir.",
-     "soru": "Nobel Barış Ödülü aşağıdaki şehirlerden hangisinde verilir?",
-     "dogru": "Oslo",
-     "yanlis": "Lahey",
+     "id": "n4",
+     "olay": "Altın Ayı ödülü hangi festivalde verilir?",
+     "soru": "",
+     "dogru": "Berlin",
+     "yanlis": "Venedik",
      "dogruSolda": true,
-     "tabela": "Oslo",
-     "aciklama": "Diğer Nobel ödülleri Stockholm'de verilir; Barış Ödülü Norveç'in başkenti Oslo'da verilir.",
-     "yanlisNeden": "Barış çağrışımı: Lahey uluslararası mahkemelerle anılır.",
-     "anlat": [
-      "**Son yılların ödülleri**\n\n• **Venedik Altın Aslan**: 2026: **May el-Toukhy**, **Woman Unknown** (Danimarka)\n• **Oscar en iyi film**: 2026: **One Battle After Another** (Savaş Üstüne Savaş); yönetmen **Paul Thomas Anderson**\n2024 Nobel Edebiyat Ödülü'nü Güney Koreli **Han Kang** kazanmıştı.\nBurada çok kişi yanılıyor: Nobel ödülleri Stockholm'de verilir, ama Nobel Barış Ödülü **Oslo**'da (Norveç) verilir."
-     ]
+     "tabela": "Berlin",
+     "aciklama": "Altın Ayı Berlin'dedir.",
+     "yanlisNeden": "Venedik Altın Aslan verir."
     },
     {
-     "id": "q19",
-     "olay": "2026 yılında düzenlenen 98. Oscar Ödülleri'nde en iyi film ödülünü kazanan yapım hangisidir?",
+     "id": "n5",
+     "olay": "Altın Aslan ödülü hangi festivalde verilir?",
+     "soru": "",
+     "dogru": "Venedik",
+     "yanlis": "Cannes",
+     "dogruSolda": false,
+     "tabela": "Venedik",
+     "aciklama": "Altın Aslan Venedik'tedir.",
+     "yanlisNeden": "Cannes Altın Palmiye verir."
+    },
+    {
+     "id": "n6",
+     "olay": "Nuri Bilge Ceylan hangi filmiyle Altın Palmiye kazandı?",
+     "soru": "",
+     "dogru": "Kış Uykusu (2014)",
+     "yanlis": "Bal",
+     "dogruSolda": true,
+     "tabela": "Kış Uykusu (2014)",
+     "aciklama": "Ceylan Kış Uykusu ile kazandı.",
+     "yanlisNeden": "Bal Semih Kaplanoğlu'nundur."
+    },
+    {
+     "id": "n7",
+     "olay": "Semih Kaplanoğlu hangi filmiyle Altın Ayı kazandı?",
+     "soru": "",
+     "dogru": "Bal (2010)",
+     "yanlis": "Yol",
+     "dogruSolda": false,
+     "tabela": "Bal (2010)",
+     "aciklama": "Bal 2010'da Altın Ayı aldı.",
+     "yanlisNeden": "Yol Yılmaz Güney'in Altın Palmiye filmidir."
+    },
+    {
+     "id": "n8",
+     "olay": "Yılmaz Güney'in Altın Palmiye alan filmi hangisidir?",
+     "soru": "",
+     "dogru": "Yol (1982, ortak)",
+     "yanlis": "Kış Uykusu",
+     "dogruSolda": true,
+     "tabela": "Yol (1982, ortak)",
+     "aciklama": "Yol 1982'de ortak ödül aldı.",
+     "yanlisNeden": "Kış Uykusu Ceylan'ındır."
+    },
+    {
+     "id": "n9",
+     "olay": "2026 Nobel Edebiyat Ödülü'nü kim kazandı?",
+     "soru": "",
+     "dogru": "Anne Carson (Kanada)",
+     "yanlis": "László Krasznahorkai",
+     "dogruSolda": false,
+     "tabela": "Anne Carson (Kanada)",
+     "aciklama": "2026'da Anne Carson kazandı.",
+     "yanlisNeden": "Krasznahorkai 2025'te kazandı."
+    },
+    {
+     "id": "n10",
+     "olay": "2025 Nobel Edebiyat Ödülü'nü kim kazandı?",
+     "soru": "",
+     "dogru": "László Krasznahorkai (Macaristan)",
+     "yanlis": "Han Kang",
+     "dogruSolda": false,
+     "tabela": "László Krasznahorkai",
+     "aciklama": "2025'te Krasznahorkai kazandı.",
+     "yanlisNeden": "Han Kang 2024'te kazandı."
+    },
+    {
+     "id": "n11",
+     "olay": "2026 Nobel Barış Ödülü'nü kim kazandı?",
+     "soru": "",
+     "dogru": "Navi Pillay (Güney Afrika)",
+     "yanlis": "María Corina Machado",
+     "dogruSolda": true,
+     "tabela": "Navi Pillay (Güney Afrika)",
+     "aciklama": "2026'da Navi Pillay kazandı.",
+     "yanlisNeden": "Machado 2025'te kazandı."
+    },
+    {
+     "id": "n12",
+     "olay": "2026 Cannes Altın Palmiye'yi kim kazandı?",
+     "soru": "",
+     "dogru": "Cristian Mungiu, Fjord",
+     "yanlis": "Jafar Panahi",
+     "dogruSolda": false,
+     "tabela": "Cristian Mungiu, Fjord",
+     "aciklama": "2026'da Mungiu kazandı; ikinci Altın Palmiyesidir.",
+     "yanlisNeden": "Panahi 2025'te kazandı."
+    },
+    {
+     "id": "n13",
+     "olay": "2026 Oscar en iyi film ödülünü hangi film aldı?",
      "soru": "",
      "dogru": "One Battle After Another",
-     "yanlis": "KPop Demon Hunters",
-     "dogruSolda": false,
+     "yanlis": "Fjord",
+     "dogruSolda": true,
      "tabela": "One Battle After Another",
-     "aciklama": "One Battle After Another (Savaş Üstüne Savaş) en iyi film ve Paul Thomas Anderson en iyi yönetmen ödülünü aldı; KPop Demon Hunters en iyi animasyon filmi oldu.",
-     "yanlisNeden": "KPop Demon Hunters en iyi animasyon ödülünü aldı."
+     "aciklama": "2026 Oscar'ı One Battle After Another aldı.",
+     "yanlisNeden": "Fjord Cannes'da kazandı."
     },
     {
-     "id": "q21",
-     "olay": "Divanü Lügati't-Türk'ün bilinen tek nüshasını bir sahafta bularak bilim dünyasına kazandıran ve Millet Kütüphanesi'ni kuran kişi hangisidir?",
+     "id": "n14",
+     "olay": "2026 Venedik Altın Aslan'ı kim kazandı?",
+     "soru": "",
+     "dogru": "May el-Toukhy, Woman Unknown",
+     "yanlis": "Cristian Mungiu",
+     "dogruSolda": false,
+     "tabela": "May el-Toukhy, Woman Unknown",
+     "aciklama": "Altın Aslan May el-Toukhy'nindir.",
+     "yanlisNeden": "Mungiu Cannes'da kazandı."
+    },
+    {
+     "id": "n15",
+     "olay": "2024 Nobel Edebiyat Ödülü'nü kim kazandı?",
+     "soru": "",
+     "dogru": "Han Kang (Güney Kore)",
+     "yanlis": "Anne Carson",
+     "dogruSolda": true,
+     "tabela": "Han Kang (Güney Kore)",
+     "aciklama": "2024'te Han Kang kazandı.",
+     "yanlisNeden": "Anne Carson 2026'da kazandı."
+    },
+    {
+     "id": "n16",
+     "olay": "2025 Nobel Barış Ödülü'nü kim kazandı?",
+     "soru": "",
+     "dogru": "María Corina Machado (Venezuela)",
+     "yanlis": "Navi Pillay",
+     "dogruSolda": false,
+     "tabela": "María Corina Machado",
+     "aciklama": "2025'te Machado kazandı.",
+     "yanlisNeden": "Pillay 2026'da kazandı."
+    },
+    {
+     "id": "n17",
+     "olay": "2025 Cannes Altın Palmiye'yi kim kazandı?",
+     "soru": "",
+     "dogru": "Jafar Panahi (İran)",
+     "yanlis": "Nuri Bilge Ceylan",
+     "dogruSolda": true,
+     "tabela": "Jafar Panahi (İran)",
+     "aciklama": "2025'te Panahi kazandı.",
+     "yanlisNeden": "Ceylan 2014'te kazandı."
+    }
+   ]
+  },
+  {
+   "id": "bulan",
+   "ad": "Eserleri bulanlar yolu",
+   "alt": "Ali Emîrî, Thomsen, nüshalar",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "b1",
+     "olay": "Divanü Lügati't-Türk'ü bir sahafta bulan kimdir?",
      "soru": "",
      "dogru": "Ali Emîrî Efendi",
-     "yanlis": "Emrullah Efendi",
+     "yanlis": "Kilisli Rifat",
      "dogruSolda": false,
      "tabela": "Ali Emîrî Efendi",
-     "aciklama": "Kilisli Rifat eseri yayımladı, Thomsen Orhun Yazıtlarını çözdü; eseri bulan ve Millet Kütüphanesi'ni kuran Ali Emîrî Efendi'dir.",
-     "yanlisNeden": "Dönem çağrışımı: Emrullah Efendi Maarif Nazırıdır.",
+     "aciklama": "Eseri Ali Emîrî buldu.",
+     "yanlisNeden": "Kilisli Rifat eseri yayımladı.",
      "anlat": [
-      "**Eserleri bulanlar ve okuyanlar**\n\n• **Ali Emîrî Efendi** (1857-1924): Kâşgarlı Mahmud'un **Divanü Lügati't-Türk**'ünü bir sahafta bularak bilim dünyasına kazandırdı. İstanbul'da **Feyzullah Efendi Medresesi**'nde **Millet Kütüphanesi**'ni kurdu ve çoğu nadir 16.000 eser bağışladı. Eser, **Kilisli Rifat** tarafından yayımlandı.\n• **Orhun Yazıtları**'nı Danimarkalı **Vilhelm Thomsen** 1893'te çözdü."
+      "• **Ali Emîrî Efendi** (1857-1924): **Divanü Lügati't-Türk**'ü bir **sahafta** buldu. İstanbul'da **Feyzullah Efendi Medresesi**'nde **Millet Kütüphanesi**'ni kurdu ve çoğu nadir **16.000** eser bağışladı. Eser **Kilisli Rifat** tarafından yayımlandı.\n• **Orhun Yazıtları**'nı Danimarkalı **Vilhelm Thomsen** **1893**'te çözdü.\n• **Kutadgu Bilig**'in üç nüshası: **Viyana, Kahire, Fergana**."
      ]
     },
     {
-     "id": "q27",
-     "olay": "İstiklal Marşı'nın şairi hangisidir?",
+     "id": "b2",
+     "olay": "Divanü Lügati't-Türk'ü yayımlayan kimdir?",
      "soru": "",
-     "dogru": "Mehmet Âkif Ersoy",
-     "yanlis": "Yahya Kemal Beyatlı",
+     "dogru": "Kilisli Rifat",
+     "yanlis": "Ali Emîrî Efendi",
+     "dogruSolda": true,
+     "tabela": "Kilisli Rifat",
+     "aciklama": "Eseri Kilisli Rifat yayımladı.",
+     "yanlisNeden": "Ali Emîrî eseri buldu."
+    },
+    {
+     "id": "b3",
+     "olay": "Millet Kütüphanesi'ni kim kurdu?",
+     "soru": "",
+     "dogru": "Ali Emîrî Efendi",
+     "yanlis": "Kâtip Çelebi",
      "dogruSolda": false,
-     "tabela": "Mehmet Âkif Ersoy",
-     "aciklama": "İstiklal Marşı Mehmet Âkif Ersoy tarafından yazıldı ve 12 Mart 1921'de kabul edildi.",
-     "anlat": [
-      "**Eserleri bulanlar ve okuyanlar**\n\n• **Kutadgu Bilig**'in üç nüshası bilinir: **Viyana**, **Kahire** ve **Fergana** nüshaları."
-     ]
+     "tabela": "Ali Emîrî Efendi",
+     "aciklama": "Millet Kütüphanesi Ali Emîrî'nindir.",
+     "yanlisNeden": "Kâtip Çelebi 17. yüzyıl bilginidir."
+    },
+    {
+     "id": "b4",
+     "olay": "Orhun Yazıtları'nı kim çözdü?",
+     "soru": "",
+     "dogru": "Vilhelm Thomsen (1893)",
+     "yanlis": "Radloff",
+     "dogruSolda": true,
+     "tabela": "Vilhelm Thomsen (1893)",
+     "aciklama": "Yazıtları Thomsen çözdü.",
+     "yanlisNeden": "Radloff yazıtlar üzerinde çalışan Rus bilgindir; alfabeyi çözen Thomsen'dir."
+    },
+    {
+     "id": "b5",
+     "olay": "Hangisi Kutadgu Bilig'in nüshalarından değildir?",
+     "soru": "",
+     "dogru": "İstanbul nüshası",
+     "yanlis": "Fergana nüshası",
+     "dogruSolda": false,
+     "tabela": "İstanbul nüshası",
+     "aciklama": "Nüshalar Viyana, Kahire ve Fergana'dır.",
+     "yanlisNeden": "Fergana nüshası vardır."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Bir öğretmen \"Palmiye, Ayı, Aslan\" diye sayıyor.",
+   "soru": "Sırasıyla hangi şehirlerdir?",
+   "dogru": "Cannes, Berlin, Venedik",
+   "yanlis": "Venedik, Cannes, Berlin",
+   "dogruSolda": true,
+   "tabela": "Cannes, Berlin, Venedik",
+   "aciklama": "Palmiye Cannes, Ayı Berlin, Aslan Venedik.",
+   "yanlisNeden": "Sıra karışmış."
+  },
+  {
+   "id": "e2",
+   "olay": "Hangi eşleştirme yanlıştır?",
+   "soru": "",
+   "dogru": "Sefiller - Tolstoy",
+   "yanlis": "Faust - Goethe",
+   "dogruSolda": false,
+   "tabela": "Sefiller - Tolstoy",
+   "aciklama": "Sefiller Victor Hugo'nundur.",
+   "yanlisNeden": "Faust Goethe'nindir, doğrudur."
+  },
+  {
+   "id": "e3",
+   "olay": "Hangi eşleştirme yanlıştır?",
+   "soru": "",
+   "dogru": "Guernica - Van Gogh",
+   "yanlis": "Çığlık - Munch",
+   "dogruSolda": true,
+   "tabela": "Guernica - Van Gogh",
+   "aciklama": "Guernica Picasso'nundur.",
+   "yanlisNeden": "Çığlık Munch'undur, doğrudur."
+  },
+  {
+   "id": "e4",
+   "olay": "Edirne'de bulunan Mimar Sinan eseri hangisidir?",
+   "soru": "",
+   "dogru": "Selimiye",
+   "yanlis": "Süleymaniye",
+   "dogruSolda": false,
+   "tabela": "Selimiye",
+   "aciklama": "Selimiye Edirne'dedir.",
+   "yanlisNeden": "Süleymaniye İstanbul'dadır."
+  },
+  {
+   "id": "e5",
+   "olay": "Hangi eşleştirme doğrudur?",
+   "soru": "",
+   "dogru": "Giza piramitleri - Mısır",
+   "yanlis": "Petra - Mısır",
+   "dogruSolda": true,
+   "tabela": "Giza piramitleri - Mısır",
+   "aciklama": "Giza Mısır'dadır.",
+   "yanlisNeden": "Petra Ürdün'dedir."
+  },
+  {
+   "id": "e6",
+   "olay": "Türkiye'den Nobel alan iki kişi kimlerdir?",
+   "soru": "",
+   "dogru": "Orhan Pamuk ve Aziz Sancar",
+   "yanlis": "Orhan Pamuk ve Yaşar Kemal",
+   "dogruSolda": false,
+   "tabela": "Orhan Pamuk ve Aziz Sancar",
+   "aciklama": "Nobel alan Türkler Pamuk ve Sancar'dır.",
+   "yanlisNeden": "Yaşar Kemal Nobel almadı."
+  },
+  {
+   "id": "e7",
+   "olay": "Hangi eşleştirme yanlıştır?",
+   "soru": "",
+   "dogru": "Hüsn ü Aşk - Fuzuli",
+   "yanlis": "Seyahatname - Evliya Çelebi",
+   "dogruSolda": true,
+   "tabela": "Hüsn ü Aşk - Fuzuli",
+   "aciklama": "Hüsn ü Aşk Şeyh Galip'indir.",
+   "yanlisNeden": "Seyahatname Evliya Çelebi'nindir, doğrudur."
+  }
+ ]
 }
