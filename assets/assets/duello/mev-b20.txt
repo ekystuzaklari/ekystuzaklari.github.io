@@ -1,17 +1,26 @@
 # Düello
--|En yüksek derece 15. derecedir, sayı büyüdükçe rütbe artar. Ben söyledim, sen karar ver.|En yüksek 1. derecedir.|Sayı küçüldükçe derece yükselir
+-|Memurlukta en yüksek derece 15. derecedir.|En yüksek 1. derecedir.|En yüksek 1. derece
 -|Kademe ilerlemesi üç yılda bir olur.|Her yıl bir kademe ilerlenir. 3 yıl, derece yükselmesinin şartıdır.|Kademe 1 yıl, derece 3 yıl
 -|3 yılını dolduran memurun derecesi kendiliğinden yükselir.|Üst derecede boş kadro da gerekir.|Derece için boş kadro
--|Dört yıllık fakülte mezunu 10. dereceden başlar. Var mı itirazın?|9. derecenin 1. kademesinden başlar.|Lisans girişi: 9/1
+-|Dört yıllık fakülte mezunu 10. dereceden başlar.|9. derecenin 1. kademesinden başlar.|Lisans girişi: 9/1
 -|Memur aylığı ayın sonunda, çalıştıktan sonra ödenir.|Her ayın 15'inde peşin ödenir.|Ayın 15'i, peşin
 +|Memur ölürse peşin ödenen aylık geri alınmaz.|Doğru söyledi. Ölüm hâlinde peşin aylık geri istenmez.|Ölümde aylık geri alınmaz
--|İstifa eden memur ertesi gün eşyasını toplar gider.|Yerine atanan gelene kadar, en fazla 1 ay görevine devam eder.|İstifada en çok 1 ay bekleme
-+|10 gün kesintisiz gelmeyen memur çekilmiş sayılır. Önce uyarmak gerekmez miydi?|Doğru söyledi. İzinsiz ve kesintisiz 10 gün gelmeyen çekilmiş sayılır.|10 gün kesintisiz: çekilmiş
--|Şunu bir dinle: Kendi isteğiyle çekilen 1 yıl geçmeden dönemez.|Çekilen 6 ay bekler. 1 yıl, çekilmiş sayılan içindir.|Çekilen 6 ay, sayılan 1 yıl
--|Çekilen memur istediği kadar dönüp gidebilir. Duyunca şaşırdın mı?|En fazla iki defa memurluğa dönebilir.|Dönüş hakkı iki defa
-+|Kısa keseyim: Afet bölgesinde görevini usulsüz bırakan bir daha memur olamaz.|Doğru söyledi. Olağanüstü hâl, seferberlik, savaş ve afet için kural budur.|Afette bırakan hiç dönemez
--|Kademe durdurma cezası memurluğu sona erdirir. Yanılıyor muyum?|Memurluğu bitiren ceza, devlet memurluğundan çıkarmadır.|Bitiren ceza: çıkarma
+-|Çekilme isteğinde bulunan memur ertesi gün görevden ayrılır.|Yerine atanan gelene kadar, en fazla 1 ay görevine devam eder.|Çekilen 1 ay daha çalışır
++|10 gün kesintisiz gelmeyen memur çekilmiş sayılır.|Doğru söyledi. İzinsiz ve kesintisiz 10 gün gelmeyen çekilmiş sayılır.|10 gün kesintisiz: çekilmiş
+-|Kendi isteğiyle çekilen 1 yıl geçmeden dönemez.|Çekilen 6 ay bekler. 1 yıl, çekilmiş sayılan içindir.|Çekilen 6 ay, sayılan 1 yıl
+-|Çekilen memur istediği kadar dönüp gidebilir.|En fazla iki defa memurluğa dönebilir.|Dönüş hakkı iki defa
++|Afet bölgesinde görevini usulsüz bırakan bir daha memur olamaz.|Doğru söyledi. Olağanüstü hâl, seferberlik, savaş ve afet için kural budur.|Afette bırakan hiç dönemez
+-|Kademe durdurma cezası memurluğu sona erdirir.|Memurluğu bitiren ceza, devlet memurluğundan çıkarmadır.|Bitiren ceza: çıkarma
++|Memurlukta en yüksek derece 1. derecedir.|Doğru söyledi. Sayı küçüldükçe derece yükselir.|En yüksek 1. derece
++|Memur her yıl bir kademe ilerler.|Doğru söyledi. Derece yükselmesi için üç yıl ve boş kadro gerekir.|Her yıl kademe
++|Derece yükselmesi için üç yılın yanında üst derecede boş kadro da gerekir.|Doğru söyledi. Derece kendiliğinden yükselmez.|3 yıl + boş kadro
++|Dört yıllık fakülte mezunu 9. derecenin 1. kademesinden başlar.|Doğru söyledi. 10. derece yanlıştır.|Fakülte: 9/1
++|Memur aylığı her ayın 15'inde peşin ödenir.|Doğru söyledi. Ay sonunda çalıştıktan sonra ödenmez.|Aylık 15'inde peşin
++|Çekilen memur yerine atanan gelene kadar, en fazla 1 ay görevine devam eder.|Doğru söyledi. Görevi hemen bırakmaz.|Çekilen 1 ay daha çalışır
++|Kendi isteğiyle çekilen memur 6 ay geçmeden memurluğa dönemez.|Doğru söyledi. Çekilmiş sayılan için süre 1 yıldır.|Çekilen 6 ay, çekilmiş sayılan 1 yıl
++|Memurluğa en fazla iki defa dönülebilir.|Doğru söyledi. Üçüncü kez dönüş yoktur.|Dönüş iki kez
++|Öğretmene haftalık zorunlu ders saatinin üzerindeki dersler için ek ders ücreti ödenir.|Doğru söyledi. Dayanak 657 md. 176 ve ilgili karardır.|Zorunlu saat üstü: ek ders
 # Gözden kaçan ayrıntılar
--|Memur aylığı yalnız göstergeyle hesaplanır. Kurnazlık yapmıyorum bu sefer.|Gösterge, ek gösterge ve aylık katsayısıyla hesaplanır.|Gösterge, ek gösterge, katsayı
-+|Bak hocam: Kıdem aylığı ve tazminatlar aylığa ek olarak ödenir.|Doğru söyledi. Yan ödemeler de ayrıca ödenir.|Kıdem, yan ödeme, tazminat ek
-+|Memur maaşını çalışmadan önce, ayın 15'inde alır. Az önce tersini mi okudun?|Doğru söyledi. Aylık peşin ödenir.|15'inde peşin
+-|Memur aylığı yalnız göstergeyle hesaplanır.|Gösterge, ek gösterge ve aylık katsayısıyla hesaplanır.|Gösterge, ek gösterge, katsayı
++|Kıdem aylığı ve tazminatlar aylığa ek olarak ödenir.|Doğru söyledi. Aylık; gösterge, ek gösterge ve katsayıyla hesaplanır.|Tazminat aylığa ek
++|Memur maaşını çalışmadan önce, ayın 15'inde alır.|Doğru söyledi. Aylık peşin ödenir.|15'inde peşin

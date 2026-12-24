@@ -7867,7 +7867,7 @@ if(b&&r.length!==0&&B.b.ga3(r).length!==0)r.push("")
 if(B.c.aO(a,"/"))return A.lm(s,s,s,r,s,s,s,"file",s)
 else return A.lm(s,s,s,r,s,s,s,s,s)},
 bMp(a){var s
-if(a.length===0)return B.RU
+if(a.length===0)return B.RT
 s=A.buA(a)
 s.agG(A.bw1())
 return A.mM(s,t.N,t.yp)},
@@ -10229,7 +10229,7 @@ bEd(){return new A.tr()},
 bQk(a,b){var s,r,q,p,o,n=A.v(t.N,t.S)
 for(s=new A.dF(a,A.j(a).h("dF<1,2>")).gX(0);s.q();){r=s.d
 q=r.a
-p=B.RS.i(0,r.b)
+p=B.RY.i(0,r.b)
 r=!1
 if(p!=null){if(!A.rT(q,"|v:",0))if(!A.rT(q,"|g:",0))r=!a.aq(A.bmC(q,"|","|v:",0))
 o=p}else o=null
@@ -10238,13 +10238,13 @@ bQj(a,b,c,d){var s,r,q,p=A.ct(a,t.N,t.S),o=b.a,n=b.b,m=o+"|v:"+n
 o=o+"|"+n
 if(d){s=p.i(0,o)
 if(s==null)s=0
-if(s>=2){n=p.i(0,m)
+if(s>=1){n=p.i(0,m)
 if(n==null)n=0
 n=n>A.Ha(c)}else n=!1
 if(n)return p
 r=Math.min(4,s+1)
 p.p(0,o,r)
-q=B.RS.i(0,r)
+q=B.RY.i(0,r)
 if(q==null)p.I(0,m)
 else p.p(0,m,A.Ha(c)+q)}else{p.p(0,o,0)
 p.p(0,m,A.Ha(c)+2)}return p},
@@ -44622,9 +44622,9 @@ $0(){var s,r,q,p,o,n,m=this,l=m.b,k=B.akC.i(0,l)
 if(k!=null)return k
 s=m.c
 r=s.a
-if(B.RY.aq(r.key)){l=r.key
+if(B.RX.aq(r.key)){l=r.key
 l.toString
-l=B.RY.i(0,l)
+l=B.RX.i(0,l)
 q=l==null?null:l[J.aV(r.location)]
 q.toString
 return q}if(m.d){p=m.a.c.aiv(r.code,r.key,J.aV(r.keyCode))
@@ -54054,14 +54054,14 @@ for(o=0;o<q;++o)p.push(r.i(s,o))
 p.$flags=3
 return p},
 gaV5(){var s,r,q,p,o,n,m,l,k=this
-if(k.c!==0)return B.RX
+if(k.c!==0)return B.RW
 s=k.e
 r=J.aX(s)
 q=r.gE(s)
 p=k.d
 o=J.aX(p)
 n=o.gE(p)-q-k.f
-if(q===0)return B.RX
+if(q===0)return B.RW
 m=new A.iA(t.Hf)
 for(l=0;l<q;++l)m.p(0,new A.h7(r.i(s,l)),o.i(p,n+l))
 return new A.wz(m,t.qO)}}
@@ -58867,7 +58867,7 @@ q=r+1}s.push(B.c.V(o,q,p))
 return A.CI(s,t.N)},
 ghw(){if(this.f>=this.r)return B.bZ
 return new A.nx(A.bkR(this.gte()),t.G5)},
-gqi(){if(this.f>=this.r)return B.RU
+gqi(){if(this.f>=this.r)return B.RT
 var s=A.buA(this.gte())
 s.agG(A.bw1())
 return A.mM(s,t.N,t.yp)},
@@ -65497,7 +65497,7 @@ f=A.G(""+k+" / "+l+" c\xfcmle tamam",a0,a0,a0,a0,B.eH,a0,a0,a0)
 e=A.bf(4)
 o=A.kL(e,A.kZ(B.a7,B.at,8,l===0?0:k/l))
 e=t.p
-o=A.a([new A.wd(i,"",a0),B.b9,h,B.aL,g,B.b9,f,B.aL,o,B.aL,B.aE1,B.b9,A.eh(A.G(n?"D\xfcello abonelikle a\xe7\u0131l\u0131r":"D\xfcelloya ba\u015fla",a0,a0,a0,a0,a0,a0,a0,a0),new A.avq(j,s),a0)],e)
+o=A.a([new A.wd(i,"",a0),B.b9,h,B.aL,g,B.b9,f,B.aL,o,B.aL,B.aDD,B.b9,A.eh(A.G(n?"D\xfcello abonelikle a\xe7\u0131l\u0131r":"D\xfcelloya ba\u015fla",a0,a0,a0,a0,a0,a0,a0,a0),new A.avq(j,s),a0)],e)
 i=s.b
 if(i.length>1){h=A.a([B.f7,B.as9],e)
 for(g=i.length,a1+="|g:",d=0;d<i.length;i.length===g||(0,A.w)(i),++d){c=i[d]
@@ -65728,7 +65728,7 @@ m=q&&p===1
 B.b.v(r,A.a([new A.aft(p,o,n,m,l.w,new A.aZs(l,p),k),B.aD],f))}r.push(B.bF)
 o=A.a([B.aD4,B.aL,B.aE9],f)
 if(q)B.b.v(o,A.a([B.P,B.aDR],f))
-else if(d!=null&&d<80)B.b.v(o,A.a([B.P,B.aDZ],f))
+else if(d!=null&&d<80)B.b.v(o,A.a([B.P,B.aE_],f))
 o.push(B.b9)
 f=l.w
 if(f)n=k
@@ -65991,8 +65991,8 @@ k=j.a.d.b.length
 h=A.dj(n,i,new A.Dr(A.kZ(B.a7,B.w,3,l/k),B.Xl,i),i,i,h,i)
 if(j.as)n=B.bY
 else{n=j.y
-n=A.a([A.G("Soru "+(n+1)+" / "+k,i,i,i,i,B.aG,i,i,i),B.P,new A.qJ(s,m.i(0,n),!1,j.gavM(),i),B.aDm],r)
-if(j.at)B.b.v(n,A.a([B.aD,B.aDU],r))
+n=A.a([A.G("Soru "+(n+1)+" / "+k,i,i,i,i,B.aG,i,i,i),B.P,new A.qJ(s,m.i(0,n),!1,j.gavM(),i),B.aDl],r)
+if(j.at)B.b.v(n,A.a([B.aD,B.aDV],r))
 n=A.e3(n,i,B.a8U,i)}m=j.y
 l=A.fu(i,i,B.y1,i,i,m>0?new A.b7R(j):i,i,i,"\xd6nceki soru")
 k=A.c6(A.j2(B.aDf,j.gaEE(),i),1)
@@ -67060,7 +67060,7 @@ h=A.G(""+q+" / "+r+" madde \xf6\u011frenildi",a,a,a,a,B.Ya,a,a,a)
 g=A.bf(4)
 g=A.kL(g,A.kZ(B.a7,B.at,8,r===0?0:q/r))
 f=t.p
-f=A.a([l,B.io,k,B.bF,A.bj(a,A.aE(A.a([h,B.aD,g,B.aD,B.aDy,B.aR,A.eh(A.G(m?"Egzersiz abonelikle a\xe7\u0131l\u0131r":"Egzersiz yap",a,a,a,a,a,a,a,a),new A.aUu(b,m,a1,new A.aUx(b,a2)),a)],f),B.a8,a,B.h,B.j),B.t,a,a,new A.b1(B.an,a,j,i,a,a,B.I),a,a,a,B.cp,a,a,a),B.v3,B.aCD,B.aS],f)
+f=A.a([l,B.io,k,B.bF,A.bj(a,A.aE(A.a([h,B.aD,g,B.aD,B.aDx,B.aR,A.eh(A.G(m?"Egzersiz abonelikle a\xe7\u0131l\u0131r":"Egzersiz yap",a,a,a,a,a,a,a,a),new A.aUu(b,m,a1,new A.aUx(b,a2)),a)],f),B.a8,a,B.h,B.j),B.t,a,a,new A.b1(B.an,a,j,i,a,a,B.I),a,a,a,B.cp,a,a,a),B.v3,B.aCD,B.aS],f)
 for(s=A.f7(s.d,0,t.tE),l=J.a8(s.a),k=s.b,s=new A.cg(l,k,A.j(s).h("cg<1>")),p+="|yol:";s.q();){j={}
 i=s.c
 i=i>=0?new A.a3(k+i,l.gD()):A.N(A.bP())
@@ -67074,7 +67074,7 @@ h=A.e2(h,a0.i(0,i)===1?B.at:B.w,a,a)
 g=A.G(d.b,a,a,a,a,a,a,a,a)
 c=A.G(""+d.e.length+" durak \xb7 "+d.c,a,a,a,a,B.cU,a,a,a)
 f.push(A.tV(B.a8g,a,a,!0,!0,h,a,new A.aUv(j,b,m,a1),a,a,c,g,A.e2(m&&e>0?B.nU:B.hT,B.O,a,a),a))}f.push(B.b9)
-f.push(A.j2(B.aDW,new A.aUw(b,a1),a))
+f.push(A.j2(B.aDX,new A.aUw(b,a1),a))
 return A.d8(n,B.a5,A.e3(f,a,B.nr,a),a)}}
 A.aUt.prototype={
 $1(a){return this.a},
@@ -67254,7 +67254,7 @@ return i},
 aIQ(){var s,r,q,p,o,n=this,m=null,l=n.glR(),k=t.p,j=A.a([A.G(l.d+" g\xf6r\xfcnd\xfc, yolu tamamlad\u0131n.",m,m,m,m,B.aAE,m,m,m),B.P],k)
 if(n.at!=null)B.b.v(j,A.a([n.Ql(),B.b9],k))
 s=n.as
-if(s.a===0)j.push(B.aDD)
+if(s.a===0)j.push(B.aDC)
 else{k=A.a([B.aCJ,B.aL],k)
 s=A.W(s,A.j(s).c)
 B.b.lD(s)
@@ -67663,7 +67663,7 @@ A.ahK.prototype={
 ej(a,b){var s,r=null,q=b.aA($.Hz(),t.MX),p=b.aA($.apo(),t._e)
 if(q.gn()==null||q.gn().d!=null||p.gn()!==!1)return B.ar
 s=t.p
-return new A.ac(B.D_,A.hB(new A.ac(B.cp,A.aE(A.a([B.aDA,B.aL,B.aEa,B.b9,A.bl(A.a([A.c6(A.j2(B.aCU,new A.b3L(b),r),1),B.e3,A.c6(A.eh(B.aCw,new A.b3M(a),r),1)],s),B.x,B.h,B.j,0,r)],s),B.a8,r,B.h,B.j),r),r,r,r,r),r)}}
+return new A.ac(B.D_,A.hB(new A.ac(B.cp,A.aE(A.a([B.aDz,B.aL,B.aEa,B.b9,A.bl(A.a([A.c6(A.j2(B.aCU,new A.b3L(b),r),1),B.e3,A.c6(A.eh(B.aCw,new A.b3M(a),r),1)],s),B.x,B.h,B.j,0,r)],s),B.a8,r,B.h,B.j),r),r,r,r,r),r)}}
 A.b3L.prototype={
 $0(){return A.WU(this.a)},
 $S:0}
@@ -68124,7 +68124,7 @@ if(!e&&h.x[g]!=null)f.push(j.FA("Do\u011frusu",h.w,B.at))
 f.push(j.FA("Hap bilgi",h.y,B.w))
 b=h.z
 if(b.length!==0)f.push(j.FA("Zihin kodu",b,B.cO))
-f.push(new A.eE(B.mm,i,i,A.ez(B.aE0,i,i,new A.b81(j),i,i),i))
+f.push(new A.eE(B.mm,i,i,A.ez(B.aE1,i,i,new A.b81(j),i,i),i))
 B.b.v(a,f)}return A.bj(i,A.aE(a,B.a8,i,B.h,B.j),B.t,i,i,new A.b1(B.an,i,c,d,i,i,B.I),i,i,i,B.kY,i,i,i)}}
 A.b80.prototype={
 $0(){var s=this.b
@@ -68783,11 +68783,11 @@ r=A.eF(B.w.ba(0.5),1)
 q=A.a([],a0)
 for(p=A.f7(h,0,a),n=J.a8(p.a),m=p.b,p=new A.cg(n,m,A.j(p).h("cg<1>")),g=300+g;p.q();){l=p.c
 l=l>=0?new A.a3(m+l,n.gD()):A.N(A.bP())
-q.push(new A.U8(f.$2(g+l.a*140,300),A.G(l.b,i,i,i,i,B.azB,i,i,i),i))}B.b.v(b,A.a([B.aD,A.bj(i,A.aE(A.a([B.aDo,B.aL,A.zG(B.AM,q,B.hn,2,5)],a0),B.x,i,B.h,B.j),B.t,i,i,new A.b1(B.d0,i,r,s,i,i,B.I),i,i,i,B.bM,i,i,1/0)],a0))}if(j.a.c.c.length>1){g=A.a([],a0)
+q.push(new A.U8(f.$2(g+l.a*140,300),A.G(l.b,i,i,i,i,B.azB,i,i,i),i))}B.b.v(b,A.a([B.aD,A.bj(i,A.aE(A.a([B.aDn,B.aL,A.zG(B.AM,q,B.hn,2,5)],a0),B.x,i,B.h,B.j),B.t,i,i,new A.b1(B.d0,i,r,s,i,i,B.I),i,i,i,B.bM,i,i,1/0)],a0))}if(j.a.c.c.length>1){g=A.a([],a0)
 for(a=A.f7(A.bvJ(j.a.c),0,a),s=J.a8(a.a),r=a.b,a=new A.cg(s,r,A.j(a).h("cg<1>"));a.q();){q=a.c
 q=q>=0?new A.a3(r+q,s.gD()):A.N(A.bP())
 o=q.a
-g.push(new A.cI(84,i,A.aE(A.a([new A.uG(q.b,60,i),B.aL,A.G(""+(o+1)+". "+j.a.c.c[o].a,i,3,B.b_,i,B.aAm,B.az,i,i)],a0),B.x,i,B.h,B.j),i))}B.b.v(b,A.a([B.bF,B.aCM,B.P,A.zG(B.eI,g,B.hn,12,10)],a0))}return A.e3(A.a([e,B.aR,A.bj(i,A.aE(b,B.a1,i,B.h,B.j),B.t,i,i,new A.b1(B.an,i,c,d,i,i,B.I),i,i,i,B.cp,i,i,i),B.bF,A.bl(A.a([A.c6(A.bk3(B.y2,B.aDw,j.gaGU()),1),B.e3,A.c6(A.eh(B.aDQ,new A.b9c(j),i),1)],a0),B.x,B.h,B.j,0,i)],a0),i,B.a8M,i)}}
+g.push(new A.cI(84,i,A.aE(A.a([new A.uG(q.b,60,i),B.aL,A.G(""+(o+1)+". "+j.a.c.c[o].a,i,3,B.b_,i,B.aAm,B.az,i,i)],a0),B.x,i,B.h,B.j),i))}B.b.v(b,A.a([B.bF,B.aCM,B.P,A.zG(B.eI,g,B.hn,12,10)],a0))}return A.e3(A.a([e,B.aR,A.bj(i,A.aE(b,B.a1,i,B.h,B.j),B.t,i,i,new A.b1(B.an,i,c,d,i,i,B.I),i,i,i,B.cp,i,i,i),B.bF,A.bl(A.a([A.c6(A.bk3(B.y2,B.aDv,j.gaGU()),1),B.e3,A.c6(A.eh(B.aDQ,new A.b9c(j),i),1)],a0),B.x,B.h,B.j,0,i)],a0),i,B.a8M,i)}}
 A.b9s.prototype={
 $0(){var s=this.a,r=s.go1(),q=s.gn7().x
 q===$&&A.b()
@@ -69196,7 +69196,7 @@ return A.bj(s,A.aE(A.a([o,B.aS,A.dv(A.c3(A.eS(c,s),s,s,s,s,s,s,s,s,n,s),s,s,s,s)
 HS(a,b,c,d){return this.RN(a,b,c,d,!1)},
 atn(){var s=this,r=s.u7("B\xf6yle sorarlar"),q=s.u7("Yan\u0131lma"),p=s.u7("Do\u011frusu"),o=s.u7("Ay\u0131rt et"),n=s.u7("Okulda"),m=t.p,l=A.a([s.aBw(A.beY(s.a.c.b))],m)
 if(r!=null)l.push(s.HS(B.aa1,"Soru b\xf6yle gelir",r,B.cO))
-if(!s.d)l.push(new A.ac(B.a8b,A.bk3(B.ab9,B.aDV,new A.baY(s)),null))
+if(!s.d)l.push(new A.ac(B.a8b,A.bk3(B.ab9,B.aDW,new A.baY(s)),null))
 else{m=A.a([],m)
 if(q!=null)m.push(s.HS(B.nT,"Tuzak: \xe7o\u011fu ki\u015fi bunu der",q,B.ac))
 if(p!=null)m.push(s.HS(B.l3,"Do\u011frusu",p,B.at))
@@ -69460,7 +69460,7 @@ break
 case 7:case 1:return A.q(q,r)
 case 2:return A.p(o.at(-1),r)}})
 return A.r($async$Ar,r)},
-ej(a,b){var s,r,q,p,o=null,n=b.aA($.Hz(),t.MX).gn(),m=b.aA($.bBk(),t.u),l=b.aA($.bnV(),t.gv).gn(),k=A.dj(o,o,o,o,o,B.aDq,o),j=n==null
+ej(a,b){var s,r,q,p,o=null,n=b.aA($.Hz(),t.MX).gn(),m=b.aA($.bBk(),t.u),l=b.aA($.bnV(),t.gv).gn(),k=A.dj(o,o,o,o,o,B.aDp,o),j=n==null
 if(j)s=o
 else{s=n.a
 s=s==null?o:s.length!==0}if(s===!0){s=n.a
@@ -69477,7 +69477,7 @@ j=q==null?o:q.c
 j=A.tV(o,o,o,!0,!0,o,o,new A.aIj(a),o,o,A.G(j==null?"\xd6l\xe7\xfclmedi \xb7 \xf6l\xe7mek i\xe7in dokun":j,o,o,o,o,o,o,o,o),B.aE7,B.E2,o)
 if(l==null)q="Yok \xb7 \xfccretsiz b\xf6l\xfcmler a\xe7\u0131k"
 else{q=l.b
-p=B.RT.i(0,q)
+p=B.RS.i(0,q)
 q="A\xe7\u0131k \xb7 "+(p==null?q:p)}q=A.tV(o,o,o,!0,!0,o,o,new A.aIk(a),o,o,A.G(q,o,o,o,o,o,o,o,o),B.Yi,B.E2,o)
 p=t.p
 p=A.a([A.hB(A.aE(A.a([s,B.n4,r,B.n4,j,B.n4,q,B.n4,A.tV(o,o,o,!0,!0,o,o,o,o,o,A.G(m==null?"":m,o,o,o,o,o,o,o,o),B.aD2,o,o)],p),B.x,o,B.h,B.j),o,o,o,o)],p)
@@ -69490,11 +69490,11 @@ p.push(B.y5)
 p.push(B.aR)
 p.push(B.Ys)
 p.push(B.aD)
-p.push(B.aDl)
+p.push(B.aDU)
 return A.d8(k,o,A.e3(p,o,B.di,o),o)}}
 A.aIg.prototype={
 $1(a){var s=null,r=this.a,q=A.aRR(s,B.cr,!0,s,!0,B.a_,s,A.bmE(),r,s,s,s,s,s,2,B.abA,B.aV,!0,s,s,!0,s,!1,s,B.fh,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.j6,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.bu,s,B.XL,s,s,s,s)
-return A.apL(A.a([A.ez(B.Yk,s,s,new A.aIe(a),s,s),A.ez(B.Yl,s,s,new A.aIf(a,r),s,s)],t.p),q,B.aDB)},
+return A.apL(A.a([A.ez(B.Yk,s,s,new A.aIe(a),s,s),A.ez(B.Yl,s,s,new A.aIf(a,r),s,s)],t.p),q,B.aDA)},
 $S:102}
 A.aIe.prototype={
 $0(){A.dm(this.a,!1).j7(null)
@@ -69507,7 +69507,7 @@ return null},
 $S:0}
 A.aId.prototype={
 $1(a){var s=null,r=A.G("Hesab\u0131n\u0131z ve b\xfct\xfcn \xe7al\u0131\u015fma kay\u0131tlar\u0131n\u0131z (ilerleme, kartlar, cevaplar, denemeler) kal\u0131c\u0131 olarak silinir. Bu i\u015flem geri al\u0131namaz.\n\nGoogle Play aboneli\u011finiz varsa onu Play Store'dan ayr\u0131ca iptal edin.",s,s,s,s,B.k8,s,s,s)
-return A.apL(A.a([A.ez(B.Yk,s,s,new A.aIb(a),s,s),A.ez(B.aE_,s,s,new A.aIc(a),s,A.m9(s,s,s,s,s,s,s,s,s,s,s,B.ac,s,s,s,s,s,s,s,s,s,s,s,s,s,s))],t.p),r,B.aCQ)},
+return A.apL(A.a([A.ez(B.Yk,s,s,new A.aIb(a),s,s),A.ez(B.aE0,s,s,new A.aIc(a),s,A.m9(s,s,s,s,s,s,s,s,s,s,s,B.ac,s,s,s,s,s,s,s,s,s,s,s,s,s,s))],t.p),r,B.aCQ)},
 $S:102}
 A.aIb.prototype={
 $0(){A.dm(this.a,!1).j7(!1)
@@ -70083,7 +70083,7 @@ J(a){var s=null,r=A.bf(14),q=this.e?B.az:B.bu
 return A.e4(!1,B.Q,!0,s,A.eK(!1,s,!0,new A.ac(B.a8I,A.G(this.c,s,s,s,s,B.ayi,q,s,s),s),s,!0,s,s,s,s,s,s,s,s,s,this.d,s,s,s,s,s,s,s),B.aU,B.kN,0,s,s,new A.df(r,B.a0d),s,s,B.bs)}}
 A.alf.prototype={
 J(a){var s=this,r=null,q=s.d,p=s.e,o=q-p,n=p*100>=q*80,m=t.p,l=A.a([A.e2(n?B.aau:B.DW,B.w,r,72),B.P],m)
-if(n)B.b.v(l,A.a([B.aDz,B.P],m))
+if(n)B.b.v(l,A.a([B.aDy,B.P],m))
 l.push(A.G(""+q+" karttan "+p+" tanesini ilk seferde bildin",r,r,r,r,B.iu,B.az,r,r))
 l.push(B.P)
 l.push(A.G(o===0?"Bildi\u011fin kartlar ileri bir g\xfcne at\u0131ld\u0131. Vakti gelince Bug\xfcn ekran\u0131nda g\xf6r\xfcrs\xfcn.":"Zorland\u0131\u011f\u0131n "+o+" kart yak\u0131nda yeniden sorulacak. Bildiklerin ileri bir g\xfcne at\u0131ld\u0131.",r,r,r,r,B.bk,B.az,r,r))
@@ -70157,7 +70157,7 @@ J(a){var s,r,q,p,o,n,m=this,l=null,k=m.gcU().aA($.bnU(),t.sx),j=t.p,i=A.a([],j)
 if(m.w===B.Zf&&k.gn()!=null){s=m.x.length
 r=k.gn()
 r.toString
-i.push(new A.ac(B.no,A.dX(A.G(""+(s+1)+" / "+J.bO(r),l,l,l,l,B.vc,l,l,l),l,l),l))}i=A.dj(i,l,l,l,l,B.aDs,l)
+i.push(new A.ac(B.no,A.dX(A.G(""+(s+1)+" / "+J.bO(r),l,l,l,l,B.vc,l,l,l),l,l),l))}i=A.dj(i,l,l,l,l,B.aDr,l)
 A:{q={}
 q.a=null
 if(k instanceof A.eo){p=q.a=k.b.a
@@ -70214,10 +70214,10 @@ $0(){return this.a.gcU().cg($.bnU())},
 $S:0}
 A.ago.prototype={
 J(a){var s,r=null,q=this.c,p=B.e.hc(q*1.25),o=t.p
-q=A.a([B.aDr,B.P,A.G(q===0?"Seviye sorular\u0131 hen\xfcz haz\u0131rlan\u0131yor. \u015eimdilik konular\u0131 kendin se\xe7ebilirsin.":"Her alandan birka\xe7 soru, toplam "+q+" soru. Yakla\u015f\u0131k "+p+" dakika s\xfcrer. Cevaplar\u0131n do\u011fru mu yanl\u0131\u015f m\u0131, sonda topluca g\xf6r\xfcrs\xfcn.",r,r,r,r,B.bk,r,r,r),B.P,B.aD1,B.eD],o)
+q=A.a([B.aDq,B.P,A.G(q===0?"Seviye sorular\u0131 hen\xfcz haz\u0131rlan\u0131yor. \u015eimdilik konular\u0131 kendin se\xe7ebilirsin.":"Her alandan birka\xe7 soru, toplam "+q+" soru. Yakla\u015f\u0131k "+p+" dakika s\xfcrer. Cevaplar\u0131n do\u011fru mu yanl\u0131\u015f m\u0131, sonda topluca g\xf6r\xfcrs\xfcn.",r,r,r,r,B.bk,r,r,r),B.P,B.aD1,B.eD],o)
 s=this.d
-if(s!=null)B.b.v(q,A.a([A.eh(B.aDt,s,r),B.P],o))
-q.push(A.j2(B.aDn,this.e,r))
+if(s!=null)B.b.v(q,A.a([A.eh(B.aDs,s,r),B.P],o))
+q.push(A.j2(B.aDm,this.e,r))
 return A.e3(q,r,B.di,r)}}
 A.ajU.prototype={
 ej(b1,b2){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7=this,a8=null,a9={},b0=b2.aA($.nR(),t.cp).gn()
@@ -70266,7 +70266,7 @@ b=t.p
 a=A.a([],b)
 for(a0=f.length,a5=0;a5<f.length;f.length===a0||(0,A.w)(f),++a5){a6=f[a5]
 a.push(new A.acQ(d.ni(b0,new A.b7c(a6)).b,a6,a6.a===a2,a8))}q=A.a([q,B.aL,c,B.hk,A.hB(new A.ac(B.a8H,A.aE(a,B.x,a8,B.h,B.j),a8),a8,a8,a8,a8)],b)
-if(!a4)B.b.v(q,A.a([B.P,B.aDu],b))
+if(!a4)B.b.v(q,A.a([B.P,B.aDt],b))
 q.push(B.v3)
 f=a9.a
 if(f!=null){d=A.G(f.d,a8,a8,a8,a8,B.fe,a8,a8,a8)
@@ -70363,7 +70363,7 @@ o=A.eF(B.a7,1)
 n=t.p
 m=A.a([],n)
 if(!d)m.push(new A.mc(e,15,g))
-if(p.length!==0){e=A.a([B.aR,B.aDv,B.aL],n)
+if(p.length!==0){e=A.a([B.aR,B.aDu,B.aL],n)
 for(d=p.length,l=0;l<p.length;p.length===d||(0,A.w)(p),++l){k=p[l]
 n=k===r
 j=n?B.d0:B.H
@@ -70848,7 +70848,7 @@ l=A.dj(n,n,n,n,n,B.Yi,n)
 s=t.p
 r=A.a([],s)
 if(j!=null){q=j.b
-p=B.RT.i(0,q)
+p=B.RS.i(0,q)
 q=A.a([A.G("Aboneli\u011fin a\xe7\u0131k \xb7 "+(p==null?q:p),n,n,n,n,B.aA5,n,n,n)],s)
 p=j.d
 if(p!=null)B.b.v(q,A.a([B.aL,A.G(j.c==="canceled"||!j.e?A.wF(m,"tr").jC(p)+" tarihinde sona erecek; yenilenmeyecek.":A.wF(m,"tr").jC(p)+" tarihinde kendili\u011finden yenilenir.",n,n,n,n,B.bk,n,n,n)],s))
@@ -71031,7 +71031,7 @@ return A.hB(A.eK(!1,i,!0,new A.ac(B.bM,A.aE(A.a([f,B.aD,A.G(m.d,i,i,i,i,A.c9(i,i
 A.b89.prototype={
 $0(){var s=null,r=this.a,q=this.b
 if(r.r)A.de(q,"/bolum/"+r.e.a,t.X)
-else q.ap(t.Pu).f.mT(A.a8K(A.bkx("Abonelik",new A.b88(q),B.a5),s,s,s,s,B.a_,s,B.aDX,s,B.ee,s,s,s,s,s,s,s,s,s,s))},
+else q.ap(t.Pu).f.mT(A.a8K(A.bkx("Abonelik",new A.b88(q),B.a5),s,s,s,s,B.a_,s,B.aDY,s,B.ee,s,s,s,s,s,s,s,s,s,s))},
 $S:0}
 A.b88.prototype={
 $0(){return A.de(this.a,"/abonelik",t.X)},
@@ -71141,7 +71141,7 @@ r=s?k:l.gaJe()
 o.push(A.eh(s?B.auS:A.G(h,k,k,k,k,k,k,k,k),r,k))
 o.push(B.aD)
 if(l.w===B.AY)B.b.v(o,A.a([A.ez(B.aCV,k,k,new A.bbU(l),k,k),A.ez(B.aDI,k,k,new A.bbV(l),k,A.m9(k,k,k,k,k,k,k,k,k,k,k,B.O,k,k,k,k,k,k,k,k,k,k,k,k,k,k))],n))
-else o.push(A.ez(B.aDx,k,k,new A.bbW(l),k,k))
+else o.push(A.ez(B.aDw,k,k,new A.bbW(l),k,k))
 o.push(B.aR)
 o.push(B.y5)
 o.push(B.aR)
@@ -94862,9 +94862,9 @@ else{p=s.d
 p===$&&A.b()
 q=p.gY()}if(r||q==null)return
 o=$.af.az$.x.i(0,b1.ry)
-n=o!=null?A.bqh(o,b4,s):B.RW
+n=o!=null?A.bqh(o,b4,s):B.RV
 m=$.af.az$.x.i(0,b2.ry)
-l=m!=null?A.bqh(m,b4,s):B.RW
+l=m!=null?A.bqh(m,b4,s):B.RV
 for(s=n.ge5(),s=s.gX(s),r=b0.a,p=b0.b,k=b3==null,j=b0.gauv(),i=b0.gayE(),h=t.x8,g=t.jc,f=t.M,e=t.S,d=t.PD,c=t.Y,b=t.C,a=c.h("aK<aL.T>"),a0=t.k2;s.q();){a1=s.gD()
 a2=a1.a
 a3=a1.b
@@ -100934,7 +100934,7 @@ $2(a,b){if(!a.a)a.S(b)},
 $S:42}
 A.NU.prototype={
 a9(){var s=null,r=t.B
-return new A.yR(new A.ajP($.aD()),new A.bu(s,r),new A.bu(s,t.LZ),new A.bu(s,r),B.RV,s,A.v(t.yb,t.M),s,!0,s,s,s)},
+return new A.yR(new A.ajP($.aD()),new A.bu(s,r),new A.bu(s,t.LZ),new A.bu(s,r),B.RU,s,A.v(t.yb,t.M),s,!0,s,s,s)},
 aZv(a,b){return this.f.$2(a,b)}}
 A.aMW.prototype={
 $1(a){return null},
@@ -101071,7 +101071,7 @@ aju(a){var s,r,q=this
 if(a===q.ay)s=!a||A.bV(q.a.c)===q.ch
 else s=!1
 if(s)return
-if(!a){q.at=B.RV
+if(!a){q.at=B.RU
 q.a6P()}else{switch(A.bV(q.a.c).a){case 1:q.at=A.aa([B.vo,new A.dz(new A.aMS(q),new A.aMT(q),t.ok)],t.F,t.xR)
 break
 case 0:q.at=A.aa([B.AD,new A.dz(new A.aMU(q),new A.aMV(q),t.Uv)],t.F,t.xR)
@@ -146271,8 +146271,8 @@ B.az=new A.rb(2,"center")
 B.aDP=new A.al('Hen\xfcz d\xfc\u015ft\xfc\u011f\xfcn bir tuzak yok.\n\nKonular\u0131n "Tuzak" a\u015famas\u0131ndaki "Tuza\u011fa d\xfc\u015fer misin?" kutular\u0131nda yanl\u0131\u015f se\xe7ti\u011fin tuzaklar burada toplan\u0131r.',null,B.aAW,B.az,null,null,null,null,null,null)
 B.aps=new A.ac(B.eU,B.aDP,null)
 B.a2t=new A.hW(B.N,null,null,B.aps,null)
-B.aDC=new A.al("Bu denemenin sorular\u0131 a\xe7\u0131lamad\u0131.",null,B.cU,null,null,null,null,null,null,null)
-B.a2u=new A.hW(B.N,null,null,B.aDC,null)
+B.aDB=new A.al("Bu denemenin sorular\u0131 a\xe7\u0131lamad\u0131.",null,B.cU,null,null,null,null,null,null,null)
+B.a2u=new A.hW(B.N,null,null,B.aDB,null)
 B.aCi=new A.al("Bu b\xf6l\xfcm\xfcn sesli anlat\u0131m\u0131 hen\xfcz haz\u0131r de\u011fil.",null,B.bk,B.az,null,null,null,null,null,null)
 B.apu=new A.ac(B.eU,B.aCi,null)
 B.a2v=new A.hW(B.N,null,null,B.apu,null)
@@ -149708,10 +149708,9 @@ B.a4u=new A.ah(4294309365)
 B.a50=new A.ah(4294967040)
 B.a3R=new A.ah(4288335154)
 B.amN=new A.R(B.aof,[B.a4o,B.a4y,B.C3,B.a3B,B.a4q,B.a4t,B.a4R,B.fp,B.a4T,B.a35,B.a3H,B.a3T,B.a4g,B.a3t,B.a3A,B.a47,B.a4H,B.a3u,B.a4X,B.a4d,B.C3,B.a33,B.a39,B.a4_,B.C9,B.a36,B.C9,B.a42,B.a3J,B.a3s,B.a4I,B.a3Q,B.a3I,B.a4j,B.a3L,B.a3p,B.C4,B.C4,B.a3b,B.a3O,B.a4D,B.a3a,B.C5,B.C5,B.a3g,B.a3Z,B.a4Z,B.a3i,B.Cb,B.a4e,B.a4w,B.a4N,B.a4b,B.C8,B.C8,B.a37,B.a3V,B.a4p,B.a4G,B.a45,B.a3r,B.a52,B.a4n,B.a4i,B.a4V,B.a3z,B.a4Y,B.a3U,B.a4m,B.a4h,B.a4A,B.Ca,B.a3M,B.Ca,B.a4L,B.a4J,B.a3h,B.a3G,B.C7,B.C7,B.a3X,B.a51,B.a3d,B.a3k,B.a4z,B.Cb,B.a3C,B.a3v,B.a34,B.a40,B.a3N,B.a3l,B.a3y,B.a3c,B.a3q,B.a44,B.a3f,B.a4v,B.a4S,B.a4Q,B.a4P,B.a32,B.a4B,B.a3E,B.a3x,B.a4K,B.a4E,B.a4a,B.a4l,B.a3P,B.a3W,B.a4c,B.a4U,B.a4O,B.a46,B.a4M,B.a4f,B.a3Y,B.a3D,B.a4C,B.a41,B.a3n,B.a3K,B.a4x,B.a4r,B.a3j,B.a4W,B.a3S,B.a43,B.a3F,B.a3w,B.C6,B.C6,B.a5_,B.a3e,B.a3o,B.a48,B.a38,B.a49,B.a4F,B.a2Z,B.a3m,B.a4k,B.a4s,B.wi,B.a4u,B.a50,B.a3R],A.ad("R<c,ah>"))
-B.RS=new A.cS([2,7,3,30],A.ad("cS<m,m>"))
 B.amO=new A.cS([3,"\xdc\xe7",4,"D\xf6rt",5,"Be\u015f",6,"Alt\u0131",7,"Yedi",8,"Sekiz",9,"Dokuz"],t.TM)
 B.ao0={ekys_aylik:0,ekys_donemlik:1}
-B.RT=new A.R(B.ao0,["Ayl\u0131k","D\xf6nemlik"],t.w)
+B.RS=new A.R(B.ao0,["Ayl\u0131k","D\xf6nemlik"],t.w)
 B.aoe={addressCity:0,addressCityAndState:1,addressState:2,birthday:3,birthdayDay:4,birthdayMonth:5,birthdayYear:6,countryCode:7,countryName:8,creditCardExpirationDate:9,creditCardExpirationDay:10,creditCardExpirationMonth:11,creditCardExpirationYear:12,creditCardFamilyName:13,creditCardGivenName:14,creditCardMiddleName:15,creditCardName:16,creditCardNumber:17,creditCardSecurityCode:18,creditCardType:19,email:20,emailOTPCode:21,familyName:22,fullStreetAddress:23,gender:24,givenName:25,impp:26,jobTitle:27,language:28,location:29,middleInitial:30,middleName:31,name:32,namePrefix:33,nameSuffix:34,newPassword:35,newUsername:36,nickname:37,oneTimeCode:38,organizationName:39,password:40,photo:41,postalAddress:42,postalAddressExtended:43,postalAddressExtendedPostalCode:44,postalCode:45,streetAddressLevel1:46,streetAddressLevel2:47,streetAddressLevel3:48,streetAddressLevel4:49,streetAddressLine1:50,streetAddressLine2:51,streetAddressLine3:52,sublocality:53,telephoneNumber:54,telephoneNumberAreaCode:55,telephoneNumberCountryCode:56,telephoneNumberDevice:57,telephoneNumberExtension:58,telephoneNumberLocal:59,telephoneNumberLocalPrefix:60,telephoneNumberLocalSuffix:61,telephoneNumberNational:62,transactionAmount:63,transactionCurrency:64,url:65,username:66}
 B.cT=new A.jc(9,null,null,null)
 B.fb=new A.jc(4,null,null,null)
@@ -149726,17 +149725,17 @@ B.amP=new A.R(B.aoe,[B.cT,B.cT,B.cT,B.fb,B.fb,B.fb,B.fb,B.m6,B.cg,B.fb,B.fb,B.fb
 B.aoa={type:0}
 B.amQ=new A.R(B.aoa,["line"],t.w)
 B.amR=new A.R(B.bO,[],A.ad("R<mP,T>"))
-B.RW=new A.R(B.bO,[],A.ad("R<B,FM>"))
+B.RV=new A.R(B.bO,[],A.ad("R<B,FM>"))
 B.ub=new A.R(B.bO,[],A.ad("R<Ee,bU>"))
-B.RU=new A.R(B.bO,[],t.AH)
+B.RT=new A.R(B.bO,[],t.AH)
 B.lz=new A.R(B.bO,[],A.ad("R<c,oP>"))
 B.amW=new A.R(B.bO,[],A.ad("R<c,iN>"))
 B.amV=new A.R(B.bO,[],A.ad("R<c,iR>"))
 B.f0=new A.R(B.bO,[],t.eL)
 B.ey=new A.R(B.bO,[],A.ad("R<c,@>"))
-B.RX=new A.R(B.bO,[],A.ad("R<P5,@>"))
+B.RW=new A.R(B.bO,[],A.ad("R<P5,@>"))
 B.amS=new A.R(B.bO,[],A.ad("R<kt,eI>"))
-B.RV=new A.R(B.bO,[],A.ad("R<kt,xe<eI>>"))
+B.RU=new A.R(B.bO,[],A.ad("R<kt,xe<eI>>"))
 B.amU=new A.R(B.bO,[],A.ad("R<m,c>"))
 B.ua=new A.R(B.bO,[],A.ad("R<eu<eL>?,z<i0>>"))
 B.ad0=s([42,null,null,8589935146],t.Z)
@@ -149771,7 +149770,7 @@ B.afN=s([8589934854,8589934854,8589934855,null],t.Z)
 B.acX=s([4294968071,null,null,8589935155],t.Z)
 B.acY=s([4294968072,null,null,8589935161],t.Z)
 B.afO=s([8589934850,8589934850,8589934851,null],t.Z)
-B.RY=new A.cS(["*",B.ad0,"+",B.ad1,"-",B.ad2,".",B.ad3,"/",B.ad4,"0",B.ad5,"1",B.ad6,"2",B.ad9,"3",B.adb,"4",B.adc,"5",B.add,"6",B.ade,"7",B.adf,"8",B.adg,"9",B.adi,"Alt",B.afL,"AltGraph",B.acQ,"ArrowDown",B.acR,"ArrowLeft",B.acS,"ArrowRight",B.acT,"ArrowUp",B.acU,"Clear",B.acZ,"Control",B.afM,"Delete",B.acP,"End",B.acV,"Enter",B.acO,"Home",B.acW,"Insert",B.ad_,"Meta",B.afN,"PageDown",B.acX,"PageUp",B.acY,"Shift",B.afO],A.ad("cS<c,z<m?>>"))
+B.RX=new A.cS(["*",B.ad0,"+",B.ad1,"-",B.ad2,".",B.ad3,"/",B.ad4,"0",B.ad5,"1",B.ad6,"2",B.ad9,"3",B.adb,"4",B.adc,"5",B.add,"6",B.ade,"7",B.adf,"8",B.adg,"9",B.adi,"Alt",B.afL,"AltGraph",B.acQ,"ArrowDown",B.acR,"ArrowLeft",B.acS,"ArrowRight",B.acT,"ArrowUp",B.acU,"Clear",B.acZ,"Control",B.afM,"Delete",B.acP,"End",B.acV,"Enter",B.acO,"Home",B.acW,"Insert",B.ad_,"Meta",B.afN,"PageDown",B.acX,"PageUp",B.acY,"Shift",B.afO],A.ad("cS<c,z<m?>>"))
 B.adh=s([B.Mr,null,null,B.R7],t.L)
 B.ahe=s([B.QU,null,null,B.R8],t.L)
 B.aeG=s([B.QV,null,null,B.R9],t.L)
@@ -149824,6 +149823,7 @@ B.a_X=new A.hg(28,"luminosity")
 B.amY=new A.R(B.anO,[B.a_P,B.a_u,B.a_w,B.a_y,B.a_A,B.a_C,B.a_E,B.a_H,B.a_J,B.a_L,B.a_N,B.a_R,B.a_T,B.a_V,B.a_X],A.ad("R<c,hg>"))
 B.anK={".aac":0,".mp3":1,".ogg":2,".opus":3,".wav":4,".weba":5,".mp4":6,".m4a":7,".aif":8,".aifc":9,".aiff":10,".m3u":11}
 B.amZ=new A.R(B.anK,["audio/aac","audio/mpeg","audio/ogg","audio/opus","audio/wav","audio/webm","audio/mp4","audio/mp4","audio/x-aiff","audio/x-aiff","audio/x-aiff","audio/x-mpegurl"],t.w)
+B.RY=new A.cS([1,1,2,7,3,30],A.ad("cS<m,m>"))
 B.a6p=new A.Bx(0,"listBoxes")
 B.a6q=new A.Bx(1,"getBoxFrames")
 B.a6r=new A.Bx(2,"loadValue")
@@ -150379,8 +150379,8 @@ B.a89=new A.a4(0,0,8,0)
 B.aaO=new A.cA(B.nU,null,B.O,null,null)
 B.apo=new A.ac(B.a89,B.aaO,null)
 B.aG=new A.u(!0,B.O,null,null,null,null,13,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aDp=new A.al("Koyu \xe7ubuk: ustala\u015ft\u0131\u011f\u0131n b\xf6l\xfcmler. A\xe7\u0131k \xe7ubuk: ba\u015flad\u0131klar\u0131n.",null,B.aG,null,null,null,null,null,null,null)
-B.apv=new A.ac(B.nm,B.aDp,null)
+B.aDo=new A.al("Koyu \xe7ubuk: ustala\u015ft\u0131\u011f\u0131n b\xf6l\xfcmler. A\xe7\u0131k \xe7ubuk: ba\u015flad\u0131klar\u0131n.",null,B.aG,null,null,null,null,null,null,null)
+B.apv=new A.ac(B.nm,B.aDo,null)
 B.apw=new A.Mk(null)
 B.a0_=new A.hg(6,"dstIn")
 B.apx=new A.l5(B.a0_,null,B.xQ,null,null)
@@ -150532,8 +150532,8 @@ B.afG=s([B.ab2,B.eC,B.aDT],t.p)
 B.arS=new A.DU(B.br,B.h,B.j,B.x,null,B.e5,null,0,B.afG,null)
 B.ab7=new A.cA(B.DL,18,B.cO,null,null)
 B.axg=new A.u(!0,B.cO,null,null,null,null,14,B.U,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aDY=new A.al("Zihin kodu",null,B.axg,null,null,null,null,null,null,null)
-B.acm=s([B.ab7,B.eC,B.aDY],t.p)
+B.aDZ=new A.al("Zihin kodu",null,B.axg,null,null,null,null,null,null,null)
+B.acm=s([B.ab7,B.eC,B.aDZ],t.p)
 B.arT=new A.DU(B.br,B.h,B.j,B.x,null,B.e5,null,0,B.acm,null)
 B.arU=new A.NG(1333)
 B.ze=new A.NG(2222)
@@ -151456,29 +151456,28 @@ B.aDf=new A.al("Soru listesi",null,null,null,null,null,null,null,null,null)
 B.aDh=new A.al("Bilgiler gelmedi. \u0130nternet ba\u011flant\u0131n\u0131z\u0131 kontrol edin.",null,B.bk,B.az,null,null,null,null,null,null)
 B.aDi=new A.al("Kart\u0131 \xe7evir",null,null,null,null,null,null,null,null,null)
 B.aDk=new A.al("S\u0131radaki ad\u0131m: kartlar. Konunun \xf6z\xfcn\xfc kartlarla peki\u015ftir.",null,B.bk,null,null,null,null,null,null,null)
-B.aAb=new A.u(!0,B.O,null,null,null,null,11,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aDl=new A.al("S\xfcr\xfcm 1.0.65",null,B.aAb,B.az,null,null,null,null,null,null)
-B.aDm=new A.al("Se\xe7ti\u011fin \u015f\u0131kka yeniden dokunursan cevap silinir.",null,B.cL,null,null,null,null,null,null,null)
-B.aDn=new A.al("Ba\u015flang\u0131c\u0131 ben se\xe7erim",null,null,null,null,null,null,null,null,null)
+B.aDl=new A.al("Se\xe7ti\u011fin \u015f\u0131kka yeniden dokunursan cevap silinir.",null,B.cL,null,null,null,null,null,null,null)
+B.aDm=new A.al("Ba\u015flang\u0131c\u0131 ben se\xe7erim",null,null,null,null,null,null,null,null,null)
 B.Yn=new A.al("Devam et",null,null,null,null,null,null,null,null,null)
-B.aDo=new A.al("Z\u0130H\u0130N KODU",null,B.Am,null,null,null,null,null,null,null)
-B.aDq=new A.al("Profil",null,null,null,null,null,null,null,null,null)
-B.aDr=new A.al("Nereden ba\u015flayaca\u011f\u0131n\u0131 bulal\u0131m",null,B.iu,null,null,null,null,null,null,null)
-B.aDs=new A.al("Seviye tespiti",null,null,null,null,null,null,null,null,null)
-B.aDt=new A.al("Ba\u015fla",null,null,null,null,null,null,null,null,null)
+B.aDn=new A.al("Z\u0130H\u0130N KODU",null,B.Am,null,null,null,null,null,null,null)
+B.aDp=new A.al("Profil",null,null,null,null,null,null,null,null,null)
+B.aDq=new A.al("Nereden ba\u015flayaca\u011f\u0131n\u0131 bulal\u0131m",null,B.iu,null,null,null,null,null,null,null)
+B.aDr=new A.al("Seviye tespiti",null,null,null,null,null,null,null,null,null)
+B.aDs=new A.al("Ba\u015fla",null,null,null,null,null,null,null,null,null)
 B.Y2=new A.u(!0,B.O,null,null,null,null,13,null,null,null,null,null,1.5,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aDu=new A.al("Baz\u0131 alanlar\u0131n seviye sorular\u0131 hen\xfcz haz\u0131r de\u011fil; o alanlar \xf6l\xe7\xfclmedi.",null,B.Y2,null,null,null,null,null,null,null)
+B.aDt=new A.al("Baz\u0131 alanlar\u0131n seviye sorular\u0131 hen\xfcz haz\u0131r de\u011fil; o alanlar \xf6l\xe7\xfclmedi.",null,B.Y2,null,null,null,null,null,null,null)
 B.aA2=new A.u(!0,B.O,null,null,null,null,13,B.U,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aDv=new A.al("Tuzak nas\u0131l kuruldu?",null,B.aA2,null,null,null,null,null,null,null)
-B.aDw=new A.al("Tekrar izle",null,null,null,null,null,null,null,null,null)
-B.aDx=new A.al("Hesab\u0131m var, giri\u015f yapaca\u011f\u0131m",null,null,null,null,null,null,null,null,null)
-B.aDy=new A.al("Bir madde, \xfcst \xfcste 2 kez ilk se\xe7imde bilinince \xf6\u011frenilmi\u015f say\u0131l\u0131r.",null,B.aG,null,null,null,null,null,null,null)
+B.aDu=new A.al("Tuzak nas\u0131l kuruldu?",null,B.aA2,null,null,null,null,null,null,null)
+B.aDv=new A.al("Tekrar izle",null,null,null,null,null,null,null,null,null)
+B.aDw=new A.al("Hesab\u0131m var, giri\u015f yapaca\u011f\u0131m",null,null,null,null,null,null,null,null,null)
+B.aDx=new A.al("Bir madde, \xfcst \xfcste 2 kez ilk se\xe7imde bilinince \xf6\u011frenilmi\u015f say\u0131l\u0131r.",null,B.aG,null,null,null,null,null,null,null)
 B.aBO=new A.u(!0,B.w,null,null,null,null,17,B.aC,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aDz=new A.al("Tuzak avc\u0131s\u0131",null,B.aBO,B.az,null,null,null,null,null,null)
-B.aDA=new A.al("Nereden ba\u015flayaca\u011f\u0131n\u0131 bulal\u0131m",null,B.kb,null,null,null,null,null,null,null)
-B.aDB=new A.al("Ad\u0131n\u0131z",null,null,null,null,null,null,null,null,null)
+B.aDy=new A.al("Tuzak avc\u0131s\u0131",null,B.aBO,B.az,null,null,null,null,null,null)
+B.aDz=new A.al("Nereden ba\u015flayaca\u011f\u0131n\u0131 bulal\u0131m",null,B.kb,null,null,null,null,null,null,null)
+B.aDA=new A.al("Ad\u0131n\u0131z",null,null,null,null,null,null,null,null,null)
 B.Yo=new A.al("\xc7\u0131k",null,null,null,null,null,null,null,null,null)
-B.aDD=new A.al("Hi\xe7 \xe7ukura d\xfc\u015fmeden ge\xe7tin.",null,B.ka,null,null,null,null,null,null,null)
+B.aDC=new A.al("Hi\xe7 \xe7ukura d\xfc\u015fmeden ge\xe7tin.",null,B.ka,null,null,null,null,null,null,null)
+B.aDD=new A.al("Bir c\xfcmle, farkl\u0131 g\xfcnlerde \xfcst \xfcste 2 kez bilinince tamamlan\u0131r. Unutma diye 1 hafta ve 1 ay sonra yeniden sorulur.",null,B.aG,null,null,null,null,null,null,null)
 B.aDE=new A.al("Ka\xe7 g\xfcn? testi (10 soru)",null,null,null,null,null,null,null,null,null)
 B.aDF=new A.al("Abonelikle a\xe7\u0131lanlar",null,B.fe,null,null,null,null,null,null,null)
 B.aDG=new A.al("Hesab\u0131m\u0131 sil",null,null,null,null,null,null,null,null,null)
@@ -151495,15 +151494,16 @@ B.aDQ=new A.al("Konuya d\xf6n",null,null,null,null,null,null,null,null,null)
 B.Ye=new A.u(!0,B.w,null,null,null,null,null,null,null,null,null,null,1.5,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aDR=new A.al("Kar\u0131\u015f\u0131k deneme abonelikle a\xe7\u0131l\u0131r. \xdccretsiz Deneme 1'i \xe7\xf6zerek ba\u015flayabilirsin.",null,B.Ye,null,null,null,null,null,null,null)
 B.aDS=new A.al("Yeni sorularla tekrar",null,null,null,null,null,null,null,null,null)
-B.aDU=new A.al(u._,null,B.Al,null,null,null,null,null,null,null)
-B.aDV=new A.al("\xd6nce d\xfc\u015f\xfcn, sonra tuza\u011f\u0131 g\xf6ster",null,null,null,null,null,null,null,null,null)
-B.aDW=new A.al("Ayr\u0131nt\u0131l\u0131 oku",null,null,null,null,null,null,null,null,null)
-B.aDX=new A.al("Bu b\xf6l\xfcm abonelikle a\xe7\u0131l\u0131r.",null,null,null,null,null,null,null,null,null)
+B.aAb=new A.u(!0,B.O,null,null,null,null,11,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+B.aDU=new A.al("S\xfcr\xfcm 1.0.66",null,B.aAb,B.az,null,null,null,null,null,null)
+B.aDV=new A.al(u._,null,B.Al,null,null,null,null,null,null,null)
+B.aDW=new A.al("\xd6nce d\xfc\u015f\xfcn, sonra tuza\u011f\u0131 g\xf6ster",null,null,null,null,null,null,null,null,null)
+B.aDX=new A.al("Ayr\u0131nt\u0131l\u0131 oku",null,null,null,null,null,null,null,null,null)
+B.aDY=new A.al("Bu b\xf6l\xfcm abonelikle a\xe7\u0131l\u0131r.",null,null,null,null,null,null,null,null,null)
 B.Yq=new A.al("\u015eimdilik bu kadar",null,null,null,null,null,null,null,null,null)
-B.aDZ=new A.al("Soru havuzu y\xfckleniyor; biraz sonra yeniden dene.",null,B.Ye,null,null,null,null,null,null,null)
-B.aE_=new A.al("Kal\u0131c\u0131 olarak sil",null,null,null,null,null,null,null,null,null)
-B.aE0=new A.al("Yeniden dene",null,null,null,null,null,null,null,null,null)
-B.aE1=new A.al("Bir c\xfcmle, \xfcst \xfcste 2 kez bilinince tamamlan\u0131r. Unutma diye 1 hafta ve 1 ay sonra yeniden sorulur.",null,B.aG,null,null,null,null,null,null,null)
+B.aE_=new A.al("Soru havuzu y\xfckleniyor; biraz sonra yeniden dene.",null,B.Ye,null,null,null,null,null,null,null)
+B.aE0=new A.al("Kal\u0131c\u0131 olarak sil",null,null,null,null,null,null,null,null,null)
+B.aE1=new A.al("Yeniden dene",null,null,null,null,null,null,null,null,null)
 B.Yr=new A.al("Tekrar dene",null,null,null,null,null,null,null,null,null)
 B.aE2=new A.al("Her tuzakta \xfc\xe7 ad\u0131m:",null,B.aG,null,null,null,null,null,null,null)
 B.Ys=new A.al(u.u,null,B.cL,B.az,null,null,null,null,null,null)

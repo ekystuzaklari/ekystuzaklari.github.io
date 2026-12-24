@@ -1,37 +1,52 @@
 # Biçim
--|Resmî yazıda Times New Roman 11 punto kullanılır. Bu benden sana hediye.|Times New Roman 12 ya da Arial 11 puntodur.|Times 12, Arial 11
--|Kenar boşlukları 2,5 cm'dir, eski usul. Bunu da kaçırmazsın artık, değil mi?|Üst, sol ve sağdan 1,5 cm boşluk bırakılır.|Kenar boşluğu 1,5 cm
-+|Yazı alanı gerekirse 9 puntoya kadar küçülür. O kadar küçük yazı resmî olur mu?|Doğru söyledi. Yazı alanı 9, iletişim bilgisi 8 puntoya kadar inebilir.|Metin 9, iletişim 8 punto
--|E-imzalı belgenin çıktısını alıp ayrıca elle imzalarsın. Yanılıyor muyum?|Güvenli e-imzalı belge tek nüshadır, ayrıca elle imzalanmaz ve kâğıtta saklanmaz.|E-imza varsa ıslak imza yok
--|Sayıdaki "Z" harfi belgenin elektronik olduğunu gösterir. Sınavda çıksa ne derdin?|Elektronik E, zorunlu hâl Z, olağanüstü durum O'dur.|E elektronik, Z zorunlu, O olağanüstü
--|Konu satırı büyük harfle yazılır, sonuna nokta konur. Üstünü çiz, geç.|Kelimelerin ilk harfleri büyük olur, nokta konmaz.|Konu: ilk harfler büyük, nokta yok
-+|Muhatap büyük harfle ve ortalanarak yazılır. Kurnazlık yapmıyorum bu sefer.|Doğru söyledi. Muhatap tamamen büyük, konunun yalnız ilk harfleri büyüktür.|Muhatap tamamen büyük
+-|Resmî yazıda Times New Roman 11 punto kullanılır.|Times New Roman 12 ya da Arial 11 puntodur.|Times 12, Arial 11
+-|Resmî yazıda kenar boşlukları 2,5 cm'dir.|Üst, sol ve sağdan 1,5 cm boşluk bırakılır.|Kenar 1,5 cm
++|Yazı alanı gerekirse 9 puntoya kadar küçülür.|Doğru söyledi. Yazı alanı 9, iletişim bilgisi 8 puntoya kadar inebilir.|Metin 9, iletişim 8 punto
+-|E-imzalı belgenin çıktısını alıp ayrıca elle imzalarsın.|Güvenli e-imzalı belge tek nüshadır, ayrıca elle imzalanmaz ve kâğıtta saklanmaz.|E-imza varsa ıslak imza yok
+-|Sayıdaki "Z" harfi belgenin elektronik olduğunu gösterir.|Elektronik E, zorunlu hâl Z, olağanüstü durum O'dur.|E elektronik, Z zorunlu, O olağanüstü
+-|Konu satırı büyük harfle yazılır, sonuna nokta konur.|Kelimelerin ilk harfleri büyük olur, nokta konmaz.|Konu: ilk harfler büyük, nokta yok
++|Muhatap büyük harfle ve ortalanarak yazılır.|Doğru söyledi. Muhatap tamamen büyük, konunun yalnız ilk harfleri büyüktür.|Muhatap tamamen büyük
 -|Birden çok ilgi varsa en yenisi başa yazılır.|İlgiler eskiden yeniye, harflerle sıralanır.|İlgi: eskiden yeniye
 +|E-belgenin tarihi son imzanın zaman damgasıdır.|Doğru söyledi. Elektronik belgede tarih, son imzanın zaman damgasındaki tarihtir.|Tarih: son imzanın damgası
--|Kulağına küpe olsun: Gerçek kişiye yazarken ad da soyad da büyük harfle yazılır.|"Sayın"dan sonra adın ilk harfi büyük, soyadın tamamı büyük yazılır.|Sayın Ali YILMAZ
+-|Gerçek kişiye yazarken ad da soyad da büyük harfle yazılır.|"Sayın"dan sonra adın ilk harfi büyük, soyadın tamamı büyük yazılır.|Sayın Ali YILMAZ
 -|25126 sayısı resmî yazıda bölünmeden yazılır.|Dört ve daha çok haneli sayılar noktayla üçerli ayrılır: 25.126.|Binlik nokta, ondalık virgül
--|Söylüyorum, dikkat et: Çok sayfalı yazıda imza her sayfaya atılır.|Sayı, tarih, konu ilk sayfada; imza, ek ve dağıtım son sayfadadır.|Başlık bilgileri ilk, imza son sayfa
+-|Çok sayfalı yazıda imza her sayfaya atılır.|Sayı, tarih, konu ilk sayfada; imza, ek ve dağıtım son sayfadadır.|Başlık bilgileri ilk, imza son sayfa
++|Resmî yazıda Times New Roman 12 ya da Arial 11 punto kullanılır.|Doğru söyledi. Gerekirse 9 puntoya kadar küçültülebilir.|TNR 12, Arial 11
++|Resmî yazıda üst, sol ve sağdan 1,5 cm boşluk bırakılır.|Doğru söyledi. Logo varsa üst boşluk 0,5 cm'ye iner.|Kenar 1,5 cm
++|Güvenli e-imzalı belge ayrıca elle imzalanmaz.|Doğru söyledi. Tek nüshadır, kâğıtta saklanmaz.|E-imza: elle imza yok
++|Sayıdaki "E" harfi belgenin elektronik olduğunu gösterir.|Doğru söyledi. Z zorunlu hâl, O olağanüstü durumdur.|E elektronik, Z zorunlu, O olağanüstü
++|Gerçek kişiye yazarken "Sayın"dan sonra soyadın tamamı büyük yazılır.|Doğru söyledi. Adın yalnız ilk harfi büyüktür.|Soyad büyük harf
++|Çok sayfalı yazıda imza, ek ve dağıtım son sayfada yer alır.|Doğru söyledi. Sayı, tarih ve konu ilk sayfadadır.|İmza son sayfada
 # İfade, imza, gizlilik
--|Aynı düzeydeki makama "rica ederim" yazılır, eşitsiniz sonuçta.|Üst ve aynı düzey makama "arz ederim" yazılır. "Rica ederim" yalnız alt makamadır.|Rica yalnız alt makama
+-|Aynı düzeydeki makama giden yazı "rica ederim" diye biter.|Üst ve aynı düzey makama "arz ederim" yazılır. "Rica ederim" yalnız alt makamadır.|Üst ve eşit: arz, alt: rica
 +|Hem üst hem alt makama giden yazı "arz ve rica ederim" diye biter.|Doğru söyledi. Karışık dağıtımda ikisi birlikte yazılır.|Karışık dağıtım: arz ve rica
--|"Vali a." vekâlet demektir. Başka türlü duymuş olamazsın, değil mi?|"a." adına demektir, yetki devrini gösterir. Vekâlet "V." ile yazılır.|a. yetki devri, V. vekâlet
--|İki imzalı belgede üst unvanlı solda yer alır. Cevabın hazır mı?|Üst unvanlı kişi sağda yer alır.|Üst unvan sağda
+-|"Vali a." vekâlet demektir.|"a." adına demektir, yetki devrini gösterir. Vekâlet "V." ile yazılır.|a. yetki devri, V. vekâlet
+-|İki imzalı belgede üst unvanlı solda yer alır.|Üst unvanlı kişi sağda yer alır.|Üst unvan sağda
 -|Elle atılan imza siyah kalemle atılır.|Zorunlu hâlde el yazısıyla imza mavi kalemle atılır.|Islak imza mavi
 -|En düşük gizlilik derecesi "özel"dir.|Sıra: çok gizli, gizli, özel, hizmete özel. En düşüğü hizmete özeldir.|En düşük: hizmete özel
--|Devletin güvenliğine ciddi zarar verecek bilgi "çok gizli"dir. Var mı itirazın?|Ciddi zarar "gizli", son derece büyük zarar "çok gizli"dir.|Ciddi: gizli. Son derece büyük: çok gizli
+-|Devletin güvenliğine ciddi zarar verecek bilgi "çok gizli"dir.|Ciddi zarar "gizli", son derece büyük zarar "çok gizli"dir.|Ciddi: gizli. Son derece büyük: çok gizli
 -|"GÜNLÜ" ibaresi bir gizlilik derecesidir.|ACELE ve GÜNLÜ ivedilik ifadesidir. Günlüde cevap tarihi belirtilir.|ACELE, GÜNLÜ: ivedilik
-+|Paraf, imza yetkilisinden önce atılır. Paraf da imza sayılmaz mı?|Doğru söyledi. Belgeyi hazırlayan ve kontrol edenlerin onayıdır.|Paraf: hazırlayanın onayı
++|Paraf, imza yetkilisinden önce atılır.|Doğru söyledi. Belgeyi hazırlayan ve kontrol edenlerin onayıdır.|Paraf: hazırlayanın onayı
++|Üst ve aynı düzeydeki makama giden yazı "arz ederim" diye biter.|Doğru söyledi. "Rica ederim" yalnız alt makama yazılır.|Üst ve eşit: arz
++|"Vali V." yazısı vekâlet demektir.|Doğru söyledi. "a." ise adına demektir, yetki devrini gösterir.|V. vekâlet, a. adına
++|İki imzalı belgede üst unvanlı kişi sağda yer alır.|Doğru söyledi. Alt unvanlı solda imzalar.|Üst unvan sağda
++|Zorunlu hâlde elle atılan imza mavi kalemle atılır.|Doğru söyledi. Siyah kalem kullanılmaz.|Elle imza mavi
++|En düşük gizlilik derecesi "hizmete özel"dir.|Doğru söyledi. Sıra: çok gizli, gizli, özel, hizmete özel.|En düşük: hizmete özel
++|Görevle ilgili kişilerin bilmesi gereken bilgi "hizmete özel" derecesindedir.|Doğru söyledi. Yetkisiz açıklanması istenmeyen bilgiler bu derecededir.|Hizmete özel: görevli bilsin
++|"ACELE" ve "GÜNLÜ" ivedilik ifadesidir.|Doğru söyledi. Gizlilik derecesi değildir; günlüde cevap tarihi yazılır.|Acele, günlü: ivedilik
 # Gözden kaçan ayrıntılar
--|Resmî yazı istenirse A5 kâğıda yazılır. Bunu not al hocam.|Kâğıt A4'tür.|Kâğıt: A4
--|Logo varsa üst boşluk 2 cm olur. Duyunca şaşırdın mı?|Üst boşluk 0,5 cm'ye iner.|Logo: üst 0,5
+-|Resmî yazı istenirse A5 kâğıda yazılır.|Kâğıt A4'tür.|Kâğıt: A4
+-|Logo varsa üst boşluk 2 cm olur.|Üst boşluk 0,5 cm'ye iner.|Logo: üst 0,5
 +|Paragraf 1,25 cm içeriden başlar.|Doğru söyledi. Metin de iki yana yaslanır.|Girinti 1,25, iki yana yaslı
--|Vekâleten imzada "a." yazılır. Az önce tersini mi okudun?|"Genel Müdür V." gibi, makamın yanına V. yazılır.|Vekâlet: V.
--|"EK-1" ibaresi ekin sol alt köşesine yazılır. Nasıl, akla yatkın değil mi?|Sağ üst köşesine yazılır.|EK-1: sağ üst
-+|Ekin yazı tipi metinden farklı olabilir. Hâlâ düşünüyor musun?|Doğru söyledi. Eklerde farklı tip ve punto kullanılabilir.|Ek: farklı punto serbest
--|Kişinin itibarına zarar verecek bilgi "gizli"dir. Bunu da mı bilmiyordun?|"Özel"dir. Kurum çıkarı ve kişi haklarını korur.|Kişi, kurum çıkarı: özel
--|Gizlilik derecesi yalnız sayfanın altına yazılır. Ben söyledim, sen karar ver.|Üst ve alt kısma yazılır, kapalı gönderilir.|Gizlilik: üst ve alt
+-|Vekâleten imzada "a." yazılır.|"Genel Müdür V." gibi, makamın yanına V. yazılır.|Vekâlet: V.
+-|"EK-1" ibaresi ekin sol alt köşesine yazılır.|Sağ üst köşesine yazılır.|EK-1: sağ üst
++|Ekin yazı tipi metinden farklı olabilir.|Doğru söyledi. Eklerde farklı tip ve punto kullanılabilir.|Ek: farklı punto serbest
+-|Kişinin itibarına zarar verecek bilgi "gizli"dir.|"Özel"dir. Kurum çıkarı ve kişi haklarını korur.|Kişi, kurum çıkarı: özel
+-|Gizlilik derecesi yalnız sayfanın altına yazılır.|Üst ve alt kısma yazılır, kapalı gönderilir.|Gizlilik: üst ve alt
 -|Emin olmak için gizlilik derecesi yüksek tutulur.|Gereğinden yüksek ya da düşük verilmez, hazırlayan birim belirler.|Derece: tam gereği kadar
 +|Başka birimin görüşü gerekiyorsa o birim koordinasyonda imzalar.|Doğru söyledi. Koordinasyon bölümü bunun içindir.|Koordinasyon: ilgili birim
 +|İmzada "Vali a." görürsen yetki devri vardır.|Doğru söyledi. "Adına" demektir.|a.: adına
--|İlgiler en yeniden en eskiye sıralanır. Arkadaşın başka mı söyledi?|Eskiden yeniye, a) b) diye sıralanır.|İlgi: eskiden yeniye
-+|"Konu" satırı noktasız biter. Bir düşün, haksız mıyım?|Doğru söyledi. Kelimelerin ilk harfi büyüktür.|Konu: noktasız
+-|İlgiler en yeniden en eskiye sıralanır.|Eskiden yeniye, a) b) diye sıralanır.|İlgi: eskiden yeniye
++|"Konu" satırı noktasız biter.|Doğru söyledi. Kelimelerin ilk harfi büyüktür.|Konu: noktasız
++|Kişinin itibarına zarar verecek bilgi "özel" derecesindedir.|Doğru söyledi. "Gizli" Devletin güvenliğine ciddi zarar verecek bilgidir.|Kişi itibarı: özel
++|"EK-1" ibaresi ekin sağ üst köşesine yazılır.|Doğru söyledi. Sol alt köşe yanlıştır.|EK-1 sağ üst

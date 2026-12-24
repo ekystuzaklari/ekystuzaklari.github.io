@@ -1,16 +1,79 @@
 # Süreler
--|Dilekçe de bilgi edinme de 15 iş günüdür, aklını yorma. Ben söyledim, sen karar ver.|Dilekçe 30 gün, bilgi edinme 15 iş günüdür.|Dilekçe 30, bilgi 15 iş
+-|Dilekçe de bilgi edinme başvurusu da 15 iş günü içinde cevaplanır.|Dilekçe 30 gün, bilgi edinme 15 iş günüdür.|Dilekçe 30 gün, bilgi 15 iş günü
 +|Savunma süresi de disipline itiraz süresi de 7 gündür.|Doğru söyledi. Savunma en az 7 gün, itiraz tebliğden sonra 7 gündür.|Savunma 7, itiraz 7
 -|İtiraz mercii disiplin itirazını 15 günde karara bağlar.|30 günde karara bağlar.|İtiraza karar: 30 gün
--|Çıkarma cezasında soruşturmaya 1 ay içinde başlanır. Kim demiş aksini?|Çıkarmada 6 ay, diğer cezalarda 1 aydır.|Çıkarma 6 ay, diğerleri 1 ay
--|Sıkı dur: Kınama dosyadan 10 yıl sonra silinir.|Uyarma ve kınama 5, diğer cezalar 10 yıldır.|Hafif 5, ağır 10 yıl
+-|Çıkarma cezasında soruşturmaya 1 ay içinde başlanır.|Çıkarmada 6 ay, diğer cezalarda 1 aydır.|Çıkarma 6 ay, diğerleri 1 ay
+-|Kınama dosyadan 10 yıl sonra silinir.|Uyarma ve kınama 5, diğer cezalar 10 yıldır.|Hafif 5, ağır 10 yıl
++|Dilekçeye 30 gün, bilgi edinme başvurusuna 15 iş günü içinde cevap verilir.|Doğru söyledi. Biri gün, öteki iş günüdür.|3071: 30 gün, 4982: 15 iş günü
++|Bilgi edinmede uzatılmış cevap süresi 30 iş günüdür.|Doğru söyledi. Başka kurum ya da birden çok birim gerekince uzar.|Uzatma 30 iş günü
+-|Bilgi edinmede ret kararına Kurula itiraz süresi 30 gündür.|İtiraz 15 gün içinde yapılır.|Ret itirazı 15 gün
++|Sendika üyelik başvurusu 30 gün içinde reddedilmezse kabul edilmiş sayılır.|Doğru söyledi. 15 gün yanlıştır.|Üyelik 30 gün
+-|Soruşturma izni kararı suçun öğrenilmesinden itibaren 15 gün içinde verilir.|Karar 30 gün içinde verilir, zorunlu hâlde 15 gün uzar.|İzin 30 + 15
++|Soruşturma izni kararına itiraz bildirimden itibaren 10 gün içinde yapılır.|Doğru söyledi. Disiplin cezasına itiraz 7 gündür.|4483 itiraz 10 gün
+-|Soruşturma izni itirazı 30 gün içinde karara bağlanır.|En geç 3 ay içinde karara bağlanır; karar kesindir.|İtiraz kararı 3 ay
++|Savunma için en az 7 gün verilir.|Doğru söyledi. Disiplin cezasına itiraz da 7 gündür.|Savunma 7, itiraz 7
++|Disiplin itirazını inceleyen merci 30 gün içinde karar verir.|Doğru söyledi. 15 gün, amirin ceza verme süresidir.|İtiraz kararı 30 gün
+-|Disiplin amiri cezayı soruşturma bitince 30 gün içinde verir.|15 gün içinde verir. 30 gün kurulun karar süresidir.|Amir 15 gün
++|Dosya disiplin kuruluna 15 günde gider, kurul 30 günde karar verir.|Doğru söyledi. Yüksek disiplin kurulu en çok 6 ayda karar verir.|15 gönder, 30 karar
+-|Yüksek disiplin kurulu çıkarma dosyasını en çok 30 günde karara bağlar.|En çok 6 ayda karara bağlar.|Yüksek kurul 6 ay
++|Memurluktan çıkarmada soruşturmaya öğrenmeden itibaren 6 ay içinde başlanır.|Doğru söyledi. Diğer cezalarda süre 1 aydır.|Çıkarma 6 ay, diğerleri 1 ay
++|Ceza verme yetkisi fiilin işlenmesinden itibaren 2 yılda düşer.|Doğru söyledi. Öğrenmeden başlayan süreler 1 ay ve 6 aydır.|2 yıl fiilden
++|Uyarma ve kınama 5 yıl, diğer cezalar 10 yıl sonra dosyadan silinebilir.|Doğru söyledi. Çıkarma silinmez.|5 ve 10 yıl
+-|Aylıktan kesme alan memur 10 yıl üst kadrolara atanamaz.|Aylıktan kesmede 5, kademe durdurmada 10 yıldır.|Kesme 5, kademe 10 yıl
++|Kademe durdurma cezası alan memur 10 yıl üst kadrolara atanamaz.|Doğru söyledi. Aylıktan kesmede süre 5 yıldır.|Kademe 10 yıl
++|Görevden uzaklaştırmadan sonra soruşturmaya 10 iş günü içinde başlanır.|Doğru söyledi. Disiplin soruşturmasında tedbir en çok 3 ay sürer.|10 iş günü, 3 ay
+-|Görevden uzaklaştırılan memura aylığının yarısı ödenir.|Aylığının üçte ikisi ödenir.|Üçte iki
 # Makamlar ve izinler
--|Kınamaya itiraz yüksek disiplin kuruluna yapılır. Kurnazlık yapmıyorum bu sefer.|Disiplin kuruluna yapılır. Yüksek kurul, kademe durdurma içindir.|İlk üç ceza: disiplin kurulu
--|Hastalık izni 18 ay, refakat 12 aydır. Az önce tersini mi okudun?|Hastalık 12 ya da 18 ay, refakat 3 + 3 aydır.|Refakat: 3 + 3
+-|Kınamaya itiraz yüksek disiplin kuruluna yapılır.|Disiplin kuruluna yapılır. Yüksek kurul, kademe durdurma içindir.|İlk üç ceza: disiplin kurulu
+-|Hastalık izni 18 ay, refakat 12 aydır.|Hastalık 12 ya da 18 ay, refakat 3 + 3 aydır.|Refakat: 3 + 3
 -|Aday 2 yıl beklerse yeniden memur olabilir.|Adaylıkta ilişiği kesilen 3 yıl alınmaz. Adaylık en çok 2 yıldır.|Adaylık 2, yasak 3 yıl
--|Başöğretmen olmak için toplam 20 yıl öğretmenlik aranır. Yoksa ters mi söyledim?|Uzman öğretmenlikte 10 yıl aranır.|Uzmanlıkta 10 yıl
+-|Başöğretmen olmak için toplam 20 yıl öğretmenlik aranır.|Uzman öğretmenlikte 10 yıl aranır.|Uzmanlıkta 10 yıl
++|İlçedeki öğretmen için soruşturma iznini kaymakam, il merkezindeki öğretmen için vali verir.|Doğru söyledi. Kaymakam hakkında da izni vali verir.|İlçe kaymakam, merkez vali
+-|Kaymakamın soruşturma izni kararına itiraz valiliğe yapılır.|Kaymakam ve valinin kararına itiraz bölge idare mahkemesinedir.|İtiraz: bölge idare
++|Kaymakam ve vali kararına itiraz bölge idare mahkemesine yapılır.|Doğru söyledi. Merkezdeki mercilerin kararına itiraz Danıştay'dadır.|Bölge idare mahkemesi
++|Uyarma, kınama ve aylıktan kesmeyi disiplin amiri verir.|Doğru söyledi. Kademe durdurma kurul kararıyla atamaya yetkili amirdedir.|İlk üç: amir
+-|Kademe durdurma cezasını disiplin amiri tek başına verir.|Disiplin kurulu kararıyla atamaya yetkili amir verir.|Kademe: kurul + atamaya yetkili
++|Kademe durdurmaya itiraz yüksek disiplin kuruluna yapılır.|Doğru söyledi. Uyarma, kınama ve kesmeye itiraz disiplin kurulunadır.|Kademe itirazı: yüksek kurul
++|Vali veya kaymakamın aldığı uzaklaştırma tedbiri memurun kurumuna derhal bildirilir.|Doğru söyledi. 10 iş günü soruşturmaya başlama süresidir.|Bildirim derhal
++|Göreve geç gelmek uyarma, özürsüz 1-2 gün gelmemek aylıktan kesmedir.|Doğru söyledi. Kesintisiz 3-9 gün kademe durdurmadır.|Geç uyarma, 1-2 gün kesme
+-|Özürsüz kesintisiz 3-9 gün gelmeyen memurun aylığı kesilir.|Kademe ilerlemesi durdurulur. Aylıktan kesme 1-2 gün içindir.|3-9 gün kademe
++|İzinsiz kesintisiz 10 gün gelmeyen memur çekilmiş sayılır; bu bir ceza değildir.|Doğru söyledi. Bir yılda toplam 20 gün ise çıkarmadır.|10 gün çekilmiş, 20 gün çıkarma
+-|Bir yılda toplam 10 gün özürsüz gelmeyen memurluktan çıkarılır.|Çıkarma için bir yılda toplam 20 gün gerekir.|Toplam 20 gün
++|1-10 yıl hizmeti olana 20 gün, 10 yıldan fazla olana 30 gün yıllık izin verilir.|Doğru söyledi. 10 yıl dahil 20 gündür.|20 ve 30 gün
+-|Evlenme ve ölüm izni 10 gündür.|7 gündür. 10 gün babalık iznidir.|Evlenme 7, babalık 10
++|Amirin takdiriyle 10 gün mazeret izni verilir; zaruret hâlindeki ek 10 gün yıllık izinden düşer.|Doğru söyledi. İlk 10 gün düşülmez.|Mazeret 10 + 10
++|Refakat izni 3 aydır, bir katına kadar uzar.|Doğru söyledi. Toplam 6 ay olur.|Refakat 3 + 3
+-|Tekil gebelikte analık izni 26 haftadır.|Tekil 24 hafta (8 + 16), çoğul 26 hafta (10 + 16).|Tekil 24, çoğul 26
++|Çoğul gebelikte analık izni 26 haftadır.|Doğru söyledi. Doğum öncesi 10, sonrası 16 haftadır.|Çoğul 26
+-|Süt izni ilk 6 ay günde 1,5 saat, ikinci 6 ay 3 saattir.|Tersi: ilk 6 ay 3 saat, ikinci 6 ay 1,5 saattir.|Önce 3, sonra 1,5
++|Doğum sonrası aylıksız izin 24 aya kadardır.|Doğru söyledi. Hastalık sonrası aylıksız izin 18 aydır.|Doğum 24 ay
+-|Aylıksız izin bitince 30 gün içinde dönmeyen çekilmiş sayılır.|10 gün içinde dönmeyen çekilmiş sayılır.|10 gün
++|Adaylıkta ilişiği kesilen 3 yıl memurluğa alınmaz.|Doğru söyledi. Adaylık en az 1, en çok 2 yıldır.|İlişik 3 yıl
+-|Son 6 yıl disiplin cezası almayan memura 1 kademe verilir.|Süre son 8 yıldır.|8 yıl cezasız
++|Çekilen memur 6 ay, çekilmiş sayılan memur 1 yıl tekrar atanamaz.|Doğru söyledi. İstifa eden en fazla 1 ay görevde kalır.|6 ay / 1 yıl
+-|Sözleşmeli öğretmen 4 yıl çalışınca kadroya geçer.|3 yıl çalışma yeter. Kadroya geçen 1 yıl yer değiştiremez.|Kadro 3 yıl
++|Yöneticinin görev süresi 4 ders yılı, aynı okulda aynı unvanla üst sınır 8 ders yılıdır.|Doğru söyledi. 8 yıl, görevlendirme süresi değildir.|4 ve 8 ders yılı
+-|Başöğretmenlik için öğretmenlikte toplam 10 yıl yeter.|Başöğretmenlik için uzman öğretmenlikte 10 yıl gerekir.|Başöğretmen: uzmanlıkta 10 yıl
 # Anayasa, mali, sendika
--|Anayasa değişikliğini 360 vekil teklif eder, 400 vekil kabul eder. İşin püf noktası burada.|200 teklif, 360 kabul, 400 doğrudan yayımlanabilme sayısıdır.|200, 360, 400
--|Mecliste toplantı 151, karar 200'dür. Başka türlü duymuş olamazsın, değil mi?|Toplantı 200, kararın alt sınırı 151'dir.|Toplantı 200, karar 151
-+|Söylüyorum, dikkat et: Kanunu yayımlama da yazılı soruya cevap da 15 gündür.|Doğru söyledi. İki süre de 15 gündür.|Yayım 15, soru 15
-+|Kurum idari kurulu yılda en az 2 kez toplanır. Ben sana hiç yalan söyler miyim?|Doğru söyledi. Kurul yılda 2 kez, toplu sözleşme 2 yılda birdir.|Kurul yılda 2, sözleşme 2 yılda 1
+-|Anayasa değişikliğini 360 vekil teklif eder, 400 vekil kabul eder.|200 teklif, 360 kabul, 400 doğrudan yayımlanabilme sayısıdır.|200, 360, 400
+-|Mecliste toplantı 151, karar 200'dür.|Toplantı 200, kararın alt sınırı 151'dir.|Toplantı 200, karar 151
++|Kanunu yayımlama da yazılı soruya cevap da 15 gündür.|Doğru söyledi. İki süre de 15 gündür.|Yayım 15, soru 15
++|Kurum idari kurulu yılda en az 2 kez toplanır.|Doğru söyledi. Kurul yılda 2 kez, toplu sözleşme 2 yılda birdir.|Kurul yılda 2, sözleşme 2 yılda 1
++|TBMM'nin toplantı yeter sayısı 200, karar yeter sayısının alt sınırı 151'dir.|Doğru söyledi. 151, dörtte bir artı birdir.|200 ve 151
++|Seçimlerin yenilenmesi kararı için 360 oy gerekir.|Doğru söyledi. 360, üye tamsayısının beşte üçüdür.|Yenileme 360
+-|Anayasa değişikliği teklifi için 301 milletvekili gerekir.|Teklif için 200 milletvekili gerekir.|Teklif 200
++|Anayasa değişikliğini 200 vekil teklif eder; 360 oyla kabul edilir, 400 oyla doğrudan yayımlanabilir.|Doğru söyledi. 360-399 arasında halkoylaması gündeme gelir.|200, 360, 400
+-|Kanunu yayımlama süresi de yazılı soruya cevap süresi de 30 gündür.|İkisi de 15 gündür.|İkisi 15 gün
+-|Cumhurbaşkanının görev süresi 7 yıldır.|5 yıldır, en fazla iki dönem.|5 yıl, iki dönem
++|Cumhurbaşkanının görev süresi 5 yıldır.|Doğru söyledi. Bir kişi en fazla iki dönem seçilebilir.|5 yıl
+-|Anayasa Mahkemesi 17 üyedir, üyeler 9 yıl görev yapar.|15 üye, 12 yıl görev yapar.|15 üye, 12 yıl
++|Anayasa Mahkemesi 15 üyelidir, üyeler 12 yıl görev yapar.|Doğru söyledi. Bir kişi iki defa seçilemez.|AYM 15/12
++|Bütçe teklifi mali yıl başından 75 gün önce TBMM'ye sunulur.|Doğru söyledi. Sayıştay genel uygunluk bildirimi de kesin hesaptan sonra 75 gündür.|İki tane 75 gün
+-|Sayıştay genel uygunluk bildirimini kesin hesaptan sonra 30 gün içinde verir.|75 gün içinde verir.|Uygunluk bildirimi 75 gün
+-|Avans 3 ay, kredi 1 ay içinde kapatılır.|Tersi: avans 1 ay, kredi 3 ay.|Avans 1, kredi 3
++|Yükleniciye tutarın yüzde otuzuna kadar avans verilebilir.|Doğru söyledi. Sözleşmede yazılı ve teminatlı olmalıdır.|Yüklenici yüzde 30
+-|100 kamu görevlisine bir işyeri temsilcisi düşer.|200 kamu görevlisine kadar bir temsilci bulunur.|200'e kadar 1
++|İşyeri temsilcisi haftada 4 saat izinli sayılır.|Doğru söyledi. 8 saat yanlıştır.|Temsilci 4 saat
+-|Toplu sözleşme her yıl yapılır.|İki yılda bir yapılır.|Toplu sözleşme 2 yıl
+-|Toplu sözleşme iki yılda bir yapılır, kurum idari kurulu da yılda bir kez toplanır.|Toplu sözleşme iki yılda birdir ama idari kurul yılda en az iki kez toplanır.|İdari kurul yılda 2
+-|Yazılı soru 30 gün içinde cevaplanır.|15 gün içinde cevaplanır.|Yazılı soru 15 gün

@@ -1,29 +1,43 @@
 # Değerlendirme hataları
--|Herkese ortalama puan vermek hoşgörü hatasıdır. Şüphen mi var?|Merkezî eğilim hatasıdır. Hoşgörü, herkese yüksek puandır.|Hep orta: merkezî
--|Tek özelliğin bütün puanı etkilemesi yakın zaman etkisidir. Bahse girerim.|Hale etkisidir.|Bir ışık hepsini boyar
-+|Kendine benzeyene yüksek puan vermek bir hatadır. Ben söyledim, sen karar ver.|Doğru söyledi. Benzerlik hatasıdır.|Benzerlik hatası
+-|Herkese ortalama puan vermek hoşgörü hatasıdır.|Merkezî eğilim hatasıdır. Hoşgörü, herkese yüksek puandır.|Hep orta: merkezî
+-|Tek özelliğin bütün puanı etkilemesi yakın zaman etkisidir.|Hale etkisidir.|Bir ışık hepsini boyar
++|Kendine benzeyene yüksek puan vermek bir hatadır.|Doğru söyledi. Benzerlik hatasıdır.|Benzerlik hatası
 -|Yalnız son ayı hatırlayıp puan vermek hale etkisidir.|Yakın zaman etkisidir.|Son dönem: yakın zaman
++|Herkese ortalama puan vermek merkezî eğilim, herkese yüksek puan vermek hoşgörü hatasıdır.|Doğru söyledi. İkisi karıştırılır.|Ortalama: merkezî eğilim
++|Tek özelliğin bütün puanı etkilemesi hale etkisidir.|Doğru söyledi. Yalnız son ayı hatırlamak yakın zaman etkisidir.|Hale
+-|Kendine benzeyen çalışana yüksek puan vermek hoşgörü hatasıdır.|Benzerlik hatasıdır. Hoşgörü herkese yüksek puan vermektir.|Benzerlik hatası
 # İşlevler ve gelişim
 -|Yeni öğretmenin okula alıştırılması performans değerlendirmedir.|Oryantasyondur.|Yeni gelen: oryantasyon
 -|Öğretmenlerin birlikte ders planlayıp gözlemesi eylem araştırmasıdır.|Ders imecesidir. Eylem araştırması kendi sınıfındaki sorundur.|İmece birlikte, eylem kendi sınıfı
--|Tükenmişliğin üç boyutundan biri iş kazasıdır. Bunu dün konuşmamış mıydık?|Duygusal tükenme, duyarsızlaşma, kişisel başarıda düşmedir.|Tükenme, duyarsızlaşma, başarı düşmesi
--|"Lisans mezunu olmak" iş tanımında yazar. Kaşını niye kaldırdın?|İş gereklerinde yazar. İş tanımı görevleri anlatır.|Tanım iş, gerek kişi
+-|Tükenmişliğin üç boyutundan biri iş kazasıdır.|Duygusal tükenme, duyarsızlaşma, kişisel başarıda düşmedir.|Tükenme, duyarsızlaşma, başarı düşmesi
+-|"Lisans mezunu olmak" iş tanımında yazar.|İş gereklerinde yazar. İş tanımı görevleri anlatır.|Tanım iş, gerek kişi
 +|İçeriden yükseltme motivasyonu artırır ama yeni fikir az gelir.|Doğru söyledi. Dış kaynak geniş aday ve yeni fikir getirir.|İç moral, dış fikir
 -|Seminer iş başında eğitim yöntemidir.|İş dışındadır. İş başında olanlar rotasyon, koçluk, stajdır.|Rotasyon iş başı, seminer iş dışı
-+|Bir de şu var: Yükselme umudu kalmayan çalışan kariyer platosundadır.|Doğru söyledi. Yerinde saydığı bu dönem isteksizlik yaratabilir.|Plato: yerinde sayma
++|Yükselme umudu kalmayan çalışan kariyer platosundadır.|Doğru söyledi. Yerinde saydığı bu dönem isteksizlik yaratabilir.|Plato: yerinde sayma
++|Yeni öğretmenin okula alıştırılması oryantasyondur.|Doğru söyledi. Performans değerlendirme değildir.|Oryantasyon
++|Öğretmenlerin birlikte ders planlayıp gözlemesi ders imecesidir.|Doğru söyledi. Eylem araştırması kendi sınıfındaki sorundur.|Ders imecesi
++|Tükenmişliğin boyutları duygusal tükenme, duyarsızlaşma ve kişisel başarıda düşmedir.|Doğru söyledi. Maslach'la anılır.|Üç boyut
++|"Lisans mezunu olmak" iş gereklerinde yazar.|Doğru söyledi. İş tanımı görevleri anlatır.|İş gerekleri
++|Rotasyon, koçluk ve staj iş başında eğitim yöntemleridir.|Doğru söyledi. Seminer iş dışındadır.|İş başında
 # Değerlendirme yöntemleri
--|Kısa keseyim: Hedeflerin birlikte konduğu yöntem zorunlu dağılımdır.|Drucker'ın amaçlara göre yönetimidir. Zorunlu dağılım oran koyar.|Birlikte hedef: Drucker
+-|Hedeflerin birlikte konduğu yöntem zorunlu dağılımdır.|Drucker'ın amaçlara göre yönetimidir. Zorunlu dağılım oran koyar.|Birlikte hedef: Drucker
 -|360 derece değerlendirmede yalnız amir puan verir.|Amir, meslektaş, ast, veli ve kişinin kendisi değerlendirir.|360: herkes
--|İki kişiyi kıyaslamak kritik olay yöntemidir. Yanılıyor muyum?|İkili karşılaştırmadır. Kritik olayda önemli olaylar kaydedilir.|Kritik olay: kayıt
-+|Yüzde 10 çok iyi olsun demek zorunlu dağılımdır. Herkes iyiyse ne olacak?|Doğru söyledi. Çalışanlar önceden belirlenen oranlara yerleştirilir.|Oran varsa zorunlu dağılım
+-|İki kişiyi kıyaslamak kritik olay yöntemidir.|İkili karşılaştırmadır. Kritik olayda önemli olaylar kaydedilir.|Kritik olay: kayıt
++|Yüzde 10 çok iyi olsun demek zorunlu dağılımdır.|Doğru söyledi. Çalışanlar önceden belirlenen oranlara yerleştirilir.|Oran varsa zorunlu dağılım
++|Hedeflerin birlikte konduğu yöntem Drucker'ın amaçlara göre yönetimidir.|Doğru söyledi. Zorunlu dağılım oran koyar.|Amaçlara göre
++|360 derece değerlendirmede amir, meslektaş, ast, veli ve kişinin kendisi değerlendirir.|Doğru söyledi. Yalnız amir değildir.|360 derece
++|İki kişiyi kıyaslamak ikili karşılaştırma, önemli olayları kaydetmek kritik olay yöntemidir.|Doğru söyledi. İkisi karıştırılır.|İkili karşılaştırma
 # Gözden kaçan ayrıntılar
-+|Sıkı dur: Norm kadro, insan kaynakları planlamasına girer.|Doğru söyledi. İhtiyaç analizi ve branş dağılımı da öyledir.|Norm, ihtiyaç, branş: planlama
++|Norm kadro, insan kaynakları planlamasına girer.|Doğru söyledi. İhtiyaç analizi ve branş dağılımı da öyledir.|Norm, ihtiyaç, branş: planlama
 -|Ders dağılımı performans değerlendirme işlevidir.|Seçme ve yerleştirmedir. Performans, ders gözlemi ve geri bildirimdir.|Dağılım yerleştirme, gözlem performans
--|Şunu bir dinle: Teşekkür belgesi kariyer yönetimi işlevidir.|Ödüllendirmedir. Kariyer, gelişim basamakları ve yöneticiliğe hazırlıktır.|Belge ödül, basamak kariyer
--|Sendikal haklar insan kaynaklarının konusu değildir. Bir düşün, haksız mıyım?|Çalışma ilişkileri ve iş güvenliği işlevindedir.|Sendika: çalışma ilişkileri
--|Deneyimli öğretmenin yenisine rehberliği meslektaş denetimidir. Ben sana hiç yalan söyler miyim?|Mentorluktur.|Usta rehber: mentor
-+|Mesleki öğrenme topluluğu düzenli birlikte çalışır. Gözümün içine bakıp hayır diyebilir misin?|Doğru söyledi. Ortak sorunlar üzerinde çalışır.|Ortak sorun, düzenli çalışma
--|Çalışanları en iyiden kötüye dizmek grafik ölçeğidir. Az önce tersini mi okudun?|Sıralamadır. Grafik ölçek, özellikleri derecelerle puanlar.|Dizme sıralama, derece grafik
-+|Herkese ortalama puan veren müdür merkezî eğilim hatası yapar. Cevabın hazır mı?|Doğru söyledi. Uç puan vermekten kaçınır.|Hep orta: merkezî eğilim
--|Yeni öğretmene okulu tanıtmak performans değerlendirmedir. Sesim mi titredi?|Oryantasyondur, işe alıştırmadır.|İlk gün: oryantasyon
+-|Teşekkür belgesi kariyer yönetimi işlevidir.|Ödüllendirmedir. Kariyer, gelişim basamakları ve yöneticiliğe hazırlıktır.|Belge ödül, basamak kariyer
+-|Sendikal haklar insan kaynaklarının konusu değildir.|Çalışma ilişkileri ve iş güvenliği işlevindedir.|Sendika: çalışma ilişkileri
+-|Deneyimli öğretmenin yenisine rehberliği meslektaş denetimidir.|Mentorluktur.|Usta rehber: mentor
++|Mesleki öğrenme topluluğu düzenli birlikte çalışır.|Doğru söyledi. Ortak sorunlar üzerinde çalışır.|Ortak sorun, düzenli çalışma
+-|Çalışanları en iyiden kötüye dizmek grafik ölçeğidir.|Sıralamadır. Grafik ölçek, özellikleri derecelerle puanlar.|Dizme sıralama, derece grafik
++|Herkese ortalama puan veren müdür merkezî eğilim hatası yapar.|Doğru söyledi. Uç puan vermekten kaçınır.|Hep orta: merkezî eğilim
+-|Yeni öğretmene okulu tanıtmak performans değerlendirmedir.|Oryantasyondur, işe alıştırmadır.|İlk gün: oryantasyon
 +|Öğretmenin öğrencilere duyarsızlaşması tükenmişlik belirtisidir.|Doğru söyledi. Duygusal tükenme ve başarı duygusunda düşme de boyuttur.|Tükenme, duyarsızlık, başarı kaybı
++|Ders dağılımı seçme ve yerleştirme işlevidir.|Doğru söyledi. Performans ders gözlemi ve geri bildirimdir.|Ders dağılımı
++|Deneyimli öğretmenin yenisine rehberliği mentorluktur.|Doğru söyledi. Meslektaş denetimi değildir.|Mentorluk
++|Çalışanları en iyiden kötüye dizmek sıralama yöntemidir.|Doğru söyledi. Grafik ölçek özellikleri derecelerle puanlar.|Sıralama

@@ -1,25 +1,45 @@
 # Öğrenme çıktısı
 -|Öğrenme çıktısı bilgi ile tutumun toplamıdır.|Bilgi kümesi ile alan ya da kavramsal becerinin birleşimidir.|Çıktı = bilgi + beceri
--|Kulağına küpe olsun: Süreç bileşenleri öğrencinin tutumunu gösterir.|Çıktının gözlenebilir ve ölçülebilir eylemleridir.|Bileşen: gözlenen eylem
--|Kavramsal becerinin süreç bileşeninden istediğini çıkarırsın. Yoksa öyle değil miydi?|Ekleme de çıkarma da yapılmaz.|Bileşene dokunulmaz
-+|Temel beceriyle yazılan çıktıya süreç bileşeni yazılmaz. Eksik kalmaz mı?|Doğru söyledi. Gereken süreçler öğrenme-öğretme uygulamalarında verilir.|KB1 varsa bileşen yok
+-|Süreç bileşenleri öğrencinin tutumunu gösterir.|Çıktının gözlenebilir ve ölçülebilir eylemleridir.|Bileşen: gözlenen eylem
+-|Öğretmen kavramsal becerinin süreç bileşenlerinden uygun gördüğünü çıkarabilir.|Ekleme de çıkarma da yapılmaz.|Süreç bileşeni sabit
++|Temel beceriyle yazılan çıktıya süreç bileşeni yazılmaz.|Doğru söyledi. Gereken süreçler öğrenme-öğretme uygulamalarında verilir.|KB1 varsa bileşen yok
 -|Program geliştirme bir kez yapılıp biten bir iştir.|Tasarlama, uyarlama ve yeniden yapılandırma içeren dinamik bir süreçtir.|Program dinamik
++|Öğrenme çıktısı bilgi kümesinin alan becerisi ya da kavramsal beceriyle birleşmesidir.|Doğru söyledi. Tutum bu formülde yoktur.|Bilgi + beceri
++|Süreç bileşenleri öğrenme çıktısının gözlenebilir ve ölçülebilir eylemleridir.|Doğru söyledi. Öğretmen çıktıya ulaşılıp ulaşılmadığını bunlarla izler.|Gözlenebilir eylem
++|Kavramsal becerinin süreç bileşenlerine ekleme ya da çıkarma yapılmaz.|Doğru söyledi. Bileşenler olduğu gibi kullanılır.|Ekleme çıkarma yok
++|Çatı beceri çıktı yapılınca, onun bütünleşik becerileri çıktının süreç bileşenleri olur.|Doğru söyledi. Alan becerisi böyle çıktıya dönüşür.|Çatı beceri
++|Program geliştirme tasarlama, uyarlama ve yeniden yapılandırmanın etkileştiği dinamik bir süreçtir.|Doğru söyledi. Kesin ve değişmez değildir.|Dinamik süreç
 # İçerik ve bilgi
--|"Öğrenci ne bilmeli?" sorusunun cevabı öğrenci profilidir. Kim demiş aksini?|İçerik çerçevesidir. Profil "kim" sorusunu cevaplar.|Profil kim, içerik ne
--|Bir işin adımlarını bilmek epistemik bilgidir. Yıllardır böyle anlatırım.|İşlemsel bilgidir. Epistemik, bilginin nasıl üretildiğidir.|İşlemsel: adım. Epistemik: kaynak
+-|"Öğrenci ne bilmeli?" sorusunun cevabı öğrenci profilidir.|İçerik çerçevesidir. Profil "kim" sorusunu cevaplar.|Profil kim, içerik ne
+-|Bir işin adımlarını bilmek epistemik bilgidir.|İşlemsel bilgidir. Epistemik, bilginin nasıl üretildiğidir.|İşlemsel: adım. Epistemik: kaynak
 +|Epistemik bilgi, bilgi hakkında bilgidir.|Doğru söyledi. Bilginin nasıl üretilip doğrulandığını anlatır.|Epistemik: bilginin bilgisi
 -|İçerik çerçevesi, dersin bütün bilgilerini sıralayan katalogdur.|Katalog değildir. Genelleme, ilke, anahtar kavram ve sembolleri ifade eder.|Katalog değil, öz bilgi
 -|Yatay boyut, konunun sınıf düzeylerindeki seviyesidir.|O, dikey boyuttur. Yatay, konu alanları arasındaki ilişkidir.|Yatay alanlar, dikey sınıflar
-+|Bilgi kümeleri programda ayrı başlıkla verilmez. Arkadaşın başka mı söyledi?|Doğru söyledi. Kuramsal temellere göre içeriğin içinde yapılandırılır.|Bilgi kümesi ayrı başlık değil
++|Bilgi kümeleri programda ayrı başlıkla verilmez.|Doğru söyledi. Kuramsal temellere göre içeriğin içinde yapılandırılır.|Bilgi kümesi ayrı başlık değil
++|"Öğrenci ne bilmeli?" sorusunun cevabı içerik çerçevesidir.|Doğru söyledi. Öğrenci profili "kim" sorusunu cevaplar.|Ne: içerik, kim: profil
++|Bir işin nasıl yapılacağına ilişkin adım bilgisi işlemsel bilgidir.|Doğru söyledi. Epistemik bilgi bilginin nasıl üretildiğidir.|Adım: işlemsel
++|İçerik çerçevesi bir bilgi kataloğu değildir; genelleme, ilke, anahtar kavram ve sembolleri ifade eder.|Doğru söyledi. Sağlam ve geçerli bilgiye karşılık gelir.|Katalog değil
++|Dikey boyut bir konunun farklı sınıf düzeylerindeki seviyesidir.|Doğru söyledi. Yatay boyut konu alanları arasındaki ilişkidir.|Dikey: sınıf düzeyi
++|Dersin kendi kavram, olgu ve ilkeleri disipline özgü bilgidir.|Doğru söyledi. Birden çok dersi bağlayan bilgi disiplinler arasıdır.|Dersin kendi bilgisi
+-|Bilginin nasıl üretildiğini ve doğrulandığını anlatan bilgi işlemsel bilgidir.|O epistemik bilgidir. İşlemsel bilgi bir işin adımlarıdır.|Üretim: epistemik
 # Program yapısı
--|Öğretmenin kendini değerlendirdiği bölüm öğrenme kanıtlarıdır. Hâlâ düşünüyor musun?|Öğretmen yansıtmalarıdır. Kanıtlar öğrenciyle ilgilidir.|Kanıt öğrenci, yansıtma öğretmen
+-|Öğretmenin kendini değerlendirdiği bölüm öğrenme kanıtlarıdır.|Öğretmen yansıtmalarıdır. Kanıtlar öğrenciyle ilgilidir.|Kanıt öğrenci, yansıtma öğretmen
 -|Çıktıda geçmeyen ama etkinlikte kullanılan beceri disiplinler arasıdır.|Beceriler arası ilişkidir. Disiplinler arası, dersler arası bağdır.|Beceri mi, ders mi?
--|Her derste mutlaka başka dersle bağ kurulur, zorlama da olsa. Gözümün içine bakıp hayır diyebilir misin?|Yapay ilişkilendirmeden kaçınılır.|Yapay bağ kurma
--|Mesleki eğitimde esnek tasarımlı program kullanılır. Sınavda beni hatırlarsın.|Çerçeve öğretim programı kullanılır. Sektör ve meslek standardı esas alınır.|Meslek: çerçeve program
--|Öğretmene en geniş alanı süreç detaylı program tanır. Bir bit yeniği mi arıyorsun?|Esnek tasarımlı program tanır. Süreç detaylı, uygulama birliği içindir.|Esnek: öğretmen kurar
-+|Esnek programda öğretmen, eğilim ve değerleri yine gözetmek zorundadır. Özgürlük dememiş miydik?|Doğru söyledi. Yaşantıyı kurgular ama programlar arası bileşenleri dikkate alır.|Esnek ama sınırsız değil
+-|Her derste mutlaka başka dersle bağ kurulur, zorlama da olsa.|Yapay ilişkilendirmeden kaçınılır.|Yapay bağ kurma
+-|Mesleki eğitimde esnek tasarımlı program kullanılır.|Çerçeve öğretim programı kullanılır. Sektör ve meslek standardı esas alınır.|Meslek: çerçeve program
+-|Öğretmene en geniş alanı süreç detaylı program tanır.|Esnek tasarımlı program tanır. Süreç detaylı, uygulama birliği içindir.|Esnek: öğretmen kurar
++|Esnek programda öğretmen, eğilim ve değerleri yine gözetmek zorundadır.|Doğru söyledi. Yaşantıyı kurgular ama programlar arası bileşenleri dikkate alır.|Esnek ama sınırsız değil
 +|Öğretmen yansıtmaları hem süreç detaylı hem esnek programda vardır.|Doğru söyledi. İki program şemasında da yer alır.|Yansıtma ikisinde de
++|Öğretim programında dersin amaç ve özellikleri, çıktılar, içerik çerçevesi ve öğrenme kanıtları yer alır.|Doğru söyledi. Öğrenme-öğretme yaşantıları, farklılaştırma ve öğretmen yansıtmaları da vardır.|Program bölümleri
++|Farklılaştırma bölümü zenginleştirme ve desteklemeden oluşur.|Doğru söyledi. Disiplinler arası ilişkiler de burada somutlaşabilir.|Zenginleştir, destekle
+-|Öğrenme-öğretme yaşantıları içerik çerçevesi, kanıtlar ve yansıtmalardan oluşur.|Yaşantılar temel kabuller, ön değerlendirme, köprü kurma ve uygulamalardır.|Dört aşama
++|Öğretmenin kendini değerlendirdiği bölüm öğretmen yansıtmalarıdır.|Doğru söyledi. Öğrenme kanıtları öğrenciyle ilgilidir.|Yansıtma: öğretmen
++|Çıktıda geçmeyen ama uygulamada kullanılan beceri, beceriler arası ilişkidir.|Doğru söyledi. Disiplinler arası ilişki dersler arasındaki bağdır.|Beceriler arası
++|Model derslerin ihtiyacına göre süreç detaylı, esnek tasarımlı ve çerçeve olmak üzere üç program yapısı kullanır.|Doğru söyledi. Mesleki eğitimde çerçeve program vardır.|Üç yapı
++|Mesleki eğitimde ulusal meslek standartlarına dayanan çerçeve öğretim programı kullanılır.|Doğru söyledi. Ayrıntı ders bilgi formlarındadır.|Mesleki: çerçeve
++|Öğretmene en geniş alanı esnek tasarımlı program tanır.|Doğru söyledi. Süreç detaylı program uygulama birliği içindir.|Esnek: geniş alan
 # Gözden kaçan ayrıntılar
 +|Öğrenme çıktısı ders, sınıf, ünite ve sıra numarasıyla kodlanır.|Doğru söyledi. Kod, çıktının yerini gösterir.|Kod: ders, sınıf, ünite, sıra
 -|Birden çok dersi bağlayan bilgi epistemiktir.|Disiplinler arası bilgidir. Dersin kendi kavramı disipline özgüdür.|Bağ kuran: disiplinler arası
--|Bir beceri yalnız tek bir konuyla öğretilir. Bir düşün, haksız mıyım?|Aynı beceri farklı konularla, aynı konu farklı becerilerle işlenir.|Bilgi ve beceri etkileşimli
+-|Bir beceri yalnız tek bir konuyla öğretilir.|Aynı beceri farklı konularla, aynı konu farklı becerilerle işlenir.|Bilgi ve beceri etkileşimli
++|Birden çok dersi ilgilendiren, bağlantı kuran bilgi disiplinler arası bilgidir.|Doğru söyledi. Epistemik bilgi bilgi hakkında bilgidir.|Bağlayan: disiplinler arası

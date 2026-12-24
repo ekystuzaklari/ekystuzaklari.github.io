@@ -1,99 +1,134 @@
 # Uyarma ve kınama
 +|Göreve özürsüz geç gelmek uyarmadır.|Doğru söyledi. Geç gelmek, erken ayrılmak ve görev yerini terk etmek uyarmadır.|Geç gelmek uyarma, 1-2 gün hiç gelmemek aylıktan kesme
--|Görevinde kayıtsız ve düzensiz olana kınama verirsin, aklı başına gelir.|Kayıtsızlık ve düzensizlik uyarmadır. Kınama için kusurlu davranış gerekir.|Kayıtsızlık uyarma, kusur kınama, kasıt aylıktan kesme
--|Tasarruf tedbirine uymayan memura kınama yeter hocam! Aklın mı karıştı?|Tasarruf tedbirlerine uymamak uyarma gerektirir.|Tasarruf tedbiri: uyarma
--|Usulsüz müracaat ya da şikâyette bulunmak kınamadır, usul önemli!|Usulsüz müracaat ve şikâyet uyarmadır. Kınama, verilen emirlere itiraz etmektedir.|Usulsüz şikâyet uyarma, emre itiraz kınama
-+|Memurluk vakarına yakışmayan davranış uyarmadır. Vakar koca kelime, kınama değil mi?|Doğru söyledi. Vakara yakışmayan tutum en hafif cezadadır.|Vakara yakışmayan davranış: uyarma
--|İş sahiplerine ilgisiz kalan memur kınanır, kapıda bekletmek ayıp!|İlgisiz kalmak uyarmadır. Kötü muamelede bulunmak kınamadır.|İlgisizlik uyarma, kötü muamele kınama
-+|Kılık kıyafet kuralına uymamak uyarmadır. Yıllardır böyle anlatırım.|Doğru söyledi. Kılık kıyafete aykırılık en hafif cezadadır.|Kılık kıyafet: uyarma
--|İş birliği içinde çalışmamak kınamadır, kurumun huzurunu bozuyorsun!|İş birliğine aykırılık uyarmadır. Kurumun huzur ve çalışma düzenini bozmak kınamadır.|İş birliği yok: uyarma. Huzuru bozmak: kınama
+-|Görevinde kayıtsız ve düzensiz davranan memura kınama verilir.|Kayıtsızlık ve düzensizlik uyarmadır. Kınama için kusurlu davranış gerekir.|Kayıtsız, düzensiz: uyarma
+-|Tasarruf tedbirine uymayan memura kınama verilir.|Tasarruf tedbirlerine uymamak uyarma gerektirir.|Tasarrufa uymamak: uyarma
+-|Usulsüz müracaat ya da şikâyette bulunmak kınamadır.|Usulsüz müracaat ve şikâyet uyarmadır. Kınama, verilen emirlere itiraz etmektedir.|Usulsüz şikâyet: uyarma
++|Memurluk vakarına yakışmayan davranış uyarmadır.|Doğru söyledi. Vakara yakışmayan tutum en hafif cezadadır.|Vakara yakışmayan davranış: uyarma
+-|İş sahiplerine ilgisiz kalan memura kınama verilir.|İlgisiz kalmak uyarmadır. Kötü muamelede bulunmak kınamadır.|İlgisiz: uyarma, kötü muamele: kınama
++|Kılık kıyafet kuralına uymamak uyarmadır.|Doğru söyledi. Kılık kıyafete aykırılık en hafif cezadadır.|Kılık kıyafet: uyarma
+-|İş birliği içinde çalışmamak kınamadır.|İş birliğine aykırılık uyarmadır. Kurumun huzur ve çalışma düzenini bozmak kınamadır.|İş birliği yok: uyarma
 -|Görevde kusurlu davranan memura uyarma verip geçersin.|Kusurlu davranmak kınama gerektirir. Uyarma, kayıtsızlık ve düzensizlik içindir.|Kusur: kınama
-+|Eşinin kazanç getiren işini bildirmeyen memur kınanır. Eşinin işi sana ne?|Doğru söyledi. Eşin sürekli kazanç getiren faaliyetini süresinde bildirmemek kınamadır.|Eşin işini bildirmemek: kınama
++|Eşinin kazanç getiren işini bildirmeyen memur kınanır.|Doğru söyledi. Eşin sürekli kazanç getiren faaliyetini süresinde bildirmemek kınamadır.|Eşin işini bildirmemek: kınama
 -|Amirine hâl ve hareketiyle saygısızlık edenin aylığı kesilir!|Hâl ve hareketle saygısızlık kınamadır. Sözle saygısızlık aylıktan kesmedir.|Amire hareketle: kınama. Sözle: aylıktan kesme
--|Hizmet dışında itibar sarsan memurun aylığını kesersin. Bunu not al hocam.|Hizmet dışında itibar ve güveni sarsmak kınamadır. Hizmet içinde olursa aylıktan kesmedir.|İtibar sarsmak: dışarıda kınama, içeride kesme
-+|Resmî aracı özel işinde kullanmak kınamadır. Acele etme, iyi düşün.|Doğru söyledi. Özel işte kullanmak kınama, özel menfaat için kullanmak aylıktan kesmedir.|Özel iş kınama, özel menfaat aylıktan kesme
--|Devlete ait resmî belgeyi kaybeden memura uyarma verilir, insanlık hâli! Bir düşün, haksız mıyım?|Resmî belge, araç ve gereci kaybetmek kınama gerektirir.|Resmî belgeyi kaybetmek: kınama
--|Maiyetindekine kötü muamele eden memura uyarma çekersin, düzelir.|İş arkadaşına, maiyetine ve iş sahibine kötü muamele kınamadır.|Kötü muamele: kınama
--|Geldik can alıcı yere: İş arkadaşına sözle sataşan memurun kademesi durdurulur.|Söz veya hareketle sataşmak kınamadır. Hakaret ya da tehdit kademe durdurmadır.|Sataşmak kınama, hakaret ve tehdit kademe
--|Görev yerinde edep dışı yazı ve çizim yapan memur, memurluktan çıkarılır!|Genel ahlak ve edep dışı davranış, yazı ve çizim kınamadır. Çıkarma, yüz kızartıcı davranıştadır.|Edep dışı kınama, yüz kızartıcı çıkarma
-+|Şunu bir dinle: Verilen emirlere itiraz etmek kınamadır.|Doğru söyledi. Emre itiraz kınama, görevi kasten yapmamak kademe durdurmadır.|Emre itiraz: kınama
+-|Hizmet dışında itibar sarsan memurun aylığını kesersin.|Hizmet dışında itibar ve güveni sarsmak kınamadır. Hizmet içinde olursa aylıktan kesmedir.|İtibar sarsmak: dışarıda kınama, içeride kesme
++|Resmî aracı özel işinde kullanmak kınamadır.|Doğru söyledi. Özel işte kullanmak kınama, özel menfaat için kullanmak aylıktan kesmedir.|Özel iş kınama, özel menfaat aylıktan kesme
+-|Devlete ait resmî belgeyi kaybeden memura uyarma verilir.|Resmî belge, araç ve gereci kaybetmek kınama gerektirir.|Kaybetmek: kınama
+-|Maiyetindekine kötü muamele eden memura uyarma verilir.|İş arkadaşına, maiyetine ve iş sahibine kötü muamele kınamadır.|Kötü muamele: kınama
+-|İş arkadaşına sözle sataşan memurun kademesi durdurulur.|Söz veya hareketle sataşmak kınamadır. Hakaret ya da tehdit kademe durdurmadır.|Sataşmak kınama, hakaret ve tehdit kademe
+-|Görev yerinde edep dışı yazı ve çizim yapan memur, memurluktan çıkarılır.|Genel ahlak ve edep dışı davranış, yazı ve çizim kınamadır. Çıkarma, yüz kızartıcı davranıştadır.|Edep dışı: kınama
++|Verilen emirlere itiraz etmek kınamadır.|Doğru söyledi. Emre itiraz kınama, görevi kasten yapmamak kademe durdurmadır.|Emre itiraz: kınama
 -|Borcunu kasten ödemeyip hakkında yasal yola gidilen memura uyarma verilir.|Borcunu kasten ödemeyerek yasal yollara başvurulmasına yol açmak kınamadır.|Borcu kasten ödememek: kınama
-+|Kurumun huzur, sükûn ve çalışma düzenini bozmak kınamadır. Yanılıyor muyum?|Doğru söyledi. Çıkarma, işin içine ideolojik ya da siyasi amaç girince gelir.|Huzuru bozmak kınama; ideolojik amaçla çıkarma
++|Kurumun huzur, sükûn ve çalışma düzenini bozmak kınamadır.|Doğru söyledi. Çıkarma, işin içine ideolojik ya da siyasi amaç girince gelir.|Huzuru bozmak kınama; ideolojik amaçla çıkarma
 -|Yetkisi olmadan basına demeç veren memurun kademesi durdurulur.|Yetkisiz basına bilgi veya demeç vermek kınamadır. Yasak bilgiyi açıklamak kademe durdurmadır.|Yetkisiz demeç kınama, yasak bilgi kademe
++|Görevinde kayıtsız ve düzensiz davranmak uyarma gerektirir.|Doğru söyledi. Kayıtsızlık ve düzensizlik uyarmadır; kusurlu davranış kınamadır.|Kayıtsız, düzensiz: uyarma
++|İş sahiplerine kötü muamele eden memura kınama verilir.|Doğru söyledi. İlgisiz kalmak uyarma, kötü muamele kınamadır.|İlgisiz: uyarma, kötü muamele: kınama
++|Amirine hâl ve hareketiyle saygısızlık eden memur kınanır.|Doğru söyledi. Aynı saygısızlık sözle yapılırsa ceza bir derece ağırlaşır: aylıktan kesme.|Hareket kınama, söz kesme
++|Resmî belge, araç ve gereci kaybetmek kınamadır.|Doğru söyledi. Kasten hor kullanmak ise aylıktan kesmedir.|Kaybetmek kınama, kasten hor kullanmak kesme
++|Yetkisi olmadan basına bilgi veren memura kınama verilir.|Doğru söyledi. Açıklanması yasak bilgiyi açıklamak ise kademe durdurmadır.|Yetkisiz demeç: kınama
++|Tasarruf tedbirlerine uymamak uyarma gerektirir.|Doğru söyledi. İş birliğine aykırılık ve usulsüz şikâyet de uyarmadır.|Tasarruf, iş birliği, usulsüz şikâyet: uyarma
 # Aylıktan kesme ve kademe durdurma
--|Resmî belgeyi kasten hor kullanan memur kınanır, belge sonuçta. Cevabın hazır mı?|Kasıt varsa aylıktan kesmedir. Kaybetmek kınamadır.|Kasıtla hor kullanmak: aylıktan kesme
--|Kesintisiz 3 gün özürsüz gelmeyene aylıktan kesme verirsin, olur biter. Kaşını niye kaldırdın?|Kademe ilerlemesi durdurulur. Aylıktan kesme 1-2 gün içindir.|1-2 gün kesme, kesintisiz 3-9 gün kademe
-+|Laf aramızda: Özürsüz 2 gün gelmeyenin aylığı kesilir.|Doğru söyledi. Özürsüz bir veya iki gün gelmemek aylıktan kesmedir.|Özürsüz 1-2 gün: aylıktan kesme
--|Resmî aracı özel menfaati için kullanan memura kınama verirsin. Ben sana hiç yalan söyler miyim?|Menfaat sağlamak için kullanmak aylıktan kesmedir. Kınama, özel işinde kullanmaktadır.|Menfaat girince aylıktan kesme
+-|Resmî belgeyi kasten hor kullanan memura kınama verilir.|Kasıt varsa aylıktan kesmedir. Kaybetmek kınamadır.|Kasten hor kullanmak: kesme
+-|Kesintisiz 3 gün özürsüz gelmeyene aylıktan kesme verilir.|Kademe ilerlemesi durdurulur. Aylıktan kesme 1-2 gün içindir.|1-2 gün kesme, 3-9 gün kademe
++|Özürsüz 2 gün gelmeyenin aylığı kesilir.|Doğru söyledi. Özürsüz bir veya iki gün gelmemek aylıktan kesmedir.|Özürsüz 1-2 gün: aylıktan kesme
+-|Resmî aracı özel menfaati için kullanan memura kınama verirsin.|Menfaat sağlamak için kullanmak aylıktan kesmedir. Kınama, özel işinde kullanmaktadır.|Menfaat girince aylıktan kesme
 -|Amirine yalan ve yanlış beyanda bulunan memurun kademesi durdurulur.|Görevle ilgili yalan ve yanlış beyan aylıktan kesmedir. Gerçeğe aykırı belge kademe durdurmadır.|Yalan söz kesme, yalan belge kademe
-+|Görev sırasında amirine sözle saygısızlık eden memurun aylığı kesilir. Kınama az mı gelirdi?|Doğru söyledi. Söz aylıktan kesme, hâl ve hareket kınamadır.|Sözle saygısızlık: aylıktan kesme
--|İzinsiz toplantıda yardımcı olan memurun kademesini durdurursun. Sence de öyle değil mi?|Yardımcı olmak aylıktan kesmedir. Yeri kullanmak ya da kullandırmak kademe durdurmadır.|Yardım eden kesme, kullandıran kademe
++|Görev sırasında amirine sözle saygısızlık eden memurun aylığı kesilir.|Doğru söyledi. Söz aylıktan kesme, hâl ve hareket kınamadır.|Sözle saygısızlık: aylıktan kesme
+-|İzinsiz toplantıda yardımcı olan memurun kademesini durdurursun.|Yardımcı olmak aylıktan kesmedir. Yeri kullanmak ya da kullandırmak kademe durdurmadır.|Yardım eden kesme, kullandıran kademe
 -|Hizmet içinde itibar ve güveni sarsan memura kınama verilir.|Hizmet içinde sarsmak aylıktan kesmedir. Hizmet dışında olursa kınamadır.|Hizmet içinde: aylıktan kesme
--|Göreve sarhoş gelmek vakara yakışmaz, uyarma verirsin. Duyunca şaşırdın mı?|Göreve sarhoş gelmek ve görev yerinde alkollü içki içmek kademe durdurmadır.|Göreve sarhoş gelmek: kademe durdurma
+-|Göreve sarhoş gelmek vakara yakışmayan davranıştır, uyarma verilir.|Göreve sarhoş gelmek ve görev yerinde alkollü içki içmek kademe durdurmadır.|Sarhoş gelmek: kademe durdurma
 +|Kesintisiz 9 gün özürsüz gelmeyenin kademesi durdurulur.|Doğru söyledi. Kesintisiz 3-9 gün kademe durdurmadır, 9 gün dahil.|Kesintisiz 3-9 gün: kademe durdurma
--|Görevinden her ne şekilde olursa olsun çıkar sağlayan memura aylıktan kesme yeter.|Görevle ilgili çıkar sağlamak kademe durdurmadır. Aylıktan kesme, aracı menfaat için kullanmaktadır.|Görevinden çıkar sağlamak: kademe
--|Amirine ya da maiyetine küçük düşürücü davranan memur kınanır. Bu benden sana hediye.|Küçük düşürücü ve aşağılayıcı davranış kademe durdurmadır. Kötü muamele kınamadır.|Aşağılamak kademe, kötü muamele kınama
+-|Görevinden her ne şekilde olursa olsun çıkar sağlayan memurun aylığı kesilir.|Görevle ilgili çıkar sağlamak kademe durdurmadır. Aylıktan kesme, aracı menfaat için kullanmaktadır.|Çıkar sağlamak: kademe durdurma
+-|Amirine ya da maiyetine küçük düşürücü davranan memur kınanır.|Küçük düşürücü ve aşağılayıcı davranış kademe durdurmadır. Kötü muamele kınamadır.|Aşağılamak kademe, kötü muamele kınama
 -|Görev yerini izinsiz toplantıya kullandıran memurun aylığı kesilir.|Kullanmak ve kullandırmak kademe durdurmadır. Yardımcı olmak aylıktan kesmedir.|Kullandıran: kademe durdurma
 +|Gerçeğe aykırı rapor ve belge düzenlemek kademe durdurmadır.|Doğru söyledi. Yazılı belge kademe durdurma, sözlü yalan beyan aylıktan kesmedir.|Gerçeğe aykırı belge: kademe
--|Ticaret yapan memura kınama verirsin, dükkânını kapatır.|Ticaret yapmak ve yasaklanan kazanç getirici işler kademe durdurmadır.|Memurun ticareti kademe, eşin işini bildirmemek kınama
+-|Ticaret yapan memura kınama verilir.|Ticaret yapmak ve yasaklanan kazanç getirici işler kademe durdurmadır.|Ticaret: kademe durdurma
 -|Görevinde dil, din, ırk ayrımı yapan memur uyarılır.|Kişilerin yarar veya zararını hedef tutan davranış ve ayrım yapmak kademe durdurmadır.|Görevde ayrım: kademe durdurma
--|Mal bildirimini süresinde vermeyen memur kınanır, eşininki gibi. Tereddüt mü ettin?|Belirlenen sürede mal bildiriminde bulunmamak kademe durdurmadır.|Mal bildirimi kademe, eşin işi kınama
+-|Mal bildirimini süresinde vermeyen memura kınama verilir.|Belirlenen sürede mal bildiriminde bulunmamak kademe durdurmadır.|Mal bildirimi yok: kademe durdurma
 +|Açıklanması yasak bilgiyi açıklamak kademe durdurmadır.|Doğru söyledi. Çıkarma, yetki almadan gizli bilgiyi açıklamaktadır.|Yasak bilgi kademe, gizli bilgi çıkarma
 -|Amirine hakaret ya da tehdit eden memur, memurluktan çıkarılır!|Hakaret ve tehdit kademe durdurmadır. Çıkarma, fiilî tecavüzdedir.|Tehdit kademe, el kalkarsa çıkarma
--|Diplomatik statüyle yurt dışında borçlanıp kaçan memura kınama yeter. Az önce tersini mi okudun?|Bu, kademe durdurmadır. Kınama, borcunu kasten ödememektedir.|Yurt dışında diplomatik borç: kademe
--|Bir de şu var: Görevini kasten yapmayan memurun yalnız aylığı kesilir.|Verilen görev ve emirleri kasten yapmamak kademe durdurmadır. Kasten tam ve zamanında yapmamak aylıktan kesmedir.|Hiç yapmamak kademe, kasten eksik yapmak kesme
-+|Siyasi parti yararına fiilen faaliyette bulunmak kademe durdurmadır. Çıkarma bekliyordun!|Doğru söyledi. Partiye girmek çıkarma, yararına ya da zararına faaliyet kademe durdurmadır.|Parti faaliyeti kademe, partiye üyelik çıkarma
+-|Diplomatik statüyle yurt dışında borçlanıp ödemeyen memura kınama verilir.|Bu, kademe durdurmadır. Kınama, borcunu kasten ödememektedir.|Yurt dışı diplomatik borç: kademe
+-|Görevini kasten yapmayan memurun yalnız aylığı kesilir.|Verilen görev ve emirleri kasten yapmamak kademe durdurmadır. Kasten tam ve zamanında yapmamak aylıktan kesmedir.|Hiç yapmamak kademe, kasten eksik yapmak kesme
++|Siyasi parti yararına fiilen faaliyette bulunmak kademe durdurmadır.|Doğru söyledi. Partiye girmek çıkarma, yararına ya da zararına faaliyet kademe durdurmadır.|Parti üyeliği çıkarma, faaliyet kademe
++|Hizmet içinde itibar ve güveni sarsan memurun aylığı kesilir.|Doğru söyledi. Hizmet dışında olursa kınamadır.|Hizmet içi kesme, dışı kınama
++|Resmî aracı özel menfaati için kullanan memurun aylığı kesilir.|Doğru söyledi. Özel işinde kullanmak kınamadır.|Özel iş kınama, menfaat kesme
++|Görev yerinde alkollü içki içen memurun kademesi durdurulur.|Doğru söyledi. Göreve sarhoş gelmek de kademe durdurmadır.|Alkol: kademe durdurma
++|İzinsiz toplantıda yardımcı olan memurun aylığı kesilir.|Doğru söyledi. Görev yerini toplantıya kullanmak ya da kullandırmak kademe durdurmadır.|Yardım kesme, yeri kullandırmak kademe
++|Amirine hakaret ya da tehdit eden memurun kademesi durdurulur.|Doğru söyledi. Fiilî tecavüz ise memurluktan çıkarmadır.|Hakaret, tehdit kademe; tecavüz çıkarma
++|Görevle ilgili yalan ve yanlış beyanda bulunan memurun aylığı kesilir.|Doğru söyledi. Gerçeğe aykırı rapor ve belge düzenlemek kademe durdurmadır.|Sözlü yalan kesme, belge kademe
++|Süresinde mal bildiriminde bulunmayan memurun kademesi durdurulur.|Doğru söyledi. Ticaret yapmak da kademe durdurmadır.|Mal bildirimi, ticaret: kademe
 # Memurluktan çıkarma
--|Bak hocam: İdeolojik amaçla işgal ve boykot yapan memurun kademesi durdurulur.|İdeolojik veya siyasi amaçla boykot, işgal, engelleme ve grev çıkarmadır.|İdeolojik amaçlı boykot, işgal: çıkarma
--|Yasaklanmış siyasi yayını kuruma asan memur kınanır. Yoksa öyle değil miydi?|Yasaklanmış veya siyasi, ideolojik amaçlı yayın ve bildirileri basmak, dağıtmak, asmak çıkarmadır.|Yasak yayın dağıtmak: çıkarma
--|Siyasi partiye üye olan memurun kademesini durdurursun. Bahse girerim.|Siyasi partiye girmek memurluktan çıkarmadır.|Siyasi partiye girmek: çıkarma
-+|Bir yılda toplam 20 gün özürsüz gelmeyen çıkarılır. Hâlâ düşünüyor musun?|Doğru söyledi. Yılda toplam 20 gün özürsüz devamsızlık çıkarmadır.|Yılda toplam 20 gün: çıkarma
--|Afette verilen emri yapmayan memurun kademesi durdurulur, her zamanki gibi. Kitabında farklı mı yazıyor?|Savaş, olağanüstü hâl ve genel afette amirin verdiği emri yapmamak çıkarmadır.|Afette emri yapmamak: çıkarma
+-|İdeolojik amaçla işgal ve boykot yapan memurun kademesi durdurulur.|İdeolojik veya siyasi amaçla boykot, işgal, engelleme ve grev çıkarmadır.|İdeolojik boykot: çıkarma
+-|Yasaklanmış siyasi yayını kuruma asan memur kınanır.|Yasaklanmış veya siyasi, ideolojik amaçlı yayın ve bildirileri basmak, dağıtmak, asmak çıkarmadır.|Yasak yayın dağıtmak: çıkarma
+-|Siyasi partiye üye olan memurun kademesini durdurursun.|Siyasi partiye girmek memurluktan çıkarmadır.|Siyasi partiye girmek: çıkarma
++|Bir yılda toplam 20 gün özürsüz gelmeyen çıkarılır.|Doğru söyledi. Yılda toplam 20 gün özürsüz devamsızlık çıkarmadır.|Yılda toplam 20 gün: çıkarma
+-|Genel afette amirin verdiği emri yapmayan memurun kademesi durdurulur.|Savaş, olağanüstü hâl ve genel afette amirin verdiği emri yapmamak çıkarmadır.|Afette emir: çıkarma
 +|Amirine fiilî tecavüzde bulunan memur çıkarılır.|Doğru söyledi. Fiilî tecavüz çıkarma, hakaret ve tehdit kademe durdurmadır.|Fiilî tecavüz: çıkarma
--|Yüz kızartıcı ve utanç verici davranışta kınama verilir, zaten utanmıştır. Bu kez kime inanacaksın?|Memurlukla bağdaşmayacak derecede yüz kızartıcı ve utanç verici hareket çıkarmadır.|Yüz kızartıcı: çıkarma
+-|Yüz kızartıcı ve utanç verici davranışta kınama verilir.|Memurlukla bağdaşmayacak derecede yüz kızartıcı ve utanç verici hareket çıkarmadır.|Yüz kızartıcı: çıkarma
 -|Yetki almadan gizli bilgiyi açıklayan memurun kademesi durdurulur.|Gizli bilgiyi yetkisiz açıklamak çıkarmadır. Açıklanması yasak bilgi kademe durdurmadır.|Gizli bilgi: çıkarma
--|Siyasi ve ideolojik eylemden arananı kurumda gizleyenin aylığı kesilir. Var mı itirazın?|Arananları görev mahallinde gizlemek çıkarmadır.|Arananı gizlemek: çıkarma
+-|Siyasi ve ideolojik eylemden arananı kurumda gizleyenin aylığı kesilir.|Arananları görev mahallinde gizlemek çıkarmadır.|Arananı gizlemek: çıkarma
 +|Yurt dışında Devletin itibarını düşüren memur çıkarılır.|Doğru söyledi. Kendi itibarını sarsmak kınama ya da kesmedir, Devletin itibarı yurt dışında çıkarmadır.|Yurt dışında Devletin itibarı: çıkarma
--|Atatürk aleyhine işlenen suçlarla ilgili 5816 sayılı Kanun'a aykırı davranan memur kınanır. Bunu da kaçırmazsın artık, değil mi?|5816 sayılı Kanun'a aykırı fiil işlemek çıkarma olarak ayrı bentte yazılıdır.|5816'ya aykırılık: çıkarma
--|Kamu imkânını terör örgütüne kullandıran memurun aylığı kesilir, araç menfaati gibi.|Terör örgütlerine yardım ve kamu imkânlarını kullandırmak çıkarmadır.|Terör örgütüne yardım: çıkarma
--|Kesintisiz 10 gün izinsiz gelmeyene memurluktan çıkarma cezası verilir. Sınavda beni hatırlarsın.|Görevinden çekilmiş sayılır. Bu bir disiplin cezası değildir.|Kesintisiz 10 gün: çekilmiş sayılma
+-|Atatürk aleyhine işlenen suçlarla ilgili 5816 sayılı Kanun'a aykırı davranan memur kınanır.|5816 sayılı Kanun'a aykırı fiil işlemek çıkarma olarak ayrı bentte yazılıdır.|5816'ya aykırılık: çıkarma
+-|Kamu imkânını terör örgütüne kullandıran memurun aylığı kesilir.|Terör örgütlerine yardım ve kamu imkânlarını kullandırmak çıkarmadır.|Teröre imkân: çıkarma
+-|Kesintisiz 10 gün izinsiz gelmeyene memurluktan çıkarma cezası verilir.|Görevinden çekilmiş sayılır. Bu bir disiplin cezası değildir.|Kesintisiz 10 gün: çekilmiş sayılma
++|Siyasi partiye üye olan memur, memurluktan çıkarılır.|Doğru söyledi. Parti yararına faaliyet ise kademe durdurmadır.|Parti üyeliği: çıkarma
++|İdeolojik veya siyasi amaçla boykot, işgal ve grev yapmak çıkarmadır.|Doğru söyledi. Bu fiillerde amaç ideolojik ya da siyasi olunca ceza çıkarmadır.|İdeolojik eylem: çıkarma
++|Yetki almadan gizli bilgiyi açıklayan memur, memurluktan çıkarılır.|Doğru söyledi. Açıklanması yasak bilgiyi açıklamak kademe durdurmadır.|Gizli bilgi çıkarma, yasak bilgi kademe
++|Kesintisiz 10 gün izinsiz gelmeyen memur görevden çekilmiş sayılır.|Doğru söyledi. Bu bir disiplin cezası değildir; yılda toplam 20 gün ise çıkarmadır.|10 gün kesintisiz: çekilmiş sayılır
++|Savaş ve genel afette amirin verdiği emri yapmamak çıkarmadır.|Doğru söyledi. Olağanüstü hâlde de aynıdır.|Afette emir: çıkarma
++|Görevden uzaklaştırma bir disiplin cezası değil, geçici bir tedbirdir.|Doğru söyledi. Beş disiplin cezası arasında sayılmaz.|Uzaklaştırma tedbirdir, ceza değil
 # Ağırlaşma, hafifleme, oranlar
 +|Uyarma ve kınama yazıyla bildirilir.|Doğru söyledi. İkisi de yazı ile bildirilir. Uyarma daha dikkatli olması, kınama kusurlu olduğu içindir.|Uyarma ve kınama: yazı ile
 -|Aylıktan kesmede net aylığın 1/4'ü kesilir.|Brüt aylıktan 1/30 ile 1/8 arasında kesilir.|Aylıktan kesme: brütten 1/30-1/8
--|Kademe ilerlemesi en çok 6 ay durdurulur, abartmayalım. Arkadaşın başka mı söyledi?|Fiilin ağırlığına göre 1-3 yıl durdurulur.|Kademe durdurma: 1-3 yıl
--|Aynı fiili ikinci kez işleyene yine aynı cezayı verirsin. Şüphen mi var?|Özlük dosyasından silinmeden tekrarlanırsa bir derece ağır ceza verilir.|Aynı fiil 2. kez: bir derece ağır
--|Aynı derecede cezayı gerektiren farklı fiillerde ikinci uygulamada ceza ağırlaşır. Yoksa ters mi söyledim?|Farklı fiillerde üçüncü uygulamada bir derece ağır ceza verilir.|Farklı fiil 3. uygulama, aynı fiil 2.
+-|Kademe ilerlemesi en çok 6 ay durdurulur.|Fiilin ağırlığına göre 1-3 yıl durdurulur.|Kademe durdurma 1-3 yıl
+-|Aynı fiili ikinci kez işleyene yine aynı cezayı verirsin.|Özlük dosyasından silinmeden tekrarlanırsa bir derece ağır ceza verilir.|Aynı fiil 2. kez: bir derece ağır
+-|Aynı derecede cezayı gerektiren farklı fiillerde ikinci uygulamada ceza ağırlaşır.|Farklı fiillerde üçüncü uygulamada bir derece ağır ceza verilir.|Farklı fiil 3. uygulama, aynı fiil 2.
 -|Başarı belgesi olana bir derece hafif ceza vermek zorundasın.|Kanun "uygulanabilir" der. Zorunluluk değil, takdirdir.|Bir derece hafif: uygulanabilir
-+|Kanunda sayılmayan ama nitelikçe benzeyen fiile aynı tür ceza verilir. Kurnazlık yapmıyorum bu sefer.|Doğru söyledi. Nitelik ve ağırlıkça benzer fiillere aynı neviden ceza verilir.|Benzer fiile aynı tür ceza
--|Son kademedeki memurun kademesi durdurulamıyorsa ceza da verilmez. Yine mi beni sınıyorsun?|Brüt aylığının 1/4 ile 1/2'si kesilir.|Son kademede: brütten 1/4-1/2 kesinti
--|Son kademedeki memur aynı durumu tekrarlarsa kesinti iki katına çıkar. Aklında kalsın.|Tekrarında görevine son verilir.|Son kademede tekrar: göreve son
--|Ceza davası sürerken disiplin soruşturması durur, mahkemeyi beklersin. İtiraz istemem.|Ceza kovuşturması disiplin kovuşturmasını geciktiremez.|Mahkeme beklenmez
++|Kanunda sayılmayan ama nitelikçe benzeyen fiile aynı tür ceza verilir.|Doğru söyledi. Nitelik ve ağırlıkça benzer fiillere aynı neviden ceza verilir.|Benzer fiile aynı tür ceza
+-|Son kademedeki memurun kademesi durdurulamıyorsa ceza da verilmez.|Brüt aylığının 1/4 ile 1/2'si kesilir.|Son kademede: brütten 1/4-1/2 kesinti
+-|Son kademedeki memur aynı durumu tekrarlarsa kesinti iki katına çıkar.|Tekrarında görevine son verilir.|Son kademede tekrar: göreve son
+-|Ceza davası sürerken disiplin soruşturması durur, mahkemeyi beklersin.|Ceza kovuşturması disiplin kovuşturmasını geciktiremez.|Mahkeme beklenmez
 +|Ceza mahkemesinde mahkûm olmayana disiplin cezası verilebilir.|Doğru söyledi. Mahkûm olup olmaması disiplin cezasına engel değildir.|Mahkeme kararı disiplin cezasına engel değil
++|Aylıktan kesmede brüt aylığın 1/30 ile 1/8 arası kesilir.|Doğru söyledi. Net aylık değil brüt aylık esas alınır.|Kesme: brüt 1/30-1/8
++|Kademe ilerlemesi fiilin ağırlığına göre 1-3 yıl durdurulur.|Doğru söyledi. Son kademedeki memurun brüt aylığının 1/4 ile 1/2'si kesilir.|Kademe durdurma 1-3 yıl
++|Başarı belgesi olan memura bir derece hafif ceza verilebilir.|Doğru söyledi. Kanun "uygulanabilir" der, takdire bırakır.|Hafifletme: takdir
++|Ceza kovuşturması, disiplin kovuşturmasını geciktirmez.|Doğru söyledi. Disiplin soruşturması mahkemeyi beklemez.|Ceza davası disiplini durdurmaz
 # Kim verir, kaç günde
-+|Uyarma, kınama ve aylıktan kesmeyi disiplin amiri verir. Kurula sormadan mı yani?|Doğru söyledi. İlk üç cezada kurul kararı aranmaz.|İlk üç ceza: disiplin amiri
--|Soruşturma bitince amirin uyarma vermek için 30 günü var. Bu kadar kolay soru olur mu?|Amir, soruşturmanın tamamlandığı günden itibaren 15 gün içinde verir.|Amirin süresi: 15 gün
--|Kademe durdurma için yüksek disiplin kurulunun kararı gerekir. Neden öyle baktın?|Disiplin kurulunun kararından sonra atamaya yetkili amir verir, il disiplin kurulu kararlarında vali.|Kademe: disiplin kurulu. Çıkarma: yüksek kurul
--|Söylüyorum, dikkat et: Disiplin kurulu, kademe durdurma dosyasını 15 günde karara bağlar.|Kurul 30 gün içinde karar verir. 15 gün, dosyanın kurula gönderilme süresidir.|Dosya 15 günde gider, kurul 30 günde karar verir
--|Kısa keseyim: Memurluktan çıkarmaya il disiplin kurulu karar verir.|Yüksek disiplin kurulu kararıyla verilir.|Çıkarma: yüksek disiplin kurulu
-+|Yüksek disiplin kurulu çıkarmayı en geç 6 ayda karara bağlar. Kim demiş aksini?|Doğru söyledi. Süre, dosyanın kurula gelişinden itibaren en geç 6 aydır.|Yüksek kurul: 6 ay
++|Uyarma, kınama ve aylıktan kesmeyi disiplin amiri verir.|Doğru söyledi. İlk üç cezada kurul kararı aranmaz.|İlk üç ceza: disiplin amiri
+-|Soruşturma bitince amirin uyarma vermek için 30 günü var.|Amir, soruşturmanın tamamlandığı günden itibaren 15 gün içinde verir.|Amirin süresi: 15 gün
+-|Kademe durdurma için yüksek disiplin kurulunun kararı gerekir.|Disiplin kurulunun kararından sonra atamaya yetkili amir verir, il disiplin kurulu kararlarında vali.|Kademe: disiplin kurulu. Çıkarma: yüksek kurul
+-|Disiplin kurulu, kademe durdurma dosyasını 15 günde karara bağlar.|Kurul 30 gün içinde karar verir. 15 gün, dosyanın kurula gönderilme süresidir.|Dosya 15 günde gider, kurul 30 günde karar verir
+-|Memurluktan çıkarmaya il disiplin kurulu karar verir.|Yüksek disiplin kurulu kararıyla verilir.|Çıkarma: yüksek disiplin kurulu
++|Yüksek disiplin kurulu çıkarmayı en geç 6 ayda karara bağlar.|Doğru söyledi. Süre, dosyanın kurula gelişinden itibaren en geç 6 aydır.|Yüksek kurul: 6 ay
 -|Kurul istenen cezayı ağır bulursa kendisi hafifini belirler.|Kurulun ayrı bir ceza tayinine yetkisi yoktur. Kabul eder ya da reddeder.|Kurul ya kabul ya ret
 -|Kurul ceza isteğini reddettiyse dosya kapanmıştır.|Atamaya yetkili amir 15 gün içinde başka bir ceza verebilir.|Retten sonra 15 günde başka ceza
 -|Çıkarılması istenen memur yalnız yazılı savunma yapabilir.|Sözlü savunma da yapabilir, evrakı inceler, tanık dinletir, vekil tutar.|Çıkarmada: evrak, tanık, vekil, sözlü savunma
--|Her ilde bir yüksek disiplin kurulu vardır. Bunu da mı bilmiyordun?|Yüksek disiplin kurulu kurum merkezinde bulunur. İllerde disiplin kurulu vardır.|Yüksek kurul kurum merkezinde
+-|Her ilde bir yüksek disiplin kurulu vardır.|Yüksek disiplin kurulu kurum merkezinde bulunur. İllerde disiplin kurulu vardır.|Yüksek kurul kurum merkezinde
++|Amir, uyarmayı soruşturmanın tamamlandığı günden itibaren 15 gün içinde verir.|Doğru söyledi. 30 gün, disiplin kurulunun karar süresidir.|Amir 15 gün, kurul 30 gün
++|Disiplin kurulu, kademe durdurma dosyasını 30 gün içinde karara bağlar.|Doğru söyledi. 15 gün, dosyanın kurula gönderilme süresidir.|Kurul 30 gün
++|Memurluktan çıkarma, yüksek disiplin kurulu kararıyla verilir.|Doğru söyledi. Kademe durdurma disiplin kurulu kararıyla verilir.|Çıkarma: yüksek disiplin kurulu
++|Disiplin kurulu istenen cezayı kabul eder ya da reddeder, başka ceza belirleyemez.|Doğru söyledi. Reddedilirse amir 15 gün içinde başka ceza verebilir.|Kurul ceza tayin etmez
++|Çıkarılması istenen memur sözlü savunma da yapabilir.|Doğru söyledi. Evrakı inceler, tanık dinletir, vekil tutabilir.|Çıkarmada sözlü savunma var
 # Süreler, savunma, itiraz
--|Olay çok açıksa uyarma için savunma almana gerek yok hocam! Üstünü çiz, geç.|Savunma alınmadan hiçbir disiplin cezası verilemez, uyarma da.|Savunmasız ceza olmaz
+-|Olay açıksa uyarma için savunma almak gerekmez.|Savunma alınmadan hiçbir disiplin cezası verilemez, uyarma da.|Savunmasız ceza yok
 +|Savunma için en az 7 gün verilir.|Doğru söyledi. Süre 7 günden az olamaz.|Savunma en az 7 gün
--|Memur süresinde savunma yapmazsa ceza verilemez, beklersin. Sesim mi titredi?|Savunma hakkından vazgeçmiş sayılır, işlem sürer.|Savunma yapmayan vazgeçmiş sayılır
--|Kulağına küpe olsun: Kınama gerektiren fiili öğrenince soruşturmaya başlamak için 6 ayın var.|Uyarma, kınama, kesme ve kademe durdurmada 1 ay içinde başlanır.|İlk dört ceza 1 ay, çıkarma 6 ay
+-|Memur süresinde savunma yapmazsa ceza verilemez, beklersin.|Savunma hakkından vazgeçmiş sayılır, işlem sürer.|Savunma yapmayan vazgeçmiş sayılır
+-|Kınama gerektiren fiili öğrenince soruşturmaya başlamak için 6 ayın var.|Uyarma, kınama, kesme ve kademe durdurmada 1 ay içinde başlanır.|İlk dört ceza 1 ay, çıkarma 6 ay
 -|Çıkarma gerektiren fiilde kovuşturmaya 1 ay içinde başlanmazsa yetki düşer.|Çıkarmada süre, öğrenmeden itibaren 6 aydır.|Çıkarmada başlama süresi: 6 ay
--|Ceza vermedeki 2 yıllık süre, amir fiili öğrenince başlar. Gözümün içine bakıp hayır diyebilir misin?|2 yıl, fiil işlenince başlar. Öğrenince başlayan 1 ay ve 6 aydır.|2 yıl işlenince; 1 ve 6 ay öğrenince
+-|Ceza vermedeki 2 yıllık süre, amir fiili öğrenince başlar.|2 yıl, fiil işlenince başlar. Öğrenince başlayan 1 ay ve 6 aydır.|2 yıl işlenince; 1 ve 6 ay öğrenince
 -|Mahkeme cezayı iptal etti, 2 yıl da doldu. Artık yeniden ceza verilemez.|2026 değişikliğiyle en geç 6 ay içinde yeniden işlem yapılabilir.|İptalden sonra en geç 6 ay
-+|Disiplin cezaları verildiği tarihte hüküm ifade eder ve derhal uygulanır. İtirazı beklemez miydi?|Doğru söyledi. Yalnız aylıktan kesmede kesinti izleyen ay başında yapılır.|Derhal; yalnız kesme izleyen ay başı
++|Disiplin cezaları verildiği tarihte hüküm ifade eder ve derhal uygulanır.|Doğru söyledi. Yalnız aylıktan kesmede kesinti izleyen ay başında yapılır.|Derhal; yalnız kesme izleyen ay başı
 -|10 Mart'ta verilen aylıktan kesme, mart maaşından hemen kesilir.|Aylıktan kesme, cezanın verildiği tarihi izleyen ay başında uygulanır.|Aylıktan kesme: izleyen ay başı
--|Kademesi durdurulan memur 5 yıl valiliğe atanamaz. Emin olamadın, değil mi?|Kademe durdurmada 10 yıldır. 5 yıl, aylıktan kesmededir.|Üst göreve atanma: kesme 5, kademe 10 yıl
--|Uyarma cezasına itiraz yüksek disiplin kuruluna yapılır. İster inan ister inanma.|Uyarma, kınama ve kesmeye itiraz disiplin kurulunadır. Kademe durdurmaya itiraz yüksek disiplin kurulunadır.|İlk üç: disiplin kurulu. Kademe: yüksek kurul
--|Disiplin cezasına itiraz için 10 günün var. Acele etme!|7 gündür. 10 gün, soruşturma iznine itirazın süresidir.|Cezaya itiraz 7 gün
-+|İtirazı inceleyen merci 30 gün içinde karar verir. 15 gün müydü yoksa?|Doğru söyledi. 15 gün, amirin ceza verme süresidir.|İtiraza karar: 30 gün
--|Uyarma ve kınamaya karşı dava açılmaz, hafif ceza bunlar.|Bütün disiplin cezalarına karşı idari yargıya başvurulabilir.|Her cezaya yargı yolu açık
--|Kınamayı dosyandan sildirmek için 10 yıl beklersin. Nasıl, akla yatkın değil mi?|Kınamada 5 yıldır. 10 yıl, aylıktan kesme ve kademe durdurmadadır.|Uyarma, kınama 5 yıl; kesme, kademe 10 yıl
+-|Kademesi durdurulan memur 5 yıl valiliğe atanamaz.|Kademe durdurmada 10 yıldır. 5 yıl, aylıktan kesmededir.|Üst göreve atanma: kesme 5, kademe 10 yıl
+-|Uyarma cezasına itiraz yüksek disiplin kuruluna yapılır.|Uyarma, kınama ve kesmeye itiraz disiplin kurulunadır. Kademe durdurmaya itiraz yüksek disiplin kurulunadır.|İlk üç: disiplin kurulu. Kademe: yüksek kurul
+-|Disiplin cezasına itiraz süresi 10 gündür.|7 gündür. 10 gün, soruşturma iznine itirazın süresidir.|İtiraz 7 gün
++|İtirazı inceleyen merci 30 gün içinde karar verir.|Doğru söyledi. 15 gün, amirin ceza verme süresidir.|İtiraza karar: 30 gün
+-|Uyarma ve kınamaya karşı dava açılamaz.|Bütün disiplin cezalarına karşı idari yargıya başvurulabilir.|Her cezaya dava açılır
+-|Kınamayı dosyandan sildirmek için 10 yıl beklersin.|Kınamada 5 yıldır. 10 yıl, aylıktan kesme ve kademe durdurmadadır.|Uyarma, kınama 5 yıl; kesme, kademe 10 yıl
 -|10 yıl geçince memurluktan çıkarma da dosyadan silinir.|Çıkarma cezası dışındaki cezalar silinebilir. Çıkarma silinmez.|Çıkarma silinmez
++|Süresinde savunma yapmayan memur savunma hakkından vazgeçmiş sayılır.|Doğru söyledi. İşlem durmaz, ceza verilebilir.|Savunma yoksa vazgeçmiş sayılır
++|Kınama gerektiren fiilde soruşturmaya öğrenmeden itibaren 1 ay içinde başlanır.|Doğru söyledi. Memurluktan çıkarmada bu süre 6 aydır.|1 ay; çıkarmada 6 ay
++|Ceza vermedeki 2 yıllık süre, fiilin işlendiği tarihte başlar.|Doğru söyledi. Öğrenmeden başlayan süreler 1 ay ve 6 aydır.|2 yıl fiilden başlar
++|Uyarma cezasına itiraz disiplin kuruluna yapılır.|Doğru söyledi. Kademe durdurmaya itiraz yüksek disiplin kuruluna yapılır.|Uyarma itirazı: disiplin kurulu
++|Disiplin cezasına itiraz süresi 7 gündür.|Doğru söyledi. 10 gün, soruşturma iznine itirazın süresidir.|İtiraz 7 gün
++|Kınama cezası 5 yıl sonra özlük dosyasından silinebilir.|Doğru söyledi. Aylıktan kesme ve kademe durdurmada süre 10 yıldır.|Kınama 5, kesme-kademe 10 yıl
++|Memurluktan çıkarma cezası özlük dosyasından silinmez.|Doğru söyledi. Diğer cezalar süresi geçince silinebilir.|Çıkarma silinmez

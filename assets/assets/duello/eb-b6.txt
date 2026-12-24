@@ -1,26 +1,40 @@
 # Kavram ve ölçek
--|Kulağına küpe olsun: Ölçme, bir karara varmaktır.|Karar değerlendirmededir. Ölçme, sonucu sayı ya da sembolle gösterir.|Ölçme sayı, değerlendirme karar
+-|Ölçme, bir karara varmaktır.|Karar değerlendirmededir. Ölçme, sonucu sayı ya da sembolle gösterir.|Ölçme sayı, değerlendirme karar
 -|Öğrenciyi sınıf ortalamasına göre değerlendirmek ölçüt dayanaklıdır.|Norm dayanaklı, yani bağıldır. Sabit ölçüt varsa mutlaktır.|Gruba göre: norm
--|Santigrat derece oranlı ölçektir. Yoksa öyle değil miydi?|Eşit aralıklıdır, mutlak sıfırı yoktur.|0 derece yokluk değil
-+|Okul numarası sınıflama ölçeğidir. Az önce tersini mi okudun?|Doğru söyledi. Sayı yalnız etiket işlevi görür.|Numara: etiket
--|Yarışmada birinci ile ikinci arasındaki fark, ikinci ile üçüncünün farkına eşittir. Nasıl, akla yatkın değil mi?|Sıralama ölçeğinde aralıklar eşit değildir.|Sıralamada aralık eşit değil
-+|Boy ve kilo oranlı ölçekle ölçülür. Sıfır kilo insan mı olurmuş?|Doğru söyledi. Mutlak sıfırı olan ölçek oranlıdır.|Mutlak sıfır: oranlı
+-|Santigrat derece oranlı ölçektir.|Eşit aralıklıdır, mutlak sıfırı yoktur.|0 derece yokluk değil
++|Okul numarası sınıflama ölçeğidir.|Doğru söyledi. Sayı yalnız etiket işlevi görür.|Numara: etiket
+-|Yarışmada birinci ile ikinci arasındaki fark, ikinci ile üçüncünün farkına eşittir.|Sıralama ölçeğinde aralıklar eşit değildir.|Sıralamada aralık eşit değil
++|Boy ve kilo oranlı ölçekle ölçülür.|Doğru söyledi. Mutlak sıfırı olan ölçek oranlıdır.|Mutlak sıfır: oranlı
++|Ölçme sonucu sayı ya da sembolle gösterir, karar değerlendirmede verilir.|Doğru söyledi. Ölçme karar değildir.|Ölçme sayı
++|Öğrenciyi sınıf ortalamasına göre değerlendirmek norm dayanaklı, yani bağıl değerlendirmedir.|Doğru söyledi. Sabit ölçüt varsa mutlaktır.|Bağıl
++|Santigrat derece eşit aralıklı ölçektir, mutlak sıfırı yoktur.|Doğru söyledi. Oranlı ölçek değildir.|Eşit aralıklı
++|Sıralama ölçeğinde sıralar arasındaki farklar eşit değildir.|Doğru söyledi. Yarışma dereceleri örnektir.|Sıralama
 # Araç ve değerlendirme
--|Geçerli bir test güvenilir olmayabilir. İşin püf noktası burada.|Güvenirlik ön koşuldur. Geçerli test güvenilirdir.|Önce tutarlı, sonra doğru
-+|Sıkı dur: Güvenilir bir test geçerli olmayabilir.|Doğru söyledi. Tutarlı ama yanlış şeyi ölçebilir.|Tutarlı ama yanlış olabilir
--|Belirtke tablosu yapı geçerliğini sağlar. Emin olamadın, değil mi?|Kapsam geçerliğini artırır.|Belirtke: kapsam
+-|Geçerli bir test güvenilir olmayabilir.|Güvenirlik ön koşuldur. Geçerli test güvenilirdir.|Önce tutarlı, sonra doğru
++|Güvenilir bir test geçerli olmayabilir.|Doğru söyledi. Tutarlı ama yanlış şeyi ölçebilir.|Tutarlı ama yanlış olabilir
+-|Belirtke tablosu yapı geçerliğini sağlar.|Kapsam geçerliğini artırır.|Belirtke: kapsam
 -|KR-20 iki uygulama arasındaki tutarlılığa bakar.|İç tutarlılığa bakar. İki uygulama, test-tekrar testtir.|KR-20, alfa: iç tutarlılık
 -|Süreçte eksik bulmak için yapılan değerlendirme tanılayıcıdır.|Biçimlendiricidir. Tanılayıcı, başta yapılır.|Başta tanı, süreçte biçim, sonda düzey
--|Biçimlendirici değerlendirme karne notu içindir. Cevabın hazır mı?|Not amacı taşımaz, eksiği düzeltir.|Biçimlendiricide not yok
+-|Biçimlendirici değerlendirme karne notu içindir.|Not amacı taşımaz, eksiği düzeltir.|Biçimlendiricide not yok
++|Geçerli bir test güvenilirdir; güvenirlik geçerliğin ön koşuludur.|Doğru söyledi. Güvenilir test geçerli olmayabilir.|Güvenirlik ön koşul
++|Belirtke tablosu kapsam geçerliğini artırır.|Doğru söyledi. Yapı geçerliği değildir.|Kapsam
++|KR-20 iç tutarlılığa bakar.|Doğru söyledi. İki uygulama arası tutarlılık test-tekrar testtir.|KR-20 iç tutarlılık
++|Süreçte eksik bulmak için yapılan değerlendirme biçimlendiricidir.|Doğru söyledi. Not amacı taşımaz.|Biçimlendirici
 # Madde ve istatistik
 -|Güçlük indeksi yükseldikçe madde zorlaşır.|Kolaylaşır, çünkü doğru yapanların oranıdır.|p büyük: kolay
--|Söylüyorum, dikkat et: Ayırt ediciliği 0,15 olan madde çok iyidir.|0,40 ve üstü çok iyidir. 0,20'nin altı düzeltilir ya da atılır.|0,40 iyi, 0,20 altı at
--|Korelasyon neden-sonuç gösterir. Başka türlü duymuş olamazsın, değil mi?|Yalnız ilişkiyi, yönünü ve gücünü gösterir.|İlişki var, neden yok
-+|-0,80, +0,50'den daha güçlü bir ilişkidir. Aklında kalsın.|Doğru söyledi. İşaret yönü, büyüklük gücü gösterir.|İşaret yön, sayı güç
--|Standart sapma büyükse grup homojendir. Bak, tek seferde söyledim.|Grup heterojendir, puanlar dağınıktır.|Büyük sapma: dağınık grup
+-|Ayırt ediciliği 0,15 olan madde çok iyidir.|0,40 ve üstü çok iyidir. 0,20'nin altı düzeltilir ya da atılır.|0,40 iyi, 0,20 altı at
+-|Korelasyon neden-sonuç gösterir.|Yalnız ilişkiyi, yönünü ve gücünü gösterir.|İlişki var, neden yok
++|-0,80, +0,50'den daha güçlü bir ilişkidir.|Doğru söyledi. İşaret yönü, büyüklük gücü gösterir.|İşaret yön, sayı güç
+-|Standart sapma büyükse grup homojendir.|Grup heterojendir, puanlar dağınıktır.|Büyük sapma: dağınık grup
 -|Kolay sınavda dağılım sağa çarpık olur.|Puanlar yüksekte toplanır, sola (negatif) çarpık olur.|Kolay sola, zor sağa
++|Güçlük indeksi yükseldikçe madde kolaylaşır.|Doğru söyledi. Doğru yapanların oranıdır.|Yüksek indeks kolay
++|Ayırt edicilik 0,40 ve üstüyse madde çok iyidir.|Doğru söyledi. 0,20'nin altı düzeltilir ya da atılır.|0,40
++|Korelasyon yalnız ilişkiyi, yönünü ve gücünü gösterir.|Doğru söyledi. Neden-sonuç göstermez.|İlişki
++|Standart sapma büyükse grup heterojendir.|Doğru söyledi. Puanlar dağınıktır.|Heterojen
++|Kolay sınavda puanlar yüksekte toplanır, dağılım sola çarpık olur.|Doğru söyledi. Sağa çarpık değildir.|Sola çarpık
 # Gözden kaçan ayrıntılar
--|Hazır bulunuşluk öğretim sonunda ölçülür. Sence de öyle değil mi?|Tanılayıcı değerlendirmeyle başta ölçülür. Sondaki düzey belirlemedir.|Baş tanıma, süreç izleme, son düzey
+-|Hazır bulunuşluk öğretim sonunda ölçülür.|Tanılayıcı değerlendirmeyle başta ölçülür. Sondaki düzey belirlemedir.|Baş tanıma, süreç izleme, son düzey
 +|Not vermek düzey belirleyici değerlendirmenin işidir.|Doğru söyledi. Öğretim sonunda karar verdirir.|Not: düzey belirleme
--|Öğrenme eksiğini süreçte bulmak düzey belirlemedir. Yine mi beni sınıyorsun?|Biçimlendirici, yani izleme değerlendirmesidir.|Süreçte eksik: biçimlendirici
-+|Soruyu bilen çoğaldıkça güçlük indeksi 1'e yaklaşır. Duyunca şaşırdın mı?|Doğru söyledi. Madde kolaylaşır.|1'e yakın: kolay
+-|Öğrenme eksiğini süreçte bulmak düzey belirlemedir.|Biçimlendirici, yani izleme değerlendirmesidir.|Süreçte eksik: biçimlendirici
++|Soruyu bilen çoğaldıkça güçlük indeksi 1'e yaklaşır.|Doğru söyledi. Madde kolaylaşır.|1'e yakın: kolay
++|Hazır bulunuşluk öğretim başında tanılayıcı değerlendirmeyle ölçülür.|Doğru söyledi. Sondaki düzey belirlemedir.|Başta tanılayıcı
