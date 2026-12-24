@@ -1,298 +1,747 @@
 {
  "konu": "eb-b7",
  "ad": "Eğitim Denetimi ve Denetim Modelleri",
- "alt": "7 anlatım, 23 çatal.",
+ "alt": "Denetim: aşamalar, sekiz yaklaşım, klinik denetim, Türkiye'de denetim.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Denetim Kavramı",
-   "alt": "Denetim Yaklaşımları",
+   "id": "kisa",
+   "ad": "Kısa yol: hatadan gelişime",
+   "alt": "Denetim neye dönüştü?",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "Bir okul müdürü sınıf ziyaretlerinde öğretmenlerin eksiklerini kayda geçirmek yerine, onlarla birlikte öğretimi nasıl daha nitelikli hâle getirebileceklerini konuşmakta ve gelişimleri için destek sağlamaktadır.",
-     "soru": "Bu müdürün yaklaşımı, çağdaş eğitim denetiminin aşağıdaki amaçlarından hangisiyle örtüşmektedir?",
-     "dogru": "Öğretimi ve öğretmeni geliştirmek",
-     "yanlis": "Öğretmen sayısını belirlemek",
-     "dogruSolda": true,
-     "tabela": "Denetim Kavramı",
-     "aciklama": "Çağdaş denetim kontrol ve hata aramaktan çok rehberlik ve gelişime odaklanır; asıl amaç öğretimin geliştirilmesidir.",
-     "yanlisNeden": "Öğretmen sayısı norm kadro işidir.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Denetim, hata aramaktan öğretmeni geliştirmeye doğru evrilmiştir; klinik, geliştirici, farklılaştırılmış ve sanatsal modeller bunun örnekleridir.",
-      "**Denetim Kavramı**\n\n**Denetim**, örgütün amaçlarına uygun işleyip işlemediğinin belirlenmesi ve geliştirilmesi sürecidir. Eğitimde denetimin amacı **öğretimin niteliğini geliştirmek**tir; yalnızca hata aramak değildir. Denetim sürecinin aşamaları: **durum saptama, değerlendirme, düzeltme, geliştirme.**"
-     ]
-    },
-    {
-     "id": "q02",
-     "olay": "Eğitim denetimi; var olan durumun belirlenmesi, bu durumun ölçütlere göre yorumlanması, aksaklıkların giderilmesi ve sistemin daha ileri bir düzeye taşınması gibi aşamalardan oluşan bir süreçtir.",
-     "soru": "Denetim sürecinin aşamaları hangisinde doğru sırayla verilmiştir?",
-     "dogru": "Durum saptama, değerlendirme, düzeltme, geliştirme",
-     "yanlis": "Değerlendirme, durum saptama, geliştirme, düzeltme",
-     "dogruSolda": false,
-     "tabela": "Denetim Kavramı",
-     "aciklama": "Denetim durum saptama ile başlar, değerlendirme ve düzeltme ile sürer, geliştirme ile tamamlanır.",
-     "yanlisNeden": "Değerlendirme durum saptamadan önce gelemez."
-    },
-    {
-     "id": "q17",
-     "olay": "Bir ilçede yapılan denetimlerde denetçilerin, hataları tespit edip raporlamaktan çok öğretmenlerin sınıf içi uygulamalarını iyileştirmeye yönelik rehberlik yapmaları istenmektedir.",
-     "soru": "Bu uygulama, çağdaş anlayışa göre eğitim denetiminin aşağıdaki temel amaçlarından hangisini yansıtmaktadır?",
+     "id": "k1",
+     "olay": "Eğitimde denetimin asıl amacı nedir?",
+     "soru": "",
      "dogru": "Öğretimin niteliğini geliştirmek",
-     "yanlis": "Okulun kaynak kullanımını denetlemek",
+     "yanlis": "Öğretmenin hatasını bulmak",
      "dogruSolda": true,
-     "tabela": "Denetim Kavramı",
-     "aciklama": "Denetim hata arayıp cezalandırmak sanılır; çağdaş denetimin amacı öğretimin niteliğini geliştirmektir.",
-     "yanlisNeden": "Kapsam kaydırıldı: Kaynak denetimi malî denetimin konusudur."
-    },
-    {
-     "id": "q21",
-     "olay": "I. Kurum düzeyinde denetim ve rehberlik Maarif müfettişlerince yürütülür.\nII. Öğretmenlerin derslerinin izlenmesi ve rehberlik görevi okul müdürlerine verilmiştir.\nIII. Denetimin temel amacı hata bulup cezalandırmaktır.",
-     "soru": "Türkiye'de eğitim denetimiyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "I ve III",
-     "dogruSolda": true,
-     "tabela": "Denetim Kavramı",
-     "aciklama": "Eğitimde denetimin amacı öğretimin niteliğini geliştirmektir; yalnız hata aramak değildir."
-    },
-    {
-     "id": "q03",
-     "olay": "Bir müdür yardımcısı, bir öğretmenle önceden görüşerek gözlenecek ders için birlikte hedefler belirlemiş, dersi gözlemiş ve ardından elde ettiği verileri öğretmenle eşit düzeyde, yüz yüze tartışmıştır. Süreç boyunca odak noktası öğretmenin sınıf içi öğretim davranışları olmuştur.",
-     "soru": "Bu uygulama aşağıdaki denetim modellerinden hangisine uygundur?",
-     "dogru": "Klinik denetim",
-     "yanlis": "Sanatsal denetim",
-     "dogruSolda": false,
-     "tabela": "Klinik denetim",
-     "aciklama": "Klinik denetim, sınıf içi gözleme dayanan, denetmen ile öğretmen arasında yüz yüze iş birliği gerektiren döngüsel bir modeldir.",
-     "yanlisNeden": "Sanatsal denetim öğretimi sanat olarak görür.",
+     "tabela": "Öğretimin niteliğini",
+     "aciklama": "Çağdaş denetim geliştirmeyi amaçlar.",
+     "yanlisNeden": "Yalnız hata aramak geleneksel teftiştir.",
      "anlat": [
-      "**Denetim Yaklaşımları**\n\n• **Geleneksel (teftiş) yaklaşım**: Kurallara uygunluğu kontrol, hata arama, otoriter tutum\n• **Bilimsel denetim**: Verilere ve ölçülebilir sonuçlara dayanma; Taylor'ın etkisi\n• **İnsancıl (demokratik) denetim**: İnsan ilişkileri, iş birliği, katılım\n• **Klinik denetim** (Goldhammer, Cogan): Sınıf içi öğretimi **gözlem ve yüz yüze görüşmelerle** geliştirme; öğretmenle **meslektaş** ilişkisi"
+      "**Denetim:** örgütün amaçlarına uygun işleyip işlemediğini belirleme ve **geliştirme** sürecidir.\n\nEğitimde amaç **öğretimin niteliğini geliştirmektir**; yalnız hata aramak değildir.\n\n**Denetimin aşamaları:** **durum saptama → değerlendirme → düzeltme → geliştirme**"
      ]
     },
     {
-     "id": "q09",
-     "olay": "Bir denetim anlayışında öğretmenin performansı ölçülebilir göstergelerle değerlendirilmekte, önceden belirlenmiş standartlara uygunluk aranmakta ve verimlilik ön planda tutulmaktadır.",
-     "soru": "Bu denetim anlayışı aşağıdaki kuramlardan hangisinin etkisindedir?",
-     "dogru": "Klasik kuram (bilimsel yönetim)",
-     "yanlis": "İnsan ilişkileri kuramı",
+     "id": "k2",
+     "olay": "Müfettiş önce okulun durumunu tespit etti.",
+     "soru": "Denetimin hangi aşaması?",
+     "dogru": "Durum saptama",
+     "yanlis": "Geliştirme",
+     "dogruSolda": false,
+     "tabela": "Durum saptama",
+     "aciklama": "İlk aşama durum saptamadır.",
+     "yanlisNeden": "Geliştirme son aşamadır."
+    },
+    {
+     "id": "k3",
+     "olay": "Müfettiş, tespit edilen durumu ölçütlerle karşılaştırıp yorumladı.",
+     "soru": "Denetimin hangi aşaması?",
+     "dogru": "Değerlendirme",
+     "yanlis": "Düzeltme",
      "dogruSolda": true,
-     "tabela": "Denetim Yaklaşımları",
-     "aciklama": "Bilimsel denetim, Taylor'ın bilimsel yönetim anlayışının etkisiyle ölçme, standart ve verimliliği öne çıkarır.",
-     "yanlisNeden": "İnsan ilişkileri kuramı verimlilikten çok insana bakar."
+     "tabela": "Değerlendirme",
+     "aciklama": "Durumu ölçütle yorumlamak değerlendirmedir.",
+     "yanlisNeden": "Düzeltme aksaklığı gidermektir."
     },
     {
-     "id": "q12",
-     "olay": "Geleneksel teftiş anlayışı, çağdaş denetim yaklaşımları ortaya çıkmadan önce okullarda yaygın olarak uygulanmıştır.",
-     "soru": "Hangisi geleneksel teftişin özelliklerinden biridir?",
-     "dogru": "Hata arama ve kontrol etmeye odaklanması",
-     "yanlis": "Öğretmenin gelişim düzeyini dikkate alması",
+     "id": "k4",
+     "olay": "Müfettiş, bulunan aksaklıkların giderilmesi için önlem aldırdı.",
+     "soru": "Denetimin hangi aşaması?",
+     "dogru": "Düzeltme",
+     "yanlis": "Durum saptama",
      "dogruSolda": false,
-     "tabela": "Denetim Yaklaşımları",
-     "aciklama": "Geleneksel teftiş kontrol ve hata aramaya, emir-komuta ilişkisine dayanır. Diğer seçenekler çağdaş denetimin özellikleridir.",
-     "yanlisNeden": "Gelişim düzeyine bakmak Glickman'ın yaklaşımıdır."
+     "tabela": "Düzeltme",
+     "aciklama": "Aksaklığı gidermek düzeltmedir.",
+     "yanlisNeden": "Durum saptama ilk tespittir."
     },
     {
-     "id": "q14",
-     "olay": "Bir müdür yardımcısı, bir öğretmenin dersini gözlemlemeden önce onunla görüşüp gözlem odağını birlikte belirlemiş; dersten sonra da elde edilen verileri öğretmenle değerlendirerek öğretimi geliştirmek için birlikte plan yapmıştır.",
-     "soru": "Bu uygulama aşağıdaki denetim modellerinden hangisine uygundur?",
-     "dogru": "Klinik denetim",
-     "yanlis": "Sanatsal denetim",
-     "dogruSolda": false,
-     "tabela": "Klinik denetim",
-     "aciklama": "Geleneksel teftiş hata arar; gözlem öncesi ve sonrası görüşmelerle öğretimi geliştiren model klinik denetimdir (Goldhammer, Cogan).",
-     "yanlisNeden": "Benzer model: Sanatsal denetim sınıfı bir eleştirmen gözüyle betimler."
+     "id": "k5",
+     "olay": "Müfettiş, okulun daha da iyiye gitmesi için yeni uygulamalar önerdi.",
+     "soru": "Denetimin hangi aşaması?",
+     "dogru": "Geliştirme",
+     "yanlis": "Değerlendirme",
+     "dogruSolda": true,
+     "tabela": "Geliştirme",
+     "aciklama": "İyiye götürmek geliştirmedir.",
+     "yanlisNeden": "Değerlendirme durumu yorumlamaktır."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Denetim Yaklaşımları",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "yaklasim",
+   "ad": "Yaklaşımlar yolu (1)",
+   "alt": "Geleneksel, bilimsel, insancıl, klinik",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q05",
-     "olay": "Bir okul müdürü, öğretmenlerini soyut düşünme ve mesleğe adanmışlık düzeylerine göre gruplandırmış; her gruba yönlendirici, iş birlikçi ya da yönlendirici olmayan farklı bir denetim yaklaşımı uygulamıştır.",
-     "soru": "Müdürün uyguladığı gelişimsel denetim modeli aşağıdaki kuramcılardan hangisine aittir?",
-     "dogru": "Glickman",
-     "yanlis": "Glatthorn",
-     "dogruSolda": false,
-     "tabela": "Glickman",
-     "aciklama": "Gelişimsel denetim Glickman'a aittir. Öğretmenin soyut düşünme ve adanmışlık düzeyine göre yönlendirici, iş birlikçi veya yönlendirici olmayan yaklaşım seçilir.",
-     "yanlisNeden": "Glatthorn farklılaştırılmış denetimle bilinir.",
+     "id": "y1",
+     "olay": "Müfettiş sınıfa girip yalnız defterlerdeki eksik imzaları aradı ve sert bir dille uyardı.",
+     "soru": "Hangi denetim?",
+     "dogru": "Geleneksel (teftiş)",
+     "yanlis": "Klinik",
+     "dogruSolda": true,
+     "tabela": "Geleneksel (teftiş)",
+     "aciklama": "Hata arama ve otoriter tutum geleneksel teftiştir.",
+     "yanlisNeden": "Klinik denetim meslektaş ilişkisiyle öğretimi geliştirir.",
      "anlat": [
-      "**Denetim Yaklaşımları**\n\n• **Geliştirici denetim** (Glickman): Öğretmenin **gelişim düzeyine** göre **yönlendirici, iş birlikçi veya yönlendirici olmayan** yaklaşım seçimi\n• **Farklılaştırılmış denetim** (Glatthorn): Öğretmene **seçenek** sunma: yoğun geliştirme, iş birlikli mesleki gelişim (akran), öz yönelimli gelişim, yönetsel izleme\n• **Sanatsal denetim** (Eisner): Öğretimi bir sanat olarak görme; **eğitsel eleştiri** ve \"uzmanlık\""
+      "• **Geleneksel (teftiş):** kurallara uygunluğu kontrol, **hata arama**, otoriter tutum.\n• **Bilimsel denetim:** **verilere ve ölçülebilir sonuçlara** dayanır; Taylor'ın etkisi.\n• **İnsancıl (demokratik) denetim:** insan ilişkileri, **iş birliği, katılım**."
      ]
     },
     {
-     "id": "q06",
-     "olay": "Bir okulda soyut düşünme ve mesleğe adanmışlık düzeyi yüksek, kendi öğretimini sürekli sorgulayan ve geliştiren deneyimli bir öğretmen bulunmaktadır.",
-     "soru": "Glickman'a göre okul müdürünün bu öğretmene uygulaması gereken denetim yaklaşımı hangisidir?",
-     "dogru": "Yönlendirici olmayan",
+     "id": "y2",
+     "olay": "Denetçi, kararını öğrencilerin sınav sonuçlarına ve ölçülebilir verilere dayandırdı.",
+     "soru": "Hangi denetim?",
+     "dogru": "Bilimsel",
+     "yanlis": "İnsancıl",
+     "dogruSolda": false,
+     "tabela": "Bilimsel",
+     "aciklama": "Veri ve ölçülebilir sonuç bilimsel denetimdir.",
+     "yanlisNeden": "İnsancıl denetim ilişki ve katılıma bakar."
+    },
+    {
+     "id": "y3",
+     "olay": "Denetçi, öğretmenlerle iş birliği yapıp onların katılımıyla iyileştirme planladı.",
+     "soru": "Hangi denetim?",
+     "dogru": "İnsancıl (demokratik)",
+     "yanlis": "Geleneksel",
+     "dogruSolda": true,
+     "tabela": "İnsancıl (demokratik)",
+     "aciklama": "İş birliği ve katılım insancıl denetimdir.",
+     "yanlisNeden": "Geleneksel teftiş otoriterdir."
+    },
+    {
+     "id": "y4",
+     "olay": "Bilimsel denetim kimin etkisiyle gelişti?",
+     "soru": "",
+     "dogru": "Taylor",
+     "yanlis": "Eisner",
+     "dogruSolda": false,
+     "tabela": "Taylor",
+     "aciklama": "Bilimsel denetim Taylor'ın bilimsel yönetiminden etkilenir.",
+     "yanlisNeden": "Eisner sanatsal denetimdir."
+    },
+    {
+     "id": "y5",
+     "olay": "Müdür ve öğretmen, gözlemden önce oturup \"Bu derste soru sorma tekniğine bakalım\" diye karar verdi.",
+     "soru": "Klinik denetimin hangi aşaması?",
+     "dogru": "Gözlem öncesi görüşme",
+     "yanlis": "Gözlem sonrası görüşme",
+     "dogruSolda": true,
+     "tabela": "Gözlem öncesi görüşme",
+     "aciklama": "Odağı birlikte belirlemek ön görüşmedir.",
+     "yanlisNeden": "Sonrası görüşmede sonuçlar paylaşılır.",
+     "anlat": [
+      "• **Klinik denetim (Goldhammer, Cogan):** sınıf içi öğretimi **gözlem ve yüz yüze görüşmelerle** geliştirir; öğretmenle **meslektaş ilişkisi** kurulur.\n\n**Klinik denetimin aşamaları:**\n• **Gözlem öncesi görüşme:** gözlemin amacı ve odağı **birlikte** belirlenir\n• **Sınıf gözlemi:** veriler **nesnel** biçimde toplanır\n• **Analiz ve strateji:** veriler çözümlenir\n• **Gözlem sonrası görüşme:** sonuçlar paylaşılır, **gelişim planı** yapılır\n• **Sonrası değerlendirme (eleştiri):** sürecin **kendisi** değerlendirilir"
+     ]
+    },
+    {
+     "id": "y6",
+     "olay": "Müdür derste yorum katmadan, kaç soru sorulduğunu ve kime sorulduğunu not etti.",
+     "soru": "Klinik denetimin hangi aşaması?",
+     "dogru": "Sınıf gözlemi",
+     "yanlis": "Analiz ve strateji",
+     "dogruSolda": false,
+     "tabela": "Sınıf gözlemi",
+     "aciklama": "Nesnel veri toplamak gözlem aşamasıdır.",
+     "yanlisNeden": "Analiz toplanan verinin çözümlenmesidir."
+    },
+    {
+     "id": "y7",
+     "olay": "Müdür, gözlem notlarını inceleyip örüntüleri çıkardı, görüşmede ne söyleyeceğini planladı.",
+     "soru": "Klinik denetimin hangi aşaması?",
+     "dogru": "Analiz ve strateji",
+     "yanlis": "Sonrası değerlendirme",
+     "dogruSolda": true,
+     "tabela": "Analiz ve strateji",
+     "aciklama": "Verileri çözümleyip planlamak analiz ve stratejidir.",
+     "yanlisNeden": "Sonrası değerlendirme sürecin kendisini değerlendirir."
+    },
+    {
+     "id": "y8",
+     "olay": "Müdür, bulguları öğretmenle paylaştı ve birlikte bir gelişim planı yaptılar.",
+     "soru": "Klinik denetimin hangi aşaması?",
+     "dogru": "Gözlem sonrası görüşme",
+     "yanlis": "Gözlem öncesi görüşme",
+     "dogruSolda": false,
+     "tabela": "Gözlem sonrası görüşme",
+     "aciklama": "Sonuçları paylaşıp plan yapmak sonrası görüşmedir.",
+     "yanlisNeden": "Ön görüşme gözlemden önce odağı belirler."
+    },
+    {
+     "id": "y9",
+     "olay": "Müdür ve öğretmen, \"Bu denetim süreci nasıl geçti, neyi daha iyi yapabiliriz?\" diye konuştu.",
+     "soru": "Klinik denetimin hangi aşaması?",
+     "dogru": "Sonrası değerlendirme (eleştiri)",
+     "yanlis": "Analiz ve strateji",
+     "dogruSolda": true,
+     "tabela": "Sonrası değerlendirme",
+     "aciklama": "Sürecin kendisini değerlendirmek son aşamadır.",
+     "yanlisNeden": "Analiz gözlem verisinin çözümlenmesidir."
+    },
+    {
+     "id": "y10",
+     "olay": "Klinik denetim kimlerle anılır?",
+     "soru": "",
+     "dogru": "Goldhammer ve Cogan",
+     "yanlis": "Glickman ve Glatthorn",
+     "dogruSolda": true,
+     "tabela": "Goldhammer ve Cogan",
+     "aciklama": "Klinik denetim Goldhammer ve Cogan'ındır.",
+     "yanlisNeden": "Glickman geliştirici, Glatthorn farklılaştırılmış denetimdir."
+    }
+   ]
+  },
+  {
+   "id": "yaklasim2",
+   "ad": "Yaklaşımlar yolu (2)",
+   "alt": "Geliştirici, farklılaştırılmış, sanatsal, akran",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "g1",
+     "olay": "Müdür, yeni başlayan öğretmene ne yapacağını net söyledi; deneyimli öğretmeni ise tamamen kendi kararına bıraktı.",
+     "soru": "Hangi denetim?",
+     "dogru": "Geliştirici (Glickman)",
+     "yanlis": "Geleneksel",
+     "dogruSolda": true,
+     "tabela": "Geliştirici (Glickman)",
+     "aciklama": "Öğretmenin gelişim düzeyine göre yaklaşım seçmek geliştirici denetimdir.",
+     "yanlisNeden": "Geleneksel teftiş herkese aynı otoriter tutumu uygular.",
+     "anlat": [
+      "• **Geliştirici denetim (Glickman):** öğretmenin **gelişim düzeyine** göre yaklaşım seçilir:\n  **yönlendirici**, **iş birlikçi** ya da **yönlendirici olmayan**."
+     ]
+    },
+    {
+     "id": "g2",
+     "olay": "Düşük gelişim düzeyindeki öğretmene Glickman'a göre hangi yaklaşım uygun?",
+     "soru": "",
+     "dogru": "Yönlendirici",
+     "yanlis": "Yönlendirici olmayan",
+     "dogruSolda": false,
+     "tabela": "Yönlendirici",
+     "aciklama": "Gelişimi düşük öğretmene yönlendirici yaklaşım uygulanır.",
+     "yanlisNeden": "Yönlendirici olmayan yaklaşım çok gelişmiş öğretmene uygundur."
+    },
+    {
+     "id": "g3",
+     "olay": "Müdür, orta düzey deneyimli öğretmenle sorunu birlikte tanımlayıp çözümü birlikte buldu.",
+     "soru": "Glickman'a göre hangi yaklaşım?",
+     "dogru": "İş birlikçi",
      "yanlis": "Yönlendirici",
+     "dogruSolda": true,
+     "tabela": "İş birlikçi",
+     "aciklama": "Birlikte karar vermek iş birlikçi yaklaşımdır.",
+     "yanlisNeden": "Yönlendirici yaklaşımda müdür ne yapılacağını söyler."
+    },
+    {
+     "id": "g4",
+     "olay": "Müdür, çok deneyimli öğretmeni yalnız dinledi; çözümü öğretmen kendisi buldu.",
+     "soru": "Glickman'a göre hangi yaklaşım?",
+     "dogru": "Yönlendirici olmayan",
+     "yanlis": "İş birlikçi",
      "dogruSolda": false,
      "tabela": "Yönlendirici olmayan",
-     "aciklama": "Gelişim düzeyi yüksek öğretmene yönlendirici olmayan yaklaşım uygulanır; öğretmen kendi kararını verir, denetmen dinler ve destekler.",
-     "yanlisNeden": "Yönlendirici yaklaşım gelişim düzeyi düşük öğretmen içindir."
+     "aciklama": "Çözümü öğretmene bırakmak yönlendirici olmayan yaklaşımdır.",
+     "yanlisNeden": "İş birlikçide karar birlikte verilir."
     },
     {
-     "id": "q07",
-     "olay": "Bir okul müdürü yıl başında öğretmenlere klinik denetim, iş birlikli mesleki gelişim ve kendini yönlendirerek gelişim gibi seçenekler sunmuş; her öğretmenin kendisine uygun denetim biçimini seçmesine olanak tanımıştır.",
-     "soru": "Bu uygulama aşağıdaki denetim modellerinden hangisine uygundur?",
-     "dogru": "Farklılaştırılmış denetim",
-     "yanlis": "Gelişimsel denetim",
-     "dogruSolda": false,
-     "tabela": "Farklılaştırılmış denetim",
-     "aciklama": "Glatthorn'un farklılaştırılmış denetiminde yoğun gelişim, iş birlikli mesleki gelişim, kendini yönlendirerek gelişim ve yönetici izlemesi seçenekleri sunulur.",
-     "yanlisNeden": "Gelişimsel denetimde yaklaşımı denetmen seçer."
+     "id": "g5",
+     "olay": "Müdür öğretmenlere, \"Akranınla mı çalışmak istersin, kendi gelişim planını mı yaparsın?\" diye seçenek sundu.",
+     "soru": "Hangi denetim?",
+     "dogru": "Farklılaştırılmış (Glatthorn)",
+     "yanlis": "Klinik",
+     "dogruSolda": true,
+     "tabela": "Farklılaştırılmış",
+     "aciklama": "Öğretmene seçenek sunmak farklılaştırılmış denetimdir.",
+     "yanlisNeden": "Klinik denetim gözlem ve görüşme döngüsüdür.",
+     "anlat": [
+      "• **Farklılaştırılmış denetim (Glatthorn):** öğretmene **seçenek** sunar:\n  **yoğun geliştirme**, **iş birlikli mesleki gelişim (akran)**, **öz yönelimli gelişim**, **yönetsel izleme**."
+     ]
     },
     {
-     "id": "q08",
-     "olay": "Bir denetmen, öğretmenin dersini bir sanat eleştirmeni gibi gözlemlemekte; sınıftaki olayların ince ayrıntılarını fark etmek için \"eğitsel uzmanlık\" birikimini, gözlemlerini öğretmene betimlemek ve yorumlamak için de \"eğitsel eleştiri\" becerisini kullanmaktadır.",
-     "soru": "Bu denetmenin yaklaşımı hangisidir?",
-     "dogru": "Sanatsal denetim",
-     "yanlis": "Bilimsel denetim",
+     "id": "g6",
+     "olay": "Öğretmen, kendi belirlediği hedeflerle kendi gelişimini planlayıp yürüttü.",
+     "soru": "Glatthorn'un hangi seçeneği?",
+     "dogru": "Öz yönelimli gelişim",
+     "yanlis": "Yoğun geliştirme",
      "dogruSolda": false,
-     "tabela": "Sanatsal denetim",
-     "aciklama": "Eisner'in sanatsal (estetik) denetimi öğretimi bir sanat olarak görür ve eğitsel uzmanlık ile eğitsel eleştiri kavramlarına dayanır.",
-     "yanlisNeden": "Bilimsel denetim ölçülebilir standartlara dayanır."
+     "tabela": "Öz yönelimli gelişim",
+     "aciklama": "Kendi hedefini kendi yürütmek öz yönelimli gelişimdir.",
+     "yanlisNeden": "Yoğun geliştirme yakın destek gerektirir."
     },
     {
-     "id": "q10",
-     "olay": "Glatthorn'un Farklılaştırılmış Denetim Modeli'nde öğretmenlerin gereksinimlerine göre farklı seçenekler sunulur. Bir okula göreve yeni başlamış ve yoğun desteğe ihtiyaç duyan bir öğretmen bulunmaktadır.",
-     "soru": "Bu öğretmen için en uygun seçenek hangisidir?",
-     "dogru": "Yoğun gelişim",
-     "yanlis": "İş birlikli mesleki gelişim",
-     "dogruSolda": false,
-     "tabela": "Yoğun gelişim",
-     "aciklama": "Yoğun gelişim seçeneği klinik denetime benzer ve özellikle yeni, desteğe ihtiyaç duyan öğretmenler için uygundur.",
-     "yanlisNeden": "İş birlikli mesleki gelişim akranlarla çalışmadır."
+     "id": "g7",
+     "olay": "İki öğretmen birbirinin dersini izleyip birlikte gelişim çalışması yaptı.",
+     "soru": "Glatthorn'un hangi seçeneği?",
+     "dogru": "İş birlikli mesleki gelişim",
+     "yanlis": "Yönetsel izleme",
+     "dogruSolda": true,
+     "tabela": "İş birlikli mesleki gelişim",
+     "aciklama": "Akranla birlikte gelişim iş birlikli mesleki gelişimdir.",
+     "yanlisNeden": "Yönetsel izleme müdürün kısa ziyaretleridir."
     },
     {
-     "id": "q13",
-     "olay": "Bir okul müdürü, öğretmenlerin derslerine önceden haber vermeden kısa ve sık ziyaretler yaparak okuldaki öğretim çalışmalarını genel olarak izlemektedir.",
-     "soru": "Bu uygulama Glatthorn'un Farklılaştırılmış Denetim Modeli'ndeki seçeneklerden hangisine uygundur?",
-     "dogru": "Yönetici izlemesi",
-     "yanlis": "Klinik denetim",
+     "id": "g8",
+     "olay": "Müdür, deneyimli öğretmenlerin sınıflarına yalnız kısa ziyaretlerle uğradı.",
+     "soru": "Glatthorn'un hangi seçeneği?",
+     "dogru": "Yönetsel izleme",
+     "yanlis": "Öz yönelimli gelişim",
      "dogruSolda": false,
-     "tabela": "Yönetici izlemesi",
-     "aciklama": "Yönetici izlemesi, yöneticinin kısa ve sık ziyaretlerle öğretimi izlemesine dayanan farklılaştırılmış denetim seçeneğidir.",
-     "yanlisNeden": "Klinik denetim ayrı bir modeldir."
+     "tabela": "Yönetsel izleme",
+     "aciklama": "Müdürün kısa izleme ziyaretleri yönetsel izlemedir.",
+     "yanlisNeden": "Öz yönelimde öğretmen kendi planını yürütür."
     },
     {
-     "id": "q15",
-     "olay": "Bir okul müdürü, öğretmenin gelişim düzeyini dikkate alarak düşük düzeydeki öğretmenlere yönlendirici, orta düzeydekilere iş birlikçi, yüksek düzeydekilere ise yönlendirici olmayan bir yaklaşım uygulamaktadır.",
-     "soru": "Bu uygulama aşağıdaki denetim modellerinden hangisine dayanmaktadır?",
-     "dogru": "Geliştirici denetim (Glickman)",
-     "yanlis": "Klinik denetim (Goldhammer)",
+     "id": "g9",
+     "olay": "Zorlanan bir öğretmen, müdürün yakın ve sık desteğiyle çalıştı.",
+     "soru": "Glatthorn'un hangi seçeneği?",
+     "dogru": "Yoğun geliştirme",
+     "yanlis": "Yönetsel izleme",
+     "dogruSolda": true,
+     "tabela": "Yoğun geliştirme",
+     "aciklama": "Yakın ve sık destek yoğun geliştirmedir.",
+     "yanlisNeden": "Yönetsel izleme kısa ziyaretlerdir."
+    },
+    {
+     "id": "g10",
+     "olay": "Denetçi, dersi bir sanat eseri gibi izleyip zengin, betimleyici bir eleştiri yazdı.",
+     "soru": "Hangi denetim?",
+     "dogru": "Sanatsal (Eisner)",
+     "yanlis": "Bilimsel",
+     "dogruSolda": true,
+     "tabela": "Sanatsal (Eisner)",
+     "aciklama": "Öğretimi sanat olarak görüp eğitsel eleştiri yapmak sanatsal denetimdir.",
+     "yanlisNeden": "Bilimsel denetim ölçülebilir veriye dayanır.",
+     "anlat": [
+      "• **Sanatsal denetim (Eisner):** öğretimi **bir sanat** olarak görür; **eğitsel eleştiri** ve **uzmanlık (eğitsel beğeni)**.\n• **Akran denetimi:** öğretmenler **birbirini gözlemleyip** geri bildirim verir."
+     ]
+    },
+    {
+     "id": "g11",
+     "olay": "Sanatsal denetim kiminle anılır?",
+     "soru": "",
+     "dogru": "Eisner",
+     "yanlis": "Goldhammer",
      "dogruSolda": false,
-     "tabela": "Denetim Yaklaşımları",
-     "aciklama": "Glatthorn öğretmene seçenek sunar; yaklaşımı öğretmenin gelişim düzeyine göre seçen Glickman'ın geliştirici denetimidir.",
-     "yanlisNeden": "Benzer model: Klinik denetim gözlem döngüsüne dayanır."
+     "tabela": "Eisner",
+     "aciklama": "Sanatsal denetim Eisner'indir.",
+     "yanlisNeden": "Goldhammer klinik denetimdir."
+    },
+    {
+     "id": "g12",
+     "olay": "Fen zümresindeki öğretmenler birbirlerinin derslerini izleyip geri bildirim verdi.",
+     "soru": "Hangi denetim?",
+     "dogru": "Akran denetimi",
+     "yanlis": "Geleneksel teftiş",
+     "dogruSolda": true,
+     "tabela": "Akran denetimi",
+     "aciklama": "Öğretmenlerin birbirini gözlemlemesi akran denetimidir.",
+     "yanlisNeden": "Geleneksel teftiş müfettişin hata aramasıdır."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Denetim Yaklaşımları (2)",
-   "alt": "Klinik Denetimin Aşamaları, Türkiye'de Eğitim Denetimi",
+   "id": "turkiye",
+   "ad": "Türkiye'de denetim yolu",
+   "alt": "Müfettiş ve müdür",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q16",
-     "olay": "Bir okulda deneyimli öğretmenler kendi mesleki gelişim planlarını hazırlamayı, bazı öğretmenler meslektaşlarıyla birlikte çalışmayı, yeni öğretmenler ise yoğun rehberlik almayı tercih etmiş; müdür bu tercihlerin hepsine olanak tanımıştır.",
-     "soru": "Öğretmenlere denetim biçimi konusunda seçenek sunan bu model hangisidir?",
-     "dogru": "Farklılaştırılmış denetim (Glatthorn)",
-     "yanlis": "Geliştirici denetim (Glickman)",
-     "dogruSolda": false,
-     "tabela": "Denetim Yaklaşımları",
-     "aciklama": "Glickman'da yaklaşımı denetmen seçer; öğretmene seçenek sunan model Glatthorn'un farklılaştırılmış denetimidir.",
-     "yanlisNeden": "Rol yer değiştirdi: Glickman'da seçimi denetmen yapar."
-    },
-    {
-     "id": "q18",
-     "olay": "Bir okul müdürü, öğretmenin gelişim düzeyine göre denetim tarzını seçiyor: deneyimsiz öğretmene yönlendirici, deneyimli öğretmene yönlendirici olmayan bir yaklaşım uyguluyor.",
-     "soru": "Müdürün uyguladığı denetim modeli hangisidir?",
-     "dogru": "Geliştirici denetim (Glickman)",
-     "yanlis": "Klinik denetim (Goldhammer)",
-     "dogruSolda": false,
-     "tabela": "Denetim Yaklaşımları",
-     "aciklama": "Öğretmenin gelişim düzeyine göre tarz seçmek Glickman'ın geliştirici denetimidir. Glatthorn öğretmene seçenek sunar."
-    },
-    {
-     "id": "q19",
-     "olay": "Bir okul müdürü, öğretmenlere yoğun geliştirme, akranlarla iş birlikli gelişim ya da öz yönelimli gelişim seçeneklerinden birini seçme imkânı vermektedir.",
-     "soru": "Bu uygulama aşağıdaki denetim modellerinden hangisine aittir?",
-     "dogru": "Farklılaştırılmış denetim",
-     "yanlis": "Geliştirici denetim",
-     "dogruSolda": false,
-     "tabela": "Farklılaştırılmış denetim",
-     "aciklama": "Öğretmene seçenek sunmak Glatthorn'un farklılaştırılmış denetimidir."
-    },
-    {
-     "id": "q22",
-     "olay": "Bir denetmen, öğretimi bir sanat olarak görmekte; sınıfta gördüklerini eğitsel uzmanlık ve eğitsel eleştiri yoluyla yorumlamaktadır.",
-     "soru": "Denetmenin benimsediği denetim modeli hangisidir?",
-     "dogru": "Sanatsal denetim",
-     "yanlis": "Klinik denetim",
-     "dogruSolda": true,
-     "tabela": "Sanatsal denetim",
-     "aciklama": "Öğretimi sanat, denetimi eğitsel eleştiri olarak gören model Eisner'in sanatsal denetimidir."
-    },
-    {
-     "id": "q11",
-     "olay": "Bir okulda aynı zümredeki öğretmenler, belirli aralıklarla birbirlerinin derslerini gözlemlemekte ve gözlemlerinden sonra birbirlerine yapıcı geri bildirim vermektedir.",
-     "soru": "Bu uygulama aşağıdaki denetim türlerinden hangisine örnektir?",
-     "dogru": "Akran (meslektaş) denetimi",
-     "yanlis": "Bilimsel denetim",
-     "dogruSolda": false,
-     "tabela": "Akran (meslektaş) denetimi",
-     "aciklama": "Akran denetiminde öğretmenler iş birliği içinde birbirlerini gözler ve gelişim için geri bildirim verir.",
-     "yanlisNeden": "Bilimsel denetim standartlara uygunluğa bakar.",
-     "anlat": [
-      "**Denetim Yaklaşımları**\n\n• **Akran denetimi**: Öğretmenlerin birbirini gözlemleyip geri bildirim vermesi"
-     ]
-    },
-    {
-     "id": "q04",
-     "olay": "Goldhammer'in klinik denetim modeli, birbirini izleyen aşamalardan oluşan bir döngü biçiminde uygulanır.",
-     "soru": "Bu döngünün ilk aşaması hangisidir?",
-     "dogru": "Gözlem öncesi görüşme",
-     "yanlis": "Gözlem sonrası görüşme",
-     "dogruSolda": false,
-     "tabela": "Gözlem öncesi görüşme",
-     "aciklama": "Döngü gözlem öncesi görüşme ile başlar; ardından gözlem, analiz ve strateji, gözlem sonrası görüşme ve görüşme sonrası analiz gelir.",
-     "yanlisNeden": "Gözlem sonrası görüşme dördüncü aşamadır.",
-     "anlat": [
-      "**Klinik Denetimin Aşamaları**\n\n• **Gözlem öncesi görüşme (ön görüşme):** Gözlemin amacı ve odak noktası birlikte belirlenir.\n• **Sınıf gözlemi:** Veriler nesnel biçimde toplanır.\n• **Analiz ve strateji:** Veriler çözümlenir.\n• **Gözlem sonrası görüşme:** Sonuçlar öğretmenle paylaşılır, gelişim planı yapılır.\n• **Sonrası değerlendirme (eleştiri):** Sürecin kendisi değerlendirilir."
-     ]
-    },
-    {
-     "id": "q20",
-     "olay": "Klinik denetimde gözlemin amacı ve odak noktası, aşağıdaki aşamalardan hangisinde öğretmenle birlikte belirlenir?",
+     "id": "t1",
+     "olay": "Türkiye'de öğretmenin dersini izleme ve rehberlik görevi kimindir?",
      "soru": "",
-     "dogru": "Gözlem öncesi görüşme",
-     "yanlis": "Gözlem sonrası görüşme",
-     "dogruSolda": true,
-     "tabela": "Gözlem öncesi görüşme",
-     "aciklama": "Amaç ve odak ön görüşmede birlikte belirlenir; gelişim planı gözlem sonrası görüşmede yapılır."
+     "dogru": "Okul müdürü",
+     "yanlis": "Maarif müfettişi",
+     "dogruSolda": false,
+     "tabela": "Okul müdürü",
+     "aciklama": "Ders denetimi okul müdürlerine verilmiştir.",
+     "yanlisNeden": "Müfettiş kurum düzeyinde denetim ve rehberlik yapar.",
+     "anlat": [
+      "• Kurum düzeyinde denetim ve rehberliği **Maarif müfettişleri** yürütür.\n• **Ders denetimi**, yani öğretmenin dersini izleme ve rehberlik, **okul müdürüne** verilmiştir.\n\nBu yüzden müdürün **öğretim liderliği** ve **gözlem becerisi** önemlidir."
+     ]
     },
     {
-     "id": "q23",
-     "olay": "Öğretmenle birlikte planlanan, sınıf içi gözlem ve gözlem sonrası görüşmeyle yürütülen denetim modeli hangisidir?",
+     "id": "t2",
+     "olay": "Türkiye'de kurum düzeyinde denetim ve rehberliği kim yürütür?",
      "soru": "",
-     "dogru": "Klinik denetim",
-     "yanlis": "Bilimsel denetim",
+     "dogru": "Maarif müfettişleri",
+     "yanlis": "Okul müdürleri",
+     "dogruSolda": true,
+     "tabela": "Maarif müfettişleri",
+     "aciklama": "Kurum denetimi Maarif müfettişlerinindir.",
+     "yanlisNeden": "Müdür ders denetimini yapar."
+    },
+    {
+     "id": "t3",
+     "olay": "Müdür, gözlem sonuçlarını öğretmenler odasında herkesin önünde anlattı.",
+     "soru": "Hangi ilke çiğnendi?",
+     "dogru": "Gizlilik ve öğretmenin onuru",
+     "yanlis": "Nesnellik",
      "dogruSolda": false,
-     "tabela": "Klinik denetim",
-     "aciklama": "Klinik denetimde ön görüşme, gözlem, analiz ve gözlem sonrası görüşme aşamaları vardır.",
+     "tabela": "Gizlilik ve öğretmenin onuru",
+     "aciklama": "Sonuçlar gizli tutulmalı, öğretmenin onuru korunmalıdır.",
+     "yanlisNeden": "Nesnellik verinin yansız toplanmasıdır.",
      "anlat": [
-      "**Türkiye'de Eğitim Denetimi**\n\n• Kurum düzeyinde denetim ve rehberlik **Maarif müfettişleri** tarafından yürütülür.\n• **Ders denetimi**: Öğretmenlerin derslerinin izlenmesi ve rehberlik görevi **okul müdürlerine** verilmiştir. Bu yüzden müdürün **öğretim liderliği** ve gözlem becerisi sınav açısından önemlidir.\n**Denetimin \"olmazsa olmaz\"ları** Nesnellik, sürekli olma, iş birliği, gelişime odaklanma, gizlilik ve öğretmenin onurunun korunması."
+      "**Denetimin olmazsa olmazları:**\n• **Nesnellik**\n• **Sürekli olma**\n• **İş birliği**\n• **Gelişime odaklanma**\n• **Gizlilik** ve **öğretmenin onurunun korunması**"
      ]
+    },
+    {
+     "id": "t4",
+     "olay": "Müdür, sevmediği öğretmenin dersini kötü, sevdiğininkini iyi değerlendirdi.",
+     "soru": "Hangi ilke çiğnendi?",
+     "dogru": "Nesnellik",
+     "yanlis": "Süreklilik",
+     "dogruSolda": true,
+     "tabela": "Nesnellik",
+     "aciklama": "Kişisel duyguyla değerlendirme nesnelliği bozar.",
+     "yanlisNeden": "Süreklilik denetimin yıl boyu sürmesidir."
+    },
+    {
+     "id": "t5",
+     "olay": "Müdür, öğretmenin dersine yılda yalnız bir kez girdi, sonra hiç ilgilenmedi.",
+     "soru": "Hangi ilke çiğnendi?",
+     "dogru": "Sürekli olma",
+     "yanlis": "Gizlilik",
+     "dogruSolda": false,
+     "tabela": "Sürekli olma",
+     "aciklama": "Denetim sürekli olmalıdır.",
+     "yanlisNeden": "Gizlilik sonuçların korunmasıdır."
+    },
+    {
+     "id": "t6",
+     "olay": "Müdür, gözlemden sonra yalnız hataları sıraladı, öğretmenin nasıl gelişeceğini hiç konuşmadı.",
+     "soru": "Hangi ilke çiğnendi?",
+     "dogru": "Gelişime odaklanma",
+     "yanlis": "Nesnellik",
+     "dogruSolda": true,
+     "tabela": "Gelişime odaklanma",
+     "aciklama": "Denetim gelişime odaklanmalıdır.",
+     "yanlisNeden": "Nesnellik yansız gözlemdir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Denetimin aşamalarının doğru sırası hangisidir?",
+   "soru": "",
+   "dogru": "Durum saptama, değerlendirme, düzeltme, geliştirme",
+   "yanlis": "Düzeltme, durum saptama, geliştirme, değerlendirme",
+   "dogruSolda": true,
+   "tabela": "Durum saptama",
+   "aciklama": "Sıra: durum saptama, değerlendirme, düzeltme, geliştirme.",
+   "yanlisNeden": "Önce durum saptanmadan düzeltme yapılamaz."
+  },
+  {
+   "id": "e2",
+   "olay": "Müfettiş, okulun durumunu belgelere ve gözleme dayanarak ortaya koydu.",
+   "soru": "Hangi aşama?",
+   "dogru": "Durum saptama",
+   "yanlis": "Düzeltme",
+   "dogruSolda": false,
+   "tabela": "Durum saptama",
+   "aciklama": "Durumu ortaya koymak durum saptamadır.",
+   "yanlisNeden": "Düzeltme aksaklığı gidermektir."
+  },
+  {
+   "id": "e3",
+   "olay": "Müfettiş, yalnızca yönetmeliğe uyulup uyulmadığına baktı; öğretmenle hiç konuşmadı.",
+   "soru": "Hangi yaklaşım?",
+   "dogru": "Geleneksel (teftiş)",
+   "yanlis": "İnsancıl",
+   "dogruSolda": true,
+   "tabela": "Geleneksel (teftiş)",
+   "aciklama": "Kurala uygunluk kontrolü geleneksel teftiştir.",
+   "yanlisNeden": "İnsancıl denetim iletişim ve katılıma dayanır."
+  },
+  {
+   "id": "e4",
+   "olay": "Denetçi, öğretmenin başarısını yalnız ölçülebilir sınav verileriyle değerlendirdi.",
+   "soru": "Hangi yaklaşım?",
+   "dogru": "Bilimsel",
+   "yanlis": "Sanatsal",
+   "dogruSolda": false,
+   "tabela": "Bilimsel",
+   "aciklama": "Ölçülebilir veriye dayanmak bilimsel denetimdir.",
+   "yanlisNeden": "Sanatsal denetim betimleyici eleştiridir."
+  },
+  {
+   "id": "e5",
+   "olay": "Denetçi, öğretmenlerin görüşünü alıp sıcak ilişki içinde iyileştirme yaptı.",
+   "soru": "Hangi yaklaşım?",
+   "dogru": "İnsancıl (demokratik)",
+   "yanlis": "Bilimsel",
+   "dogruSolda": true,
+   "tabela": "İnsancıl (demokratik)",
+   "aciklama": "İnsan ilişkisi ve katılım insancıl denetimdir.",
+   "yanlisNeden": "Bilimsel denetim veriye dayanır."
+  },
+  {
+   "id": "e6",
+   "olay": "Müdür, öğretmene \"Ben amirin değil, meslektaşınım; dersini birlikte geliştirelim\" dedi.",
+   "soru": "Hangi denetim?",
+   "dogru": "Klinik",
+   "yanlis": "Geleneksel",
+   "dogruSolda": false,
+   "tabela": "Klinik",
+   "aciklama": "Meslektaş ilişkisi klinik denetimin özüdür.",
+   "yanlisNeden": "Geleneksel teftiş otoriterdir."
+  },
+  {
+   "id": "e7",
+   "olay": "Klinik denetimin ilk aşaması hangisidir?",
+   "soru": "",
+   "dogru": "Gözlem öncesi görüşme",
+   "yanlis": "Sınıf gözlemi",
+   "dogruSolda": true,
+   "tabela": "Gözlem öncesi görüşme",
+   "aciklama": "Klinik denetim ön görüşmeyle başlar.",
+   "yanlisNeden": "Gözlem ikinci aşamadır."
+  },
+  {
+   "id": "e8",
+   "olay": "Klinik denetimin son aşaması hangisidir?",
+   "soru": "",
+   "dogru": "Sonrası değerlendirme (eleştiri)",
+   "yanlis": "Gözlem sonrası görüşme",
+   "dogruSolda": false,
+   "tabela": "Sonrası değerlendirme",
+   "aciklama": "Son aşamada sürecin kendisi değerlendirilir.",
+   "yanlisNeden": "Gözlem sonrası görüşme sondan bir önceki aşamadır."
+  },
+  {
+   "id": "e9",
+   "olay": "Klinik denetimde gözlem verisi nasıl toplanmalıdır?",
+   "soru": "",
+   "dogru": "Nesnel biçimde",
+   "yanlis": "Yorum katarak",
+   "dogruSolda": true,
+   "tabela": "Nesnel biçimde",
+   "aciklama": "Gözlemde veriler nesnel toplanır.",
+   "yanlisNeden": "Yorum analiz aşamasında yapılır."
+  },
+  {
+   "id": "e10",
+   "olay": "Klinik denetimde gelişim planı hangi aşamada yapılır?",
+   "soru": "",
+   "dogru": "Gözlem sonrası görüşmede",
+   "yanlis": "Gözlem öncesi görüşmede",
+   "dogruSolda": true,
+   "tabela": "Gözlem sonrası görüşmede",
+   "aciklama": "Gelişim planı sonrası görüşmede yapılır.",
+   "yanlisNeden": "Ön görüşmede gözlemin odağı belirlenir."
+  },
+  {
+   "id": "e11",
+   "olay": "Glickman'ın geliştirici denetiminde yaklaşımı ne belirler?",
+   "soru": "",
+   "dogru": "Öğretmenin gelişim düzeyi",
+   "yanlis": "Okulun büyüklüğü",
+   "dogruSolda": false,
+   "tabela": "Öğretmenin gelişim düzeyi",
+   "aciklama": "Yaklaşım öğretmenin gelişim düzeyine göre seçilir.",
+   "yanlisNeden": "Okulun büyüklüğü Glickman'ın ölçütü değildir."
+  },
+  {
+   "id": "e12",
+   "olay": "Müdür, deneyimsiz öğretmene adım adım ne yapacağını gösterdi.",
+   "soru": "Glickman'a göre hangi yaklaşım?",
+   "dogru": "Yönlendirici",
+   "yanlis": "İş birlikçi",
+   "dogruSolda": true,
+   "tabela": "Yönlendirici",
+   "aciklama": "Gelişimi düşük öğretmene yönlendirici yaklaşım uygulanır.",
+   "yanlisNeden": "İş birlikçide karar birlikte verilir."
+  },
+  {
+   "id": "e13",
+   "olay": "Müdür ve öğretmen eşit söz hakkıyla ortak bir eylem planı yaptı.",
+   "soru": "Glickman'a göre hangi yaklaşım?",
+   "dogru": "İş birlikçi",
+   "yanlis": "Yönlendirici olmayan",
+   "dogruSolda": false,
+   "tabela": "İş birlikçi",
+   "aciklama": "Birlikte karar iş birlikçidir.",
+   "yanlisNeden": "Yönlendirici olmayanda kararı öğretmen verir."
+  },
+  {
+   "id": "e14",
+   "olay": "Müdür, uzman öğretmene soru sorup onu dinledi; plan tamamen öğretmenindi.",
+   "soru": "Glickman'a göre hangi yaklaşım?",
+   "dogru": "Yönlendirici olmayan",
+   "yanlis": "Yönlendirici",
+   "dogruSolda": true,
+   "tabela": "Yönlendirici olmayan",
+   "aciklama": "Kararı öğretmene bırakmak yönlendirici olmayan yaklaşımdır.",
+   "yanlisNeden": "Yönlendiricide müdür ne yapılacağını söyler."
+  },
+  {
+   "id": "e15",
+   "olay": "Farklılaştırılmış denetimi ortaya koyan kimdir?",
+   "soru": "",
+   "dogru": "Glatthorn",
+   "yanlis": "Glickman",
+   "dogruSolda": false,
+   "tabela": "Glatthorn",
+   "aciklama": "Farklılaştırılmış denetim Glatthorn'undur.",
+   "yanlisNeden": "Glickman geliştirici denetimdir."
+  },
+  {
+   "id": "e16",
+   "olay": "Farklılaştırılmış denetimin özü nedir?",
+   "soru": "",
+   "dogru": "Öğretmene seçenek sunmak",
+   "yanlis": "Herkese aynı gözlemi yapmak",
+   "dogruSolda": true,
+   "tabela": "Öğretmene seçenek sunmak",
+   "aciklama": "Glatthorn öğretmene seçenek sunar.",
+   "yanlisNeden": "Herkese aynı yöntem farklılaştırma değildir."
+  },
+  {
+   "id": "e17",
+   "olay": "Öğretmen, kendi seçtiği bir konuda kendi hedeflerini koyup yıl boyu kendini geliştirdi.",
+   "soru": "Glatthorn'un hangi seçeneği?",
+   "dogru": "Öz yönelimli gelişim",
+   "yanlis": "İş birlikli mesleki gelişim",
+   "dogruSolda": false,
+   "tabela": "Öz yönelimli gelişim",
+   "aciklama": "Kendi hedefini kendi yürütmek öz yönelimlidir.",
+   "yanlisNeden": "İş birlikli gelişim akranla yapılır."
+  },
+  {
+   "id": "e18",
+   "olay": "Müdür, sorun yaşayan öğretmenle her hafta görüşüp onun derslerine sık sık girdi.",
+   "soru": "Glatthorn'un hangi seçeneği?",
+   "dogru": "Yoğun geliştirme",
+   "yanlis": "Öz yönelimli gelişim",
+   "dogruSolda": true,
+   "tabela": "Yoğun geliştirme",
+   "aciklama": "Sık ve yakın destek yoğun geliştirmedir.",
+   "yanlisNeden": "Öz yönelimde öğretmen bağımsızdır."
+  },
+  {
+   "id": "e19",
+   "olay": "Müdür, iyi çalışan öğretmenlerin sınıflarına ara ara kısa izleme ziyaretleri yaptı.",
+   "soru": "Glatthorn'un hangi seçeneği?",
+   "dogru": "Yönetsel izleme",
+   "yanlis": "Yoğun geliştirme",
+   "dogruSolda": false,
+   "tabela": "Yönetsel izleme",
+   "aciklama": "Kısa izleme ziyaretleri yönetsel izlemedir.",
+   "yanlisNeden": "Yoğun geliştirme sık ve derin destektir."
+  },
+  {
+   "id": "e20",
+   "olay": "Matematik öğretmenleri ikili gruplar kurup birlikte mesleki gelişim çalışması yaptı.",
+   "soru": "Glatthorn'un hangi seçeneği?",
+   "dogru": "İş birlikli mesleki gelişim",
+   "yanlis": "Yönetsel izleme",
+   "dogruSolda": false,
+   "tabela": "İş birlikli mesleki gelişim",
+   "aciklama": "Akranla birlikte gelişim iş birlikli mesleki gelişimdir.",
+   "yanlisNeden": "Yönetsel izleme müdürün işidir."
+  },
+  {
+   "id": "e21",
+   "olay": "\"Eğitsel eleştiri\" ve \"uzmanlık (eğitsel beğeni)\" hangi denetim yaklaşımına aittir?",
+   "soru": "",
+   "dogru": "Sanatsal",
+   "yanlis": "Klinik",
+   "dogruSolda": true,
+   "tabela": "Sanatsal",
+   "aciklama": "Eğitsel eleştiri Eisner'in sanatsal denetimidir.",
+   "yanlisNeden": "Klinik denetim gözlem-görüşme döngüsüdür."
+  },
+  {
+   "id": "e22",
+   "olay": "Öğretmenler müdür olmadan birbirlerine ders gözlemi yapıp geri bildirim verdi.",
+   "soru": "Hangi denetim?",
+   "dogru": "Akran",
+   "yanlis": "Yönetsel izleme",
+   "dogruSolda": false,
+   "tabela": "Akran",
+   "aciklama": "Öğretmenlerin birbirini gözlemi akran denetimidir.",
+   "yanlisNeden": "Yönetsel izlemeyi müdür yapar."
+  },
+  {
+   "id": "e23",
+   "olay": "Türkiye'de öğretmenin dersine girip rehberlik etmek kimin görevidir?",
+   "soru": "",
+   "dogru": "Okul müdürünün",
+   "yanlis": "İl millî eğitim müdürünün",
+   "dogruSolda": true,
+   "tabela": "Okul müdürünün",
+   "aciklama": "Ders denetimi okul müdürüne verilmiştir.",
+   "yanlisNeden": "İl müdürü ders denetimi yapmaz."
+  },
+  {
+   "id": "e24",
+   "olay": "Maarif müfettişleri hangi denetimi yürütür?",
+   "soru": "",
+   "dogru": "Kurum düzeyinde denetim ve rehberlik",
+   "yanlis": "Her öğretmenin ders denetimi",
+   "dogruSolda": false,
+   "tabela": "Kurum düzeyinde denetim",
+   "aciklama": "Müfettişler kurum düzeyinde denetler.",
+   "yanlisNeden": "Ders denetimi okul müdürünündür."
+  },
+  {
+   "id": "e25",
+   "olay": "Ders denetimi müdüre verildiği için müdürün hangi rolü öne çıkar?",
+   "soru": "",
+   "dogru": "Öğretim liderliği",
+   "yanlis": "Mali yöneticilik",
+   "dogruSolda": true,
+   "tabela": "Öğretim liderliği",
+   "aciklama": "Ders denetimi müdürün öğretim liderliğini öne çıkarır.",
+   "yanlisNeden": "Mali işler bu görevin konusu değildir."
+  },
+  {
+   "id": "e26",
+   "olay": "Müdür, gözlemde yalnız gördüğünü yazdı, kişisel önyargısını katmadı.",
+   "soru": "Hangi ilkeye uydu?",
+   "dogru": "Nesnellik",
+   "yanlis": "Süreklilik",
+   "dogruSolda": false,
+   "tabela": "Nesnellik",
+   "aciklama": "Yansız gözlem nesnelliktir.",
+   "yanlisNeden": "Süreklilik denetimin düzenli sürmesidir."
+  },
+  {
+   "id": "e27",
+   "olay": "Müdür, öğretmeni yıl boyunca düzenli aralıklarla izledi ve destekledi.",
+   "soru": "Hangi ilkeye uydu?",
+   "dogru": "Sürekli olma",
+   "yanlis": "Gizlilik",
+   "dogruSolda": true,
+   "tabela": "Sürekli olma",
+   "aciklama": "Düzenli ve kesintisiz denetim süreklidir.",
+   "yanlisNeden": "Gizlilik sonuçların korunmasıdır."
+  },
+  {
+   "id": "e28",
+   "olay": "Müdür, gözlem sonuçlarını yalnız öğretmenle konuştu, başkasına açmadı.",
+   "soru": "Hangi ilkeye uydu?",
+   "dogru": "Gizlilik",
+   "yanlis": "İş birliği",
+   "dogruSolda": false,
+   "tabela": "Gizlilik",
+   "aciklama": "Sonuçların korunması gizliliktir.",
+   "yanlisNeden": "İş birliği birlikte çalışmaktır."
+  },
+  {
+   "id": "e29",
+   "olay": "Müdür, iyileştirme planını öğretmenle birlikte hazırladı.",
+   "soru": "Hangi ilkeye uydu?",
+   "dogru": "İş birliği",
+   "yanlis": "Nesnellik",
+   "dogruSolda": true,
+   "tabela": "İş birliği",
+   "aciklama": "Birlikte çalışmak iş birliğidir.",
+   "yanlisNeden": "Nesnellik yansız gözlemdir."
+  }
+ ]
 }

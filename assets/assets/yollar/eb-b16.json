@@ -1,318 +1,1234 @@
 {
  "konu": "eb-b16",
  "ad": "Gelişim ve Öğrenme Kuramları",
- "alt": "15 anlatım, 23 çatal.",
+ "alt": "Gelişim ve öğrenme kuramları: Piaget, Vygotsky, Erikson, Kohlberg, Freud, Bronfenbrenner, Gardner.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Gelişim Kuramları",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kisa",
+   "ad": "Kısa yol: nasıl büyür, nasıl öğrenir?",
+   "alt": "İki kuram grubu",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "Bir öğretmen, aynı miktardaki suyu önce kısa ve geniş bir bardağa, sonra uzun ve ince bir bardağa boşaltmıştır. Öğrencilerinin, suyun şekli değişse de miktarının değişmediğini açıklayabildiğini gözlemlemiştir.",
-     "soru": "Piaget'ye göre bu öğrencilerin kazandığı korunum ilkesi aşağıdaki dönemlerden hangisinde kazanılır?",
-     "dogru": "Somut işlemler dönemi",
-     "yanlis": "Soyut işlemler dönemi",
+     "id": "k1",
+     "olay": "İlkokul çağındaki çocuk Freud'a göre hangi dönemdedir?",
+     "soru": "",
+     "dogru": "Gizil (latent)",
+     "yanlis": "Fallik",
      "dogruSolda": true,
-     "tabela": "Somut işlemler dönemi",
-     "aciklama": "Benmerkezcilik ve animizm işlem öncesi döneme aittir. Korunum ve tersine çevirebilme somut işlemler döneminde (7-11 yaş) kazanılır.",
-     "yanlisNeden": "Bir dönem ileri: Soyut işlemlerde soyut düşünme kazanılır.",
+     "tabela": "Gizil (latent)",
+     "aciklama": "Freud'da 6-12 yaş gizil dönemdir.",
+     "yanlisNeden": "Fallik dönem 3-6 yaştır.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Gelişim kuramları çocuğun nasıl büyüdüğünü, öğrenme kuramları nasıl öğrendiğini açıklar.",
-      "**Gelişim Kuramları**\n\n• **Piaget – Bilişsel gelişim**: **Duyusal-motor** (0–2; nesne sürekliliği) → **işlem öncesi** (2–7; benmerkezcilik, animizm) → **somut işlemler** (7–11; korunum, tersine çevirebilme) → **soyut işlemler** (11+; hipotetik düşünme). Kavramlar: **özümleme, uyma, dengeleme, şema**"
+      "• **Gelişim kuramları:** çocuğun **nasıl büyüdüğünü** açıklar (Piaget, Vygotsky, Erikson, Kohlberg, Freud, Bronfenbrenner).\n• **Öğrenme kuramları:** çocuğun **nasıl öğrendiğini** açıklar (davranışçı, sosyal öğrenme, bilişsel, yapılandırmacı, çoklu zekâ).\n\n**İlkokul çağı (6-12)** üç kuramda: Piaget'de **somut işlemler**, Erikson'da **çalışkanlığa karşı aşağılık**, Freud'da **gizil (latent)** dönem."
      ]
     },
     {
-     "id": "q09",
-     "olay": "Beş yaşındaki bir çocuk, oyuncak bebeğinin üşüdüğünü düşünerek onun üzerini örtmekte ve olayları yalnızca kendi bakış açısından değerlendirmektedir.",
-     "soru": "Piaget'ye göre bu çocuğun gösterdiği benmerkezcilik ve animizm aşağıdaki dönemlerden hangisinin özellikleridir?",
-     "dogru": "İşlem öncesi dönem",
-     "yanlis": "Duyusal-motor dönem",
+     "id": "k2",
+     "olay": "İlkokul çağındaki çocuk Erikson'a göre hangi evrededir?",
+     "soru": "",
+     "dogru": "Çalışkanlığa karşı aşağılık duygusu",
+     "yanlis": "Kimlik kazanmaya karşı rol karmaşası",
      "dogruSolda": false,
-     "tabela": "İşlem öncesi dönem",
-     "aciklama": "Benmerkezcilik bebeklikle ilişkilendirilip duyusal-motor seçilir. Benmerkezcilik ve animizm 2-7 yaş işlem öncesi dönemin özellikleridir.",
-     "yanlisNeden": "Dönem kaydırıldı: Duyusal-motor dönemin kazanımı nesne sürekliliğidir."
+     "tabela": "Çalışkanlığa karşı aşağılık",
+     "aciklama": "Okul çağı çalışkanlık evresidir.",
+     "yanlisNeden": "Kimlik evresi ergenliktir."
     },
     {
-     "id": "q14",
-     "olay": "Bir çocuk, aynı miktardaki suyun farklı şekilli bardaklara konduğunda miktarının değişmediğini anlayabilmektedir.",
-     "soru": "Piaget'ye göre bu çocuğun bulunduğu gelişim dönemi hangisidir?",
-     "dogru": "Somut işlemler dönemi",
-     "yanlis": "Soyut işlemler dönemi",
+     "id": "k3",
+     "olay": "İlkokul çağındaki çocuk Piaget'ye göre hangi dönemdedir?",
+     "soru": "",
+     "dogru": "Somut işlemler",
+     "yanlis": "Soyut işlemler",
      "dogruSolda": true,
-     "tabela": "Somut işlemler dönemi",
-     "aciklama": "Korunum somut işlemler döneminde (7-11) kazanılır. İşlem öncesinde benmerkezcilik ve animizm görülür."
-    },
+     "tabela": "Somut işlemler",
+     "aciklama": "7-11 yaş somut işlemlerdir.",
+     "yanlisNeden": "Soyut işlemler 11 yaş sonrasıdır."
+    }
+   ]
+  },
+  {
+   "id": "piaget",
+   "ad": "Piaget yolu",
+   "alt": "Dört dönem, dört kavram",
+   "varis": "Okul",
+   "duraklar": [
     {
-     "id": "q02",
-     "olay": "Bir öğretmen, bir öğrencinin kesir problemlerini tek başına çözemediğini, ancak öğretmen ipucu verdiğinde çözebildiğini fark etmiştir. Öğretmen, öğretimini öğrencinin tek başına yapabildikleri ile yardımla yapabildikleri arasındaki bu alana yönelik planlamıştır.",
-     "soru": "Bu alan aşağıdaki kuramcılardan hangisinin kavramıdır?",
-     "dogru": "Vygotsky",
-     "yanlis": "Erikson",
+     "id": "p1",
+     "olay": "Bebek, battaniyenin altına saklanan oyuncağın hâlâ orada olduğunu anlamaya başladı.",
+     "soru": "Piaget'ye göre hangi kazanım?",
+     "dogru": "Nesne sürekliliği (duyusal-motor)",
+     "yanlis": "Korunum (somut işlemler)",
      "dogruSolda": false,
-     "tabela": "Vygotsky",
-     "aciklama": "Bilişsel gelişim denince Piaget akla gelir. Yardım, iskele ve yakınsal gelişim alanı Vygotsky'nin sosyokültürel kuramına aittir.",
-     "yanlisNeden": "Alan karıştırıldı: Erikson psikososyal gelişimi anlatır.",
+     "tabela": "Nesne sürekliliği",
+     "aciklama": "Görmediği nesnenin var olduğunu bilmek nesne sürekliliğidir.",
+     "yanlisNeden": "Korunum miktarın biçim değişse de aynı kalmasıdır.",
      "anlat": [
-      "**Gelişim Kuramları**\n\n• **Vygotsky – Sosyokültürel kuram**: Öğrenme sosyal etkileşimle olur. **Yakınsal (yakın) gelişim alanı**: çocuğun tek başına yapabildiği ile yardımla yapabildiği arasındaki alan. **İskele (scaffolding)**: geçici destek. Dil düşünceyi biçimlendirir; **özel konuşma**"
+      "**Piaget, bilişsel gelişim:**\n• **Duyusal-motor (0-2):** **nesne sürekliliği**\n• **İşlem öncesi (2-7):** **benmerkezcilik, animizm**\n• **Somut işlemler (7-11):** **korunum, tersine çevirebilme**\n• **Soyut işlemler (11+):** **hipotetik düşünme**"
      ]
     },
     {
-     "id": "q10",
-     "olay": "Bir öğretmen, yeni bir beceriyi öğretirken başlangıçta öğrencilere yoğun destek vermiş, öğrenciler beceri kazandıkça bu desteği aşamalı olarak azaltmış ve sonunda tamamen çekmiştir.",
-     "soru": "Öğretmenin uyguladığı bu geçici destek (iskele kurma) aşağıdaki kuramlardan hangisiyle ilgilidir?",
-     "dogru": "Vygotsky'nin sosyokültürel kuramı",
-     "yanlis": "Piaget'nin bilişsel gelişim kuramı",
+     "id": "p2",
+     "olay": "Dört yaşındaki çocuk, \"Ay beni takip ediyor, o da yorulur\" diyor.",
+     "soru": "Piaget'ye göre bu nedir?",
+     "dogru": "Animizm (işlem öncesi)",
+     "yanlis": "Hipotetik düşünme",
+     "dogruSolda": true,
+     "tabela": "Animizm (işlem öncesi)",
+     "aciklama": "Cansız varlığa canlılık yüklemek animizmdir.",
+     "yanlisNeden": "Hipotetik düşünme soyut işlemler dönemindedir."
+    },
+    {
+     "id": "p3",
+     "olay": "Beş yaşındaki çocuk, telefonda annesine \"Bak bu oyuncak!\" deyip oyuncağı gösteriyor.",
+     "soru": "Piaget'ye göre bu nedir?",
+     "dogru": "Benmerkezcilik (işlem öncesi)",
+     "yanlis": "Nesne sürekliliği",
      "dogruSolda": false,
-     "tabela": "Gelişim Kuramları",
-     "aciklama": "Piaget de bilişsel gelişimle anıldığı için seçilir. İskele, yakınsal gelişim alanıyla birlikte Vygotsky'nin kavramıdır.",
-     "yanlisNeden": "Kuramcı karıştırıldı: Piaget'nin kavramları özümleme, uyma, dengelemedir."
+     "tabela": "Benmerkezcilik (işlem",
+     "aciklama": "Başkasının bakış açısını alamamak benmerkezciliktir.",
+     "yanlisNeden": "Nesne sürekliliği bebeklik kazanımıdır."
     },
     {
-     "id": "q15",
-     "olay": "Bir öğretmen, öğrencinin tek başına yapamadığı ancak yardımla yapabildiği işlerde geçici destek vermekte ve öğrenci ilerledikçe bu desteği azaltmaktadır.",
-     "soru": "Bu uygulama aşağıdaki kuramcılardan hangisinin kavramlarıyla ilişkilidir?",
-     "dogru": "Vygotsky",
-     "yanlis": "Kohlberg",
+     "id": "p4",
+     "olay": "Sekiz yaşındaki çocuk, suyun uzun bardaktan geniş bardağa dökülünce azalmadığını biliyor.",
+     "soru": "Piaget'ye göre bu nedir?",
+     "dogru": "Korunum (somut işlemler)",
+     "yanlis": "Animizm",
      "dogruSolda": true,
-     "tabela": "Vygotsky",
-     "aciklama": "Yakınsal gelişim alanı ve iskele (scaffolding) Vygotsky'nindir."
+     "tabela": "Korunum (somut işlemler)",
+     "aciklama": "Biçim değişse de miktarın aynı kalması korunumdur.",
+     "yanlisNeden": "Animizm işlem öncesi dönemdedir."
     },
     {
-     "id": "q04",
-     "olay": "Bir lise öğrencisi \"Ben kimim, hayatta ne yapmak istiyorum?\" sorularını sürekli düşünmekte, farklı rolleri denemekte ve kendisine uygun bir meslek arayışı içindedir.",
-     "soru": "Erikson'a göre bu öğrencinin içinde bulunduğu ergenlik döneminin temel çatışması hangisidir?",
-     "dogru": "Kimlik kazanmaya karşı rol karmaşası",
-     "yanlis": "Çalışkanlığa karşı aşağılık duygusu",
+     "id": "p5",
+     "olay": "Çocuk, 3 + 5 = 8 ise 8 - 5 = 3 olduğunu düşünebiliyor.",
+     "soru": "Piaget'ye göre bu nedir?",
+     "dogru": "Tersine çevirebilme (somut işlemler)",
+     "yanlis": "Benmerkezcilik",
+     "dogruSolda": false,
+     "tabela": "Tersine çevirebilme (somut",
+     "aciklama": "İşlemi geri çevirmek tersine çevirebilmedir.",
+     "yanlisNeden": "Benmerkezcilik bakış açısı alamamaktır."
+    },
+    {
+     "id": "p6",
+     "olay": "On üç yaşındaki öğrenci, \"Yerçekimi olmasaydı ne olurdu?\" sorusu üzerine akıl yürütüyor.",
+     "soru": "Piaget'ye göre bu nedir?",
+     "dogru": "Hipotetik düşünme (soyut işlemler)",
+     "yanlis": "Korunum",
      "dogruSolda": true,
-     "tabela": "Gelişim Kuramları",
-     "aciklama": "Okul çağı çalışkanlığa karşı aşağılık duygusudur. Ergenliğin çatışması kimlik kazanmaya karşı rol karmaşasıdır.",
-     "yanlisNeden": "Bir dönem geri: Okul çağının çatışmasıdır.",
+     "tabela": "Hipotetik düşünme (soyut",
+     "aciklama": "Varsayımsal düşünmek soyut işlemlerdir.",
+     "yanlisNeden": "Korunum somut işlemlerdedir."
+    },
+    {
+     "id": "p7",
+     "olay": "Kuşları bilen çocuk, ilk kez gördüğü serçeye de \"kuş\" dedi.",
+     "soru": "Piaget'ye göre bu nedir?",
+     "dogru": "Özümleme",
+     "yanlis": "Uyma",
+     "dogruSolda": false,
+     "tabela": "Özümleme",
+     "aciklama": "Yeni örneği var olan şemaya katmak özümlemedir.",
+     "yanlisNeden": "Uyma şemayı değiştirmektir.",
      "anlat": [
-      "**Gelişim Kuramları**\n\n• **Erikson – Psikososyal gelişim**: Sekiz evre: güvene karşı güvensizlik, özerkliğe karşı utanç, girişimciliğe karşı suçluluk, **çalışkanlığa karşı aşağılık duygusu** (okul çağı), **kimlik kazanmaya karşı rol karmaşası** (ergenlik), yakınlığa karşı yalıtılmışlık, üretkenliğe karşı durgunluk, benlik bütünlüğüne karşı umutsuzluk"
+      "**Piaget'nin kavramları:**\n• **Şema:** zihindeki bilgi yapısı\n• **Özümleme:** yeni bilgiyi **var olan şemaya** katmak\n• **Uyma:** yeni bilgiye göre **şemayı değiştirmek**\n• **Dengeleme:** özümleme ile uyma arasında denge kurmak"
      ]
     },
     {
-     "id": "q11",
-     "olay": "Bir ilkokul öğrencisi, okulda başarılı olmak ve yeni beceriler kazanmak için çaba göstermektedir. Ancak başarısızlık yaşadığında kendini arkadaşlarından yetersiz görmeye başlamaktadır.",
-     "soru": "Erikson'a göre ilkokul çağındaki bu çocuğun yaşadığı temel çatışma hangisidir?",
+     "id": "p8",
+     "olay": "Çocuk, uçan her şeye \"kuş\" diyordu; yarasanın kuş olmadığını öğrenince şemasını değiştirdi.",
+     "soru": "Piaget'ye göre bu nedir?",
+     "dogru": "Uyma",
+     "yanlis": "Özümleme",
+     "dogruSolda": true,
+     "tabela": "Uyma",
+     "aciklama": "Yeni bilgiye göre şemayı değiştirmek uymadır.",
+     "yanlisNeden": "Özümleme var olan şemaya katmaktır."
+    },
+    {
+     "id": "p9",
+     "olay": "Çocuk, kafasının karıştığı bir durumda özümleme ve uymayla yeniden denge kurdu.",
+     "soru": "Piaget'ye göre bu nedir?",
+     "dogru": "Dengeleme",
+     "yanlis": "Şema",
+     "dogruSolda": false,
+     "tabela": "Dengeleme",
+     "aciklama": "Özümleme ile uyma arasında denge kurmak dengelemedir.",
+     "yanlisNeden": "Şema bilgi yapısının kendisidir."
+    },
+    {
+     "id": "p10",
+     "olay": "Zihindeki bilgi yapısına Piaget ne der?",
+     "soru": "",
+     "dogru": "Şema",
+     "yanlis": "Model",
+     "dogruSolda": false,
+     "tabela": "Şema",
+     "aciklama": "Bilgi yapısı şemadır.",
+     "yanlisNeden": "Model Bandura'nın gözlem kuramında kullanılır."
+    }
+   ]
+  },
+  {
+   "id": "vygotsky",
+   "ad": "Vygotsky yolu",
+   "alt": "Yakınsal gelişim, iskele, özel konuşma",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "v1",
+     "olay": "Çocuk, kesirleri tek başına çözemiyor ama öğretmenin ipucuyla çözebiliyor.",
+     "soru": "Vygotsky'ye göre bu alan nedir?",
+     "dogru": "Yakınsal gelişim alanı",
+     "yanlis": "Somut işlemler",
+     "dogruSolda": false,
+     "tabela": "Yakınsal gelişim alanı",
+     "aciklama": "Tek başına ile yardımla yapabilme arası yakınsal gelişim alanıdır.",
+     "yanlisNeden": "Somut işlemler Piaget'nin dönemidir.",
+     "anlat": [
+      "**Vygotsky, sosyokültürel kuram:** öğrenme **sosyal etkileşimle** olur.\n• **Yakınsal (yakın) gelişim alanı:** çocuğun **tek başına** yapabildiği ile **yardımla** yapabildiği arasındaki alan.\n• **İskele (scaffolding):** öğrenene verilen **geçici destek**; öğrendikçe çekilir.\n• **Dil düşünceyi biçimlendirir**; **özel konuşma**: çocuğun kendi kendine sesli konuşması."
+     ]
+    },
+    {
+     "id": "v2",
+     "olay": "Öğretmen önce bol ipucu verdi, öğrenci ilerledikçe desteği azaltıp sonunda çekti.",
+     "soru": "Vygotsky'ye göre bu nedir?",
+     "dogru": "İskele (scaffolding)",
+     "yanlis": "Özümleme",
+     "dogruSolda": true,
+     "tabela": "İskele (scaffolding)",
+     "aciklama": "Geçici destek verip çekmek iskeledir.",
+     "yanlisNeden": "Özümleme Piaget'nin kavramıdır."
+    },
+    {
+     "id": "v3",
+     "olay": "Çocuk, yapboz yaparken kendi kendine \"Şimdi mavi parça, sonra köşe\" diye konuşuyor.",
+     "soru": "Vygotsky'ye göre bu nedir?",
+     "dogru": "Özel konuşma",
+     "yanlis": "Benmerkezcilik",
+     "dogruSolda": false,
+     "tabela": "Özel konuşma",
+     "aciklama": "Kendine yön veren sesli konuşma özel konuşmadır.",
+     "yanlisNeden": "Benmerkezcilik Piaget'de bakış açısı alamamaktır."
+    },
+    {
+     "id": "v4",
+     "olay": "Vygotsky'ye göre öğrenme nasıl olur?",
+     "soru": "",
+     "dogru": "Sosyal etkileşimle",
+     "yanlis": "Yalnız bireysel keşifle",
+     "dogruSolda": true,
+     "tabela": "Sosyal etkileşimle",
+     "aciklama": "Vygotsky sosyal etkileşimi öne çıkarır.",
+     "yanlisNeden": "Bireysel keşif Piaget'ye daha yakındır."
+    }
+   ]
+  },
+  {
+   "id": "erikson",
+   "ad": "Erikson yolu",
+   "alt": "Sekiz evre",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "r1",
+     "olay": "Bebeğin ihtiyaçları düzenli karşılanınca dünyaya güven duymaya başlaması hangi evredir?",
+     "soru": "",
+     "dogru": "Güvene karşı güvensizlik",
+     "yanlis": "Özerkliğe karşı utanç",
+     "dogruSolda": false,
+     "tabela": "Güvene karşı güvensizlik",
+     "aciklama": "Bebeklik güven evresidir.",
+     "yanlisNeden": "Özerklik 1-3 yaştır.",
+     "anlat": [
+      "**Erikson, psikososyal gelişim:**\n• **Güvene karşı güvensizlik** (bebeklik)\n• **Özerkliğe karşı utanç** (1-3 yaş)\n• **Girişimciliğe karşı suçluluk** (okul öncesi)\n• **Çalışkanlığa karşı aşağılık duygusu** (okul çağı)"
+     ]
+    },
+    {
+     "id": "r2",
+     "olay": "İki yaşındaki çocuk, \"Ben yaparım!\" diyerek kendi giyinmek istiyor.",
+     "soru": "Erikson'a göre hangi evre?",
+     "dogru": "Özerkliğe karşı utanç",
+     "yanlis": "Girişimciliğe karşı suçluluk",
+     "dogruSolda": true,
+     "tabela": "Özerkliğe karşı utanç",
+     "aciklama": "Kendi başına yapma isteği özerklik evresidir.",
+     "yanlisNeden": "Girişimcilik okul öncesi dönemdedir."
+    },
+    {
+     "id": "r3",
+     "olay": "Beş yaşındaki çocuk sürekli yeni oyunlar kuruyor, planlar yapıyor.",
+     "soru": "Erikson'a göre hangi evre?",
+     "dogru": "Girişimciliğe karşı suçluluk",
+     "yanlis": "Çalışkanlığa karşı aşağılık",
+     "dogruSolda": false,
+     "tabela": "Girişimciliğe karşı suçluluk",
+     "aciklama": "Okul öncesinde oyun kurma ve plan girişimciliktir.",
+     "yanlisNeden": "Çalışkanlık okul çağıdır."
+    },
+    {
+     "id": "r4",
+     "olay": "Dokuz yaşındaki öğrenci, ödevlerini bitirip başarı kazanınca yeterli, başaramayınca değersiz hissediyor.",
+     "soru": "Erikson'a göre hangi evre?",
      "dogru": "Çalışkanlığa karşı aşağılık duygusu",
      "yanlis": "Kimlik kazanmaya karşı rol karmaşası",
      "dogruSolda": true,
-     "tabela": "Gelişim Kuramları",
-     "aciklama": "Okul çağı ile ergenlik evresi karıştırılır. Okul çağının çatışması çalışkanlığa karşı aşağılık duygusudur; kimlik ergenliktedir.",
-     "yanlisNeden": "Evre kaydırıldı: Ergenlik dönemidir."
-    }
-   ]
-  },
-  {
-   "id": "y2",
-   "ad": "2. Gelişim Kuramları (2)",
-   "alt": "Öğrenme Kuramları",
-   "varis": "Okul",
-   "duraklar": [
+     "tabela": "Çalışkanlığa karşı aşağılık",
+     "aciklama": "Okul çağında yeterlik duygusu çalışkanlık evresidir.",
+     "yanlisNeden": "Kimlik evresi ergenliktir."
+    },
     {
-     "id": "q17",
-     "olay": "Erikson'a göre ergenlik döneminde yaşanan psikososyal kriz hangisidir?",
-     "soru": "",
+     "id": "r5",
+     "olay": "On beş yaşındaki öğrenci, \"Ben kimim, ne olmak istiyorum?\" sorularıyla boğuşuyor.",
+     "soru": "Erikson'a göre hangi evre?",
      "dogru": "Kimlik kazanmaya karşı rol karmaşası",
-     "yanlis": "Çalışkanlığa karşı aşağılık duygusu",
+     "yanlis": "Yakınlığa karşı yalıtılmışlık",
      "dogruSolda": false,
-     "tabela": "Gelişim Kuramları",
-     "aciklama": "Okul çağı çalışkanlık-aşağılık, ergenlik kimlik-rol karmaşasıdır."
+     "tabela": "Kimlik kazanmaya karşı rol",
+     "aciklama": "Ergenlikte kimlik arayışı bu evredir.",
+     "yanlisNeden": "Yakınlık genç yetişkinliktedir.",
+     "anlat": [
+      "• **Kimlik kazanmaya karşı rol karmaşası** (ergenlik)\n• **Yakınlığa karşı yalıtılmışlık** (genç yetişkin)\n• **Üretkenliğe karşı durgunluk** (yetişkin)\n• **Benlik bütünlüğüne karşı umutsuzluk** (yaşlılık)"
+     ]
     },
     {
-     "id": "q06",
-     "olay": "Bir öğrenci, kırmızı ışıkta karşıya geçmemesi gerektiğini, çünkü kuralların toplumun düzeni için gerekli olduğunu ve herkesin kurallara uyması gerektiğini söylemektedir.",
-     "soru": "Kohlberg'e göre bu öğrencinin \"kanun ve düzen\" yönelimi aşağıdaki düzeylerden hangisinde yer alır?",
-     "dogru": "Geleneksel düzey",
-     "yanlis": "Gelenek öncesi düzey",
+     "id": "r6",
+     "olay": "Yirmi beş yaşındaki genç, yakın ve kalıcı bir ilişki kurmakta zorlanıyor, yalnız kalıyor.",
+     "soru": "Erikson'a göre hangi evre?",
+     "dogru": "Yakınlığa karşı yalıtılmışlık",
+     "yanlis": "Üretkenliğe karşı durgunluk",
      "dogruSolda": true,
-     "tabela": "Geleneksel düzey",
-     "aciklama": "Kurala uymak ilkesel ahlak sanılır. İyi çocuk ve kanun-düzen yönelimi geleneksel düzeydir; evrensel ahlak ilkeleri gelenek sonrasıdır.",
-     "yanlisNeden": "Bir düzey geri: Gelenek öncesi ceza ve ödüle göredir.",
-     "anlat": [
-      "**Gelişim Kuramları**\n\n• **Kohlberg – Ahlak gelişimi**: **Gelenek öncesi** (ceza-itaat, çıkar), **geleneksel** (iyi çocuk, kanun ve düzen), **gelenek sonrası** (sosyal sözleşme, evrensel ahlak ilkeleri)"
-     ]
+     "tabela": "Yakınlığa karşı",
+     "aciklama": "Genç yetişkinlikte yakın ilişki kurma bu evredir.",
+     "yanlisNeden": "Üretkenlik yetişkinliktedir."
     },
     {
-     "id": "q18",
-     "olay": "Bir öğrenci \"Kurallara uyarım, çünkü öğretmenim ve ailem beni iyi bir çocuk olarak görsün isterim.\" demektedir.",
-     "soru": "Kohlberg'e göre bu öğrencinin ahlak gelişimi düzeyi hangisidir?",
-     "dogru": "Geleneksel düzey",
-     "yanlis": "Gelenek öncesi düzey",
+     "id": "r7",
+     "olay": "Kırk beş yaşındaki öğretmen, gençlere bir şeyler bırakmak, onları yetiştirmek istiyor.",
+     "soru": "Erikson'a göre hangi evre?",
+     "dogru": "Üretkenliğe karşı durgunluk",
+     "yanlis": "Benlik bütünlüğüne karşı umutsuzluk",
      "dogruSolda": false,
-     "tabela": "Geleneksel düzey",
-     "aciklama": "\"İyi çocuk\" yönelimi geleneksel düzeydedir. Ceza-itaat ve çıkar gelenek öncesi düzeydir."
+     "tabela": "Üretkenliğe karşı durgunluk",
+     "aciklama": "Gelecek kuşağa katkı isteği üretkenlik evresidir.",
+     "yanlisNeden": "Benlik bütünlüğü yaşlılıktadır."
     },
     {
-     "id": "q05",
-     "olay": "Bir öğrenci, \"Bu matematik problemini çözebilirim\" diyerek zor bir göreve istekle başlamaktadır. Öğretmen, öğrencinin bir işi başarabileceğine ilişkin bu inancının onun çabasını ve başarısını artırdığını gözlemlemiştir.",
-     "soru": "Öz yeterlilik kavramı aşağıdaki kuramlardan hangisine aittir?",
-     "dogru": "Bandura'nın sosyal öğrenme kuramı",
-     "yanlis": "Rotter'ın denetim odağı kuramı",
-     "dogruSolda": false,
-     "tabela": "Öğrenme Kuramları",
-     "aciklama": "Öz yeterlilik motivasyon kuramlarıyla karıştırılır. Gözlem, model alma ve öz yeterlilik Bandura'ya aittir.",
-     "yanlisNeden": "Yakın kavram: Denetim odağı da benlik inancıdır; öz yeterlilikle en çok karışan kavramdır.",
-     "anlat": [
-      "**Öğrenme Kuramları**\n\n• **Davranışçı**: Öğrenme gözlenebilir davranış değişikliğidir. **Klasik koşullanma** (Pavlov), **edimsel koşullanma** (Skinner; pekiştirme ve ceza). Olumlu pekiştirme: hoşa giden uyaran ekleme; **olumsuz pekiştirme: hoşa gitmeyen uyaranı ortadan kaldırma** (ceza değildir!)\n• **Sosyal öğrenme (Bandura)**: **Gözlem ve model alma**; dikkat, hatırda tutma, davranışa dönüştürme, güdülenme. **Öz yeterlilik** kavramı"
-     ]
-    },
-    {
-     "id": "q13",
-     "olay": "Bir okulda teneffüs zilinin çalmasıyla öğrencilerin heyecanlanıp kıpırdanmaya başladığı gözlenmektedir. Başlangıçta nötr olan zil sesi, teneffüsle tekrar tekrar eşleştiği için bu tepkiyi doğurmaktadır.",
-     "soru": "Bu durum aşağıdaki öğrenme türlerinden hangisine örnektir?",
-     "dogru": "Klasik koşullanma",
-     "yanlis": "Edimsel koşullanma",
+     "id": "r8",
+     "olay": "Emekli öğretmen geçmişine bakıp \"Güzel bir hayat yaşadım\" diyor.",
+     "soru": "Erikson'a göre hangi evre?",
+     "dogru": "Benlik bütünlüğüne karşı umutsuzluk",
+     "yanlis": "Üretkenliğe karşı durgunluk",
      "dogruSolda": true,
-     "tabela": "Klasik koşullanma",
-     "aciklama": "Davranışçı kuramın iki koşullanması karıştırılır. Nötr bir uyaranın (zil) duygusal bir tepkiyle eşleşmesi Pavlov'un klasik koşullanmasıdır.",
-     "yanlisNeden": "İkiz kavram: Edimsel koşullanmada davranışın sonucu pekiştirilir."
-    },
-    {
-     "id": "q16",
-     "olay": "Bir öğretmen, \"Ödevini bitirirsen etüde kalmayacaksın\" diyerek öğrencinin ödev yapma davranışını artırmaya çalışıyor.",
-     "soru": "Öğretmenin kullandığı yöntem hangisidir?",
-     "dogru": "Olumsuz pekiştirme",
-     "yanlis": "Olumlu pekiştirme",
-     "dogruSolda": false,
-     "tabela": "Olumsuz pekiştirme",
-     "aciklama": "Hoşa gitmeyen uyaranı ortadan kaldırarak davranışı artırmak olumsuz pekiştirmedir; ceza değildir. Pekiştirme her zaman davranışı artırır."
-    },
-    {
-     "id": "q07",
-     "olay": "Bir öğretmen yeni bir konuya başlamadan önce öğrencilerin ön bilgilerini ortaya çıkarmakta, onların bu bilgiler üzerine yeni bilgiyi kendilerinin inşa etmesine olanak tanımakta ve bu süreçte rehberlik etmektedir.",
-     "soru": "Öğretmenin benimsediği yaklaşım hangisidir?",
-     "dogru": "Yapılandırmacı yaklaşım",
-     "yanlis": "Davranışçı yaklaşım",
-     "dogruSolda": false,
-     "tabela": "Yapılandırmacı yaklaşım",
-     "aciklama": "Davranışçılık gözlenebilir davranışa bakar. Öğrencinin bilgiyi kendisinin yapılandırması yapılandırmacılığın temel fikridir.",
-     "yanlisNeden": "Zıt yaklaşım: Davranışçılık gözlenebilir davranışa bakar.",
-     "anlat": [
-      "**Öğrenme Kuramları**\n\n• **Bilişsel**: Öğrenme zihinsel süreçlerdir; bilgi işleme kuramı (duyusal kayıt, kısa süreli bellek, uzun süreli bellek), **anlamlı öğrenme (Ausubel)**, **buluş yoluyla öğrenme (Bruner)**\n• **Yapılandırmacı**: Öğrenci bilgiyi **ön bilgileri üzerine kendisi yapılandırır**; bilişsel (Piaget) ve sosyal (Vygotsky) yapılandırmacılık"
-     ]
+     "tabela": "Benlik bütünlüğüne karşı",
+     "aciklama": "Yaşlılıkta hayatı anlamlı bulmak benlik bütünlüğüdür.",
+     "yanlisNeden": "Üretkenlik orta yetişkinliktir."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Öğrenme Kuramları",
-   "alt": "Freud: Psikoseksüel Gelişim ve Savunma Mekanizmaları, Bronfenbrenner: Ekolojik Sistemler Kuramı",
+   "id": "kohlberg",
+   "ad": "Kohlberg yolu",
+   "alt": "Üç düzey",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q12",
-     "olay": "Bir öğretmen, öğrencilere doğrudan kural vermek yerine onlara örnekler ve problemler sunmakta; öğrencilerin ilke ve genellemelere kendi keşifleriyle ulaşmalarını sağlamaktadır.",
-     "soru": "Bu \"buluş yoluyla öğrenme\" yaklaşımı aşağıdaki kuramcılardan hangisine aittir?",
-     "dogru": "Bruner",
-     "yanlis": "Pavlov",
+     "id": "h1",
+     "olay": "Çocuk, \"Yalan söylemem, çünkü yakalanırsam ceza alırım\" diyor.",
+     "soru": "Kohlberg'e göre hangi düzey?",
+     "dogru": "Gelenek öncesi (ceza-itaat)",
+     "yanlis": "Geleneksel",
      "dogruSolda": false,
-     "tabela": "Bruner",
-     "aciklama": "Ausubel de bilişsel yaklaşımda olduğu için karıştırılır. Ausubel anlamlı (sunuş yoluyla) öğrenmeyi, Bruner buluş yoluyla öğrenmeyi savunur.",
-     "yanlisNeden": "Yaklaşım karıştırıldı: Pavlov klasik koşullanmadır."
-    },
-    {
-     "id": "q03",
-     "olay": "Bir öğretmen, ödevlerini eksiksiz teslim eden öğrencilerin hafta sonu ödevini kaldırmış; bunun sonucunda öğrencilerin ödevlerini düzenli teslim etme davranışı artmıştır.",
-     "soru": "Hoşa gitmeyen bir uyaranın ortadan kaldırılarak davranışın artırılması hangisidir?",
-     "dogru": "Olumsuz pekiştirme",
-     "yanlis": "Olumlu pekiştirme",
-     "dogruSolda": false,
-     "tabela": "Olumsuz pekiştirme",
-     "aciklama": "\"Olumsuz\" sözcüğü cezayı çağrıştırır. Pekiştirme her zaman davranışı artırır; ceza ise azaltır.",
-     "yanlisNeden": "Uyaran türü değiştirildi: Olumlu pekiştirmede hoşa giden uyaran verilir.",
+     "tabela": "Gelenek öncesi (ceza-itaat)",
+     "aciklama": "Cezadan kaçmak gelenek öncesi düzeydir.",
+     "yanlisNeden": "Geleneksel düzeyde onay ve kural öne çıkar.",
      "anlat": [
-      "**Öğrenme Kuramları**\n\n• **Çoklu zekâ (Gardner)**: Sözel-dilsel, mantıksal-matematiksel, görsel-uzamsal, müziksel-ritmik, bedensel-kinestetik, kişiler arası, içsel, doğacı zekâ\n**Olumsuz pekiştirme ≠ ceza** **Olumsuz pekiştirme** davranışı **artırır** (hoş olmayan durumu ortadan kaldırarak: \"Ödevini bitirirsen etüt yapmayacaksın\"). **Ceza** davranışı **azaltır**."
+      "**Kohlberg, ahlak gelişimi:**\n• **Gelenek öncesi:** **ceza-itaat**, **çıkar** (ödül-ceza ve kendi yararı)\n• **Geleneksel:** **iyi çocuk**, **kanun ve düzen** (başkalarının onayı, kurallar)\n• **Gelenek sonrası:** **sosyal sözleşme**, **evrensel ahlak ilkeleri**"
      ]
     },
     {
-     "id": "q08",
-     "olay": "Bir öğrenci bitki ve hayvanları sınıflandırmaya, doğadaki canlıları gözlemlemeye ve doğal çevredeki örüntüleri fark etmeye özel bir ilgi ve yetenek göstermektedir.",
-     "soru": "Bu öğrencinin güçlü olduğu zekâ alanı, Gardner'ın çoklu zekâ kuramında yer alan aşağıdaki zekâ alanlarından hangisidir?",
-     "dogru": "Doğacı zekâ",
-     "yanlis": "Pratik zekâ",
+     "id": "h2",
+     "olay": "Çocuk, \"Arkadaşıma yardım ederim, o da bana yardım eder\" diyor.",
+     "soru": "Kohlberg'e göre hangi düzey?",
+     "dogru": "Gelenek öncesi (çıkar)",
+     "yanlis": "Gelenek sonrası",
      "dogruSolda": true,
-     "tabela": "Doğacı zekâ",
-     "aciklama": "Duygusal zekâ Goleman'ın kavramıdır. Gardner'ın sekiz zekâ alanından biri doğacı zekâdır.",
-     "yanlisNeden": "Kuramcı karıştırıldı: Pratik zekâ Sternberg'in üçlü kuramındadır."
+     "tabela": "Gelenek öncesi (çıkar)",
+     "aciklama": "Karşılıklı çıkar gelenek öncesidir.",
+     "yanlisNeden": "Gelenek sonrası evrensel ilkelerdir."
     },
     {
-     "id": "q22",
-     "olay": "Freud'a göre kişiliğin gerçeklik ilkesiyle çalışan ve dürtülerle vicdan arasında denge kuran öğesi hangisidir?",
+     "id": "h3",
+     "olay": "Öğrenci, \"Öğretmenim beni iyi çocuk sansın diye kurallara uyarım\" diyor.",
+     "soru": "Kohlberg'e göre hangi düzey?",
+     "dogru": "Geleneksel (iyi çocuk)",
+     "yanlis": "Gelenek öncesi",
+     "dogruSolda": false,
+     "tabela": "Geleneksel (iyi çocuk)",
+     "aciklama": "Başkasının onayını kazanmak geleneksel düzeydir.",
+     "yanlisNeden": "Gelenek öncesi ceza ve çıkardır."
+    },
+    {
+     "id": "h4",
+     "olay": "Öğrenci, \"Kurallar olmazsa toplum düzeni bozulur, o yüzden yasalara uyarım\" diyor.",
+     "soru": "Kohlberg'e göre hangi düzey?",
+     "dogru": "Geleneksel (kanun ve düzen)",
+     "yanlis": "Gelenek sonrası (sosyal sözleşme)",
+     "dogruSolda": true,
+     "tabela": "Geleneksel (kanun ve düzen)",
+     "aciklama": "Düzen için kurala uymak kanun ve düzen evresidir.",
+     "yanlisNeden": "Sosyal sözleşmede kurallar değiştirilebilir anlaşmalardır."
+    },
+    {
+     "id": "h5",
+     "olay": "Kişi, \"Yasalar insanların ortak anlaşmasıdır, haksızsa değiştirilmelidir\" diyor.",
+     "soru": "Kohlberg'e göre hangi düzey?",
+     "dogru": "Gelenek sonrası (sosyal sözleşme)",
+     "yanlis": "Geleneksel",
+     "dogruSolda": false,
+     "tabela": "Gelenek sonrası (sosyal",
+     "aciklama": "Yasayı değiştirilebilir sözleşme saymak gelenek sonrasıdır.",
+     "yanlisNeden": "Geleneksel düzeyde yasa sorgulanmaz."
+    },
+    {
+     "id": "h6",
+     "olay": "Kişi, yasalara aykırı olsa da insan onurunu her şeyin üstünde tutan ilkesine göre davranıyor.",
+     "soru": "Kohlberg'e göre hangi düzey?",
+     "dogru": "Gelenek sonrası (evrensel ahlak ilkeleri)",
+     "yanlis": "Geleneksel (kanun ve düzen)",
+     "dogruSolda": true,
+     "tabela": "Gelenek sonrası (evrensel",
+     "aciklama": "Evrensel vicdan ilkesi en üst düzeydir.",
+     "yanlisNeden": "Kanun ve düzen yasaya bağlılıktır."
+    }
+   ]
+  },
+  {
+   "id": "freud",
+   "ad": "Freud yolu",
+   "alt": "Kişilik, dönemler",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "f1",
+     "olay": "Çocuk, canı çektiği için arkadaşının çikolatasını hemen almak istiyor.",
+     "soru": "Freud'a göre kişiliğin hangi yapısı?",
+     "dogru": "İd (haz ilkesi)",
+     "yanlis": "Süperego",
+     "dogruSolda": false,
+     "tabela": "İd (haz ilkesi)",
+     "aciklama": "Anında haz isteği iddir.",
+     "yanlisNeden": "Süperego vicdandır.",
+     "anlat": [
+      "**Kişilik yapısı:**\n• **İd:** doğuştan dürtüler; **haz ilkesi**\n• **Ego:** **gerçeklik ilkesi**; id ile süperego arasında denge\n• **Süperego:** toplumun ve ailenin değerleri, **vicdan**; mükemmeliyet ilkesi"
+     ]
+    },
+    {
+     "id": "f2",
+     "olay": "Çocuğun içinden \"Başkasının malını almak ayıp\" diyen ses hangisidir?",
      "soru": "",
-     "dogru": "Ego",
+     "dogru": "Süperego (vicdan)",
+     "yanlis": "İd",
+     "dogruSolda": true,
+     "tabela": "Süperego (vicdan)",
+     "aciklama": "Vicdan süperegodur.",
+     "yanlisNeden": "İd haz ister."
+    },
+    {
+     "id": "f3",
+     "olay": "Çocuk, \"Şimdi alamam ama teneffüste kendi paramla alırım\" diyerek dengeyi buldu.",
+     "soru": "Freud'a göre hangi yapı?",
+     "dogru": "Ego (gerçeklik ilkesi)",
      "yanlis": "İd",
      "dogruSolda": false,
-     "tabela": "Ego",
-     "aciklama": "Ego gerçeklik ilkesiyle çalışır; id haz ilkesiyle, süperego vicdan ve değerlerle ilgilidir.",
-     "anlat": [
-      "**Freud: Psikoseksüel Gelişim ve Savunma Mekanizmaları**\n\n**Kişilik yapısı:**\n• **İd:** Doğuştan gelen, **haz ilkesiyle** çalışan ilkel dürtüler.\n• **Ego:** **Gerçeklik ilkesiyle** çalışır; id ile süperego arasında denge kurar.\n• **Süperego:** Toplumun ve ailenin değerlerinden oluşan **vicdan**; mükemmeliyet ilkesi.\n**Psikoseksüel gelişim dönemleri:**\n• **Oral**: Yaş: 0–1; Odak: Ağız; emme, ısırma\n• **Anal**: Yaş: 1–3; Odak: Tuvalet eğitimi"
-     ]
+     "tabela": "Ego (gerçeklik ilkesi)",
+     "aciklama": "Gerçeğe uygun çözüm bulmak egonun işidir.",
+     "yanlisNeden": "İd anında haz ister."
     },
     {
-     "id": "q19",
-     "olay": "Freud'un psikoseksüel gelişim kuramına göre ilkokul çağı (6-12 yaş) hangi döneme karşılık gelir?",
-     "soru": "",
-     "dogru": "Gizil (latent) dönem",
-     "yanlis": "Genital dönem",
+     "id": "f4",
+     "olay": "Bebek her şeyi ağzına götürüyor.",
+     "soru": "Freud'a göre hangi dönem?",
+     "dogru": "Oral",
+     "yanlis": "Anal",
      "dogruSolda": true,
-     "tabela": "Gizil (latent) dönem",
-     "aciklama": "Gizil dönemde dürtüler bastırılır; okul, arkadaşlık ve beceri kazanımı öne çıkar.",
-     "yanlisNeden": "Genital dönem ergenlikle başlar.",
+     "tabela": "Oral",
+     "aciklama": "0-1 yaş, ağız odaklı oral dönemdir.",
+     "yanlisNeden": "Anal dönem tuvalet eğitimidir.",
      "anlat": [
-      "**Freud: Psikoseksüel Gelişim ve Savunma Mekanizmaları**\n\n• **Fallik**: Yaş: 3–6; Odak: Cinsel kimlik, Oedipus/Elektra karmaşası, süperego oluşur\n• **Gizil (latent)**: Yaş: 6–12; Odak: Dürtüler bastırılır; **okul, arkadaşlık, beceri** öne çıkar\n• **Genital**: Yaş: 12+; Odak: Ergenlik ve yetişkin ilişkiler\n**Savunma mekanizmaları (kaygıyla başa çıkma yolları):**\n• **Bastırma:** Kaygı veren düşünceyi bilinçdışına itmek."
+      "**Psikoseksüel dönemler:**\n• **Oral (0-1):** ağız; emme, ısırma\n• **Anal (1-3):** tuvalet eğitimi\n• **Fallik (3-6):** cinsel kimlik, Oedipus ve Elektra karmaşası; **süperego oluşur**\n• **Gizil, latent (6-12):** dürtüler bastırılır; **okul, arkadaşlık, beceri** öne çıkar\n• **Genital (12+):** ergenlik ve yetişkin ilişkiler"
      ]
     },
     {
-     "id": "q20",
-     "olay": "Sınavda başarısız olan bir öğrencinin \"Sorular zaten müfredat dışıydı.\" diyerek durumunu açıklaması hangi savunma mekanizmasına örnektir?",
-     "soru": "",
-     "dogru": "Mantığa bürüme",
-     "yanlis": "Özdeşim kurma",
+     "id": "f5",
+     "olay": "İki yaşındaki çocuğun gelişiminde tuvalet eğitimi öne çıkıyor.",
+     "soru": "Freud'a göre hangi dönem?",
+     "dogru": "Anal",
+     "yanlis": "Fallik",
      "dogruSolda": false,
-     "tabela": "Mantığa bürüme",
-     "aciklama": "Başarısızlığa kabul edilebilir bir gerekçe bulmak mantığa bürümedir (rasyonalizasyon).",
-     "yanlisNeden": "Özdeşim kurma başkasının özelliklerini benimsemektir.",
+     "tabela": "Anal",
+     "aciklama": "1-3 yaş, tuvalet eğitimi anal dönemdir.",
+     "yanlisNeden": "Fallik dönem 3-6 yaştır."
+    },
+    {
+     "id": "f6",
+     "olay": "Freud'a göre süperego hangi dönemde oluşur?",
+     "soru": "",
+     "dogru": "Fallik",
+     "yanlis": "Genital",
+     "dogruSolda": true,
+     "tabela": "Fallik",
+     "aciklama": "Süperego fallik dönemde (3-6) oluşur.",
+     "yanlisNeden": "Genital dönem ergenliktir."
+    },
+    {
+     "id": "f7",
+     "olay": "Dokuz yaşındaki öğrencinin ilgisi okul, arkadaşlık ve beceri kazanmaya yönelmiş.",
+     "soru": "Freud'a göre hangi dönem?",
+     "dogru": "Gizil (latent)",
+     "yanlis": "Fallik",
+     "dogruSolda": false,
+     "tabela": "Gizil (latent)",
+     "aciklama": "6-12 yaş gizil dönemdir.",
+     "yanlisNeden": "Fallik dönem okul öncesidir."
+    },
+    {
+     "id": "f8",
+     "olay": "On dört yaşındaki gencin ergenlikle birlikte karşı cinse ilgisi başladı.",
+     "soru": "Freud'a göre hangi dönem?",
+     "dogru": "Genital",
+     "yanlis": "Gizil",
+     "dogruSolda": true,
+     "tabela": "Genital",
+     "aciklama": "12 yaş sonrası genital dönemdir.",
+     "yanlisNeden": "Gizil dönem 6-12 yaştır."
+    }
+   ]
+  },
+  {
+   "id": "savunma",
+   "ad": "Savunma mekanizmaları yolu",
+   "alt": "Yedi mekanizma",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "s1",
+     "olay": "Öğrenci, kaza anını hiç hatırlamıyor; düşünce bilincinden silinmiş gibi.",
+     "soru": "Hangi savunma mekanizması?",
+     "dogru": "Bastırma",
+     "yanlis": "Yansıtma",
+     "dogruSolda": true,
+     "tabela": "Bastırma",
+     "aciklama": "Kaygı veren anıyı bilinçdışına itmek bastırmadır.",
+     "yanlisNeden": "Yansıtma duyguyu başkasına yüklemektir.",
      "anlat": [
-      "**Freud: Psikoseksüel Gelişim ve Savunma Mekanizmaları**\n\n• **Yansıtma:** Kendi kabul edilemeyen duygusunu başkasına yüklemek (\"Öğretmen benden nefret ediyor\").\n• **Mantığa bürüme (rasyonalizasyon):** Başarısızlığa kabul edilebilir bir gerekçe bulmak (\"Sorular zaten müfredat dışıydı\").\n• **Yüceltme:** Kabul edilemeyen dürtüyü toplumca onaylanan bir etkinliğe yöneltmek (öfkeyi sporla boşaltmak)."
+      "• **Bastırma:** kaygı veren düşünceyi **bilinçdışına** itmek\n• **Yansıtma:** kendi kabul edilemeyen duygusunu **başkasına yüklemek** (\"Öğretmen benden nefret ediyor\")\n• **Mantığa bürüme:** başarısızlığa **kabul edilebilir gerekçe** bulmak (\"Sorular müfredat dışıydı\")\n• **Yüceltme:** kabul edilemeyen dürtüyü **toplumca onaylanan** etkinliğe yöneltmek (öfkeyi sporla boşaltmak)"
      ]
     },
     {
-     "id": "q21",
-     "olay": "Müdürüne kızan bir öğretmen bu öfkesini sınıftaki öğrencilere bağırarak boşaltmaktadır.",
-     "soru": "Bu durum hangi savunma mekanizmasıyla açıklanır?",
+     "id": "s2",
+     "olay": "Öğretmenini sevmeyen öğrenci, \"Öğretmen beni sevmiyor\" diyor.",
+     "soru": "Hangi savunma mekanizması?",
+     "dogru": "Yansıtma",
+     "yanlis": "Mantığa bürüme",
+     "dogruSolda": false,
+     "tabela": "Yansıtma",
+     "aciklama": "Kendi duygusunu karşıdakine yüklemek yansıtmadır.",
+     "yanlisNeden": "Mantığa bürüme bahane bulmaktır."
+    },
+    {
+     "id": "s3",
+     "olay": "Sınavda düşük alan öğrenci, \"Zaten sorular müfredat dışıydı\" diyor.",
+     "soru": "Hangi savunma mekanizması?",
+     "dogru": "Mantığa bürüme (rasyonalizasyon)",
+     "yanlis": "Bastırma",
+     "dogruSolda": true,
+     "tabela": "Mantığa bürüme",
+     "aciklama": "Başarısızlığa kabul edilebilir gerekçe bulmak mantığa bürümedir.",
+     "yanlisNeden": "Bastırma düşünceyi bilinçdışına itmektir."
+    },
+    {
+     "id": "s4",
+     "olay": "Saldırgan dürtüleri olan genç, boks sporuna başlayıp şampiyon oldu.",
+     "soru": "Hangi savunma mekanizması?",
+     "dogru": "Yüceltme",
+     "yanlis": "Yer değiştirme",
+     "dogruSolda": false,
+     "tabela": "Yüceltme",
+     "aciklama": "Dürtüyü toplumca onaylanan etkinliğe yöneltmek yüceltmedir.",
+     "yanlisNeden": "Yer değiştirme duyguyu zararsız hedefe boşaltmaktır."
+    },
+    {
+     "id": "s5",
+     "olay": "Müdürden azar işiten öğretmen, sınıfa girince öğrencilere bağırdı.",
+     "soru": "Hangi savunma mekanizması?",
      "dogru": "Yer değiştirme",
      "yanlis": "Yansıtma",
-     "dogruSolda": false,
+     "dogruSolda": true,
      "tabela": "Yer değiştirme",
-     "aciklama": "\"Öfkesini yansıttı\" günlük dilde yaygındır; duygunun asıl kaynağı yerine daha zararsız hedefe yöneltilmesi yer değiştirmedir.",
-     "yanlisNeden": "Kelime tuzağı: Yansıtma, kendi duygusunu başkasına yüklemektir.",
+     "aciklama": "Duyguyu asıl kaynak yerine zararsız hedefe boşaltmak yer değiştirmedir.",
+     "yanlisNeden": "Yansıtma duyguyu başkasına yüklemektir; \"yansıttı\" kelimesi tuzaktır.",
      "anlat": [
-      "**Freud: Psikoseksüel Gelişim ve Savunma Mekanizmaları**\n\n• **Yer değiştirme:** Duyguyu asıl kaynağı yerine daha zararsız bir hedefe yöneltmek (müdüre kızıp öğrenciye bağırmak).\n• **Gerileme:** Önceki bir gelişim dönemine özgü davranışa dönmek (kardeşi doğan çocuğun parmak emmesi).\n• **Karşıt tepki geliştirme:** Hissettiğinin tam tersi gibi davranmak."
+      "• **Yer değiştirme:** duyguyu asıl kaynağı yerine **daha zararsız bir hedefe** yöneltmek (müdüre kızıp öğrenciye bağırmak)\n• **Gerileme:** önceki gelişim dönemine özgü davranışa **dönmek** (kardeşi doğan çocuğun parmak emmesi)\n• **Karşıt tepki geliştirme:** hissettiğinin **tam tersi** gibi davranmak\n\n\"Kızgınlığını sınıfa yansıttı\" cümlesindeki \"yansıttı\" tuzaktır: duyguyu başka hedefe boşaltmak **yer değiştirmedir**."
      ]
     },
     {
-     "id": "q23",
-     "olay": "Bir öğretmen, öğrencisinin başarısını artırmak için aileyle düzenli görüşmeye başlamış, evde ve sınıfta ortak kurallar belirlenmiştir.",
-     "soru": "Bronfenbrenner'in ekolojik sistemler kuramına göre bu durum aşağıdaki sistemlerden hangisiyle ilgilidir?",
-     "dogru": "Mezosistem",
-     "yanlis": "Ekzosistem",
+     "id": "s6",
+     "olay": "Kardeşi doğan altı yaşındaki çocuk yeniden altını ıslatmaya başladı.",
+     "soru": "Hangi savunma mekanizması?",
+     "dogru": "Gerileme",
+     "yanlis": "Bastırma",
      "dogruSolda": false,
-     "tabela": "Mezosistem",
-     "aciklama": "Aile ve sınıf ayrı ayrı mikrosistemdir; bu yüzden mikrosistem seçilir. Soruda ikisi arasındaki ilişki anlatılıyor.",
-     "yanlisNeden": "Çocuk bu ortamların ikisinde de vardır.",
+     "tabela": "Gerileme",
+     "aciklama": "Önceki döneme özgü davranışa dönmek gerilemedir.",
+     "yanlisNeden": "Bastırma düşünceyi bilinçdışına itmektir."
+    },
+    {
+     "id": "s7",
+     "olay": "Arkadaşını kıskanan öğrenci, ona herkesten çok iltifat ediyor.",
+     "soru": "Hangi savunma mekanizması?",
+     "dogru": "Karşıt tepki geliştirme",
+     "yanlis": "Yüceltme",
+     "dogruSolda": true,
+     "tabela": "Karşıt tepki geliştirme",
+     "aciklama": "Hissettiğinin tersi gibi davranmak karşıt tepkidir.",
+     "yanlisNeden": "Yüceltme dürtüyü olumlu etkinliğe yöneltmektir."
+    }
+   ]
+  },
+  {
+   "id": "ekolojik",
+   "ad": "Bronfenbrenner yolu",
+   "alt": "Beş sistem",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "b1",
+     "olay": "Çocuğun sınıfı ve arkadaş grubu hangi sistemdir?",
+     "soru": "",
+     "dogru": "Mikrosistem",
+     "yanlis": "Mezosistem",
+     "dogruSolda": false,
+     "tabela": "Mikrosistem",
+     "aciklama": "Doğrudan içinde olduğu çevre mikrosistemdir.",
+     "yanlisNeden": "Mezosistem çevreler arası ilişkidir.",
      "anlat": [
-      "**Freud: Psikoseksüel Gelişim ve Savunma Mekanizmaları**\n\nSakın düşme: İlkokul çağı Freud'da **gizil (latent) dönem**dir; Erikson'da aynı yaşlar **çalışkanlığa karşı aşağılık duygusu**, Piaget'de **somut işlemler** dönemidir. \"Kızgınlığını sınıfa yansıttı\" cümlesindeki \"yansıtma\" kelimesi tuzaktır: duyguyu **başka hedefe boşaltmak yer değiştirme**dir.",
-      "**Bronfenbrenner: Ekolojik Sistemler Kuramı**\n\nÇocuk, iç içe geçmiş **çevre halkalarının** ortasında gelişir.\n• **Mikrosistem**: Ne demek?: Çocuğun **doğrudan** içinde olduğu çevre; Okuldan örnek: Aile, sınıf, arkadaş grubu\n• **Mezosistem**: Ne demek?: Mikrosistemler **arasındaki ilişki**; Okuldan örnek: Öğretmen ile ailenin görüşmesi\n• **Ekzosistem**: Ne demek?: Çocuğun **içinde olmadığı** ama etkilendiği çevre; Okuldan örnek: Annenin iş yerindeki vardiya değişikliği",
-      "**Bronfenbrenner: Ekolojik Sistemler Kuramı**\n\n• **Makrosistem**: Ne demek?: Kültür, değerler, kanunlar; Okuldan örnek: Eğitim politikası, gelenekler\n• **Kronosistem**: Ne demek?: **Zaman** içindeki değişimler; Okuldan örnek: Göç, boşanma, kardeşin doğumu\nSakın düşme: Okul-aile iş birliği mikrosistem değil, **mezosistemdir**; çünkü iki çevrenin arasındaki bağdır."
+      "**Bronfenbrenner, ekolojik sistemler:** çocuk iç içe çevre halkalarının ortasında gelişir.\n• **Mikrosistem:** çocuğun **doğrudan** içinde olduğu çevre (aile, sınıf, arkadaş grubu)\n• **Mezosistem:** mikrosistemler **arasındaki ilişki** (öğretmen ile ailenin görüşmesi)\n• **Ekzosistem:** çocuğun **içinde olmadığı** ama etkilendiği çevre (annenin iş yerindeki vardiya)\n• **Makrosistem:** **kültür, değerler, kanunlar** (eğitim politikası, gelenekler)\n• **Kronosistem:** **zaman** içindeki değişimler (göç, boşanma, kardeşin doğumu)"
      ]
+    },
+    {
+     "id": "b2",
+     "olay": "Öğretmen ile anne-babanın veli toplantısında görüşmesi hangi sistemdir?",
+     "soru": "",
+     "dogru": "Mezosistem",
+     "yanlis": "Mikrosistem",
+     "dogruSolda": true,
+     "tabela": "Mezosistem",
+     "aciklama": "İki mikrosistem arasındaki bağ mezosistemdir.",
+     "yanlisNeden": "Okul-aile iş birliği mikrosistem değildir."
+    },
+    {
+     "id": "b3",
+     "olay": "Babanın iş yerinde vardiyası değişti; çocuk babasını daha az görüyor.",
+     "soru": "Hangi sistem?",
+     "dogru": "Ekzosistem",
+     "yanlis": "Makrosistem",
+     "dogruSolda": false,
+     "tabela": "Ekzosistem",
+     "aciklama": "Çocuğun içinde olmadığı ama etkilendiği çevre ekzosistemdir.",
+     "yanlisNeden": "Makrosistem kültür ve kanunlardır."
+    },
+    {
+     "id": "b4",
+     "olay": "Ülkenin eğitim politikası ve toplumun gelenekleri hangi sistemdir?",
+     "soru": "",
+     "dogru": "Makrosistem",
+     "yanlis": "Ekzosistem",
+     "dogruSolda": true,
+     "tabela": "Makrosistem",
+     "aciklama": "Kültür, değer ve kanunlar makrosistemdir.",
+     "yanlisNeden": "Ekzosistem dolaylı etkileyen yakın çevredir."
+    },
+    {
+     "id": "b5",
+     "olay": "Ailenin başka şehre göç etmesi ve anne-babanın boşanması hangi sistemdir?",
+     "soru": "",
+     "dogru": "Kronosistem",
+     "yanlis": "Mikrosistem",
+     "dogruSolda": false,
+     "tabela": "Kronosistem",
+     "aciklama": "Zaman içindeki değişimler kronosistemdir.",
+     "yanlisNeden": "Mikrosistem doğrudan çevredir."
+    }
+   ]
+  },
+  {
+   "id": "ogrenme",
+   "ad": "Öğrenme kuramları yolu",
+   "alt": "Davranışçı, sosyal, bilişsel, yapılandırmacı",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "o1",
+     "olay": "Zil çalınca öğrenciler ders bitti diye heyecanlanmaya başladı.",
+     "soru": "Hangi öğrenme?",
+     "dogru": "Klasik koşullanma (Pavlov)",
+     "yanlis": "Edimsel koşullanma",
+     "dogruSolda": true,
+     "tabela": "Klasik koşullanma (Pavlov)",
+     "aciklama": "Nötr uyarana koşullu tepki klasik koşullanmadır.",
+     "yanlisNeden": "Edimsel koşullanma davranışın sonucuyla öğrenmedir.",
+     "anlat": [
+      "• **Davranışçı:** öğrenme **gözlenebilir davranış değişikliğidir**. **Klasik koşullanma (Pavlov)**, **edimsel koşullanma (Skinner**; pekiştirme ve ceza).\n• **Olumlu pekiştirme:** hoşa giden uyaran **eklemek**.\n• **Olumsuz pekiştirme:** hoşa gitmeyen uyaranı **kaldırmak**; davranışı **artırır**. **Ceza değildir!**\n• **Ceza:** davranışı **azaltır**."
+     ]
+    },
+    {
+     "id": "o2",
+     "olay": "Öğrenci, el kaldırıp söz aldığında övüldü; el kaldırma davranışı arttı.",
+     "soru": "Hangi öğrenme?",
+     "dogru": "Edimsel koşullanma (olumlu pekiştirme)",
+     "yanlis": "Klasik koşullanma",
+     "dogruSolda": false,
+     "tabela": "Edimsel koşullanma (olumlu",
+     "aciklama": "Davranışın ödülle artması edimsel koşullanmadır.",
+     "yanlisNeden": "Klasik koşullanmada uyaran-tepki eşleşmesi vardır."
+    },
+    {
+     "id": "o3",
+     "olay": "Öğretmen, \"Ödevini bitirirsen etüde kalmayacaksın\" dedi; öğrenci ödevi bitirdi.",
+     "soru": "Bu nedir?",
+     "dogru": "Olumsuz pekiştirme",
+     "yanlis": "Ceza",
+     "dogruSolda": true,
+     "tabela": "Olumsuz pekiştirme",
+     "aciklama": "Hoş olmayanı kaldırıp davranışı artırmak olumsuz pekiştirmedir.",
+     "yanlisNeden": "Ceza davranışı azaltır."
+    },
+    {
+     "id": "o4",
+     "olay": "Ceza ile olumsuz pekiştirme arasındaki fark hangisidir?",
+     "soru": "",
+     "dogru": "Ceza azaltır, olumsuz pekiştirme artırır",
+     "yanlis": "İkisi de davranışı azaltır",
+     "dogruSolda": false,
+     "tabela": "Ceza azaltır, olumsuz",
+     "aciklama": "Olumsuz pekiştirme davranışı artırır; ceza azaltır.",
+     "yanlisNeden": "Olumsuz pekiştirme ceza değildir."
+    },
+    {
+     "id": "o5",
+     "olay": "Öğrenci, abisinin saygılı davranışlarını izleyip aynısını yapmaya başladı.",
+     "soru": "Hangi kuram?",
+     "dogru": "Sosyal öğrenme (Bandura)",
+     "yanlis": "Klasik koşullanma",
+     "dogruSolda": true,
+     "tabela": "Sosyal öğrenme (Bandura)",
+     "aciklama": "Gözlem ve model alma sosyal öğrenmedir.",
+     "yanlisNeden": "Klasik koşullanma uyaran eşleşmesidir.",
+     "anlat": [
+      "• **Sosyal öğrenme (Bandura):** **gözlem ve model alma**. Süreç: **dikkat, hatırda tutma, davranışa dönüştürme, güdülenme**. **Öz yeterlilik**: kişinin başarabileceğine inancı.\n• **Bilişsel:** öğrenme zihinsel süreçlerdir. **Bilgi işleme**: duyusal kayıt → kısa süreli bellek → uzun süreli bellek. **Anlamlı öğrenme (Ausubel)**, **buluş yoluyla öğrenme (Bruner)**.\n• **Yapılandırmacı:** öğrenci bilgiyi **ön bilgileri üzerine kendisi yapılandırır**; bilişsel (Piaget) ve sosyal (Vygotsky)."
+     ]
+    },
+    {
+     "id": "o6",
+     "olay": "Öğrenci, \"Ben bu sınavı başarabilirim\" diye kendine inanıyor.",
+     "soru": "Bandura'nın hangi kavramı?",
+     "dogru": "Öz yeterlilik",
+     "yanlis": "Özümleme",
+     "dogruSolda": false,
+     "tabela": "Öz yeterlilik",
+     "aciklama": "Başarabileceğine inanç öz yeterliliktir.",
+     "yanlisNeden": "Özümleme Piaget'nin kavramıdır."
+    },
+    {
+     "id": "o7",
+     "olay": "Bandura'ya göre model almanın ilk aşaması hangisidir?",
+     "soru": "",
+     "dogru": "Dikkat",
+     "yanlis": "Güdülenme",
+     "dogruSolda": true,
+     "tabela": "Dikkat",
+     "aciklama": "Süreç dikkatle başlar: dikkat, hatırda tutma, davranışa dönüştürme, güdülenme.",
+     "yanlisNeden": "Güdülenme son aşamadır."
+    },
+    {
+     "id": "o8",
+     "olay": "Bilgi işleme kuramına göre bilginin sırası hangisidir?",
+     "soru": "",
+     "dogru": "Duyusal kayıt, kısa süreli, uzun süreli bellek",
+     "yanlis": "Uzun süreli, kısa süreli, duyusal kayıt",
+     "dogruSolda": false,
+     "tabela": "Duyusal kayıt, kısa süreli",
+     "aciklama": "Bilgi duyusal kayıttan kısa, sonra uzun süreli belleğe gider.",
+     "yanlisNeden": "Sıra tersten değildir."
+    },
+    {
+     "id": "o9",
+     "olay": "Öğrenci, yeni kavramı eski bilgilerinin üzerine kendisi kurarak öğrendi.",
+     "soru": "Hangi yaklaşım?",
+     "dogru": "Yapılandırmacı",
+     "yanlis": "Davranışçı",
+     "dogruSolda": true,
+     "tabela": "Yapılandırmacı",
+     "aciklama": "Bilgiyi ön bilgi üzerine kendisi kurmak yapılandırmacılıktır.",
+     "yanlisNeden": "Davranışçılık gözlenebilir davranış değişikliğidir."
+    }
+   ]
+  },
+  {
+   "id": "gardner",
+   "ad": "Çoklu zekâ yolu",
+   "alt": "Sekiz zekâ alanı",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "z1",
+     "olay": "Öğrenci şiir yazıyor, kitap okumayı ve tartışmayı çok seviyor.",
+     "soru": "Hangi zekâ?",
+     "dogru": "Sözel-dilsel",
+     "yanlis": "Kişiler arası",
+     "dogruSolda": false,
+     "tabela": "Sözel-dilsel",
+     "aciklama": "Kelimeler ve dil sözel-dilsel zekâdır.",
+     "yanlisNeden": "Kişiler arası zekâ başkalarını anlamaktır.",
+     "anlat": [
+      "**Gardner, çoklu zekâ:**\n• **Sözel-dilsel:** kelimeler, okuma, yazma\n• **Mantıksal-matematiksel:** sayı, akıl yürütme\n• **Görsel-uzamsal:** resim, şekil, harita\n• **Müziksel-ritmik:** ses, ritim, melodi\n• **Bedensel-kinestetik:** hareket, el becerisi\n• **Kişiler arası:** başkalarını anlama\n• **İçsel:** kendini tanıma\n• **Doğacı:** doğayı, canlıları sınıflama"
+     ]
+    },
+    {
+     "id": "z2",
+     "olay": "Öğrenci bulmacalarda, sayılarla ve neden-sonuç ilişkisinde çok başarılı.",
+     "soru": "Hangi zekâ?",
+     "dogru": "Mantıksal-matematiksel",
+     "yanlis": "Görsel-uzamsal",
+     "dogruSolda": true,
+     "tabela": "Mantıksal-matematiksel",
+     "aciklama": "Sayı ve akıl yürütme mantıksal-matematikseldir.",
+     "yanlisNeden": "Görsel-uzamsal şekil ve resimdir."
+    },
+    {
+     "id": "z3",
+     "olay": "Öğrenci haritayı kolay okuyor, üç boyutlu maket yapıyor, çok güzel çiziyor.",
+     "soru": "Hangi zekâ?",
+     "dogru": "Görsel-uzamsal",
+     "yanlis": "Bedensel-kinestetik",
+     "dogruSolda": false,
+     "tabela": "Görsel-uzamsal",
+     "aciklama": "Şekil, harita, çizim görsel-uzamsaldır.",
+     "yanlisNeden": "Bedensel zekâ hareket ve el becerisidir."
+    },
+    {
+     "id": "z4",
+     "olay": "Öğrenci bir şarkıyı bir kez dinleyince ritmini ve melodisini hemen çıkarıyor.",
+     "soru": "Hangi zekâ?",
+     "dogru": "Müziksel-ritmik",
+     "yanlis": "Sözel-dilsel",
+     "dogruSolda": true,
+     "tabela": "Müziksel-ritmik",
+     "aciklama": "Ses ve ritim müziksel zekâdır.",
+     "yanlisNeden": "Sözel zekâ kelimelerdir."
+    },
+    {
+     "id": "z5",
+     "olay": "Öğrenci, dans ederek ve dokunarak daha iyi öğreniyor; el işlerinde çok becerikli.",
+     "soru": "Hangi zekâ?",
+     "dogru": "Bedensel-kinestetik",
+     "yanlis": "Görsel-uzamsal",
+     "dogruSolda": false,
+     "tabela": "Bedensel-kinestetik",
+     "aciklama": "Hareket ve el becerisi bedensel-kinestetiktir.",
+     "yanlisNeden": "Görsel-uzamsal şekil ve çizimdir."
+    },
+    {
+     "id": "z6",
+     "olay": "Öğrenci arkadaşlarının duygularını hemen anlıyor, gruplarda arabuluculuk yapıyor.",
+     "soru": "Hangi zekâ?",
+     "dogru": "Kişiler arası",
+     "yanlis": "İçsel",
+     "dogruSolda": true,
+     "tabela": "Kişiler arası",
+     "aciklama": "Başkalarını anlamak kişiler arası zekâdır.",
+     "yanlisNeden": "İçsel zekâ kendini tanımaktır."
+    },
+    {
+     "id": "z7",
+     "olay": "Öğrenci, güçlü ve zayıf yanlarını iyi biliyor, günlük tutup kendini değerlendiriyor.",
+     "soru": "Hangi zekâ?",
+     "dogru": "İçsel",
+     "yanlis": "Kişiler arası",
+     "dogruSolda": false,
+     "tabela": "İçsel",
+     "aciklama": "Kendini tanımak içsel zekâdır.",
+     "yanlisNeden": "Kişiler arası zekâ başkalarını anlamaktır."
+    },
+    {
+     "id": "z8",
+     "olay": "Öğrenci bitkileri ve böcekleri tanıyıp türlerine göre ayırıyor.",
+     "soru": "Hangi zekâ?",
+     "dogru": "Doğacı",
+     "yanlis": "Mantıksal-matematiksel",
+     "dogruSolda": true,
+     "tabela": "Doğacı",
+     "aciklama": "Doğayı ve canlıları sınıflamak doğacı zekâdır.",
+     "yanlisNeden": "Mantıksal zekâ sayı ve akıl yürütmedir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Bebek, gözünün önünden kaldırılan topu aramaya başladı.",
+   "soru": "Piaget'ye göre hangi dönem?",
+   "dogru": "Duyusal-motor",
+   "yanlis": "İşlem öncesi",
+   "dogruSolda": true,
+   "tabela": "Duyusal-motor",
+   "aciklama": "Nesne sürekliliği duyusal-motor dönemde kazanılır.",
+   "yanlisNeden": "İşlem öncesi 2-7 yaştır."
+  },
+  {
+   "id": "e2",
+   "olay": "Oyuncak bebeğin canının yandığına inanan dört yaşındaki çocuk hangi dönemdedir?",
+   "soru": "",
+   "dogru": "İşlem öncesi",
+   "yanlis": "Somut işlemler",
+   "dogruSolda": false,
+   "tabela": "İşlem öncesi",
+   "aciklama": "Animizm işlem öncesi dönemdedir.",
+   "yanlisNeden": "Somut işlemlerde animizm görülmez."
+  },
+  {
+   "id": "e3",
+   "olay": "Öğrenci, aynı hamurdan yapılan top ile uzun şeridin aynı miktarda olduğunu biliyor.",
+   "soru": "Piaget'ye göre hangi kazanım?",
+   "dogru": "Korunum",
+   "yanlis": "Nesne sürekliliği",
+   "dogruSolda": true,
+   "tabela": "Korunum",
+   "aciklama": "Biçim değişse de miktarın aynılığı korunumdur.",
+   "yanlisNeden": "Nesne sürekliliği görmediği nesnenin varlığıdır."
+  },
+  {
+   "id": "e4",
+   "olay": "Lise öğrencisi soyut ve varsayımsal sorular üzerine akıl yürütüyor.",
+   "soru": "Piaget'ye göre hangi dönem?",
+   "dogru": "Soyut işlemler",
+   "yanlis": "Somut işlemler",
+   "dogruSolda": false,
+   "tabela": "Soyut işlemler",
+   "aciklama": "Hipotetik düşünme soyut işlemlerdir.",
+   "yanlisNeden": "Somut işlemler somut nesnelere dayanır."
+  },
+  {
+   "id": "e5",
+   "olay": "Çocuk, \"dört ayaklı her hayvan köpektir\" düşüncesini kedi görünce değiştirdi.",
+   "soru": "Piaget'ye göre bu nedir?",
+   "dogru": "Uyma",
+   "yanlis": "Özümleme",
+   "dogruSolda": true,
+   "tabela": "Uyma",
+   "aciklama": "Şemayı yeni bilgiye göre değiştirmek uymadır.",
+   "yanlisNeden": "Özümleme bilgiyi var olan şemaya katmaktır."
+  },
+  {
+   "id": "e6",
+   "olay": "Öğretmen, öğrencinin tek başına yapamadığı ama yardımla yapabildiği düzeyde etkinlik seçti.",
+   "soru": "Vygotsky'nin hangi kavramı?",
+   "dogru": "Yakınsal gelişim alanı",
+   "yanlis": "Somut işlemler",
+   "dogruSolda": false,
+   "tabela": "Yakınsal gelişim alanı",
+   "aciklama": "Yardımla yapılabilen alan yakınsal gelişim alanıdır.",
+   "yanlisNeden": "Somut işlemler Piaget'nin dönemidir."
+  },
+  {
+   "id": "e7",
+   "olay": "Öğretmen, matematik problemi için önce adım adım rehberlik etti, sonra yalnız ipucu verdi, sonra hiç yardım etmedi.",
+   "soru": "Vygotsky'nin hangi kavramı?",
+   "dogru": "İskele",
+   "yanlis": "Dengeleme",
+   "dogruSolda": true,
+   "tabela": "İskele",
+   "aciklama": "Geçici, giderek azalan destek iskeledir.",
+   "yanlisNeden": "Dengeleme Piaget'nin kavramıdır."
+  },
+  {
+   "id": "e8",
+   "olay": "Erikson'a göre ergenlik döneminin temel sorunu hangisidir?",
+   "soru": "",
+   "dogru": "Kimlik kazanmaya karşı rol karmaşası",
+   "yanlis": "Çalışkanlığa karşı aşağılık",
+   "dogruSolda": false,
+   "tabela": "Kimlik kazanmaya karşı rol",
+   "aciklama": "Ergenlikte kimlik arayışı vardır.",
+   "yanlisNeden": "Çalışkanlık okul çağıdır."
+  },
+  {
+   "id": "e9",
+   "olay": "Okul öncesi çocuk, oyun kurduğu için azarlanınca kendini suçlu hissetmeye başladı.",
+   "soru": "Erikson'a göre hangi evre?",
+   "dogru": "Girişimciliğe karşı suçluluk",
+   "yanlis": "Özerkliğe karşı utanç",
+   "dogruSolda": true,
+   "tabela": "Girişimciliğe karşı suçluluk",
+   "aciklama": "Girişimi engellenen okul öncesi çocukta suçluluk doğar.",
+   "yanlisNeden": "Özerklik 1-3 yaştır."
+  },
+  {
+   "id": "e10",
+   "olay": "Erikson'un evre sayısı kaçtır?",
+   "soru": "",
+   "dogru": "Sekiz",
+   "yanlis": "Beş",
+   "dogruSolda": true,
+   "tabela": "Sekiz",
+   "aciklama": "Erikson sekiz psikososyal evre tanımlar.",
+   "yanlisNeden": "Beş Freud'un dönem sayısıdır."
+  },
+  {
+   "id": "e11",
+   "olay": "Kohlberg'in ahlak gelişiminde kaç düzey vardır?",
+   "soru": "",
+   "dogru": "Üç",
+   "yanlis": "Dört",
+   "dogruSolda": false,
+   "tabela": "Üç",
+   "aciklama": "Gelenek öncesi, geleneksel, gelenek sonrası: üç düzey.",
+   "yanlisNeden": "Dört Piaget'nin dönem sayısıdır."
+  },
+  {
+   "id": "e12",
+   "olay": "Öğrenci, \"Öğretmen gördüğü için kopya çekmedim\" diyor.",
+   "soru": "Kohlberg'e göre hangi düzey?",
+   "dogru": "Gelenek öncesi",
+   "yanlis": "Gelenek sonrası",
+   "dogruSolda": true,
+   "tabela": "Gelenek öncesi",
+   "aciklama": "Ceza korkusuyla davranmak gelenek öncesidir.",
+   "yanlisNeden": "Gelenek sonrası evrensel ilkelerdir."
+  },
+  {
+   "id": "e13",
+   "olay": "Öğrenci, \"Okul kuralı böyle; kurala uymak gerekir\" diyor.",
+   "soru": "Kohlberg'e göre hangi düzey?",
+   "dogru": "Geleneksel",
+   "yanlis": "Gelenek öncesi",
+   "dogruSolda": false,
+   "tabela": "Geleneksel",
+   "aciklama": "Kurala ve düzene bağlılık gelenekseldir.",
+   "yanlisNeden": "Gelenek öncesi ceza ve çıkardır."
+  },
+  {
+   "id": "e14",
+   "olay": "Freud'a göre gerçeklik ilkesiyle çalışan yapı hangisidir?",
+   "soru": "",
+   "dogru": "Ego",
+   "yanlis": "İd",
+   "dogruSolda": true,
+   "tabela": "Ego",
+   "aciklama": "Ego gerçeklik ilkesiyle çalışır.",
+   "yanlisNeden": "İd haz ilkesiyle çalışır."
+  },
+  {
+   "id": "e15",
+   "olay": "Freud'a göre haz ilkesiyle çalışan yapı hangisidir?",
+   "soru": "",
+   "dogru": "İd",
+   "yanlis": "Süperego",
+   "dogruSolda": false,
+   "tabela": "İd",
+   "aciklama": "İd haz ilkesiyle çalışır.",
+   "yanlisNeden": "Süperego vicdandır."
+  },
+  {
+   "id": "e16",
+   "olay": "Freud'a göre Oedipus ve Elektra karmaşası hangi dönemdedir?",
+   "soru": "",
+   "dogru": "Fallik",
+   "yanlis": "Oral",
+   "dogruSolda": true,
+   "tabela": "Fallik",
+   "aciklama": "Fallik dönem 3-6 yaştır.",
+   "yanlisNeden": "Oral dönem 0-1 yaştır."
+  },
+  {
+   "id": "e17",
+   "olay": "Sınıfta başarısız olan öğrenci, \"Öğretmen zaten bize iyi anlatmadı\" diyerek kendini rahatlattı.",
+   "soru": "Hangi savunma mekanizması?",
+   "dogru": "Mantığa bürüme",
+   "yanlis": "Gerileme",
+   "dogruSolda": false,
+   "tabela": "Mantığa bürüme",
+   "aciklama": "Kabul edilebilir gerekçe bulmak mantığa bürümedir.",
+   "yanlisNeden": "Gerileme önceki döneme dönmektir."
+  },
+  {
+   "id": "e18",
+   "olay": "Babası tarafından kızılan çocuk, kardeşine vurdu.",
+   "soru": "Hangi savunma mekanizması?",
+   "dogru": "Yer değiştirme",
+   "yanlis": "Yansıtma",
+   "dogruSolda": true,
+   "tabela": "Yer değiştirme",
+   "aciklama": "Öfkeyi zararsız hedefe yöneltmek yer değiştirmedir.",
+   "yanlisNeden": "Yansıtma kendi duygusunu başkasına yüklemektir."
+  },
+  {
+   "id": "e19",
+   "olay": "Kopya çekmek isteyen öğrenci, \"Herkes kopya çekmek istiyor\" dedi.",
+   "soru": "Hangi savunma mekanizması?",
+   "dogru": "Yansıtma",
+   "yanlis": "Bastırma",
+   "dogruSolda": false,
+   "tabela": "Yansıtma",
+   "aciklama": "Kendi isteğini başkalarına yüklemek yansıtmadır.",
+   "yanlisNeden": "Bastırma düşünceyi bilinçdışına itmektir."
+  },
+  {
+   "id": "e20",
+   "olay": "Öğretmenine kızgın olan öğrenci, ona aşırı nazik ve sevecen davranıyor.",
+   "soru": "Hangi savunma mekanizması?",
+   "dogru": "Karşıt tepki geliştirme",
+   "yanlis": "Yüceltme",
+   "dogruSolda": false,
+   "tabela": "Karşıt tepki geliştirme",
+   "aciklama": "Hissettiğinin tersini göstermek karşıt tepkidir.",
+   "yanlisNeden": "Yüceltme dürtüyü olumlu etkinliğe yöneltmektir."
+  },
+  {
+   "id": "e21",
+   "olay": "Öğrenci, içindeki saldırganlığı resim yaparak sanata dönüştürdü.",
+   "soru": "Hangi savunma mekanizması?",
+   "dogru": "Yüceltme",
+   "yanlis": "Yer değiştirme",
+   "dogruSolda": true,
+   "tabela": "Yüceltme",
+   "aciklama": "Dürtüyü onaylanan etkinliğe yöneltmek yüceltmedir.",
+   "yanlisNeden": "Yer değiştirme duyguyu başka hedefe boşaltmaktır."
+  },
+  {
+   "id": "e22",
+   "olay": "Okul ile aile arasındaki iş birliği Bronfenbrenner'e göre hangi sistemdir?",
+   "soru": "",
+   "dogru": "Mezosistem",
+   "yanlis": "Mikrosistem",
+   "dogruSolda": false,
+   "tabela": "Mezosistem",
+   "aciklama": "İki mikrosistem arasındaki bağ mezosistemdir.",
+   "yanlisNeden": "Okul-aile iş birliği mikrosistem değildir."
+  },
+  {
+   "id": "e23",
+   "olay": "Annesinin iş yerinde sürekli fazla mesai olması çocuğu etkiliyor.",
+   "soru": "Bronfenbrenner'e göre hangi sistem?",
+   "dogru": "Ekzosistem",
+   "yanlis": "Mezosistem",
+   "dogruSolda": true,
+   "tabela": "Ekzosistem",
+   "aciklama": "Çocuğun içinde olmadığı ama etkilendiği çevre ekzosistemdir.",
+   "yanlisNeden": "Mezosistem çevreler arası bağdır."
+  },
+  {
+   "id": "e24",
+   "olay": "Kardeşinin doğması çocuğun hayatında zamanla büyük bir değişim yarattı.",
+   "soru": "Bronfenbrenner'e göre hangi sistem?",
+   "dogru": "Kronosistem",
+   "yanlis": "Makrosistem",
+   "dogruSolda": false,
+   "tabela": "Kronosistem",
+   "aciklama": "Zaman içindeki değişim kronosistemdir.",
+   "yanlisNeden": "Makrosistem kültür ve kanunlardır."
+  },
+  {
+   "id": "e25",
+   "olay": "Pavlov hangi öğrenme türüyle anılır?",
+   "soru": "",
+   "dogru": "Klasik koşullanma",
+   "yanlis": "Edimsel koşullanma",
+   "dogruSolda": true,
+   "tabela": "Klasik koşullanma",
+   "aciklama": "Pavlov klasik koşullanmadır.",
+   "yanlisNeden": "Edimsel koşullanma Skinner'ındır."
+  },
+  {
+   "id": "e26",
+   "olay": "Öğrenci, ödülle pekiştirilen davranışı daha sık yapar.",
+   "soru": "Bu hangi kuramcının görüşüdür?",
+   "dogru": "Skinner",
+   "yanlis": "Bandura",
+   "dogruSolda": false,
+   "tabela": "Skinner",
+   "aciklama": "Pekiştirmeyle davranış değişimi Skinner'ın edimsel koşullanmasıdır.",
+   "yanlisNeden": "Bandura gözlem ve model almadır."
+  },
+  {
+   "id": "e27",
+   "olay": "Öğrenci, örnek aldığı öğretmen gibi olmak için onun davranışlarını hatırında tutup uygulamaya başladı.",
+   "soru": "Bandura'ya göre hangi süreç?",
+   "dogru": "Hatırda tutma ve davranışa dönüştürme",
+   "yanlis": "Klasik koşullanma",
+   "dogruSolda": true,
+   "tabela": "Hatırda tutma ve davranışa",
+   "aciklama": "Model alma sürecinde hatırda tutma ve davranışa dönüştürme vardır.",
+   "yanlisNeden": "Klasik koşullanma uyaran eşleşmesidir."
+  },
+  {
+   "id": "e28",
+   "olay": "Anlamlı öğrenme kimin kavramıdır?",
+   "soru": "",
+   "dogru": "Ausubel",
+   "yanlis": "Bruner",
+   "dogruSolda": false,
+   "tabela": "Ausubel",
+   "aciklama": "Anlamlı öğrenme Ausubel'indir.",
+   "yanlisNeden": "Bruner buluş yoluyla öğrenmedir."
+  },
+  {
+   "id": "e29",
+   "olay": "Sosyal yapılandırmacılık kiminle anılır?",
+   "soru": "",
+   "dogru": "Vygotsky",
+   "yanlis": "Piaget",
+   "dogruSolda": true,
+   "tabela": "Vygotsky",
+   "aciklama": "Sosyal yapılandırmacılık Vygotsky'dir.",
+   "yanlisNeden": "Piaget bilişsel yapılandırmacılıktır."
+  },
+  {
+   "id": "e30",
+   "olay": "Çoklu zekâ kuramı kimindir?",
+   "soru": "",
+   "dogru": "Gardner",
+   "yanlis": "Goleman",
+   "dogruSolda": true,
+   "tabela": "Gardner",
+   "aciklama": "Çoklu zekâ Gardner'ındır.",
+   "yanlisNeden": "Goleman duygusal zekâdır."
+  },
+  {
+   "id": "e31",
+   "olay": "Öğrenci, sınıfa gelen yeni öğrencinin üzgün olduğunu hemen fark edip onunla arkadaş oldu.",
+   "soru": "Hangi zekâ?",
+   "dogru": "Kişiler arası",
+   "yanlis": "Doğacı",
+   "dogruSolda": false,
+   "tabela": "Kişiler arası",
+   "aciklama": "Başkasının duygusunu anlamak kişiler arası zekâdır.",
+   "yanlisNeden": "Doğacı zekâ doğayı sınıflamaktır."
+  },
+  {
+   "id": "e32",
+   "olay": "Öğrenci, okul bahçesindeki kuşları ve ağaçları türlerine göre ayırıp not etti.",
+   "soru": "Hangi zekâ?",
+   "dogru": "Doğacı",
+   "yanlis": "İçsel",
+   "dogruSolda": true,
+   "tabela": "Doğacı",
+   "aciklama": "Canlıları sınıflamak doğacı zekâdır.",
+   "yanlisNeden": "İçsel zekâ kendini tanımaktır."
+  }
+ ]
 }

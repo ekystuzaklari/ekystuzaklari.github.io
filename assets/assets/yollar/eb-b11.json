@@ -1,318 +1,827 @@
 {
  "konu": "eb-b11",
  "ad": "Rehberlik ve Psikolojik Danışma",
- "alt": "12 anlatım, 24 çatal.",
+ "alt": "Rehberlik: ilkeler, model, dokuz hizmet, örgütlenme, komisyon, bireyi tanıma.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Temel Kavramlar ve İlkeler",
-   "alt": "Rehberlik Hizmet Türleri",
+   "id": "kisa",
+   "ad": "Kısa yol: herkes için yardım",
+   "alt": "Rehberlik ve psikolojik danışma",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q22",
-     "olay": "Rehberlik hizmetlerinin çekirdeği olarak kabul edilen, uzman ile danışan arasında yüz yüze ve gizliliğe dayalı yardım ilişkisi hangisidir?",
+     "id": "k1",
+     "olay": "Rehberlik hizmetlerinin çekirdeği hangisidir?",
      "soru": "",
      "dogru": "Psikolojik danışma",
-     "yanlis": "Bireyi tanıma",
-     "dogruSolda": true,
-     "tabela": "Psikolojik danışma",
-     "aciklama": "Psikolojik danışma rehberlik hizmetlerinin çekirdeğidir.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Rehberlik, her öğrencinin kendini tanıyıp gelişmesi için verilen sistemli ve gönüllülüğe dayalı yardımdır.",
-      "**Temel Kavramlar ve İlkeler**\n\n• **Rehberlik:** Bireyin kendini anlaması, sorunlarını çözmesi, gerçekçi kararlar alması ve potansiyelini geliştirmesi için yapılan **sistemli ve profesyonel yardım** sürecidir.\n• **Psikolojik danışma:** Rehberlik hizmetlerinin **çekirdeğidir**; uzman ile danışan arasında **yüz yüze, gizliliğe dayalı** bir yardım ilişkisidir."
-     ]
-    },
-    {
-     "id": "q01",
-     "olay": "Bir okul müdürü, öğretmenler kurulunda okuldaki rehberlik hizmetlerinin temel ilkelerini açıklamaktadır.",
-     "soru": "Rehberlik hizmetleriyle ilgili hangisi doğrudur?",
-     "dogru": "Bütün öğrenciler içindir ve karar bireye aittir",
-     "yanlis": "Yalnız sorunu olan öğrenciler içindir",
-     "dogruSolda": true,
-     "tabela": "Temel Kavramlar ve İlkeler",
-     "aciklama": "Rehberlik bütün öğrenciler içindir, gönüllülüğe dayanır ve kararı birey kendisi verir.",
-     "yanlisNeden": "Yalnız sorunlu öğrencilere yönelik değildir.",
-     "anlat": [
-      "**Temel Kavramlar ve İlkeler**\n\n• **İlkeler:** Gönüllülük, **gizlilik**, bireye saygı, **herkes içindir** (yalnızca sorunlu öğrenciler için değil), süreklilik, iş birliği, bireyin kendi kararını vermesi.\n• **Gelişimsel (kapsamlı) rehberlik modeli:** Bütün öğrencilerin gelişimini hedefler; önleyici ve geliştirici niteliktedir. Alanları: **eğitsel, mesleki, kişisel-sosyal**."
-     ]
-    },
-    {
-     "id": "q02",
-     "olay": "Bir okulda rehberlik hizmetleri yalnızca sorun yaşayan öğrencilere değil, bütün öğrencilere yönelik olarak planlanmıştır. Programın amacı, öğrencilerin her yaş döneminde karşılaşacakları gelişim görevlerini başarıyla yerine getirmelerine yardım etmektir.",
-     "soru": "Bu okulda benimsenen rehberlik yaklaşımı hangisidir?",
-     "dogru": "Gelişimsel rehberlik",
-     "yanlis": "İyileştirici rehberlik",
+     "yanlis": "Bilgi verme",
      "dogruSolda": false,
-     "tabela": "Gelişimsel rehberlik",
-     "aciklama": "Gelişimsel rehberlik sorun beklemeden bütün öğrencilerin gelişimini destekler ve en çağdaş yaklaşımdır.",
-     "yanlisNeden": "İyileştirici rehberlik var olan sorunu gidermeye odaklanır."
+     "tabela": "Psikolojik danışma",
+     "aciklama": "Psikolojik danışma rehberliğin çekirdeğidir.",
+     "yanlisNeden": "Bilgi verme hizmetlerden biridir ama çekirdek değildir.",
+     "anlat": [
+      "**Rehberlik:** bireyin kendini anlaması, sorunlarını çözmesi, gerçekçi kararlar alması ve potansiyelini geliştirmesi için yapılan **sistemli ve profesyonel yardım**.\n\n**Psikolojik danışma:** rehberlik hizmetlerinin **çekirdeği**; uzman ile danışan arasında **yüz yüze, gizliliğe dayalı** yardım ilişkisi."
+     ]
     },
     {
-     "id": "q10",
-     "olay": "Bir öğrenci, rehber öğretmenle paylaştığı aile sorununun öğretmenler odasında konuşulduğunu öğrenmiş ve rehberlik servisine bir daha gitmek istememiştir.",
-     "soru": "Bu durumda aşağıdaki rehberlik ilkelerinden hangisi çiğnenmiştir?",
-     "dogru": "Gizlilik",
+     "id": "k2",
+     "olay": "Rehberlik nasıl bir yardımdır?",
+     "soru": "",
+     "dogru": "Sistemli ve profesyonel",
+     "yanlis": "Gelişigüzel ve ara sıra",
+     "dogruSolda": true,
+     "tabela": "Sistemli ve profesyonel",
+     "aciklama": "Rehberlik sistemli ve profesyonel yardımdır.",
+     "yanlisNeden": "Rastgele öğüt rehberlik değildir."
+    }
+   ]
+  },
+  {
+   "id": "ilke",
+   "ad": "İlkeler ve model yolu",
+   "alt": "Yedi ilke, gelişimsel model",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "i1",
+     "olay": "Müdür, rehber öğretmene \"Şu öğrenciyi zorla görüşmeye al\" dedi.",
+     "soru": "Hangi ilke çiğnenir?",
+     "dogru": "Gönüllülük",
      "yanlis": "Süreklilik",
+     "dogruSolda": false,
+     "tabela": "Gönüllülük",
+     "aciklama": "Danışma gönüllülüğe dayanır.",
+     "yanlisNeden": "Süreklilik hizmetin kesintisiz sürmesidir.",
+     "anlat": [
+      "**Rehberliğin ilkeleri:**\n• **Gönüllülük:** öğrenci zorla danışmaya alınmaz\n• **Gizlilik:** söylenenler korunur\n• **Bireye saygı**\n• **Herkes içindir:** yalnız sorunlu öğrenciler için değil\n• **Süreklilik:** bir defalık değil\n• **İş birliği:** öğretmen, veli, yönetim birlikte\n• **Bireyin kendi kararını vermesi:** kararı danışman değil öğrenci verir"
+     ]
+    },
+    {
+     "id": "i2",
+     "olay": "Rehber öğretmen, öğrencinin anlattıklarını öğretmenler odasında paylaştı.",
+     "soru": "Hangi ilke çiğnendi?",
+     "dogru": "Gizlilik",
+     "yanlis": "İş birliği",
      "dogruSolda": true,
      "tabela": "Gizlilik",
-     "aciklama": "Öğrencinin paylaştığı bilgilerin korunması gizlilik ilkesinin gereğidir.",
-     "yanlisNeden": "Süreklilik hizmetin kesintisiz olmasıdır."
+     "aciklama": "Danışmada söylenenler gizlidir.",
+     "yanlisNeden": "İş birliği bilgiyi yaymak demek değildir."
     },
     {
-     "id": "q17",
-     "olay": "Bir okul müdürü, rehberlik hizmetlerinin yalnızca sorun yaşayan öğrencilere yönelik olmadığını vurgulayarak okulun rehberlik programını yeniden düzenlemiştir.",
-     "soru": "Rehberlik hizmetleriyle ilgili hangisi doğrudur?",
-     "dogru": "Herkes içindir; gelişimsel ve önleyicidir",
-     "yanlis": "Herkes içindir; öğrenci adına karar verir",
-     "dogruSolda": true,
-     "tabela": "Temel Kavramlar ve İlkeler",
-     "aciklama": "Rehberlik yalnız sorunlu öğrenci için sanılır; herkes içindir, gelişimsel ve önleyicidir.",
-     "yanlisNeden": "Doğruya yanlış ekleme yapıldı: Rehberlik karar vermez; kararı birey verir."
+     "id": "i3",
+     "olay": "Okulda rehberlik servisine yalnız disiplin sorunu olan öğrenciler gönderiliyor.",
+     "soru": "Hangi ilke çiğneniyor?",
+     "dogru": "Herkes içindir",
+     "yanlis": "Gönüllülük",
+     "dogruSolda": false,
+     "tabela": "Herkes içindir",
+     "aciklama": "Rehberlik bütün öğrenciler içindir.",
+     "yanlisNeden": "Gönüllülük zorlamamaktır; burada sorun hizmetin daraltılmasıdır."
     },
     {
-     "id": "q21",
-     "olay": "I. Gönüllülük\nII. Gizlilik\nIII. Yalnız sorunlu öğrencilere yöneliklik\nIV. Bireyin kendi kararını vermesi",
-     "soru": "Yukarıdakilerden hangileri rehberliğin ilkeleri arasında yer alır?",
-     "dogru": "I, II ve IV",
-     "yanlis": "I, III ve IV",
+     "id": "i4",
+     "olay": "Rehber öğretmen, lise seçiminde \"Sen fen lisesine gideceksin\" diyerek kararı öğrenci yerine verdi.",
+     "soru": "Hangi ilke çiğnendi?",
+     "dogru": "Bireyin kendi kararını vermesi",
+     "yanlis": "Gizlilik",
      "dogruSolda": true,
-     "tabela": "Temel Kavramlar ve İlkeler",
-     "aciklama": "Rehberlik herkes içindir, yalnız sorunlu öğrencilere değil."
+     "tabela": "Bireyin kendi kararını",
+     "aciklama": "Kararı öğrenci verir; danışman yol gösterir.",
+     "yanlisNeden": "Gizlilik bilgilerin korunmasıdır."
     },
     {
-     "id": "q11",
-     "olay": "Bir lisede rehber öğretmen; on birinci sınıf öğrencileri için meslek tanıtım günleri düzenlemiş, farklı meslek temsilcilerini okula davet etmiş ve öğrencilerin ilgi ve yeteneklerine uygun meslekleri seçmelerine yardımcı olmuştur.",
-     "soru": "Bu çalışmalar aşağıdaki rehberlik alanlarından hangisine girer?",
-     "dogru": "Mesleki rehberlik",
-     "yanlis": "Eğitsel rehberlik",
+     "id": "i5",
+     "olay": "Rehberlik yalnız yıl başında bir kez yapılıp bırakıldı.",
+     "soru": "Hangi ilke çiğnendi?",
+     "dogru": "Süreklilik",
+     "yanlis": "Bireye saygı",
+     "dogruSolda": false,
+     "tabela": "Süreklilik",
+     "aciklama": "Rehberlik süreklidir.",
+     "yanlisNeden": "Bireye saygı öğrencinin değerini tanımaktır."
+    },
+    {
+     "id": "i6",
+     "olay": "Rehber öğretmen; sınıf öğretmeni, veli ve müdürle birlikte plan yaptı.",
+     "soru": "Hangi ilke?",
+     "dogru": "İş birliği",
+     "yanlis": "Gizlilik",
      "dogruSolda": true,
-     "tabela": "Mesleki rehberlik",
-     "aciklama": "Meslekleri tanıma, meslek seçimi ve kariyer planlama mesleki rehberliğin konusudur.",
-     "yanlisNeden": "Eğitsel rehberlik ders başarısı ve öğrenme ile ilgilidir.",
+     "tabela": "İş birliği",
+     "aciklama": "Paydaşlarla birlikte çalışmak iş birliğidir.",
+     "yanlisNeden": "Gizlilik bilgilerin korunmasıdır."
+    },
+    {
+     "id": "i7",
+     "olay": "Rehber öğretmen, öğrencinin farklı inancını ve görüşünü yargılamadan kabul etti.",
+     "soru": "Hangi ilke?",
+     "dogru": "Bireye saygı",
+     "yanlis": "Süreklilik",
+     "dogruSolda": false,
+     "tabela": "Bireye saygı",
+     "aciklama": "Öğrenciyi olduğu gibi kabul etmek bireye saygıdır.",
+     "yanlisNeden": "Süreklilik hizmetin kesintisizliğidir."
+    },
+    {
+     "id": "i8",
+     "olay": "Gelişimsel rehberlik modeli kimi hedefler?",
+     "soru": "",
+     "dogru": "Bütün öğrencileri",
+     "yanlis": "Yalnız sorunlu öğrencileri",
+     "dogruSolda": true,
+     "tabela": "Bütün öğrencileri",
+     "aciklama": "Gelişimsel model herkes içindir, önleyicidir.",
+     "yanlisNeden": "Yalnız sorunla uğraşmak eski, sorun odaklı anlayıştır.",
      "anlat": [
-      "**Rehberlik Hizmet Türleri**\n\n• **Bireyi tanıma**: Test ve test dışı tekniklerle öğrenciyi tanıma (gözlem, anket, sosyometri, otobiyografi)\n• **Bilgi verme**: Eğitim ve meslek olanakları hakkında bilgilendirme\n• **Psikolojik danışma**: Bireysel ve grupla psikolojik danışma; hizmetlerin çekirdeği\n• **Yöneltme ve yerleştirme**: Öğrencinin ilgi ve yeteneklerine uygun program, kulüp, okul seçimi\n• **İzleme**: Yöneltilen öğrencinin uyumunun takibi"
+      "**Gelişimsel (kapsamlı) rehberlik modeli:** **bütün öğrencilerin** gelişimini hedefler; **önleyici ve geliştiricidir**.\n\nAlanları: **eğitsel, mesleki, kişisel-sosyal**."
      ]
     },
     {
-     "id": "q13",
-     "olay": "Bir rehber öğretmen, ilgi ve yeteneklerine göre resim kursuna yerleştirdiği bir öğrencinin kursa uyumunu ve başarısını dönem boyunca takip etmiştir.",
-     "soru": "Rehber öğretmenin bu çalışması aşağıdaki rehberlik hizmetlerinden hangisidir?",
+     "id": "i9",
+     "olay": "Rehber öğretmen, öğrencilere verimli ders çalışma yolları öğretti.",
+     "soru": "Hangi rehberlik alanı?",
+     "dogru": "Eğitsel",
+     "yanlis": "Mesleki",
+     "dogruSolda": false,
+     "tabela": "Eğitsel",
+     "aciklama": "Öğrenme ve okul başarısı eğitsel alandır.",
+     "yanlisNeden": "Mesleki alan meslek seçimidir."
+    },
+    {
+     "id": "i10",
+     "olay": "Rehber öğretmen, öğrencilere meslekleri tanıtıp ilgilerine uygun meslek seçmelerine yardım etti.",
+     "soru": "Hangi rehberlik alanı?",
+     "dogru": "Mesleki",
+     "yanlis": "Kişisel-sosyal",
+     "dogruSolda": false,
+     "tabela": "Mesleki",
+     "aciklama": "Meslek seçimi mesleki alandır.",
+     "yanlisNeden": "Kişisel-sosyal alan duygu ve ilişkilerdir."
+    },
+    {
+     "id": "i11",
+     "olay": "Rehber öğretmen, arkadaşlarıyla anlaşamayan öğrenciye iletişim becerisi kazandırdı.",
+     "soru": "Hangi rehberlik alanı?",
+     "dogru": "Kişisel-sosyal",
+     "yanlis": "Eğitsel",
+     "dogruSolda": true,
+     "tabela": "Kişisel-sosyal",
+     "aciklama": "Duygu ve ilişkiler kişisel-sosyal alandır.",
+     "yanlisNeden": "Eğitsel alan ders ve öğrenmedir."
+    }
+   ]
+  },
+  {
+   "id": "hizmet",
+   "ad": "Hizmetler yolu",
+   "alt": "Dokuz hizmet",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "h1",
+     "olay": "Rehber öğretmen, öğrencilere üniversite bölümleri ve taban puanlar hakkında sunum yaptı.",
+     "soru": "Hangi hizmet?",
+     "dogru": "Bilgi verme",
+     "yanlis": "Yöneltme ve yerleştirme",
+     "dogruSolda": true,
+     "tabela": "Bilgi verme",
+     "aciklama": "Eğitim ve meslek olanaklarını anlatmak bilgi vermedir.",
+     "yanlisNeden": "Yöneltme kişiye uygun seçeneğe yönlendirmektir.",
+     "anlat": [
+      "• **Bireyi tanıma:** test ve test dışı tekniklerle öğrenciyi tanıma\n• **Bilgi verme:** eğitim ve meslek olanakları hakkında bilgilendirme\n• **Psikolojik danışma:** bireysel ve grupla; hizmetlerin çekirdeği\n• **Yöneltme ve yerleştirme:** ilgi ve yeteneğe uygun program, kulüp, okul seçimi\n• **İzleme:** yöneltilen öğrencinin **uyumunun takibi**"
+     ]
+    },
+    {
+     "id": "h2",
+     "olay": "Rehber öğretmen, resim yeteneği yüksek öğrenciyi resim kulübüne yönlendirdi.",
+     "soru": "Hangi hizmet?",
+     "dogru": "Yöneltme ve yerleştirme",
+     "yanlis": "İzleme",
+     "dogruSolda": false,
+     "tabela": "Yöneltme ve yerleştirme",
+     "aciklama": "Yeteneğe uygun kulübe yönlendirmek yöneltme ve yerleştirmedir.",
+     "yanlisNeden": "İzleme yönlendirilen öğrencinin takibidir."
+    },
+    {
+     "id": "h3",
+     "olay": "Rehber öğretmen, kulübe yönlendirdiği öğrencinin orada mutlu olup olmadığını takip etti.",
+     "soru": "Hangi hizmet?",
      "dogru": "İzleme",
-     "yanlis": "Sevk",
+     "yanlis": "Oryantasyon",
      "dogruSolda": true,
      "tabela": "İzleme",
-     "aciklama": "Yöneltme ve yerleştirmeden sonra öğrencinin durumunun takip edilmesi izleme hizmetidir.",
-     "yanlisNeden": "Sevk uzman kuruma yönlendirmedir."
-    }
-   ]
-  },
-  {
-   "id": "y2",
-   "ad": "2. Rehberlik Hizmet Türleri",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
+     "aciklama": "Yöneltilen öğrencinin uyumunu takip etmek izlemedir.",
+     "yanlisNeden": "Oryantasyon yeni ortama uyumdur."
+    },
     {
-     "id": "q14",
-     "olay": "Okul rehberlik hizmetleri; bireyi tanıma, bilgi verme, yerleştirme, izleme ve müşavirlik gibi birçok hizmetten oluşur. Bu hizmetlerden biri, diğerlerinin etrafında toplandığı ve rehberliğin çekirdeği kabul edilen hizmettir.",
-     "soru": "Rehberlik hizmetlerinin çekirdeği hangisidir?",
+     "id": "h4",
+     "olay": "Rehber öğretmen, sınav kaygısı yaşayan öğrenciyle odasında birebir, gizli görüşmeler yaptı.",
+     "soru": "Hangi hizmet?",
      "dogru": "Psikolojik danışma",
-     "yanlis": "Bireyi tanıma",
-     "dogruSolda": true,
+     "yanlis": "Müşavirlik",
+     "dogruSolda": false,
      "tabela": "Psikolojik danışma",
-     "aciklama": "Bireyi tanıma önemli bir hizmettir ama rehberliğin çekirdeği psikolojik danışmadır.",
-     "yanlisNeden": "Önemli ama çekirdek değil: Bireyi tanıma bütün hizmetlerin temelidir; bu yüzden seçilir."
+     "aciklama": "Uzman-danışan yüz yüze gizli ilişki psikolojik danışmadır.",
+     "yanlisNeden": "Müşavirlik öğretmen ve veliye danışmanlıktır."
     },
     {
-     "id": "q24",
-     "olay": "Rehberlikte öğrencilerin ilgi ve yeteneklerine uygun eğitim programlarına ve mesleklere yönelmesine yardım eden hizmet hangisidir?",
-     "soru": "",
-     "dogru": "Yöneltme ve yerleştirme",
-     "yanlis": "Krize müdahale",
+     "id": "h5",
+     "olay": "Rehber öğretmen, öğrencilerin ilgi ve yeteneklerini anlamak için anket ve gözlem yaptı.",
+     "soru": "Hangi hizmet?",
+     "dogru": "Bireyi tanıma",
+     "yanlis": "Bilgi verme",
      "dogruSolda": true,
-     "tabela": "Yöneltme ve yerleştirme",
-     "aciklama": "Yöneltme ve yerleştirme hizmeti öğrencinin ilgi ve yeteneklerine uygun program ve mesleklere yönelmesine yardım eder."
+     "tabela": "Bireyi tanıma",
+     "aciklama": "Öğrenciyi tanımaya yönelik teknikler bireyi tanımadır.",
+     "yanlisNeden": "Bilgi verme olanakları anlatmaktır."
     },
     {
-     "id": "q03",
-     "olay": "Bir öğrencide görülen öğrenme güçlüğünün okulun olanaklarıyla çözülemeyeceğini fark eden rehber öğretmen, gerekli incelemenin yapılması için öğrenciyi rehberlik ve araştırma merkezine yönlendirmiştir.",
-     "soru": "Rehber öğretmenin sunduğu bu hizmet hangisidir?",
-     "dogru": "Sevk",
+     "id": "h6",
+     "olay": "Okul, dokuzuncu sınıfa yeni başlayanlara ilk hafta okulu, kuralları ve öğretmenleri tanıttı.",
+     "soru": "Hangi hizmet?",
+     "dogru": "Oryantasyon",
      "yanlis": "İzleme",
      "dogruSolda": false,
-     "tabela": "Sevk",
-     "aciklama": "Okulda çözülemeyen durumların uzman kurum veya kişilere yönlendirilmesi sevk hizmetidir.",
-     "yanlisNeden": "İzleme yöneltilen öğrencinin takibidir.",
+     "tabela": "Oryantasyon",
+     "aciklama": "Yeni ortama uyum oryantasyondur.",
+     "yanlisNeden": "İzleme yönlendirmeden sonraki takiptir.",
      "anlat": [
-      "**Rehberlik Hizmet Türleri**\n\n• **Oryantasyon**: Yeni ortama uyum (okula yeni başlayanlar)\n• **Sevk**: Okulun sınırlarını aşan durumlarda öğrencinin **RAM** veya sağlık kuruluşuna yönlendirilmesi\n• **Müşavirlik (konsültasyon)**: Öğretmen, veli ve yöneticilere danışmanlık\n• **Önleme**: Sorunlar ortaya çıkmadan önlem alma (bağımlılık, zorbalık)"
+      "• **Oryantasyon:** **yeni ortama uyum** (okula yeni başlayanlar)\n• **Sevk:** okulun sınırlarını aşan durumda öğrencinin **RAM veya sağlık kuruluşuna** yönlendirilmesi\n• **Müşavirlik (konsültasyon):** **öğretmen, veli ve yöneticilere** danışmanlık\n• **Önleme:** sorun çıkmadan önlem (bağımlılık, zorbalık)"
      ]
     },
     {
-     "id": "q04",
-     "olay": "Bir sınıf öğretmeni, sınıfındaki çekingen bir öğrenciye nasıl yaklaşması gerektiği konusunda okulun rehber öğretmeninden görüş almıştır. Rehber öğretmen öğrenciyle doğrudan çalışmamış, sınıf öğretmenine yol göstermiştir.",
-     "soru": "Rehber öğretmenin sunduğu bu hizmet hangisidir?",
-     "dogru": "Müşavirlik (konsültasyon)",
-     "yanlis": "Bireyi tanıma",
-     "dogruSolda": false,
-     "tabela": "Müşavirlik (konsültasyon)",
-     "aciklama": "Öğretmen, veli ve yöneticilere danışmanlık yapılması müşavirlik (konsültasyon) hizmetidir.",
-     "yanlisNeden": "Bireyi tanıma test ve test dışı tekniklerle öğrenciyi tanımaktır."
-    },
-    {
-     "id": "q05",
-     "olay": "Bir ortaokulda öğretim yılının ilk haftasında beşinci sınıf öğrencilerine okul binası, okul kuralları, öğretmenler ve okulun çevresi tanıtılmıştır.",
-     "soru": "Öğrencilerin okula uyumunu sağlamaya yönelik bu rehberlik hizmeti hangisidir?",
-     "dogru": "Oryantasyon (uyum)",
-     "yanlis": "Psikolojik danışma",
-     "dogruSolda": false,
-     "tabela": "Oryantasyon (uyum)",
-     "aciklama": "Oryantasyon hizmeti yeni öğrencilerin okula ve çevreye uyum sağlamasına yöneliktir.",
-     "yanlisNeden": "Psikolojik danışma yüz yüze yardım ilişkisidir."
-    },
-    {
-     "id": "q15",
-     "olay": "Bir rehber öğretmen, derslerde sürekli dikkati dağılan bir öğrenciyle ilgili sınıf öğretmenine nasıl davranması gerektiği konusunda önerilerde bulunmuştur.",
-     "soru": "Rehber öğretmenin sunduğu bu hizmet hangisidir?",
-     "dogru": "Müşavirlik (konsültasyon)",
-     "yanlis": "Psikolojik danışma",
-     "dogruSolda": false,
-     "tabela": "Müşavirlik (konsültasyon)",
-     "aciklama": "Psikolojik danışma doğrudan öğrenciyle yapılır; öğretmen ya da veliye yapılan danışmanlık müşavirliktir.",
-     "yanlisNeden": "Kişi karıştırıldı: Psikolojik danışma doğrudan öğrenciyle yapılır."
-    },
-    {
-     "id": "q16",
-     "olay": "Bir öğrencide görülen ciddi duygusal sorunun okulun olanaklarını aştığını belirleyen rehber öğretmen, veliyle de görüşerek öğrenciyi rehberlik ve araştırma merkezine yönlendirmiştir.",
-     "soru": "Bu hizmet hangisidir?",
+     "id": "h7",
+     "olay": "Okulun çözemeyeceği ağır bir psikolojik durum için öğrenci RAM'a yönlendirildi.",
+     "soru": "Hangi hizmet?",
      "dogru": "Sevk",
-     "yanlis": "İzleme",
+     "yanlis": "Yöneltme",
      "dogruSolda": true,
      "tabela": "Sevk",
-     "aciklama": "Yöneltme öğrenciyi yeteneğine uygun programa yönlendirmektir; okulu aşan durumda başka kuruma göndermek sevktir.",
-     "yanlisNeden": "Diğer hizmet: İzleme sonrasını takip etmektir."
+     "aciklama": "Okulun sınırını aşan durumda RAM'a göndermek sevktir.",
+     "yanlisNeden": "Yöneltme ilgiye uygun program seçimidir."
     },
     {
-     "id": "q20",
-     "olay": "Okulun sınırlarını aşan bir durum nedeniyle öğrenci Rehberlik ve Araştırma Merkezi'ne yönlendiriliyor.",
-     "soru": "Bu rehberlik hizmeti hangisidir?",
-     "dogru": "Sevk",
-     "yanlis": "İzleme",
+     "id": "h8",
+     "olay": "Rehber öğretmen, öğrencisiyle iletişim kuramayan öğretmene nasıl davranacağı konusunda danışmanlık yaptı.",
+     "soru": "Hangi hizmet?",
+     "dogru": "Müşavirlik (konsültasyon)",
+     "yanlis": "Psikolojik danışma",
      "dogruSolda": false,
-     "tabela": "Sevk",
-     "aciklama": "Okulu aşan durumda RAM ya da sağlık kuruluşuna yönlendirme sevktir. Müşavirlik öğretmen ve veliye danışmanlıktır."
+     "tabela": "Müşavirlik (konsültasyon)",
+     "aciklama": "Öğretmen ve veliye danışmanlık müşavirliktir.",
+     "yanlisNeden": "Psikolojik danışma öğrenciyle yapılır."
+    },
+    {
+     "id": "h9",
+     "olay": "Okul, hiçbir olay yaşanmadan önce bütün sınıflara zorbalıkla ilgili eğitim verdi.",
+     "soru": "Hangi hizmet?",
+     "dogru": "Önleme",
+     "yanlis": "Sevk",
+     "dogruSolda": true,
+     "tabela": "Önleme",
+     "aciklama": "Sorun çıkmadan önlem almak önlemedir.",
+     "yanlisNeden": "Sevk sorun sonrası başka kuruma göndermektir."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Okulda Rehberlik Örgütlenmesi",
-   "alt": "Rehberlik ve Psikolojik Danışma Hizmetleri Yürütme Komisyonu, Bireyi tanıma teknikleri ve sosyogram",
+   "id": "orgut",
+   "ad": "Örgütlenme yolu",
+   "alt": "Servis, sınıf rehber öğretmeni, RAM, müdür, komisyon",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q07",
-     "olay": "Bir sınıf öğretmeni, öğrencilerinden \"Proje ödevini kimlerle birlikte yapmak istersiniz?\" sorusuna yanıt olarak üç arkadaşının adını sırayla yazmalarını istemiş; elde ettiği verilerle sınıftaki arkadaşlık ilişkilerini ve öğrencilerin kabul edilme durumunu belirlemiştir.",
-     "soru": "Öğretmenin kullandığı teknik hangisidir?",
-     "dogru": "Sosyometri",
-     "yanlis": "Otobiyografi",
+     "id": "o1",
+     "olay": "Sınıf düzeyindeki rehberlik etkinliklerinden kim sorumludur?",
+     "soru": "",
+     "dogru": "Sınıf rehber öğretmeni",
+     "yanlis": "RAM",
      "dogruSolda": false,
-     "tabela": "Sosyometri",
-     "aciklama": "Sosyometri grup içi ilişkileri ve kabul edilme durumunu gösterir; sonuçlar sosyogramla çizilir.",
-     "yanlisNeden": "Otobiyografi öğrencinin kendi hayatını yazmasıdır.",
+     "tabela": "Sınıf rehber öğretmeni",
+     "aciklama": "Sınıf düzeyi sınıf rehber öğretmenindir.",
+     "yanlisNeden": "RAM ilçe düzeyindedir.",
      "anlat": [
-      "**Okulda Rehberlik Örgütlenmesi**\n\n• Okulda rehberlik hizmetleri **okul rehberlik ve psikolojik danışma servisi** tarafından yürütülür; **sınıf rehber öğretmeni** sınıf düzeyindeki rehberlik etkinliklerinden sorumludur.\n• İlçe düzeyinde **Rehberlik ve Araştırma Merkezi (RAM)**; özel eğitim değerlendirmesi ve tanılama, okullara destek.",
-      "**Okulda Rehberlik Örgütlenmesi**\n\n• **Okul müdürü**, rehberlik hizmetlerinin planlanması ve yürütülmesinden **sorumlu** yöneticidir; rehberlik programının uygulanmasını destekler.",
-      "**Okulda Rehberlik Örgütlenmesi**\n\n**Bireyi tanıma teknikleri** **Sosyometri:** Sınıf içi sosyal ilişkileri (yıldız, dışlanan, ihmal edilen öğrenci) belirler. **Kimdir bu (Bu kim?) tekniği:** Akranların birbirini belirli özelliklere göre tanımlaması. **Vaka (olay) incelemesi:** Bir öğrencinin bütün yönleriyle ayrıntılı incelenmesi. **Anekdot kaydı:** Gözlenen önemli bir davranışın yorum katılmadan yazılması."
+      "• Okulda rehberliği **okul rehberlik ve psikolojik danışma servisi** yürütür.\n• **Sınıf rehber öğretmeni** sınıf düzeyindeki rehberlik etkinliklerinden sorumludur.\n• **RAM (Rehberlik ve Araştırma Merkezi):** ilçe düzeyinde; özel eğitim değerlendirmesi ve tanılama, okullara destek.\n• **Okul müdürü** rehberlik hizmetlerinin **planlanması ve yürütülmesinden sorumlu** yöneticidir."
      ]
     },
     {
-     "id": "q09",
-     "olay": "Bir öğretmen öğrencilerine \"Sınıfta en yardımsever kimdir?\", \"Sınıfta en çok kim espri yapar?\" gibi özellikler vermiş ve bu özelliklere uyan arkadaşlarının adlarını yazmalarını istemiştir.",
-     "soru": "Öğretmenin kullandığı teknik hangisidir?",
-     "dogru": "Kimdir bu?",
+     "id": "o2",
+     "olay": "Özel eğitim değerlendirmesi ve tanılama hangi kurumun işidir?",
+     "soru": "",
+     "dogru": "RAM",
+     "yanlis": "Okul rehberlik servisi",
+     "dogruSolda": true,
+     "tabela": "RAM",
+     "aciklama": "Tanılama ve özel eğitim değerlendirmesi RAM'ındır.",
+     "yanlisNeden": "Okul servisi okul içi hizmetleri yürütür."
+    },
+    {
+     "id": "o3",
+     "olay": "Okulda rehberlik hizmetlerinin planlanması ve yürütülmesinden sorumlu yönetici kimdir?",
+     "soru": "",
+     "dogru": "Okul müdürü",
+     "yanlis": "Sınıf rehber öğretmeni",
+     "dogruSolda": false,
+     "tabela": "Okul müdürü",
+     "aciklama": "Okul müdürü rehberlik hizmetlerinden sorumlu yöneticidir.",
+     "yanlisNeden": "Sınıf rehber öğretmeni yalnız kendi sınıfından sorumludur."
+    },
+    {
+     "id": "o4",
+     "olay": "Okulda rehberlik hizmetlerini yürüten birim hangisidir?",
+     "soru": "",
+     "dogru": "Okul rehberlik ve psikolojik danışma servisi",
+     "yanlis": "İlçe millî eğitim müdürlüğü",
+     "dogruSolda": true,
+     "tabela": "Okul rehberlik",
+     "aciklama": "Okul içinde hizmeti servis yürütür.",
+     "yanlisNeden": "İlçe müdürlüğü okul içi hizmeti yürütmez."
+    },
+    {
+     "id": "o5",
+     "olay": "RPD Hizmetleri Yürütme Komisyonuna kim başkanlık eder?",
+     "soru": "",
+     "dogru": "Okul müdürü",
+     "yanlis": "Rehber öğretmen",
+     "dogruSolda": false,
+     "tabela": "Okul müdürü",
+     "aciklama": "Komisyon okul müdürünün başkanlığında toplanır.",
+     "yanlisNeden": "Rehber öğretmen üyedir, başkan değildir.",
+     "anlat": [
+      "**RPD Hizmetleri Yürütme Komisyonu** (RPD Hizmetleri Yönetmeliği md. 45, 2020):\n• **Okul müdürünün başkanlığında** toplanır.\n• Üyeler: **müdür yardımcıları**, **psikolojik danışmanlar (rehber öğretmenler)**, sınıf rehber öğretmenlerinden temsilciler, **okul-aile birliği temsilcisi**.\n• **Yılda en az üç kez** toplanır: **birinci ve ikinci dönemin başladığı ilk ay** ile **ders yılının bittiği son ay**."
+     ]
+    },
+    {
+     "id": "o6",
+     "olay": "RPD Hizmetleri Yürütme Komisyonu yılda en az kaç kez toplanır?",
+     "soru": "",
+     "dogru": "Üç",
+     "yanlis": "İki",
+     "dogruSolda": true,
+     "tabela": "Üç",
+     "aciklama": "Yılda en az üç kez toplanır.",
+     "yanlisNeden": "İki kez değil; iki dönem başı ve yıl sonu olmak üzere üçtür."
+    },
+    {
+     "id": "o7",
+     "olay": "Komisyonun toplantı zamanları hangisidir?",
+     "soru": "",
+     "dogru": "İki dönemin ilk ayı ve ders yılının son ayı",
+     "yanlis": "Her ayın ilk haftası",
+     "dogruSolda": false,
+     "tabela": "İki dönemin ilk ayı ve ders",
+     "aciklama": "Birinci ve ikinci dönemin başladığı ilk ay ile ders yılının son ayı.",
+     "yanlisNeden": "Aylık toplantı yönetmelikte yoktur."
+    },
+    {
+     "id": "o8",
+     "olay": "Komisyonun üyeleri arasında hangisi yer alır?",
+     "soru": "",
+     "dogru": "Okul-aile birliği temsilcisi",
+     "yanlis": "İlçe millî eğitim müdürü",
+     "dogruSolda": true,
+     "tabela": "Okul-aile birliği temsilcisi",
+     "aciklama": "Okul-aile birliği temsilcisi komisyon üyesidir.",
+     "yanlisNeden": "İlçe müdürü komisyonda yer almaz."
+    }
+   ]
+  },
+  {
+   "id": "tanima",
+   "ad": "Bireyi tanıma yolu",
+   "alt": "Test, test dışı, sosyogram",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "t1",
+     "olay": "Hangisi test tekniğidir?",
+     "soru": "",
+     "dogru": "Yetenek testi",
+     "yanlis": "Otobiyografi",
+     "dogruSolda": true,
+     "tabela": "Yetenek testi",
+     "aciklama": "Zekâ, yetenek, başarı testi ve kişilik envanteri test teknikleridir.",
+     "yanlisNeden": "Otobiyografi test dışı tekniktir.",
+     "anlat": [
+      "**Test teknikleri:** **zekâ, yetenek, başarı testleri, kişilik envanterleri**.\n\n**Test dışı teknikler:** gözlem, anekdot kaydı, görüşme, anket, otobiyografi, sosyometri, \"kimdir bu?\", vaka incelemesi, problem tarama listesi."
+     ]
+    },
+    {
+     "id": "t2",
+     "olay": "Öğrenci, kendi hayat hikâyesini yazdı.",
+     "soru": "Hangi teknik?",
+     "dogru": "Otobiyografi (test dışı)",
+     "yanlis": "Kişilik envanteri (test)",
+     "dogruSolda": false,
+     "tabela": "Otobiyografi (test dışı)",
+     "aciklama": "Kendi hayat hikâyesi otobiyografidir.",
+     "yanlisNeden": "Kişilik envanteri standart bir testtir."
+    },
+    {
+     "id": "t3",
+     "olay": "Öğrenciye bir liste verildi; o da yaşadığı sorunları listeden işaretledi.",
+     "soru": "Hangi teknik?",
+     "dogru": "Problem tarama listesi",
+     "yanlis": "Sosyometri",
+     "dogruSolda": true,
+     "tabela": "Problem tarama listesi",
+     "aciklama": "Sorunları listeden işaretlemek problem tarama listesidir.",
+     "yanlisNeden": "Sosyometri sınıf içi sosyal ilişkileri gösterir."
+    },
+    {
+     "id": "t4",
+     "olay": "Öğrencilere \"Sınıfta en yardımsever kim?\", \"En çok kim güldürür?\" diye soruldu.",
+     "soru": "Hangi teknik?",
+     "dogru": "Kimdir bu (Bu kim?)",
      "yanlis": "Sosyometri",
      "dogruSolda": false,
-     "tabela": "Kimdir bu?",
-     "aciklama": "Belirli özelliklere uyan arkadaşların adını yazdırma tekniği \"kimdir bu?\" tekniğidir.",
-     "yanlisNeden": "Sosyometri tercih edilen arkadaşları belirler."
+     "tabela": "Kimdir bu (Bu kim?)",
+     "aciklama": "Akranların özelliklere göre birbirini tanımlaması \"kimdir bu?\" tekniğidir.",
+     "yanlisNeden": "Sosyometri \"kiminle oturmak istersin\" gibi seçimlerle ilişki ağı çıkarır.",
+     "anlat": [
+      "• **Sosyometri:** sınıf içi sosyal ilişkileri (yıldız, dışlanan, ihmal edilen) belirler.\n• **Kimdir bu (Bu kim?):** akranlar birbirini **belirli özelliklere göre** tanımlar.\n• **Vaka (olay) incelemesi:** bir öğrencinin **bütün yönleriyle ayrıntılı** incelenmesi.\n• **Anekdot kaydı:** gözlenen önemli bir davranışın **yorum katılmadan** yazılması."
+     ]
     },
     {
-     "id": "q12",
-     "olay": "Bir öğretmen teneffüste yalnız oturan ve arkadaşlarıyla oyuna katılmayan bir öğrencinin davranışını, olduğu gibi ve kendi yorumunu katmadan, tarih ve saat belirterek kısa bir not hâlinde kaydetmiştir.",
-     "soru": "Öğretmenin kullandığı bireyi tanıma tekniği hangisidir?",
-     "dogru": "Anekdot kaydı",
-     "yanlis": "Otobiyografi",
-     "dogruSolda": false,
-     "tabela": "Anekdot kaydı",
-     "aciklama": "Anekdot kaydı, öğrencinin gözlenen bir davranışının olduğu gibi kısa ve nesnel biçimde kaydedilmesidir.",
-     "yanlisNeden": "Otobiyografiyi öğrenci yazar."
-    },
-    {
-     "id": "q19",
-     "olay": "Rehber öğretmen, sınıftaki sosyal ilişkileri belirleyip yıldız, dışlanan ve ihmal edilen öğrencileri tespit etmek istiyor.",
-     "soru": "Kullanması gereken teknik hangisidir?",
+     "id": "t5",
+     "olay": "Öğrencilere \"Proje için kiminle çalışmak istersin?\" diye soruldu ve sınıf ilişkileri şemaya döküldü.",
+     "soru": "Hangi teknik?",
      "dogru": "Sosyometri",
-     "yanlis": "Otobiyografi",
+     "yanlis": "Kimdir bu",
      "dogruSolda": true,
      "tabela": "Sosyometri",
-     "aciklama": "Sınıf içi sosyal ilişkileri ve yıldız-dışlanan öğrencileri sosyometri belirler."
+     "aciklama": "Seçimlerle ilişki ağını çıkarmak sosyometridir.",
+     "yanlisNeden": "Kimdir bu özellik tanımlamasıdır."
     },
     {
-     "id": "q23",
-     "olay": "Bir rehber öğretmen, bir öğrencinin teneffüste gösterdiği davranışı gördüğü gibi, kendi yorumunu katmadan kısa bir not olarak kaydetmektedir.",
-     "soru": "Kullanılan bireyi tanıma tekniği hangisidir?",
+     "id": "t6",
+     "olay": "Rehber öğretmen, uyum sorunu yaşayan bir öğrencinin ailesini, sağlığını, başarısını, ilişkilerini ayrıntılı inceledi.",
+     "soru": "Hangi teknik?",
+     "dogru": "Vaka (olay) incelemesi",
+     "yanlis": "Anekdot kaydı",
+     "dogruSolda": false,
+     "tabela": "Vaka (olay) incelemesi",
+     "aciklama": "Bir öğrencinin bütün yönleriyle incelenmesi vaka incelemesidir.",
+     "yanlisNeden": "Anekdot kaydı tek bir davranışın kaydıdır."
+    },
+    {
+     "id": "t7",
+     "olay": "Öğretmen, \"Teneffüste Can, Ali'nin kalemini aldı ve kırdı\" diye yorum katmadan yazdı.",
+     "soru": "Hangi teknik?",
      "dogru": "Anekdot kaydı",
      "yanlis": "Vaka incelemesi",
      "dogruSolda": true,
      "tabela": "Anekdot kaydı",
-     "aciklama": "Gözlenen davranışın yorumsuz kaydedilmesi anekdot kaydıdır."
+     "aciklama": "Önemli bir davranışı yorumsuz yazmak anekdot kaydıdır.",
+     "yanlisNeden": "Vaka incelemesi öğrencinin bütün yönlerini inceler."
     },
     {
-     "id": "q18",
-     "olay": "Okullarda rehberlik ve psikolojik danışma hizmetlerinin planlanması ve izlenmesi için bir yürütme komisyonu oluşturulmaktadır.",
-     "soru": "Bu komisyonla ilgili hangisi doğrudur?",
-     "dogru": "Okul müdürü başkanlık eder ve komisyon yılda en az üç kez toplanır.",
-     "yanlis": "Okul müdürü başkanlık eder ve komisyon yılda en az bir kez toplanır.",
-     "dogruSolda": true,
-     "tabela": "Rehberlik ve Psikolojik",
-     "aciklama": "Komisyona okul müdürü başkanlık eder, okul-aile birliği temsilcisi de katılır ve komisyon yılda en az üç kez toplanır.",
-     "yanlisNeden": "Sayı değiştirildi: En az üç kez, bir değil.",
-     "anlat": [
-      "**Rehberlik ve Psikolojik Danışma Hizmetleri Yürütme Komisyonu**\n\n• Her okulda rehberlik hizmetlerinin planlanması ve iş birliği için kurulur (RPD Hizmetleri Yönetmeliği md. 45, 2020).\n• **Okul müdürünün başkanlığında** toplanır; üyeleri arasında **müdür yardımcıları**, **psikolojik danışmanlar (rehber öğretmenler)**, sınıf rehber öğretmenlerinden temsilciler ve **okul-aile birliği temsilcisi** bulunur."
-     ]
-    },
-    {
-     "id": "q06",
-     "olay": "Bireyi tanıma teknikleri, test teknikleri ve test dışı teknikler olarak iki gruba ayrılır.",
-     "soru": "Hangisi test dışı bireyi tanıma tekniklerinden biri değildir?",
-     "dogru": "Zekâ testi",
-     "yanlis": "Sosyometri",
+     "id": "t8",
+     "olay": "Sosyometride sınıfın yarısı tarafından seçilen öğrenci nedir?",
+     "soru": "",
+     "dogru": "Yıldız",
+     "yanlis": "Yalnız (izole)",
      "dogruSolda": false,
-     "tabela": "Zekâ testi",
-     "aciklama": "Zekâ testi bir test tekniğidir. Gözlem, sosyometri ve otobiyografi test dışı tekniklerdir.",
-     "yanlisNeden": "Sosyometri test dışı tekniktir.",
+     "tabela": "Yıldız",
+     "aciklama": "En çok seçilen öğrenci yıldızdır.",
+     "yanlisNeden": "Yalnız öğrenci hiç seçilmeyendir.",
      "anlat": [
-      "**Rehberlik ve Psikolojik Danışma Hizmetleri Yürütme Komisyonu**\n\n• **Yılda en az üç kez** toplanır: birinci ve ikinci dönemin başladığı ilk ay ile ders yılının bittiği son ay.",
-      "**Bireyi tanıma teknikleri ve sosyogram**\n\n• **Test teknikleri:** zekâ, yetenek, başarı testleri, kişilik envanterleri. **Test dışı teknikler:** gözlem, anekdot kaydı, görüşme, anket, otobiyografi, sosyometri, \"kimdir bu?\", vaka incelemesi, problem tarama listesi."
+      "**Sosyogram terimleri:**\n• **Yıldız:** en çok seçilen öğrenci\n• **Yalnız (izole):** **hiç kimse tarafından seçilmeyen** öğrenci\n• **Karşılıklı seçim:** birbirini seçenler\n• **Dışlanan (reddedilen):** çoğunluk tarafından **istenmeyen** öğrenci"
      ]
     },
     {
-     "id": "q08",
-     "olay": "Bir öğretmen, sınıfında uyguladığı sosyometri sonuçlarını sosyogram üzerinde göstermiştir. Sosyogramda bir öğrencinin hiçbir arkadaşı tarafından seçilmediği görülmüştür.",
-     "soru": "Bu öğrenci sosyogramda hangisiyle adlandırılır?",
+     "id": "t9",
+     "olay": "Sosyometride hiç kimsenin seçmediği öğrenci nedir?",
+     "soru": "",
      "dogru": "Yalnız (izole)",
+     "yanlis": "Dışlanan",
+     "dogruSolda": true,
+     "tabela": "Yalnız (izole)",
+     "aciklama": "Hiç seçilmeyen öğrenci yalnızdır (izole).",
+     "yanlisNeden": "Dışlanan, açıkça istenmeyen öğrencidir."
+    },
+    {
+     "id": "t10",
+     "olay": "Sosyometride \"Kiminle oturmak istemezsin?\" sorusunda çoğunluğun yazdığı öğrenci nedir?",
+     "soru": "",
+     "dogru": "Dışlanan (reddedilen)",
+     "yanlis": "Yalnız (izole)",
+     "dogruSolda": true,
+     "tabela": "Dışlanan (reddedilen)",
+     "aciklama": "Çoğunluğun istemediği öğrenci dışlanandır.",
+     "yanlisNeden": "Yalnız öğrenci seçilmez ama reddedilmez."
+    },
+    {
+     "id": "t11",
+     "olay": "Ayşe Elif'i, Elif de Ayşe'yi seçti.",
+     "soru": "Sosyogramda bu nedir?",
+     "dogru": "Karşılıklı seçim",
      "yanlis": "Yıldız",
      "dogruSolda": false,
-     "tabela": "Bireyi tanıma teknikleri",
-     "aciklama": "Hiç kimse tarafından seçilmeyen öğrenci yalnız (izole) öğrencidir. En çok seçilen öğrenci yıldızdır.",
-     "yanlisNeden": "Yıldız en çok seçilendir.",
-     "anlat": [
-      "**Bireyi tanıma teknikleri ve sosyogram**\n\n• **Sosyogram terimleri:** En çok seçilen öğrenci **yıldız**; hiç kimse tarafından seçilmeyen öğrenci **yalnız (izole)**; birbirini seçenler **karşılıklı seçim**; çoğunluk tarafından istenmeyen öğrenci **dışlanan (reddedilen)**."
-     ]
+     "tabela": "Karşılıklı seçim",
+     "aciklama": "Birbirini seçmek karşılıklı seçimdir.",
+     "yanlisNeden": "Yıldız en çok seçilen kişidir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Rehberlik neyi amaçlar?",
+   "soru": "",
+   "dogru": "Bireyin kendini anlayıp potansiyelini geliştirmesini",
+   "yanlis": "Öğrenciyi cezalandırmayı",
+   "dogruSolda": false,
+   "tabela": "Bireyin kendini anlayıp",
+   "aciklama": "Rehberlik bireyin kendini tanıyıp gelişmesine yardımdır.",
+   "yanlisNeden": "Ceza rehberliğin konusu değildir."
+  },
+  {
+   "id": "e2",
+   "olay": "Psikolojik danışma ilişkisinin özelliği hangisidir?",
+   "soru": "",
+   "dogru": "Yüz yüze ve gizli",
+   "yanlis": "Herkesin önünde ve açık",
+   "dogruSolda": true,
+   "tabela": "Yüz yüze ve gizli",
+   "aciklama": "Psikolojik danışma yüz yüze ve gizlidir.",
+   "yanlisNeden": "Herkesin önünde yapılan bir sohbet danışma değildir."
+  },
+  {
+   "id": "e3",
+   "olay": "Öğrenci, rehber öğretmenle görüşmek istemedi; öğretmen onu zorlamadı.",
+   "soru": "Hangi ilkeye uyuldu?",
+   "dogru": "Gönüllülük",
+   "yanlis": "Süreklilik",
+   "dogruSolda": false,
+   "tabela": "Gönüllülük",
+   "aciklama": "Danışma gönüllüdür.",
+   "yanlisNeden": "Süreklilik kesintisizliktir."
+  },
+  {
+   "id": "e4",
+   "olay": "Rehber öğretmen, hiçbir sorunu olmayan başarılı öğrencilere de kariyer planlama çalışması yaptı.",
+   "soru": "Hangi ilkeye uygun?",
+   "dogru": "Herkes içindir",
+   "yanlis": "Gönüllülük",
+   "dogruSolda": true,
+   "tabela": "Herkes içindir",
+   "aciklama": "Rehberlik yalnız sorunlu öğrenci için değildir.",
+   "yanlisNeden": "Gönüllülük zorlamamaktır."
+  },
+  {
+   "id": "e5",
+   "olay": "Gelişimsel rehberlik modelinin niteliği hangisidir?",
+   "soru": "",
+   "dogru": "Önleyici ve geliştirici",
+   "yanlis": "Yalnız sorun çözücü",
+   "dogruSolda": false,
+   "tabela": "Önleyici ve geliştirici",
+   "aciklama": "Gelişimsel model önleyici ve geliştiricidir.",
+   "yanlisNeden": "Yalnız sorun çözmek eski anlayıştır."
+  },
+  {
+   "id": "e6",
+   "olay": "Gelişimsel rehberliğin alanlarında hangisi yoktur?",
+   "soru": "",
+   "dogru": "Hukuki",
+   "yanlis": "Mesleki",
+   "dogruSolda": true,
+   "tabela": "Hukuki",
+   "aciklama": "Alanlar: eğitsel, mesleki, kişisel-sosyal.",
+   "yanlisNeden": "Mesleki alan üç alandan biridir."
+  },
+  {
+   "id": "e7",
+   "olay": "Rehber öğretmen, sınav öncesi öğrencilere zaman yönetimi ve not alma teknikleri öğretti.",
+   "soru": "Hangi alan?",
+   "dogru": "Eğitsel",
+   "yanlis": "Kişisel-sosyal",
+   "dogruSolda": false,
+   "tabela": "Eğitsel",
+   "aciklama": "Öğrenme teknikleri eğitsel alandır.",
+   "yanlisNeden": "Kişisel-sosyal alan ilişki ve duygulardır."
+  },
+  {
+   "id": "e8",
+   "olay": "Rehber öğretmen, kardeşi doğan ve kıskançlık yaşayan öğrenciye destek verdi.",
+   "soru": "Hangi alan?",
+   "dogru": "Kişisel-sosyal",
+   "yanlis": "Mesleki",
+   "dogruSolda": true,
+   "tabela": "Kişisel-sosyal",
+   "aciklama": "Aile ve duygusal sorunlar kişisel-sosyal alandır.",
+   "yanlisNeden": "Mesleki alan meslek seçimidir."
+  },
+  {
+   "id": "e9",
+   "olay": "Rehber öğretmen, velilere ergenlik döneminde çocuğa nasıl davranılacağını anlattı.",
+   "soru": "Hangi hizmet?",
+   "dogru": "Müşavirlik (konsültasyon)",
+   "yanlis": "Psikolojik danışma",
+   "dogruSolda": false,
+   "tabela": "Müşavirlik (konsültasyon)",
+   "aciklama": "Veliye danışmanlık müşavirliktir.",
+   "yanlisNeden": "Psikolojik danışma öğrenciyle doğrudan yapılır."
+  },
+  {
+   "id": "e10",
+   "olay": "Okul, LGS'ye girecek öğrencilere tercih rehberi dağıttı.",
+   "soru": "Hangi hizmet?",
+   "dogru": "Bilgi verme",
+   "yanlis": "Yöneltme",
+   "dogruSolda": false,
+   "tabela": "Bilgi verme",
+   "aciklama": "Olanaklar hakkında bilgilendirmek bilgi vermedir.",
+   "yanlisNeden": "Yöneltme kişiye özel yönlendirmedir."
+  },
+  {
+   "id": "e11",
+   "olay": "Matematik yeteneği yüksek öğrenci, bilim olimpiyatı hazırlık grubuna yerleştirildi.",
+   "soru": "Hangi hizmet?",
+   "dogru": "Yöneltme ve yerleştirme",
+   "yanlis": "Bilgi verme",
+   "dogruSolda": true,
+   "tabela": "Yöneltme ve yerleştirme",
+   "aciklama": "Yeteneğe uygun programa yerleştirmek yöneltmedir.",
+   "yanlisNeden": "Bilgi verme olanakları anlatmaktır."
+  },
+  {
+   "id": "e12",
+   "olay": "Rehber öğretmen, kulübe yerleştirilen öğrenciyi dönem boyunca takip edip uyumunu gözledi.",
+   "soru": "Hangi hizmet?",
+   "dogru": "İzleme",
+   "yanlis": "Sevk",
+   "dogruSolda": false,
+   "tabela": "İzleme",
+   "aciklama": "Yerleştirme sonrası takip izlemedir.",
+   "yanlisNeden": "Sevk başka kuruma göndermektir."
+  },
+  {
+   "id": "e13",
+   "olay": "Okula nakil gelen öğrenciye okul tanıtıldı, bir arkadaş eşleştirildi.",
+   "soru": "Hangi hizmet?",
+   "dogru": "Oryantasyon",
+   "yanlis": "Önleme",
+   "dogruSolda": true,
+   "tabela": "Oryantasyon",
+   "aciklama": "Yeni ortama uyum oryantasyondur.",
+   "yanlisNeden": "Önleme sorun çıkmadan önlemdir."
+  },
+  {
+   "id": "e14",
+   "olay": "Okul, madde bağımlılığı riskine karşı bütün sınıflara önceden seminer verdi.",
+   "soru": "Hangi hizmet?",
+   "dogru": "Önleme",
+   "yanlis": "Sevk",
+   "dogruSolda": false,
+   "tabela": "Önleme",
+   "aciklama": "Sorun yaşanmadan önlem önlemedir.",
+   "yanlisNeden": "Sevk okul dışına yönlendirmektir."
+  },
+  {
+   "id": "e15",
+   "olay": "Öğrencinin ağır öğrenme güçlüğü için tanılama gerekince RAM'a başvuruldu.",
+   "soru": "Hangi hizmet?",
+   "dogru": "Sevk",
+   "yanlis": "Bireyi tanıma",
+   "dogruSolda": true,
+   "tabela": "Sevk",
+   "aciklama": "Okulun sınırını aşan durumda yönlendirme sevktir.",
+   "yanlisNeden": "Bireyi tanıma okul içi tekniklerle tanımadır."
+  },
+  {
+   "id": "e16",
+   "olay": "Sınıf rehber öğretmeni kendi sınıfında rehberlik etkinliklerini yürüttü.",
+   "soru": "Bu görev kimindir?",
+   "dogru": "Sınıf rehber öğretmeninin",
+   "yanlis": "Okul müdürünün",
+   "dogruSolda": false,
+   "tabela": "Sınıf rehber öğretmeninin",
+   "aciklama": "Sınıf düzeyi sınıf rehber öğretmeninin görevidir.",
+   "yanlisNeden": "Müdür genel sorumludur."
+  },
+  {
+   "id": "e17",
+   "olay": "İlçe düzeyinde rehberlik ve özel eğitim desteği veren kurum hangisidir?",
+   "soru": "",
+   "dogru": "RAM",
+   "yanlis": "Halk eğitim merkezi",
+   "dogruSolda": true,
+   "tabela": "RAM",
+   "aciklama": "RAM ilçe düzeyinde destek verir.",
+   "yanlisNeden": "Halk eğitim yetişkin eğitimidir."
+  },
+  {
+   "id": "e18",
+   "olay": "RPD Hizmetleri Yürütme Komisyonu hangi yönetmelikte düzenlenir?",
+   "soru": "",
+   "dogru": "RPD Hizmetleri Yönetmeliği (2020)",
+   "yanlis": "Ortaöğretim Kurumları Yönetmeliği",
+   "dogruSolda": false,
+   "tabela": "RPD Hizmetleri Yönetmeliği",
+   "aciklama": "Komisyon RPD Hizmetleri Yönetmeliği md. 45'tedir.",
+   "yanlisNeden": "Ortaöğretim yönetmeliği bu komisyonu düzenlemez."
+  },
+  {
+   "id": "e19",
+   "olay": "Ders yılının son ayında rehberlik komisyonunun toplanması zorunlu mudur?",
+   "soru": "",
+   "dogru": "Evet, üç toplantıdan biridir",
+   "yanlis": "Hayır, yalnız dönem başlarında toplanır",
+   "dogruSolda": true,
+   "tabela": "Evet, üç toplantıdan biridir",
+   "aciklama": "Yıl sonu toplantısı üç zorunlu toplantıdan biridir.",
+   "yanlisNeden": "Yalnız dönem başı değil, yıl sonu da vardır."
+  },
+  {
+   "id": "e20",
+   "olay": "Komisyonda müdür yardımcıları yer alır mı?",
+   "soru": "",
+   "dogru": "Evet",
+   "yanlis": "Hayır",
+   "dogruSolda": true,
+   "tabela": "Evet",
+   "aciklama": "Müdür yardımcıları komisyon üyesidir.",
+   "yanlisNeden": "Komisyonda yalnız rehber öğretmenler yoktur."
+  },
+  {
+   "id": "e21",
+   "olay": "Öğrenciye standart bir zekâ testi uygulandı.",
+   "soru": "Bu hangi teknik grubudur?",
+   "dogru": "Test teknikleri",
+   "yanlis": "Test dışı teknikler",
+   "dogruSolda": false,
+   "tabela": "Test teknikleri",
+   "aciklama": "Zekâ testi test tekniğidir.",
+   "yanlisNeden": "Test dışı teknikler gözlem, anket gibi araçlardır."
+  },
+  {
+   "id": "e22",
+   "olay": "Rehber öğretmen, öğrenciyle yüz yüze konuşup bilgi topladı.",
+   "soru": "Bu hangi teknik?",
+   "dogru": "Görüşme (test dışı)",
+   "yanlis": "Başarı testi",
+   "dogruSolda": true,
+   "tabela": "Görüşme (test dışı)",
+   "aciklama": "Yüz yüze bilgi toplamak görüşmedir.",
+   "yanlisNeden": "Başarı testi bir test tekniğidir."
+  },
+  {
+   "id": "e23",
+   "olay": "Öğretmen, öğrencinin teneffüs davranışlarını belli aralıklarla izleyip kaydetti.",
+   "soru": "Bu hangi teknik?",
+   "dogru": "Gözlem (test dışı)",
+   "yanlis": "Kişilik envanteri",
+   "dogruSolda": false,
+   "tabela": "Gözlem (test dışı)",
+   "aciklama": "Davranışı izlemek gözlemdir.",
+   "yanlisNeden": "Kişilik envanteri standart testtir."
+  },
+  {
+   "id": "e24",
+   "olay": "Sosyometri ile \"kimdir bu?\" arasındaki fark hangisidir?",
+   "soru": "",
+   "dogru": "Sosyometri seçim ilişkisini, \"kimdir bu?\" özelliklere göre tanımlamayı gösterir",
+   "yanlis": "İkisi aynı tekniktir",
+   "dogruSolda": true,
+   "tabela": "Sosyometri seçim",
+   "aciklama": "Sosyometri \"kiminle?\" sorusuyla ilişki ağını, \"kimdir bu?\" özellik eşleştirmesini verir.",
+   "yanlisNeden": "İki teknik farklı şeyleri ölçer."
+  },
+  {
+   "id": "e25",
+   "olay": "Anekdot kaydında en önemli kural hangisidir?",
+   "soru": "",
+   "dogru": "Yorum katmadan yazmak",
+   "yanlis": "Davranışı yorumlayarak yazmak",
+   "dogruSolda": false,
+   "tabela": "Yorum katmadan yazmak",
+   "aciklama": "Anekdot kaydı olduğu gibi, yorumsuz yazılır.",
+   "yanlisNeden": "Yorum katmak kaydın nesnelliğini bozar."
+  },
+  {
+   "id": "e26",
+   "olay": "Sosyogramda hiç seçilmemiş ama reddedilmemiş öğrenci nedir?",
+   "soru": "",
+   "dogru": "Yalnız (izole)",
+   "yanlis": "Dışlanan",
+   "dogruSolda": true,
+   "tabela": "Yalnız (izole)",
+   "aciklama": "Kimse seçmediyse yalnızdır; reddedilen dışlanandır.",
+   "yanlisNeden": "Dışlanan açıkça istenmeyen öğrencidir."
+  },
+  {
+   "id": "e27",
+   "olay": "Sosyogramda en çok ok alan öğrenci nedir?",
+   "soru": "",
+   "dogru": "Yıldız",
+   "yanlis": "Karşılıklı seçim",
+   "dogruSolda": false,
+   "tabela": "Yıldız",
+   "aciklama": "En çok seçilen yıldızdır.",
+   "yanlisNeden": "Karşılıklı seçim iki kişinin birbirini seçmesidir."
+  }
+ ]
 }

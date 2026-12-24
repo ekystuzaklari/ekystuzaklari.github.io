@@ -1,395 +1,1292 @@
 {
  "konu": "eb-b12",
  "ad": "Eğitimde ve Kamu Yönetiminde Etik",
- "alt": "20 anlatım, 28 çatal.",
+ "alt": "Etik: kuramlar, kamu etik ilkeleri, hediye kuralı, kayırmacılık, değer sınıflamaları.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Temel kavramlar",
-   "alt": "Etik yaklaşımlar, Kamu görevlileri etik davranış ilkeleri",
+   "id": "kisa",
+   "ad": "Kısa yol: etik, ahlak, hukuk",
+   "alt": "Üç kavram",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q24",
-     "olay": "Bir öğretmenin davranışı yasalara aykırı değil, ancak meslektaşları bu davranışın doğru olmadığını düşünüyor.",
-     "soru": "Bu durum için hangisi söylenebilir?",
-     "dogru": "Hukuka uygun her davranış etik olmayabilir",
-     "yanlis": "Hukuka uygun her davranış etiktir",
+     "id": "k1",
+     "olay": "Devletin yaptırımla desteklediği kurallar hangisidir?",
+     "soru": "",
+     "dogru": "Hukuk",
+     "yanlis": "Ahlak",
      "dogruSolda": true,
-     "tabela": "Temel kavramlar",
-     "aciklama": "Etik, hukukun bıraktığı boşlukta da doğru davranmayı ister.",
+     "tabela": "Hukuk",
+     "aciklama": "Yaptırımı devlet uygular: hukuk.",
+     "yanlisNeden": "Ahlak toplumun kabul ettiği kurallardır; devlet yaptırımı yoktur.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Etik, kurala değil doğruya bakar; kamu görevlisi tarafsız, dürüst ve çıkar çatışmasından uzak davranır.",
-      "**Temel kavramlar**\n\n• **Etik:** Doğru ve yanlış davranışı inceleyen, davranışa yön veren ilke ve değerler bütünü\n• **Ahlak:** Bir toplumda kabul görmüş davranış kuralları\n• **Hukuk:** Devletin yaptırımla desteklediği kurallar\nHer hukuka uygun davranış etik olmayabilir. Etik, hukukun bıraktığı boşlukta da doğru davranmayı ister."
+      "• **Etik:** doğru ve yanlış davranışı inceleyen, davranışa yön veren **ilke ve değerler bütünü**\n• **Ahlak:** bir toplumda **kabul görmüş davranış kuralları**\n• **Hukuk:** devletin **yaptırımla** desteklediği kurallar\n\n**Her hukuka uygun davranış etik olmayabilir.** Etik, hukukun bıraktığı boşlukta da doğru davranmayı ister."
      ]
     },
     {
-     "id": "q01",
-     "olay": "Bir okul müdürü, bir kararın sonucu okul için yararlı olsa bile kurallara ve evrensel ahlak ilkelerine aykırıysa uygulanmaması gerektiğini savunmaktadır. Müdüre göre doğru davranış, sonucuna bakılmaksızın ödeve uygun davranıştır.",
-     "soru": "Bu müdürün benimsediği etik yaklaşım hangisidir?",
-     "dogru": "Ödev etiği",
-     "yanlis": "Faydacı etik",
+     "id": "k2",
+     "olay": "Müdür, yasada yasak olmadığı hâlde akrabasını görevlendirmenin doğru olmadığını düşündü.",
+     "soru": "Bu hangi alanın sorusudur?",
+     "dogru": "Etik",
+     "yanlis": "Hukuk",
      "dogruSolda": false,
-     "tabela": "Ödev etiği",
-     "aciklama": "Kant'ın ödev etiğine göre bir davranışın doğruluğu sonucuna değil, ödeve ve evrensel ilkeye uygunluğuna bağlıdır.",
-     "yanlisNeden": "Faydacı etik sonuca, en çok kişiye en çok faydaya bakar.",
-     "anlat": [
-      "**Etik yaklaşımlar**\n\n• **Sonuççu (faydacı) etik**: Kimin?: Bentham, Mill; Doğru davranış nedir?: En çok kişiye en çok faydayı sağlayan davranış\n• **Ödev etiği**: Kimin?: **Kant**; Doğru davranış nedir?: Sonucu ne olursa olsun, **ödeve ve evrensel ilkeye** uygun davranış\n• **Erdem etiği**: Kimin?: **Aristoteles**; Doğru davranış nedir?: İyi karakterli, erdemli bir insanın yapacağı davranış"
-     ]
+     "tabela": "Etik",
+     "aciklama": "Hukukun boş bıraktığı yerde doğruyu aramak etiktir.",
+     "yanlisNeden": "Hukuk yalnız yasalarla sınırlıdır."
     },
     {
-     "id": "q02",
-     "olay": "Bir okul müdürü, sınırlı bütçeyi kullanırken \"En çok öğrenciye en fazla yararı sağlayan seçenek doğrudur\" ilkesine göre hareket etmektedir.",
-     "soru": "Bu müdürün benimsediği etik yaklaşım hangisidir?",
-     "dogru": "Sonuççu (faydacı) etik",
-     "yanlis": "Mutlakçı etik",
-     "dogruSolda": false,
-     "tabela": "Sonuççu (faydacı) etik",
-     "aciklama": "En çok kişiye en çok faydayı esas alan yaklaşım sonuççu (faydacı) etiktir.",
-     "yanlisNeden": "Mutlakçı etik değişmez kurallara dayanır."
-    },
-    {
-     "id": "q21",
-     "olay": "Bir okul müdürü, okulda alınacak bir kararda en çok sayıda öğrenciye en çok yararı sağlayacak seçeneği tercih etmektedir.",
-     "soru": "Müdürün bu tutumu aşağıdaki etik yaklaşımlardan hangisine uygundur?",
-     "dogru": "Sonuççu (faydacı) etik",
-     "yanlis": "Kültürel görecelik",
+     "id": "k3",
+     "olay": "Bir toplumda kabul görmüş davranış kuralları hangisidir?",
+     "soru": "",
+     "dogru": "Ahlak",
+     "yanlis": "Etik",
      "dogruSolda": true,
-     "tabela": "Sonuççu (faydacı) etik",
-     "aciklama": "En çok kişiye en çok fayda Bentham ve Mill'in sonuççu etiğidir. Kant sonuca bakmaz, ödeve bakar."
-    },
+     "tabela": "Ahlak",
+     "aciklama": "Toplumun kabul ettiği kurallar ahlaktır.",
+     "yanlisNeden": "Etik bu davranışları inceleyen ilkelerdir."
+    }
+   ]
+  },
+  {
+   "id": "kuram",
+   "ad": "Etik kuramlar yolu",
+   "alt": "Sonuççu, ödev, erdem, sezgici, kazuistik",
+   "varis": "Okul",
+   "duraklar": [
     {
-     "id": "q22",
-     "olay": "Bir öğretmen, sonucu kendisi için olumsuz olsa da doğruyu söylemenin evrensel bir ilke olarak ödev olduğuna inanmakta ve buna göre davranmaktadır.",
-     "soru": "Öğretmenin bu tutumu aşağıdaki düşünürlerden hangisinin etik anlayışına uygundur?",
-     "dogru": "Kant",
-     "yanlis": "Mill",
-     "dogruSolda": true,
-     "tabela": "Kant",
-     "aciklama": "Sonucu ne olursa olsun ödeve ve evrensel ilkeye uymak Kant'ın ödev etiğidir."
-    },
-    {
-     "id": "q25",
-     "olay": "Bir okul müdürü, zor bir kararla karşılaştığında \"Dürüst, adil ve erdemli bir yönetici bu durumda ne yapardı?\" sorusunu kendine sormaktadır.",
-     "soru": "Müdürün bu tutumu aşağıdaki etik yaklaşımlardan hangisine uygundur?",
-     "dogru": "Erdem etiği",
+     "id": "r1",
+     "olay": "Müdür, \"Bu karar en çok öğrenciye yarar sağlıyor, o hâlde doğrudur\" dedi.",
+     "soru": "Hangi etik?",
+     "dogru": "Sonuççu (faydacı)",
      "yanlis": "Ödev etiği",
      "dogruSolda": false,
-     "tabela": "Erdem etiği",
-     "aciklama": "İyi karakterli, erdemli bir insanın yapacağı davranışı esas alan yaklaşım Aristoteles'in erdem etiğidir."
+     "tabela": "Sonuççu (faydacı)",
+     "aciklama": "En çok kişiye en çok fayda sonuççu etiktir.",
+     "yanlisNeden": "Ödev etiği sonuca değil ilkeye bakar.",
+     "anlat": [
+      "• **Sonuççu (faydacı, teleolojik) etik (Bentham, Mill):** **en çok kişiye en çok faydayı** sağlayan davranış doğrudur.\n• **Ödev etiği (deontolojik, Kant):** sonucu ne olursa olsun **ödeve ve evrensel ilkeye** uygun davranış doğrudur. **Altın kural** (\"Başkalarının sana nasıl davranmasını istiyorsan sen de öyle davran\") bu anlayışa örnektir.\n• **Erdem etiği (Aristoteles):** **iyi karakterli, erdemli** bir insanın yapacağı davranış doğrudur. **Karakter temeline dayalıdır.**"
+     ]
     },
     {
-     "id": "q06",
-     "olay": "Kamu görevlilerinin uyması gereken etik davranış ilkelerini belirlemek ve bu ilkelerin ihlal edildiği iddiasıyla yapılan başvuruları incelemek üzere Kamu Görevlileri Etik Kurulu kurulmuştur.",
-     "soru": "Bu kurul aşağıdaki kanunlardan hangisiyle kurulmuştur?",
-     "dogru": "5176 sayılı Kanun",
-     "yanlis": "3628 sayılı Kanun",
+     "id": "r2",
+     "olay": "Müdür, \"Yalan söylemek okul için yararlı olsa da yanlıştır, ilke ilkedir\" dedi.",
+     "soru": "Hangi etik?",
+     "dogru": "Ödev etiği (Kant)",
+     "yanlis": "Sonuççu etik",
+     "dogruSolda": true,
+     "tabela": "Ödev etiği (Kant)",
+     "aciklama": "Sonuca bakmadan ilkeye uymak ödev etiğidir.",
+     "yanlisNeden": "Sonuççu etik yarara bakar."
+    },
+    {
+     "id": "r3",
+     "olay": "Müdür, \"İyi bir insan bu durumda ne yapardı?\" diye düşündü.",
+     "soru": "Hangi etik?",
+     "dogru": "Erdem etiği (Aristoteles)",
+     "yanlis": "Sonuççu etik",
      "dogruSolda": false,
-     "tabela": "5176 sayılı Kanun",
-     "aciklama": "Kamu Görevlileri Etik Kurulu, 2004 tarihli 5176 sayılı Kanun ile kurulmuştur.",
-     "yanlisNeden": "3628 sayılı Kanun mal bildirimi ve rüşvetle mücadeleyi düzenler.",
+     "tabela": "Erdem etiği (Aristoteles)",
+     "aciklama": "Erdemli insanın davranışı erdem etiğidir.",
+     "yanlisNeden": "Sonuççu etik faydayı hesaplar."
+    },
+    {
+     "id": "r4",
+     "olay": "Deontolojik etik hangi kuramın öteki adıdır?",
+     "soru": "",
+     "dogru": "Ödev etiği",
+     "yanlis": "Erdem etiği",
+     "dogruSolda": true,
+     "tabela": "Ödev etiği",
+     "aciklama": "Deontolojik etik Kant'ın ödev etiğidir.",
+     "yanlisNeden": "Erdem etiğinin öteki adı karakter temelli etiktir."
+    },
+    {
+     "id": "r5",
+     "olay": "Teleolojik etik hangi kuramın öteki adıdır?",
+     "soru": "",
+     "dogru": "Sonuççu (faydacı) etik",
+     "yanlis": "Ödev etiği",
+     "dogruSolda": false,
+     "tabela": "Sonuççu (faydacı) etik",
+     "aciklama": "Teleolojik etik sonuççu etiktir.",
+     "yanlisNeden": "Ödev etiği deontolojiktir."
+    },
+    {
+     "id": "r6",
+     "olay": "\"Başkalarının sana nasıl davranmasını istiyorsan sen de öyle davran\" kuralı hangi anlayışa örnektir?",
+     "soru": "",
+     "dogru": "Ödev etiği (altın kural)",
+     "yanlis": "Sonuççu etik",
+     "dogruSolda": true,
+     "tabela": "Ödev etiği (altın kural)",
+     "aciklama": "Altın kural ödev etiğinin örneğidir.",
+     "yanlisNeden": "Sonuççu etik fayda hesabıdır."
+    },
+    {
+     "id": "r7",
+     "olay": "Müdür, \"Bunu nasıl bildiğimi açıklayamam ama vicdanım yanlış olduğunu söylüyor\" dedi.",
+     "soru": "Hangi etik?",
+     "dogru": "Sezgici etik",
+     "yanlis": "Kazuistik etik",
+     "dogruSolda": false,
+     "tabela": "Sezgici etik",
+     "aciklama": "Vicdan ve sezgiyle doğruyu bilmek sezgici etiktir.",
+     "yanlisNeden": "Kazuistik benzer vakalara bakar.",
      "anlat": [
-      "**Kamu görevlileri etik davranış ilkeleri**\n\nKamuda etik, **5176 sayılı Kanun** (2004) ile kurulan **Kamu Görevlileri Etik Kurulu** ve 2005 tarihli **Kamu Görevlileri Etik Davranış İlkeleri Yönetmeliği** ile düzenlenir. Yönetmeliğe göre kamu görevlisinin uyacağı başlıca ilkeler:\n• Halka hizmet bilinci, hizmet standartlarına uyma\n• Amaç ve misyona bağlılık\n• **Dürüstlük ve tarafsızlık:** Dil, din, felsefi inanç, siyasi düşünce, ırk, cinsiyet ayrımı yapmamak"
+      "• **Sezgici etik:** doğruyu **vicdan ve sezgiyle** bilme.\n• **Kazuistik etik:** benzer **vakalardan** yola çıkarak karar verme."
      ]
+    },
+    {
+     "id": "r8",
+     "olay": "Müdür, daha önce yaşanmış benzer olaylarda nasıl karar verildiğine bakarak karar verdi.",
+     "soru": "Hangi etik?",
+     "dogru": "Kazuistik etik",
+     "yanlis": "Erdem etiği",
+     "dogruSolda": true,
+     "tabela": "Kazuistik etik",
+     "aciklama": "Benzer vakalardan karar çıkarmak kazuistiktir.",
+     "yanlisNeden": "Erdem etiği karaktere bakar."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Kamu görevlileri etik davranış ilkeleri",
-   "alt": "Hediye kuralı, Etik sözleşme ve etik komisyonu",
+   "id": "kamu",
+   "ad": "Kamu etik yolu",
+   "alt": "5176, yönetmelik, ilkeler",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q23",
-     "olay": "I. Çıkar çatışmasından kaçınma\nII. Hediye almama\nIII. Etik dışı durumu bildirenin kimliğini açıklama\nIV. Savurganlıktan kaçınma",
-     "soru": "Yukarıdakilerden hangileri kamu görevlileri etik davranış ilkeleri arasında yer alır?",
-     "dogru": "I, II ve IV",
-     "yanlis": "I, III ve IV",
+     "id": "c1",
+     "olay": "Kamu Görevlileri Etik Kurulu hangi kanunla kuruldu?",
+     "soru": "",
+     "dogru": "5176 sayılı Kanun (2004)",
+     "yanlis": "657 sayılı Kanun",
      "dogruSolda": true,
-     "tabela": "Kamu görevlileri etik",
-     "aciklama": "Etik dışı durum bildirildiğinde amir bildirenin kimliğini gizli tutar.",
+     "tabela": "5176 sayılı Kanun (2004)",
+     "aciklama": "Etik Kurulu 5176 sayılı Kanunla (2004) kuruldu.",
+     "yanlisNeden": "657 Devlet Memurları Kanunudur.",
      "anlat": [
-      "**Kamu görevlileri etik davranış ilkeleri**\n\n• Saygınlık ve güven, nezaket ve saygı\n• **Yetkili makamlara bildirim:** Etik dışı veya yasa dışı bir durumu bildirmek; amir, bildirenin **kimliğini gizli tutar**\n• **Çıkar çatışmasından kaçınma**\n• Görev ve yetkiyi menfaat sağlamak için kullanmama\n• **Hediye almama**\n• Kamu mallarını amacı dışında kullanmama, **savurganlıktan kaçınma**\n• Bilgi verme, saydamlık ve katılımcılık; **hesap verebilirlik**\n• Mal bildiriminde bulunma"
+      "Kamuda etik: **5176 sayılı Kanun (2004)** ile kurulan **Kamu Görevlileri Etik Kurulu** ve **2005** tarihli **Kamu Görevlileri Etik Davranış İlkeleri Yönetmeliği**.\n\nİlkeler (1):\n• **Halka hizmet bilinci**, **hizmet standartlarına uyma**\n• **Amaç ve misyona bağlılık**\n• **Dürüstlük ve tarafsızlık:** dil, din, felsefi inanç, siyasi düşünce, ırk, cinsiyet ayrımı yapmamak\n• **Saygınlık ve güven**, **nezaket ve saygı**"
      ]
     },
     {
-     "id": "q08",
-     "olay": "Bir öğretmen okulda etik dışı bir uygulamaya tanık olmuş ve durumu yetkili makama bildirmiştir.",
-     "soru": "Bu durumda okul yönetiminin yükümlülüğü hangisidir?",
-     "dogru": "Bildirimde bulunanın kimliğini gizli tutmak ve ona zarar gelmemesi için önlem almak",
-     "yanlis": "Bildirimi yapan öğretmeni diğer öğretmenlere açıklamak",
+     "id": "c2",
+     "olay": "Kamu Görevlileri Etik Davranış İlkeleri Yönetmeliği hangi yıl çıktı?",
+     "soru": "",
+     "dogru": "2005",
+     "yanlis": "2004",
      "dogruSolda": false,
-     "tabela": "Kamu görevlileri etik",
-     "aciklama": "Kurum amirleri, ihbarda bulunan kamu görevlisinin kimliğini gizli tutar ve kendisine zarar gelmemesi için gerekli tedbirleri alır.",
-     "yanlisNeden": "Kimliği açıklamak gizlilik yükümlülüğüne aykırıdır.",
-     "anlat": [
-      "**Kamu görevlileri etik davranış ilkeleri**\n\nSakın düşme: Etik ihlali gören kamu görevlisi bunu **yetkili makama bildirmekle** yükümlüdür. Kurum amiri bildirimde bulunanın kimliğini gizli tutmak ve ona zarar gelmemesi için önlem almakla yükümlüdür."
-     ]
+     "tabela": "2005",
+     "aciklama": "Yönetmelik 2005 tarihlidir.",
+     "yanlisNeden": "2004 Kanunun yılıdır."
     },
     {
-     "id": "q03",
-     "olay": "Kamu Görevlileri Etik Davranış İlkelerine göre kamu görevlileri, görevleriyle ilgili olarak kişi ve kuruluşlardan hediye alamaz. Ancak bazı hediyeler bu yasağın kapsamı dışında tutulmuştur.",
-     "soru": "Buna göre hangisi kamu görevlisi tarafından hediye yasağına aykırı düşmeden alınabilir?",
-     "dogru": "Herkese dağıtılan, sembolik değerdeki tanıtım takvimi",
-     "yanlis": "Kurumla iş ilişkisi olan şirketin karşıladığı tatil",
-     "dogruSolda": false,
-     "tabela": "Hediye kuralı",
-     "aciklama": "Herkese dağıtılan ve sembolik değeri olan tanıtım ürünleri ile takvim gibi ürünler yasak dışındadır. Hizmetten yararlananların takısı, iş ilişkisi olanların hediye çeki ve tatili yasaktır.",
-     "yanlisNeden": "İş ilişkisi olan şirketin karşıladığı tatil yasaktır.",
-     "anlat": [
-      "**Hediye kuralı**\n\nTemel ilke: Kamu görevlisi **hediye almaz**, ona hediye **verilmez**.\n• **Kuruma katkı sağlayan, demirbaşa kaydedilip kamuoyuna açıklanan bağışlar**: İş veya çıkar ilişkisi olanlardan karşılama, veda, kutlama hediyeleri\n• **Kitap, dergi, takvim, CD gibi ürünler**: Burs, seyahat, ücretsiz konaklama, hediye çeki",
-      "**Hediye kuralı**\n\n• **Halka açık yarışma ve kampanyalarda kazanılan ödüller**: **Hizmetten yararlananların** verdiği eşya, giysi, takı veya **gıda**\n• **Herkese açık etkinliklerde verilen hatıra hediyeleri**: Piyasa fiyatına göre makul olmayan bedelle alım-satım\n• **Herkese dağıtılan, sembolik değerli tanıtım ürünleri**: İş ilişkisi olanlardan alınan borç ve kredi"
-     ]
-    },
-    {
-     "id": "q15",
-     "olay": "Kamu Görevlileri Etik Davranış İlkelerine göre bazı hediyeler, hediye alma yasağının kapsamı dışında tutulmuştur.",
-     "soru": "Buna göre hangisi kamu görevlisinin alabileceği hediyeler arasındadır?",
-     "dogru": "Herkese dağıtılan, sembolik değerli tanıtım ürünleri",
-     "yanlis": "İş ilişkisi olan firmanın sağladığı ücretsiz konaklama",
+     "id": "c3",
+     "olay": "Müdür, veliye siyasi görüşü yüzünden farklı davrandı.",
+     "soru": "Hangi ilke çiğnendi?",
+     "dogru": "Dürüstlük ve tarafsızlık",
+     "yanlis": "Hediye almama",
      "dogruSolda": true,
-     "tabela": "Hediye kuralı",
-     "aciklama": "Ölçü değerin küçüklüğü değildir; sembolik tanıtım ürünleri ile kitap, takvim gibi ürünler yasak dışındadır, veliden yiyecek ise yasaktır.",
-     "yanlisNeden": "İlişki tuzağı: Ücretsiz konaklama da hediye sayılır."
+     "tabela": "Dürüstlük ve tarafsızlık",
+     "aciklama": "Siyasi düşünceye göre ayrım tarafsızlığı bozar.",
+     "yanlisNeden": "Hediye kuralı başka bir ilkedir."
     },
     {
-     "id": "q04",
-     "olay": "Bir öğrencinin velisi, öğretmenine teşekkür etmek amacıyla ev yapımı yiyecek getirmiştir.",
-     "soru": "Kamu Görevlileri Etik Davranış İlkelerine göre bu durumla ilgili hangisi doğrudur?",
-     "dogru": "Hizmetten yararlanan verdiği için yasaktır",
-     "yanlis": "Yalnızca öğretmenler gününde alınabilir",
+     "id": "c4",
+     "olay": "Müdür, velilere kibar ve saygılı davrandı, onları bekletmedi.",
+     "soru": "Hangi ilke?",
+     "dogru": "Nezaket ve saygı",
+     "yanlis": "Mal bildirimi",
      "dogruSolda": false,
-     "tabela": "Hediye kuralı",
-     "aciklama": "Hizmetten yararlananların vereceği her türlü eşya, giysi, takı veya gıda türü hediyeler yasak kapsamındadır.",
-     "yanlisNeden": "Özel günler yasağı kaldırmaz.",
-     "anlat": [
-      "**Hediye kuralı**\n\nBak hocam: Öğretmene **velinin** getirdiği takı veya yiyecek, \"hizmetten yararlananların verdiği hediye\" olduğu için yasak kapsamındadır. Değerinin düşük olması bunu değiştirmez."
-     ]
+     "tabela": "Nezaket ve saygı",
+     "aciklama": "Kibar ve saygılı davranmak nezaket ve saygıdır.",
+     "yanlisNeden": "Mal bildirimi mal varlığını bildirmektir."
     },
     {
-     "id": "q05",
-     "olay": "Kamu kurumlarında etik kültürünü yerleştirmek ve etik davranış ilkelerinin uygulanmasını izlemek amacıyla etik komisyonları oluşturulmaktadır.",
-     "soru": "Bir kamu kurumunda etik komisyonunu oluşturan makam ve komisyonun en az üye sayısı hangisinde doğru olarak verilmiştir?",
-     "dogru": "Üst yönetici tarafından, kurum içinden en az üç kişiyle",
-     "yanlis": "Sendika temsilcileri tarafından, üç kişiyle",
+     "id": "c5",
+     "olay": "Müdür, okulda hizmetlerin ilan edilen sürelerde ve standartta verilmesini sağladı.",
+     "soru": "Hangi ilke?",
+     "dogru": "Hizmet standartlarına uyma",
+     "yanlis": "Çıkar çatışmasından kaçınma",
      "dogruSolda": true,
-     "tabela": "Etik sözleşme ve etik",
-     "aciklama": "Etik komisyonu, kurum veya kuruluşun üst yöneticisi tarafından kurum içinden en az üç kişiyle oluşturulur.",
-     "yanlisNeden": "Sendika temsilcileri oluşturmaz.",
-     "anlat": [
-      "**Etik sözleşme ve etik komisyonu**\n\n• Kamu görevlileri **Etik Sözleşme** belgesini imzalar; belge **özlük dosyasına** konur.\n• Kurumun **üst yöneticisi**, kurum içinden **en az üç kişilik** bir **etik komisyonu** kurar.\n• Etik Kurulu incelemesini **en geç üç ay** içinde sonuçlandırır."
-     ]
+     "tabela": "Hizmet standartlarına uyma",
+     "aciklama": "Hizmeti belirlenen standartta vermek bu ilkedir.",
+     "yanlisNeden": "Çıkar çatışması kişisel çıkarın görevi etkilemesidir."
     },
     {
-     "id": "q07",
-     "olay": "Bir okula yeni atanan öğretmen, göreve başlarken Kamu Görevlileri Etik Davranış İlkelerine uygun davranacağını taahhüt eden \"Etik Sözleşme\"yi imzalamıştır.",
-     "soru": "İmzalanan bu belge hangisinde saklanır?",
-     "dogru": "Personelin özlük dosyasında",
-     "yanlis": "Okul müdürünün odasında",
-     "dogruSolda": false,
-     "tabela": "Personelin özlük dosyasında",
-     "aciklama": "Etik Sözleşme belgesi imzalandıktan sonra personelin özlük dosyasına konur.",
-     "yanlisNeden": "Müdürün odasında saklanmaz."
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Etik sözleşme ve etik komisyonu",
-   "alt": "Okulda etik dışı davranışlar",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q09",
-     "olay": "Bir vatandaş, bir kamu görevlisinin etik davranış ilkelerini ihlal ettiği iddiasıyla Kamu Görevlileri Etik Kuruluna başvurmuştur.",
-     "soru": "Kurulun başvuru üzerine yaptığı inceleme ve araştırmayı sonuçlandırması gereken en geç süre hangisidir?",
-     "dogru": "3 ay",
-     "yanlis": "1 ay",
-     "dogruSolda": true,
-     "tabela": "3 ay",
-     "aciklama": "Kurul, inceleme ve araştırmasını en geç üç ay içinde sonuçlandırır.",
-     "yanlisNeden": "1 ay değil."
-    },
-    {
-     "id": "q16",
-     "olay": "Kamu görevlileri, göreve başlarken etik davranış ilkelerine uygun davranacaklarını taahhüt eden etik sözleşmeyi imzalar.",
-     "soru": "İmzalanan etik sözleşme hangisinde saklanır?",
-     "dogru": "Personelin özlük dosyasında",
-     "yanlis": "Kurumun etik komisyonunda",
-     "dogruSolda": false,
-     "tabela": "Personelin özlük dosyasında",
-     "aciklama": "Belge Etik Kuruluna gönderilmez; personelin özlük dosyasına konur.",
-     "yanlisNeden": "Yer değiştirildi: Etik komisyonu belgeyi saklamaz."
-    },
-    {
-     "id": "q12",
-     "olay": "Bir veli, okul müdürünün etik davranış ilkelerini ihlal ettiğini düşünerek Kamu Görevlileri Etik Kuruluna başvurmak istemektedir.",
-     "soru": "Etik Kuruluna başvuruyla ilgili hangisi yanlıştır?",
-     "dogru": "Yargıda görülmekte olan bir konuda da başvuru yapılabilir",
-     "yanlis": "Sözlü başvuru tutanağa geçirilerek yapılabilir",
-     "dogruSolda": true,
-     "tabela": "Etik sözleşme ve etik",
-     "aciklama": "Yargı organlarınca incelenmekte olan veya karara bağlanmış uyuşmazlıklar hakkında başvuru yapılamaz. Başvuru dilekçe, e-posta veya tutanağa geçirilen sözlü başvuru ile yapılır; menfaat şartı aranmaz.",
-     "yanlisNeden": "Sözlü başvuru tutanakla yapılabilir.",
-     "anlat": [
-      "**Etik sözleşme ve etik komisyonu**\n\n• Kurula başvuru **yazılı dilekçe, e-posta** veya **tutanağa geçirilen sözlü başvuru** ile yapılır. Başvuranın menfaatinin etkilenmiş olması **şartı aranmaz**. Yargıya taşınmış konularda başvuru yapılamaz."
-     ]
-    },
-    {
-     "id": "q17",
-     "olay": "Bir öğretmen, okulunda yaşanan etik dışı bir uygulamayla ilgili Kamu Görevlileri Etik Kuruluna başvurmayı düşünmektedir.",
-     "soru": "Etik Kuruluna başvuruyla ilgili hangisi doğrudur?",
-     "dogru": "Başvuranın menfaatinin etkilenmiş olması şartı aranmaz",
-     "yanlis": "Yargıya taşınmış konularda da başvurulabilir",
-     "dogruSolda": false,
-     "tabela": "Etik sözleşme ve etik",
-     "aciklama": "Başvuru e-posta ve tutanağa geçirilen sözlü başvuruyla da yapılabilir; yargıdaki konular başvuruya kapalıdır, inceleme en geç üç ayda biter.",
-     "yanlisNeden": "İstisna silindi: Yargıya taşınmış konular başvuruya kapalıdır."
-    },
-    {
-     "id": "q11",
-     "olay": "Bir öğretmen, okul müdürü tarafından aylardır öğretmenler kurulunda küçük düşürülmekte, sürekli eleştirilmekte ve sosyal etkinliklerin dışında bırakılmaktadır.",
-     "soru": "Öğretmene uygulanan bu sistemli ve uzun süreli psikolojik baskı aşağıdaki kavramlardan hangisiyle açıklanır?",
-     "dogru": "Mobbing (yıldırma)",
-     "yanlis": "Çıkar çatışması",
-     "dogruSolda": false,
-     "tabela": "Mobbing (yıldırma)",
-     "aciklama": "Bir çalışana sistemli ve uzun süreli psikolojik baskı uygulanması mobbing (yıldırma) olarak adlandırılır.",
-     "yanlisNeden": "Çıkar çatışması kişisel çıkarın görevi etkilemesidir.",
-     "anlat": [
-      "**Okulda etik dışı davranışlar**\n\n• **Nepotizm**: Akraba kayırmacılığı\n• **Kronizm**: Eş-dost, arkadaş kayırmacılığı\n• **Patronaj**: Siyasal kayırmacılık\n• **Mobbing (yıldırma)**: Bir çalışana sistemli ve uzun süreli psikolojik baskı uygulanması\n• **Çıkar çatışması**: Görevi tarafsız yapmayı etkileyen veya etkiliyor gibi görünen kişisel çıkar"
-     ]
-    },
-    {
-     "id": "q13",
-     "olay": "Bir okul müdürü, okulun ihtiyacı olan temizlik malzemelerinin kardeşinin sahibi olduğu firmadan alınmasına ilişkin karara katılmıştır.",
-     "soru": "Müdürün bu davranışı etik açıdan aşağıdaki durumlardan hangisini oluşturur?",
-     "dogru": "Çıkar çatışması",
+     "id": "c6",
+     "olay": "Müdür, kendini halka hizmet etmekle görevli saydı; vatandaşın işini kolaylaştırdı.",
+     "soru": "Hangi ilke?",
+     "dogru": "Halka hizmet bilinci",
      "yanlis": "Hesap verebilirlik",
-     "dogruSolda": true,
-     "tabela": "Çıkar çatışması",
-     "aciklama": "Görevi tarafsız yapmayı etkileyen veya etkiliyor gibi görünen kişisel ya da yakınlarına ait çıkar, çıkar çatışmasıdır; müdür durumu üstüne bildirip karardan uzak durmalıdır.",
-     "yanlisNeden": "Hesap verebilirlik eylemlerin sonucundan sorumlu olmaktır."
+     "dogruSolda": false,
+     "tabela": "Halka hizmet bilinci",
+     "aciklama": "Halka hizmet etmeyi esas almak halka hizmet bilincidir.",
+     "yanlisNeden": "Hesap verebilirlik yaptığının hesabını vermektir."
     },
     {
-     "id": "q18",
-     "olay": "Bir okulda bir müdür yardımcısı, uzun süredir bir öğretmeni sürekli eleştirmekte, ona anlamsız görevler vermekte ve diğer öğretmenlerle iletişimini engellemektedir.",
-     "soru": "Bir çalışana sistemli ve uzun süreli olarak uygulanan bu psikolojik baskı aşağıdaki kavramlardan hangisiyle adlandırılır?",
-     "dogru": "Mobbing",
-     "yanlis": "Kronizm",
+     "id": "c7",
+     "olay": "Müdür, kararlarını okulun misyonuna ve kurumun amaçlarına göre verdi.",
+     "soru": "Hangi ilke?",
+     "dogru": "Amaç ve misyona bağlılık",
+     "yanlis": "Saydamlık",
      "dogruSolda": true,
-     "tabela": "Mobbing",
-     "aciklama": "Kayırmacılık türleri çeldiricidir; sistemli ve uzun süreli psikolojik baskı mobbingdir (yıldırma).",
-     "yanlisNeden": "Etik kavram karıştırıldı: Kronizm eş-dost kayırmadır."
+     "tabela": "Amaç ve misyona bağlılık",
+     "aciklama": "Kurum amacına bağlı karar bu ilkedir.",
+     "yanlisNeden": "Saydamlık bilgiyi açık tutmaktır."
+    },
+    {
+     "id": "c8",
+     "olay": "Müdür, toplum gözünde güvenilir olmaya ve kurumun saygınlığını korumaya özen gösterdi.",
+     "soru": "Hangi ilke?",
+     "dogru": "Saygınlık ve güven",
+     "yanlis": "Savurganlıktan kaçınma",
+     "dogruSolda": false,
+     "tabela": "Saygınlık ve güven",
+     "aciklama": "Güven ve saygınlığı korumak bu ilkedir.",
+     "yanlisNeden": "Savurganlık kamu kaynağıyla ilgilidir."
+    },
+    {
+     "id": "c9",
+     "olay": "Öğretmen, okulda yapılan bir usulsüzlüğü gördü.",
+     "soru": "Ne yapmakla yükümlüdür?",
+     "dogru": "Yetkili makama bildirmek",
+     "yanlis": "Kimseye söylememek",
+     "dogruSolda": true,
+     "tabela": "Yetkili makama bildirmek",
+     "aciklama": "Etik ihlali gören, yetkili makama bildirmekle yükümlüdür.",
+     "yanlisNeden": "Susmak etik ilkesine aykırıdır.",
+     "anlat": [
+      "İlkeler (2):\n• **Yetkili makamlara bildirim:** etik dışı veya yasa dışı durumu bildirmek; amir, bildirenin **kimliğini gizli tutar** ve ona zarar gelmemesi için önlem alır.\n• **Çıkar çatışmasından kaçınma**\n• **Görev ve yetkiyi menfaat sağlamak için kullanmama**\n• **Hediye almama**\n• **Kamu mallarını amacı dışında kullanmama, savurganlıktan kaçınma**\n• **Bilgi verme, saydamlık ve katılımcılık; hesap verebilirlik**\n• **Mal bildiriminde bulunma**"
+     ]
+    },
+    {
+     "id": "c10",
+     "olay": "Usulsüzlüğü bildiren öğretmenin kimliği konusunda amirin yükümlülüğü nedir?",
+     "soru": "",
+     "dogru": "Kimliğini gizli tutmak",
+     "yanlis": "Kimliğini herkese duyurmak",
+     "dogruSolda": true,
+     "tabela": "Kimliğini gizli tutmak",
+     "aciklama": "Amir bildirenin kimliğini gizler ve korur.",
+     "yanlisNeden": "Kimliği açıklamak bildireni tehlikeye atar."
+    },
+    {
+     "id": "c11",
+     "olay": "Müdür, kendi şirketinin okul kantini ihalesine girdiği komisyonda görev aldı.",
+     "soru": "Hangi ilke çiğnendi?",
+     "dogru": "Çıkar çatışmasından kaçınma",
+     "yanlis": "Nezaket",
+     "dogruSolda": false,
+     "tabela": "Çıkar çatışmasından kaçınma",
+     "aciklama": "Kişisel çıkarın görevi etkilemesi çıkar çatışmasıdır.",
+     "yanlisNeden": "Nezaket saygılı davranmaktır."
+    },
+    {
+     "id": "c12",
+     "olay": "Müdür, makamını kullanarak oğlunun dershane borcunu sildirdi.",
+     "soru": "Hangi ilke çiğnendi?",
+     "dogru": "Görev ve yetkiyi menfaat için kullanmama",
+     "yanlis": "Mal bildirimi",
+     "dogruSolda": true,
+     "tabela": "Görev ve yetkiyi menfaat",
+     "aciklama": "Yetkiyi kişisel menfaat için kullanmak yasaktır.",
+     "yanlisNeden": "Mal bildirimi mal varlığını bildirmektir."
+    },
+    {
+     "id": "c13",
+     "olay": "Müdür, okulun yazıcısını bütün gün açık bırakıp gereksiz kâğıt harcattı.",
+     "soru": "Hangi ilke çiğnendi?",
+     "dogru": "Savurganlıktan kaçınma",
+     "yanlis": "Tarafsızlık",
+     "dogruSolda": false,
+     "tabela": "Savurganlıktan kaçınma",
+     "aciklama": "Kamu malını savurganca kullanmak yasaktır.",
+     "yanlisNeden": "Tarafsızlık ayrım yapmamaktır."
+    },
+    {
+     "id": "c14",
+     "olay": "Müdür, okul bütçesinin nasıl harcandığını velilere açıkça anlattı ve hesabını verdi.",
+     "soru": "Hangi ilke?",
+     "dogru": "Saydamlık ve hesap verebilirlik",
+     "yanlis": "Hediye almama",
+     "dogruSolda": true,
+     "tabela": "Saydamlık ve hesap",
+     "aciklama": "Bilgi verme ve hesap verme saydamlık ve hesap verebilirliktir.",
+     "yanlisNeden": "Hediye kuralı ayrı bir ilkedir."
+    },
+    {
+     "id": "c15",
+     "olay": "Kamu görevlisi, mal varlığını kanunda belirtilen dönemlerde bildirdi.",
+     "soru": "Hangi ilke?",
+     "dogru": "Mal bildiriminde bulunma",
+     "yanlis": "Katılımcılık",
+     "dogruSolda": false,
+     "tabela": "Mal bildiriminde bulunma",
+     "aciklama": "Mal varlığını bildirmek mal bildirimidir.",
+     "yanlisNeden": "Katılımcılık paydaşları karara katmaktır."
+    },
+    {
+     "id": "c16",
+     "olay": "Müdür, okulun aracını tatile giderken kullandı.",
+     "soru": "Hangi ilke çiğnendi?",
+     "dogru": "Kamu malını amacı dışında kullanmama",
+     "yanlis": "Nezaket",
+     "dogruSolda": true,
+     "tabela": "Kamu malını amacı dışında",
+     "aciklama": "Kamu malı yalnız amacı için kullanılır.",
+     "yanlisNeden": "Nezaket iletişimle ilgilidir."
     }
    ]
   },
   {
-   "id": "y4",
-   "ad": "4. Okulda etik dışı davranışlar",
-   "alt": "Etik kuramların diğer adları, Kamuda diğer etik dışı davranışlar",
+   "id": "hediye",
+   "ad": "Hediye kuralı yolu",
+   "alt": "Alınabilir, alınamaz",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q10",
-     "olay": "Bir kurum yöneticisi, boş kadrolara yapılacak atamalarda liyakate bakmaksızın akrabalarını tercih etmiş ve onlara ayrıcalık tanımıştır.",
-     "soru": "Yöneticinin bu davranışı aşağıdaki kavramlardan hangisiyle ifade edilir?",
+     "id": "d1",
+     "olay": "Bir firma okula bilgisayar bağışladı; bilgisayar demirbaşa kaydedilip duyuruldu.",
+     "soru": "Bu bağış nasıl?",
+     "dogru": "Alınabilir",
+     "yanlis": "Yasak",
+     "dogruSolda": false,
+     "tabela": "Alınabilir",
+     "aciklama": "Kuruma yapılan, demirbaşa kaydedilip açıklanan bağış yasak dışındadır.",
+     "yanlisNeden": "Kişiye değil kuruma verildiği için yasak değildir.",
+     "anlat": [
+      "**Temel ilke:** kamu görevlisi **hediye almaz**, ona hediye **verilmez**.\n\n**Yasak dışında (alınabilir):**\n• Kuruma katkı sağlayan, **demirbaşa kaydedilip kamuoyuna açıklanan** bağışlar\n• **Kitap, dergi, takvim, CD** gibi ürünler\n• **Halka açık yarışma ve kampanyalarda** kazanılan ödüller\n• **Herkese açık etkinliklerde** verilen hatıra hediyeleri\n• Herkese dağıtılan, **sembolik değerli tanıtım** ürünleri"
+     ]
+    },
+    {
+     "id": "d2",
+     "olay": "Yayınevi, öğretmene bir takvim ve bir dergi gönderdi.",
+     "soru": "Bu nasıl?",
+     "dogru": "Alınabilir",
+     "yanlis": "Yasak",
+     "dogruSolda": true,
+     "tabela": "Alınabilir",
+     "aciklama": "Kitap, dergi, takvim gibi ürünler yasak dışındadır.",
+     "yanlisNeden": "Bunlar sembolik değerli yayınlardır."
+    },
+    {
+     "id": "d3",
+     "olay": "Öğretmen, halka açık bir kompozisyon yarışmasında ödül kazandı.",
+     "soru": "Bu ödül nasıl?",
+     "dogru": "Alınabilir",
+     "yanlis": "Yasak",
+     "dogruSolda": false,
+     "tabela": "Alınabilir",
+     "aciklama": "Halka açık yarışmada kazanılan ödül yasak dışındadır.",
+     "yanlisNeden": "Yarışma herkese açık olduğu için hediye sayılmaz."
+    },
+    {
+     "id": "d4",
+     "olay": "Öğretmenlere bir kongrede herkese verilen sembolik kalem dağıtıldı.",
+     "soru": "Bu nasıl?",
+     "dogru": "Alınabilir",
+     "yanlis": "Yasak",
+     "dogruSolda": true,
+     "tabela": "Alınabilir",
+     "aciklama": "Herkese açık etkinlikte verilen hatıra ve tanıtım ürünü alınabilir.",
+     "yanlisNeden": "Sembolik ve herkese verilen ürün yasak değildir."
+    },
+    {
+     "id": "d5",
+     "olay": "Veli, öğretmenler gününde öğretmene küçük bir kutu çikolata getirdi.",
+     "soru": "Bu hediye nasıl?",
+     "dogru": "Yasak",
+     "yanlis": "Alınabilir",
+     "dogruSolda": false,
+     "tabela": "Yasak",
+     "aciklama": "Hizmetten yararlananın verdiği gıda yasaktır; değerinin düşük olması değiştirmez.",
+     "yanlisNeden": "Düşük değer yasağı kaldırmaz.",
+     "anlat": [
+      "**Yasak kapsamında (alınamaz):**\n• İş veya çıkar ilişkisi olanlardan **karşılama, veda, kutlama** hediyeleri\n• **Burs, seyahat, ücretsiz konaklama, hediye çeki**\n• **Hizmetten yararlananların** verdiği eşya, giysi, takı veya **gıda**\n• Piyasa fiyatına göre **makul olmayan bedelle** alım-satım\n• İş ilişkisi olanlardan alınan **borç ve kredi**\n\nÖğretmene **velinin** getirdiği takı veya yiyecek **yasaktır**; **değerinin düşük olması** bunu değiştirmez."
+     ]
+    },
+    {
+     "id": "d6",
+     "olay": "Okula malzeme satan firma, müdüre ücretsiz tatil konaklaması teklif etti.",
+     "soru": "Bu nasıl?",
+     "dogru": "Yasak",
+     "yanlis": "Alınabilir",
+     "dogruSolda": true,
+     "tabela": "Yasak",
+     "aciklama": "Ücretsiz konaklama yasak kapsamındadır.",
+     "yanlisNeden": "İş ilişkisi olan firmadan alınamaz."
+    },
+    {
+     "id": "d7",
+     "olay": "Okulun servis firması, yeni gelen müdüre \"hoş geldin\" hediyesi gönderdi.",
+     "soru": "Bu nasıl?",
+     "dogru": "Yasak",
+     "yanlis": "Alınabilir",
+     "dogruSolda": false,
+     "tabela": "Yasak",
+     "aciklama": "İş ilişkisi olandan karşılama hediyesi yasaktır.",
+     "yanlisNeden": "Kutlama ve karşılama hediyesi alınamaz."
+    },
+    {
+     "id": "d8",
+     "olay": "Müdür, okula iş yapan müteahhitten piyasa değerinin çok altında bir araba satın aldı.",
+     "soru": "Bu nasıl?",
+     "dogru": "Yasak",
+     "yanlis": "Alınabilir",
+     "dogruSolda": true,
+     "tabela": "Yasak",
+     "aciklama": "Makul olmayan bedelle alım-satım yasaktır.",
+     "yanlisNeden": "Düşük fiyat örtülü hediyedir."
+    },
+    {
+     "id": "d9",
+     "olay": "Müdür, okula iş yapan firmadan borç para aldı.",
+     "soru": "Bu nasıl?",
+     "dogru": "Yasak",
+     "yanlis": "Alınabilir",
+     "dogruSolda": false,
+     "tabela": "Yasak",
+     "aciklama": "İş ilişkisi olandan borç ve kredi alınamaz.",
+     "yanlisNeden": "Borç da bir menfaattir."
+    },
+    {
+     "id": "d10",
+     "olay": "Kantin işletmecisi, müdüre alışveriş merkezi hediye çeki verdi.",
+     "soru": "Bu nasıl?",
+     "dogru": "Yasak",
+     "yanlis": "Alınabilir",
+     "dogruSolda": false,
+     "tabela": "Yasak",
+     "aciklama": "Hediye çeki yasak kapsamındadır.",
+     "yanlisNeden": "Hediye çeki para yerine geçer."
+    }
+   ]
+  },
+  {
+   "id": "sozlesme",
+   "ad": "Etik sözleşme ve komisyon yolu",
+   "alt": "İmza, komisyon, kurul",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "s1",
+     "olay": "İmzalanan etik sözleşme nereye konur?",
+     "soru": "",
+     "dogru": "Özlük dosyasına",
+     "yanlis": "Okul arşivine",
+     "dogruSolda": true,
+     "tabela": "Özlük dosyasına",
+     "aciklama": "Etik sözleşme özlük dosyasına konur.",
+     "yanlisNeden": "Genel arşive değil kişinin dosyasına girer.",
+     "anlat": [
+      "• Kamu görevlileri **Etik Sözleşme** imzalar; belge **özlük dosyasına** konur.\n• Kurumun **üst yöneticisi**, kurum içinden **en az üç kişilik** bir **etik komisyonu** kurar.\n• Etik Kurulu incelemesini **en geç üç ay** içinde bitirir.\n• Kurula başvuru: **yazılı dilekçe, e-posta** ya da **tutanağa geçirilen sözlü başvuru**.\n• Başvuranın **menfaatinin etkilenmiş olması şartı aranmaz**.\n• **Yargıya taşınmış** konularda başvuru yapılamaz."
+     ]
+    },
+    {
+     "id": "s2",
+     "olay": "Kurum etik komisyonu en az kaç kişiden oluşur?",
+     "soru": "",
+     "dogru": "Üç",
+     "yanlis": "Beş",
+     "dogruSolda": false,
+     "tabela": "Üç",
+     "aciklama": "Etik komisyonu en az üç kişiliktir.",
+     "yanlisNeden": "Beş kişi şartı yoktur."
+    },
+    {
+     "id": "s3",
+     "olay": "Kurumda etik komisyonunu kim kurar?",
+     "soru": "",
+     "dogru": "Üst yönetici",
+     "yanlis": "Etik Kurulu başkanı",
+     "dogruSolda": true,
+     "tabela": "Üst yönetici",
+     "aciklama": "Komisyonu kurumun üst yöneticisi kurar.",
+     "yanlisNeden": "Etik Kurulu başkanı kurum komisyonunu kurmaz."
+    },
+    {
+     "id": "s4",
+     "olay": "Etik Kurulu bir başvuruyu en geç ne kadar sürede sonuçlandırır?",
+     "soru": "",
+     "dogru": "Üç ay",
+     "yanlis": "Bir yıl",
+     "dogruSolda": false,
+     "tabela": "Üç ay",
+     "aciklama": "İnceleme en geç üç ayda biter.",
+     "yanlisNeden": "Bir yıl çok uzundur; süre üç aydır."
+    },
+    {
+     "id": "s5",
+     "olay": "Hangisi Etik Kuruluna başvuru yolu değildir?",
+     "soru": "",
+     "dogru": "İsimsiz telefon ihbarı",
+     "yanlis": "E-posta",
+     "dogruSolda": true,
+     "tabela": "İsimsiz telefon ihbarı",
+     "aciklama": "Başvuru yazılı dilekçe, e-posta veya tutanağa geçirilen sözlü başvuruyla yapılır.",
+     "yanlisNeden": "E-posta geçerli bir başvuru yoludur."
+    },
+    {
+     "id": "s6",
+     "olay": "Vatandaş, kendisini ilgilendirmeyen bir etik ihlal için Etik Kuruluna başvurabilir mi?",
+     "soru": "",
+     "dogru": "Evet, menfaat şartı aranmaz",
+     "yanlis": "Hayır, yalnız zarar gören başvurur",
+     "dogruSolda": false,
+     "tabela": "Evet, menfaat şartı aranmaz",
+     "aciklama": "Başvuranın menfaatinin etkilenmesi şartı aranmaz.",
+     "yanlisNeden": "Zarar görme şartı yoktur."
+    },
+    {
+     "id": "s7",
+     "olay": "Mahkemede görülen bir konu için Etik Kuruluna başvurulabilir mi?",
+     "soru": "",
+     "dogru": "Hayır",
+     "yanlis": "Evet",
+     "dogruSolda": true,
+     "tabela": "Hayır",
+     "aciklama": "Yargıya taşınmış konularda başvuru yapılamaz.",
+     "yanlisNeden": "Yargıdaki konu Kurulun alanından çıkar."
+    }
+   ]
+  },
+  {
+   "id": "kayirma",
+   "ad": "Etik dışı davranışlar yolu",
+   "alt": "Kayırmacılık, mobbing, irtikâp, rüşvet",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "n1",
+     "olay": "Müdür, kuzenini okulun en iyi görevine getirdi.",
+     "soru": "Bu nedir?",
      "dogru": "Nepotizm",
-     "yanlis": "Patronaj",
+     "yanlis": "Kronizm",
      "dogruSolda": false,
      "tabela": "Nepotizm",
-     "aciklama": "Akraba kayırmacılığı nepotizmdir. Eş-dost kayırmacılığı kronizm, siyasal kayırmacılık patronajdır.",
-     "yanlisNeden": "Patronaj siyasal kayırmacılıktır.",
+     "aciklama": "Akraba kayırmak nepotizmdir.",
+     "yanlisNeden": "Kronizm arkadaş kayırmaktır.",
      "anlat": [
-      "**Okulda etik dışı davranışlar**\n\nBurada çok kişi yanılıyor: **Nepotizm** yalnız akraba kayırmadır. Arkadaşı veya tanıdığı kayırmak **kronizm**, siyasi yakınlık nedeniyle kayırmak **patronajdır**."
+      "• **Nepotizm:** **akraba** kayırmacılığı\n• **Kronizm:** **eş-dost, arkadaş** kayırmacılığı\n• **Patronaj:** **siyasal** kayırmacılık\n• **Partizanlık:** **siyasi görüşe** göre kayırmak\n• **Mobbing (yıldırma):** bir çalışana **sistemli ve uzun süreli** psikolojik baskı\n• **Çıkar çatışması:** görevi tarafsız yapmayı etkileyen ya da etkiliyor gibi görünen kişisel çıkar"
      ]
     },
     {
-     "id": "q14",
-     "olay": "Bir kurum yöneticisi, görevlendirme ve ödüllendirmelerde kendisiyle aynı siyasi görüşü paylaşan kişileri kayırmaktadır.",
-     "soru": "Yöneticinin bu davranışı aşağıdaki kavramlardan hangisiyle ifade edilir?",
-     "dogru": "Patronaj",
+     "id": "n2",
+     "olay": "Müdür, eski okul arkadaşına ders dağılımında en iyi saatleri verdi.",
+     "soru": "Bu nedir?",
+     "dogru": "Kronizm",
      "yanlis": "Nepotizm",
+     "dogruSolda": true,
+     "tabela": "Kronizm",
+     "aciklama": "Arkadaş kayırmak kronizmdir.",
+     "yanlisNeden": "Nepotizm akraba kayırmaktır."
+    },
+    {
+     "id": "n3",
+     "olay": "Bir siyasi yöneticinin isteğiyle, aynı partiden olanlar görevlere getirildi.",
+     "soru": "Bu nedir?",
+     "dogru": "Patronaj",
+     "yanlis": "Kronizm",
      "dogruSolda": false,
      "tabela": "Patronaj",
-     "aciklama": "Nepotizm akraba, kronizm eş-dost kayırmacılığıdır; siyasal kayırmacılık patronajdır.",
-     "yanlisNeden": "Kayırmacılık türü karıştırıldı: Nepotizm akraba kayırmadır."
+     "aciklama": "Siyasal kayırmacılık patronajdır.",
+     "yanlisNeden": "Kronizm arkadaş kayırmaktır."
     },
     {
-     "id": "q20",
-     "olay": "Bir okul müdürü kararlarında \"Başkalarının sana nasıl davranmasını istiyorsan sen de onlara öyle davran\" ilkesini evrensel bir kural olarak temel almaktadır.",
-     "soru": "Bu müdür aşağıdaki etik kuramlardan hangisine göre hareket etmektedir?",
-     "dogru": "Deontolojik etik",
-     "yanlis": "Sezgici etik",
+     "id": "n4",
+     "olay": "Müdür, aylardır bir öğretmeni toplantılarda aşağılıyor, ona angarya iş veriyor, onu dışlıyor.",
+     "soru": "Bu nedir?",
+     "dogru": "Mobbing (yıldırma)",
+     "yanlis": "Nepotizm",
+     "dogruSolda": true,
+     "tabela": "Mobbing (yıldırma)",
+     "aciklama": "Sistemli ve uzun süreli psikolojik baskı mobbingdir.",
+     "yanlisNeden": "Nepotizm akraba kayırmadır."
+    },
+    {
+     "id": "n5",
+     "olay": "Müdür, kendi görüşünden olan öğretmenleri ödüllendirdi, karşıt görüştekileri cezalandırdı.",
+     "soru": "Bu nedir?",
+     "dogru": "Partizanlık",
+     "yanlis": "Mobbing",
      "dogruSolda": false,
-     "tabela": "Deontolojik etik",
-     "aciklama": "Sonuççu etik sonuçların faydasına bakar; ilkeye ve ödeve bağlı kalan, altın kuralı esas alan yaklaşım deontolojik (ödev) etiğidir.",
-     "yanlisNeden": "Benzer kuram: Sezgici etik doğruyu sezgiyle bilmektir.",
-     "anlat": [
-      "**Etik kuramların diğer adları**\n\n• **Ödev etiği**: **Deontolojik etik** (Kant): sonuca değil ilkeye bakar. \"Başkalarının sana nasıl davranmasını istiyorsan sen de öyle davran\" (**altın kural**) bu anlayışa örnektir\n• **Sonuççu etik**: **Teleolojik / faydacı** etik\n• **Erdem etiği**: **Karakter temeline dayalı** etik\n• **Sezgici etik**: Doğruyu vicdan ve sezgiyle bilme\n• **Kazuistik etik**: Benzer **vakalardan** yola çıkarak karar verme"
-     ]
+     "tabela": "Partizanlık",
+     "aciklama": "Siyasi görüşe göre kayırmak partizanlıktır.",
+     "yanlisNeden": "Mobbing bir kişiye sistemli baskıdır."
     },
     {
-     "id": "q19",
-     "olay": "Bir okul müdürü, öğrencisini okula kaydettirmek isteyen bir veliye kaydın ancak okula belirli bir miktar bağış yapılırsa gerçekleşebileceğini söylemiş ve veliyi buna zorlamıştır.",
-     "soru": "Müdürün görevinin sağladığı nüfuzu kötüye kullanarak bir kişiyi kendisine ya da başkasına yarar sağlamaya mecbur etmesi aşağıdaki kavramlardan hangisiyle adlandırılır?",
+     "id": "n6",
+     "olay": "Görevli, \"Para vermezsen evrakını işleme koymam\" diyerek vatandaşı ödemeye zorladı.",
+     "soru": "Bu nedir?",
      "dogru": "İrtikâp",
      "yanlis": "Rüşvet",
      "dogruSolda": true,
      "tabela": "İrtikâp",
-     "aciklama": "Rüşvette karşılıklı anlaşma vardır; zorlama ve mecbur etme varsa irtikâptır.",
-     "yanlisNeden": "Benzer suç: Rüşvette zorlama değil, karşılıklı anlaşma vardır.",
+     "aciklama": "Nüfuzla zorlamak irtikâptır.",
+     "yanlisNeden": "Rüşvette karşılıklı anlaşma vardır.",
      "anlat": [
-      "**Kamuda diğer etik dışı davranışlar**\n\n• **İrtikâp**: Kamu görevlisinin **nüfuzunu kötüye kullanarak** birini kendisine ya da başkasına yarar sağlamaya **mecbur etmesi**\n• **Rüşvet**: Görevle ilgili bir işi yapmak ya da yapmamak için **anlaşarak** yarar sağlamak\n• **Zimmet**: Görevi nedeniyle elindeki kamu malını **kendine mal etmek**\n• **Angarya**: Bir kişiyi **karşılıksız ve zorla** çalıştırmak\n• **Partizanlık**: Siyasi görüşe göre kayırmak",
-      "**Kamuda diğer etik dışı davranışlar**\n\nBak hocam: **Zorlama** varsa irtikâp, **karşılıklı anlaşma** varsa rüşvettir."
+      "• **İrtikâp:** kamu görevlisinin **nüfuzunu kötüye kullanarak** birini yarar sağlamaya **mecbur etmesi** (zorlama)\n• **Rüşvet:** görevle ilgili bir işi yapmak ya da yapmamak için **anlaşarak** yarar sağlamak\n• **Zimmet:** görevi nedeniyle elindeki kamu malını **kendine mal etmek**\n• **Angarya:** bir kişiyi **karşılıksız ve zorla** çalıştırmak\n\n**Zorlama** varsa irtikâp, **karşılıklı anlaşma** varsa rüşvet."
      ]
     },
     {
-     "id": "q26",
-     "olay": "Bir okul müdürü öğretmenlerle yaptığı görüşmede, kimi öğretmenin bilgiye ve gerçeğe, kimisinin yarara ve kazanca, kimisinin güzelliğe ve uyuma, kimisinin de inanca öncelik verdiğini gözlemlemiştir.",
-     "soru": "Müdürün bu gözlemi aşağıdaki değer sınıflamalarından hangisiyle en iyi açıklanır?",
-     "dogru": "Spranger'in değer tipleri",
-     "yanlis": "Schwartz'ın evrensel değerleri",
+     "id": "n7",
+     "olay": "Müteahhit ile görevli anlaştı: ihaleyi verirse görevliye para ödenecek.",
+     "soru": "Bu nedir?",
+     "dogru": "Rüşvet",
+     "yanlis": "İrtikâp",
      "dogruSolda": false,
-     "tabela": "Spranger'in değer tipleri",
-     "aciklama": "Kuramsal, ekonomik, estetik ve dinî değer tipleri Spranger'in sınıflamasına aittir.",
-     "yanlisNeden": "Schwartz on evrensel değer belirler; bilgi, yarar, güzellik, inanç tipleri ona ait değildir.",
+     "tabela": "Rüşvet",
+     "aciklama": "Karşılıklı anlaşmayla yarar sağlamak rüşvettir.",
+     "yanlisNeden": "İrtikâpta zorlama vardır."
+    },
+    {
+     "id": "n8",
+     "olay": "Okul saymanı, okul aile birliğinin parasını kendi hesabına aktardı.",
+     "soru": "Bu nedir?",
+     "dogru": "Zimmet",
+     "yanlis": "Angarya",
+     "dogruSolda": true,
+     "tabela": "Zimmet",
+     "aciklama": "Görevi gereği elindeki kamu malını kendine mal etmek zimmettir.",
+     "yanlisNeden": "Angarya karşılıksız zorla çalıştırmaktır."
+    },
+    {
+     "id": "n9",
+     "olay": "Müdür, hizmetliyi hafta sonu ücret vermeden zorla kendi evinin bahçesinde çalıştırdı.",
+     "soru": "Bu nedir?",
+     "dogru": "Angarya",
+     "yanlis": "Zimmet",
+     "dogruSolda": false,
+     "tabela": "Angarya",
+     "aciklama": "Karşılıksız ve zorla çalıştırmak angaryadır.",
+     "yanlisNeden": "Zimmet kamu malını kendine mal etmektir."
+    }
+   ]
+  },
+  {
+   "id": "deger",
+   "ad": "Değer sınıflamaları yolu",
+   "alt": "Spranger, Güngör, Rokeach, Schwartz",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "v1",
+     "olay": "Öğretmen, hayatını bilgiye ve gerçeği aramaya adamış biri.",
+     "soru": "Spranger'e göre hangi değer tipi?",
+     "dogru": "Kuramsal (teorik)",
+     "yanlis": "Estetik",
+     "dogruSolda": false,
+     "tabela": "Kuramsal (teorik)",
+     "aciklama": "Bilgi ve gerçeği aramak kuramsal değerdir.",
+     "yanlisNeden": "Estetik değer güzelliğe yöneliktir.",
      "anlat": [
-      "**Değer sınıflamaları**\n\n• **Eduard Spranger**: Altı değer tipi: **kuramsal (teorik)**, **ekonomik**, **estetik**, **sosyal**, **siyasal (politik)**, **dinî**. Kişinin yaşam biçimi, ağır basan değerine göre şekillenir\n• **Erol Güngör**: Spranger'in altı değerine **ahlaki değer**i ekler (yedi grup)"
+      "**Eduard Spranger, altı değer tipi:** **kuramsal (teorik), ekonomik, estetik, sosyal, siyasal (politik), dinî**. Kişinin yaşam biçimi ağır basan değerine göre şekillenir.\n\n**Erol Güngör:** Spranger'in altı değerine **ahlaki değeri** ekler (yedi grup)."
      ]
     },
     {
-     "id": "q27",
-     "olay": "Bir sınıfta öğrencilerden \"dünyada en çok neyi değiştirmek isterdiniz?\" sorusuna yanıt istenmiştir. Öğrenciler; bütün insanların eşit haklara sahip olmasını, açlığın sona ermesini ve doğanın korunmasını istediklerini söylemiştir.",
-     "soru": "Schwartz'ın değer sınıflamasına göre öğrencilerin yanıtları en çok hangi değerle ilgilidir?",
+     "id": "v2",
+     "olay": "Öğretmen, her şeyi yararı ve kazancı açısından değerlendiriyor.",
+     "soru": "Spranger'e göre hangi değer tipi?",
+     "dogru": "Ekonomik",
+     "yanlis": "Sosyal",
+     "dogruSolda": true,
+     "tabela": "Ekonomik",
+     "aciklama": "Yarar ve kazanç ekonomik değerdir.",
+     "yanlisNeden": "Sosyal değer insan sevgisidir."
+    },
+    {
+     "id": "v3",
+     "olay": "Öğretmen, güzelliğe, uyuma ve sanata çok önem veriyor.",
+     "soru": "Spranger'e göre hangi değer tipi?",
+     "dogru": "Estetik",
+     "yanlis": "Dinî",
+     "dogruSolda": false,
+     "tabela": "Estetik",
+     "aciklama": "Güzellik ve uyum estetik değerdir.",
+     "yanlisNeden": "Dinî değer inanca yöneliktir."
+    },
+    {
+     "id": "v4",
+     "olay": "Öğretmen, başkalarına yardım etmeyi ve insan sevgisini her şeyin önünde tutuyor.",
+     "soru": "Spranger'e göre hangi değer tipi?",
+     "dogru": "Sosyal",
+     "yanlis": "Siyasal",
+     "dogruSolda": true,
+     "tabela": "Sosyal",
+     "aciklama": "İnsan sevgisi ve yardım sosyal değerdir.",
+     "yanlisNeden": "Siyasal değer güç ve yönetimdir."
+    },
+    {
+     "id": "v5",
+     "olay": "Öğretmen, güç kazanmak, yönetmek ve etkili olmak istiyor.",
+     "soru": "Spranger'e göre hangi değer tipi?",
+     "dogru": "Siyasal (politik)",
+     "yanlis": "Ekonomik",
+     "dogruSolda": false,
+     "tabela": "Siyasal (politik)",
+     "aciklama": "Güç ve yönetme isteği siyasal değerdir.",
+     "yanlisNeden": "Ekonomik değer yarar ve kazançtır."
+    },
+    {
+     "id": "v6",
+     "olay": "Öğretmen, hayatını inancına göre düzenliyor.",
+     "soru": "Spranger'e göre hangi değer tipi?",
+     "dogru": "Dinî",
+     "yanlis": "Kuramsal",
+     "dogruSolda": true,
+     "tabela": "Dinî",
+     "aciklama": "İnanca göre yaşamak dinî değerdir.",
+     "yanlisNeden": "Kuramsal değer bilgiye yöneliktir."
+    },
+    {
+     "id": "v7",
+     "olay": "Spranger'in altı değerine \"ahlaki değeri\" ekleyen kimdir?",
+     "soru": "",
+     "dogru": "Erol Güngör",
+     "yanlis": "Rokeach",
+     "dogruSolda": false,
+     "tabela": "Erol Güngör",
+     "aciklama": "Erol Güngör yedinci olarak ahlaki değeri ekledi.",
+     "yanlisNeden": "Rokeach amaç ve araç değerlerini ayırır."
+    },
+    {
+     "id": "v8",
+     "olay": "Rokeach'a göre \"özgürlük\" ve \"mutluluk\" hangi değerdir?",
+     "soru": "",
+     "dogru": "Amaç değer",
+     "yanlis": "Araç değer",
+     "dogruSolda": true,
+     "tabela": "Amaç değer",
+     "aciklama": "Ulaşılmak istenen son durum amaç değerdir.",
+     "yanlisNeden": "Araç değer amaca götüren davranıştır.",
+     "anlat": [
+      "**Milton Rokeach:**\n• **Amaç değerler:** ulaşılmak istenen **son durum** (özgürlük, mutluluk)\n• **Araç değerler:** o amaca götüren **davranış** (dürüstlük, sorumluluk)"
+     ]
+    },
+    {
+     "id": "v9",
+     "olay": "Rokeach'a göre \"dürüstlük\" ve \"sorumluluk\" hangi değerdir?",
+     "soru": "",
+     "dogru": "Araç değer",
+     "yanlis": "Amaç değer",
+     "dogruSolda": false,
+     "tabela": "Araç değer",
+     "aciklama": "Amaca götüren davranış araç değerdir.",
+     "yanlisNeden": "Amaç değer son durumdur."
+    },
+    {
+     "id": "v10",
+     "olay": "Öğrenci, dünyanın öbür ucundaki insanların ve doğanın iyiliği için kampanya yürüttü.",
+     "soru": "Schwartz'a göre hangi değer?",
      "dogru": "Evrenselcilik",
-     "yanlis": "Geleneksellik",
+     "yanlis": "İyilikseverlik",
      "dogruSolda": false,
      "tabela": "Evrenselcilik",
-     "aciklama": "Bütün insanların ve doğanın iyiliğini gözetmek Schwartz'ın evrenselcilik değeridir.",
-     "yanlisNeden": "Geleneksellik, kültürel ve dinî geleneklere bağlılıktır.",
+     "aciklama": "Bütün insanlık ve doğa evrenselciliktir.",
+     "yanlisNeden": "İyilikseverlik yakın çevreye yöneliktir.",
      "anlat": [
-      "**Değer sınıflamaları**\n\n• **Milton Rokeach**: **Amaç değerler** (ulaşılmak istenen son durum: özgürlük, mutluluk) ve **araç değerler** (o amaca götüren davranış: dürüstlük, sorumluluk)\n• **Shalom Schwartz**: On evrensel değer. **Bireysel:** güç, başarı, hazcılık, uyarılım, öz yönelim. **Toplumsal:** evrenselcilik, iyilikseverlik, geleneksellik, uyma, güvenlik",
-      "**Değer sınıflamaları**\n\nBurada çok kişi yanılıyor: Schwartz'ta **evrenselcilik** \"bütün insanların ve doğanın iyiliğini gözetmek\", **iyilikseverlik** ise \"yakın çevrenin iyiliğini gözetmek\"tir. Bütün insanlık geçiyorsa evrenselcilik."
+      "**Shalom Schwartz, on evrensel değer:**\n• **Bireysel:** **güç, başarı, hazcılık, uyarılım, öz yönelim**\n• **Toplumsal:** **evrenselcilik, iyilikseverlik, geleneksellik, uyma, güvenlik**\n\n**Evrenselcilik:** bütün insanların ve doğanın iyiliği. **İyilikseverlik:** yakın çevrenin iyiliği."
      ]
     },
     {
-     "id": "q28",
-     "olay": "Aşağıdaki ahlak eseri - yazar eşleştirmelerinden hangisi yanlıştır?",
-     "soru": "",
-     "dogru": "Kutadgu Bilig - Kaşgarlı Mahmud",
-     "yanlis": "Tehzibü'l-Ahlak - İbn Miskeveyh",
+     "id": "v11",
+     "olay": "Öğrenci, sınıf arkadaşlarına ve ailesine yardım etmeyi çok önemsiyor.",
+     "soru": "Schwartz'a göre hangi değer?",
+     "dogru": "İyilikseverlik",
+     "yanlis": "Evrenselcilik",
      "dogruSolda": true,
-     "tabela": "Türk-İslam düşüncesinde",
-     "aciklama": "Kutadgu Bilig Yusuf Has Hacib'indir; Kaşgarlı Mahmud Divanü Lügati't-Türk'ü yazmıştır.",
-     "yanlisNeden": "Tehzibü'l-Ahlak İbn Miskeveyh'indir; doğrudur.",
+     "tabela": "İyilikseverlik",
+     "aciklama": "Yakın çevrenin iyiliği iyilikseverliktir.",
+     "yanlisNeden": "Evrenselcilik bütün insanlığa yöneliktir."
+    },
+    {
+     "id": "v12",
+     "olay": "Öğrenci, heyecan veren yeni deneyimler ve maceralar arıyor.",
+     "soru": "Schwartz'a göre hangi değer?",
+     "dogru": "Uyarılım",
+     "yanlis": "Güvenlik",
+     "dogruSolda": false,
+     "tabela": "Uyarılım",
+     "aciklama": "Yenilik ve heyecan arayışı uyarılımdır.",
+     "yanlisNeden": "Güvenlik istikrar ve korunmadır."
+    },
+    {
+     "id": "v13",
+     "olay": "Öğrenci, kendi kararlarını kendisi vermeyi, bağımsız düşünmeyi istiyor.",
+     "soru": "Schwartz'a göre hangi değer?",
+     "dogru": "Öz yönelim",
+     "yanlis": "Uyma",
+     "dogruSolda": true,
+     "tabela": "Öz yönelim",
+     "aciklama": "Bağımsız düşünce ve karar öz yönelimdir.",
+     "yanlisNeden": "Uyma kurallara ve beklentilere uymaktır."
+    },
+    {
+     "id": "v14",
+     "olay": "Öğrenci, büyüklerinin beklentilerine ve kurallara uymayı önemsiyor.",
+     "soru": "Schwartz'a göre hangi değer?",
+     "dogru": "Uyma",
+     "yanlis": "Hazcılık",
+     "dogruSolda": false,
+     "tabela": "Uyma",
+     "aciklama": "Kurallara ve beklentilere uymak uymadır.",
+     "yanlisNeden": "Hazcılık zevk ve keyif arayışıdır."
+    },
+    {
+     "id": "v15",
+     "olay": "Öğrenci, atalarının adet ve geleneklerini sürdürmeyi önemsiyor.",
+     "soru": "Schwartz'a göre hangi değer?",
+     "dogru": "Geleneksellik",
+     "yanlis": "Güç",
+     "dogruSolda": true,
+     "tabela": "Geleneksellik",
+     "aciklama": "Gelenek ve göreneğe bağlılık gelenekselliktir.",
+     "yanlisNeden": "Güç başkaları üzerinde etki ve statüdür."
+    },
+    {
+     "id": "v16",
+     "olay": "Öğrenci, hayattan zevk almayı ve keyfine göre yaşamayı istiyor.",
+     "soru": "Schwartz'a göre hangi değer?",
+     "dogru": "Hazcılık",
+     "yanlis": "Başarı",
+     "dogruSolda": false,
+     "tabela": "Hazcılık",
+     "aciklama": "Zevk ve keyif arayışı hazcılıktır.",
+     "yanlisNeden": "Başarı yetkinliği göstermektir."
+    },
+    {
+     "id": "v17",
+     "olay": "Öğrenci, başkaları üzerinde söz sahibi olmayı ve statü kazanmayı istiyor.",
+     "soru": "Schwartz'a göre hangi değer?",
+     "dogru": "Güç",
+     "yanlis": "Öz yönelim",
+     "dogruSolda": true,
+     "tabela": "Güç",
+     "aciklama": "Statü ve kontrol güç değeridir.",
+     "yanlisNeden": "Öz yönelim bağımsızlıktır."
+    },
+    {
+     "id": "v18",
+     "olay": "Öğrenci, yeteneklerini göstererek takdir görmek ve başarılı olmak istiyor.",
+     "soru": "Schwartz'a göre hangi değer?",
+     "dogru": "Başarı",
+     "yanlis": "Uyarılım",
+     "dogruSolda": false,
+     "tabela": "Başarı",
+     "aciklama": "Yetkinliğini gösterip takdir görmek başarıdır.",
+     "yanlisNeden": "Uyarılım heyecan arayışıdır."
+    },
+    {
+     "id": "v19",
+     "olay": "Öğrenci, ailesinin ve ülkesinin huzurlu ve düzenli olmasını en çok önemsiyor.",
+     "soru": "Schwartz'a göre hangi değer?",
+     "dogru": "Güvenlik",
+     "yanlis": "Geleneksellik",
+     "dogruSolda": true,
+     "tabela": "Güvenlik",
+     "aciklama": "Düzen, huzur ve istikrar güvenliktir.",
+     "yanlisNeden": "Geleneksellik adetlere bağlılıktır."
+    }
+   ]
+  },
+  {
+   "id": "eser",
+   "ad": "Ahlak eserleri yolu",
+   "alt": "Türk-İslam düşüncesi",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "a1",
+     "olay": "Kutadgu Bilig'in yazarı kimdir?",
+     "soru": "",
+     "dogru": "Yusuf Has Hacib",
+     "yanlis": "Edip Ahmet Yükneki",
+     "dogruSolda": true,
+     "tabela": "Yusuf Has Hacib",
+     "aciklama": "Kutadgu Bilig Yusuf Has Hacib'indir.",
+     "yanlisNeden": "Yükneki Atabetü'l-Hakayık'ı yazdı.",
      "anlat": [
-      "**Türk-İslam düşüncesinde ahlak eserleri**\n\n• **Kutadgu Bilig**: Yusuf Has Hacib (siyasetname)\n• **Atabetü'l-Hakayık**: Edip Ahmet Yükneki (ahlaki öğütler)\n• **Tehzibü'l-Ahlak**: İbn Miskeveyh\n• **Ahlak-ı Nasırî**: Nasirüddin Tusi\n• **Ahlak-ı Alaî**: Kınalızade Ali Çelebi (Osmanlı)\n• **Fârâbî**, erdemleri düşünsel, ahlaki ve pratik erdemler olarak ele alır; erdemli toplum (el-Medinetü'l-Fâzıla) anlayışıyla bilinir."
+      "• **Kutadgu Bilig:** **Yusuf Has Hacib** (siyasetname)\n• **Atabetü'l-Hakayık:** **Edip Ahmet Yükneki** (ahlaki öğütler)\n• **Tehzibü'l-Ahlak:** **İbn Miskeveyh**\n• **Ahlak-ı Nasırî:** **Nasirüddin Tusi**\n• **Ahlak-ı Alaî:** **Kınalızade Ali Çelebi** (Osmanlı)\n\n**Fârâbî:** erdemleri **düşünsel, ahlaki ve pratik** erdemler olarak ele alır; **erdemli toplum (el-Medinetü'l-Fâzıla)** anlayışıyla bilinir."
      ]
+    },
+    {
+     "id": "a2",
+     "olay": "Atabetü'l-Hakayık'ın yazarı kimdir?",
+     "soru": "",
+     "dogru": "Edip Ahmet Yükneki",
+     "yanlis": "Kınalızade Ali Çelebi",
+     "dogruSolda": false,
+     "tabela": "Edip Ahmet Yükneki",
+     "aciklama": "Atabetü'l-Hakayık Edip Ahmet Yükneki'nindir.",
+     "yanlisNeden": "Kınalızade Ahlak-ı Alaî'yi yazdı."
+    },
+    {
+     "id": "a3",
+     "olay": "Tehzibü'l-Ahlak'ın yazarı kimdir?",
+     "soru": "",
+     "dogru": "İbn Miskeveyh",
+     "yanlis": "Nasirüddin Tusi",
+     "dogruSolda": true,
+     "tabela": "İbn Miskeveyh",
+     "aciklama": "Tehzibü'l-Ahlak İbn Miskeveyh'indir.",
+     "yanlisNeden": "Tusi Ahlak-ı Nasırî'yi yazdı."
+    },
+    {
+     "id": "a4",
+     "olay": "Ahlak-ı Nasırî'nin yazarı kimdir?",
+     "soru": "",
+     "dogru": "Nasirüddin Tusi",
+     "yanlis": "İbn Miskeveyh",
+     "dogruSolda": false,
+     "tabela": "Nasirüddin Tusi",
+     "aciklama": "Ahlak-ı Nasırî Nasirüddin Tusi'nindir.",
+     "yanlisNeden": "İbn Miskeveyh Tehzibü'l-Ahlak'ı yazdı."
+    },
+    {
+     "id": "a5",
+     "olay": "Osmanlı döneminde yazılan Ahlak-ı Alaî kimindir?",
+     "soru": "",
+     "dogru": "Kınalızade Ali Çelebi",
+     "yanlis": "Yusuf Has Hacib",
+     "dogruSolda": true,
+     "tabela": "Kınalızade Ali Çelebi",
+     "aciklama": "Ahlak-ı Alaî Kınalızade Ali Çelebi'nindir.",
+     "yanlisNeden": "Yusuf Has Hacib Kutadgu Bilig'i yazdı."
+    },
+    {
+     "id": "a6",
+     "olay": "\"Erdemli toplum\" (el-Medinetü'l-Fâzıla) anlayışıyla bilinen düşünür kimdir?",
+     "soru": "",
+     "dogru": "Fârâbî",
+     "yanlis": "Kant",
+     "dogruSolda": false,
+     "tabela": "Fârâbî",
+     "aciklama": "Erdemli toplum Fârâbî'nindir.",
+     "yanlisNeden": "Kant ödev etiğiyle anılır."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Bir davranış hukuka uygunsa her zaman etik midir?",
+   "soru": "",
+   "dogru": "Hayır, olmayabilir",
+   "yanlis": "Evet, her zaman etiktir",
+   "dogruSolda": true,
+   "tabela": "Hayır, olmayabilir",
+   "aciklama": "Hukuka uygun her davranış etik olmayabilir.",
+   "yanlisNeden": "Etik hukuktan geniştir."
+  },
+  {
+   "id": "e2",
+   "olay": "Müdür, \"Bu kuralı çiğnemek kimseye zarar vermese de ben kurala uyarım; ödevim bu\" dedi.",
+   "soru": "Hangi etik?",
+   "dogru": "Ödev (deontolojik)",
+   "yanlis": "Sonuççu",
+   "dogruSolda": false,
+   "tabela": "Ödev (deontolojik)",
+   "aciklama": "İlkeye bağlılık ödev etiğidir.",
+   "yanlisNeden": "Sonuççu etik sonucu hesaplar."
+  },
+  {
+   "id": "e3",
+   "olay": "Müdür, kaynağı en çok öğrencinin yararlanacağı projeye ayırdı.",
+   "soru": "Hangi etik?",
+   "dogru": "Sonuççu (faydacı)",
+   "yanlis": "Erdem",
+   "dogruSolda": true,
+   "tabela": "Sonuççu (faydacı)",
+   "aciklama": "En çok kişiye fayda sonuççu etiktir.",
+   "yanlisNeden": "Erdem etiği karaktere bakar."
+  },
+  {
+   "id": "e4",
+   "olay": "Faydacı etiğin temsilcileri kimdir?",
+   "soru": "",
+   "dogru": "Bentham ve Mill",
+   "yanlis": "Kant ve Aristoteles",
+   "dogruSolda": false,
+   "tabela": "Bentham ve Mill",
+   "aciklama": "Faydacı etik Bentham ve Mill'indir.",
+   "yanlisNeden": "Kant ödev, Aristoteles erdem etiğidir."
+  },
+  {
+   "id": "e5",
+   "olay": "Erdem etiği kiminle anılır?",
+   "soru": "",
+   "dogru": "Aristoteles",
+   "yanlis": "Bentham",
+   "dogruSolda": true,
+   "tabela": "Aristoteles",
+   "aciklama": "Erdem etiği Aristoteles'indir.",
+   "yanlisNeden": "Bentham faydacı etiktir."
+  },
+  {
+   "id": "e6",
+   "olay": "Hangi etik karakter temeline dayanır?",
+   "soru": "",
+   "dogru": "Erdem etiği",
+   "yanlis": "Kazuistik etik",
+   "dogruSolda": false,
+   "tabela": "Erdem etiği",
+   "aciklama": "Erdem etiği karakter temellidir.",
+   "yanlisNeden": "Kazuistik benzer vakalardan karar verir."
+  },
+  {
+   "id": "e7",
+   "olay": "Okul müdürünün bir veliye dini inancından dolayı farklı davranması hangi ilkeyi çiğner?",
+   "soru": "",
+   "dogru": "Tarafsızlık",
+   "yanlis": "Saydamlık",
+   "dogruSolda": true,
+   "tabela": "Tarafsızlık",
+   "aciklama": "Din ayrımı yapmak tarafsızlığı bozar.",
+   "yanlisNeden": "Saydamlık bilgi vermektir."
+  },
+  {
+   "id": "e8",
+   "olay": "Müdür, okul aile birliği seçiminde yakın çevresinden birinin kazanması için kurulda oy kullandı.",
+   "soru": "Hangi ilke çiğnendi?",
+   "dogru": "Çıkar çatışmasından kaçınma",
+   "yanlis": "Nezaket",
+   "dogruSolda": false,
+   "tabela": "Çıkar çatışmasından kaçınma",
+   "aciklama": "Kişisel ilişkinin kararı etkilemesi çıkar çatışmasıdır.",
+   "yanlisNeden": "Nezaket iletişimle ilgilidir."
+  },
+  {
+   "id": "e9",
+   "olay": "Müdür, veliye \"Bu belgeyi neden veremediğimizi şu yönetmelik maddesi gereği açıklarım\" dedi.",
+   "soru": "Hangi ilke?",
+   "dogru": "Bilgi verme ve saydamlık",
+   "yanlis": "Hediye almama",
+   "dogruSolda": true,
+   "tabela": "Bilgi verme ve saydamlık",
+   "aciklama": "Gerekçeyi açıklamak saydamlıktır.",
+   "yanlisNeden": "Hediye kuralı ayrıdır."
+  },
+  {
+   "id": "e10",
+   "olay": "Öğretmenin velisinden aldığı bir kolye yasak mıdır?",
+   "soru": "",
+   "dogru": "Evet, takı yasak kapsamındadır",
+   "yanlis": "Hayır, ucuzsa alınabilir",
+   "dogruSolda": true,
+   "tabela": "Evet, takı yasak",
+   "aciklama": "Hizmetten yararlananın verdiği takı yasaktır; değer önemli değildir.",
+   "yanlisNeden": "Düşük değer yasağı kaldırmaz."
+  },
+  {
+   "id": "e11",
+   "olay": "Veli, öğretmenin okuması için ona bir roman hediye etti.",
+   "soru": "Kitap hediyesi nasıl?",
+   "dogru": "Alınabilir",
+   "yanlis": "Yasak",
+   "dogruSolda": false,
+   "tabela": "Alınabilir",
+   "aciklama": "Kitap, dergi, takvim gibi ürünler yasak dışındadır.",
+   "yanlisNeden": "Kitap hediye yasağının istisnasıdır."
+  },
+  {
+   "id": "e12",
+   "olay": "İş ilişkisi olan firma, müdürü yurt dışı fuarına ücretsiz götürmek istedi.",
+   "soru": "Bu nasıl?",
+   "dogru": "Yasak",
+   "yanlis": "Alınabilir",
+   "dogruSolda": true,
+   "tabela": "Yasak",
+   "aciklama": "Ücretsiz seyahat yasak kapsamındadır.",
+   "yanlisNeden": "Seyahat ve konaklama alınamaz."
+  },
+  {
+   "id": "e13",
+   "olay": "Müdür emekli olurken servis firması ona veda hediyesi verdi.",
+   "soru": "Bu nasıl?",
+   "dogru": "Yasak",
+   "yanlis": "Alınabilir",
+   "dogruSolda": false,
+   "tabela": "Yasak",
+   "aciklama": "İş ilişkisi olandan veda hediyesi yasaktır.",
+   "yanlisNeden": "Veda, karşılama, kutlama hediyeleri alınamaz."
+  },
+  {
+   "id": "e14",
+   "olay": "Okul, bir dernekten aldığı spor malzemesi bağışını demirbaşa kaydedip okul sitesinde duyurdu.",
+   "soru": "Bu nasıl?",
+   "dogru": "Alınabilir",
+   "yanlis": "Yasak",
+   "dogruSolda": true,
+   "tabela": "Alınabilir",
+   "aciklama": "Kuruma yapılan, kaydedilip duyurulan bağış alınabilir.",
+   "yanlisNeden": "Kişiye değil kuruma verilmiştir."
+  },
+  {
+   "id": "e15",
+   "olay": "Etik Kurulu hangi tarihli kanunla kuruldu?",
+   "soru": "",
+   "dogru": "2004",
+   "yanlis": "2010",
+   "dogruSolda": false,
+   "tabela": "2004",
+   "aciklama": "5176 sayılı Kanun 2004 tarihlidir.",
+   "yanlisNeden": "2010 yanlıştır."
+  },
+  {
+   "id": "e16",
+   "olay": "Etik sözleşmeyi kim imzalar?",
+   "soru": "",
+   "dogru": "Kamu görevlileri",
+   "yanlis": "Yalnız üst yöneticiler",
+   "dogruSolda": true,
+   "tabela": "Kamu görevlileri",
+   "aciklama": "Kamu görevlileri etik sözleşmeyi imzalar.",
+   "yanlisNeden": "Yalnız üst yöneticiye özgü değildir."
+  },
+  {
+   "id": "e17",
+   "olay": "Etik Kuruluna sözlü başvuru nasıl geçerli olur?",
+   "soru": "",
+   "dogru": "Tutanağa geçirilirse",
+   "yanlis": "Telefonla söylenirse",
+   "dogruSolda": false,
+   "tabela": "Tutanağa geçirilirse",
+   "aciklama": "Sözlü başvuru tutanağa geçirilirse geçerlidir.",
+   "yanlisNeden": "Telefon tek başına geçerli başvuru değildir."
+  },
+  {
+   "id": "e18",
+   "olay": "Müdür, yeğenini okulun kantin işletmesine yerleştirdi.",
+   "soru": "Bu nedir?",
+   "dogru": "Nepotizm",
+   "yanlis": "Patronaj",
+   "dogruSolda": true,
+   "tabela": "Nepotizm",
+   "aciklama": "Akraba kayırmak nepotizmdir.",
+   "yanlisNeden": "Patronaj siyasal kayırmadır."
+  },
+  {
+   "id": "e19",
+   "olay": "Müdür, futbol takımından arkadaşına okulda iş verdi.",
+   "soru": "Bu nedir?",
+   "dogru": "Kronizm",
+   "yanlis": "Nepotizm",
+   "dogruSolda": false,
+   "tabela": "Kronizm",
+   "aciklama": "Arkadaş kayırmak kronizmdir.",
+   "yanlisNeden": "Nepotizm akraba kayırmaktır."
+  },
+  {
+   "id": "e20",
+   "olay": "Nepotizm, kronizm ve patronaj neyin türleridir?",
+   "soru": "",
+   "dogru": "Kayırmacılığın",
+   "yanlis": "Rüşvetin",
+   "dogruSolda": false,
+   "tabela": "Kayırmacılığın",
+   "aciklama": "Üçü de kayırmacılık türüdür.",
+   "yanlisNeden": "Rüşvet anlaşarak yarar sağlamaktır."
+  },
+  {
+   "id": "e21",
+   "olay": "Bir öğretmen aylarca sistemli biçimde dışlanıp küçük düşürüldü ve sonunda istifa etti.",
+   "soru": "Bu nedir?",
+   "dogru": "Mobbing",
+   "yanlis": "Angarya",
+   "dogruSolda": true,
+   "tabela": "Mobbing",
+   "aciklama": "Uzun süreli, sistemli psikolojik baskı mobbingdir.",
+   "yanlisNeden": "Angarya karşılıksız zorla çalıştırmadır."
+  },
+  {
+   "id": "e22",
+   "olay": "İrtikâp ile rüşvet arasındaki fark hangisidir?",
+   "soru": "",
+   "dogru": "İrtikâpta zorlama, rüşvette anlaşma vardır",
+   "yanlis": "İkisi aynıdır",
+   "dogruSolda": false,
+   "tabela": "İrtikâpta zorlama, rüşvette",
+   "aciklama": "Zorlama irtikâp, anlaşma rüşvettir.",
+   "yanlisNeden": "İkisi farklı suçlardır."
+  },
+  {
+   "id": "e23",
+   "olay": "Müdür, okulun bilgisayarlarını evine götürüp kendi malı gibi kullandı.",
+   "soru": "Bu nedir?",
+   "dogru": "Zimmet",
+   "yanlis": "İrtikâp",
+   "dogruSolda": true,
+   "tabela": "Zimmet",
+   "aciklama": "Kamu malını kendine mal etmek zimmettir.",
+   "yanlisNeden": "İrtikâp zorla yarar sağlamaktır."
+  },
+  {
+   "id": "e24",
+   "olay": "Sanatı ve güzelliği her şeyden üstün tutan kişinin baskın değeri Spranger'e göre nedir?",
+   "soru": "",
+   "dogru": "Estetik",
+   "yanlis": "Kuramsal",
+   "dogruSolda": false,
+   "tabela": "Estetik",
+   "aciklama": "Güzellik estetik değerdir.",
+   "yanlisNeden": "Kuramsal değer bilgidir."
+  },
+  {
+   "id": "e25",
+   "olay": "Erol Güngör'e göre değer grubu sayısı kaçtır?",
+   "soru": "",
+   "dogru": "Yedi",
+   "yanlis": "Altı",
+   "dogruSolda": true,
+   "tabela": "Yedi",
+   "aciklama": "Güngör, Spranger'in altısına ahlaki değeri ekleyerek yediye çıkardı.",
+   "yanlisNeden": "Altı Spranger'in sayısıdır."
+  },
+  {
+   "id": "e26",
+   "olay": "Schwartz'ın değerlerinde \"güvenlik\" bireysel mi, toplumsal mı?",
+   "soru": "",
+   "dogru": "Toplumsal",
+   "yanlis": "Bireysel",
+   "dogruSolda": false,
+   "tabela": "Toplumsal",
+   "aciklama": "Güvenlik toplumsal değerler arasındadır.",
+   "yanlisNeden": "Bireysel değerler güç, başarı, hazcılık, uyarılım, öz yönelimdir."
+  },
+  {
+   "id": "e27",
+   "olay": "Schwartz'ın değerlerinde \"hazcılık\" bireysel mi, toplumsal mı?",
+   "soru": "",
+   "dogru": "Bireysel",
+   "yanlis": "Toplumsal",
+   "dogruSolda": true,
+   "tabela": "Bireysel",
+   "aciklama": "Hazcılık bireysel değerdir.",
+   "yanlisNeden": "Toplumsal değerler evrenselcilik, iyilikseverlik, geleneksellik, uyma, güvenliktir."
+  },
+  {
+   "id": "e28",
+   "olay": "Fârâbî erdemleri nasıl sınıflar?",
+   "soru": "",
+   "dogru": "Düşünsel, ahlaki ve pratik",
+   "yanlis": "Amaç ve araç",
+   "dogruSolda": false,
+   "tabela": "Düşünsel, ahlaki ve pratik",
+   "aciklama": "Fârâbî düşünsel, ahlaki ve pratik erdemleri ayırır.",
+   "yanlisNeden": "Amaç-araç ayrımı Rokeach'ındır."
+  },
+  {
+   "id": "e29",
+   "olay": "Hangisi Türk-İslam düşüncesinde siyasetname türünde bir ahlak eseridir?",
+   "soru": "",
+   "dogru": "Kutadgu Bilig",
+   "yanlis": "Tehzibü'l-Ahlak",
+   "dogruSolda": true,
+   "tabela": "Kutadgu Bilig",
+   "aciklama": "Kutadgu Bilig bir siyasetnamedir.",
+   "yanlisNeden": "Tehzibü'l-Ahlak İbn Miskeveyh'in ahlak kitabıdır."
+  }
+ ]
 }

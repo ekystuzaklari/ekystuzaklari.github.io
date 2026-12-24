@@ -1,243 +1,1102 @@
 {
  "konu": "eb-b20",
  "ad": "Anahtar Kelimeden Kurama: Senaryoyu Tanı",
- "alt": "21 anlatım, 16 çatal.",
+ "alt": "Anahtar kelimeden kurama: senaryodaki ipucu kelimeyi yakala.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Nasıl kullanılır?",
-   "alt": "Okulu yönetirken, İnsanları çalıştırırken",
+   "id": "kisa",
+   "ad": "Kısa yol: ipucu kelime",
+   "alt": "Altını çiz, kuramı bul",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q03",
-     "olay": "Bir okulda yapılan araştırmada öğretmenler, sınıflarının gözlendiğini öğrendikten sonra derslerine daha özenli hazırlanmaya başlamıştır.",
-     "soru": "Bu durum aşağıdaki kavramlardan hangisiyle açıklanır?",
-     "dogru": "Hawthorne etkisi",
-     "yanlis": "Pygmalion etkisi",
-     "dogruSolda": true,
-     "tabela": "Hawthorne etkisi",
-     "aciklama": "İnsanların gözlendiklerini ve önemsendiklerini bildiklerinde davranışlarını değiştirmesi Hawthorne etkisidir. Dalgalanma etkisi Kounin'in sınıf yönetimi kavramıdır.",
-     "yanlisNeden": "Benzer etki: Pygmalion, beklentinin performansı etkilemesidir.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Senaryodaki ipucu kelimeyi yakala; kelime seni doğrudan kurama götürür.",
-      "**Nasıl kullanılır?**\n\nSınav sorusu genelde şöyle başlar: \"Bir okul müdürü...\" ya da \"Bir öğretmen...\". Uzun paragrafın içinde **bir ya da iki ipucu kelime** vardır. Paragrafı okurken o kelimenin altını çiz, sonra aşağıdaki tablodan kuramı bul. Tablolar okulda karşılaşacağın sırayla dizildi.",
-      "**Okulu yönetirken**\n\n**Klasik ve neoklasik kuramlar**\n• **\"Her iş için en iyi yöntem bulundu, süre ölçüldü, parça başı ödendi\"**: **Taylor, bilimsel yönetim**\n• **\"Her öğretmen yalnız bir amirden emir alır\"**: **Fayol, emir birliği**\n• **\"Yazılı kurallar, hiyerarşi, kişisel olmayan ilişkiler, liyakat\"**: **Weber, bürokrasi**\n• **\"Kurallara uymak amacın önüne geçti, kırtasiyecilik arttı\"**: **Bürokratik aksaklık** (Merton)",
-      "**Okulu yönetirken**\n\n• **\"Gözlendiklerini fark edince verimleri arttı\"**: **Hawthorne etkisi**\n• **\"Öğretmen müdürün isteğini sorgulamadan kabul etti\"**: **Kabul (kayıtsızlık) alanı** (Barnard)\n**Sistem ve durumsallık**\n• **\"İki okul farklı yollardan aynı başarıya ulaştı\"**: **Eş sonluluk** (sistem yaklaşımı)\n• **\"Okul çevreden kaynak alarak çözülmeyi önledi\"**: **Negatif entropi**"
-     ]
-    },
-    {
-     "id": "q04",
-     "olay": "Bir okulda kararlar çoğu zaman planlı bir süreçle değil; o an gündemde olan sorunların, elde bulunan hazır çözümlerin ve toplantıya kimin katıldığının rastlantısal birleşimiyle alınmaktadır.",
-     "soru": "Bu durum aşağıdaki karar modellerinden hangisiyle açıklanır?",
-     "dogru": "Çöp tenekesi modeli",
-     "yanlis": "Sınırlı rasyonellik",
+     "id": "k1",
+     "olay": "Soru kökü: \"Müdürün bu denetim yaklaşımı...\". Senaryo: müdür öğretmenin gelişim düzeyine göre davrandı.",
+     "soru": "Cevap?",
+     "dogru": "Glickman (geliştirici denetim)",
+     "yanlis": "Hersey-Blanchard",
      "dogruSolda": false,
-     "tabela": "Çöp tenekesi modeli",
-     "aciklama": "Sorunların, çözümlerin ve katılımcıların rastlantısal biçimde bir araya geldiği belirsiz örgütlerdeki karar verme çöp tenekesi modelidir (Cohen, March, Olsen).",
-     "yanlisNeden": "Yakın model: Sınırlı rasyonellik tatmin edici seçimdir; rastlantı yoktur.",
+     "tabela": "Glickman (geliştirici",
+     "aciklama": "Denetim kökünde gelişim düzeyi Glickman'dır.",
+     "yanlisNeden": "Hersey-Blanchard liderlik kökünde gelir.",
      "anlat": [
-      "**Okulu yönetirken**\n\n• **\"Bütün ekip, tek tek öğretmenlerin toplamından fazlasını başardı\"**: **Sinerji**\n• **\"Bu okulda işe yarayan yöntem öteki okulda işe yaramadı\"**: **Durumsallık yaklaşımı**\n**Karar verme, kültür ve iklim**\n• **\"Müdür bütün seçenekleri inceleyemedi, yeterince iyi olanı seçti\"**: **Sınırlı rasyonellik** (Simon)\n• **\"Sorunlar, çözümler ve katılımcılar rastgele bir araya geldi\"**: **Çöp tenekesi modeli**"
+      "Soru genelde \"Bir okul müdürü...\" ya da \"Bir öğretmen...\" diye başlar. Uzun paragrafta **bir ya da iki ipucu kelime** vardır; altını çiz, kuramı bul.\n\nSenaryoda **iki ipucu** varsa ikisinin **ortak cevabını** ara.\n\n\"Öğretmenin gelişim düzeyi\" denetimde **Glickman**, liderlikte \"izleyenin olgunluğu\" **Hersey-Blanchard** olur. Önce soru kökünde **denetim mi, liderlik mi** yazdığına bak."
      ]
     },
     {
-     "id": "q10",
-     "olay": "Bir okul müdürü, okulda yıllardır her mezuniyette tekrarlanan törenleri, okulun kurucu öğretmeninin hikâyesini ve okul armasını yeni öğretmenlere tanıtmaktadır.",
-     "soru": "Müdürün tanıttığı bu öğeler hangisinin göstergesidir?",
-     "dogru": "Örgüt kültürünün yapay ürünleri",
-     "yanlis": "Örgüt kültürünün temel varsayımları",
+     "id": "k2",
+     "olay": "Soru kökü: \"Müdürün bu liderlik davranışı...\". Senaryo: müdür izleyenlerin olgunluğuna göre davrandı.",
+     "soru": "Cevap?",
+     "dogru": "Hersey-Blanchard",
+     "yanlis": "Glickman",
      "dogruSolda": true,
-     "tabela": "Okulu yönetirken",
-     "aciklama": "Törenler, hikâyeler, semboller Schein'in örgüt kültürü düzeylerinden yapay ürünlerdir. İklim çalışanların algısı ve okulun havasıdır.",
-     "yanlisNeden": "Düzey kaydırıldı: Temel varsayımlar en derin, görünmeyen düzeydir.",
-     "anlat": [
-      "**Okulu yönetirken**\n\n• **\"Uzmanlar yüz yüze gelmeden yazılı turlarla uzlaştı\"**: **Delphi tekniği**\n• **\"Kimse itiraz etmedi, uyum baskısıyla yanlış karar çıktı\"**: **Grup düşüncesi**\n• **\"Okulun yıllardır süren törenleri, hikâyeleri, kahramanları\"**: **Örgüt kültürü** (yapay ürünler)\n• **\"Öğretmenler okulun havasını sıcak ve açık buluyor\"**: **Örgüt iklimi**\n**Çağdaş yaklaşımlar**"
-     ]
+     "tabela": "Hersey-Blanchard",
+     "aciklama": "Liderlik kökünde olgunluk Hersey-Blanchard'dır.",
+     "yanlisNeden": "Glickman denetim modelidir."
     },
     {
-     "id": "q16",
-     "olay": "Bir kurumda tüm birimler \"Planla, Uygula, Kontrol et, Önlem al\" döngüsünü kullanarak süreçlerini sürekli iyileştirmektedir.",
-     "soru": "Bu uygulama aşağıdaki kuramcılardan hangisiyle ilişkilidir?",
-     "dogru": "Deming",
-     "yanlis": "Taylor",
+     "id": "k3",
+     "olay": "Senaryoda iki ipucu varsa ne yapılır?",
+     "soru": "",
+     "dogru": "İkisinin ortak cevabı aranır",
+     "yanlis": "İlk ipucuna göre cevap verilir",
      "dogruSolda": false,
-     "tabela": "Deming",
-     "aciklama": "PUKÖ döngüsü Deming'in toplam kalite yönetimi anlayışına aittir.",
-     "anlat": [
-      "**Okulu yönetirken**\n\n• **\"Planla, uygula, kontrol et, önlem al\"**: **Toplam kalite yönetimi** (Deming)\n• **\"Ortak vizyon, takım hâlinde öğrenme, zihni modeller\"**: **Öğrenen örgüt** (Senge)\n• **\"Güçlü-zayıf yönler, fırsatlar ve tehditler\"**: **Stratejik yönetim, GZFT**"
-     ]
-    },
-    {
-     "id": "q01",
-     "olay": "Bir ilçede öğretmenlere ek ödeme yapılmasının ardından öğretmenlerin ücretle ilgili şikâyetleri sona ermiştir. Ancak derslere daha fazla hazırlanan ya da projelere katılan öğretmen sayısı artmamıştır.",
-     "soru": "Bu durum aşağıdaki kuramlardan hangisiyle en iyi şekilde açıklanır?",
-     "dogru": "Herzberg'in çift faktör kuramı",
-     "yanlis": "Vroom'un beklenti kuramı",
-     "dogruSolda": true,
-     "tabela": "İnsanları çalıştırırken",
-     "aciklama": "Ücret Herzberg'e göre hijyen (koruyucu) faktördür; yokluğu doyumsuzluk yaratır ama varlığı güdülemez. Güdüleyiciler başarı, tanınma, işin kendisi ve sorumluluktur.",
-     "yanlisNeden": "Süreç kuramı: Vroom ödül beklentisine bakar.",
-     "anlat": [
-      "**İnsanları çalıştırırken**\n\n**Motivasyon**\n• **\"Maaş artınca şikâyet bitti ama kimse daha çok çalışmadı\"**: **Herzberg, hijyen faktörleri**\n• **\"Takdir edilince ve sorumluluk verilince şevkle çalıştı\"**: **Herzberg, güdüleyiciler**\n• **\"Terfi alamayınca arkadaşlık ilişkilerine yöneldi\"**: **Alderfer, engellenme-gerileme**\n• **\"Arkadaşı daha az çalışıp aynı ödülü alınca isteği düştü\"**: **Adams, eşitlik kuramı**"
-     ]
-    },
-    {
-     "id": "q02",
-     "olay": "Bir öğretmen, kendisiyle aynı görevleri yapan ancak daha az çaba gösteren bir meslektaşının da kendisiyle aynı teşekkür belgesini aldığını görünce çalışma isteği azalmıştır.",
-     "soru": "Bu durum aşağıdaki kuramlardan hangisiyle açıklanır?",
-     "dogru": "Adams'ın eşitlik kuramı",
-     "yanlis": "Alderfer'in ERG kuramı",
-     "dogruSolda": false,
-     "tabela": "Adams'ın eşitlik kuramı",
-     "aciklama": "Birey kendi girdi-çıktı oranını başkalarınınkiyle karşılaştırır; eşitsizlik algısı güdüyü düşürür. Bu Adams'ın eşitlik (hakkaniyet) kuramıdır.",
-     "yanlisNeden": "Kapsam kuramı: Alderfer ihtiyaç gerilemesini anlatır."
-    },
-    {
-     "id": "q05",
-     "olay": "Bir müdür, öğretmenin dersini gözlemlemeden önce onunla görüşüp gözlem odağını birlikte belirlemiş, gözlemden sonra verileri birlikte yorumlamış ve süreç boyunca öğretmenle meslektaş gibi çalışmıştır.",
-     "soru": "Müdürün uyguladığı denetim modeli hangisidir?",
-     "dogru": "Klinik denetim",
-     "yanlis": "Sanatsal denetim",
-     "dogruSolda": false,
-     "tabela": "Klinik denetim",
-     "aciklama": "Sınıf içi öğretimi gözlem ve yüz yüze görüşmelerle geliştiren, öğretmenle meslektaş ilişkisine dayanan model klinik denetimdir (Goldhammer, Cogan).",
-     "yanlisNeden": "Yakın model: Sanatsal denetim betimleyicidir.",
-     "anlat": [
-      "**İnsanları çalıştırırken**\n\n• **\"Çabamın ödüle dönüşeceğine ve ödülün değerli olduğuna inanırsam çalışırım\"**: **Vroom, beklenti kuramı**\n• **\"Belirgin, zor ama ulaşılabilir hedef koyunca başarı arttı\"**: **Locke, amaç belirleme**\n• **\"Öğretmenler sıkı denetlenmezse çalışmaz\"**: **McGregor, X kuramı**\n• **\"Öğretmenler sorumluluk alır, kendini yönetir\"**: **McGregor, Y kuramı**\n**Liderlik**",
-      "**İnsanları çalıştırırken**\n\n• **\"Ödül karşılığında beklenen performans\"**: **Etkileşimci liderlik**\n• **\"Vizyon, ilham, entelektüel uyarım, her öğretmene bireysel ilgi\"**: **Dönüşümcü liderlik**\n• **\"Müdür önce öğretmenlerine hizmet eder\"**: **Hizmetkâr liderlik**\n• **\"Törenler, sloganlar, okulun hikâyeleri, arma\"**: **Sembolik liderlik**\n• **\"Müdür yetkisini paylaştı, öğretmenlerin özerkliğini artırdı\"**: **Güçlendirici liderlik**",
-      "**İnsanları çalıştırırken**\n\n• **\"Müdürün odağı öğretim programı ve öğrenme iklimi\"**: **Öğretimsel liderlik**\n• **\"Liderlik okuldaki birçok kişiye yayılmış\"**: **Dağıtılmış liderlik**\n• **\"Yeni öğretmene ayrıntılı anlattı, deneyimliye işi devretti\"**: **Hersey-Blanchard**\n• **\"Lider-üye ilişkisi, görev yapısı, pozisyon gücü\"**: **Fiedler**\n**Denetim**\n• **\"Ön görüşme, sınıf gözlemi, son görüşme; müdür meslektaş gibi\"**: **Klinik denetim**"
-     ]
-    },
-    {
-     "id": "q15",
-     "olay": "Yeni atanan bir okul müdürü, deneyimsiz öğretmenlere ne yapacaklarını adım adım anlatıp yakından izlemekte; işinde uzmanlaşmış ve istekli öğretmenlere ise kararları ve sorumluluğu bırakmaktadır.",
-     "soru": "Müdürün davranışı aşağıdaki liderlik yaklaşımlarından hangisiyle en iyi açıklanır?",
-     "dogru": "Hersey ve Blanchard'ın durumsal liderlik modeli",
-     "yanlis": "Fiedler'in durumsallık modeli",
-     "dogruSolda": true,
-     "tabela": "İnsanları çalıştırırken",
-     "aciklama": "İzleyenin olgunluğuna göre anlatma, satma, katılma ve devretme tarzları Hersey ve Blanchard'ındır."
+     "tabela": "İkisinin ortak cevabı aranır",
+     "aciklama": "İki ipucunu birlikte karşılayan cevap doğrudur.",
+     "yanlisNeden": "Tek ipucu çeldiriciye götürebilir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. İnsanları çalıştırırken",
-   "alt": "Öğretirken ve ölçerken",
+   "id": "klasik",
+   "ad": "Klasik ve sistem ipuçları yolu",
+   "alt": "Taylor'dan durumsallığa",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q06",
-     "olay": "Bir okul müdürü, mesleğe yeni başlayan bir öğretmene derslerini denetlerken adım adım yol göstermekte; deneyimli ve kendini geliştirmiş bir öğretmene ise kararları büyük ölçüde kendisinin vermesi için alan bırakmaktadır.",
-     "soru": "Müdürün uyguladığı denetim modeli hangisidir?",
-     "dogru": "Geliştirici denetim (Glickman)",
-     "yanlis": "Klinik denetim (Goldhammer)",
+     "id": "c1",
+     "olay": "Müdür, öğretmene hem müdür yardımcısının hem de zümre başkanının ayrı ayrı emir vermesini önledi.",
+     "soru": "Hangi ilke?",
+     "dogru": "Fayol, emir birliği",
+     "yanlis": "Weber, bürokrasi",
      "dogruSolda": false,
-     "tabela": "İnsanları çalıştırırken",
-     "aciklama": "Öğretmenin gelişim düzeyine göre yönlendirici, iş birlikçi ya da yönlendirici olmayan yaklaşım seçmek geliştirici denetimdir. Hersey-Blanchard bir liderlik modelidir; kök denetimi sorduğu için cevap Glickman'dır.",
-     "yanlisNeden": "Farklı model: Klinik denetim gözlem döngüsüdür.",
+     "tabela": "Fayol, emir birliği",
+     "aciklama": "Tek amirden emir almak emir birliğidir.",
+     "yanlisNeden": "Bürokrasi yazılı kural ve hiyerarşidir.",
      "anlat": [
-      "**İnsanları çalıştırırken**\n\n• **\"Müdür öğretmenin gelişim düzeyine göre yönlendirici ya da iş birlikçi davrandı\"**: **Geliştirici denetim** (Glickman)\n• **\"Öğretmen akran gözlemi, öz yönelimli gelişim ya da yoğun destekten birini seçti\"**: **Farklılaştırılmış denetim** (Glatthorn)\n• **\"Ders bir sanat eseri gibi eleştirildi\"**: **Sanatsal denetim** (Eisner)\n**Çatışma, değişim ve kriz**\n• **\"İki taraf da kazandı\"**: **İş birliği** (kazan-kazan)"
+      "• \"En iyi yöntem, süre ölçüldü, parça başı ödendi\" → **Taylor, bilimsel yönetim**\n• \"Her öğretmen yalnız bir amirden emir alır\" → **Fayol, emir birliği**\n• \"Yazılı kurallar, hiyerarşi, kişisel olmayan ilişkiler, liyakat\" → **Weber, bürokrasi**\n• \"Kurallara uymak amacın önüne geçti, kırtasiyecilik\" → **bürokratik aksaklık (Merton)**\n• \"Gözlendiklerini fark edince verimleri arttı\" → **Hawthorne etkisi**\n• \"Müdürün isteğini sorgulamadan kabul etti\" → **kabul (kayıtsızlık) alanı (Barnard)**"
      ]
     },
     {
-     "id": "q13",
-     "olay": "Bir okul müdürü, değişimi başlatmadan önce okulun mevcut başarı verilerini öğretmenlerle paylaşarak \"Bu yıl harekete geçmezsek geride kalacağız\" mesajını vermiş, ardından değişimi yönetecek güçlü bir ekip kurmuştur.",
-     "soru": "Müdürün izlediği yol aşağıdaki değişim modellerinden hangisinin ilk adımlarıyla örtüşür?",
-     "dogru": "Kotter'in sekiz adımlı modeli",
-     "yanlis": "Thomas-Kilmann çatışma modeli",
+     "id": "c2",
+     "olay": "Okulda her görev yazılı tanımlandı, atamalar liyakate göre yapıldı, ilişkiler kişisel değil resmî tutuldu.",
+     "soru": "Hangi kuram?",
+     "dogru": "Weber, bürokrasi",
+     "yanlis": "Taylor, bilimsel yönetim",
      "dogruSolda": true,
-     "tabela": "İnsanları çalıştırırken",
-     "aciklama": "Kotter'in modeli aciliyet duygusu yaratma ve güçlü bir değişim koalisyonu kurma adımlarıyla başlar. Lewin'in modeli çözülme, değişme ve yeniden donma aşamalarından oluşur.",
-     "yanlisNeden": "Alan karıştırıldı: Thomas-Kilmann çatışma stratejileridir.",
-     "anlat": [
-      "**İnsanları çalıştırırken**\n\n• **\"Konu önemsizdi, müdür sorunu erteledi\"**: **Kaçınma**\n• **\"Acil karar gerekiyordu, müdür kendi çözümünü uyguladı\"**: **Rekabet (zorlama)**\n• **\"Herkes biraz ödün verdi\"**: **Uzlaşma**\n• **\"Önce alışkanlıklar çözüldü, sonra değişim, sonra yeni düzen kalıcı oldu\"**: **Lewin**\n• **\"Önce aciliyet duygusu, sonra değişim koalisyonu\"**: **Kotter**"
-     ]
+     "tabela": "Weber, bürokrasi",
+     "aciklama": "Yazılı kural, hiyerarşi, liyakat bürokrasidir.",
+     "yanlisNeden": "Taylor iş yöntemi ve süreye bakar."
     },
     {
-     "id": "q07",
-     "olay": "Bir öğretmen, öğrencilerine önce konunun genel çerçevesini gösteren bir şema sunmuş, ardından ayrıntılara inmiştir.",
-     "soru": "Öğretmenin kullandığı öğretim stratejisi hangisidir?",
-     "dogru": "Sunuş yoluyla öğretim",
-     "yanlis": "Buluş yoluyla öğretim",
-     "dogruSolda": true,
-     "tabela": "Sunuş yoluyla öğretim",
-     "aciklama": "Ön örgütleyici kullanarak genelden özele giden strateji Ausubel'in sunuş yoluyla öğretimidir. Örneklerden ilkeye ulaştıran strateji buluş yoluyla öğretimdir.",
-     "yanlisNeden": "Yön ters çevrildi: Buluşta örnekten ilkeye gidilir.",
-     "anlat": [
-      "**İnsanları çalıştırırken**\n\n• **\"Devamsızlık ve zorbalık şikâyetleri arttı, erken işaret fark edildi\"**: **Kriz yönetimi: sinyal algılama**\n**Etik dışı davranışlar**\n• **\"Akraba / eş-dost / siyasi yakın kayırıldı\"**: **Nepotizm / kronizm / patronaj**\n• **\"Bir öğretmene sistemli ve uzun süreli psikolojik baskı\"**: **Mobbing**",
-      "**Öğretirken ve ölçerken**\n\n**Gelişim, öğrenme ve öğretim**\n• **\"Su başka bardağa dökülünce miktarın değişmediğini anladı\"**: **Piaget, korunum** (somut işlemler)\n• **\"Tek başına yapamadı, öğretmenin ipucuyla başardı\"**: **Vygotsky, yakınsal gelişim alanı**\n• **\"Kardeşini izleyip aynı davranışı yaptı\"**: **Bandura, model alma**\n• **\"Konuya şema ve genel çerçeveyle başladı, sonra ayrıntıya indi\"**: **Sunuş yoluyla öğretim, ön örgütleyici** (Ausubel)"
-     ]
-    },
-    {
-     "id": "q08",
-     "olay": "Bir öğrenci, bir problemi tek başına çözemezken öğretmeninin verdiği küçük bir ipucuyla çözmeyi başarmıştır.",
-     "soru": "Bu durum aşağıdaki kavramlardan hangisiyle en iyi şekilde açıklanır?",
-     "dogru": "Yakınsal gelişim alanı",
-     "yanlis": "Edimsel koşullanma",
-     "dogruSolda": true,
-     "tabela": "Yakınsal gelişim alanı",
-     "aciklama": "Çocuğun tek başına yapabildiği ile yardımla yapabildiği arasındaki alan Vygotsky'nin yakınsal gelişim alanıdır; öğretmenin desteği iskele işlevi görür.",
-     "yanlisNeden": "Kuram karıştırıldı: Edimsel koşullanma pekiştirmedir."
-    },
-    {
-     "id": "q09",
-     "olay": "Bir okulda uygulanan ortak sınavda öğrencilerin büyük çoğunluğu yüksek puan almış, puanlar dağılımın yüksek ucunda toplanmıştır.",
-     "soru": "Bu puan dağılımı ve sınavla ilgili hangisi söylenebilir?",
-     "dogru": "Dağılım sola (negatif) çarpıktır; sınav kolaydır",
-     "yanlis": "Dağılım sağa (pozitif) çarpıktır; sınav kolaydır",
+     "id": "c3",
+     "olay": "Okulda bir izin için yedi imza gerekiyor; işin kendisinden çok evrak önemsenir oldu.",
+     "soru": "Bu nedir?",
+     "dogru": "Bürokratik aksaklık (Merton)",
+     "yanlis": "Emir birliği",
      "dogruSolda": false,
-     "tabela": "Öğretirken ve ölçerken",
-     "aciklama": "Kolay sınavda puanlar yüksekte toplanır ve kuyruk sola uzar; dağılım sola (negatif) çarpıktır. Zor sınavda dağılım sağa (pozitif) çarpık olur.",
-     "yanlisNeden": "Yön ters çevrildi: Güçlük doğru, yön yanlış.",
+     "tabela": "Bürokratik aksaklık (Merton)",
+     "aciklama": "Kuralın amacın önüne geçmesi bürokratik aksaklıktır.",
+     "yanlisNeden": "Emir birliği tek amirden emir almaktır."
+    },
+    {
+     "id": "c4",
+     "olay": "Müfettişin okula geldiğini öğrenen öğretmenler daha özenli ders anlatmaya başladı.",
+     "soru": "Bu nedir?",
+     "dogru": "Hawthorne etkisi",
+     "yanlis": "Kabul alanı",
+     "dogruSolda": true,
+     "tabela": "Hawthorne etkisi",
+     "aciklama": "Gözlendiğini bilince performansın artması Hawthorne etkisidir.",
+     "yanlisNeden": "Kabul alanı emri sorgulamadan kabul etmektir."
+    },
+    {
+     "id": "c5",
+     "olay": "Öğretmen, müdürün \"nöbet çizelgesini panoya as\" isteğini hiç düşünmeden yerine getirdi.",
+     "soru": "Bu nedir?",
+     "dogru": "Kabul (kayıtsızlık) alanı",
+     "yanlis": "Hawthorne etkisi",
+     "dogruSolda": false,
+     "tabela": "Kabul (kayıtsızlık) alanı",
+     "aciklama": "Sorgulamadan kabul Barnard'ın kabul alanıdır.",
+     "yanlisNeden": "Hawthorne gözlenme etkisidir."
+    },
+    {
+     "id": "c6",
+     "olay": "Atölyede her işin en kısa yapılış yolu belirlendi, işçiler ürettikleri kadar ücret aldı.",
+     "soru": "Hangi kuram?",
+     "dogru": "Taylor, bilimsel yönetim",
+     "yanlis": "Fayol",
+     "dogruSolda": true,
+     "tabela": "Taylor, bilimsel yönetim",
+     "aciklama": "En iyi yöntem ve parça başı ücret Taylor'dır.",
+     "yanlisNeden": "Fayol yönetim sürecidir."
+    },
+    {
+     "id": "c7",
+     "olay": "Bir okul proje tabanlı öğrenmeyle, öteki birebir etütle aynı başarı düzeyine ulaştı.",
+     "soru": "Hangi kavram?",
+     "dogru": "Eş sonluluk",
+     "yanlis": "Sinerji",
+     "dogruSolda": false,
+     "tabela": "Eş sonluluk",
+     "aciklama": "Farklı yollardan aynı sonuca ulaşmak eş sonluluktur.",
+     "yanlisNeden": "Sinerji bütünün parçalardan büyük olmasıdır.",
      "anlat": [
-      "**Öğretirken ve ölçerken**\n\n• **\"Örnekleri inceleyip kuralı kendileri buldu\"**: **Buluş yoluyla öğretim** (Bruner)\n**Program**\n• **\"Aynı konu her yıl daha derin işlendi\"**: **Sarmal program**\n• **\"Planlanmadığı hâlde okulda öğrenildi\"**: **Örtük program**\n• **\"Programda olması gerekirken yer verilmedi\"**: **Boş (sıfır) program**\n• **\"Öğretmenler programı tabandan geliştirdi\"**: **Taba modeli**\n**Ölçme ve değerlendirme**",
-      "**Öğretirken ve ölçerken**\n\n• **\"Test aynı gruba iki kez uygulandı, sonuçlar tutarlı\"**: **Güvenirlik** (test-tekrar test)\n• **\"Belirtke tablosu hazırlandı\"**: **Kapsam geçerliği**\n• **\"Öğrenci sınıfın geri kalanıyla karşılaştırıldı\"**: **Norm dayanaklı değerlendirme**\n• **\"Geçme notu önceden belirlendi\"**: **Ölçüt dayanaklı değerlendirme**\n• **\"Süreç içinde eksik belirlendi, not verilmedi\"**: **Biçimlendirici değerlendirme**",
-      "**Öğretirken ve ölçerken**\n\n• **\"Sınav kolaydı, puanlar yüksekte toplandı\"**: **Sola (negatif) çarpık dağılım**\n• **\"İki değişken birlikte arttı ama biri ötekinin nedeni denemez\"**: **Korelasyon**\n**Sınıf yönetimi**\n• **\"Herkesin baktığını gören öğretmen, bir öğrenciyi uyarınca sınıf toparlandı\"**: **Kounin, ortamın farkında olma ve dalgalanma etkisi**\n• **\"Kurallar ve sonuçları yıl başında ilan edildi\"**: **Canter, atılgan disiplin**"
+      "• \"İki okul farklı yollardan aynı başarıya ulaştı\" → **eş sonluluk**\n• \"Çevreden kaynak alarak çözülmeyi önledi\" → **negatif entropi**\n• \"Ekip, tek tek öğretmenlerin toplamından fazlasını başardı\" → **sinerji**\n• \"Bu okulda işe yarayan öteki okulda yaramadı\" → **durumsallık**"
      ]
     },
     {
-     "id": "q14",
-     "olay": "Bir öğretmen sınıfın her köşesinde neler olduğunu fark etmekte; bir öğrenciyi uyardığında diğer öğrencilerin de davranışlarını düzelttiği görülmektedir.",
-     "soru": "Bu durum aşağıdaki kuramcılardan hangisinin kavramlarıyla açıklanır?",
-     "dogru": "Kounin",
+     "id": "c8",
+     "olay": "Öğrenci sayısı azalan okul, çevredeki kurumlardan destek ve yeni programlar alarak kapanmaktan kurtuldu.",
+     "soru": "Hangi kavram?",
+     "dogru": "Negatif entropi",
+     "yanlis": "Eş sonluluk",
+     "dogruSolda": true,
+     "tabela": "Negatif entropi",
+     "aciklama": "Çevreden kaynak alıp çözülmeyi önlemek negatif entropidir.",
+     "yanlisNeden": "Eş sonluluk farklı yoldan aynı sonuçtur."
+    },
+    {
+     "id": "c9",
+     "olay": "Zümre öğretmenleri birlikte çalışınca, ayrı ayrı yapabileceklerinin toplamından çok daha iyi bir proje çıktı.",
+     "soru": "Hangi kavram?",
+     "dogru": "Sinerji",
+     "yanlis": "Negatif entropi",
+     "dogruSolda": false,
+     "tabela": "Sinerji",
+     "aciklama": "Bütünün parçaların toplamından büyük olması sinerjidir.",
+     "yanlisNeden": "Negatif entropi çözülmeyi önlemektir."
+    },
+    {
+     "id": "c10",
+     "olay": "Müdürün eski okulunda başarılı olan yöntem, yeni okulunda hiç işe yaramadı.",
+     "soru": "Hangi yaklaşım?",
+     "dogru": "Durumsallık",
+     "yanlis": "Bilimsel yönetim",
+     "dogruSolda": false,
+     "tabela": "Durumsallık",
+     "aciklama": "Tek en iyi yol olmaması durumsallıktır.",
+     "yanlisNeden": "Bilimsel yönetim en iyi tek yolu savunur."
+    }
+   ]
+  },
+  {
+   "id": "karar",
+   "ad": "Karar, kültür, çağdaş ipuçları yolu",
+   "alt": "Simon'dan GZFT'ye",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "r1",
+     "olay": "Müdür, eğitim uzmanlarına anketi üç kez e-postayla gönderdi; uzmanlar hiç buluşmadan görüş birliğine vardı.",
+     "soru": "Hangi teknik?",
+     "dogru": "Delphi",
+     "yanlis": "Beyin fırtınası",
+     "dogruSolda": true,
+     "tabela": "Delphi",
+     "aciklama": "Yüz yüze gelmeden yazılı turlarla uzlaşmak Delphi'dir.",
+     "yanlisNeden": "Beyin fırtınası yüz yüze fikir üretimidir.",
+     "anlat": [
+      "• \"Bütün seçenekleri inceleyemedi, yeterince iyiyi seçti\" → **sınırlı rasyonellik (Simon)**\n• \"Sorunlar, çözümler, katılımcılar rastgele bir araya geldi\" → **çöp tenekesi**\n• \"Uzmanlar yüz yüze gelmeden yazılı turlarla uzlaştı\" → **Delphi**\n• \"Kimse itiraz etmedi, uyum baskısıyla yanlış karar\" → **grup düşüncesi**\n• \"Yıllardır süren törenler, hikâyeler, kahramanlar\" → **örgüt kültürü (yapay ürünler)**\n• \"Okulun havası sıcak ve açık\" → **örgüt iklimi**"
+     ]
+    },
+    {
+     "id": "r2",
+     "olay": "Kurulda herkes müdürü kırmamak için sustu; açıkça hatalı karar oybirliğiyle çıktı.",
+     "soru": "Bu nedir?",
+     "dogru": "Grup düşüncesi",
+     "yanlis": "Delphi",
+     "dogruSolda": false,
+     "tabela": "Grup düşüncesi",
+     "aciklama": "Uyum baskısıyla eleştirinin susması grup düşüncesidir.",
+     "yanlisNeden": "Delphi uzmanların yazılı uzlaşmasıdır."
+    },
+    {
+     "id": "r3",
+     "olay": "Okulda kurucu öğretmenin hikâyesi her yıl anlatılıyor, mezuniyet töreni yıllardır aynı biçimde yapılıyor.",
+     "soru": "Bu nedir?",
+     "dogru": "Örgüt kültürü (yapay ürünler)",
+     "yanlis": "Örgüt iklimi",
+     "dogruSolda": true,
+     "tabela": "Örgüt kültürü (yapay",
+     "aciklama": "Törenler, hikâyeler, kahramanlar kültürün görünen düzeyidir.",
+     "yanlisNeden": "İklim öğretmenlerin okulun havasını algılamasıdır."
+    },
+    {
+     "id": "r4",
+     "olay": "Öğretmenler ankette okulu sıcak, destekleyici ve açık bir ortam olarak tanımladı.",
+     "soru": "Bu nedir?",
+     "dogru": "Örgüt iklimi",
+     "yanlis": "Örgüt kültürü",
+     "dogruSolda": false,
+     "tabela": "Örgüt iklimi",
+     "aciklama": "Okulun havasının algılanması iklimdir.",
+     "yanlisNeden": "Kültür paylaşılan değer ve varsayımlardır."
+    },
+    {
+     "id": "r5",
+     "olay": "Müdür, zaman kısıtlıyken ilk makul çözümü seçti; en iyiyi aramadı.",
+     "soru": "Kimin kavramı?",
+     "dogru": "Sınırlı rasyonellik (Simon)",
+     "yanlis": "Çöp tenekesi",
+     "dogruSolda": true,
+     "tabela": "Sınırlı rasyonellik (Simon)",
+     "aciklama": "Yeterince iyiyi seçmek sınırlı rasyonelliktir.",
+     "yanlisNeden": "Çöp tenekesi rastgele karardır."
+    },
+    {
+     "id": "r6",
+     "olay": "Okul, gelişim planı hazırlarken güçlü ve zayıf yönlerini, çevredeki fırsat ve tehditleri listeledi.",
+     "soru": "Hangi yaklaşım?",
+     "dogru": "Stratejik yönetim (GZFT)",
+     "yanlis": "Toplam kalite",
+     "dogruSolda": false,
+     "tabela": "Stratejik yönetim (GZFT)",
+     "aciklama": "Güçlü-zayıf-fırsat-tehdit GZFT analizidir.",
+     "yanlisNeden": "Toplam kalite PUKÖ döngüsüdür.",
+     "anlat": [
+      "• \"Planla, uygula, kontrol et, önlem al\" → **toplam kalite (Deming)**\n• \"Ortak vizyon, takım hâlinde öğrenme, zihni modeller\" → **öğrenen örgüt (Senge)**\n• \"Güçlü-zayıf yönler, fırsatlar ve tehditler\" → **stratejik yönetim, GZFT**"
+     ]
+    },
+    {
+     "id": "r7",
+     "olay": "Öğretmenler ortak bir vizyon etrafında birlikte öğreniyor, zihinlerindeki kalıpları sorguluyor.",
+     "soru": "Hangi yaklaşım?",
+     "dogru": "Öğrenen örgüt (Senge)",
+     "yanlis": "Stratejik yönetim",
+     "dogruSolda": true,
+     "tabela": "Öğrenen örgüt (Senge)",
+     "aciklama": "Ortak vizyon, takım öğrenmesi, zihni modeller Senge'dir.",
+     "yanlisNeden": "Stratejik yönetim GZFT ile plan yapar."
+    },
+    {
+     "id": "r8",
+     "olay": "Okul, okuma projesini planladı, uyguladı, sonuçları kontrol etti ve aksaklıklar için önlem aldı.",
+     "soru": "Hangi yaklaşım?",
+     "dogru": "Toplam kalite (Deming)",
+     "yanlis": "Öğrenen örgüt",
+     "dogruSolda": false,
+     "tabela": "Toplam kalite (Deming)",
+     "aciklama": "PUKÖ toplam kalitedir.",
+     "yanlisNeden": "Öğrenen örgüt beş disiplindir."
+    }
+   ]
+  },
+  {
+   "id": "motivasyon",
+   "ad": "Motivasyon ipuçları yolu",
+   "alt": "Herzberg'den McGregor'a",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "m1",
+     "olay": "Öğretmenler odasına klima takılınca şikâyetler bitti, ama kimse daha istekli ders anlatmadı.",
+     "soru": "Hangi kavram?",
+     "dogru": "Herzberg, hijyen faktörü",
+     "yanlis": "Herzberg, güdüleyici",
+     "dogruSolda": false,
+     "tabela": "Herzberg, hijyen faktörü",
+     "aciklama": "Koşul iyileşince memnuniyetsizlik biter, isteklilik artmaz: hijyen.",
+     "yanlisNeden": "Güdüleyiciler başarı, takdir, sorumluluktur.",
+     "anlat": [
+      "• \"Maaş artınca şikâyet bitti ama daha çok çalışmadı\" → **Herzberg, hijyen**\n• \"Takdir edilince ve sorumluluk verilince şevkle çalıştı\" → **Herzberg, güdüleyiciler**\n• \"Terfi alamayınca arkadaşlık ilişkilerine yöneldi\" → **Alderfer, engellenme-gerileme**\n• \"Arkadaşı daha az çalışıp aynı ödülü alınca isteği düştü\" → **Adams, eşitlik**\n• \"Çabamın ödüle dönüşeceğine ve ödülün değerli olduğuna inanırsam\" → **Vroom, beklenti**\n• \"Belirgin, zor ama ulaşılabilir hedef\" → **Locke, amaç belirleme**\n• \"Sıkı denetlenmezse çalışmaz\" → **McGregor, X** · \"Sorumluluk alır, kendini yönetir\" → **McGregor, Y**"
+     ]
+    },
+    {
+     "id": "m2",
+     "olay": "Öğretmene okul projesinin sorumluluğu verildi; o da büyük bir şevkle çalıştı.",
+     "soru": "Hangi kavram?",
+     "dogru": "Herzberg, güdüleyici",
+     "yanlis": "Herzberg, hijyen",
+     "dogruSolda": true,
+     "tabela": "Herzberg, güdüleyici",
+     "aciklama": "Sorumluluk ve takdir güdüleyicidir.",
+     "yanlisNeden": "Hijyen ücret ve koşullardır."
+    },
+    {
+     "id": "m3",
+     "olay": "Müdür yardımcılığına atanamayan öğretmen, kendini öğretmenler odasındaki sohbetlere ve arkadaşlıklara verdi.",
+     "soru": "Hangi kavram?",
+     "dogru": "Alderfer, engellenme-gerileme",
+     "yanlis": "Adams, eşitlik",
+     "dogruSolda": false,
+     "tabela": "Alderfer",
+     "aciklama": "Üst ihtiyaç engellenince alttakine dönmek Alderfer'dir.",
+     "yanlisNeden": "Adams başkasıyla karşılaştırmadır."
+    },
+    {
+     "id": "m4",
+     "olay": "Öğretmen, kendisinden az çalışan meslektaşıyla aynı belgeyi alınca isteğini yitirdi.",
+     "soru": "Hangi kuram?",
+     "dogru": "Adams, eşitlik",
+     "yanlis": "Vroom, beklenti",
+     "dogruSolda": true,
+     "tabela": "Adams, eşitlik",
+     "aciklama": "Başkasıyla karşılaştırma Adams'tır.",
+     "yanlisNeden": "Vroom çaba-ödül-değer hesabıdır."
+    },
+    {
+     "id": "m5",
+     "olay": "Öğretmen, \"Bu kursu bitirirsem atanırım, atanmak da benim için çok önemli\" diyerek çalışıyor.",
+     "soru": "Hangi kuram?",
+     "dogru": "Vroom, beklenti",
+     "yanlis": "Locke",
+     "dogruSolda": false,
+     "tabela": "Vroom, beklenti",
+     "aciklama": "Çaba-ödül-değer bağlantısı Vroom'dur.",
+     "yanlisNeden": "Locke amaç belirlemedir."
+    },
+    {
+     "id": "m6",
+     "olay": "Müdür, öğretmenle \"Yıl sonuna kadar okuma ortalamasını yüzde on artıralım\" diye somut ve zorlu bir hedef koydu.",
+     "soru": "Hangi kuram?",
+     "dogru": "Locke, amaç belirleme",
+     "yanlis": "Herzberg",
+     "dogruSolda": true,
+     "tabela": "Locke, amaç belirleme",
+     "aciklama": "Belirgin, zor ama ulaşılabilir hedef Locke'tur.",
+     "yanlisNeden": "Herzberg çift faktördür."
+    },
+    {
+     "id": "m7",
+     "olay": "Müdür, öğretmenlerin her dakikasını izliyor; \"Takip etmezsem kimse çalışmaz\" diyor.",
+     "soru": "Hangi varsayım?",
+     "dogru": "McGregor, X kuramı",
+     "yanlis": "McGregor, Y kuramı",
+     "dogruSolda": false,
+     "tabela": "McGregor, X kuramı",
+     "aciklama": "Denetlenmezse çalışmaz diyen X kuramıdır.",
+     "yanlisNeden": "Y kuramı insanı sorumluluk alan sayar."
+    },
+    {
+     "id": "m8",
+     "olay": "Müdür, öğretmenlere serbestlik verdi; \"Onlar işini kendi yönetir\" diyor.",
+     "soru": "Hangi varsayım?",
+     "dogru": "McGregor, Y kuramı",
+     "yanlis": "McGregor, X kuramı",
+     "dogruSolda": true,
+     "tabela": "McGregor, Y kuramı",
+     "aciklama": "Kendini yöneten insan Y kuramıdır.",
+     "yanlisNeden": "X kuramı sıkı denetim ister."
+    }
+   ]
+  },
+  {
+   "id": "liderlik",
+   "ad": "Liderlik ipuçları yolu",
+   "alt": "Etkileşimciden Fiedler'e",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "l1",
+     "olay": "Müdür, \"Hedefe ulaşırsanız ek ödül alırsınız\" diyerek pazarlık temelli çalışıyor.",
+     "soru": "Hangi liderlik?",
+     "dogru": "Etkileşimci",
+     "yanlis": "Dönüşümcü",
+     "dogruSolda": true,
+     "tabela": "Etkileşimci",
+     "aciklama": "Ödül karşılığı performans etkileşimcidir.",
+     "yanlisNeden": "Dönüşümcü lider ilham ve vizyonla dönüştürür.",
+     "anlat": [
+      "• \"Ödül karşılığında beklenen performans\" → **etkileşimci**\n• \"Vizyon, ilham, entelektüel uyarım, bireysel ilgi\" → **dönüşümcü**\n• \"Önce öğretmenlerine hizmet eder\" → **hizmetkâr**\n• \"Törenler, sloganlar, hikâyeler, arma\" → **sembolik**\n• \"Yetkisini paylaştı, özerkliği artırdı\" → **güçlendirici**\n• \"Odağı öğretim programı ve öğrenme iklimi\" → **öğretimsel**\n• \"Liderlik okuldaki birçok kişiye yayılmış\" → **dağıtılmış**\n• \"Yeni öğretmene anlattı, deneyimliye devretti\" → **Hersey-Blanchard**\n• \"Lider-üye ilişkisi, görev yapısı, pozisyon gücü\" → **Fiedler**"
+     ]
+    },
+    {
+     "id": "l2",
+     "olay": "Müdür okul için heyecan verici bir vizyon çizdi, öğretmenlere ilham verdi, her birinin gelişimiyle tek tek ilgilendi.",
+     "soru": "Hangi liderlik?",
+     "dogru": "Dönüşümcü",
+     "yanlis": "Etkileşimci",
+     "dogruSolda": false,
+     "tabela": "Dönüşümcü",
+     "aciklama": "Vizyon, ilham, bireysel ilgi dönüşümcüdür.",
+     "yanlisNeden": "Etkileşimci lider ödül-pazarlık kurar."
+    },
+    {
+     "id": "l3",
+     "olay": "Müdür, öğretmenlerin ihtiyaçlarını kendi ihtiyacının önüne koyuyor, onlara hizmet ediyor.",
+     "soru": "Hangi liderlik?",
+     "dogru": "Hizmetkâr",
+     "yanlis": "Güçlendirici",
+     "dogruSolda": true,
+     "tabela": "Hizmetkâr",
+     "aciklama": "Önce hizmet etmek hizmetkâr liderliktir.",
+     "yanlisNeden": "Güçlendirici yetki paylaşmaktır."
+    },
+    {
+     "id": "l4",
+     "olay": "Müdür okula bir arma ve slogan belirledi, her yıl okulun kuruluş hikâyesini törenle anlatıyor.",
+     "soru": "Hangi liderlik?",
+     "dogru": "Sembolik",
+     "yanlis": "Öğretimsel",
+     "dogruSolda": false,
+     "tabela": "Sembolik",
+     "aciklama": "Tören, slogan, hikâye sembolik liderliktir.",
+     "yanlisNeden": "Öğretimsel lider öğretime odaklanır."
+    },
+    {
+     "id": "l5",
+     "olay": "Müdür, ders kitabı seçimi ve etkinlik kararlarını öğretmenlere bıraktı; özerkliklerini artırdı.",
+     "soru": "Hangi liderlik?",
+     "dogru": "Güçlendirici",
+     "yanlis": "Dağıtılmış",
+     "dogruSolda": true,
+     "tabela": "Güçlendirici",
+     "aciklama": "Yetki paylaşıp özerklik vermek güçlendiricidir.",
+     "yanlisNeden": "Dağıtılmış liderlik liderliğin birçok kişiye yayılmasıdır."
+    },
+    {
+     "id": "l6",
+     "olay": "Müdür bütün enerjisini öğretim programına, ders gözlemine ve öğrenme iklimine veriyor.",
+     "soru": "Hangi liderlik?",
+     "dogru": "Öğretimsel",
+     "yanlis": "Sembolik",
+     "dogruSolda": false,
+     "tabela": "Öğretimsel",
+     "aciklama": "Öğretime odak öğretimsel liderliktir.",
+     "yanlisNeden": "Sembolik lider tören ve sembollerle çalışır."
+    },
+    {
+     "id": "l7",
+     "olay": "Okulda zümre başkanları, kulüp danışmanları ve öğretmenler farklı işlerde liderlik üstleniyor.",
+     "soru": "Hangi liderlik?",
+     "dogru": "Dağıtılmış",
+     "yanlis": "Hizmetkâr",
+     "dogruSolda": true,
+     "tabela": "Dağıtılmış",
+     "aciklama": "Liderliğin birçok kişiye yayılması dağıtılmış liderliktir.",
+     "yanlisNeden": "Hizmetkâr liderlik tek liderin hizmet etmesidir."
+    },
+    {
+     "id": "l8",
+     "olay": "Bir kuramda liderin etkililiği; üyelerle ilişkisi, görevin ne kadar yapılandırıldığı ve makamının gücüne bağlanıyor.",
+     "soru": "Kimin kuramı?",
+     "dogru": "Fiedler",
+     "yanlis": "Hersey-Blanchard",
+     "dogruSolda": false,
+     "tabela": "Fiedler",
+     "aciklama": "Bu üç durum değişkeni Fiedler'dir.",
+     "yanlisNeden": "Hersey-Blanchard izleyenin olgunluğudur."
+    },
+    {
+     "id": "l9",
+     "olay": "Müdür, stajyer öğretmene her adımı anlattı; yirmi yıllık öğretmene ise işi tümüyle bıraktı.",
+     "soru": "Kimin modeli?",
+     "dogru": "Hersey-Blanchard",
+     "yanlis": "Fiedler",
+     "dogruSolda": true,
+     "tabela": "Hersey-Blanchard",
+     "aciklama": "Olgunluğa göre anlatma-devretme Hersey-Blanchard'dır.",
+     "yanlisNeden": "Fiedler lideri değil durumu değiştirmeyi önerir."
+    }
+   ]
+  },
+  {
+   "id": "denetim",
+   "ad": "Denetim, çatışma, değişim ipuçları yolu",
+   "alt": "Klinikten sinyal algılamaya",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "d1",
+     "olay": "Müdür, öğretmenle önce derse dair konuştu, sonra dersi gözledi, ardından meslektaş gibi birlikte değerlendirdi.",
+     "soru": "Hangi denetim?",
+     "dogru": "Klinik",
+     "yanlis": "Sanatsal",
+     "dogruSolda": true,
+     "tabela": "Klinik",
+     "aciklama": "Ön görüşme, gözlem, son görüşme klinik denetimdir.",
+     "yanlisNeden": "Sanatsal denetim eğitsel eleştiridir.",
+     "anlat": [
+      "• \"Ön görüşme, sınıf gözlemi, son görüşme; müdür meslektaş gibi\" → **klinik denetim**\n• \"Gelişim düzeyine göre yönlendirici ya da iş birlikçi\" → **geliştirici denetim (Glickman)**\n• \"Akran gözlemi, öz yönelimli gelişim ya da yoğun destekten birini seçti\" → **farklılaştırılmış denetim (Glatthorn)**\n• \"Ders bir sanat eseri gibi eleştirildi\" → **sanatsal denetim (Eisner)**"
+     ]
+    },
+    {
+     "id": "d2",
+     "olay": "Öğretmen, akran gözlemi, kendi gelişim planı ve yoğun destek seçeneklerinden akran gözlemini seçti.",
+     "soru": "Hangi denetim?",
+     "dogru": "Farklılaştırılmış (Glatthorn)",
+     "yanlis": "Geliştirici (Glickman)",
+     "dogruSolda": false,
+     "tabela": "Farklılaştırılmış",
+     "aciklama": "Öğretmenin seçenek seçmesi farklılaştırılmış denetimdir.",
+     "yanlisNeden": "Glickman'da yaklaşımı denetçi seçer."
+    },
+    {
+     "id": "d3",
+     "olay": "Denetçi, dersi bir tiyatro eleştirmeni gibi izleyip zengin bir anlatımla yorumladı.",
+     "soru": "Hangi denetim?",
+     "dogru": "Sanatsal (Eisner)",
+     "yanlis": "Klinik",
+     "dogruSolda": true,
+     "tabela": "Sanatsal (Eisner)",
+     "aciklama": "Dersi sanat eseri gibi eleştirmek sanatsal denetimdir.",
+     "yanlisNeden": "Klinik denetim yapılandırılmış gözlemdir."
+    },
+    {
+     "id": "d4",
+     "olay": "Müdür, acemi öğretmene yönlendirici, deneyimli öğretmene iş birlikçi davrandı.",
+     "soru": "Hangi denetim?",
+     "dogru": "Geliştirici (Glickman)",
+     "yanlis": "Farklılaştırılmış",
+     "dogruSolda": false,
+     "tabela": "Geliştirici (Glickman)",
+     "aciklama": "Gelişim düzeyine göre yaklaşım Glickman'dır.",
+     "yanlisNeden": "Farklılaştırılmışta öğretmen seçer."
+    },
+    {
+     "id": "d5",
+     "olay": "İki öğretmen ders saatleri için tartıştı; müdür ikisinin de bütün isteğini karşılayan bir çizelge buldu.",
+     "soru": "Hangi strateji?",
+     "dogru": "İş birliği",
+     "yanlis": "Uzlaşma",
+     "dogruSolda": true,
+     "tabela": "İş birliği",
+     "aciklama": "İki taraf da tam kazandıysa iş birliğidir.",
+     "yanlisNeden": "Uzlaşmada herkes biraz ödün verir.",
+     "anlat": [
+      "• \"İki taraf da kazandı\" → **iş birliği** · \"Konu önemsizdi, erteledi\" → **kaçınma**\n• \"Acil karar, kendi çözümünü uyguladı\" → **rekabet (zorlama)** · \"Herkes biraz ödün verdi\" → **uzlaşma**\n• \"Önce alışkanlıklar çözüldü, sonra değişim, sonra yeni düzen kalıcı\" → **Lewin**\n• \"Önce aciliyet duygusu, sonra değişim koalisyonu\" → **Kotter**\n• \"Devamsızlık ve zorbalık şikâyetleri arttı, erken işaret\" → **sinyal algılama**\n• \"Akraba / eş-dost / siyasi yakın kayırıldı\" → **nepotizm / kronizm / patronaj**\n• \"Sistemli ve uzun süreli psikolojik baskı\" → **mobbing**"
+     ]
+    },
+    {
+     "id": "d6",
+     "olay": "Müdür, pano rengi tartışmasını önemsiz bularak hiç ele almadı.",
+     "soru": "Hangi strateji?",
+     "dogru": "Kaçınma",
+     "yanlis": "Uyma",
+     "dogruSolda": false,
+     "tabela": "Kaçınma",
+     "aciklama": "Önemsiz konudan uzak durmak kaçınmadır.",
+     "yanlisNeden": "Uymada karşı tarafın isteği kabul edilir."
+    },
+    {
+     "id": "d7",
+     "olay": "Gaz kaçağı alarmında müdür kimseye danışmadan binayı boşalttı.",
+     "soru": "Hangi strateji?",
+     "dogru": "Rekabet (zorlama)",
+     "yanlis": "İş birliği",
+     "dogruSolda": true,
+     "tabela": "Rekabet (zorlama)",
+     "aciklama": "Acil durumda tek taraflı karar rekabettir.",
+     "yanlisNeden": "İş birliği zaman ister."
+    },
+    {
+     "id": "d8",
+     "olay": "Kulüp odası tartışmasında iki kulüp de biraz ödün verdi, oda paylaşıldı.",
+     "soru": "Hangi strateji?",
+     "dogru": "Uzlaşma",
+     "yanlis": "Kaçınma",
+     "dogruSolda": false,
+     "tabela": "Uzlaşma",
+     "aciklama": "Karşılıklı ödün uzlaşmadır.",
+     "yanlisNeden": "Kaçınmada konuya hiç girilmez."
+    },
+    {
+     "id": "d9",
+     "olay": "Müdür, değişime \"Hemen başlamazsak okul sıralamada son olacak\" diyerek ivedilik duygusuyla başladı, sonra güçlü bir ekip kurdu.",
+     "soru": "Kimin modeli?",
+     "dogru": "Kotter",
+     "yanlis": "Lewin",
+     "dogruSolda": true,
+     "tabela": "Kotter",
+     "aciklama": "Aciliyet duygusu ve koalisyon Kotter'dır.",
+     "yanlisNeden": "Lewin çözülme ile başlar."
+    },
+    {
+     "id": "d10",
+     "olay": "Önce eski alışkanlıklar gevşetildi, sonra yeni uygulamaya geçildi, sonunda yeni düzen kalıcı yapıldı.",
+     "soru": "Kimin modeli?",
+     "dogru": "Lewin",
+     "yanlis": "Kotter",
+     "dogruSolda": true,
+     "tabela": "Lewin",
+     "aciklama": "Çözülme, değişme, yeniden donma Lewin'dir.",
+     "yanlisNeden": "Kotter sekiz adımdır."
+    },
+    {
+     "id": "d11",
+     "olay": "Rehber öğretmen, son haftalarda devamsızlığın ve zorbalık şikâyetlerinin arttığını fark edip müdüre bildirdi.",
+     "soru": "Kriz yönetiminin hangi aşaması?",
+     "dogru": "Sinyal algılama",
+     "yanlis": "İyileşme",
+     "dogruSolda": false,
+     "tabela": "Sinyal algılama",
+     "aciklama": "Erken uyarı işaretini fark etmek sinyal algılamadır.",
+     "yanlisNeden": "İyileşme krizden sonradır."
+    },
+    {
+     "id": "d12",
+     "olay": "Müdür, siyasi görüşü yakın olan öğretmenleri yönetici görevlere getirdi.",
+     "soru": "Bu nedir?",
+     "dogru": "Patronaj",
+     "yanlis": "Nepotizm",
+     "dogruSolda": true,
+     "tabela": "Patronaj",
+     "aciklama": "Siyasi yakın kayırma patronajdır.",
+     "yanlisNeden": "Nepotizm akraba kayırmadır."
+    },
+    {
+     "id": "d13",
+     "olay": "Bir öğretmen aylarca sistemli biçimde dışlandı, küçük düşürüldü.",
+     "soru": "Bu nedir?",
+     "dogru": "Mobbing",
+     "yanlis": "Kronizm",
+     "dogruSolda": false,
+     "tabela": "Mobbing",
+     "aciklama": "Sistemli ve uzun süreli baskı mobbingdir.",
+     "yanlisNeden": "Kronizm eş-dost kayırmadır."
+    }
+   ]
+  },
+  {
+   "id": "ogretim",
+   "ad": "Öğretim ipuçları yolu",
+   "alt": "Gelişimden ölçmeye",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "o1",
+     "olay": "Çocuk, oyun hamurunun yassılsa da aynı miktarda kaldığını söyledi.",
+     "soru": "Hangi kavram?",
+     "dogru": "Piaget, korunum",
+     "yanlis": "Vygotsky, iskele",
+     "dogruSolda": false,
+     "tabela": "Piaget, korunum",
+     "aciklama": "Biçim değişse de miktarın aynılığı korunumdur.",
+     "yanlisNeden": "İskele öğretmenin geçici desteğidir.",
+     "anlat": [
+      "• \"Su başka bardağa dökülünce miktarın değişmediğini anladı\" → **Piaget, korunum**\n• \"Tek başına yapamadı, ipucuyla başardı\" → **Vygotsky, yakınsal gelişim**\n• \"Kardeşini izleyip aynı davranışı yaptı\" → **Bandura, model alma**\n• \"Şema ve genel çerçeveyle başladı, sonra ayrıntıya indi\" → **sunuş, ön örgütleyici (Ausubel)**\n• \"Örnekleri inceleyip kuralı kendileri buldu\" → **buluş (Bruner)**"
+     ]
+    },
+    {
+     "id": "o2",
+     "olay": "Öğrenci problemi yalnız çözemedi; öğretmen bir ipucu verince çözdü.",
+     "soru": "Hangi kavram?",
+     "dogru": "Vygotsky, yakınsal gelişim alanı",
+     "yanlis": "Piaget, korunum",
+     "dogruSolda": true,
+     "tabela": "Vygotsky, yakınsal gelişim",
+     "aciklama": "Yardımla yapılabilen alan yakınsal gelişimdir.",
+     "yanlisNeden": "Korunum miktar kavrayışıdır."
+    },
+    {
+     "id": "o3",
+     "olay": "Küçük çocuk, ablasının yemekten önce el yıkadığını görüp o da yıkamaya başladı.",
+     "soru": "Hangi kavram?",
+     "dogru": "Bandura, model alma",
+     "yanlis": "Skinner, pekiştirme",
+     "dogruSolda": false,
+     "tabela": "Bandura, model alma",
+     "aciklama": "İzleyip aynısını yapmak model almadır.",
+     "yanlisNeden": "Pekiştirme davranışın sonucuyla öğrenmedir."
+    },
+    {
+     "id": "o4",
+     "olay": "Öğretmen derse konunun bütününü gösteren bir kavram haritasıyla başladı, sonra ayrıntılara indi.",
+     "soru": "Hangi öğretim?",
+     "dogru": "Sunuş (Ausubel)",
+     "yanlis": "Buluş (Bruner)",
+     "dogruSolda": true,
+     "tabela": "Sunuş (Ausubel)",
+     "aciklama": "Genel çerçeveden ayrıntıya sunuştur.",
+     "yanlisNeden": "Buluşta öğrenci kuralı kendisi bulur."
+    },
+    {
+     "id": "o5",
+     "olay": "Öğrenciler çeşitli kelime örneklerini inceleyip büyük ünlü uyumu kuralını kendileri buldu.",
+     "soru": "Hangi öğretim?",
+     "dogru": "Buluş (Bruner)",
+     "yanlis": "Sunuş (Ausubel)",
+     "dogruSolda": false,
+     "tabela": "Buluş (Bruner)",
+     "aciklama": "Örneklerden kuralı bulmak buluştur.",
+     "yanlisNeden": "Sunuşta kural önce verilir."
+    },
+    {
+     "id": "o6",
+     "olay": "Programda trafik güvenliğine hiç yer verilmemiş; oysa çocukların bunu öğrenmesi gerekiyor.",
+     "soru": "Hangi program?",
+     "dogru": "Boş (sıfır) program",
+     "yanlis": "Örtük program",
+     "dogruSolda": true,
+     "tabela": "Boş (sıfır) program",
+     "aciklama": "Olması gerekip yer verilmeyen boş programdır.",
+     "yanlisNeden": "Örtük program planlanmadan öğrenilendir.",
+     "anlat": [
+      "• \"Aynı konu her yıl daha derin işlendi\" → **sarmal program**\n• \"Planlanmadığı hâlde okulda öğrenildi\" → **örtük program**\n• \"Olması gerekirken yer verilmedi\" → **boş (sıfır) program**\n• \"Öğretmenler programı tabandan geliştirdi\" → **Taba**"
+     ]
+    },
+    {
+     "id": "o7",
+     "olay": "Öğrenciler, kimsenin öğretmediği hâlde okulun havasından rekabetçi olmayı öğrendi.",
+     "soru": "Hangi program?",
+     "dogru": "Örtük program",
+     "yanlis": "Sarmal program",
+     "dogruSolda": false,
+     "tabela": "Örtük program",
+     "aciklama": "Planlanmadan öğrenilen tutum örtük programdır.",
+     "yanlisNeden": "Sarmal içerik düzenlemesidir."
+    },
+    {
+     "id": "o8",
+     "olay": "Ölçme konusu her sınıf düzeyinde biraz daha derinleşerek yeniden işleniyor.",
+     "soru": "Hangi program?",
+     "dogru": "Sarmal",
+     "yanlis": "Doğrusal",
+     "dogruSolda": true,
+     "tabela": "Sarmal",
+     "aciklama": "Derinleşerek tekrar sarmaldır.",
+     "yanlisNeden": "Doğrusalda konu bir kez işlenir."
+    },
+    {
+     "id": "o9",
+     "olay": "Program, sınıfta öğretmenlerin denediği birimlerden yola çıkılarak geliştirildi.",
+     "soru": "Hangi model?",
+     "dogru": "Taba",
+     "yanlis": "Tyler",
+     "dogruSolda": false,
+     "tabela": "Taba",
+     "aciklama": "Tabandan katılım Taba'dır.",
+     "yanlisNeden": "Tyler hedef merkezlidir."
+    }
+   ]
+  },
+  {
+   "id": "olcme",
+   "ad": "Ölçme ve sınıf ipuçları yolu",
+   "alt": "Güvenirlikten Ginott'a",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "s1",
+     "olay": "Öğretmen aynı testi iki hafta arayla aynı sınıfa uyguladı, puanlar çok benzer çıktı.",
+     "soru": "Bu neyi gösterir?",
+     "dogru": "Güvenirlik (test-tekrar test)",
+     "yanlis": "Kapsam geçerliği",
+     "dogruSolda": false,
+     "tabela": "Güvenirlik (test-tekrar",
+     "aciklama": "Tekrarda tutarlılık güvenirliktir.",
+     "yanlisNeden": "Kapsam geçerliği soruların konuları temsil etmesidir.",
+     "anlat": [
+      "• \"Aynı gruba iki kez uygulandı, sonuçlar tutarlı\" → **güvenirlik (test-tekrar test)**\n• \"Belirtke tablosu hazırlandı\" → **kapsam geçerliği**\n• \"Sınıfın geri kalanıyla karşılaştırıldı\" → **norm dayanaklı**\n• \"Geçme notu önceden belirlendi\" → **ölçüt dayanaklı**\n• \"Süreç içinde eksik belirlendi, not verilmedi\" → **biçimlendirici**\n• \"Sınav kolaydı, puanlar yüksekte toplandı\" → **sola (negatif) çarpık**\n• \"İki değişken birlikte arttı ama biri ötekinin nedeni denemez\" → **korelasyon**"
+     ]
+    },
+    {
+     "id": "s2",
+     "olay": "Öğretmen, soruların bütün kazanımları temsil etmesi için önce belirtke tablosu hazırladı.",
+     "soru": "Hangi kavram?",
+     "dogru": "Kapsam geçerliği",
+     "yanlis": "Güvenirlik",
+     "dogruSolda": true,
+     "tabela": "Kapsam geçerliği",
+     "aciklama": "Belirtke tablosu kapsam geçerliğini sağlar.",
+     "yanlisNeden": "Güvenirlik tutarlılıktır."
+    },
+    {
+     "id": "s3",
+     "olay": "Öğrencinin notu, sınıftaki öteki öğrencilerin başarısına göre belirlendi.",
+     "soru": "Hangi değerlendirme?",
+     "dogru": "Norm dayanaklı",
+     "yanlis": "Ölçüt dayanaklı",
+     "dogruSolda": false,
+     "tabela": "Norm dayanaklı",
+     "aciklama": "Grupla karşılaştırma norm dayanaklıdır.",
+     "yanlisNeden": "Ölçüt dayanaklı önceden belirlenen ölçüte bakar."
+    },
+    {
+     "id": "s4",
+     "olay": "Öğretmen, \"70 ve üstü alan geçer\" diye sınavdan önce belirledi.",
+     "soru": "Hangi değerlendirme?",
+     "dogru": "Ölçüt dayanaklı",
+     "yanlis": "Norm dayanaklı",
+     "dogruSolda": true,
+     "tabela": "Ölçüt dayanaklı",
+     "aciklama": "Önceden belirlenen ölçüt ölçüt dayanaklıdır.",
+     "yanlisNeden": "Norm dayanaklı grupla karşılaştırmadır."
+    },
+    {
+     "id": "s5",
+     "olay": "Öğretmen, ünite ortasında kısa bir test yapıp eksikleri belirledi, not vermedi.",
+     "soru": "Hangi değerlendirme?",
+     "dogru": "Biçimlendirici",
+     "yanlis": "Düzey belirleyici",
+     "dogruSolda": false,
+     "tabela": "Biçimlendirici",
+     "aciklama": "Süreç içinde eksik belirleme biçimlendiricidir.",
+     "yanlisNeden": "Düzey belirleyici sonda not vermektir."
+    },
+    {
+     "id": "s6",
+     "olay": "Sınav çok kolay geldi; öğrencilerin çoğu yüksek puan aldı.",
+     "soru": "Dağılım nasıldır?",
+     "dogru": "Sola (negatif) çarpık",
+     "yanlis": "Sağa (pozitif) çarpık",
+     "dogruSolda": true,
+     "tabela": "Sola (negatif) çarpık",
+     "aciklama": "Puanlar yüksekte yığılınca dağılım sola çarpıktır.",
+     "yanlisNeden": "Sağa çarpık zor sınavda olur."
+    },
+    {
+     "id": "s7",
+     "olay": "Kitap okuma süresi ile kelime bilgisi birlikte artıyor; ama birinin ötekine neden olduğu söylenemez.",
+     "soru": "Hangi kavram?",
+     "dogru": "Korelasyon",
+     "yanlis": "Güvenirlik",
+     "dogruSolda": false,
+     "tabela": "Korelasyon",
+     "aciklama": "Birlikte değişim, neden-sonuç olmadan korelasyondur.",
+     "yanlisNeden": "Güvenirlik ölçmenin tutarlılığıdır."
+    },
+    {
+     "id": "s8",
+     "olay": "Öğretmen bir öğrenciyi uyarınca, bütün sınıf kendiliğinden toparlandı.",
+     "soru": "Kimin kavramı?",
+     "dogru": "Kounin (dalgalanma etkisi)",
      "yanlis": "Canter",
      "dogruSolda": true,
-     "tabela": "Kounin",
-     "aciklama": "Ortamın farkında olma ve bir öğrenciye yapılan uyarının diğerlerini de etkilemesi (dalgalanma etkisi) Kounin'in grup yönetimi kavramlarıdır.",
-     "yanlisNeden": "Benzer alan: Canter atılgan disiplini anlatır."
-    },
-    {
-     "id": "q11",
-     "olay": "Bir öğretmen, sınıfta sürekli konuşan bir öğrenciye \"Sen hep dersi bölüyorsun!\" demek yerine \"Ders bölününce anlattıklarımı yetiştiremiyorum ve bu beni üzüyor.\" demiştir.",
-     "soru": "Öğretmenin kullandığı iletişim biçimi aşağıdaki kuramcılardan hangisiyle ilişkilidir?",
-     "dogru": "Gordon",
-     "yanlis": "Canter",
-     "dogruSolda": true,
-     "tabela": "Gordon",
-     "aciklama": "Davranışı, etkisini ve öğretmenin duygusunu anlatan ifade ben dilidir ve Gordon'un etkili öğretmenlik modeline aittir.",
-     "yanlisNeden": "Benzer alan: Canter atılgan disiplini anlatır.",
+     "tabela": "Kounin (dalgalanma etkisi)",
+     "aciklama": "Bir uyarının sınıfa yayılması dalgalanma etkisidir.",
+     "yanlisNeden": "Canter kural ve sonuçlardır.",
      "anlat": [
-      "**Öğretirken ve ölçerken**\n\n• **\"Öğrenci ilgi çekmek, güç göstermek ya da intikam için yaramazlık yaptı\"**: **Dreikurs, yanlış amaçlar**\n• **\"Davranışın senin seçimin\"**: **Glasser, seçim kuramı**\n• **\"Ders bölününce yetiştiremiyorum ve üzülüyorum\"**: **Gordon, ben dili**\n• **\"Öğrencinin kişiliğine değil davranışına\"**: **Ginott**\n**Değer eğitimi ve rehberlik**\n• **\"Öğrenci kendi değerlerinin farkına vardı, öğretmen yargılamadı\"**: **Değer açıklama**"
+      "• \"Herkesin baktığını gördü; bir öğrenciyi uyarınca sınıf toparlandı\" → **Kounin**\n• \"Kurallar ve sonuçları yıl başında ilan edildi\" → **Canter**\n• \"İlgi, güç, intikam için yaramazlık\" → **Dreikurs** · \"Davranışın senin seçimin\" → **Glasser**\n• \"Ders bölününce yetiştiremiyorum ve üzülüyorum\" → **Gordon, ben dili** · \"Kişiliğe değil davranışa\" → **Ginott**"
      ]
     },
     {
-     "id": "q12",
-     "olay": "Bir değerler eğitimi etkinliğinde öğretmen, öğrencilerin kendi değerlerinin farkına varmalarını sağlamış; hiçbir değeri dayatmamış ve öğrencilerin tercihlerini yargılamamıştır.",
-     "soru": "Öğretmenin kullandığı yaklaşım hangisidir?",
+     "id": "s9",
+     "olay": "Öğrenci, öğretmene meydan okuyup sınıfta kimin sözünün geçtiğini göstermek istiyor.",
+     "soru": "Kimin kavramı?",
+     "dogru": "Dreikurs (güç amacı)",
+     "yanlis": "Glasser",
+     "dogruSolda": false,
+     "tabela": "Dreikurs (güç amacı)",
+     "aciklama": "Güç göstermek Dreikurs'un yanlış amacıdır.",
+     "yanlisNeden": "Glasser davranışı seçim sayar."
+    },
+    {
+     "id": "s10",
+     "olay": "Öğretmen, \"Gürültü olunca anlatamıyorum ve yoruluyorum\" dedi.",
+     "soru": "Kimin kavramı?",
+     "dogru": "Gordon, ben dili",
+     "yanlis": "Ginott",
+     "dogruSolda": false,
+     "tabela": "Gordon, ben dili",
+     "aciklama": "Kendi duygusunu anlatmak ben dilidir.",
+     "yanlisNeden": "Ginott davranışa yönelik konuşmadır."
+    }
+   ]
+  },
+  {
+   "id": "deger",
+   "ad": "Değer, rehberlik, etik ipuçları yolu",
+   "alt": "Değer açıklamadan kazuistiğe",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "v1",
+     "olay": "Öğretmen, öğrencilerin değerlerini yargılamadan onları kendi değerlerini fark etmeye yöneltti.",
+     "soru": "Hangi yaklaşım?",
      "dogru": "Değer açıklama",
-     "yanlis": "Değer aşılama",
+     "yanlis": "Değer analizi",
      "dogruSolda": true,
      "tabela": "Değer açıklama",
-     "aciklama": "Öğrencinin kendi değerlerinin farkına varmasını sağlayan, öğretmenin yargılamadığı yaklaşım değer açıklamadır. Değer analizinde kanıt toplanıp mantıksal düşünmeyle karar verilir.",
-     "yanlisNeden": "Zıt yaklaşım: Değer aşılama dayatmadır.",
+     "aciklama": "Yargılamadan farkındalık değer açıklamadır.",
+     "yanlisNeden": "Değer analizi kanıt toplamaktır.",
      "anlat": [
-      "**Öğretirken ve ölçerken**\n\n• **\"Değer sorunu için kanıt toplandı ve değerlendirildi\"**: **Değer analizi**\n• **\"Öğrenci RAM'a yönlendirildi\"**: **Sevk**\n• **\"Rehber öğretmen öğretmene ve veliye danışmanlık yaptı\"**: **Müşavirlik (konsültasyon)**\n**Etik**\n• **\"Sonuca bakmadan ilkeye ve ödeve uydu\"**: **Ödev (deontolojik) etiği, Kant**\n• **\"En çok kişiye en çok fayda\"**: **Faydacı (sonuççu) etik**",
-      "**Öğretirken ve ölçerken**\n\n• **\"Benzer olaylardan yola çıkarak karar verdi\"**: **Kazuistik etik**\nBak hocam: Senaryoda **iki ipucu** varsa ikisinin ortak cevabını ara. \"Öğretmenin gelişim düzeyi\" denetimde **Glickman**, liderlikte \"izleyenin olgunluğu\" **Hersey-Blanchard** olur. Önce soru kökünde \"denetim mi, liderlik mi\" yazdığına bak."
+      "• \"Kendi değerlerinin farkına vardı, öğretmen yargılamadı\" → **değer açıklama**\n• \"Değer sorunu için kanıt toplandı ve değerlendirildi\" → **değer analizi**\n• \"RAM'a yönlendirildi\" → **sevk**\n• \"Öğretmene ve veliye danışmanlık yaptı\" → **müşavirlik (konsültasyon)**\n• \"Sonuca bakmadan ilkeye ve ödeve uydu\" → **ödev etiği (Kant)**\n• \"En çok kişiye en çok fayda\" → **faydacı etik**\n• \"Benzer olaylardan yola çıkarak karar verdi\" → **kazuistik**"
      ]
+    },
+    {
+     "id": "v2",
+     "olay": "Öğrenciler bir değer sorununda kanıt topladı, bunları tartıp sonuca vardı.",
+     "soru": "Hangi yaklaşım?",
+     "dogru": "Değer analizi",
+     "yanlis": "Değer açıklama",
+     "dogruSolda": false,
+     "tabela": "Değer analizi",
+     "aciklama": "Kanıt toplayıp değerlendirmek değer analizidir.",
+     "yanlisNeden": "Değer açıklama farkındalıktır."
+    },
+    {
+     "id": "v3",
+     "olay": "Rehber öğretmen, öğrenciyi özel eğitim değerlendirmesi için RAM'a yönlendirdi.",
+     "soru": "Hangi hizmet?",
+     "dogru": "Sevk",
+     "yanlis": "Müşavirlik",
+     "dogruSolda": true,
+     "tabela": "Sevk",
+     "aciklama": "Başka kuruma yönlendirmek sevktir.",
+     "yanlisNeden": "Müşavirlik öğretmen ve veliye danışmanlıktır."
+    },
+    {
+     "id": "v4",
+     "olay": "Rehber öğretmen, öğrencisiyle zorlanan sınıf öğretmenine ve veliye danışmanlık yaptı.",
+     "soru": "Hangi hizmet?",
+     "dogru": "Müşavirlik (konsültasyon)",
+     "yanlis": "Sevk",
+     "dogruSolda": false,
+     "tabela": "Müşavirlik (konsültasyon)",
+     "aciklama": "Öğretmene ve veliye danışmanlık müşavirliktir.",
+     "yanlisNeden": "Sevk başka kuruma yönlendirmektir."
+    },
+    {
+     "id": "v5",
+     "olay": "Müdür, \"Sonucu ne olursa olsun doğruyu söylemek ödevimdir\" dedi.",
+     "soru": "Hangi etik?",
+     "dogru": "Ödev (Kant)",
+     "yanlis": "Faydacı",
+     "dogruSolda": true,
+     "tabela": "Ödev (Kant)",
+     "aciklama": "Sonuca bakmadan ilkeye uymak ödev etiğidir.",
+     "yanlisNeden": "Faydacı etik sonuca bakar."
+    },
+    {
+     "id": "v6",
+     "olay": "Müdür, en çok öğrencinin yararlanacağı seçeneği doğru saydı.",
+     "soru": "Hangi etik?",
+     "dogru": "Faydacı (sonuççu)",
+     "yanlis": "Kazuistik",
+     "dogruSolda": false,
+     "tabela": "Faydacı (sonuççu)",
+     "aciklama": "En çok kişiye fayda faydacıdır.",
+     "yanlisNeden": "Kazuistik benzer vakalara bakar."
+    },
+    {
+     "id": "v7",
+     "olay": "Müdür, geçmişte benzer olaylarda verilen kararlara bakarak karar verdi.",
+     "soru": "Hangi etik?",
+     "dogru": "Kazuistik",
+     "yanlis": "Ödev",
+     "dogruSolda": true,
+     "tabela": "Kazuistik",
+     "aciklama": "Benzer vakalardan karar kazuistiktir.",
+     "yanlisNeden": "Ödev etiği evrensel ilkeye bakar."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Müdür yardımcısı, iki ayrı amirden çelişen emirler alınca ne yapacağını bilemedi.",
+   "soru": "Hangi ilke çiğnendi?",
+   "dogru": "Emir birliği (Fayol)",
+   "yanlis": "Kabul alanı",
+   "dogruSolda": false,
+   "tabela": "Emir birliği (Fayol)",
+   "aciklama": "İki amirden emir emir birliğine aykırıdır.",
+   "yanlisNeden": "Kabul alanı emri sorgulamadan kabuldür."
+  },
+  {
+   "id": "e2",
+   "olay": "Öğretmenler, araştırmaya katıldıklarını öğrenince daha çok çaba gösterdi.",
+   "soru": "Bu nedir?",
+   "dogru": "Hawthorne etkisi",
+   "yanlis": "Sinerji",
+   "dogruSolda": true,
+   "tabela": "Hawthorne etkisi",
+   "aciklama": "Gözlenme bilinciyle artan performans Hawthorne etkisidir.",
+   "yanlisNeden": "Sinerji ekibin toplamdan büyük olmasıdır."
+  },
+  {
+   "id": "e3",
+   "olay": "Karar kurulunda farklı düşünen öğretmen \"ortamı bozmamak için\" sustu.",
+   "soru": "Bu neyin belirtisi?",
+   "dogru": "Grup düşüncesi",
+   "yanlis": "Delphi",
+   "dogruSolda": false,
+   "tabela": "Grup düşüncesi",
+   "aciklama": "Uyum baskısıyla susmak grup düşüncesidir.",
+   "yanlisNeden": "Delphi yazılı uzlaşmadır."
+  },
+  {
+   "id": "e4",
+   "olay": "Öğretmen, iyi not alırsa ailesinden bisiklet alacağını ve bisikleti çok istediğini düşünerek çalışıyor.",
+   "soru": "Hangi kuram?",
+   "dogru": "Vroom, beklenti",
+   "yanlis": "Adams, eşitlik",
+   "dogruSolda": true,
+   "tabela": "Vroom, beklenti",
+   "aciklama": "Çaba-ödül-değer Vroom'dur.",
+   "yanlisNeden": "Adams başkasıyla karşılaştırmadır."
+  },
+  {
+   "id": "e5",
+   "olay": "Müdür, \"Derslerde başarı artarsa size belge vereceğim\" dedi ve öyle yaptı.",
+   "soru": "Hangi liderlik?",
+   "dogru": "Etkileşimci",
+   "yanlis": "Hizmetkâr",
+   "dogruSolda": false,
+   "tabela": "Etkileşimci",
+   "aciklama": "Ödül karşılığı performans etkileşimcidir.",
+   "yanlisNeden": "Hizmetkâr lider önce hizmet eder."
+  },
+  {
+   "id": "e6",
+   "olay": "Öğretmen, \"Benim için en uygun gelişim yolu yoğun destek\" diyerek kendisi seçti.",
+   "soru": "Hangi denetim?",
+   "dogru": "Farklılaştırılmış",
+   "yanlis": "Klinik",
+   "dogruSolda": true,
+   "tabela": "Farklılaştırılmış",
+   "aciklama": "Seçenekten seçmek farklılaştırılmış denetimdir.",
+   "yanlisNeden": "Klinik denetimde seçenek yoktur."
+  },
+  {
+   "id": "e7",
+   "olay": "Matematik sınavı çok zordu; puanlar düşükte toplandı.",
+   "soru": "Dağılım nasıldır?",
+   "dogru": "Sağa (pozitif) çarpık",
+   "yanlis": "Sola (negatif) çarpık",
+   "dogruSolda": false,
+   "tabela": "Sağa (pozitif) çarpık",
+   "aciklama": "Zor sınavda puanlar düşükte yığılır: sağa çarpık.",
+   "yanlisNeden": "Sola çarpık kolay sınavda olur."
+  },
+  {
+   "id": "e8",
+   "olay": "Öğretmen, \"Bu davranışı sen seçtin\" diyerek öğrenciyi sorumluluk almaya yönlendirdi.",
+   "soru": "Kimin kuramı?",
+   "dogru": "Glasser",
+   "yanlis": "Gordon",
+   "dogruSolda": true,
+   "tabela": "Glasser",
+   "aciklama": "Davranışın seçim olması Glasser'dır.",
+   "yanlisNeden": "Gordon ben dilidir."
+  },
+  {
+   "id": "e9",
+   "olay": "Öğretmen, \"Sen yaramaz bir çocuksun\" demek yerine \"Arkadaşının kalemini aldın\" dedi.",
+   "soru": "Kimin ilkesi?",
+   "dogru": "Ginott",
+   "yanlis": "Kounin",
+   "dogruSolda": false,
+   "tabela": "Ginott",
+   "aciklama": "Kişiliğe değil davranışa konuşmak Ginott'tur.",
+   "yanlisNeden": "Kounin ortamın farkında olmadır."
+  },
+  {
+   "id": "e10",
+   "olay": "Müdür, yeğenini okulun kantinine işletmeci yaptı.",
+   "soru": "Bu nedir?",
+   "dogru": "Nepotizm",
+   "yanlis": "Patronaj",
+   "dogruSolda": false,
+   "tabela": "Nepotizm",
+   "aciklama": "Akraba kayırma nepotizmdir.",
+   "yanlisNeden": "Patronaj siyasi kayırmadır."
+  },
+  {
+   "id": "e11",
+   "olay": "Müdür, mahalleden arkadaşını okulun temizlik işine aldı.",
+   "soru": "Bu nedir?",
+   "dogru": "Kronizm",
+   "yanlis": "Nepotizm",
+   "dogruSolda": true,
+   "tabela": "Kronizm",
+   "aciklama": "Eş-dost kayırma kronizmdir.",
+   "yanlisNeden": "Nepotizm akraba kayırmadır."
+  },
+  {
+   "id": "e12",
+   "olay": "Yeni yönetmelik uygulanırken müdür önce öğretmenlerin eski alışkanlıklarını sorguladı.",
+   "soru": "Lewin'in hangi aşaması?",
+   "dogru": "Çözülme",
+   "yanlis": "Yeniden donma",
+   "dogruSolda": false,
+   "tabela": "Çözülme",
+   "aciklama": "Alışkanlıkları gevşetmek çözülmedir.",
+   "yanlisNeden": "Yeniden donma yeni durumu kalıcılaştırmaktır."
+  }
+ ]
 }

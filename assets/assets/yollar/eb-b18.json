@@ -1,214 +1,518 @@
 {
  "konu": "eb-b18",
  "ad": "Eğitim Bilimleri Haritası: Kuramların Büyük Resmi",
- "alt": "11 anlatım, 15 çatal.",
+ "alt": "Eğitim Bilimleri haritası: üç kutu, yönetim düşüncesinin zaman çizgisi, hangi soru hangi kuram.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Bu bölüm neden var?",
-   "alt": "Üç büyük kutu, Yönetim düşüncesinin zaman çizgisi",
+   "id": "kisa",
+   "ad": "Kısa yol: üç büyük kutu",
+   "alt": "Yönetmek, öğretmek, doğru davranmak",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q15",
-     "olay": "Örgüt kültürünü yapay ürünler, benimsenen değerler ve temel varsayımlar olmak üzere üç düzeyde açıklayan kuramcı hangisidir?",
+     "id": "k1",
+     "olay": "Bir soruda müdürün öğretmenleri nasıl güdülediği anlatılıyor.",
+     "soru": "Hangi kutudadır?",
+     "dogru": "Okulu yönetmek",
+     "yanlis": "Öğretmek",
+     "dogruSolda": true,
+     "tabela": "Okulu yönetmek",
+     "aciklama": "Motivasyon okulu yönetmek kutusundadır.",
+     "yanlisNeden": "Öğretmek kutusu öğrencinin gelişimi ve öğrenmesidir.",
+     "anlat": [
+      "Sınav çoğu zaman kuramın adını sormaz; **okulda yaşanan bir olayı** anlatır ve \"bu hangi kuram?\" diye sorar.\n\n• **1. Okulu yönetmek:** okul nasıl yönetilir, insanlar nasıl çalıştırılır? (yönetim süreçleri, klasik, neoklasik, modern, çağdaş kuramlar, denetim, karar, iletişim, kültür, motivasyon, liderlik, insan kaynakları, çatışma, stres, değişim, kriz)\n• **2. Öğretmek:** öğrenci nasıl gelişir, öğrenir, nasıl öğretilir ve ölçülür? (gelişim ve öğrenme, öğretim, ölçme, rehberlik, program, sınıf yönetimi)\n• **3. Doğru davranmak:** yönetici ve öğretmen neye göre doğru davranır? (etik)"
+     ]
+    },
+    {
+     "id": "k2",
+     "olay": "Bir soruda öğrencinin hangi gelişim döneminde olduğu soruluyor.",
+     "soru": "Hangi kutudadır?",
+     "dogru": "Öğretmek",
+     "yanlis": "Okulu yönetmek",
+     "dogruSolda": false,
+     "tabela": "Öğretmek",
+     "aciklama": "Gelişim kuramları öğretmek kutusundadır.",
+     "yanlisNeden": "Yönetmek kutusu örgüt ve insan yönetimidir."
+    },
+    {
+     "id": "k3",
+     "olay": "Bir soruda müdürün veliden hediye alıp alamayacağı soruluyor.",
+     "soru": "Hangi kutudadır?",
+     "dogru": "Doğru davranmak (etik)",
+     "yanlis": "Okulu yönetmek",
+     "dogruSolda": true,
+     "tabela": "Doğru davranmak (etik)",
+     "aciklama": "Hediye kuralı etiktir.",
+     "yanlisNeden": "Yönetmek kutusu süreç ve kuramlardır."
+    },
+    {
+     "id": "k4",
+     "olay": "Sınıf yönetimi hangi kutudadır?",
      "soru": "",
-     "dogru": "Schein",
-     "yanlis": "Deming",
+     "dogru": "Öğretmek",
+     "yanlis": "Okulu yönetmek",
      "dogruSolda": false,
-     "tabela": "Schein",
-     "aciklama": "Halpin ve Croft okul iklimini açıktan kapalıya sınıflar. Kültürün üç düzeyi Schein'a aittir.",
-     "anlat": [
-      "**Bu bölüm neden var?**\n\nEğitim Bilimleri'nde zorluk, **çok sayıda isim ve kuramın** birbirine benzemesidir. Sınav ise çoğu zaman kuramın adını sormaz; **okulda yaşanan bir olayı** anlatır ve \"bu hangi kuram?\" diye sorar. Bu bölüm 17 bölümü üç büyük kutuya yerleştirir. Her bölüme başlarken bu haritaya dönebilirsin.",
-      "**Üç büyük kutu**\n\n• **1. Okulu yönetmek**: Sorduğu soru: Okul nasıl yönetilir, insanlar nasıl çalıştırılır?; Bölümler: Yönetim süreçleri, klasik kuramlar, neoklasik-modern-çağdaş kuramlar, denetim, karar-iletişim-kültür, motivasyon, liderlik, insan kaynakları, çatışma-stres-değişim, okul güvenliği ve kriz"
-     ]
+     "tabela": "Öğretmek",
+     "aciklama": "Sınıf yönetimi öğretmek kutusundadır.",
+     "yanlisNeden": "\"Yönetim\" kelimesi tuzaktır; sınıf yönetimi öğretimin parçasıdır."
     },
     {
-     "id": "q09",
-     "olay": "Bir müdür adayı Eğitim Bilimleri'ni çalışırken \"Bu kuram öğretmenleri mi, öğrencileri mi, yoksa doğru davranışı mı konu alıyor?\" diye sormaktadır. Bu sorunun ayırdığı üç alan hangisidir?",
+     "id": "k5",
+     "olay": "Okul güvenliği ve kriz yönetimi hangi kutudadır?",
      "soru": "",
-     "dogru": "Yönetim, öğretim, etik",
-     "yanlis": "Kapsam, süreç, pekiştirme",
-     "dogruSolda": false,
-     "tabela": "Yönetim, öğretim, etik",
-     "aciklama": "Eğitim Bilimleri haritası üç kutudan oluşur: okulu yönetmek, öğretmek ve doğru davranmak (etik).",
-     "yanlisNeden": "Başka üçlü: Motivasyon kuramlarının sınıfları ve bir öğrenme kavramıdır.",
-     "anlat": [
-      "**Üç büyük kutu**\n\n• **2. Öğretmek**: Sorduğu soru: Öğrenci nasıl gelişir, nasıl öğrenir, nasıl öğretilir ve ölçülür?; Bölümler: Gelişim ve öğrenme kuramları, öğretim ilkeleri ve yöntemleri, ölçme ve değerlendirme, rehberlik, program geliştirme, sınıf yönetimi\n• **3. Doğru davranmak**: Sorduğu soru: Yönetici ve öğretmen neye göre doğru davranır?; Bölümler: Eğitimde ve kamu yönetiminde etik"
-     ]
-    },
-    {
-     "id": "q01",
-     "olay": "Bir fabrika yöneticisi, işçileri daha çok çalıştırmanın en etkili yolunun ücreti artırmak olduğunu düşünmekte; işçilerin duygularını ve sosyal ilişkilerini önemsememektedir.",
-     "soru": "Klasik yönetim kuramlarının insana bakışını yansıtan bu anlayış hangisinde doğru olarak verilmiştir?",
-     "dogru": "Ekonomik (rasyonel-ekonomik) insan",
-     "yanlis": "Kendini gerçekleştiren insan",
+     "dogru": "Okulu yönetmek",
+     "yanlis": "Doğru davranmak",
      "dogruSolda": true,
-     "tabela": "Yönetim düşüncesinin zaman",
-     "aciklama": "Klasik kuramlar insanı ücretle güdülenen ekonomik varlık olarak görür. Sosyal insan anlayışı neoklasik kuramla (Hawthorne araştırmaları) gelmiştir.",
-     "yanlisNeden": "İki dönem ileri: Kendini gerçekleştiren insan modern anlayıştır.",
-     "anlat": [
-      "**Yönetim düşüncesinin zaman çizgisi**\n\nYönetim kuramlarını bir merdiven gibi düşün. Her basamak, bir öncekinin **eksiğine tepki** olarak doğdu.\n• **Klasik**: İnsana bakış: **Ekonomik insan** (ücretle çalışır); Anahtar fikir: Verimlilik, biçimsel yapı, kapalı sistem; Temsilciler: Taylor, Fayol, Weber, Gulick-Urwick"
-     ]
-    },
-    {
-     "id": "q03",
-     "olay": "Bir okul müdürü, okulunu velilerden, yerel yönetimden ve toplumdaki değişimlerden etkilenen ve onları etkileyen bir yapı olarak görmektedir. Müdüre göre okul, çevresinden girdi alıp çevresine çıktı veren bir bütündür.",
-     "soru": "Müdürün bu anlayışı, yönetim düşüncesinin aşağıdaki dönemlerinden hangisiyle örtüşmektedir?",
-     "dogru": "Modern dönem",
-     "yanlis": "Klasik dönem",
-     "dogruSolda": true,
-     "tabela": "Modern dönem",
-     "aciklama": "Klasik kuramlar örgütü kapalı sistem olarak görür. Modern dönemde sistem yaklaşımıyla örgüt çevresiyle etkileşen açık bir sistem olarak ele alınmıştır.",
-     "yanlisNeden": "Zıt görüş: Klasik dönem kapalı sistem bakışıdır.",
-     "anlat": [
-      "**Yönetim düşüncesinin zaman çizgisi**\n\n• **Neoklasik**: İnsana bakış: **Sosyal insan** (ilgi ve gruba ait olma ister); Anahtar fikir: İnsan ilişkileri, informal gruplar; Temsilciler: Mayo (Hawthorne), Follett, Barnard\n• **Modern**: İnsana bakış: Çevresiyle etkileşen örgüt; Anahtar fikir: **Açık sistem**, durumsallık (\"tek en iyi yol yoktur\"), karar verme; Temsilciler: Sistem yaklaşımı, Simon"
-     ]
-    },
-    {
-     "id": "q04",
-     "olay": "Yönetim düşüncesi klasik, neoklasik, modern ve çağdaş dönemler olarak incelenmektedir.",
-     "soru": "Aşağıdaki kuramcı - dönem eşleştirmelerinden hangisi yanlıştır?",
-     "dogru": "Mayo - Klasik dönem",
-     "yanlis": "Weber - Klasik dönem",
-     "dogruSolda": false,
-     "tabela": "Mayo - Klasik dönem",
-     "aciklama": "Elton Mayo ve Hawthorne araştırmaları neoklasik (insan ilişkileri) yaklaşımın başlangıcıdır.",
-     "yanlisNeden": "Doğru bilgi: Weber klasik dönemdir."
-    },
-    {
-     "id": "q06",
-     "olay": "Hawthorne araştırmalarından sonra gelişen neoklasik yönetim yaklaşımı, klasik yaklaşımın bazı varsayımlarını eleştirmiştir.",
-     "soru": "Neoklasik yaklaşımın klasik yaklaşıma getirdiği temel eleştiri hangisidir?",
-     "dogru": "İnsan faktörünü ve sosyal ilişkileri ihmal etmesi",
-     "yanlis": "Verimliliği ihmal etmesi",
-     "dogruSolda": true,
-     "tabela": "Yönetim düşüncesinin zaman",
-     "aciklama": "Neoklasik yaklaşım, klasik kuramın insanı yalnızca ekonomik varlık sayıp sosyal ve psikolojik etmenleri ihmal etmesine tepki olarak doğmuştur.",
-     "yanlisNeden": "Tersine çevrildi: Klasik kuramın odağı verimliliktir."
-    },
-    {
-     "id": "q08",
-     "olay": "Taylor, Fayol ve Weber'in görüşleri klasik yönetim kuramları başlığı altında ele alınır.",
-     "soru": "Hangisi klasik yönetim kuramlarının ortak özelliklerinden biri değildir?",
-     "dogru": "Örgütü çevresiyle etkileşen açık bir sistem olarak görmek",
-     "yanlis": "İnsanı ekonomik varlık olarak görmek",
-     "dogruSolda": false,
-     "tabela": "Yönetim düşüncesinin zaman",
-     "aciklama": "Klasik kuramlar örgütü kapalı sistem olarak görür. Açık sistem anlayışı modern (sistem) yaklaşımına aittir.",
-     "yanlisNeden": "Doğru bilgi: İnsanı ekonomik varlık görür."
-    },
-    {
-     "id": "q10",
-     "olay": "Modern yönetim yaklaşımları, örgütü çevresiyle etkileşen açık bir sistem olarak ele alır ve her durumda geçerli tek bir en iyi yol olmadığını savunur.",
-     "soru": "Hangisi modern yönetim yaklaşımlarıyla ilişkili kavramlardan biri değildir?",
-     "dogru": "Parça başı ücret",
-     "yanlis": "Negatif entropi",
-     "dogruSolda": true,
-     "tabela": "Parça başı ücret",
-     "aciklama": "Parça başı ücret Taylor'ın bilimsel yönetimine (klasik dönem) aittir. Eş sonluluk, negatif entropi ve sinerji sistem yaklaşımının kavramlarıdır.",
-     "yanlisNeden": "Doğru bilgi: Negatif entropi sistem yaklaşımı kavramıdır."
+     "tabela": "Okulu yönetmek",
+     "aciklama": "Kriz ve güvenlik okulu yönetmek kutusundadır.",
+     "yanlisNeden": "Doğru davranmak etiktir."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Yönetim düşüncesinin zaman çizgisi",
-   "alt": "Okulu yönetmek kutusunun içi, Öğretmek kutusunun içi",
+   "id": "zaman",
+   "ad": "Zaman çizgisi yolu",
+   "alt": "Klasik, neoklasik, modern, çağdaş",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q02",
-     "olay": "Bir ilçe millî eğitim müdürü, kırsaldaki küçük bir okul ile şehir merkezindeki büyük bir okulda aynı yönetim biçiminin uygulanamayacağını; her okulda en uygun yönetim biçiminin o okulun koşullarına göre belirlenmesi gerektiğini savunmaktadır.",
-     "soru": "Bu görüş aşağıdaki yaklaşımlardan hangisine aittir?",
-     "dogru": "Durumsallık yaklaşımı",
-     "yanlis": "Sistem yaklaşımı",
-     "dogruSolda": false,
-     "tabela": "Durumsallık yaklaşımı",
-     "aciklama": "Bu görüş durumsallık (koşul bağımlılık) yaklaşımına aittir ve Taylor'ın \"her işin en iyi tek yolu vardır\" anlayışının tam karşıtıdır.",
-     "yanlisNeden": "Aynı dönem: Sistem yaklaşımı da modern dönemdir ama vurgusu açık sistemdir.",
-     "anlat": [
-      "**Yönetim düşüncesinin zaman çizgisi**\n\n• **Çağdaş**: İnsana bakış: Öğrenen, katılan, gelişen insan; Anahtar fikir: Öğrenen örgüt, toplam kalite, stratejik yönetim; Temsilciler: Senge, Deming\nSakın düşme: Taylor \"**her işin en iyi tek yolu vardır**\" der; durumsallık yaklaşımı tam tersini söyler: \"**tek bir en iyi yol yoktur**.\""
-     ]
-    },
-    {
-     "id": "q07",
-     "olay": "Bir okul müdürü, okulunda öğretmenlerin birbirinden sürekli öğrendiği, hataların öğrenme fırsatı olarak görüldüğü ve okulun kendini sürekli iyileştirdiği bir yapı oluşturmayı hedeflemektedir.",
-     "soru": "Müdürün bu anlayışı, yönetim düşüncesinin aşağıdaki dönemlerinden hangisiyle en çok ilişkilidir?",
-     "dogru": "Çağdaş dönem",
-     "yanlis": "Klasik dönem",
-     "dogruSolda": true,
-     "tabela": "Çağdaş dönem",
-     "aciklama": "Öğrenen örgüt (Senge) ve toplam kalite yönetimi (Deming) çağdaş yaklaşımlardır.",
-     "yanlisNeden": "Zıt dönem: Klasik dönem sabit kurallara dayanır."
-    },
-    {
-     "id": "q11",
-     "olay": "Yönetim düşüncesi; Taylor ve Fayol ile başlayan, Hawthorne araştırmalarıyla insan ilişkilerine yönelen, sistem ve durumsallık yaklaşımlarıyla gelişen ve öğrenen örgüt gibi kavramlarla süren bir gelişim göstermiştir.",
-     "soru": "Yönetim düşüncesinin gelişim sırası hangisinde doğru olarak verilmiştir?",
-     "dogru": "Klasik - Neoklasik - Modern - Çağdaş",
-     "yanlis": "Klasik - Modern - Neoklasik - Çağdaş",
-     "dogruSolda": false,
-     "tabela": "Yönetim düşüncesinin zaman",
-     "aciklama": "Yönetim düşüncesi klasik (Taylor, Fayol, Weber), neoklasik (Mayo), modern (sistem, durumsallık) ve çağdaş (öğrenen örgüt, toplam kalite) sırasıyla gelişmiştir.",
-     "yanlisNeden": "Orta ikisi yer değiştirdi."
-    },
-    {
-     "id": "q05",
-     "olay": "Hangisi Eğitim Bilimleri'nde \"öğretmek\" kutusunda yer alan konulardan biri değildir?",
+     "id": "z1",
+     "olay": "İnsanı yalnız ücretle çalışan \"ekonomik insan\" olarak gören dönem hangisidir?",
      "soru": "",
-     "dogru": "Motivasyon kuramları",
-     "yanlis": "Gelişim ve öğrenme kuramları",
+     "dogru": "Klasik",
+     "yanlis": "Neoklasik",
      "dogruSolda": false,
-     "tabela": "Motivasyon kuramları",
-     "aciklama": "Motivasyon kuramları (Maslow, Herzberg, Vroom...) okul yönetimi kutusunda, çalışanların güdülenmesi bağlamında ele alınır.",
-     "yanlisNeden": "Doğru bilgi: Gelişim ve öğrenme öğretmek kutusundadır.",
+     "tabela": "Klasik",
+     "aciklama": "Ekonomik insan klasik dönemdir.",
+     "yanlisNeden": "Neoklasik dönem sosyal insanı öne çıkarır.",
      "anlat": [
-      "**Okulu yönetmek kutusunun içi**\n\n• **Ne yapar?** Yönetim süreçleri (Fayol, POSDCORB, Gregg)\n• **Neden çalışır?** Motivasyon kuramları: kapsam kuramları (Maslow, Herzberg, Alderfer, McClelland) ve süreç kuramları (Vroom, Adams, Locke)\n• **Nasıl yönlendirir?** Liderlik: özellikler → davranışsal → durumsal → dönüşümcü, öğretimsel, sembolik\n• **Nasıl karar verir ve konuşur?** Karar verme, iletişim, kültür ve iklim"
+      "Her basamak bir öncekinin **eksiğine tepki** olarak doğdu.\n• **Klasik:** **ekonomik insan** (ücretle çalışır). Verimlilik, biçimsel yapı, **kapalı sistem**. **Taylor, Fayol, Weber, Gulick-Urwick**.\n• **Neoklasik:** **sosyal insan** (ilgi ve gruba ait olma ister). İnsan ilişkileri, **informal gruplar**. **Mayo (Hawthorne), Follett, Barnard**.\n• **Modern:** çevresiyle etkileşen örgüt. **Açık sistem**, **durumsallık**, karar verme. **Sistem yaklaşımı, Simon**.\n• **Çağdaş:** öğrenen, katılan, gelişen insan. **Öğrenen örgüt, toplam kalite, stratejik yönetim**. **Senge, Deming**."
      ]
     },
     {
-     "id": "q13",
-     "olay": "Güdülenme kuramları iki grupta incelenir: Birinci grup Maslow ve Herzberg gibi insanı neyin güdülediğini, ikinci grup ise Vroom ve Adams gibi güdülenmenin nasıl gerçekleştiğini açıklar.",
-     "soru": "Bu kuram grupları sırasıyla hangisinde doğru olarak adlandırılmıştır?",
-     "dogru": "Kapsam kuramları - Süreç kuramları",
-     "yanlis": "Süreç kuramları - Kapsam kuramları",
-     "dogruSolda": true,
-     "tabela": "Okulu yönetmek kutusunun içi",
-     "aciklama": "Kapsam kuramları (Maslow, Herzberg, Alderfer, McClelland) neyin güdülediğini, süreç kuramları (Vroom, Adams, Locke) güdülenmenin nasıl gerçekleştiğini açıklar.",
-     "yanlisNeden": "Sıra ters çevrildi: Doğru iki ad yer değiştirmiş."
-    },
-    {
-     "id": "q14",
-     "olay": "Bir öğretmen, \"Ne kadar çalışırsam çalışayım bu projeyi başarabileceğime inanmıyorum.\" diyerek çabasını azaltmıştır.",
-     "soru": "Vroom'un beklenti kuramına göre bu öğretmende zayıf olan öge hangisidir?",
-     "dogru": "Çaba ile başarı arasındaki bağ (beklenti)",
-     "yanlis": "Başarı ile ödül arasındaki bağ (araçsallık)",
-     "dogruSolda": true,
-     "tabela": "Öğretmek kutusunun içi",
-     "aciklama": "Üç öge karıştırılır. Çaba-başarı inancı beklenti, başarı-ödül bağı araçsallık, ödülün değeri valenstir.",
-     "anlat": [
-      "**Okulu yönetmek kutusunun içi**\n\n• **Nasıl geliştirir ve denetler?** İnsan kaynakları, denetim modelleri\n• **Zor günde ne yapar?** Çatışma, stres, değişim, kriz",
-      "**Öğretmek kutusunun içi**\n\n• **Öğrenci nasıl gelişir?** Piaget, Vygotsky, Erikson, Kohlberg\n• **Nasıl öğrenir?** Davranışçı, bilişsel, sosyal öğrenme, yapılandırmacı\n• **Nasıl öğretilir?** Sunuş (Ausubel), buluş (Bruner), araştırma-inceleme (Dewey)\n• **Nasıl planlanır?** Program geliştirme: hedef, içerik, süreç, değerlendirme\n• **Nasıl ölçülür?** Geçerlik, güvenirlik, değerlendirme türleri, madde analizi",
-      "**Öğretmek kutusunun içi**\n\n• **Sınıf nasıl yönetilir?** Kounin, Canter, Glasser, Dreikurs, Gordon, Ginott\n• **Öğrenciye nasıl yardım edilir?** Rehberlik hizmetleri"
-     ]
-    },
-    {
-     "id": "q12",
-     "olay": "Sınavda bir Eğitim Bilimleri sorusu okulda yaşanan bir olayı anlatıp \"Bu durum hangi kuramla açıklanır?\" diye sormaktadır. Bu tür sorularda en etkili çözüm yolu hangisidir?",
+     "id": "z2",
+     "olay": "İnsanı ilgi ve gruba ait olma isteyen \"sosyal insan\" olarak gören dönem hangisidir?",
      "soru": "",
-     "dogru": "Paragraftaki ipucu kelimeyi bulup kuramın imza kavramıyla eşleştirmek",
-     "yanlis": "Paragrafın ilk cümlesine göre karar vermek",
+     "dogru": "Neoklasik",
+     "yanlis": "Modern",
      "dogruSolda": true,
-     "tabela": "Nasıl çalışmalısın?",
-     "aciklama": "Senaryo sorularında paragrafın içinde kuramın imza kavramını işaret eden bir ipucu kelime bulunur; Anahtar Kelimeden Kurama bölümü bu eşleştirmeyi çalıştırır.",
-     "yanlisNeden": "Erken karar tuzağı: İpucu çoğu zaman paragrafın sonundadır.",
+     "tabela": "Neoklasik",
+     "aciklama": "Sosyal insan neoklasik dönemdir.",
+     "yanlisNeden": "Modern dönem açık sistem ve durumsallıktır."
+    },
+    {
+     "id": "z3",
+     "olay": "Örgütü çevresiyle etkileşen açık bir sistem olarak gören dönem hangisidir?",
+     "soru": "",
+     "dogru": "Modern",
+     "yanlis": "Klasik",
+     "dogruSolda": false,
+     "tabela": "Modern",
+     "aciklama": "Açık sistem modern dönemdir.",
+     "yanlisNeden": "Klasik dönem örgütü kapalı sistem sayar."
+    },
+    {
+     "id": "z4",
+     "olay": "Öğrenen örgüt ve toplam kalite hangi döneme aittir?",
+     "soru": "",
+     "dogru": "Çağdaş",
+     "yanlis": "Neoklasik",
+     "dogruSolda": true,
+     "tabela": "Çağdaş",
+     "aciklama": "Öğrenen örgüt ve toplam kalite çağdaş dönemdir.",
+     "yanlisNeden": "Neoklasik dönem insan ilişkileridir."
+    },
+    {
+     "id": "z5",
+     "olay": "Hawthorne araştırmaları hangi döneme aittir?",
+     "soru": "",
+     "dogru": "Neoklasik (Mayo)",
+     "yanlis": "Klasik",
+     "dogruSolda": false,
+     "tabela": "Neoklasik (Mayo)",
+     "aciklama": "Hawthorne, Mayo ve neoklasik dönemdir.",
+     "yanlisNeden": "Klasik dönem Taylor, Fayol, Weber'dir."
+    },
+    {
+     "id": "z6",
+     "olay": "Weber ve Fayol hangi dönemin temsilcileridir?",
+     "soru": "",
+     "dogru": "Klasik",
+     "yanlis": "Modern",
+     "dogruSolda": true,
+     "tabela": "Klasik",
+     "aciklama": "Weber ve Fayol klasik kuramcılardır.",
+     "yanlisNeden": "Modern dönem sistem yaklaşımı ve Simon'dur."
+    },
+    {
+     "id": "z7",
+     "olay": "Senge ve Deming hangi dönemin temsilcileridir?",
+     "soru": "",
+     "dogru": "Çağdaş",
+     "yanlis": "Neoklasik",
+     "dogruSolda": false,
+     "tabela": "Çağdaş",
+     "aciklama": "Senge (öğrenen örgüt) ve Deming (toplam kalite) çağdaştır.",
+     "yanlisNeden": "Neoklasikte Mayo, Follett, Barnard vardır."
+    },
+    {
+     "id": "z8",
+     "olay": "Follett ve Barnard hangi dönemdedir?",
+     "soru": "",
+     "dogru": "Neoklasik",
+     "yanlis": "Çağdaş",
+     "dogruSolda": true,
+     "tabela": "Neoklasik",
+     "aciklama": "Follett ve Barnard neoklasik dönemdedir.",
+     "yanlisNeden": "Çağdaş dönem Senge ve Deming'dir."
+    },
+    {
+     "id": "z9",
+     "olay": "Karar verme kuramıyla öne çıkan Simon hangi dönemdedir?",
+     "soru": "",
+     "dogru": "Modern",
+     "yanlis": "Klasik",
+     "dogruSolda": false,
+     "tabela": "Modern",
+     "aciklama": "Simon modern dönemdedir.",
+     "yanlisNeden": "Klasik dönemde karar değil verimlilik öne çıkar."
+    },
+    {
+     "id": "z10",
+     "olay": "Klasik dönemde örgüt nasıl bir sistem olarak görülür?",
+     "soru": "",
+     "dogru": "Kapalı sistem",
+     "yanlis": "Açık sistem",
+     "dogruSolda": false,
+     "tabela": "Kapalı sistem",
+     "aciklama": "Klasik kuramlar örgütü kapalı sistem sayar.",
+     "yanlisNeden": "Açık sistem modern dönemdir."
+    },
+    {
+     "id": "z11",
+     "olay": "\"Her işin en iyi tek yolu vardır\" diyen kimdir?",
+     "soru": "",
+     "dogru": "Taylor",
+     "yanlis": "Durumsallık yaklaşımı",
+     "dogruSolda": true,
+     "tabela": "Taylor",
+     "aciklama": "En iyi tek yol Taylor'ındır.",
+     "yanlisNeden": "Durumsallık bunun tersini söyler.",
      "anlat": [
-      "**Nasıl çalışmalısın?**\n\n1. Bu haritayı bir kez oku, sesli dersi dinle.\n2. Her bölümün başındaki **\"Tek cümlede / Haritada yeri\"** kutusuna bak.\n3. Bölümleri bitirince sondaki iki bölümü çalış: **Kim Ne Dedi** (isim ↔ kavram) ve **Anahtar Kelimeden Kurama** (senaryodaki ipucu kelimeyi yakalama)."
+      "Taylor \"**her işin en iyi tek yolu vardır**\" der; **durumsallık** yaklaşımı tam tersini söyler: \"**tek bir en iyi yol yoktur**.\""
      ]
+    },
+    {
+     "id": "z12",
+     "olay": "\"Tek bir en iyi yol yoktur, duruma göre değişir\" diyen yaklaşım hangisidir?",
+     "soru": "",
+     "dogru": "Durumsallık",
+     "yanlis": "Bilimsel yönetim",
+     "dogruSolda": false,
+     "tabela": "Durumsallık",
+     "aciklama": "Duruma göre değişen yönetim durumsallıktır.",
+     "yanlisNeden": "Bilimsel yönetim en iyi tek yolu arar."
+    }
+   ]
+  },
+  {
+   "id": "yonetmek",
+   "ad": "Okulu yönetmek kutusu yolu",
+   "alt": "Hangi soru hangi konu?",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "y1",
+     "olay": "Maslow, Herzberg, Alderfer ve McClelland hangi motivasyon kuramı grubundadır?",
+     "soru": "",
+     "dogru": "Kapsam kuramları",
+     "yanlis": "Süreç kuramları",
+     "dogruSolda": true,
+     "tabela": "Kapsam kuramları",
+     "aciklama": "İhtiyaçları anlatan bu dördü kapsam kuramlarıdır.",
+     "yanlisNeden": "Süreç kuramları Vroom, Adams, Locke'tur.",
+     "anlat": [
+      "• **Ne yapar?** Yönetim süreçleri (Fayol, POSDCORB, Gregg)\n• **Neden çalışır?** Motivasyon: **kapsam kuramları** (Maslow, Herzberg, Alderfer, McClelland) ve **süreç kuramları** (Vroom, Adams, Locke)\n• **Nasıl yönlendirir?** Liderlik: **özellikler → davranışsal → durumsal → dönüşümcü, öğretimsel, sembolik**\n• **Nasıl karar verir ve konuşur?** Karar verme, iletişim, kültür, iklim\n• **Nasıl geliştirir ve denetler?** İnsan kaynakları, denetim modelleri\n• **Zor günde ne yapar?** Çatışma, stres, değişim, kriz"
+     ]
+    },
+    {
+     "id": "y2",
+     "olay": "Vroom, Adams ve Locke hangi motivasyon kuramı grubundadır?",
+     "soru": "",
+     "dogru": "Süreç kuramları",
+     "yanlis": "Kapsam kuramları",
+     "dogruSolda": false,
+     "tabela": "Süreç kuramları",
+     "aciklama": "Güdülenmenin nasıl işlediğini anlatanlar süreç kuramlarıdır.",
+     "yanlisNeden": "Kapsam kuramları Maslow, Herzberg, Alderfer, McClelland'dır."
+    },
+    {
+     "id": "y3",
+     "olay": "Liderlik yaklaşımlarının tarihsel sırası hangisidir?",
+     "soru": "",
+     "dogru": "Özellikler, davranışsal, durumsal, dönüşümcü",
+     "yanlis": "Durumsal, özellikler, dönüşümcü, davranışsal",
+     "dogruSolda": true,
+     "tabela": "Özellikler, davranışsal",
+     "aciklama": "Liderlik önce özellik, sonra davranış, sonra duruma göre incelendi; en son dönüşümcü geldi.",
+     "yanlisNeden": "Durumsal yaklaşım özelliklerden sonradır."
+    },
+    {
+     "id": "y4",
+     "olay": "Fayol, POSDCORB ve Gregg hangi soruya cevap verir?",
+     "soru": "",
+     "dogru": "Yönetici ne yapar? (yönetim süreçleri)",
+     "yanlis": "İnsanlar neden çalışır?",
+     "dogruSolda": false,
+     "tabela": "Yönetici ne yapar? (yönetim",
+     "aciklama": "Bu sınıflamalar yönetim süreçleridir.",
+     "yanlisNeden": "\"Neden çalışır\" motivasyondur."
+    },
+    {
+     "id": "y5",
+     "olay": "Denetim modelleri hangi soruya cevap verir?",
+     "soru": "",
+     "dogru": "Yönetici nasıl geliştirir ve denetler?",
+     "yanlis": "Yönetici zor günde ne yapar?",
+     "dogruSolda": true,
+     "tabela": "Yönetici nasıl geliştirir",
+     "aciklama": "Denetim ve insan kaynakları geliştirme ve denetleme sorusudur.",
+     "yanlisNeden": "Zor gün çatışma, stres, krizdir."
+    },
+    {
+     "id": "y6",
+     "olay": "Çatışma, stres, değişim ve kriz hangi soruya cevap verir?",
+     "soru": "",
+     "dogru": "Yönetici zor günde ne yapar?",
+     "yanlis": "Yönetici nasıl karar verir?",
+     "dogruSolda": false,
+     "tabela": "Yönetici zor günde ne yapar?",
+     "aciklama": "Bu dört konu zor gün sorusudur.",
+     "yanlisNeden": "Karar verme ayrı bir sorudur."
+    },
+    {
+     "id": "y7",
+     "olay": "Karar verme, iletişim, kültür ve iklim hangi soruya cevap verir?",
+     "soru": "",
+     "dogru": "Yönetici nasıl karar verir ve konuşur?",
+     "yanlis": "Yönetici nasıl denetler?",
+     "dogruSolda": true,
+     "tabela": "Yönetici nasıl karar verir",
+     "aciklama": "Bu dört konu karar ve iletişim sorusudur.",
+     "yanlisNeden": "Denetim ayrı bir sorudur."
+    }
+   ]
+  },
+  {
+   "id": "ogretmek",
+   "ad": "Öğretmek kutusu yolu",
+   "alt": "Hangi soru hangi konu?",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "g1",
+     "olay": "Sunuş yoluyla öğretim kiminle anılır?",
+     "soru": "",
+     "dogru": "Ausubel",
+     "yanlis": "Bruner",
+     "dogruSolda": true,
+     "tabela": "Ausubel",
+     "aciklama": "Sunuş Ausubel'indir.",
+     "yanlisNeden": "Bruner buluş yoluyla öğretimdir.",
+     "anlat": [
+      "• **Öğrenci nasıl gelişir?** Piaget, Vygotsky, Erikson, Kohlberg\n• **Nasıl öğrenir?** Davranışçı, bilişsel, sosyal öğrenme, yapılandırmacı\n• **Nasıl öğretilir?** **Sunuş (Ausubel)**, **buluş (Bruner)**, **araştırma-inceleme (Dewey)**\n• **Nasıl planlanır?** Program geliştirme: hedef, içerik, süreç, değerlendirme\n• **Nasıl ölçülür?** Geçerlik, güvenirlik, değerlendirme türleri, madde analizi\n• **Sınıf nasıl yönetilir?** Kounin, Canter, Glasser, Dreikurs, Gordon, Ginott\n• **Öğrenciye nasıl yardım edilir?** Rehberlik hizmetleri"
+     ]
+    },
+    {
+     "id": "g2",
+     "olay": "Buluş yoluyla öğretim kiminle anılır?",
+     "soru": "",
+     "dogru": "Bruner",
+     "yanlis": "Dewey",
+     "dogruSolda": false,
+     "tabela": "Bruner",
+     "aciklama": "Buluş Bruner'indir.",
+     "yanlisNeden": "Dewey araştırma-inceleme yoluyla öğretimdir."
+    },
+    {
+     "id": "g3",
+     "olay": "Araştırma-inceleme yoluyla öğretim kiminle anılır?",
+     "soru": "",
+     "dogru": "Dewey",
+     "yanlis": "Ausubel",
+     "dogruSolda": true,
+     "tabela": "Dewey",
+     "aciklama": "Araştırma-inceleme Dewey'indir.",
+     "yanlisNeden": "Ausubel sunuş yoluyla öğretimdir."
+    },
+    {
+     "id": "g4",
+     "olay": "Kounin, Canter, Glasser, Dreikurs, Gordon ve Ginott hangi konunun isimleridir?",
+     "soru": "",
+     "dogru": "Sınıf yönetimi",
+     "yanlis": "Gelişim kuramları",
+     "dogruSolda": false,
+     "tabela": "Sınıf yönetimi",
+     "aciklama": "Bu altı isim sınıf yönetimi modelleridir.",
+     "yanlisNeden": "Gelişim kuramları Piaget, Vygotsky, Erikson, Kohlberg'dir."
+    },
+    {
+     "id": "g5",
+     "olay": "Piaget, Vygotsky, Erikson ve Kohlberg hangi soruya cevap verir?",
+     "soru": "",
+     "dogru": "Öğrenci nasıl gelişir?",
+     "yanlis": "Sınıf nasıl yönetilir?",
+     "dogruSolda": true,
+     "tabela": "Öğrenci nasıl gelişir?",
+     "aciklama": "Bu dördü gelişim kuramlarıdır.",
+     "yanlisNeden": "Sınıf yönetimi Kounin, Canter ve ötekileridir."
+    },
+    {
+     "id": "g6",
+     "olay": "Geçerlik, güvenirlik ve madde analizi hangi konudadır?",
+     "soru": "",
+     "dogru": "Ölçme ve değerlendirme",
+     "yanlis": "Program geliştirme",
+     "dogruSolda": false,
+     "tabela": "Ölçme ve değerlendirme",
+     "aciklama": "Bu kavramlar ölçmedir.",
+     "yanlisNeden": "Program geliştirme hedef, içerik, süreç, değerlendirmedir."
+    },
+    {
+     "id": "g7",
+     "olay": "Davranışçı, bilişsel, sosyal öğrenme ve yapılandırmacı yaklaşımlar hangi soruya cevap verir?",
+     "soru": "",
+     "dogru": "Öğrenci nasıl öğrenir?",
+     "yanlis": "Öğrenci nasıl gelişir?",
+     "dogruSolda": true,
+     "tabela": "Öğrenci nasıl öğrenir?",
+     "aciklama": "Bunlar öğrenme kuramlarıdır.",
+     "yanlisNeden": "Gelişim kuramları ayrı bir gruptur."
+    },
+    {
+     "id": "g8",
+     "olay": "Hedef, içerik, süreç ve değerlendirme hangi konunun öğeleridir?",
+     "soru": "",
+     "dogru": "Program geliştirme",
+     "yanlis": "Rehberlik",
+     "dogruSolda": false,
+     "tabela": "Program geliştirme",
+     "aciklama": "Dört öğe programındır.",
+     "yanlisNeden": "Rehberlik öğrenciye yardım hizmetidir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Sınav soruları genelde nasıl sorulur?",
+   "soru": "",
+   "dogru": "Okulda yaşanan bir olay anlatılıp hangi kuram olduğu sorulur",
+   "yanlis": "Yalnız kuramın tanımı sorulur",
+   "dogruSolda": true,
+   "tabela": "Okulda yaşanan bir olay",
+   "aciklama": "Sınav olay anlatır, kuramı tanımanı ister.",
+   "yanlisNeden": "Doğrudan tanım sorusu azdır."
+  },
+  {
+   "id": "e2",
+   "olay": "Müdür, öğretmenlerin resmî olmayan arkadaş gruplarının işe etkisini fark etti.",
+   "soru": "Bu fikir hangi dönemden gelir?",
+   "dogru": "Neoklasik",
+   "yanlis": "Klasik",
+   "dogruSolda": false,
+   "tabela": "Neoklasik",
+   "aciklama": "İnformal gruplar neoklasik dönemin buluşudur.",
+   "yanlisNeden": "Klasik dönem yalnız biçimsel yapıya bakar."
+  },
+  {
+   "id": "e3",
+   "olay": "Müdür, \"Her okulun koşulu farklı; bir okulda işe yarayan öbüründe yaramayabilir\" diyor.",
+   "soru": "Bu hangi yaklaşım?",
+   "dogru": "Durumsallık (modern)",
+   "yanlis": "Bilimsel yönetim (klasik)",
+   "dogruSolda": true,
+   "tabela": "Durumsallık (modern)",
+   "aciklama": "Tek en iyi yol olmadığını söylemek durumsallıktır.",
+   "yanlisNeden": "Bilimsel yönetim en iyi tek yolu arar."
+  },
+  {
+   "id": "e4",
+   "olay": "Müdür, öğretmenlere yalnız ek ders ücretiyle iş yaptırabileceğini düşünüyor.",
+   "soru": "Bu insan görüşü hangi döneme aittir?",
+   "dogru": "Klasik (ekonomik insan)",
+   "yanlis": "Neoklasik (sosyal insan)",
+   "dogruSolda": false,
+   "tabela": "Klasik (ekonomik insan)",
+   "aciklama": "Ücretle çalışan insan klasik görüştür.",
+   "yanlisNeden": "Sosyal insan ilgi ve aidiyet ister."
+  },
+  {
+   "id": "e5",
+   "olay": "Okul, sürekli öğrenen ve kendini yenileyen bir örgüt olmayı hedefliyor.",
+   "soru": "Bu hangi döneme aittir?",
+   "dogru": "Çağdaş",
+   "yanlis": "Klasik",
+   "dogruSolda": true,
+   "tabela": "Çağdaş",
+   "aciklama": "Öğrenen örgüt çağdaş dönemdir.",
+   "yanlisNeden": "Klasik dönem değişime kapalıdır."
+  },
+  {
+   "id": "e6",
+   "olay": "Gulick-Urwick hangi dönemdedir?",
+   "soru": "",
+   "dogru": "Klasik",
+   "yanlis": "Çağdaş",
+   "dogruSolda": false,
+   "tabela": "Klasik",
+   "aciklama": "POSDCORB'un sahipleri klasik kuramcılardır.",
+   "yanlisNeden": "Çağdaş dönem Senge ve Deming'dir."
+  },
+  {
+   "id": "e7",
+   "olay": "Yönetim kuramlarında her yeni dönem nasıl doğdu?",
+   "soru": "",
+   "dogru": "Bir öncekinin eksiğine tepki olarak",
+   "yanlis": "Öncekinden bağımsız olarak",
+   "dogruSolda": true,
+   "tabela": "Bir öncekinin eksiğine",
+   "aciklama": "Her basamak öncekinin eksiğine tepkidir.",
+   "yanlisNeden": "Dönemler birbirine bağlıdır."
+  },
+  {
+   "id": "e8",
+   "olay": "Etik konusu hangi kutudadır?",
+   "soru": "",
+   "dogru": "Doğru davranmak",
+   "yanlis": "Öğretmek",
+   "dogruSolda": false,
+   "tabela": "Doğru davranmak",
+   "aciklama": "Etik doğru davranmak kutusudur.",
+   "yanlisNeden": "Öğretmek kutusu öğrencidir."
+  },
+  {
+   "id": "e9",
+   "olay": "Rehberlik hizmetleri hangi kutudadır?",
+   "soru": "",
+   "dogru": "Öğretmek",
+   "yanlis": "Okulu yönetmek",
+   "dogruSolda": true,
+   "tabela": "Öğretmek",
+   "aciklama": "Rehberlik öğrenciye yardım olarak öğretmek kutusundadır.",
+   "yanlisNeden": "Yönetmek kutusu örgüt ve personeldir."
+  },
+  {
+   "id": "e10",
+   "olay": "İnsan kaynakları yönetimi hangi kutudadır?",
+   "soru": "",
+   "dogru": "Okulu yönetmek",
+   "yanlis": "Öğretmek",
+   "dogruSolda": true,
+   "tabela": "Okulu yönetmek",
+   "aciklama": "İnsan kaynakları okulu yönetmek kutusundadır.",
+   "yanlisNeden": "Öğretmek kutusu öğrenciyle ilgilidir."
+  }
+ ]
 }

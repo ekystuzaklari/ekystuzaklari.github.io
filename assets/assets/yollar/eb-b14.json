@@ -1,254 +1,683 @@
 {
  "konu": "eb-b14",
  "ad": "Çatışma, Stres ve Değişim Yönetimi",
- "alt": "7 anlatım, 19 çatal.",
+ "alt": "Çatışma ve beş strateji, stres, Lewin ve Kotter, değişime direnç.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Çatışma",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kisa",
+   "ad": "Kısa yol: çatışma kötü değil",
+   "alt": "Çağdaş çatışma anlayışı",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q03",
-     "olay": "Bir müdür yardımcısı, öğretmenler arasındaki nöbet anlaşmazlığını görmezden gelmekte, konuyu gündeme getirmemekte ve ne kendi görüşünü savunmakta ne de taraflarla iş birliği yapmaktadır.",
-     "soru": "Thomas-Kilmann modeline göre atılganlığın da iş birliğinin de düşük olduğu bu çatışma yönetim tarzı hangisidir?",
-     "dogru": "Kaçınma",
-     "yanlis": "Rekabet",
-     "dogruSolda": false,
-     "tabela": "Kaçınma",
-     "aciklama": "Kaçınmada kişi ne kendi isteğini ne karşı tarafınkini gözetir; sonuç kaybet-kaybettir.",
-     "yanlisNeden": "Rekabette kendine ilgi yüksektir.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Çatışma doğru yönetilirse yararlıdır; değişim ise çözülme ve yeniden yapılanma gerektiren planlı bir süreçtir.",
-      "**Çatışma**\n\n**Çatışma**, bireyler ya da gruplar arasındaki amaç, değer, kaynak veya görüş uyuşmazlığıdır. Çağdaş anlayışa göre çatışma **kaçınılmazdır** ve **uygun düzeyde** olduğunda örgüt için **yararlı** olabilir (yaratıcılık, değişim). Çok düşük çatışma durgunluğa, çok yüksek çatışma kaosa yol açar.\n• **Kaçınma**: Kendine ilgi: Düşük; Karşı tarafa ilgi: Düşük; Ne zaman uygun?: Konu önemsizse, zaman kazanmak gerekiyorsa"
-     ]
-    },
-    {
-     "id": "q07",
-     "olay": "Bir okul müdürü, öğretmenler kurulunda farklı görüşlerin tartışılmasını teşvik etmekte; ancak tartışmaların kişisel kırgınlıklara dönüşmemesi için gerekli önlemleri almaktadır.",
-     "soru": "Çağdaş yönetim anlayışına göre örgütte çatışmayla ilgili hangisi doğrudur?",
-     "dogru": "Kaçınılmazdır; uygun düzeyde yararlı olabilir",
-     "yanlis": "Yararlıdır; en yüksek düzeyde tutulmalıdır",
-     "dogruSolda": false,
-     "tabela": "Çatışma",
-     "aciklama": "Klasik bakış çatışmayı hep zararlı görür; çağdaş anlayışa göre çatışma kaçınılmazdır ve uygun düzeyde yararlıdır.",
-     "yanlisNeden": "Uç değer: Çatışmanın aşırısı da zararlıdır."
-    },
-    {
-     "id": "q02",
-     "olay": "Bir okulda iki öğretmen, aynı laboratuvarı aynı saatlerde kullanmak istemektedir. Müdür, her iki öğretmenin de isteklerinin bir kısmından vazgeçmesini sağlayarak laboratuvarı dönüşümlü kullanmalarına karar vermiştir.",
-     "soru": "Müdürün kullandığı çatışma yönetim tarzı hangisidir?",
-     "dogru": "Uzlaşma",
-     "yanlis": "Rekabet",
-     "dogruSolda": false,
-     "tabela": "Uzlaşma",
-     "aciklama": "Uzlaşmada iki taraf da bir şeyden vazgeçer; atılganlık ve işbirliği orta düzeydedir.",
-     "yanlisNeden": "Rekabette bir taraf istediğini zorla alır.",
-     "anlat": [
-      "**Çatışma**\n\n• **Uyma (yatıştırma)**: Kendine ilgi: Düşük; Karşı tarafa ilgi: Yüksek; Ne zaman uygun?: İlişkiyi korumak önemliyse\n• **Rekabet (zorlama)**: Kendine ilgi: Yüksek; Karşı tarafa ilgi: Düşük; Ne zaman uygun?: Acil ve hızlı karar gerekiyorsa\n• **Uzlaşma (orta yol)**: Kendine ilgi: Orta; Karşı tarafa ilgi: Orta; Ne zaman uygun?: Karşılıklı ödün gerekiyorsa"
-     ]
-    },
-    {
-     "id": "q04",
-     "olay": "Bir öğretmen, sınıfının yeri konusunda başka bir öğretmenle anlaşmazlık yaşamış; ancak ilişkilerinin bozulmaması için kendi isteğinden vazgeçerek karşı tarafın isteğini kabul etmiştir.",
-     "soru": "Öğretmenin kullandığı çatışma yönetim tarzı hangisidir?",
-     "dogru": "Uyma",
-     "yanlis": "Uzlaşma",
-     "dogruSolda": false,
-     "tabela": "Uyma",
-     "aciklama": "Uymada atılganlık düşük, işbirliği yüksektir; sonuç kaybet-kazandır.",
-     "yanlisNeden": "Uzlaşmada iki taraf da vazgeçer."
-    },
-    {
-     "id": "q05",
-     "olay": "Bir okul müdürü, öğretmenler arasında zaman zaman yaşanan fikir ayrılıklarını tamamen ortadan kaldırmaya çalışmamakta; bu ayrılıkların yeni fikirlerin ortaya çıkmasına katkı sağladığını düşünmektedir.",
-     "soru": "Çağdaş görüşe göre çatışma ile örgütsel verim arasındaki ilişkiyle ilgili hangisi doğrudur?",
-     "dogru": "Orta düzeydeki çatışma yeni fikirleri ve değişimi destekleyerek verimi artırabilir.",
-     "yanlis": "Çatışma her zaman zararlıdır ve tamamen önlenmelidir",
-     "dogruSolda": true,
-     "tabela": "Çatışma",
-     "aciklama": "Hiç çatışma olmaması da aşırı çatışma da verimi düşürür; orta düzey çatışma işlevseldir.",
-     "yanlisNeden": "Her zaman zararlı görülmez."
-    },
-    {
-     "id": "q13",
-     "olay": "Bir okulda deprem sonrası binada hasar tespit edilmiş ve binanın hemen boşaltılması gerekmiştir. Bazı öğretmenler eşyalarını almak için beklemek istemiştir.",
-     "soru": "Acil ve hızlı karar gerektiren bu durumda müdürün kullanması gereken en uygun çatışma yönetimi stratejisi hangisidir?",
-     "dogru": "Rekabet (zorlama)",
-     "yanlis": "İş birliği",
-     "dogruSolda": false,
-     "tabela": "Rekabet (zorlama)",
-     "aciklama": "İş birliği her zaman en iyi strateji sanılır. Acil ve hızlı karar gereken durumlarda rekabet (zorlama) stratejisi uygundur.",
-     "yanlisNeden": "\"En iyi\" tuzağı: İş birliği zaman ister; acil durumda uygun değildir."
-    }
-   ]
-  },
-  {
-   "id": "y2",
-   "ad": "2. Çatışma (2)",
-   "alt": "Stres",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q15",
-     "olay": "Acil ve hızlı karar gerektiren bir güvenlik durumunda müdür, tartışmaya fırsat vermeden kendi kararını uygulatıyor.",
-     "soru": "Müdürün kullandığı strateji hangisidir?",
-     "dogru": "Rekabet (zorlama)",
-     "yanlis": "İş birliği",
-     "dogruSolda": false,
-     "tabela": "Rekabet (zorlama)",
-     "aciklama": "Kendine ilgi yüksek, karşı tarafa ilgi düşük: rekabet. Acil ve hızlı karar gerektiğinde uygundur."
-    },
-    {
-     "id": "q01",
-     "olay": "Bir okul müdürü, ders programı konusunda anlaşmazlığa düşen iki zümrenin temsilcileriyle bir araya gelmiş; sorunun nedenlerini birlikte açıkça tartışarak her iki tarafın da beklentilerini tam olarak karşılayan bir çözüm üretmiştir.",
-     "soru": "Thomas-Kilmann modeline göre kazan-kazan sonucu veren bu çatışma yönetim tarzı hangisidir?",
-     "dogru": "İşbirliği (problem çözme)",
-     "yanlis": "Rekabet",
-     "dogruSolda": true,
-     "tabela": "İşbirliği (problem çözme)",
-     "aciklama": "İşbirliğinde hem atılganlık hem işbirliği yüksektir ve iki tarafın da istekleri karşılanır.",
-     "yanlisNeden": "Rekabette yalnız bir taraf kazanır.",
-     "anlat": [
-      "**Çatışma**\n\n• **İş birliği (problem çözme)**: Kendine ilgi: Yüksek; Karşı tarafa ilgi: Yüksek; Ne zaman uygun?: Her iki tarafın da kazanması isteniyorsa; **kazan-kazan**"
-     ]
-    },
-    {
-     "id": "q06",
-     "olay": "I. Rekabet - Kazan-kaybet\nII. Uzlaşma - Kazan-kazan\nIII. Kaçınma - Kaybet-kaybet",
-     "soru": "Çatışma yönetim tarzı - sonuç eşleştirmelerinden hangileri doğrudur?",
-     "dogru": "I ve III",
-     "yanlis": "II ve III",
-     "dogruSolda": false,
-     "tabela": "Çatışma",
-     "aciklama": "II yanlıştır: Uzlaşmada iki taraf da bir şeyden vazgeçer; kazan-kazan işbirliğinin sonucudur.",
-     "yanlisNeden": "II yanlıştır."
-    },
-    {
-     "id": "q08",
-     "olay": "Bir okul müdürü, okul gezisinin yeri konusunda anlaşamayan öğretmenler ile okul-aile birliği arasında arabuluculuk yapmış; tarafların amaçlarını tam olarak karşılayan yeni bir seçenek geliştirmiştir.",
-     "soru": "Müdürün kullandığı strateji hangisidir?",
-     "dogru": "İş birliği",
-     "yanlis": "Uzlaşma",
-     "dogruSolda": false,
-     "tabela": "İş birliği",
-     "aciklama": "Uzlaşmada iki taraf da bir şeyden vazgeçer; iki tarafın amaçlarını tam karşılayan çözüm iş birliğidir.",
-     "yanlisNeden": "Yarım kazanç: Uzlaşmada iki taraf da bir şeyden vazgeçer; en çok düşülen şık budur."
-    },
-    {
-     "id": "q14",
-     "olay": "Bir okulda iki zümre arasında kaynak paylaşımı konusunda çatışma çıkıyor. Müdür, her iki tarafın da kazanacağı bir çözüm için tarafları birlikte problem çözmeye davet ediyor.",
-     "soru": "Müdürün kullandığı çatışma yönetimi stratejisi hangisidir?",
-     "dogru": "İş birliği",
-     "yanlis": "Uzlaşma",
-     "dogruSolda": true,
-     "tabela": "İş birliği",
-     "aciklama": "Kazan-kazan iş birliğidir. Uzlaşmada iki taraf da bir şeyden ödün verir."
-    },
-    {
-     "id": "q18",
-     "olay": "İki zümre başkanı ders programı konusunda anlaşmazlığa düşmüştür. Müdür, iki tarafın da bazı isteklerinden vazgeçtiği bir orta yol bularak sorunu çözmüştür.",
-     "soru": "Thomas ve Kilmann'a göre müdürün kullandığı çatışma yönetimi stratejisi hangisidir?",
-     "dogru": "Uzlaşma",
-     "yanlis": "Kaçınma",
-     "dogruSolda": false,
-     "tabela": "Uzlaşma",
-     "aciklama": "Karşılıklı ödünle orta yolda buluşmak uzlaşmadır. İş birliğinde iki tarafın da isteği tam karşılanır."
-    },
-    {
-     "id": "q12",
-     "olay": "Bir öğretmen, yaklaşan bir yarışma için öğrencilerini hazırlarken belirli bir düzeyde gerginlik yaşamakta; ancak bu gerginlik onu daha planlı ve verimli çalışmaya yöneltmektedir.",
-     "soru": "Performansı artıran bu olumlu stres hangisiyle adlandırılır?",
-     "dogru": "Eustress",
-     "yanlis": "Distress",
-     "dogruSolda": false,
-     "tabela": "Eustress",
-     "aciklama": "İki terim birbirine çok benzer. Olumlu stres eustress, olumsuz stres distress'tir.",
-     "yanlisNeden": "İkiz terim: Distress olumsuz strestir.",
-     "anlat": [
-      "**Stres**\n\n• **Stres**, bireyin uyum gücünü zorlayan durumlara verdiği tepkidir. **Olumlu stres (eustress)** performansı artırır, **olumsuz stres (distress)** düşürür.\n• Örgütsel stres kaynakları: aşırı iş yükü, **rol belirsizliği**, **rol çatışması**, kötü iletişim, adaletsizlik algısı."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Değişim Yönetimi",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q09",
-     "olay": "Bir okul müdürü yeni bir değerlendirme sistemine geçmek için önce öğretmenlerin eski alışkanlıklarını sorgulamasını sağlamış, ardından yeni sistemi uygulamaya koymuş ve son olarak yeni sistemi okulun kalıcı bir parçası hâline getirmiştir.",
-     "soru": "Müdürün izlediği Lewin'in değişim modelinin aşamaları hangisinde doğru sırayla verilmiştir?",
-     "dogru": "Çözülme → değişme → yeniden donma",
-     "yanlis": "Çözülme → yeniden donma → değişme",
-     "dogruSolda": false,
-     "tabela": "Değişim Yönetimi",
-     "aciklama": "Aciliyet ve vizyon Kotter'ın adımlarıdır; Lewin'in modeli çözülme, değişme ve yeniden donmadır.",
-     "yanlisNeden": "Sıra değiştirildi: Son iki aşama yer değiştirmiş.",
-     "anlat": [
-      "**Değişim Yönetimi**\n\n• **Kurt Lewin**: **Çözülme (buzları eritme)** → **değişme (hareket)** → **yeniden donma (dondurma)**. Ayrıca **güç alanı analizi**: değişimi iten ve engelleyen güçler\n• **John Kotter (8 adım)**: Aciliyet duygusu yaratma → güçlü bir değişim koalisyonu kurma → vizyon oluşturma → vizyonu iletme → engelleri kaldırma → kısa vadeli kazanımlar → kazanımları pekiştirme → değişimi kültüre yerleştirme"
-     ]
-    },
-    {
-     "id": "q10",
-     "olay": "Bir okul müdürü, okulda kapsamlı bir değişim başlatmayı planlamaktadır. Kotter'ın sekiz adımlı değişim modelini izlemeye karar vermiştir.",
-     "soru": "Bu modele göre müdürün atması gereken ilk adım hangisidir?",
-     "dogru": "Aciliyet duygusu yaratmak",
-     "yanlis": "Güçlü bir koalisyon kurmak",
-     "dogruSolda": true,
-     "tabela": "Aciliyet duygusu yaratmak",
-     "aciklama": "Vizyon sonraki adımdır; Kotter'da değişim aciliyet duygusu yaratmakla başlar.",
-     "yanlisNeden": "Sıra kaydırıldı: Koalisyon kurmak ikinci adımdır."
-    },
-    {
-     "id": "q11",
-     "olay": "Bir okul müdürü, okulda yeni bir uygulama başlatmadan önce bu değişimi destekleyen güçleri ve değişime direnç oluşturan güçleri bir tabloda karşılaştırmış; direnç güçlerini azaltacak önlemleri planlamıştır.",
-     "soru": "Müdürün kullandığı \"güç alanı analizi\" hangisine aittir?",
-     "dogru": "Kurt Lewin",
-     "yanlis": "John Kotter",
-     "dogruSolda": true,
-     "tabela": "Kurt Lewin",
-     "aciklama": "Kotter de değişim modeliyle bilindiği için seçilir. Güç alanı analizi Kurt Lewin'e aittir.",
-     "yanlisNeden": "İkiz kuramcı: Kotter'ın modeli 8 adımdır."
-    },
-    {
-     "id": "q16",
-     "olay": "Yeni bir uygulamaya geçmeden önce müdür, öğretmenlerin mevcut durumun değişmesi gerektiğini kabul etmesi için toplantılar yapıyor.",
-     "soru": "Lewin'in değişim modelinde bu aşama hangisidir?",
-     "dogru": "Çözülme",
-     "yanlis": "Değişme",
-     "dogruSolda": true,
-     "tabela": "Çözülme",
-     "aciklama": "Lewin'in üç adımı çözülme, değişme, yeniden donmadır. Aciliyet duygusu yaratma Kotter'in ilk adımıdır."
-    },
-    {
-     "id": "q19",
-     "olay": "Lewin'in değişim modelinin aşamaları hangisinde doğru sırayla verilmiştir?",
+     "id": "k1",
+     "olay": "Çağdaş anlayışa göre çatışma nasıl görülür?",
      "soru": "",
-     "dogru": "Çözülme – değişme – yeniden donma",
-     "yanlis": "Değişme – çözülme – yeniden donma",
+     "dogru": "Kaçınılmaz; uygun düzeyde yararlı",
+     "yanlis": "Her zaman zararlı; yok edilmeli",
      "dogruSolda": true,
-     "tabela": "Değişim Yönetimi",
-     "aciklama": "Lewin'in modeli çözülme, değişme ve yeniden donma aşamalarından oluşur."
+     "tabela": "Kaçınılmaz; uygun düzeyde",
+     "aciklama": "Uygun düzeyde çatışma yaratıcılık ve değişim getirir.",
+     "yanlisNeden": "Her çatışmayı zararlı saymak eski anlayıştır.",
+     "anlat": [
+      "**Çatışma:** bireyler ya da gruplar arasındaki **amaç, değer, kaynak veya görüş uyuşmazlığı**.\n\nÇağdaş anlayış:\n• Çatışma **kaçınılmazdır**.\n• **Uygun düzeyde** çatışma **yararlıdır** (yaratıcılık, değişim).\n• **Çok düşük** çatışma **durgunluğa**, **çok yüksek** çatışma **kaosa** yol açar."
+     ]
     },
     {
-     "id": "q17",
-     "olay": "I. Eğitim ve iletişim\nII. Katılım\nIII. Destek\nIV. Zorlamanın ilk seçenek olması",
-     "soru": "Yukarıdakilerden hangileri değişime direnci azaltma yollarındandır?",
-     "dogru": "I, II ve III",
-     "yanlis": "I, III ve IV",
+     "id": "k2",
+     "olay": "Hiç fikir ayrılığı yaşanmayan okulda yıllardır hiçbir yenilik yapılmadı.",
+     "soru": "Bu neyin sonucu?",
+     "dogru": "Çok düşük çatışma (durgunluk)",
+     "yanlis": "Çok yüksek çatışma (kaos)",
+     "dogruSolda": false,
+     "tabela": "Çok düşük çatışma",
+     "aciklama": "Çok düşük çatışma durgunluğa yol açar.",
+     "yanlisNeden": "Çok yüksek çatışma kaos getirir."
+    },
+    {
+     "id": "k3",
+     "olay": "Okulda zümreler sürekli kavgalı; hiçbir karar alınamıyor.",
+     "soru": "Bu neyin sonucu?",
+     "dogru": "Çok yüksek çatışma (kaos)",
+     "yanlis": "Çok düşük çatışma",
      "dogruSolda": true,
-     "tabela": "Değişim Yönetimi",
-     "aciklama": "Zorlama ilk değil, en son seçenektir.",
+     "tabela": "Çok yüksek çatışma (kaos)",
+     "aciklama": "Aşırı çatışma kaosa yol açar.",
+     "yanlisNeden": "Düşük çatışma durgunluktur."
+    }
+   ]
+  },
+  {
+   "id": "strateji",
+   "ad": "Çatışma stratejileri yolu",
+   "alt": "Thomas-Kilmann",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "c1",
+     "olay": "Müdür, iki öğretmenin önemsiz bir dolap tartışmasına hiç girmedi, konuyu kendiliğinden geçmeye bıraktı.",
+     "soru": "Hangi strateji?",
+     "dogru": "Kaçınma",
+     "yanlis": "Uyma",
+     "dogruSolda": true,
+     "tabela": "Kaçınma",
+     "aciklama": "Önemsiz konudan uzak durmak kaçınmadır.",
+     "yanlisNeden": "Uymada karşı tarafın isteği kabul edilir.",
      "anlat": [
-      "**Değişim Yönetimi**\n\n• **Değişime direnç nedenleri:** Belirsizlik, alışkanlıklar, kişisel çıkar kaybı korkusu, güven eksikliği, bilgi eksikliği.\n• **Direnci azaltma:** Eğitim ve iletişim, **katılım**, destek, uzlaşma; zorlama en son seçenektir."
+      "**Thomas-Kilmann:** kendine ilgi ve karşı tarafa ilgi.\n• **Kaçınma:** kendine düşük, karşıya düşük. Konu **önemsizse**, **zaman kazanmak** gerekiyorsa.\n• **Uyma (yatıştırma):** kendine düşük, karşıya yüksek. **İlişkiyi korumak** önemliyse.\n• **Rekabet (zorlama):** kendine yüksek, karşıya düşük. **Acil ve hızlı karar** gerekiyorsa.\n• **Uzlaşma (orta yol):** orta-orta. **Karşılıklı ödün**.\n• **İş birliği (problem çözme):** yüksek-yüksek. **Kazan-kazan**."
      ]
+    },
+    {
+     "id": "c2",
+     "olay": "Müdür, uzun süredir iyi geçindiği öğretmenle ilişkiyi bozmamak için onun isteğini kabul etti.",
+     "soru": "Hangi strateji?",
+     "dogru": "Uyma (yatıştırma)",
+     "yanlis": "Uzlaşma",
+     "dogruSolda": false,
+     "tabela": "Uyma (yatıştırma)",
+     "aciklama": "Kendinden vazgeçip karşı tarafa uymak uyma stratejisidir.",
+     "yanlisNeden": "Uzlaşmada iki taraf da biraz vazgeçer."
+    },
+    {
+     "id": "c3",
+     "olay": "Yangın alarmında müdür kimseye danışmadan \"Herkes hemen bahçeye!\" dedi.",
+     "soru": "Hangi strateji?",
+     "dogru": "Rekabet (zorlama)",
+     "yanlis": "İş birliği",
+     "dogruSolda": true,
+     "tabela": "Rekabet (zorlama)",
+     "aciklama": "Acil durumda hızlı ve tek taraflı karar rekabet stratejisidir.",
+     "yanlisNeden": "İş birliği zaman alan ortak çözümdür."
+    },
+    {
+     "id": "c4",
+     "olay": "İki zümre de laboratuvarı istiyordu; haftanın üç gününü biri, iki gününü öteki aldı.",
+     "soru": "Hangi strateji?",
+     "dogru": "Uzlaşma (orta yol)",
+     "yanlis": "İş birliği",
+     "dogruSolda": false,
+     "tabela": "Uzlaşma (orta yol)",
+     "aciklama": "Karşılıklı ödünle orta yol uzlaşmadır.",
+     "yanlisNeden": "İş birliğinde iki taraf da tam ihtiyacını karşılar."
+    },
+    {
+     "id": "c5",
+     "olay": "Müdür, iki zümreyle oturup ikisinin de bütün ihtiyacını karşılayan yeni bir çözüm buldu.",
+     "soru": "Hangi strateji?",
+     "dogru": "İş birliği (problem çözme)",
+     "yanlis": "Uzlaşma",
+     "dogruSolda": true,
+     "tabela": "İş birliği (problem çözme)",
+     "aciklama": "İki tarafın da kazandığı çözüm iş birliğidir.",
+     "yanlisNeden": "Uzlaşmada iki taraf da kaybeder."
+    },
+    {
+     "id": "c6",
+     "olay": "Thomas-Kilmann'da hem kendine hem karşı tarafa ilgisi yüksek strateji hangisidir?",
+     "soru": "",
+     "dogru": "İş birliği",
+     "yanlis": "Rekabet",
+     "dogruSolda": false,
+     "tabela": "İş birliği",
+     "aciklama": "Yüksek-yüksek iş birliğidir.",
+     "yanlisNeden": "Rekabette karşı tarafa ilgi düşüktür."
+    },
+    {
+     "id": "c7",
+     "olay": "Thomas-Kilmann'da kendine ilgisi yüksek, karşı tarafa düşük strateji hangisidir?",
+     "soru": "",
+     "dogru": "Rekabet (zorlama)",
+     "yanlis": "Uyma",
+     "dogruSolda": true,
+     "tabela": "Rekabet (zorlama)",
+     "aciklama": "Kendine yüksek, karşıya düşük rekabettir.",
+     "yanlisNeden": "Uyma bunun tersidir."
+    }
+   ]
+  },
+  {
+   "id": "stres",
+   "ad": "Stres yolu",
+   "alt": "Olumlu ve olumsuz stres",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "t1",
+     "olay": "Sınav öncesi hafif heyecan öğrencinin daha dikkatli çalışmasını sağladı.",
+     "soru": "Bu ne tür stres?",
+     "dogru": "Olumlu stres (eustress)",
+     "yanlis": "Olumsuz stres (distress)",
+     "dogruSolda": false,
+     "tabela": "Olumlu stres (eustress)",
+     "aciklama": "Performansı artıran stres olumludur.",
+     "yanlisNeden": "Distress performansı düşürür.",
+     "anlat": [
+      "**Stres:** bireyin uyum gücünü zorlayan durumlara verdiği tepki.\n• **Olumlu stres (eustress):** performansı **artırır**.\n• **Olumsuz stres (distress):** performansı **düşürür**.\n\n**Örgütsel stres kaynakları:** **aşırı iş yükü**, **rol belirsizliği**, **rol çatışması**, kötü iletişim, adaletsizlik algısı."
+     ]
+    },
+    {
+     "id": "t2",
+     "olay": "Aşırı baskı altındaki öğretmen hata yapmaya, uyuyamamaya başladı.",
+     "soru": "Bu ne tür stres?",
+     "dogru": "Olumsuz stres (distress)",
+     "yanlis": "Olumlu stres",
+     "dogruSolda": true,
+     "tabela": "Olumsuz stres (distress)",
+     "aciklama": "Performansı düşüren stres olumsuzdur.",
+     "yanlisNeden": "Eustress performansı artırır."
+    },
+    {
+     "id": "t3",
+     "olay": "Yeni müdür yardımcısı, görevinin tam olarak ne olduğunu kimsenin söylemediği için gergin.",
+     "soru": "Hangi stres kaynağı?",
+     "dogru": "Rol belirsizliği",
+     "yanlis": "Rol çatışması",
+     "dogruSolda": false,
+     "tabela": "Rol belirsizliği",
+     "aciklama": "Görevin belirsizliği rol belirsizliğidir.",
+     "yanlisNeden": "Rol çatışması çelişen beklentilerdir."
+    },
+    {
+     "id": "t4",
+     "olay": "Müdür, öğretmenden \"sıkı not ver\" isterken veli \"yüksek not ver\" diyor.",
+     "soru": "Hangi stres kaynağı?",
+     "dogru": "Rol çatışması",
+     "yanlis": "Rol belirsizliği",
+     "dogruSolda": true,
+     "tabela": "Rol çatışması",
+     "aciklama": "Çelişen beklentiler rol çatışmasıdır.",
+     "yanlisNeden": "Rol belirsizliği görevin belli olmamasıdır."
+    },
+    {
+     "id": "t5",
+     "olay": "Öğretmene haftada otuz saat ders ve beş ayrı komisyon görevi verildi.",
+     "soru": "Hangi stres kaynağı?",
+     "dogru": "Aşırı iş yükü",
+     "yanlis": "Adaletsizlik algısı",
+     "dogruSolda": false,
+     "tabela": "Aşırı iş yükü",
+     "aciklama": "Kaldırılamayacak kadar çok iş aşırı iş yüküdür.",
+     "yanlisNeden": "Adaletsizlik algısı karşılaştırmayla ilgilidir."
+    }
+   ]
+  },
+  {
+   "id": "lewin",
+   "ad": "Değişim modelleri yolu",
+   "alt": "Lewin ve Kotter",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "l1",
+     "olay": "Müdür, öğretmenlere eski yöntemin artık yetmediğini gösterip değişime hazırladı.",
+     "soru": "Lewin'e göre hangi aşama?",
+     "dogru": "Çözülme",
+     "yanlis": "Yeniden donma",
+     "dogruSolda": false,
+     "tabela": "Çözülme",
+     "aciklama": "Eski alışkanlıkları gevşetmek çözülmedir.",
+     "yanlisNeden": "Yeniden donma yeni durumu kalıcı yapmaktır.",
+     "anlat": [
+      "**Kurt Lewin:** **çözülme (buzları eritme) → değişme (hareket) → yeniden donma (dondurma)**.\n\n**Güç alanı analizi:** değişimi **iten** ve **engelleyen** güçler karşılaştırılır."
+     ]
+    },
+    {
+     "id": "l2",
+     "olay": "Öğretmenler yeni ölçme yöntemini derslerinde uygulamaya başladı.",
+     "soru": "Lewin'e göre hangi aşama?",
+     "dogru": "Değişme (hareket)",
+     "yanlis": "Çözülme",
+     "dogruSolda": true,
+     "tabela": "Değişme (hareket)",
+     "aciklama": "Yeni davranışa geçiş değişme aşamasıdır.",
+     "yanlisNeden": "Çözülme hazırlık aşamasıdır."
+    },
+    {
+     "id": "l3",
+     "olay": "Müdür, yeni yöntemi okul yönergesine yazdı ve ödüllendirip kalıcı hâle getirdi.",
+     "soru": "Lewin'e göre hangi aşama?",
+     "dogru": "Yeniden donma",
+     "yanlis": "Değişme",
+     "dogruSolda": false,
+     "tabela": "Yeniden donma",
+     "aciklama": "Yeni durumu kalıcılaştırmak yeniden donmadır.",
+     "yanlisNeden": "Değişme yeni davranışa geçiştir."
+    },
+    {
+     "id": "l4",
+     "olay": "Müdür, değişimi destekleyen ve ona karşı koyan etkenleri iki sütunda listeledi.",
+     "soru": "Bu ne?",
+     "dogru": "Güç alanı analizi (Lewin)",
+     "yanlis": "GZFT analizi",
+     "dogruSolda": true,
+     "tabela": "Güç alanı analizi (Lewin)",
+     "aciklama": "İten ve engelleyen güçleri karşılaştırmak güç alanı analizidir.",
+     "yanlisNeden": "GZFT güçlü-zayıf-fırsat-tehdit analizidir."
+    },
+    {
+     "id": "l5",
+     "olay": "Kotter'ın sekiz adımının ilki hangisidir?",
+     "soru": "",
+     "dogru": "Aciliyet duygusu yaratma",
+     "yanlis": "Vizyon oluşturma",
+     "dogruSolda": false,
+     "tabela": "Aciliyet duygusu yaratma",
+     "aciklama": "Kotter aciliyet duygusuyla başlar.",
+     "yanlisNeden": "Vizyon oluşturma üçüncü adımdır.",
+     "anlat": [
+      "**John Kotter, sekiz adım:**\n1 **aciliyet duygusu** yaratma · 2 güçlü bir **değişim koalisyonu** kurma · 3 **vizyon** oluşturma · 4 vizyonu **iletme** · 5 **engelleri kaldırma** · 6 **kısa vadeli kazanımlar** · 7 kazanımları **pekiştirme** · 8 değişimi **kültüre yerleştirme**"
+     ]
+    },
+    {
+     "id": "l6",
+     "olay": "Kotter'ın sekiz adımının sonuncusu hangisidir?",
+     "soru": "",
+     "dogru": "Değişimi kültüre yerleştirme",
+     "yanlis": "Kısa vadeli kazanımlar",
+     "dogruSolda": true,
+     "tabela": "Değişimi kültüre yerleştirme",
+     "aciklama": "Son adım değişimi kültüre yerleştirmektir.",
+     "yanlisNeden": "Kısa vadeli kazanımlar altıncı adımdır."
+    },
+    {
+     "id": "l7",
+     "olay": "Müdür, değişime inanan etkili öğretmenlerden bir çekirdek ekip kurdu.",
+     "soru": "Kotter'a göre hangi adım?",
+     "dogru": "Değişim koalisyonu kurma",
+     "yanlis": "Engelleri kaldırma",
+     "dogruSolda": false,
+     "tabela": "Değişim koalisyonu kurma",
+     "aciklama": "Güçlü bir destek ekibi kurmak koalisyondur.",
+     "yanlisNeden": "Engelleri kaldırma beşinci adımdır."
+    },
+    {
+     "id": "l8",
+     "olay": "Müdür, ilk ayda elde edilen küçük başarıları herkese duyurup kutladı.",
+     "soru": "Kotter'a göre hangi adım?",
+     "dogru": "Kısa vadeli kazanımlar",
+     "yanlis": "Aciliyet duygusu",
+     "dogruSolda": true,
+     "tabela": "Kısa vadeli kazanımlar",
+     "aciklama": "Erken küçük başarılar kısa vadeli kazanımlardır.",
+     "yanlisNeden": "Aciliyet duygusu ilk adımdır."
+    },
+    {
+     "id": "l9",
+     "olay": "Müdür, yeni uygulamanın önündeki eski yönergeleri ve yetersiz donanımı ortadan kaldırdı.",
+     "soru": "Kotter'a göre hangi adım?",
+     "dogru": "Engelleri kaldırma",
+     "yanlis": "Vizyonu iletme",
+     "dogruSolda": false,
+     "tabela": "Engelleri kaldırma",
+     "aciklama": "Önündeki engelleri gidermek beşinci adımdır.",
+     "yanlisNeden": "Vizyonu iletme dördüncü adımdır."
+    },
+    {
+     "id": "l10",
+     "olay": "Müdür, hazırladığı vizyonu toplantılarda, panolarda ve e-postalarla herkese anlattı.",
+     "soru": "Kotter'a göre hangi adım?",
+     "dogru": "Vizyonu iletme",
+     "yanlis": "Vizyon oluşturma",
+     "dogruSolda": false,
+     "tabela": "Vizyonu iletme",
+     "aciklama": "Vizyonu yaymak iletme adımıdır.",
+     "yanlisNeden": "Vizyon oluşturma onu yazmaktır."
+    },
+    {
+     "id": "l11",
+     "olay": "Müdür, ilk başarılardan sonra durmadı; değişimi yeni alanlara yayıp güçlendirdi.",
+     "soru": "Kotter'a göre hangi adım?",
+     "dogru": "Kazanımları pekiştirme",
+     "yanlis": "Kültüre yerleştirme",
+     "dogruSolda": true,
+     "tabela": "Kazanımları pekiştirme",
+     "aciklama": "Başarıyı büyütüp yaymak pekiştirmedir.",
+     "yanlisNeden": "Kültüre yerleştirme son adımdır, değişimin kalıcı değere dönüşmesidir."
+    }
+   ]
+  },
+  {
+   "id": "direnc",
+   "ad": "Direnç yolu",
+   "alt": "Nedenler ve azaltma yolları",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "d1",
+     "olay": "Öğretmen, \"Yirmi yıldır böyle yapıyorum, değiştirmem\" diyor.",
+     "soru": "Direncin nedeni?",
+     "dogru": "Alışkanlıklar",
+     "yanlis": "Bilgi eksikliği",
+     "dogruSolda": false,
+     "tabela": "Alışkanlıklar",
+     "aciklama": "Yerleşik alışkanlık dirence yol açar.",
+     "yanlisNeden": "Bilgi eksikliği yeniliği bilmemektir.",
+     "anlat": [
+      "**Değişime direnç nedenleri:** **belirsizlik**, **alışkanlıklar**, **kişisel çıkar kaybı korkusu**, **güven eksikliği**, **bilgi eksikliği**.\n\n**Direnci azaltma:** **eğitim ve iletişim**, **katılım**, **destek**, **uzlaşma**; **zorlama en son seçenektir**."
+     ]
+    },
+    {
+     "id": "d2",
+     "olay": "Öğretmen, yeni sistemde ek ders saatinin azalacağından korkuyor.",
+     "soru": "Direncin nedeni?",
+     "dogru": "Kişisel çıkar kaybı korkusu",
+     "yanlis": "Belirsizlik",
+     "dogruSolda": true,
+     "tabela": "Kişisel çıkar kaybı korkusu",
+     "aciklama": "Kazancını kaybetme korkusu çıkar kaybı korkusudur.",
+     "yanlisNeden": "Belirsizlik ne olacağını bilmemektir."
+    },
+    {
+     "id": "d3",
+     "olay": "Öğretmenler, yeni uygulamanın kendilerini nasıl etkileyeceğini bilmedikleri için kaygılı.",
+     "soru": "Direncin nedeni?",
+     "dogru": "Belirsizlik",
+     "yanlis": "Alışkanlık",
+     "dogruSolda": false,
+     "tabela": "Belirsizlik",
+     "aciklama": "Ne olacağını bilmemek belirsizliktir.",
+     "yanlisNeden": "Alışkanlık eski yönteme bağlılıktır."
+    },
+    {
+     "id": "d4",
+     "olay": "Öğretmenler, yönetimin sözünü daha önce tutmadığı için yeni projeye inanmıyor.",
+     "soru": "Direncin nedeni?",
+     "dogru": "Güven eksikliği",
+     "yanlis": "Bilgi eksikliği",
+     "dogruSolda": true,
+     "tabela": "Güven eksikliği",
+     "aciklama": "Yönetime inanmamak güven eksikliğidir.",
+     "yanlisNeden": "Bilgi eksikliği yeniliği tanımamaktır."
+    },
+    {
+     "id": "d5",
+     "olay": "Öğretmenler yeni yazılımın ne işe yaradığını hiç duymamış.",
+     "soru": "Direncin nedeni?",
+     "dogru": "Bilgi eksikliği",
+     "yanlis": "Güven eksikliği",
+     "dogruSolda": false,
+     "tabela": "Bilgi eksikliği",
+     "aciklama": "Yeniliği bilmemek bilgi eksikliğidir.",
+     "yanlisNeden": "Güven eksikliği yönetime inanmamaktır."
+    },
+    {
+     "id": "d6",
+     "olay": "Müdür, direnci azaltmak için öğretmenleri planlama sürecine kattı.",
+     "soru": "Hangi yol?",
+     "dogru": "Katılım",
+     "yanlis": "Zorlama",
+     "dogruSolda": true,
+     "tabela": "Katılım",
+     "aciklama": "Karara ortak etmek katılımdır.",
+     "yanlisNeden": "Zorlama en son seçenektir."
+    },
+    {
+     "id": "d7",
+     "olay": "Müdür, yeni sistemi tanıtmak için eğitim düzenleyip her şeyi açıkça anlattı.",
+     "soru": "Hangi yol?",
+     "dogru": "Eğitim ve iletişim",
+     "yanlis": "Uzlaşma",
+     "dogruSolda": false,
+     "tabela": "Eğitim ve iletişim",
+     "aciklama": "Bilgilendirmek eğitim ve iletişimdir.",
+     "yanlisNeden": "Uzlaşma karşılıklı ödün vermektir."
+    },
+    {
+     "id": "d8",
+     "olay": "Direnci azaltmada en son başvurulacak yol hangisidir?",
+     "soru": "",
+     "dogru": "Zorlama",
+     "yanlis": "Katılım",
+     "dogruSolda": true,
+     "tabela": "Zorlama",
+     "aciklama": "Zorlama en son seçenektir.",
+     "yanlisNeden": "Katılım ilk tercih edilecek yollardandır."
+    },
+    {
+     "id": "d9",
+     "olay": "Müdür, yeni sisteme geçişte zorlanan öğretmenlere birebir yardım ve kaynak sağladı.",
+     "soru": "Hangi yol?",
+     "dogru": "Destek",
+     "yanlis": "Zorlama",
+     "dogruSolda": false,
+     "tabela": "Destek",
+     "aciklama": "Yardım ve kaynak sağlamak destektir.",
+     "yanlisNeden": "Zorlama baskıdır."
+    },
+    {
+     "id": "d10",
+     "olay": "Müdür, yeni nöbet sistemine karşı çıkan öğretmenlerle, onların bir isteğini kabul ederek anlaştı.",
+     "soru": "Hangi yol?",
+     "dogru": "Uzlaşma",
+     "yanlis": "Eğitim ve iletişim",
+     "dogruSolda": false,
+     "tabela": "Uzlaşma",
+     "aciklama": "Karşılıklı ödünle anlaşmak uzlaşmadır.",
+     "yanlisNeden": "Eğitim ve iletişim bilgilendirmektir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Çatışmanın tanımında hangisi yer almaz?",
+   "soru": "",
+   "dogru": "Ortak amaç birliği",
+   "yanlis": "Kaynak uyuşmazlığı",
+   "dogruSolda": true,
+   "tabela": "Ortak amaç birliği",
+   "aciklama": "Çatışma amaç, değer, kaynak veya görüş uyuşmazlığıdır.",
+   "yanlisNeden": "Kaynak uyuşmazlığı çatışmanın kaynaklarındandır."
+  },
+  {
+   "id": "e2",
+   "olay": "Uygun düzeydeki çatışma okula ne kazandırır?",
+   "soru": "",
+   "dogru": "Yaratıcılık ve değişim",
+   "yanlis": "Durgunluk",
+   "dogruSolda": false,
+   "tabela": "Yaratıcılık ve değişim",
+   "aciklama": "Uygun düzey çatışma yaratıcılık getirir.",
+   "yanlisNeden": "Durgunluk çok düşük çatışmanın sonucudur."
+  },
+  {
+   "id": "e3",
+   "olay": "Müdür, iki öğretmenin tartışmasını ertesi haftaya erteledi; şimdi başka acil işler vardı.",
+   "soru": "Hangi strateji?",
+   "dogru": "Kaçınma",
+   "yanlis": "Rekabet",
+   "dogruSolda": true,
+   "tabela": "Kaçınma",
+   "aciklama": "Zaman kazanmak için uzak durmak kaçınmadır.",
+   "yanlisNeden": "Rekabette hemen karar dayatılır."
+  },
+  {
+   "id": "e4",
+   "olay": "Müdür, velinin isteğini haklı bulmasa da ilişkiyi korumak için kabul etti.",
+   "soru": "Hangi strateji?",
+   "dogru": "Uyma",
+   "yanlis": "Kaçınma",
+   "dogruSolda": false,
+   "tabela": "Uyma",
+   "aciklama": "Karşı tarafın isteğini kabul etmek uymadır.",
+   "yanlisNeden": "Kaçınmada konuya hiç girilmez."
+  },
+  {
+   "id": "e5",
+   "olay": "Deprem sonrası müdür, kimseye sormadan öğrencileri tahliye ettirdi.",
+   "soru": "Hangi strateji?",
+   "dogru": "Rekabet (zorlama)",
+   "yanlis": "Uzlaşma",
+   "dogruSolda": true,
+   "tabela": "Rekabet (zorlama)",
+   "aciklama": "Acil durumda hızlı ve tek taraflı karar rekabettir.",
+   "yanlisNeden": "Uzlaşma zaman alan karşılıklı ödündür."
+  },
+  {
+   "id": "e6",
+   "olay": "Bütçe iki kulüp arasında yarı yarıya bölündü; ikisi de istediğinden azını aldı.",
+   "soru": "Hangi strateji?",
+   "dogru": "Uzlaşma",
+   "yanlis": "İş birliği",
+   "dogruSolda": false,
+   "tabela": "Uzlaşma",
+   "aciklama": "İki taraf da biraz vazgeçti: uzlaşma.",
+   "yanlisNeden": "İş birliğinde iki taraf da tam kazanır."
+  },
+  {
+   "id": "e7",
+   "olay": "\"Kazan-kazan\" hangi stratejinin sonucudur?",
+   "soru": "",
+   "dogru": "İş birliği",
+   "yanlis": "Uzlaşma",
+   "dogruSolda": true,
+   "tabela": "İş birliği",
+   "aciklama": "İş birliğinde iki taraf da kazanır.",
+   "yanlisNeden": "Uzlaşmada iki taraf da biraz kaybeder."
+  },
+  {
+   "id": "e8",
+   "olay": "Thomas-Kilmann'da hem kendine hem karşı tarafa ilgisi düşük strateji hangisidir?",
+   "soru": "",
+   "dogru": "Kaçınma",
+   "yanlis": "Uyma",
+   "dogruSolda": false,
+   "tabela": "Kaçınma",
+   "aciklama": "Düşük-düşük kaçınmadır.",
+   "yanlisNeden": "Uymada karşı tarafa ilgi yüksektir."
+  },
+  {
+   "id": "e9",
+   "olay": "Yeni projenin verdiği heyecan öğretmeni daha yaratıcı ve verimli yaptı.",
+   "soru": "Bu hangi stres?",
+   "dogru": "Eustress",
+   "yanlis": "Distress",
+   "dogruSolda": true,
+   "tabela": "Eustress",
+   "aciklama": "Performansı artıran olumlu strestir.",
+   "yanlisNeden": "Distress verimi düşürür."
+  },
+  {
+   "id": "e10",
+   "olay": "Öğretmen, iş yerindeki haksızlık algısı yüzünden sürekli gergin.",
+   "soru": "Hangi stres kaynağı?",
+   "dogru": "Adaletsizlik algısı",
+   "yanlis": "Rol belirsizliği",
+   "dogruSolda": true,
+   "tabela": "Adaletsizlik algısı",
+   "aciklama": "Haksızlık hissi adaletsizlik algısıdır.",
+   "yanlisNeden": "Rol belirsizliği görevin belli olmamasıdır."
+  },
+  {
+   "id": "e11",
+   "olay": "Müdür yardımcısı hem öğretmenlere arkadaş hem de onları denetleyen amir olmak zorunda kaldı.",
+   "soru": "Hangi stres kaynağı?",
+   "dogru": "Rol çatışması",
+   "yanlis": "Aşırı iş yükü",
+   "dogruSolda": false,
+   "tabela": "Rol çatışması",
+   "aciklama": "İki çelişen rol rol çatışmasıdır.",
+   "yanlisNeden": "Aşırı iş yükü işin çokluğudur."
+  },
+  {
+   "id": "e12",
+   "olay": "Lewin'in modelinin ilk aşaması hangisidir?",
+   "soru": "",
+   "dogru": "Çözülme",
+   "yanlis": "Değişme",
+   "dogruSolda": true,
+   "tabela": "Çözülme",
+   "aciklama": "Lewin çözülmeyle başlar.",
+   "yanlisNeden": "Değişme ikinci aşamadır."
+  },
+  {
+   "id": "e13",
+   "olay": "Lewin'in modelinin son aşaması hangisidir?",
+   "soru": "",
+   "dogru": "Yeniden donma",
+   "yanlis": "Çözülme",
+   "dogruSolda": false,
+   "tabela": "Yeniden donma",
+   "aciklama": "Son aşama yeniden donmadır.",
+   "yanlisNeden": "Çözülme ilk aşamadır."
+  },
+  {
+   "id": "e14",
+   "olay": "Kotter'ın değişim modeli kaç adımdır?",
+   "soru": "",
+   "dogru": "Sekiz",
+   "yanlis": "Üç",
+   "dogruSolda": true,
+   "tabela": "Sekiz",
+   "aciklama": "Kotter'ın modeli sekiz adımdır.",
+   "yanlisNeden": "Üç aşama Lewin'in modelidir."
+  },
+  {
+   "id": "e15",
+   "olay": "Müdür, \"Bu yıl değişmezsek okul kapatılacak\" diyerek herkeste ivedilik duygusu uyandırdı.",
+   "soru": "Kotter'a göre hangi adım?",
+   "dogru": "Aciliyet duygusu yaratma",
+   "yanlis": "Kültüre yerleştirme",
+   "dogruSolda": false,
+   "tabela": "Aciliyet duygusu yaratma",
+   "aciklama": "Değişimin acil olduğunu hissettirmek ilk adımdır.",
+   "yanlisNeden": "Kültüre yerleştirme son adımdır."
+  },
+  {
+   "id": "e16",
+   "olay": "Müdür, beş yıl sonra okulun nasıl bir yer olacağını gösteren bir gelecek resmi yazdı.",
+   "soru": "Kotter'a göre hangi adım?",
+   "dogru": "Vizyon oluşturma",
+   "yanlis": "Vizyonu iletme",
+   "dogruSolda": true,
+   "tabela": "Vizyon oluşturma",
+   "aciklama": "Gelecek resmini yazmak vizyon oluşturmadır.",
+   "yanlisNeden": "İletme onu herkese anlatmaktır."
+  },
+  {
+   "id": "e17",
+   "olay": "Yıllar sonra yeni uygulama okulun \"her zamanki\" yaşam biçimi oldu.",
+   "soru": "Kotter'a göre hangi adım?",
+   "dogru": "Kültüre yerleştirme",
+   "yanlis": "Kazanımları pekiştirme",
+   "dogruSolda": false,
+   "tabela": "Kültüre yerleştirme",
+   "aciklama": "Değişimin kültürün parçası olması son adımdır.",
+   "yanlisNeden": "Pekiştirme başarıyı büyütmektir."
+  },
+  {
+   "id": "e18",
+   "olay": "Öğretmenler, yeni karnelerin kendi işlerini nasıl değiştireceğini bilmediği için tedirgin.",
+   "soru": "Direncin nedeni?",
+   "dogru": "Belirsizlik",
+   "yanlis": "Kişisel çıkar kaybı",
+   "dogruSolda": true,
+   "tabela": "Belirsizlik",
+   "aciklama": "Ne olacağını bilmemek belirsizliktir.",
+   "yanlisNeden": "Çıkar kaybı korkusu kazancı kaybetme kaygısıdır."
+  },
+  {
+   "id": "e19",
+   "olay": "Müdür, direnç gösteren öğretmenlere yeni sistemi deneyebilecekleri bir eğitim verdi.",
+   "soru": "Direnci azaltmanın hangi yolu?",
+   "dogru": "Eğitim ve iletişim",
+   "yanlis": "Zorlama",
+   "dogruSolda": false,
+   "tabela": "Eğitim ve iletişim",
+   "aciklama": "Bilgilendirmek ve öğretmek eğitim ve iletişimdir.",
+   "yanlisNeden": "Zorlama son seçenektir."
+  },
+  {
+   "id": "e20",
+   "olay": "Müdür, \"İsteyen istemeyen uygulayacak, yoksa tutanak tutarım\" dedi.",
+   "soru": "Direnci azaltmanın hangi yolu?",
+   "dogru": "Zorlama",
+   "yanlis": "Katılım",
+   "dogruSolda": false,
+   "tabela": "Zorlama",
+   "aciklama": "Baskıyla uygulatmak zorlamadır; en son seçenektir.",
+   "yanlisNeden": "Katılım karara ortak etmektir."
+  }
+ ]
 }

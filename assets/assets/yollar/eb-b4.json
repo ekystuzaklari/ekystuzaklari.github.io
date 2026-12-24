@@ -1,306 +1,879 @@
 {
  "konu": "eb-b4",
  "ad": "Motivasyon Kuramları",
- "alt": "7 anlatım, 24 çatal.",
+ "alt": "Kapsam ve süreç kuramları: her basamak, her faktör.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Motivasyon Kavramı",
-   "alt": "Kapsam Kuramları",
+   "id": "kisa",
+   "ad": "Kısa yol: ne ve nasıl",
+   "alt": "Kapsam mı, süreç mi?",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "Maslow'a göre bir öğretmen; fizyolojik, güvenlik, ait olma ve saygınlık gereksinimlerini karşıladıktan sonra potansiyelini tam olarak ortaya koymaya ve olabileceğinin en iyisi olmaya yönelir.",
-     "soru": "Bu öğretmenin yöneldiği gereksinim hangisidir?",
-     "dogru": "Kendini gerçekleştirme",
-     "yanlis": "Fizyolojik gereksinimler",
-     "dogruSolda": true,
-     "tabela": "Kendini gerçekleştirme",
-     "aciklama": "Maslow'un en üst basamağı kendini gerçekleştirmedir.",
-     "yanlisNeden": "Fizyolojik ihtiyaçlar en alt basamaktır.",
+     "id": "k1",
+     "olay": "Bir kuram, \"Öğretmeni ne güdüler: para mı, saygı mı, başarı mı?\" sorusunu soruyor.",
+     "soru": "Hangi grup?",
+     "dogru": "Kapsam kuramları",
+     "yanlis": "Süreç kuramları",
+     "dogruSolda": false,
+     "tabela": "Kapsam kuramları",
+     "aciklama": "İnsanı neyin güdülediği kapsam kuramlarının sorusudur.",
+     "yanlisNeden": "Süreç kuramları güdülenmenin nasıl olduğunu sorar.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Kapsam kuramları insanı neyin, süreç kuramları nasıl güdülediğini açıklar.",
-      "**Motivasyon Kavramı**\n\n**Motivasyon (güdülenme)**, bireyi belirli bir amaca yönelik davranmaya iten ve bu davranışı sürdüren güçtür. Kuramlar iki grupta incelenir: **kapsam kuramları** (insanı **neyin** güdülediği) ve **süreç kuramları** (güdülenmenin **nasıl** gerçekleştiği).",
-      "**Kapsam Kuramları**\n\n• **Maslow – İhtiyaçlar hiyerarşisi**: Fizyolojik → güvenlik → ait olma (sevgi) → saygınlık → **kendini gerçekleştirme**. Alt basamak karşılanmadan üst basamak güdüleyici olmaz"
+      "**Motivasyon (güdülenme):** bireyi bir amaca yönelik davranmaya **iten ve bu davranışı sürdüren** güçtür.\n\n• **Kapsam kuramları:** insanı **neyin** güdülediği (Maslow, Herzberg, Alderfer, McClelland, McGregor)\n• **Süreç kuramları:** güdülenmenin **nasıl** gerçekleştiği (Vroom, Adams, Locke, Skinner)"
      ]
     },
     {
-     "id": "q12",
-     "olay": "Abraham Maslow'un Gereksinimler Hiyerarşisi Kuramı'na göre hangisi doğrudur?",
+     "id": "k2",
+     "olay": "Bir kuram, öğretmenin çaba, sonuç ve ödül arasındaki hesabı nasıl yaptığını anlatıyor.",
+     "soru": "Hangi grup?",
+     "dogru": "Süreç kuramları",
+     "yanlis": "Kapsam kuramları",
+     "dogruSolda": true,
+     "tabela": "Süreç kuramları",
+     "aciklama": "Güdülenmenin nasıl olduğu süreç kuramlarıdır.",
+     "yanlisNeden": "Kapsam kuramları ihtiyaçların ne olduğunu sayar."
+    },
+    {
+     "id": "k3",
+     "olay": "Hangisi süreç kuramıdır?",
      "soru": "",
-     "dogru": "Alt basamaktaki gereksinim karşılanmadan üst basamak güdüleyici olmaz.",
-     "yanlis": "Üst gereksinim engellenince kişi alt gereksinime geriler",
-     "dogruSolda": true,
-     "tabela": "Kapsam Kuramları",
-     "aciklama": "Maslow'da gereksinimler sırayla etkili olur. Geriler ilkesi Alderfer'e, öğrenilmiş gereksinimler McClelland'a aittir.",
-     "yanlisNeden": "Gerileme ilkesi Alderfer'e aittir."
-    },
-    {
-     "id": "q02",
-     "olay": "Herzberg'in Çift Etmen Kuramı'na göre eksikliği iş doyumsuzluğuna yol açan, ancak varlığı tek başına çalışanı güdülemeyen etmenlere hijyen (koruyucu) etmenler denir.",
-     "soru": "Buna göre hangisi hijyen etmenlerinden biridir?",
-     "dogru": "Ücret",
-     "yanlis": "İşin kendisi",
-     "dogruSolda": true,
-     "tabela": "Ücret",
-     "aciklama": "Ücret hijyen etmenidir. Tanınma, sorumluluk ve başarı güdüleyici etmenlerdir.",
-     "yanlisNeden": "İşin kendisi güdüleyicidir.",
-     "anlat": [
-      "**Kapsam Kuramları**\n\n• **Herzberg – Çift faktör kuramı**: **Hijyen (koruyucu) faktörler:** ücret, çalışma koşulları, yönetim politikası, iş güvenliği. Yoksa **doyumsuzluk** yaratır ama varlığı güdülemez. **Güdüleyiciler:** başarı, tanınma, işin kendisi, sorumluluk, yükselme. **Doyum** sağlar\n• **Alderfer – ERG**: Varolma (Existence), İlişki (Relatedness), Gelişme (Growth). Üst ihtiyaç engellenirse alta dönüş (**engellenme-gerileme**)"
-     ]
-    },
-    {
-     "id": "q03",
-     "olay": "Bir okul müdürü, öğretmenlerin şikâyetleri üzerine öğretmenler odasını yeniletmiş, ısıtma ve aydınlatma sorunlarını gidermiştir. Ancak bir süre sonra öğretmenlerin işe daha istekli hâle gelmediğini gözlemlemiştir.",
-     "soru": "Herzberg'in Çift Etmen Kuramı'na göre fiziksel koşulların iyileştirilmesinin öğretmenler üzerindeki etkisi hangisidir?",
-     "dogru": "Yalnız doyumsuzluğu önler, tek başına güdülemez",
-     "yanlis": "Saygınlık gereksinimini karşılayarak öğretmenleri güdüler",
+     "dogru": "Vroom (beklenti)",
+     "yanlis": "Maslow (ihtiyaçlar)",
      "dogruSolda": false,
-     "tabela": "Kapsam Kuramları",
-     "aciklama": "Çalışma koşulları hijyen etmenidir: yokluğu doyumsuzluk yaratır, varlığı doyumsuzluğu önler ama tek başına güdülemez.",
-     "yanlisNeden": "Saygınlık yoluyla güdüleme hijyen etmeninin işlevi değildir."
+     "tabela": "Vroom (beklenti)",
+     "aciklama": "Vroom, Adams, Locke, Skinner süreç kuramlarıdır.",
+     "yanlisNeden": "Maslow kapsam kuramıdır."
     },
     {
-     "id": "q04",
-     "olay": "Bir öğretmen, okulda mesleki gelişim olanakları bulamayınca meslektaşlarıyla ilişkilerine ve sosyal etkinliklere daha fazla önem vermeye başlamıştır.",
-     "soru": "Üst düzey bir gereksinimi engellenen bireyin alt düzey bir gereksinime yönelmesini (engellenme-gerileme) açıklayan kuramcı hangisidir?",
-     "dogru": "Alderfer",
-     "yanlis": "Herzberg",
-     "dogruSolda": false,
-     "tabela": "Alderfer",
-     "aciklama": "Alderfer'in ERG kuramı engellenme-gerileme ilkesini içerir; Maslow'un kuramında bu yoktur.",
-     "yanlisNeden": "Herzberg çift etmen kuramının sahibidir."
-    },
-    {
-     "id": "q11",
-     "olay": "Herzberg'e göre hangisi, varlığında öğretmende iş doyumu ve isteklilik oluşturan güdüleyici etmenlerden biridir?",
+     "id": "k4",
+     "olay": "Hangisi kapsam kuramıdır?",
      "soru": "",
-     "dogru": "Yaptığı işin takdir edilmesi",
-     "yanlis": "Okulun fiziksel koşulları",
-     "dogruSolda": false,
-     "tabela": "Yaptığı işin takdir edilmesi",
-     "aciklama": "Tanınma (takdir edilme) güdüleyici etmendir. Diğerleri hijyen etmenleridir.",
-     "yanlisNeden": "Fiziksel koşullar hijyen etmenidir."
-    },
-    {
-     "id": "q13",
-     "olay": "I. Ücret - Hijyen etmeni\nII. Sorumluluk - Güdüleyici etmen\nIII. Çalışma koşulları - Güdüleyici etmen",
-     "soru": "Herzberg'in Çift Etmen Kuramı'na göre yukarıdaki eşleştirmelerden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız I",
-     "dogruSolda": false,
-     "tabela": "Kapsam Kuramları",
-     "aciklama": "III yanlıştır: Çalışma koşulları hijyen etmenidir.",
-     "yanlisNeden": "II de doğrudur."
-    },
-    {
-     "id": "q17",
-     "olay": "Bir öğretmen, terfi beklentisi karşılanmayınca okuldaki arkadaşlık ilişkilerine daha fazla önem vermeye başlamıştır.",
-     "soru": "Üst düzey gereksinimi engellenen bireyin alt düzey gereksinime yönelmesi aşağıdaki kuramlardan hangisinde yer alır?",
-     "dogru": "Alderfer'in ERG kuramı",
-     "yanlis": "Maslow'un ihtiyaçlar hiyerarşisi",
+     "dogru": "Herzberg (çift faktör)",
+     "yanlis": "Adams (eşitlik)",
      "dogruSolda": true,
-     "tabela": "Alderfer'in ERG kuramı",
-     "aciklama": "Maslow'da yalnız yukarı doğru ilerleme vardır; engellenme-gerileme ilkesi Alderfer'in ERG kuramına aittir.",
-     "yanlisNeden": "Yakın kuram: Maslow da ihtiyaç basamaklarından söz eder ama yalnız yukarı ilerleme vardır; en çok düşülen şık budur."
+     "tabela": "Herzberg (çift faktör)",
+     "aciklama": "Herzberg kapsam kuramıdır.",
+     "yanlisNeden": "Adams süreç kuramıdır."
     }
    ]
   },
   {
-   "id": "y2",
-   "ad": "2. Kapsam Kuramları",
-   "alt": "Süreç Kuramları",
+   "id": "maslow",
+   "ad": "Maslow yolu",
+   "alt": "Beş basamak",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q18",
-     "olay": "Bir okul müdürü, öğretmenlere maaş artışı için girişimde bulunduktan sonra öğretmenlerin daha fazla güdülenmesini bekliyor ama beklediği sonucu alamıyor.",
-     "soru": "Herzberg'e göre bunun nedeni hangisidir?",
-     "dogru": "Ücret, varlığı güdülemeyen hijyen (koruyucu) faktördür",
-     "yanlis": "Ücret bir güdüleyicidir ama yeterli değildir",
-     "dogruSolda": true,
-     "tabela": "Kapsam Kuramları",
-     "aciklama": "Herzberg'de ücret hijyen faktörüdür: yoksa doyumsuzluk yaratır, varlığı güdülemez. Sınavın en sevdiği tuzak."
-    },
-    {
-     "id": "q21",
-     "olay": "Gelişme fırsatı bulamayan bir öğretmen, zamanla meslektaşlarıyla sohbet ve ilişki ihtiyacına daha çok yönelmektedir.",
-     "soru": "Bu durum, aşağıdaki kuramlardan hangisinde yer alan \"engellenme-gerileme\" kavramıyla açıklanır?",
-     "dogru": "Alderfer'in ERG kuramı",
-     "yanlis": "McGregor'un X ve Y kuramı",
+     "id": "m1",
+     "olay": "Kahvaltı yapmadan okula gelen öğrenci derse odaklanamadı.",
+     "soru": "Maslow'un hangi basamağı karşılanmadı?",
+     "dogru": "Fizyolojik",
+     "yanlis": "Güvenlik",
      "dogruSolda": false,
-     "tabela": "Alderfer'in ERG kuramı",
-     "aciklama": "Üst ihtiyaç engellenince alta dönüş Alderfer'e aittir; Maslow'da bu kavram yoktur."
-    },
-    {
-     "id": "q24",
-     "olay": "Herzberg'in çift etmen kuramına göre hangisi hijyen (koruyucu) etmenlerden biridir?",
-     "soru": "",
-     "dogru": "Ücret",
-     "yanlis": "Başarı",
-     "dogruSolda": false,
-     "tabela": "Ücret",
-     "aciklama": "Ücret, çalışma koşulları ve yönetim politikası hijyen etmenleridir; başarı, takdir ve sorumluluk güdüleyicidir."
-    },
-    {
-     "id": "q05",
-     "olay": "McClelland'a göre gereksinimler doğuştan değil sonradan öğrenilir ve bireyleri farklı düzeylerde güdüler.",
-     "soru": "McClelland'ın kuramında yer alan üç öğrenilmiş gereksinim hangisinde birlikte verilmiştir?",
-     "dogru": "Başarma, güç, ilişki",
-     "yanlis": "Varolma, ilişki, gelişme",
-     "dogruSolda": false,
-     "tabela": "Başarma, güç, ilişki",
-     "aciklama": "McClelland başarma, güç ve ilişki gereksinimlerini tanımladı.",
-     "yanlisNeden": "Varolma-ilişki-gelişme Alderfer'in ERG'sidir.",
+     "tabela": "Fizyolojik",
+     "aciklama": "Açlık fizyolojik ihtiyaçtır.",
+     "yanlisNeden": "Güvenlik korunma ve tehlikeden uzak olmaktır.",
      "anlat": [
-      "**Kapsam Kuramları**\n\n• **McClelland – Başarma ihtiyacı**: **Başarma, güç, bağlılık (ilişki)** ihtiyaçları; öğrenilmiş ihtiyaçlar\n• **McGregor – X ve Y kuramı**: **X:** İnsan tembeldir, denetlenmelidir. **Y:** İnsan sorumluluk alır, kendini yönetir"
+      "**Maslow, ihtiyaçlar hiyerarşisi** (alttan üste):\n• **Fizyolojik:** yeme, içme, uyku\n• **Güvenlik:** korunma, iş güvencesi\n• **Ait olma (sevgi):** gruba kabul, arkadaşlık\n• **Saygınlık:** takdir, statü\n• **Kendini gerçekleştirme:** potansiyelini sonuna dek kullanmak\n\n**Alt basamak karşılanmadan üst basamak güdüleyici olmaz.**"
      ]
     },
     {
-     "id": "q10",
-     "olay": "Bir okul müdürü, öğretmenlerin doğası gereği çalışmayı sevmediğini, sorumluluktan kaçtığını ve sürekli denetlenmezlerse işlerini yapmayacaklarını düşünmektedir.",
-     "soru": "McGregor'a göre bu müdürün insan doğasına ilişkin varsayımı hangisine uygundur?",
+     "id": "m2",
+     "olay": "Sözleşmesinin yenilenip yenilenmeyeceğini bilmeyen öğretmen huzursuzdu.",
+     "soru": "Maslow'un hangi basamağı?",
+     "dogru": "Güvenlik",
+     "yanlis": "Saygınlık",
+     "dogruSolda": true,
+     "tabela": "Güvenlik",
+     "aciklama": "İş güvencesi güvenlik ihtiyacıdır.",
+     "yanlisNeden": "Saygınlık takdir ve statüdür."
+    },
+    {
+     "id": "m3",
+     "olay": "Yeni gelen öğretmen, öğretmenler odasında kimsenin onunla konuşmamasından üzüldü.",
+     "soru": "Maslow'un hangi basamağı?",
+     "dogru": "Ait olma (sevgi)",
+     "yanlis": "Kendini gerçekleştirme",
+     "dogruSolda": false,
+     "tabela": "Ait olma (sevgi)",
+     "aciklama": "Gruba kabul edilmek ait olma ihtiyacıdır.",
+     "yanlisNeden": "Kendini gerçekleştirme en üst basamaktır."
+    },
+    {
+     "id": "m4",
+     "olay": "Öğretmen, emeğinin kurulda herkesin önünde takdir edilmesini istedi.",
+     "soru": "Maslow'un hangi basamağı?",
+     "dogru": "Saygınlık",
+     "yanlis": "Ait olma",
+     "dogruSolda": true,
+     "tabela": "Saygınlık",
+     "aciklama": "Takdir ve statü saygınlık ihtiyacıdır.",
+     "yanlisNeden": "Ait olma gruba kabul edilmektir."
+    },
+    {
+     "id": "m5",
+     "olay": "Öğretmen, bütün yeteneğini kullanabileceği bir proje kurup yazar oldu.",
+     "soru": "Maslow'un hangi basamağı?",
+     "dogru": "Kendini gerçekleştirme",
+     "yanlis": "Saygınlık",
+     "dogruSolda": false,
+     "tabela": "Kendini gerçekleştirme",
+     "aciklama": "Potansiyelini sonuna dek kullanmak en üst basamaktır.",
+     "yanlisNeden": "Saygınlık başkalarının takdiridir."
+    },
+    {
+     "id": "m6",
+     "olay": "Maslow'a göre aç ve korku içindeki bir kişiyi takdir belgesiyle güdülemek neden zordur?",
+     "soru": "",
+     "dogru": "Alt basamak karşılanmadan üst basamak güdülemez",
+     "yanlis": "Takdir belgesi hijyen faktörüdür",
+     "dogruSolda": true,
+     "tabela": "Alt basamak karşılanmadan",
+     "aciklama": "Maslow'da önce alt basamaklar karşılanmalıdır.",
+     "yanlisNeden": "Hijyen faktörü Herzberg'in kavramıdır."
+    }
+   ]
+  },
+  {
+   "id": "herzberg",
+   "ad": "Herzberg yolu",
+   "alt": "Hijyen ve güdüleyici",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "h1",
+     "olay": "Okulun kaloriferi bozuk olunca öğretmenler şikâyet etti; tamir edilince şikâyet bitti ama kimse daha çok çalışmadı.",
+     "soru": "Herzberg'e göre kalorifer hangi faktördür?",
+     "dogru": "Hijyen",
+     "yanlis": "Güdüleyici",
+     "dogruSolda": true,
+     "tabela": "Hijyen",
+     "aciklama": "Çalışma koşulları hijyendir: yokluğu doyumsuzluk, varlığı yalnız nötr.",
+     "yanlisNeden": "Güdüleyici, varlığıyla doyum ve çaba yaratır.",
+     "anlat": [
+      "**Herzberg, çift faktör kuramı.**\n\n**Hijyen (koruyucu) faktörler:** **ücret, çalışma koşulları, yönetim politikası, iş güvenliği**.\nYoksa **doyumsuzluk** yaratır; ama varlığı **güdülemez**."
+     ]
+    },
+    {
+     "id": "h2",
+     "olay": "Herzberg'e göre ücret hangi faktördür?",
+     "soru": "",
+     "dogru": "Hijyen (koruyucu)",
+     "yanlis": "Güdüleyici",
+     "dogruSolda": false,
+     "tabela": "Hijyen (koruyucu)",
+     "aciklama": "Ücret Herzberg'de güdüleyici değil, hijyen faktörüdür.",
+     "yanlisNeden": "\"Maaş artışı güdüler\" Herzberg'e göre yanlıştır."
+    },
+    {
+     "id": "h3",
+     "olay": "Öğretmenler, müdürlüğün adaletsiz izin politikasından rahatsızdı.",
+     "soru": "Herzberg'e göre hangi faktör?",
+     "dogru": "Hijyen (yönetim politikası)",
+     "yanlis": "Güdüleyici (sorumluluk)",
+     "dogruSolda": true,
+     "tabela": "Hijyen (yönetim politikası)",
+     "aciklama": "Yönetim politikası hijyen faktörüdür.",
+     "yanlisNeden": "Sorumluluk işin içinden gelen güdüleyicidir."
+    },
+    {
+     "id": "h4",
+     "olay": "Sözleşmeli öğretmen, iş güvencesi sağlanınca rahatladı ama işe daha çok sarılmadı.",
+     "soru": "Herzberg'e göre iş güvenliği hangi faktör?",
+     "dogru": "Hijyen",
+     "yanlis": "Güdüleyici",
+     "dogruSolda": false,
+     "tabela": "Hijyen",
+     "aciklama": "İş güvenliği hijyendir; doyumsuzluğu giderir, güdülemez.",
+     "yanlisNeden": "Güdüleyiciler işin kendisiyle ilgilidir."
+    },
+    {
+     "id": "h5",
+     "olay": "Öğrencisi olimpiyatta derece alan öğretmen, işine daha çok sarıldı.",
+     "soru": "Herzberg'e göre hangi faktör?",
+     "dogru": "Güdüleyici (başarı)",
+     "yanlis": "Hijyen (ücret)",
+     "dogruSolda": true,
+     "tabela": "Güdüleyici (başarı)",
+     "aciklama": "Başarı güdüleyicidir.",
+     "yanlisNeden": "Ücret hijyen faktörüdür.",
+     "anlat": [
+      "**Güdüleyiciler:** **başarı, tanınma, işin kendisi, sorumluluk, yükselme**. Varlığı **doyum** sağlar.\n\nKısa hatırla: hijyen işin **çevresinde**, güdüleyici işin **içindedir**."
+     ]
+    },
+    {
+     "id": "h6",
+     "olay": "Müdür, öğretmenin projesini ilçe toplantısında adıyla tanıttı; öğretmen çok güdülendi.",
+     "soru": "Herzberg'e göre hangi faktör?",
+     "dogru": "Güdüleyici (tanınma)",
+     "yanlis": "Hijyen (yönetim politikası)",
+     "dogruSolda": false,
+     "tabela": "Güdüleyici (tanınma)",
+     "aciklama": "Tanınma güdüleyicidir.",
+     "yanlisNeden": "Yönetim politikası hijyen faktörüdür."
+    },
+    {
+     "id": "h7",
+     "olay": "Öğretmen, ders anlatmanın kendisinden büyük zevk aldığı için çok çalıştı.",
+     "soru": "Herzberg'e göre hangi faktör?",
+     "dogru": "Güdüleyici (işin kendisi)",
+     "yanlis": "Hijyen (çalışma koşulları)",
+     "dogruSolda": true,
+     "tabela": "Güdüleyici (işin kendisi)",
+     "aciklama": "İşin kendisi güdüleyicidir.",
+     "yanlisNeden": "Çalışma koşulları hijyendir."
+    },
+    {
+     "id": "h8",
+     "olay": "Öğretmene kulüp danışmanlığı sorumluluğu verilince işine daha çok bağlandı.",
+     "soru": "Herzberg'e göre hangi faktör?",
+     "dogru": "Güdüleyici (sorumluluk)",
+     "yanlis": "Hijyen (iş güvenliği)",
+     "dogruSolda": false,
+     "tabela": "Güdüleyici (sorumluluk)",
+     "aciklama": "Sorumluluk güdüleyicidir.",
+     "yanlisNeden": "İş güvenliği hijyendir."
+    },
+    {
+     "id": "h9",
+     "olay": "Müdür yardımcılığına yükselme imkânı, öğretmeni daha çok çalışmaya yöneltti.",
+     "soru": "Herzberg'e göre hangi faktör?",
+     "dogru": "Güdüleyici (yükselme)",
+     "yanlis": "Hijyen (ücret)",
+     "dogruSolda": true,
+     "tabela": "Güdüleyici (yükselme)",
+     "aciklama": "Yükselme güdüleyicidir.",
+     "yanlisNeden": "Ücret hijyendir."
+    }
+   ]
+  },
+  {
+   "id": "erg",
+   "ad": "Alderfer, McClelland, McGregor yolu",
+   "alt": "ERG, üç ihtiyaç, X ve Y",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "a1",
+     "olay": "ERG'de \"G\" (Growth) hangi ihtiyaçtır?",
+     "soru": "",
+     "dogru": "Gelişme",
+     "yanlis": "Güvenlik",
+     "dogruSolda": false,
+     "tabela": "Gelişme",
+     "aciklama": "ERG: Varolma, İlişki, Gelişme.",
+     "yanlisNeden": "Güvenlik Maslow'un basamağıdır.",
+     "anlat": [
+      "**Alderfer, ERG:**\n• **Varolma (Existence):** temel maddi ihtiyaçlar\n• **İlişki (Relatedness):** başkalarıyla bağ\n• **Gelişme (Growth):** kişinin kendini geliştirmesi\n\n**Engellenme-gerileme:** üst ihtiyaç engellenirse kişi **alt ihtiyaca döner**. (Maslow'da geri dönüş yoktur.)"
+     ]
+    },
+    {
+     "id": "a2",
+     "olay": "Yükselme yolu kapanan öğretmen, kendini geliştirmeyi bırakıp arkadaşlık ilişkilerine yöneldi.",
+     "soru": "Alderfer'e göre bu nedir?",
+     "dogru": "Engellenme-gerileme",
+     "yanlis": "Kendini gerçekleştirme",
+     "dogruSolda": true,
+     "tabela": "Engellenme-gerileme",
+     "aciklama": "Üst ihtiyaç engellenince alta dönmek engellenme-gerilemedir.",
+     "yanlisNeden": "Kendini gerçekleştirme Maslow'un en üst basamağıdır."
+    },
+    {
+     "id": "a3",
+     "olay": "Öğretmenin barınma ve geçim ihtiyacı ERG'de hangi gruptadır?",
+     "soru": "",
+     "dogru": "Varolma (Existence)",
+     "yanlis": "İlişki (Relatedness)",
+     "dogruSolda": false,
+     "tabela": "Varolma (Existence)",
+     "aciklama": "Temel maddi ihtiyaçlar varolmadır.",
+     "yanlisNeden": "İlişki başkalarıyla bağdır."
+    },
+    {
+     "id": "a4",
+     "olay": "Öğretmenin meslektaşlarıyla dostluk ihtiyacı ERG'de hangi gruptadır?",
+     "soru": "",
+     "dogru": "İlişki (Relatedness)",
+     "yanlis": "Gelişme (Growth)",
+     "dogruSolda": true,
+     "tabela": "İlişki (Relatedness)",
+     "aciklama": "Başkalarıyla bağ ilişki ihtiyacıdır.",
+     "yanlisNeden": "Gelişme kişinin kendini geliştirmesidir."
+    },
+    {
+     "id": "a5",
+     "olay": "Öğretmen, her yıl kendine daha zor bir hedef koyup onu aşmaktan zevk aldı.",
+     "soru": "McClelland'a göre hangi ihtiyaç?",
+     "dogru": "Başarma",
+     "yanlis": "Güç",
+     "dogruSolda": false,
+     "tabela": "Başarma",
+     "aciklama": "Zor hedefi aşma isteği başarma ihtiyacıdır.",
+     "yanlisNeden": "Güç ihtiyacı başkalarını etkileme isteğidir.",
+     "anlat": [
+      "**McClelland, başarma ihtiyacı kuramı:** **öğrenilmiş** üç ihtiyaç:\n• **Başarma:** zor hedefi aşma isteği\n• **Güç:** başkalarını etkileme, yönetme isteği\n• **Bağlılık (ilişki):** sevilme, gruba bağlanma isteği"
+     ]
+    },
+    {
+     "id": "a6",
+     "olay": "Öğretmen, okulda söz sahibi olmak ve başkalarını yönlendirmek istiyor.",
+     "soru": "McClelland'a göre hangi ihtiyaç?",
+     "dogru": "Güç",
+     "yanlis": "Bağlılık",
+     "dogruSolda": true,
+     "tabela": "Güç",
+     "aciklama": "Başkalarını etkileme isteği güç ihtiyacıdır.",
+     "yanlisNeden": "Bağlılık sevilme ve kabul isteğidir."
+    },
+    {
+     "id": "a7",
+     "olay": "Öğretmen, çatışmadan kaçıyor; herkesle iyi geçinmek ve sevilmek istiyor.",
+     "soru": "McClelland'a göre hangi ihtiyaç?",
+     "dogru": "Bağlılık (ilişki)",
+     "yanlis": "Başarma",
+     "dogruSolda": false,
+     "tabela": "Bağlılık (ilişki)",
+     "aciklama": "Sevilme ve kabul isteği bağlılık ihtiyacıdır.",
+     "yanlisNeden": "Başarma zor hedefi aşma isteğidir."
+    },
+    {
+     "id": "a8",
+     "olay": "McClelland'a göre ihtiyaçlar nasıl oluşur?",
+     "soru": "",
+     "dogru": "Sonradan öğrenilir",
+     "yanlis": "Doğuştan sıralıdır",
+     "dogruSolda": true,
+     "tabela": "Sonradan öğrenilir",
+     "aciklama": "McClelland'ın ihtiyaçları öğrenilmiştir.",
+     "yanlisNeden": "Doğuştan sıralı basamaklar Maslow'un görüşüne yakındır."
+    },
+    {
+     "id": "a9",
+     "olay": "Müdür, \"Öğretmeni denetlemezsen derse geç girer\" diye her dersi kapıdan kontrol etti.",
+     "soru": "McGregor'a göre hangi varsayım?",
      "dogru": "X kuramı",
      "yanlis": "Y kuramı",
-     "dogruSolda": true,
-     "tabela": "Kapsam Kuramları",
-     "aciklama": "X kuramına göre insan çalışmayı sevmez ve sıkı denetim gerekir.",
-     "yanlisNeden": "Y kuramı insana olumlu bakar."
-    },
-    {
-     "id": "q22",
-     "olay": "Bir müdür yardımcısı, bazı öğretmenlerin zorlu hedeflere ulaşmaktan, bazılarının başkalarını etkilemekten, bazılarının ise iyi ilişkiler kurmaktan güç aldığını fark etmiştir.",
-     "soru": "Bu gözlem aşağıdaki kuramlardan hangisiyle en iyi açıklanır?",
-     "dogru": "McClelland'ın başarma ihtiyacı kuramı",
-     "yanlis": "Locke'un amaç belirleme kuramı",
      "dogruSolda": false,
-     "tabela": "Kapsam Kuramları",
-     "aciklama": "McClelland başarma, güç ve bağlılık (ilişki) ihtiyaçlarını öğrenilmiş ihtiyaçlar olarak ele alır."
-    },
-    {
-     "id": "q06",
-     "olay": "Bir öğretmen çok çalışırsa başarılı olacağına ve başarısının ödüllendirileceğine inanmaktadır; ancak verilecek ödül onun için hiçbir değer taşımamaktadır.",
-     "soru": "Vroom'un Beklenti Kuramı'na göre bu öğretmenin isteklenme düzeyiyle ilgili hangisi doğrudur?",
-     "dogru": "Oluşmaz",
-     "yanlis": "Çok yüksek olur",
-     "dogruSolda": false,
-     "tabela": "Oluşmaz",
-     "aciklama": "Vroom'da isteklenme beklenti × araçsallık × değer çarpımıdır; değer sıfırsa isteklenme de sıfırdır.",
-     "yanlisNeden": "Değer sıfırken yüksek olamaz.",
+     "tabela": "X kuramı",
+     "aciklama": "İnsanın tembel olduğu ve denetlenmesi gerektiği X kuramıdır.",
+     "yanlisNeden": "Y kuramında insan sorumluluk alır.",
      "anlat": [
-      "**Süreç Kuramları**\n\n• **Vroom – Beklenti kuramı**: Güdülenme = **beklenti** (çabanın başarı getireceği) × **araçsallık** (başarının ödül getireceği) × **valens** (ödülün değeri)\n• **Adams – Eşitlik (hakkaniyet) kuramı**: Birey kendi girdi-çıktı oranını başkalarınınkiyle **karşılaştırır**; eşitsizlik algısı güdüyü düşürür\n• **Locke – Amaç belirleme kuramı**: **Belirgin ve ulaşılması güç ama gerçekçi** amaçlar performansı artırır"
+      "**McGregor, X ve Y kuramı:**\n• **X:** insan **tembeldir**, işten kaçar, **denetlenmelidir**.\n• **Y:** insan **sorumluluk alır**, kendini yönetir."
      ]
     },
     {
-     "id": "q07",
-     "olay": "Bir öğretmen, aynı işi yapan ve aynı deneyime sahip bir meslektaşının kendisinden daha fazla ücret aldığını öğrenince derslerine daha az hazırlanmaya başlamıştır.",
-     "soru": "Öğretmenin bu davranışı aşağıdaki kuramlardan hangisiyle açıklanır?",
-     "dogru": "Eşitlik kuramı",
-     "yanlis": "Beklenti kuramı",
+     "id": "a10",
+     "olay": "Müdür, \"Öğretmenlerim işini sever, kendi kendini yönetir\" diyerek onlara serbestlik verdi.",
+     "soru": "McGregor'a göre hangi varsayım?",
+     "dogru": "Y kuramı",
+     "yanlis": "X kuramı",
      "dogruSolda": false,
-     "tabela": "Eşitlik kuramı",
-     "aciklama": "Adams'ın eşitlik kuramına göre kişi girdi/çıktı oranını başkalarıyla karşılaştırır; eşitsizlik algılarsa çabasını azaltabilir.",
-     "yanlisNeden": "Beklenti kuramı çaba-ödül-değer zinciridir."
+     "tabela": "Y kuramı",
+     "aciklama": "Sorumluluk alan ve kendini yöneten insan Y kuramıdır.",
+     "yanlisNeden": "X kuramında insan tembeldir."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Süreç Kuramları",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "surec",
+   "ad": "Süreç kuramları yolu",
+   "alt": "Vroom, Adams, Locke, Skinner",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q08",
-     "olay": "Bir okul müdürü, öğretmenlerden yıl sonuna kadar ulaşmak istedikleri hedefleri belirlemelerini istemiştir.",
-     "soru": "Locke'un Amaç Belirleme Kuramı'na göre öğretmenlerin başarısını en çok artıracak amaçlar hangisidir?",
-     "dogru": "Açık, zor ama ulaşılabilir amaçlar",
-     "yanlis": "Hiç ulaşılamayacak kadar zor amaçlar",
+     "id": "v1",
+     "olay": "Öğretmen, \"Ne kadar çalışsam da bu sınıfın başarısı artmaz\" diyor.",
+     "soru": "Vroom'a göre hangi öğe düşük?",
+     "dogru": "Beklenti",
+     "yanlis": "Valens",
      "dogruSolda": true,
-     "tabela": "Süreç Kuramları",
-     "aciklama": "Açık, zor ama ulaşılabilir ve benimsenmiş amaçlar başarıyı artırır.",
-     "yanlisNeden": "Ulaşılamayacak amaçlar güdüyü düşürür."
-    },
-    {
-     "id": "q09",
-     "olay": "Güdülenme kuramları, bireyi neyin güdülediğini açıklayan kapsam kuramları ve güdülenmenin nasıl gerçekleştiğini açıklayan süreç kuramları olarak ikiye ayrılır.",
-     "soru": "Buna göre hangisi süreç kuramlarından biridir?",
-     "dogru": "Vroom'un beklenti kuramı",
-     "yanlis": "McGregor'un X ve Y kuramı",
-     "dogruSolda": false,
-     "tabela": "Vroom'un beklenti kuramı",
-     "aciklama": "Beklenti, eşitlik ve amaç belirleme kuramları süreç kuramlarıdır; diğerleri kapsam kuramlarıdır.",
-     "yanlisNeden": "McGregor kapsam kuramları arasında sayılır."
-    },
-    {
-     "id": "q15",
-     "olay": "Bir öğretmen, okula kattığı emek ile aldığı karşılığı aynı okuldaki meslektaşlarının emek ve karşılıklarıyla kıyaslamakta; bu kıyaslamada kendini haksızlığa uğramış hissettiğinde çabasını azaltmaktadır.",
-     "soru": "Bu durum aşağıdaki kuramlardan hangisiyle açıklanır?",
-     "dogru": "Adams'ın eşitlik kuramı",
-     "yanlis": "Vroom'un beklenti kuramı",
-     "dogruSolda": false,
-     "tabela": "Adams'ın eşitlik kuramı",
-     "aciklama": "Vroom çaba-ödül beklentisine bakar; başkalarıyla karşılaştırma Adams'ın eşitlik kuramıdır.",
-     "yanlisNeden": "Benzer süreç kuramı: Vroom çaba-ödül beklentisine bakar ama karşılaştırma yoktur."
-    },
-    {
-     "id": "q16",
-     "olay": "Hangisi, güdülenmenin nasıl gerçekleştiğini açıklayan süreç kuramlarından biridir?",
-     "soru": "",
-     "dogru": "Vroom'un beklenti kuramı",
-     "yanlis": "Alderfer'in ERG kuramı",
-     "dogruSolda": true,
-     "tabela": "Vroom'un beklenti kuramı",
-     "aciklama": "Maslow, Herzberg, McClelland ve Alderfer \"ne güdüler\" sorusunu yanıtlayan kapsam kuramlarıdır; Vroom süreç kuramıdır.",
-     "yanlisNeden": "Sınıf karıştırıldı: Alderfer kapsam kuramıdır; \"gerileme\" süreci anlattığı için süreç sanılır."
-    },
-    {
-     "id": "q19",
-     "olay": "Bir öğretmen, kendisiyle aynı işi yapan meslektaşının daha az çalışıp daha çok takdir gördüğünü düşündüğü için çalışma isteğini kaybediyor.",
-     "soru": "Bu durumu en iyi açıklayan kuram hangisidir?",
-     "dogru": "Adams'ın eşitlik kuramı",
-     "yanlis": "Vroom'un beklenti kuramı",
-     "dogruSolda": false,
-     "tabela": "Adams'ın eşitlik kuramı",
-     "aciklama": "Kendi girdi-çıktı oranını başkasınınkiyle karşılaştırmak Adams'ın eşitlik kuramıdır."
-    },
-    {
-     "id": "q20",
-     "olay": "I. Maslow\nII. Herzberg\nIII. Vroom\nIV. Alderfer",
-     "soru": "Yukarıdaki kuramcılardan hangilerinin kuramları güdülenmenin kapsam kuramları arasında yer alır?",
-     "dogru": "I, II ve IV",
-     "yanlis": "I, III ve IV",
-     "dogruSolda": true,
-     "tabela": "Süreç Kuramları",
-     "aciklama": "Vroom süreç kuramcısıdır. Kapsam kuramları Maslow, Herzberg, Alderfer, McClelland; süreç kuramları Vroom, Adams, Locke."
-    },
-    {
-     "id": "q23",
-     "olay": "Bir okul müdürü, öğretmenlerle birlikte \"dönem sonunda okuma düzeyi düşük öğrenci sayısını yarıya indirmek\" gibi belirgin, güç ama gerçekçi hedefler koyarak çalışma isteğini artırmayı amaçlamaktadır.",
-     "soru": "Müdürün yaklaşımı aşağıdaki kuramlardan hangisine dayanır?",
-     "dogru": "Locke'un amaç belirleme kuramı",
-     "yanlis": "Herzberg'in çift etmen kuramı",
-     "dogruSolda": true,
-     "tabela": "Süreç Kuramları",
-     "aciklama": "Locke'a göre belirgin, güç ama gerçekçi amaçlar güdülenmeyi artırır. Locke süreç kuramlarındandır."
-    },
-    {
-     "id": "q14",
-     "olay": "Bir okulda öğretmenlerin ek ders ücretleri artırılmış; bu düzenleme öğretmenlerin şikâyetlerini azaltmış ancak onları işe daha istekli hâle getirmemiştir.",
-     "soru": "Herzberg'e göre bu durum, ücretin hangisi arasında yer almasıyla açıklanır?",
-     "dogru": "Hijyen (koruyucu) faktörler",
-     "yanlis": "Hem güdüleyici hem hijyen faktörler",
-     "dogruSolda": true,
-     "tabela": "Hijyen (koruyucu) faktörler",
-     "aciklama": "Ücret güdüleyici sanılır; Herzberg'e göre ücret hijyen faktörüdür, eksikliği doyumsuzluk yaratır.",
-     "yanlisNeden": "Kararsızlık şıkkı: Herzberg ücreti açıkça hijyen faktörüne koyar.",
+     "tabela": "Beklenti",
+     "aciklama": "Çabanın başarı getireceğine inanç beklentidir.",
+     "yanlisNeden": "Valens ödülün değeridir.",
      "anlat": [
-      "**Süreç Kuramları**\n\n• **Skinner – Pekiştirme**: Pekiştirilen davranışlar tekrarlanır\n**Herzberg tuzağı** **Ücret** Herzberg'de **güdüleyici değil, hijyen** faktörüdür. \"Maaş artışı öğretmeni güdüler\" diyen şık Herzberg'e göre yanlıştır."
+      "**Vroom, beklenti kuramı:**\n**Güdülenme = beklenti × araçsallık × valens**\n• **Beklenti:** çabanın başarı getireceğine inanç\n• **Araçsallık:** başarının ödül getireceğine inanç\n• **Valens:** ödülün kişi için değeri\n\nBiri sıfırsa güdülenme de sıfırdır."
      ]
+    },
+    {
+     "id": "v2",
+     "olay": "Öğretmen, \"Başarılı olsam da kimse bunu ödüllendirmez\" diyor.",
+     "soru": "Vroom'a göre hangi öğe düşük?",
+     "dogru": "Araçsallık",
+     "yanlis": "Beklenti",
+     "dogruSolda": false,
+     "tabela": "Araçsallık",
+     "aciklama": "Başarının ödül getireceğine inanç araçsallıktır.",
+     "yanlisNeden": "Beklenti çaba ile başarı arasındaki bağdır."
+    },
+    {
+     "id": "v3",
+     "olay": "Öğretmen, verilecek ödülün (plaket) kendisi için hiçbir anlam taşımadığını söyledi.",
+     "soru": "Vroom'a göre hangi öğe düşük?",
+     "dogru": "Valens",
+     "yanlis": "Araçsallık",
+     "dogruSolda": true,
+     "tabela": "Valens",
+     "aciklama": "Ödülün kişi için değeri valenstir.",
+     "yanlisNeden": "Araçsallık ödülün gelip gelmeyeceğidir."
+    },
+    {
+     "id": "v4",
+     "olay": "Öğretmen, kendisiyle aynı işi yapan meslektaşının daha çok ek ders aldığını görünce isteksizleşti.",
+     "soru": "Hangi kuram?",
+     "dogru": "Adams (eşitlik)",
+     "yanlis": "Vroom (beklenti)",
+     "dogruSolda": false,
+     "tabela": "Adams (eşitlik)",
+     "aciklama": "Kendini başkasıyla karşılaştırıp eşitsizlik algılamak Adams'ın kuramıdır.",
+     "yanlisNeden": "Vroom çaba-başarı-ödül hesabıdır.",
+     "anlat": [
+      "**Adams, eşitlik (hakkaniyet):** birey kendi **girdi-çıktı oranını** başkalarınınkiyle **karşılaştırır**; eşitsizlik algısı güdüyü düşürür.\n\n**Locke, amaç belirleme:** **belirgin ve ulaşılması güç ama gerçekçi** amaçlar performansı artırır.\n\n**Skinner, pekiştirme:** **pekiştirilen davranış tekrarlanır.**"
+     ]
+    },
+    {
+     "id": "v5",
+     "olay": "Müdür, \"Bu yıl okuma ortalamasını yüzde on beş artıracağız\" diye açık ve zorlu bir hedef koydu.",
+     "soru": "Hangi kuram?",
+     "dogru": "Locke (amaç belirleme)",
+     "yanlis": "Skinner (pekiştirme)",
+     "dogruSolda": true,
+     "tabela": "Locke (amaç belirleme)",
+     "aciklama": "Belirgin, zor ama gerçekçi amaç Locke'un kuramıdır.",
+     "yanlisNeden": "Skinner davranışın ödülle tekrarlanmasıdır."
+    },
+    {
+     "id": "v6",
+     "olay": "Müdür, zamanında rapor veren öğretmeni her seferinde övdü; öğretmen hep zamanında verdi.",
+     "soru": "Hangi kuram?",
+     "dogru": "Skinner (pekiştirme)",
+     "yanlis": "Adams (eşitlik)",
+     "dogruSolda": false,
+     "tabela": "Skinner (pekiştirme)",
+     "aciklama": "Pekiştirilen davranış tekrarlanır.",
+     "yanlisNeden": "Adams karşılaştırma ve hakkaniyettir."
+    },
+    {
+     "id": "v7",
+     "olay": "Locke'a göre performansı en çok hangi amaç artırır?",
+     "soru": "",
+     "dogru": "Belirgin, zor ama gerçekçi",
+     "yanlis": "Belirsiz ve kolay",
+     "dogruSolda": true,
+     "tabela": "Belirgin, zor ama gerçekçi",
+     "aciklama": "Belirgin ve zorlu ama ulaşılabilir amaç performansı artırır.",
+     "yanlisNeden": "\"Elinden geleni yap\" gibi belirsiz amaç az etkilidir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Motivasyonun tanımına en uygun olan hangisidir?",
+   "soru": "",
+   "dogru": "Davranışı başlatan ve sürdüren güç",
+   "yanlis": "Davranışı yalnız cezalandıran güç",
+   "dogruSolda": false,
+   "tabela": "Davranışı başlatan",
+   "aciklama": "Motivasyon davranışı amaca iten ve sürdüren güçtür.",
+   "yanlisNeden": "Ceza motivasyonun tanımı değildir."
+  },
+  {
+   "id": "e2",
+   "olay": "Maslow'un basamaklarında en üstte hangisi vardır?",
+   "soru": "",
+   "dogru": "Kendini gerçekleştirme",
+   "yanlis": "Saygınlık",
+   "dogruSolda": true,
+   "tabela": "Kendini gerçekleştirme",
+   "aciklama": "En üst basamak kendini gerçekleştirmedir.",
+   "yanlisNeden": "Saygınlık dördüncü basamaktır."
+  },
+  {
+   "id": "e3",
+   "olay": "Maslow'da ait olmanın hemen üstündeki basamak hangisidir?",
+   "soru": "",
+   "dogru": "Saygınlık",
+   "yanlis": "Güvenlik",
+   "dogruSolda": false,
+   "tabela": "Saygınlık",
+   "aciklama": "Sıra: fizyolojik, güvenlik, ait olma, saygınlık, kendini gerçekleştirme.",
+   "yanlisNeden": "Güvenlik ait olmanın altındadır."
+  },
+  {
+   "id": "e4",
+   "olay": "Okul bahçesinde kavga olacağından korkan öğrenci teneffüse çıkmak istemedi.",
+   "soru": "Maslow'un hangi basamağı?",
+   "dogru": "Güvenlik",
+   "yanlis": "Fizyolojik",
+   "dogruSolda": true,
+   "tabela": "Güvenlik",
+   "aciklama": "Tehlikeden korunma güvenlik ihtiyacıdır.",
+   "yanlisNeden": "Fizyolojik ihtiyaç yeme, içme, uykudur."
+  },
+  {
+   "id": "e5",
+   "olay": "Uykusuz gelen öğrencinin dikkat sorunu Maslow'da hangi basamakla ilgilidir?",
+   "soru": "",
+   "dogru": "Fizyolojik",
+   "yanlis": "Ait olma",
+   "dogruSolda": false,
+   "tabela": "Fizyolojik",
+   "aciklama": "Uyku fizyolojik ihtiyaçtır.",
+   "yanlisNeden": "Ait olma gruba kabul edilmektir."
+  },
+  {
+   "id": "e6",
+   "olay": "Öğrenci, sınıfta kimsenin onu oyuna almamasından mutsuz.",
+   "soru": "Maslow'un hangi basamağı?",
+   "dogru": "Ait olma",
+   "yanlis": "Saygınlık",
+   "dogruSolda": true,
+   "tabela": "Ait olma",
+   "aciklama": "Gruba kabul ait olma ihtiyacıdır.",
+   "yanlisNeden": "Saygınlık takdir görmektir."
+  },
+  {
+   "id": "e7",
+   "olay": "Öğretmen, \"Okulda sözüme değer verilsin, unvanım bilinsin\" istiyor.",
+   "soru": "Maslow'un hangi basamağı?",
+   "dogru": "Saygınlık",
+   "yanlis": "Kendini gerçekleştirme",
+   "dogruSolda": false,
+   "tabela": "Saygınlık",
+   "aciklama": "Statü ve takdir saygınlıktır.",
+   "yanlisNeden": "Kendini gerçekleştirme potansiyelini kullanmaktır."
+  },
+  {
+   "id": "e8",
+   "olay": "Emekli öğretmen, yıllardır hayalini kurduğu kitabı yazarak potansiyelini tamamladı.",
+   "soru": "Maslow'un hangi basamağı?",
+   "dogru": "Kendini gerçekleştirme",
+   "yanlis": "Ait olma",
+   "dogruSolda": true,
+   "tabela": "Kendini gerçekleştirme",
+   "aciklama": "Potansiyeli sonuna dek kullanmak kendini gerçekleştirmedir.",
+   "yanlisNeden": "Ait olma kabul görmektir."
+  },
+  {
+   "id": "e9",
+   "olay": "Müdür, maaş zammının öğretmenleri güdüleyeceğini söyledi.",
+   "soru": "Herzberg'e göre bu görüş nasıl?",
+   "dogru": "Yanlış: ücret hijyendir",
+   "yanlis": "Doğru: ücret güdüleyicidir",
+   "dogruSolda": false,
+   "tabela": "Yanlış: ücret hijyendir",
+   "aciklama": "Herzberg'de ücret hijyen faktörüdür; güdülemez, yokluğu doyumsuzluk yaratır.",
+   "yanlisNeden": "Herzberg tuzağı: ücret güdüleyici değildir."
+  },
+  {
+   "id": "e10",
+   "olay": "Herzberg'e göre hijyen faktörü yoksa ne olur?",
+   "soru": "",
+   "dogru": "Doyumsuzluk",
+   "yanlis": "Doyum",
+   "dogruSolda": false,
+   "tabela": "Doyumsuzluk",
+   "aciklama": "Hijyen eksikse doyumsuzluk olur.",
+   "yanlisNeden": "Doyumu güdüleyiciler sağlar."
+  },
+  {
+   "id": "e11",
+   "olay": "Herzberg'e göre güdüleyiciler varsa ne olur?",
+   "soru": "",
+   "dogru": "Doyum",
+   "yanlis": "Yalnız doyumsuzluk giderilir",
+   "dogruSolda": true,
+   "tabela": "Doyum",
+   "aciklama": "Güdüleyiciler doyum sağlar.",
+   "yanlisNeden": "Doyumsuzluğu gidermek hijyenin işidir."
+  },
+  {
+   "id": "e12",
+   "olay": "Herzberg'in hijyen faktörlerinde hangisi yoktur?",
+   "soru": "",
+   "dogru": "Tanınma",
+   "yanlis": "Çalışma koşulları",
+   "dogruSolda": false,
+   "tabela": "Tanınma",
+   "aciklama": "Tanınma güdüleyicidir.",
+   "yanlisNeden": "Çalışma koşulları hijyendir."
+  },
+  {
+   "id": "e13",
+   "olay": "Herzberg'in güdüleyicilerinde hangisi yoktur?",
+   "soru": "",
+   "dogru": "İş güvenliği",
+   "yanlis": "Sorumluluk",
+   "dogruSolda": true,
+   "tabela": "İş güvenliği",
+   "aciklama": "İş güvenliği hijyendir.",
+   "yanlisNeden": "Sorumluluk güdüleyicidir."
+  },
+  {
+   "id": "e14",
+   "olay": "Öğretmenler odasının klimalı olması Herzberg'e göre hangi faktördür?",
+   "soru": "",
+   "dogru": "Hijyen (çalışma koşulları)",
+   "yanlis": "Güdüleyici (işin kendisi)",
+   "dogruSolda": false,
+   "tabela": "Hijyen (çalışma koşulları)",
+   "aciklama": "Fiziksel ortam hijyendir.",
+   "yanlisNeden": "İşin kendisi ders anlatmanın zevkidir."
+  },
+  {
+   "id": "e15",
+   "olay": "Öğretmen, öğrencilerin başarısını görünce mesleğine daha çok bağlandı.",
+   "soru": "Herzberg'e göre hangi faktör?",
+   "dogru": "Güdüleyici (başarı)",
+   "yanlis": "Hijyen (iş güvenliği)",
+   "dogruSolda": true,
+   "tabela": "Güdüleyici (başarı)",
+   "aciklama": "Başarı güdüleyicidir.",
+   "yanlisNeden": "İş güvenliği hijyendir."
+  },
+  {
+   "id": "e16",
+   "olay": "ERG kuramı kimindir?",
+   "soru": "",
+   "dogru": "Alderfer",
+   "yanlis": "McClelland",
+   "dogruSolda": false,
+   "tabela": "Alderfer",
+   "aciklama": "ERG Alderfer'indir.",
+   "yanlisNeden": "McClelland başarma ihtiyacı kuramıdır."
+  },
+  {
+   "id": "e17",
+   "olay": "Alderfer'i Maslow'dan ayıran özellik hangisidir?",
+   "soru": "",
+   "dogru": "Engellenince alt ihtiyaca dönüş",
+   "yanlis": "Beş basamak olması",
+   "dogruSolda": true,
+   "tabela": "Engellenince alt ihtiyaca",
+   "aciklama": "Alderfer'de engellenme-gerileme vardır.",
+   "yanlisNeden": "Beş basamak Maslow'undur; ERG üç gruptur."
+  },
+  {
+   "id": "e18",
+   "olay": "Öğretmenin yeni beceriler kazanma isteği ERG'de hangi gruptadır?",
+   "soru": "",
+   "dogru": "Gelişme",
+   "yanlis": "Varolma",
+   "dogruSolda": false,
+   "tabela": "Gelişme",
+   "aciklama": "Kendini geliştirmek gelişme ihtiyacıdır.",
+   "yanlisNeden": "Varolma temel maddi ihtiyaçtır."
+  },
+  {
+   "id": "e19",
+   "olay": "ERG'de \"R\" (Relatedness) hangi ihtiyaçtır?",
+   "soru": "",
+   "dogru": "İlişki",
+   "yanlis": "Rekabet",
+   "dogruSolda": true,
+   "tabela": "İlişki",
+   "aciklama": "Relatedness ilişki demektir.",
+   "yanlisNeden": "Rekabet ERG'de yoktur."
+  },
+  {
+   "id": "e20",
+   "olay": "ERG'de \"E\" (Existence) hangi ihtiyaçtır?",
+   "soru": "",
+   "dogru": "Varolma",
+   "yanlis": "Eşitlik",
+   "dogruSolda": true,
+   "tabela": "Varolma",
+   "aciklama": "Existence varolmadır.",
+   "yanlisNeden": "Eşitlik Adams'ın kuramıdır."
+  },
+  {
+   "id": "e21",
+   "olay": "Bir öğretmen hep kendi kendine daha zor sınav hazırlayıp öğrencilerini zirveye taşımak istiyor.",
+   "soru": "McClelland'a göre hangi ihtiyaç?",
+   "dogru": "Başarma",
+   "yanlis": "Bağlılık",
+   "dogruSolda": false,
+   "tabela": "Başarma",
+   "aciklama": "Zorlu hedefi aşmak başarma ihtiyacıdır.",
+   "yanlisNeden": "Bağlılık sevilme isteğidir."
+  },
+  {
+   "id": "e22",
+   "olay": "Müdür yardımcısı, okulun kararlarında belirleyici olmak ve öğretmenleri yönlendirmek istiyor.",
+   "soru": "McClelland'a göre hangi ihtiyaç?",
+   "dogru": "Güç",
+   "yanlis": "Başarma",
+   "dogruSolda": true,
+   "tabela": "Güç",
+   "aciklama": "Başkalarını etkileme isteği güç ihtiyacıdır.",
+   "yanlisNeden": "Başarma zor hedefi aşmaktır."
+  },
+  {
+   "id": "e23",
+   "olay": "Öğretmen, kimseyi kırmamak için kendi fikrini söylemekten kaçınıyor.",
+   "soru": "McClelland'a göre hangi ihtiyaç ağır basıyor?",
+   "dogru": "Bağlılık",
+   "yanlis": "Güç",
+   "dogruSolda": false,
+   "tabela": "Bağlılık",
+   "aciklama": "Sevilme ve kabul isteği bağlılıktır.",
+   "yanlisNeden": "Güç ihtiyacı etkileme isteğidir."
+  },
+  {
+   "id": "e24",
+   "olay": "McClelland'ın üç ihtiyacı hangisidir?",
+   "soru": "",
+   "dogru": "Başarma, güç, bağlılık",
+   "yanlis": "Varolma, ilişki, gelişme",
+   "dogruSolda": true,
+   "tabela": "Başarma, güç, bağlılık",
+   "aciklama": "McClelland: başarma, güç, bağlılık.",
+   "yanlisNeden": "Varolma, ilişki, gelişme Alderfer'in ERG'sidir."
+  },
+  {
+   "id": "e25",
+   "olay": "Müdür, öğretmenlerin her işini imzayla ve sık denetimle takip etti; \"Bırakırsan çalışmazlar\" dedi.",
+   "soru": "McGregor'a göre hangi kuram?",
+   "dogru": "X",
+   "yanlis": "Y",
+   "dogruSolda": false,
+   "tabela": "X",
+   "aciklama": "Tembel insan ve sıkı denetim X kuramıdır.",
+   "yanlisNeden": "Y kuramında insan kendini yönetir."
+  },
+  {
+   "id": "e26",
+   "olay": "Müdür, öğretmenlere hedef verip yöntemi onlara bıraktı.",
+   "soru": "McGregor'a göre hangi kuram?",
+   "dogru": "Y",
+   "yanlis": "X",
+   "dogruSolda": true,
+   "tabela": "Y",
+   "aciklama": "Kendini yöneten, sorumluluk alan insan Y kuramıdır.",
+   "yanlisNeden": "X kuramında insan denetlenmelidir."
+  },
+  {
+   "id": "e27",
+   "olay": "X ve Y kuramı kimindir?",
+   "soru": "",
+   "dogru": "McGregor",
+   "yanlis": "Herzberg",
+   "dogruSolda": false,
+   "tabela": "McGregor",
+   "aciklama": "X ve Y kuramı McGregor'ındır.",
+   "yanlisNeden": "Herzberg çift faktör kuramıdır."
+  },
+  {
+   "id": "e28",
+   "olay": "Vroom'un formülü hangisidir?",
+   "soru": "",
+   "dogru": "Beklenti × araçsallık × valens",
+   "yanlis": "Girdi ÷ çıktı",
+   "dogruSolda": true,
+   "tabela": "Beklenti × araçsallık ×",
+   "aciklama": "Vroom: beklenti × araçsallık × valens.",
+   "yanlisNeden": "Girdi-çıktı oranı Adams'ın karşılaştırmasıdır."
+  },
+  {
+   "id": "e29",
+   "olay": "Öğretmen, çalışırsa başarılı olacağına, başarırsa ödül alacağına inanıyor ve ödülü de çok istiyor.",
+   "soru": "Vroom'a göre güdülenme nasıl?",
+   "dogru": "Yüksek",
+   "yanlis": "Düşük",
+   "dogruSolda": false,
+   "tabela": "Yüksek",
+   "aciklama": "Üç öğe de yüksekse güdülenme yüksektir.",
+   "yanlisNeden": "Öğelerden biri sıfır olsaydı güdülenme düşerdi."
+  },
+  {
+   "id": "e30",
+   "olay": "\"Ödül olarak verilen gezi bana hiç çekici gelmiyor.\"",
+   "soru": "Vroom'a göre hangi öğe?",
+   "dogru": "Valens",
+   "yanlis": "Beklenti",
+   "dogruSolda": false,
+   "tabela": "Valens",
+   "aciklama": "Ödülün kişi için değeri valenstir.",
+   "yanlisNeden": "Beklenti çabanın başarı getireceği inancıdır."
+  },
+  {
+   "id": "e31",
+   "olay": "\"Çalışırsam başarırım ama başarıyı kimse görmez, ödül de yok.\"",
+   "soru": "Vroom'a göre hangi öğe düşük?",
+   "dogru": "Araçsallık",
+   "yanlis": "Valens",
+   "dogruSolda": true,
+   "tabela": "Araçsallık",
+   "aciklama": "Başarının ödüle dönüşeceği inanç araçsallıktır.",
+   "yanlisNeden": "Valens ödülün değeridir."
+  },
+  {
+   "id": "e32",
+   "olay": "Öğretmen, \"Benim kadar çalışmayan meslektaşım benimle aynı ödülü aldı\" diyerek kırıldı.",
+   "soru": "Hangi kuram?",
+   "dogru": "Adams (eşitlik)",
+   "yanlis": "Locke (amaç)",
+   "dogruSolda": false,
+   "tabela": "Adams (eşitlik)",
+   "aciklama": "Başkasıyla karşılaştırıp hakkaniyetsizlik algısı Adams'ın kuramıdır.",
+   "yanlisNeden": "Locke amaç belirlemedir."
+  },
+  {
+   "id": "e33",
+   "olay": "Adams'a göre birey neyi karşılaştırır?",
+   "soru": "",
+   "dogru": "Kendi girdi-çıktı oranını başkalarınınkiyle",
+   "yanlis": "Kendi ihtiyaç basamaklarını",
+   "dogruSolda": true,
+   "tabela": "Kendi girdi-çıktı oranını",
+   "aciklama": "Adams'ta karşılaştırma girdi-çıktı oranıyladır.",
+   "yanlisNeden": "İhtiyaç basamakları Maslow'undur."
+  },
+  {
+   "id": "e34",
+   "olay": "Müdür, öğretmene \"Elinden geleni yap\" demek yerine \"Ay sonuna kadar 20 öğrenciyle okuma projesi bitir\" dedi.",
+   "soru": "Hangi kuram?",
+   "dogru": "Locke (amaç belirleme)",
+   "yanlis": "Vroom (beklenti)",
+   "dogruSolda": false,
+   "tabela": "Locke (amaç belirleme)",
+   "aciklama": "Belirgin ve ölçülebilir amaç Locke'un kuramıdır.",
+   "yanlisNeden": "Vroom çaba-başarı-ödül inancıdır."
+  },
+  {
+   "id": "e35",
+   "olay": "Öğrenci, ödevini her yaptığında yıldız aldı; ödev yapma alışkanlığı arttı.",
+   "soru": "Hangi kuram?",
+   "dogru": "Skinner (pekiştirme)",
+   "yanlis": "Maslow (ihtiyaçlar)",
+   "dogruSolda": true,
+   "tabela": "Skinner (pekiştirme)",
+   "aciklama": "Pekiştirilen davranış tekrarlanır.",
+   "yanlisNeden": "Maslow ihtiyaç basamaklarıdır."
+  },
+  {
+   "id": "e36",
+   "olay": "Skinner'a göre davranışın tekrarlanmasını ne sağlar?",
+   "soru": "",
+   "dogru": "Pekiştirme",
+   "yanlis": "Karşılaştırma",
+   "dogruSolda": false,
+   "tabela": "Pekiştirme",
+   "aciklama": "Pekiştirilen davranış tekrarlanır.",
+   "yanlisNeden": "Karşılaştırma Adams'ın kuramıdır."
+  },
+  {
+   "id": "e37",
+   "olay": "Bir müdür, öğretmenin terfi hedefi için önündeki tek tek adımları onunla birlikte belirledi ve her adımı ölçülebilir yaptı.",
+   "soru": "Hangi kurama en yakın?",
+   "dogru": "Locke (amaç belirleme)",
+   "yanlis": "Herzberg (çift faktör)",
+   "dogruSolda": true,
+   "tabela": "Locke (amaç belirleme)",
+   "aciklama": "Belirgin ve ölçülebilir amaçlar Locke'un kuramıdır.",
+   "yanlisNeden": "Herzberg hijyen ve güdüleyici faktörleri anlatır."
+  }
+ ]
 }

@@ -1,321 +1,645 @@
 {
  "konu": "eb-b15",
  "ad": "Okul Güvenliği ve Kriz Yönetimi",
- "alt": "13 anlatım, 24 çatal.",
+ "alt": "Kriz, Mitroff'un beş aşaması, okul güvenliği, okul sağlığı, sertifikalar, Heimlich.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Kriz Kavramı",
-   "alt": "Kriz Yönetiminin Aşamaları (Mitroff)",
+   "id": "kisa",
+   "ad": "Kısa yol: kriz nedir?",
+   "alt": "Beklenmedik, zaman baskılı, hızlı karar",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q05",
-     "olay": "Bir okulda gece meydana gelen yangın, okulun eğitim-öğretim faaliyetlerini sürdürmesini tehlikeye atmış ve okul yönetimini kısa sürede önemli kararlar almak zorunda bırakmıştır.",
-     "soru": "Hangisi krizin özelliklerinden biri değildir?",
+     "id": "k1",
+     "olay": "Hangisi krizin özelliği değildir?",
+     "soru": "",
      "dogru": "Önceden planlanmış olması",
-     "yanlis": "Beklenmedik olması",
-     "dogruSolda": true,
+     "yanlis": "Zaman baskısı yaratması",
+     "dogruSolda": false,
      "tabela": "Önceden planlanmış olması",
-     "aciklama": "Kriz beklenmedik, zaman baskılı ve hızlı karar gerektiren bir durumdur; önceden planlanmış olay kriz sayılmaz.",
-     "yanlisNeden": "Doğru bilgi: Kriz beklenmediktir.",
+     "aciklama": "Kriz beklenmediktir.",
+     "yanlisNeden": "Zaman baskısı krizin temel özelliğidir.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Kriz yönetimi, işaretleri erken görmek, hazırlıklı olmak, zararı sınırlamak, iyileşmek ve ders çıkarmaktır.",
-      "**Kriz Kavramı**\n\n**Kriz**, örgütün temel değerlerini ve varlığını tehdit eden, **beklenmedik**, **zaman baskısı** yaratan ve **hızlı karar** gerektiren durumdur. Okulda kriz; deprem, yangın, salgın hastalık, şiddet olayı, kaza, ölüm, sosyal medya kaynaklı itibar krizi gibi durumlarla ortaya çıkabilir."
+      "**Kriz:** örgütün temel değerlerini ve varlığını tehdit eden, **beklenmedik**, **zaman baskısı** yaratan ve **hızlı karar** gerektiren durumdur.\n\nOkulda kriz: deprem, yangın, salgın, şiddet olayı, kaza, ölüm, sosyal medya kaynaklı itibar krizi."
      ]
     },
     {
-     "id": "q02",
-     "olay": "Bir okul müdürü, Mitroff'un kriz yönetimi modelini okulunda uygulamaya karar vermiştir.",
-     "soru": "Bu modele göre kriz yönetiminin ilk aşaması hangisidir?",
-     "dogru": "Sinyal algılama",
-     "yanlis": "Hazırlık ve önleme",
-     "dogruSolda": false,
-     "tabela": "Sinyal algılama",
-     "aciklama": "Hazırlık ilk adım sanılır. Önce erken uyarı işaretleri fark edilir: sinyal algılama.",
-     "yanlisNeden": "Sıra kaydırıldı: Hazırlık ve önleme ikinci aşamadır; en çok düşülen şık budur.",
-     "anlat": [
-      "**Kriz Yönetiminin Aşamaları (Mitroff)**\n\n• **1. Sinyal algılama**: Krizin erken uyarı işaretlerini fark etme (devamsızlık artışı, akran zorbalığı şikâyetleri)\n• **2. Hazırlık ve önleme**: Acil durum planları, tatbikatlar, ekiplerin oluşturulması\n• **3. Zararı sınırlama (kontrol)**: Kriz anında müdahale, tahliye, ilk yardım, iletişim\n• **4. İyileşme**: Normale dönüş, psikososyal destek, eğitimin sürdürülmesi\n• **5. Öğrenme**: Yaşanandan ders çıkarma ve planları güncelleme"
-     ]
-    },
+     "id": "k2",
+     "olay": "Okul hakkında yanlış bir haber sosyal medyada yayıldı, veliler paniğe kapıldı.",
+     "soru": "Bu bir kriz midir?",
+     "dogru": "Evet, itibar krizi",
+     "yanlis": "Hayır, kriz yalnız doğal afettir",
+     "dogruSolda": true,
+     "tabela": "Evet, itibar krizi",
+     "aciklama": "Sosyal medya kaynaklı itibar krizi de krizdir.",
+     "yanlisNeden": "Kriz yalnız deprem ve yangın değildir."
+    }
+   ]
+  },
+  {
+   "id": "mitroff",
+   "ad": "Mitroff yolu",
+   "alt": "Beş aşama",
+   "varis": "Okul",
+   "duraklar": [
     {
-     "id": "q03",
-     "olay": "Bir okulda yaşanan su baskınından sonra okul yönetimi, yaşananları değerlendirmek için toplantı yapmış; tespit edilen eksikliklerden ders çıkararak okulun acil durum planını güncellemiştir.",
-     "soru": "Mitroff'a göre bu çalışma kriz yönetiminin aşağıdaki aşamalarından hangisidir?",
-     "dogru": "Öğrenme",
-     "yanlis": "İyileşme",
-     "dogruSolda": false,
-     "tabela": "Öğrenme",
-     "aciklama": "İyileşme normale dönüştür; yaşanandan ders çıkarıp planı güncellemek öğrenme aşamasıdır.",
-     "yanlisNeden": "Komşu aşama: İyileşme normale dönüştür."
-    },
-    {
-     "id": "q09",
-     "olay": "Bir okul müdürü, son aylarda devamsızlığın arttığını ve akran zorbalığı şikâyetlerinin sıklaştığını fark etmiş; bu durumun büyük bir soruna dönüşmemesi için önlemler almaya başlamıştır.",
-     "soru": "Müdürün bu çalışması Mitroff'un kriz yönetimi aşamalarından hangisine örnektir?",
+     "id": "m1",
+     "olay": "Müdür, bir sınıfta zorbalık şikâyetlerinin arttığını fark edip konuyu gündeme aldı.",
+     "soru": "Mitroff'a göre hangi aşama?",
      "dogru": "Sinyal algılama",
      "yanlis": "Zararı sınırlama",
-     "dogruSolda": true,
+     "dogruSolda": false,
      "tabela": "Sinyal algılama",
-     "aciklama": "Önlem alındığı için müdahale aşaması sanılır. Erken uyarı işaretlerini fark etmek sinyal algılamadır.",
-     "yanlisNeden": "Aşama kaydırıldı: Zararı sınırlama kriz anındadır."
+     "aciklama": "Erken uyarı işaretini fark etmek sinyal algılamadır.",
+     "yanlisNeden": "Zararı sınırlama kriz anındaki müdahaledir.",
+     "anlat": [
+      "**Kriz yönetiminin aşamaları (Mitroff):**\n• **1. Sinyal algılama:** erken uyarı işaretlerini fark etmek (devamsızlık artışı, zorbalık şikâyetleri)\n• **2. Hazırlık ve önleme:** acil durum planı, tatbikat, ekipler\n• **3. Zararı sınırlama (kontrol):** kriz anında müdahale, tahliye, ilk yardım, iletişim\n• **4. İyileşme:** normale dönüş, psikososyal destek, eğitimin sürdürülmesi\n• **5. Öğrenme:** yaşanandan ders çıkarmak, planları güncellemek"
+     ]
     },
     {
-     "id": "q10",
-     "olay": "Bir okulda deprem sırasında öğrenciler güvenli bir şekilde tahliye edilmiş, yaralananlara ilk yardım yapılmış ve velilerle iletişim kurulmuştur.",
-     "soru": "Mitroff'a göre bu çalışmalar kriz yönetiminin aşağıdaki aşamalarından hangisidir?",
+     "id": "m2",
+     "olay": "Okulda acil durum planı yazıldı, ekipler kuruldu, tatbikat yapıldı.",
+     "soru": "Mitroff'a göre hangi aşama?",
+     "dogru": "Hazırlık ve önleme",
+     "yanlis": "İyileşme",
+     "dogruSolda": true,
+     "tabela": "Hazırlık ve önleme",
+     "aciklama": "Plan, ekip ve tatbikat hazırlık ve önlemedir.",
+     "yanlisNeden": "İyileşme krizden sonradır."
+    },
+    {
+     "id": "m3",
+     "olay": "Yangın sırasında öğrenciler tahliye edildi, yaralılara ilk yardım yapıldı.",
+     "soru": "Mitroff'a göre hangi aşama?",
      "dogru": "Zararı sınırlama (kontrol)",
-     "yanlis": "Hazırlık ve önleme",
+     "yanlis": "Öğrenme",
      "dogruSolda": false,
      "tabela": "Zararı sınırlama (kontrol)",
-     "aciklama": "Tatbikat ile gerçek tahliye karıştırılır. Tatbikat hazırlık aşamasıdır; kriz anındaki tahliye ve ilk yardım zararı sınırlamadır.",
-     "yanlisNeden": "Tatbikat tuzağı: Tatbikat hazırlıktır, gerçek müdahale değildir."
+     "aciklama": "Kriz anındaki müdahale zararı sınırlamadır.",
+     "yanlisNeden": "Öğrenme krizden ders çıkarmaktır."
     },
     {
-     "id": "q11",
-     "olay": "Bir okulda yaşanan depremden sonra eğitim-öğretim kısa sürede yeniden başlatılmış, öğrenci ve personele psikososyal destek sağlanmış ve okulun normal işleyişine dönmesi için çalışmalar yapılmıştır.",
-     "soru": "Bu çalışmalar kriz yönetiminin aşağıdaki aşamalarından hangisidir?",
+     "id": "m4",
+     "olay": "Depremden sonra öğrencilere psikolojik destek verildi, dersler yeniden başladı.",
+     "soru": "Mitroff'a göre hangi aşama?",
      "dogru": "İyileşme",
-     "yanlis": "Hazırlık",
-     "dogruSolda": true,
-     "tabela": "İyileşme",
-     "aciklama": "Öğrenme de krizden sonra geldiği için karıştırılır. Normale dönüş ve destek iyileşmedir; öğrenme ders çıkarıp planları güncellemektir.",
-     "yanlisNeden": "Sıra kaydırıldı: Kriz öncesidir."
-    },
-    {
-     "id": "q15",
-     "olay": "Kriz sonrasında okulda normale dönüş sağlanıyor, öğrencilere psikososyal destek veriliyor ve eğitim sürdürülüyor.",
-     "soru": "Bu aşama hangisidir?",
-     "dogru": "İyileşme",
-     "yanlis": "Öğrenme",
-     "dogruSolda": true,
-     "tabela": "İyileşme",
-     "aciklama": "Normale dönüş ve psikososyal destek iyileşmedir. Ders çıkarıp planları güncellemek öğrenme aşamasıdır."
-    },
-    {
-     "id": "q18",
-     "olay": "Bir okulda yangın çıkmış; müdür hemen tahliyeyi başlatmış, ilk yardım ekibini yönlendirmiş ve velilere bilgi vermiştir.",
-     "soru": "Mitroff'a göre müdürün yürüttüğü kriz yönetimi aşaması hangisidir?",
-     "dogru": "Zararı sınırlama",
      "yanlis": "Sinyal algılama",
-     "dogruSolda": false,
-     "tabela": "Zararı sınırlama",
-     "aciklama": "Kriz anında müdahale, tahliye, ilk yardım ve iletişim zararı sınırlama (kontrol) aşamasıdır."
-    }
-   ]
-  },
-  {
-   "id": "y2",
-   "ad": "2. Kriz Yönetiminin Aşamaları (Mitroff)",
-   "alt": "Okul Güvenliği ve Acil Durum Planlaması",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q23",
-     "olay": "Bir okulda yaşanan aşağıdaki uygulamalar veriliyor:\nI. Deprem sonrası öğrencilere psikososyal destek verilmesi\nII. Okulda tahliye tatbikatı yapılması\nIII. Yaşananlardan sonra acil durum planının güncellenmesi\nIV. Akran zorbalığı şikâyetlerindeki artışın fark edilmesi",
-     "soru": "Bu uygulamalar Mitroff'un kriz yönetimi aşamalarına göre sıralandığında doğru sıra hangisidir?",
-     "dogru": "IV - II - I - III",
-     "yanlis": "II - IV - I - III",
      "dogruSolda": true,
-     "tabela": "Kriz Yönetiminin Aşamaları",
-     "aciklama": "Sıra sinyal algılama (IV), hazırlık ve önleme (II), iyileşme (I), öğrenme (III) şeklindedir.",
-     "yanlisNeden": "Tatbikat sinyalden önce gelmez."
+     "tabela": "İyileşme",
+     "aciklama": "Normale dönüş ve destek iyileşmedir.",
+     "yanlisNeden": "Sinyal algılama krizden öncedir."
     },
     {
-     "id": "q04",
-     "olay": "Bir okul müdürü, krizlerin ortaya çıktıktan sonra yönetilmesinin hem zor hem de maliyetli olduğunu düşünmektedir. Bu nedenle olası krizlerin işaretlerini önceden fark etmeye ve önlem almaya öncelik vermektedir.",
-     "soru": "Kriz yönetiminde en etkili ve en az maliyetli aşama hangisidir?",
-     "dogru": "Sinyal algılama ve önleme",
-     "yanlis": "Kriz anındaki iletişim",
+     "id": "m5",
+     "olay": "Okul, yaşanan yangından sonra planındaki eksikleri görüp planı yeniledi.",
+     "soru": "Mitroff'a göre hangi aşama?",
+     "dogru": "Öğrenme",
+     "yanlis": "Hazırlık",
      "dogruSolda": false,
-     "tabela": "Sinyal algılama ve önleme",
-     "aciklama": "Kriz anındaki müdahale görünür olduğu için seçilir. Önleme her zaman müdahaleden daha etkili ve ucuzdur.",
-     "yanlisNeden": "Görünürlük tuzağı: İletişim önemlidir ama maliyeti önlemeden yüksektir.",
-     "anlat": [
-      "**Kriz Yönetiminin Aşamaları (Mitroff)**\n\n**En etkili aşama** Kriz yönetiminde en etkili ve en az maliyetli aşama **sinyal algılama ve önleme**dir. Kriz çıktıktan sonraki müdahale her zaman daha pahalıdır."
-     ]
+     "tabela": "Öğrenme",
+     "aciklama": "Ders çıkarıp planı güncellemek öğrenmedir.",
+     "yanlisNeden": "Hazırlık krizden önce plan yapmaktır."
     },
     {
-     "id": "q14",
-     "olay": "Bir okulda devamsızlık artışı ve akran zorbalığı şikâyetleri müdürün dikkatini çekiyor ve müdür henüz kriz çıkmadan önlem alıyor.",
-     "soru": "Mitroff'a göre müdürün çalıştığı aşama hangisidir?",
-     "dogru": "Sinyal algılama",
+     "id": "m6",
+     "olay": "Mitroff'a göre en etkili ve en az maliyetli aşama hangisidir?",
+     "soru": "",
+     "dogru": "Sinyal algılama ve önleme",
      "yanlis": "Zararı sınırlama",
      "dogruSolda": true,
-     "tabela": "Sinyal algılama",
-     "aciklama": "Erken uyarı işaretlerini fark etmek sinyal algılamadır. En etkili ve en az maliyetli aşama da budur."
-    },
-    {
-     "id": "q24",
-     "olay": "Okul güvenliği ve kriz yönetimiyle ilgili aşağıdaki ifadeler veriliyor:\nI. Beyaz Bayrak, sağlıklı beslenmeyi teşvik eden okullara verilir.\nII. Kriz iletişiminde tek ağızdan, doğru ve hızlı bilgilendirme yapılır.\nIII. Kriz yönetiminde en az maliyetli aşama zararı sınırlamadır.\nIV. Kriz sonrası psikososyal destekte RAM ile koordinasyon kurulur.",
-     "soru": "Bu ifadelerden hangileri doğrudur?",
-     "dogru": "II ve IV",
-     "yanlis": "I ve II",
-     "dogruSolda": true,
-     "tabela": "Kriz Yönetiminin Aşamaları",
-     "aciklama": "Beyaz Bayrak temizlik ve hijyen sertifikasıdır; en az maliyetli aşama sinyal algılama ve önlemedir. II ve IV doğrudur.",
-     "yanlisNeden": "I yanlıştır; beslenme sertifikası Beslenme Dostu Okul'dur."
-    },
-    {
-     "id": "q06",
-     "olay": "Bir öğrenci, sınıf arkadaşları tarafından oluşturulan bir mesajlaşma grubunda sürekli alay konusu yapılmakta ve fotoğrafları izinsiz paylaşılmaktadır.",
-     "soru": "İnternet ve sosyal medya üzerinden yapılan bu zorbalık türü hangisidir?",
-     "dogru": "Siber zorbalık",
-     "yanlis": "Sözel zorbalık",
-     "dogruSolda": true,
-     "tabela": "Siber zorbalık",
-     "aciklama": "İlişkisel zorbalık dışlama ve dedikodudur; dijital ortamda yapılan zorbalık siber zorbalıktır.",
-     "yanlisNeden": "Benzer tür: Sözel zorbalık yüz yüze lakap ve hakarettir.",
+     "tabela": "Sinyal algılama ve önleme",
+     "aciklama": "Krizi çıkmadan önlemek en ucuz ve en etkili yoldur.",
+     "yanlisNeden": "Kriz sonrası müdahale daha pahalıdır.",
      "anlat": [
-      "**Okul Güvenliği ve Acil Durum Planlaması**\n\n• Okulda **okul afet ve acil durum planı** hazırlanır; **söndürme, kurtarma, koruma ve ilk yardım** ekipleri oluşturulur.\n• **Tahliye tatbikatları** düzenli yapılır; toplanma alanları ve kaçış yolları işaretlenir.\n• **Okul güvenliği**: giriş-çıkış kontrolü, kamera sistemleri, nöbet düzeni, okul çevresinin güvenliği, kolluk ile iş birliği.",
-      "**Okul Güvenliği ve Acil Durum Planlaması**\n\n• **Akran zorbalığı**: fiziksel, sözel, ilişkisel ve siber zorbalık türleri; önleme programları, rehberlik servisi ile iş birliği, **bildirim ve izleme** sistemi.\n• **Kriz sonrası psikososyal destek**: rehberlik servisi ve **RAM** ile koordinasyon; öğrenci, veli ve personele destek.\n• **Kriz iletişimi**: tek ağızdan, doğru, hızlı ve şeffaf bilgilendirme; sözcü belirlenmesi; sosyal medya yönetimi."
+      "**En etkili aşama:** kriz yönetiminde **en etkili ve en az maliyetli** aşama **sinyal algılama ve önlemedir**.\n\nKriz çıktıktan sonraki müdahale **her zaman daha pahalıdır**."
      ]
-    },
-    {
-     "id": "q08",
-     "olay": "Bir okulda öğrencilerin yemekten zehirlendiği bir olay yaşanmış ve veliler arasında kısa sürede farklı söylentiler yayılmaya başlamıştır.",
-     "soru": "Bu kriz anında okulun yürüteceği iletişimle ilgili hangisi doğrudur?",
-     "dogru": "Tek ağızdan, doğru, hızlı ve şeffaf bilgilendirme yapılır",
-     "yanlis": "Tek ağızdan bilgilendirme yapılır; ancak paniği önlemek için olumsuz bilgiler paylaşılmaz.",
-     "dogruSolda": true,
-     "tabela": "Okul Güvenliği ve Acil Durum",
-     "aciklama": "Sessiz kalmak ya da dağınık açıklamalar söylentiyi büyütür. Kriz iletişimi sözcü eliyle tek ağızdan ve şeffaf yürütülür.",
-     "yanlisNeden": "Şeffaflık ilkesi bozuldu: Bilgiyi saklamak güveni yıkar."
-    },
-    {
-     "id": "q12",
-     "olay": "Bir öğrenci, sınıftaki bir grup arkadaşı tarafından bilinçli olarak oyunlara alınmamakta ve hakkında asılsız söylentiler yayılmaktadır.",
-     "soru": "Öğrencinin maruz kaldığı zorbalık türü hangisidir?",
-     "dogru": "İlişkisel zorbalık",
-     "yanlis": "Fiziksel zorbalık",
-     "dogruSolda": true,
-     "tabela": "İlişkisel zorbalık",
-     "aciklama": "Söylenti sözle yayıldığı için sözel sanılır. Dışlama ve söylentiyle ilişkilere zarar vermek ilişkisel zorbalıktır.",
-     "yanlisNeden": "Tür karıştırıldı: Fiziksel zorbalık vurma, itmedir."
-    },
-    {
-     "id": "q13",
-     "olay": "Bir okulda yaşanan trafik kazasında bir öğrenci hayatını kaybetmiş; okul yönetimi öğrencilere, velilere ve personele psikososyal destek sağlamak için çalışma başlatmıştır.",
-     "soru": "Okulun bu süreçte koordinasyon kuracağı kurum hangisidir?",
-     "dogru": "Rehberlik ve Araştırma Merkezi (RAM)",
-     "yanlis": "Halk eğitim merkezi",
-     "dogruSolda": true,
-     "tabela": "Okul Güvenliği ve Acil Durum",
-     "aciklama": "Sağlık müdürlüğü \"destek\" kelimesiyle akla gelir. Psikososyal destekte okul rehberlik servisi RAM ile koordinasyon kurar.",
-     "yanlisNeden": "Kurum karıştırıldı: Halk eğitim yaygın eğitimdir."
     }
    ]
   },
   {
-   "id": "y3",
-   "ad": "3. Okul Güvenliği ve Acil Durum Planlaması",
-   "alt": "Okul Sağlığı, Hijyen ve Sivil Savunma, Heimlich Manevrası",
+   "id": "guvenlik",
+   "ad": "Okul güvenliği yolu",
+   "alt": "Plan, ekipler, zorbalık, iletişim",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q16",
-     "olay": "I. Tek ağızdan bilgilendirme yapılır.\nII. Sözcü belirlenir.\nIII. Bilgilendirme hızlı ve şeffaf olur.\nIV. Sosyal medya yok sayılır.",
-     "soru": "Kriz iletişimiyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "I, II ve III",
-     "yanlis": "I, III ve IV",
+     "id": "g1",
+     "olay": "Okul afet ve acil durum planında kurulan dört ekip hangisidir?",
+     "soru": "",
+     "dogru": "Söndürme, kurtarma, koruma, ilk yardım",
+     "yanlis": "Rehberlik, disiplin, nöbet, kantin",
      "dogruSolda": false,
-     "tabela": "Okul Güvenliği ve Acil Durum",
-     "aciklama": "Kriz iletişiminde sosyal medya yok sayılmaz, yönetilir."
+     "tabela": "Söndürme, kurtarma, koruma",
+     "aciklama": "Afet planında söndürme, kurtarma, koruma, ilk yardım ekipleri vardır.",
+     "yanlisNeden": "Rehberlik ve disiplin kurulları başka işlerdir.",
+     "anlat": [
+      "• **Okul afet ve acil durum planı** hazırlanır; **söndürme, kurtarma, koruma ve ilk yardım** ekipleri kurulur. Bu yapı okulun **sivil savunma** hazırlığıdır.\n• **Tahliye tatbikatları** düzenli yapılır; **toplanma alanı** ve kaçış yolları işaretlenir.\n• **Okul güvenliği:** giriş-çıkış kontrolü, kamera, nöbet düzeni, okul çevresinin güvenliği, kolluk ile iş birliği."
+     ]
     },
     {
-     "id": "q19",
-     "olay": "Okulun temizlik ve hijyen koşullarını belirli bir düzeyde sağladığını gösteren sertifika hangisidir?",
+     "id": "g2",
+     "olay": "Okulda söndürme, kurtarma, koruma ve ilk yardım ekiplerinin kurulması neyin parçasıdır?",
+     "soru": "",
+     "dogru": "Sivil savunma hazırlığı",
+     "yanlis": "Rehberlik programı",
+     "dogruSolda": true,
+     "tabela": "Sivil savunma hazırlığı",
+     "aciklama": "Bu yapı okulun sivil savunma hazırlığıdır.",
+     "yanlisNeden": "Rehberlik programı farklı bir plandır."
+    },
+    {
+     "id": "g3",
+     "olay": "Okulda yılda birkaç kez öğrenciler toplanma alanına tahliye edildi.",
+     "soru": "Bu ne?",
+     "dogru": "Tahliye tatbikatı",
+     "yanlis": "Zararı sınırlama",
+     "dogruSolda": false,
+     "tabela": "Tahliye tatbikatı",
+     "aciklama": "Düzenli tahliye denemesi tatbikattır; hazırlık aşamasındadır.",
+     "yanlisNeden": "Zararı sınırlama gerçek kriz anında yapılır."
+    },
+    {
+     "id": "g4",
+     "olay": "Müdür, okul girişine kamera kurdurdu, ziyaretçi kaydı tuttu, polisle iş birliği yaptı.",
+     "soru": "Bu ne?",
+     "dogru": "Okul güvenliği önlemi",
+     "yanlis": "Okul sağlığı hizmeti",
+     "dogruSolda": true,
+     "tabela": "Okul güvenliği önlemi",
+     "aciklama": "Giriş kontrolü, kamera ve kolluk iş birliği okul güvenliğidir.",
+     "yanlisNeden": "Okul sağlığı bedensel ve ruhsal sağlıkla ilgilidir."
+    },
+    {
+     "id": "g5",
+     "olay": "Bir grup öğrenci, sınıf arkadaşlarını oyunlarından dışlayıp hakkında söylenti yayıyor.",
+     "soru": "Hangi zorbalık türü?",
+     "dogru": "İlişkisel",
+     "yanlis": "Fiziksel",
+     "dogruSolda": false,
+     "tabela": "İlişkisel",
+     "aciklama": "Dışlama ve söylenti ilişkisel zorbalıktır.",
+     "yanlisNeden": "Fiziksel zorbalık vurma, itmedir.",
+     "anlat": [
+      "**Akran zorbalığı türleri:** **fiziksel, sözel, ilişkisel, siber**. Önleme programı, rehberlik servisi ile iş birliği, **bildirim ve izleme** sistemi.\n\n**Kriz sonrası psikososyal destek:** rehberlik servisi ve **RAM** ile koordinasyon; öğrenci, veli ve personele destek.\n\n**Kriz iletişimi:** **tek ağızdan**, **doğru, hızlı ve şeffaf**; **sözcü** belirlenir; sosyal medya yönetilir."
+     ]
+    },
+    {
+     "id": "g6",
+     "olay": "Öğrenci, arkadaşının fotoğrafını alay ederek sosyal medyada paylaştı.",
+     "soru": "Hangi zorbalık türü?",
+     "dogru": "Siber",
+     "yanlis": "Sözel",
+     "dogruSolda": true,
+     "tabela": "Siber",
+     "aciklama": "İnternet ve sosyal medya üzerinden zorbalık siber zorbalıktır.",
+     "yanlisNeden": "Sözel zorbalık yüz yüze alay ve hakarettir."
+    },
+    {
+     "id": "g7",
+     "olay": "Öğrenci, sınıf arkadaşına sürekli lakap takıp hakaret ediyor.",
+     "soru": "Hangi zorbalık türü?",
+     "dogru": "Sözel",
+     "yanlis": "İlişkisel",
+     "dogruSolda": false,
+     "tabela": "Sözel",
+     "aciklama": "Hakaret ve lakap sözel zorbalıktır.",
+     "yanlisNeden": "İlişkisel zorbalık dışlamadır."
+    },
+    {
+     "id": "g8",
+     "olay": "Öğrenci, koridorda küçük öğrencileri itip vuruyor.",
+     "soru": "Hangi zorbalık türü?",
+     "dogru": "Fiziksel",
+     "yanlis": "Siber",
+     "dogruSolda": true,
+     "tabela": "Fiziksel",
+     "aciklama": "Vurma ve itme fiziksel zorbalıktır.",
+     "yanlisNeden": "Siber zorbalık dijital ortamdadır."
+    },
+    {
+     "id": "g9",
+     "olay": "Kazadan sonra okul, rehberlik servisi ve RAM ile birlikte öğrenci ve velilere destek verdi.",
+     "soru": "Bu ne?",
+     "dogru": "Kriz sonrası psikososyal destek",
+     "yanlis": "Sinyal algılama",
+     "dogruSolda": false,
+     "tabela": "Kriz sonrası psikososyal",
+     "aciklama": "Kriz sonrası rehberlik-RAM desteği psikososyal destektir.",
+     "yanlisNeden": "Sinyal algılama krizden öncedir."
+    },
+    {
+     "id": "g10",
+     "olay": "Kriz sırasında her öğretmen basına farklı bilgi verdi; çelişkili haberler çıktı.",
+     "soru": "Hangi kural çiğnendi?",
+     "dogru": "Tek ağızdan iletişim (sözcü)",
+     "yanlis": "Tahliye tatbikatı",
+     "dogruSolda": false,
+     "tabela": "Tek ağızdan iletişim (sözcü)",
+     "aciklama": "Kriz iletişimi tek ağızdan, bir sözcüyle yürür.",
+     "yanlisNeden": "Tatbikat hazırlık işidir."
+    },
+    {
+     "id": "g11",
+     "olay": "Kriz iletişiminin özellikleri hangisidir?",
+     "soru": "",
+     "dogru": "Doğru, hızlı, şeffaf",
+     "yanlis": "Gizli, yavaş, belirsiz",
+     "dogruSolda": true,
+     "tabela": "Doğru, hızlı, şeffaf",
+     "aciklama": "Kriz iletişimi doğru, hızlı ve şeffaf olmalıdır.",
+     "yanlisNeden": "Bilgiyi saklamak söylentiyi büyütür."
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Okul sağlığı yolu",
+   "alt": "Sertifikalar, kantin, salgın, ilk yardım",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "h1",
+     "olay": "Okulun temizlik ve hijyen koşullarını sağladığını gösteren sertifika hangisidir?",
      "soru": "",
      "dogru": "Beyaz Bayrak",
-     "yanlis": "Eko-Okul Yeşil Bayrak",
-     "dogruSolda": false,
-     "tabela": "Beyaz Bayrak",
-     "aciklama": "Beyaz Bayrak okulun temizlik ve hijyen koşullarını sağladığını gösterir; Beslenme Dostu Okul sağlıklı beslenme ve hareketle ilgilidir.",
-     "yanlisNeden": "Eko-Okul Yeşil Bayrak çevre eğitimiyle ilgilidir.",
-     "anlat": [
-      "**Okul Sağlığı, Hijyen ve Sivil Savunma**\n\nResmî konu başlığı \"**Okul Güvenliği, Sağlığı ve Kriz Yönetimi**\"dir; sağlık kısmı da sorulur.\n• **Okul sağlığı hizmetleri**: Ne?: Öğrencinin bedensel, ruhsal ve sosyal sağlığını korumak; sağlık taraması, aşı takvimi takibi, sağlık eğitimi; Kim verir / yürütür?: MEB ve Sağlık Bakanlığı iş birliği; okulda okul sağlığı ekibi",
-      "**Okul Sağlığı, Hijyen ve Sivil Savunma**\n\n• **Beyaz Bayrak**: Ne?: Okulun **temizlik ve hijyen** koşullarını belli bir düzeyde sağladığını gösteren sertifika; Kim verir / yürütür?: Sağlık ve millî eğitim müdürlüklerinin denetimiyle verilir\n• **Beslenme Dostu Okul**: Ne?: **Sağlıklı beslenme ve fiziksel aktiviteyi** teşvik eden, kantini buna göre düzenleyen okullara verilen sertifika; Kim verir / yürütür?: Sağlık Bakanlığı programı, MEB iş birliği"
-     ]
-    },
-    {
-     "id": "q20",
-     "olay": "Bir okulda aynı hafta birçok öğrencide bulaşıcı hastalık belirtisi görülmüştür.",
-     "soru": "Okul müdürünün ilk yapması gereken hangisidir?",
-     "dogru": "Durumu ilçe/il sağlık müdürlüğüne bildirmek ve önerilen önlemleri almak",
-     "yanlis": "Okulu süresiz olarak kendi kararıyla kapatmak",
-     "dogruSolda": false,
-     "tabela": "Okul Sağlığı, Hijyen",
-     "aciklama": "Salgın şüphesinde müdür sağlık otoritesine bildirir, velileri bilgilendirir ve sağlık birimlerinin önerdiği önlemleri uygular.",
-     "yanlisNeden": "Okulu kendi kararıyla süresiz kapatamaz.",
-     "anlat": [
-      "**Okul Sağlığı, Hijyen ve Sivil Savunma**\n\n• **Okul kantini denetimi**: Ne?: Kantinde satılacak gıdaların sağlığa uygunluğu; Kim verir / yürütür?: Okul aile birliği ve okul idaresi; sağlık kuralları\n• **Bulaşıcı hastalık / salgın**: Ne?: Şüpheli vaka görülünce **ilçe/il sağlık müdürlüğüne bildirim**, sınıf ve okul düzeyinde önlemler; Kim verir / yürütür?: Okul müdürü"
-     ]
-    },
-    {
-     "id": "q22",
-     "olay": "Okul sağlığı uygulamalarında okul kantininde satılacak gıdaların sağlığa uygunluğunun takibinde sorumluluk hangisine aittir?",
-     "soru": "",
-     "dogru": "Okul aile birliği ve okul idaresine",
-     "yanlis": "Yalnız il sağlık müdürlüğüne",
-     "dogruSolda": false,
-     "tabela": "Okul Sağlığı, Hijyen",
-     "aciklama": "Kantin denetimi okul aile birliği ve okul idaresinin sorumluluğundadır; sağlık kurallarına uyulur."
-    },
-    {
-     "id": "q07",
-     "olay": "Bir okul müdürü, okulun afet ve acil durum planını hazırlarken afet anında görev yapacak ekipleri oluşturmaktadır.",
-     "soru": "Hangisi okul afet ve acil durum planında oluşturulan ekiplerden biri değildir?",
-     "dogru": "Denetim ekibi",
-     "yanlis": "Söndürme ekibi",
-     "dogruSolda": false,
-     "tabela": "Denetim ekibi",
-     "aciklama": "Planda söndürme, kurtarma, koruma ve ilk yardım ekipleri kurulur (\"SKKİ\"); denetim ekibi bu ekiplerden değildir.",
-     "yanlisNeden": "Doğru bilgi: Söndürme ekibi kurulur.",
-     "anlat": [
-      "**Okul Sağlığı, Hijyen ve Sivil Savunma**\n\n• **İlk yardım**: Ne?: Okulda ilk yardım eğitimi almış personel ve ilk yardım dolabı; Kim verir / yürütür?: Okul idaresi\n**Sivil savunma ve afet ekipleri:** Okul afet ve acil durum planında **söndürme, kurtarma, koruma ve ilk yardım** ekipleri kurulur; **toplanma alanı** belirlenir; düzenli **tahliye tatbikatı** yapılır. Bu yapı, okulun **sivil savunma** hazırlığıdır."
-     ]
-    },
-    {
-     "id": "q17",
-     "olay": "Okul afet ve acil durum planında oluşturulan ekiplerden biri hangisi değildir?",
-     "soru": "",
-     "dogru": "Disiplin ekibi",
-     "yanlis": "Söndürme ekibi",
+     "yanlis": "Beslenme Dostu Okul",
      "dogruSolda": true,
-     "tabela": "Disiplin ekibi",
-     "aciklama": "Planda söndürme, kurtarma, koruma ve ilk yardım ekipleri kurulur."
+     "tabela": "Beyaz Bayrak",
+     "aciklama": "Temizlik ve hijyen Beyaz Bayrak'tır.",
+     "yanlisNeden": "Beslenme Dostu Okul sağlıklı beslenme ve hareket içindir.",
+     "anlat": [
+      "• **Okul sağlığı hizmetleri:** öğrencinin bedensel, ruhsal ve sosyal sağlığını korumak; sağlık taraması, aşı takvimi takibi, sağlık eğitimi. **MEB ve Sağlık Bakanlığı iş birliği**; okulda **okul sağlığı ekibi**.\n• **Beyaz Bayrak:** okulun **temizlik ve hijyen** koşullarını sağladığını gösteren sertifika.\n• **Beslenme Dostu Okul:** **sağlıklı beslenme ve fiziksel aktiviteyi** teşvik eden okullara verilen sertifika; Sağlık Bakanlığı programı."
+     ]
     },
     {
-     "id": "q21",
-     "olay": "Okul kantininden şekerli içecekleri kaldıran ve öğrencileri fiziksel etkinliğe yönlendiren bir okul, aşağıdaki sertifikalardan hangisine başvurmaya en uygundur?",
+     "id": "h2",
+     "olay": "Kantinini sağlıklı ürünlerle düzenleyen ve öğrencileri sporla buluşturan okula hangi sertifika verilir?",
      "soru": "",
      "dogru": "Beslenme Dostu Okul",
-     "yanlis": "Engelsiz Okul",
-     "dogruSolda": true,
+     "yanlis": "Beyaz Bayrak",
+     "dogruSolda": false,
      "tabela": "Beslenme Dostu Okul",
-     "aciklama": "Beyaz Bayrak hijyendir; sağlıklı beslenme ve hareket Beslenme Dostu Okul programının konusudur.",
-     "yanlisNeden": "Konu benzerliği: Erişilebilirlikle ilgilidir.",
+     "aciklama": "Sağlıklı beslenme ve hareket Beslenme Dostu Okul'dur.",
+     "yanlisNeden": "Beyaz Bayrak temizlik ve hijyendir."
+    },
+    {
+     "id": "h3",
+     "olay": "Okulda öğrencilerin aşı takvimi takip edildi, sağlık taraması yapıldı.",
+     "soru": "Bu hangi hizmettir?",
+     "dogru": "Okul sağlığı hizmetleri",
+     "yanlis": "Okul güvenliği",
+     "dogruSolda": true,
+     "tabela": "Okul sağlığı hizmetleri",
+     "aciklama": "Tarama ve aşı takibi okul sağlığı hizmetidir.",
+     "yanlisNeden": "Okul güvenliği giriş-çıkış ve korunmadır."
+    },
+    {
+     "id": "h4",
+     "olay": "Okul sağlığı hizmetleri hangi iş birliğiyle yürür?",
+     "soru": "",
+     "dogru": "MEB ve Sağlık Bakanlığı",
+     "yanlis": "MEB ve İçişleri Bakanlığı",
+     "dogruSolda": false,
+     "tabela": "MEB ve Sağlık Bakanlığı",
+     "aciklama": "Okul sağlığı MEB ile Sağlık Bakanlığının iş birliğidir.",
+     "yanlisNeden": "İçişleri güvenlikle ilgilidir."
+    },
+    {
+     "id": "h5",
+     "olay": "Okulda bulaşıcı hastalık şüphesi doğdu.",
+     "soru": "Müdürün ilk işi nedir?",
+     "dogru": "İlçe ya da il sağlık müdürlüğüne bildirmek",
+     "yanlis": "Okulu kendi kararıyla süresiz kapatmak",
+     "dogruSolda": true,
+     "tabela": "İlçe ya da il sağlık",
+     "aciklama": "Salgın şüphesinde ilk iş sağlık otoritesine bildirimdir.",
+     "yanlisNeden": "Müdür okulu kendi kararıyla süresiz kapatamaz.",
      "anlat": [
-      "**Okul Sağlığı, Hijyen ve Sivil Savunma**\n\nSakın düşme: **Beyaz Bayrak = temizlik ve hijyen**, **Beslenme Dostu Okul = sağlıklı beslenme ve hareket**. İki sertifika birbirine karıştırılarak sorulur. Salgın şüphesinde okul müdürünün ilk işi **sağlık otoritesine bildirmektir**; okulu kendi kararıyla süresiz kapatmak değildir."
+      "• **Okul kantini denetimi:** kantinde satılan gıdaların sağlığa uygunluğu; **okul aile birliği ve okul idaresi**.\n• **Bulaşıcı hastalık, salgın:** şüpheli vakada **ilçe ya da il sağlık müdürlüğüne bildirim**, sınıf ve okul düzeyinde önlemler. Bu **okul müdürünün** görevidir.\n• **İlk yardım:** okulda **ilk yardım eğitimi almış personel** ve **ilk yardım dolabı**; okul idaresi sağlar.\n\nSalgın şüphesinde müdürün **ilk işi sağlık otoritesine bildirmektir**; okulu kendi kararıyla süresiz kapatmak değildir."
      ]
     },
     {
-     "id": "q25",
-     "olay": "Okul kantininde yemek yerken boğazına lokma kaçan bir öğrencinin bilinci açıktır; ancak konuşamamakta, nefes alamamakta ve etkili öksürememektedir.",
-     "soru": "Bu durumda okul personelinin ilk yapması gereken hangisidir?",
-     "dogru": "Heimlich manevrası uygulamak",
-     "yanlis": "Hemen kalp masajına başlamak",
+     "id": "h6",
+     "olay": "Kantinde satılan gıdaların sağlığa uygunluğunu kim denetler?",
+     "soru": "",
+     "dogru": "Okul aile birliği ve okul idaresi",
+     "yanlis": "Yalnız kantin işletmecisi",
+     "dogruSolda": false,
+     "tabela": "Okul aile birliği ve okul",
+     "aciklama": "Kantin denetimi okul aile birliği ve okul idaresinindir.",
+     "yanlisNeden": "İşletmeci denetlenen taraftır."
+    },
+    {
+     "id": "h7",
+     "olay": "Okulda ilk yardım dolabının bulunması ve personelin ilk yardım eğitimi alması kimin sorumluluğundadır?",
+     "soru": "",
+     "dogru": "Okul idaresi",
+     "yanlis": "Okul aile birliği",
      "dogruSolda": true,
-     "tabela": "Heimlich manevrası uygulamak",
-     "aciklama": "Bilinci açık, etkili öksüremeyen ve nefes alamayan kişiye Heimlich manevrası uygulanır.",
-     "yanlisNeden": "Kalp masajı bilinci kapalı ve solunumu olmayan kişiye uygulanır.",
+     "tabela": "Okul idaresi",
+     "aciklama": "İlk yardım düzenlemesi okul idaresinindir.",
+     "yanlisNeden": "Okul aile birliği kantinle ilgilenir."
+    }
+   ]
+  },
+  {
+   "id": "heimlich",
+   "ad": "Heimlich yolu",
+   "alt": "Ne zaman, nasıl?",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "x1",
+     "olay": "Öğrenci yemek yerken boğazına bir şey kaçtı ama güçlü biçimde öksürüyor.",
+     "soru": "Ne yapılmalı?",
+     "dogru": "Öksürmesi desteklenir, müdahale edilmez",
+     "yanlis": "Hemen Heimlich uygulanır",
+     "dogruSolda": true,
+     "tabela": "Öksürmesi desteklenir",
+     "aciklama": "Etkili öksürebilen kişiye müdahale edilmez.",
+     "yanlisNeden": "Heimlich yalnız öksüremeyen kişiye yapılır.",
      "anlat": [
-      "**Heimlich Manevrası**\n\n• **Heimlich manevrası:** Soluk borusuna yabancı cisim kaçmış, **bilinci açık** ama konuşamayan, nefes alamayan ve **etkili öksüremeyen** kişiye uygulanır. Kişinin arkasına geçilir, yumruk yapılan el **göbeğin biraz üstüne** konup diğer elle kavranır; **içe ve yukarı doğru** kuvvetli baskı uygulanır. **Bilinci kapalı** kişiye bu şekilde uygulanmaz (temel yaşam desteğine geçilir); **bebeklerde** sırta vuruş ve göğüs basısı yapılır.",
-      "**Heimlich Manevrası**\n\nSakın düşme: Kişi **etkili öksürebiliyorsa** müdahale edilmez, öksürmesi desteklenir. Heimlich ancak öksüremiyor ve bilinci açıksa yapılır."
+      "**Heimlich manevrası:** soluk borusuna yabancı cisim kaçmış, **bilinci açık** ama konuşamayan, nefes alamayan ve **etkili öksüremeyen** kişiye uygulanır.\n\n• Kişinin **arkasına** geçilir; yumruk yapılan el **göbeğin biraz üstüne** konur, öteki elle kavranır.\n• **İçe ve yukarı** doğru kuvvetli baskı uygulanır.\n• **Bilinci kapalı** kişiye bu şekilde uygulanmaz; **temel yaşam desteğine** geçilir.\n• **Bebeklerde** sırta vuruş ve göğüs basısı yapılır.\n\nKişi **etkili öksürebiliyorsa müdahale edilmez**, öksürmesi desteklenir."
      ]
+    },
+    {
+     "id": "x2",
+     "olay": "Öğrenci boğazını tutuyor, konuşamıyor, öksüremiyor ama bilinci açık.",
+     "soru": "Ne yapılmalı?",
+     "dogru": "Heimlich manevrası",
+     "yanlis": "Sırtını sıvazlayıp beklemek",
+     "dogruSolda": false,
+     "tabela": "Heimlich manevrası",
+     "aciklama": "Bilinci açık, öksüremeyen kişiye Heimlich uygulanır.",
+     "yanlisNeden": "Beklemek hayati tehlike yaratır."
+    },
+    {
+     "id": "x3",
+     "olay": "Heimlich manevrasında el nereye konur?",
+     "soru": "",
+     "dogru": "Göbeğin biraz üstüne",
+     "yanlis": "Göğüs kemiğinin üstüne",
+     "dogruSolda": true,
+     "tabela": "Göbeğin biraz üstüne",
+     "aciklama": "Yumruk göbeğin biraz üstüne konur.",
+     "yanlisNeden": "Göğüs kemiği üstü yanlıştır; göğüs basısı bebeklerdedir."
+    },
+    {
+     "id": "x4",
+     "olay": "Heimlich'te baskının yönü nasıldır?",
+     "soru": "",
+     "dogru": "İçe ve yukarı",
+     "yanlis": "Dışa ve aşağı",
+     "dogruSolda": false,
+     "tabela": "İçe ve yukarı",
+     "aciklama": "Baskı içe ve yukarı doğru yapılır.",
+     "yanlisNeden": "Aşağı baskı cismi çıkarmaz."
+    },
+    {
+     "id": "x5",
+     "olay": "Boğazına cisim kaçan kişi bilincini kaybetti.",
+     "soru": "Ne yapılmalı?",
+     "dogru": "Temel yaşam desteğine geçilir",
+     "yanlis": "Ayakta Heimlich sürdürülür",
+     "dogruSolda": true,
+     "tabela": "Temel yaşam desteğine",
+     "aciklama": "Bilinci kapalı kişiye ayakta Heimlich uygulanmaz.",
+     "yanlisNeden": "Bilinçsiz kişi ayakta tutulamaz; temel yaşam desteği gerekir."
+    },
+    {
+     "id": "x6",
+     "olay": "Bebeğin boğazına cisim kaçtı.",
+     "soru": "Hangi uygulama yapılır?",
+     "dogru": "Sırta vuruş ve göğüs basısı",
+     "yanlis": "Yetişkin gibi Heimlich",
+     "dogruSolda": false,
+     "tabela": "Sırta vuruş ve göğüs basısı",
+     "aciklama": "Bebeklerde sırta vuruş ve göğüs basısı yapılır.",
+     "yanlisNeden": "Yetişkin Heimlich'i bebeğe uygulanmaz."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Okulda öğretmenin ani ölümü öğrencileri derinden sarstı.",
+   "soru": "Bu bir kriz midir?",
+   "dogru": "Evet",
+   "yanlis": "Hayır",
+   "dogruSolda": false,
+   "tabela": "Evet",
+   "aciklama": "Ölüm olayı okulda krizdir.",
+   "yanlisNeden": "Kriz yalnız doğal afet değildir."
+  },
+  {
+   "id": "e2",
+   "olay": "Kriz yönetimi aşamalarını sıralayan kimdir?",
+   "soru": "",
+   "dogru": "Mitroff",
+   "yanlis": "Lewin",
+   "dogruSolda": true,
+   "tabela": "Mitroff",
+   "aciklama": "Beş aşamalı kriz yönetimi Mitroff'undur.",
+   "yanlisNeden": "Lewin değişim modelidir."
+  },
+  {
+   "id": "e3",
+   "olay": "Mitroff'un aşamalarının doğru sırası hangisidir?",
+   "soru": "",
+   "dogru": "Sinyal, hazırlık, zararı sınırlama, iyileşme, öğrenme",
+   "yanlis": "Hazırlık, sinyal, öğrenme, zararı sınırlama, iyileşme",
+   "dogruSolda": false,
+   "tabela": "Sinyal, hazırlık, zararı",
+   "aciklama": "Sıra: sinyal algılama, hazırlık-önleme, zararı sınırlama, iyileşme, öğrenme.",
+   "yanlisNeden": "Önce sinyal algılanır."
+  },
+  {
+   "id": "e4",
+   "olay": "Rehber öğretmen, bir öğrencinin devamsızlığının birden arttığını fark edip müdürü bilgilendirdi.",
+   "soru": "Hangi aşama?",
+   "dogru": "Sinyal algılama",
+   "yanlis": "İyileşme",
+   "dogruSolda": true,
+   "tabela": "Sinyal algılama",
+   "aciklama": "Erken işaret fark etmek sinyal algılamadır.",
+   "yanlisNeden": "İyileşme kriz sonrasıdır."
+  },
+  {
+   "id": "e5",
+   "olay": "Selden sonra okul, eksik kalan dersleri telafi programıyla tamamladı.",
+   "soru": "Hangi aşama?",
+   "dogru": "İyileşme",
+   "yanlis": "Hazırlık",
+   "dogruSolda": false,
+   "tabela": "İyileşme",
+   "aciklama": "Eğitimin sürdürülmesi ve normale dönüş iyileşmedir.",
+   "yanlisNeden": "Hazırlık krizden öncedir."
+  },
+  {
+   "id": "e6",
+   "olay": "Kriz anında müdür öğrencileri güvenli alana aldı, velilere bilgi verdi.",
+   "soru": "Hangi aşama?",
+   "dogru": "Zararı sınırlama",
+   "yanlis": "Öğrenme",
+   "dogruSolda": true,
+   "tabela": "Zararı sınırlama",
+   "aciklama": "Kriz anında müdahale zararı sınırlamadır.",
+   "yanlisNeden": "Öğrenme krizden sonra ders çıkarmaktır."
+  },
+  {
+   "id": "e7",
+   "olay": "Okul, tatbikattan sonra kaçış yollarındaki engelleri fark edip kaldırdı.",
+   "soru": "Hangi aşama?",
+   "dogru": "Öğrenme",
+   "yanlis": "Sinyal algılama",
+   "dogruSolda": false,
+   "tabela": "Öğrenme",
+   "aciklama": "Deneyimden ders çıkarıp planı güncellemek öğrenmedir.",
+   "yanlisNeden": "Sinyal algılama erken uyarı işaretidir."
+  },
+  {
+   "id": "e8",
+   "olay": "Krizi çıkmadan önlemek mi, çıktıktan sonra müdahale mi daha az maliyetlidir?",
+   "soru": "",
+   "dogru": "Çıkmadan önlemek",
+   "yanlis": "Çıktıktan sonra müdahale",
+   "dogruSolda": true,
+   "tabela": "Çıkmadan önlemek",
+   "aciklama": "Önleme en ucuz ve en etkili yoldur.",
+   "yanlisNeden": "Kriz sonrası müdahale her zaman daha pahalıdır."
+  },
+  {
+   "id": "e9",
+   "olay": "Afet planında yangını söndürmek için kurulan ekip hangisidir?",
+   "soru": "",
+   "dogru": "Söndürme ekibi",
+   "yanlis": "Koruma ekibi",
+   "dogruSolda": false,
+   "tabela": "Söndürme ekibi",
+   "aciklama": "Yangına müdahale söndürme ekibinin işidir.",
+   "yanlisNeden": "Koruma ekibi önemli belge ve malzemeyi korur."
+  },
+  {
+   "id": "e10",
+   "olay": "Afet planında enkaz altındakileri çıkarmakla görevli ekip hangisidir?",
+   "soru": "",
+   "dogru": "Kurtarma ekibi",
+   "yanlis": "İlk yardım ekibi",
+   "dogruSolda": false,
+   "tabela": "Kurtarma ekibi",
+   "aciklama": "Mahsur kalanları çıkarmak kurtarma ekibinin işidir.",
+   "yanlisNeden": "İlk yardım ekibi yaralılara müdahale eder."
+  },
+  {
+   "id": "e11",
+   "olay": "Afet planında önemli belge ve malzemeyi güvenli yere taşıyan ekip hangisidir?",
+   "soru": "",
+   "dogru": "Koruma ekibi",
+   "yanlis": "Söndürme ekibi",
+   "dogruSolda": true,
+   "tabela": "Koruma ekibi",
+   "aciklama": "Belge ve malzemeyi korumak koruma ekibinin işidir.",
+   "yanlisNeden": "Söndürme ekibi yangına müdahale eder."
+  },
+  {
+   "id": "e12",
+   "olay": "Afette yaralılara ilk müdahaleyi yapan ekip hangisidir?",
+   "soru": "",
+   "dogru": "İlk yardım ekibi",
+   "yanlis": "Kurtarma ekibi",
+   "dogruSolda": false,
+   "tabela": "İlk yardım ekibi",
+   "aciklama": "Yaralıya ilk müdahale ilk yardım ekibinin işidir.",
+   "yanlisNeden": "Kurtarma ekibi mahsur kalanları çıkarır."
+  },
+  {
+   "id": "e13",
+   "olay": "Okulda zorbalık olaylarını bildirmek için bir kutu ve takip çizelgesi kuruldu.",
+   "soru": "Bu ne?",
+   "dogru": "Bildirim ve izleme sistemi",
+   "yanlis": "Tahliye tatbikatı",
+   "dogruSolda": true,
+   "tabela": "Bildirim ve izleme sistemi",
+   "aciklama": "Zorbalığı bildirmek ve izlemek için sistem kurulur.",
+   "yanlisNeden": "Tahliye tatbikatı afet hazırlığıdır."
+  },
+  {
+   "id": "e14",
+   "olay": "Kriz sırasında okulun sözcüsü olarak yalnız müdür yardımcısı açıklama yaptı.",
+   "soru": "Bu doğru mu?",
+   "dogru": "Evet, tek ağızdan iletişim doğrudur",
+   "yanlis": "Hayır, herkes konuşmalı",
+   "dogruSolda": false,
+   "tabela": "Evet, tek ağızdan iletişim",
+   "aciklama": "Kriz iletişiminde bir sözcü belirlenir.",
+   "yanlisNeden": "Herkesin konuşması çelişkili bilgi doğurur."
+  },
+  {
+   "id": "e15",
+   "olay": "Beyaz Bayrak sertifikası neyi gösterir?",
+   "soru": "",
+   "dogru": "Temizlik ve hijyen",
+   "yanlis": "Sağlıklı beslenme",
+   "dogruSolda": true,
+   "tabela": "Temizlik ve hijyen",
+   "aciklama": "Beyaz Bayrak temizlik ve hijyendir.",
+   "yanlisNeden": "Sağlıklı beslenme Beslenme Dostu Okul'dur."
+  },
+  {
+   "id": "e16",
+   "olay": "Beslenme Dostu Okul programı hangi bakanlığındır?",
+   "soru": "",
+   "dogru": "Sağlık Bakanlığı (MEB iş birliğiyle)",
+   "yanlis": "Tarım Bakanlığı",
+   "dogruSolda": false,
+   "tabela": "Sağlık Bakanlığı (MEB iş",
+   "aciklama": "Beslenme Dostu Okul Sağlık Bakanlığı programıdır.",
+   "yanlisNeden": "Tarım Bakanlığı bu programı yürütmez."
+  },
+  {
+   "id": "e17",
+   "olay": "Salgın şüphesinde okul müdürü hangisini yapamaz?",
+   "soru": "",
+   "dogru": "Okulu kendi kararıyla süresiz kapatmak",
+   "yanlis": "Sağlık müdürlüğüne bildirmek",
+   "dogruSolda": true,
+   "tabela": "Okulu kendi kararıyla",
+   "aciklama": "Müdür bildirir ve önlem alır; süresiz kapatma kararı onun değildir.",
+   "yanlisNeden": "Bildirim müdürün ilk görevidir."
+  },
+  {
+   "id": "e18",
+   "olay": "Öğrenci kantinde yemek yerken boğuldu; öksüremiyor, rengi morarıyor ama bilinci açık.",
+   "soru": "Öğretmen ne yapmalı?",
+   "dogru": "Heimlich manevrası",
+   "yanlis": "Su içirmek",
+   "dogruSolda": false,
+   "tabela": "Heimlich manevrası",
+   "aciklama": "Öksüremeyen, bilinci açık kişiye Heimlich yapılır.",
+   "yanlisNeden": "Su içirmek tıkanıklığı artırabilir."
+  },
+  {
+   "id": "e19",
+   "olay": "Heimlich manevrası yapılırken uygulayıcı kişinin neresinde durur?",
+   "soru": "",
+   "dogru": "Arkasında",
+   "yanlis": "Önünde",
+   "dogruSolda": true,
+   "tabela": "Arkasında",
+   "aciklama": "Uygulayıcı kişinin arkasına geçer.",
+   "yanlisNeden": "Önden baskı Heimlich değildir."
+  },
+  {
+   "id": "e20",
+   "olay": "Okul güvenliği önlemlerinde hangisi yoktur?",
+   "soru": "",
+   "dogru": "Aşı takvimi takibi",
+   "yanlis": "Nöbet düzeni",
+   "dogruSolda": true,
+   "tabela": "Aşı takvimi takibi",
+   "aciklama": "Aşı takibi okul sağlığı hizmetidir.",
+   "yanlisNeden": "Nöbet düzeni güvenlik önlemidir."
+  }
+ ]
 }

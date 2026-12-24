@@ -1,284 +1,973 @@
 {
  "konu": "eb-b5",
  "ad": "Karar Verme, İletişim, Örgüt Kültürü ve İklimi",
- "alt": "11 anlatım, 21 çatal.",
+ "alt": "Karar, iletişim, kültür, iklim, örgüt sağlığı, Johari, etkili okul.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Karar Verme",
-   "alt": "Konuyu öğren, çatalda dene.",
+   "id": "kisa",
+   "ad": "Kısa yol: beş kavram",
+   "alt": "Karar, iletişim, kültür, iklim, sağlık",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q13",
-     "olay": "Bir okul müdürü, zaman ve bilgi sınırlılığı nedeniyle okul gezisi için akla gelebilecek bütün seçenekleri değerlendirememiş; beklentilerini karşılayan ilk uygun seçeneği seçmiştir.",
-     "soru": "Yöneticinin en iyi değil tatmin edici seçeneği seçmesi aşağıdaki kavramlardan hangisiyle açıklanır?",
-     "dogru": "Sınırlı rasyonellik",
-     "yanlis": "Klasik (rasyonel) karar modeli",
-     "dogruSolda": false,
-     "tabela": "Sınırlı rasyonellik",
-     "aciklama": "Çöp tenekesi modeli düzensiz karar ortamını anlatır; tatmin edici seçeneği seçmek Simon'ın sınırlı rasyonelliğidir.",
-     "yanlisNeden": "Zıt kavram: Klasik model en iyi seçeneği arar.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Yönetici sınırlı bilgiyle karar verir, iletişimle yönetir; okulun derin değerleri kültürü, çalışanların algısı iklimi oluşturur.",
-      "**Karar Verme**\n\n• **Herbert Simon** yönetimi bir **karar verme süreci** olarak tanımladı. **Sınırlı rasyonellik:** Yöneticiler tüm seçenekleri bilemez; en iyiyi değil **\"tatmin edici\"** olanı seçer.\n• **Karar verme aşamaları:** sorunun tanımlanması → seçeneklerin belirlenmesi → seçeneklerin değerlendirilmesi → karar → uygulama ve değerlendirme."
-     ]
-    },
-    {
-     "id": "q19",
-     "olay": "Bir okul müdürü, karar verirken bütün seçenekleri bilemeyeceğini kabul etmekte ve en iyisi yerine \"tatmin edici\" bulduğu seçeneği uygulamaktadır.",
-     "soru": "Müdürün bu tutumu aşağıdaki kavramlardan hangisiyle açıklanır?",
-     "dogru": "Sınırlı rasyonellik",
-     "yanlis": "Çöp tenekesi modeli",
-     "dogruSolda": false,
-     "tabela": "Sınırlı rasyonellik",
-     "aciklama": "Sınırlı rasyonellik Simon'ındır: yönetici en iyiyi değil tatmin edici olanı seçer."
-    },
-    {
-     "id": "q14",
-     "olay": "Bir il millî eğitim müdürlüğü okul güvenliği konusunda farklı illerdeki uzmanların görüşlerini almak istemektedir. Uzmanlar hiç bir araya gelmeden görüşlerini birkaç tur hâlinde yazılı olarak iletmekte, her turda diğerlerinin görüşlerinin özetini görerek ortak bir sonuca ulaşmaktadır.",
-     "soru": "Bu karar verme tekniği hangisidir?",
-     "dogru": "Delphi tekniği",
-     "yanlis": "Nominal grup tekniği",
-     "dogruSolda": false,
-     "tabela": "Delphi tekniği",
-     "aciklama": "Beyin fırtınası ve nominal grup yüz yüze yapılır; uzmanların yüz yüze gelmeden yazılı turlarla uzlaştığı teknik Delphi'dir.",
-     "yanlisNeden": "Benzer teknik: Nominal grupta da yazılı görüş vardır ama katılımcılar aynı ortamdadır; en çok düşülen şık budur.",
-     "anlat": [
-      "**Karar Verme**\n\n• **Çöp tenekesi modeli** (Cohen, March, Olsen): Okul gibi belirsiz örgütlerde sorunlar, çözümler ve katılımcılar rastlantısal biçimde bir araya gelir.\n• **Grup karar teknikleri:** Beyin fırtınası, **Delphi** (uzmanların yüz yüze gelmeden yazılı görüş birliği), **nominal grup tekniği** (bireysel fikir üretimi ve oylama).\n• **Grup düşüncesi (groupthink):** Uyum baskısı nedeniyle eleştirel düşüncenin bastırılması."
-     ]
-    },
-    {
-     "id": "q15",
-     "olay": "Bir okulun karar organında üyeler, uyumu bozmamak ve grubun dışında kalmamak için bir projeye ilişkin çekincelerini dile getirmemiş; karar oy birliğiyle alınmış, ancak uygulamada ciddi sorunlar ortaya çıkmıştır.",
-     "soru": "Bu karar sürecinde yaşanan durum aşağıdaki kavramlardan hangisiyle açıklanır?",
-     "dogru": "Grup düşüncesi",
-     "yanlis": "Grup kutuplaşması",
-     "dogruSolda": true,
-     "tabela": "Grup düşüncesi",
-     "aciklama": "Herkesin onaylaması katılım sanılır; uyum baskısıyla itirazın susması grup düşüncesidir.",
-     "yanlisNeden": "Benzer grup olgusu: Kutuplaşma grubun daha uç bir karara kaymasıdır."
-    },
-    {
-     "id": "q17",
-     "olay": "Okullar gibi amaçları ve teknolojisi belirsiz, katılımcıları sürekli değişen örgütlerde kararlar çoğu zaman sistematik bir süreçle değil; sorunların, çözümlerin ve katılımcıların rastlantısal biçimde bir araya gelmesiyle oluşur.",
-     "soru": "Bu görüşü savunan karar modeli hangisidir?",
-     "dogru": "Çöp tenekesi modeli",
-     "yanlis": "Sınırlı rasyonellik modeli",
-     "dogruSolda": true,
-     "tabela": "Çöp tenekesi modeli",
-     "aciklama": "Sınırlı rasyonellik de \"mükemmel olmayan karar\" anlattığı için seçilir. Rastlantısal buluşma çöp tenekesi modelidir (Cohen, March, Olsen).",
-     "yanlisNeden": "Yakın kavram: Simon'ın modeli tatmin edici seçeneği seçmektir."
-    },
-    {
-     "id": "q20",
-     "olay": "Okul gelişim planı için görüş toplayan bir müdür, uzmanların yüz yüze gelmeden yazılı olarak birkaç tur görüş bildirmesini ve sonunda görüş birliğine varılmasını sağlıyor.",
-     "soru": "Kullanılan grup karar tekniği hangisidir?",
-     "dogru": "Delphi tekniği",
-     "yanlis": "Nominal grup tekniği",
-     "dogruSolda": false,
-     "tabela": "Delphi tekniği",
-     "aciklama": "Uzmanların yüz yüze gelmeden yazılı görüş birliği Delphi'dir. Nominal grupta kişiler bir aradadır, fikir üretip oylar."
-    },
-    {
-     "id": "q23",
-     "olay": "Bir okul geliştirme ekibinde her üye önce kendi önerilerini tek başına yazmış, öneriler daha sonra paylaşılıp oylanarak bir karara varılmıştır.",
-     "soru": "Bu ekipte kullanılan grup karar tekniği hangisidir?",
-     "dogru": "Nominal grup tekniği",
-     "yanlis": "Delphi tekniği",
-     "dogruSolda": false,
-     "tabela": "Nominal grup tekniği",
-     "aciklama": "Nominal grupta bireyler önce tek başına fikir üretir, sonra oylanır. Delphi'de uzmanlar yüz yüze gelmeden yazılı turlarla görüş birliğine varır."
-    }
-   ]
-  },
-  {
-   "id": "y2",
-   "ad": "2. Karar Verme (2)",
-   "alt": "Örgütsel İletişim, Örgüt Kültürü ve İklimi",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q24",
-     "olay": "Kararların, sorunlar, çözümler, katılımcılar ve fırsatların rastlantısal olarak bir araya gelmesiyle alındığını öne süren karar verme modeli hangisidir?",
-     "soru": "",
-     "dogru": "Çöp tenekesi modeli",
-     "yanlis": "Sınırlı rasyonellik modeli",
-     "dogruSolda": false,
-     "tabela": "Çöp tenekesi modeli",
-     "aciklama": "Çöp tenekesi modeline göre örgütsel anarşide kararlar sorun, çözüm, katılımcı ve fırsatların rastlantısal buluşmasıyla alınır."
-    },
-    {
-     "id": "q06",
-     "olay": "Bir okulda öğretmenler arasında, yeni dönemde bazı öğretmenlerin başka okullara görevlendirileceğine ilişkin bir söylenti yayılmıştır.",
-     "soru": "Bu durumda okul müdürünün göstereceği en uygun davranış hangisidir?",
-     "dogru": "Doğru ve zamanında bilgi vererek informal iletişimi yönetmek",
-     "yanlis": "Söylenti yayan öğretmeni cezalandırmak",
-     "dogruSolda": false,
-     "tabela": "Örgütsel İletişim",
-     "aciklama": "İnformal iletişim tamamen önlenemez; doğru bilgiyle beslenerek yönetilir.",
-     "yanlisNeden": "Cezalandırmak güveni zedeler, sorunu çözmez.",
-     "anlat": [
-      "**Örgütsel İletişim**\n\n• **İletişim süreci**: Kaynak → ileti → kanal → alıcı → **geri bildirim**; arada **gürültü** (engel)\n• **Dikey iletişim**: Yukarıdan aşağı (emir, bilgi) ve aşağıdan yukarı (öneri, rapor)\n• **Yatay iletişim**: Aynı düzeydekiler arasında (zümre öğretmenleri)\n• **Çapraz iletişim**: Farklı birim ve düzeyler arasında\n• **Formal ve informal iletişim**: Resmî kanallar ve **söylenti (dedikodu) zinciri**"
-     ]
-    },
-    {
-     "id": "q12",
-     "olay": "Bir okulda matematik ve fen bilimleri zümre başkanları, ortak bir bilim şenliği düzenlemek için doğrudan birbirleriyle görüşmektedir.",
-     "soru": "Aynı düzeydeki bu iki zümre başkanı arasındaki iletişim hangisidir?",
-     "dogru": "Yatay",
-     "yanlis": "Dikey",
-     "dogruSolda": false,
-     "tabela": "Yatay",
-     "aciklama": "Aynı hiyerarşik düzeydekiler arasındaki iletişim yataydır.",
-     "yanlisNeden": "Dikey iletişim üst-ast arasındadır."
-    },
-    {
-     "id": "q18",
-     "olay": "Bir okulun rehber öğretmeni, bir öğrencinin nakli konusunda doğrudan başka bir okulun müdür yardımcısıyla görüşmüştür.",
-     "soru": "Farklı birimlerde ve farklı düzeylerde bulunan kişiler arasındaki bu iletişim hangisidir?",
-     "dogru": "Çapraz iletişim",
-     "yanlis": "Yatay iletişim",
-     "dogruSolda": false,
-     "tabela": "Çapraz iletişim",
-     "aciklama": "Yatay iletişim aynı düzeydekiler arasındadır; birim ve düzey farklıysa çapraz iletişimdir.",
-     "yanlisNeden": "Düzey tuzağı: Aynı düzeydekiler arasındadır."
-    },
-    {
-     "id": "q01",
-     "olay": "Schein örgüt kültürünü yapay ürünler, benimsenen değerler ve temel varsayımlar olmak üzere üç düzeyde ele alır.",
-     "soru": "Buna göre örgüt kültürünün en derin, çoğu zaman farkında olunmayan ve değiştirilmesi en zor düzeyi hangisidir?",
-     "dogru": "Temel varsayımlar",
-     "yanlis": "Benimsenen değerler",
-     "dogruSolda": false,
-     "tabela": "Temel varsayımlar",
-     "aciklama": "Temel varsayımlar sorgulanmadan kabul edilen, çoğu zaman bilinçsiz inançlardır; en derin düzeydir.",
-     "yanlisNeden": "Benimsenen değerler orta düzeydir.",
-     "anlat": [
-      "**Örgütsel İletişim**\n\n• **Etkin dinleme, empati**: Sağlıklı iletişimin temel becerileri",
-      "**Örgüt Kültürü ve İklimi**\n\n• **Örgüt kültürü:** Örgüt üyelerince paylaşılan **değer, inanç, norm ve varsayımlar**dır; derin ve kalıcıdır. Schein'e göre üç düzeyi vardır: **yapay ürünler** (semboller, törenler), **benimsenen değerler**, **temel varsayımlar**."
-     ]
-    },
-    {
-     "id": "q02",
-     "olay": "Bir okulda her pazartesi yapılan bayrak töreni, okulun logosu ve koridorlardaki panolar, okula ilk kez gelen bir ziyaretçinin hemen fark edebildiği kültür öğeleridir.",
-     "soru": "Schein'e göre bu öğeler örgüt kültürünün aşağıdaki düzeylerinden hangisinde yer alır?",
-     "dogru": "Yapay ürünler",
+     "id": "k1",
+     "olay": "Okulda yıllardır süren \"mezunlar günü\" geleneği ve ortak değerler.",
+     "soru": "Bu hangi kavrama girer?",
+     "dogru": "Örgüt kültürü",
      "yanlis": "Örgüt iklimi",
-     "dogruSolda": false,
-     "tabela": "Yapay ürünler",
-     "aciklama": "Törenler, logolar ve fiziksel düzen kültürün en görünür düzeyi olan yapay ürünlerdir.",
-     "yanlisNeden": "Örgüt iklimi çalışanların algısıdır."
+     "dogruSolda": true,
+     "tabela": "Örgüt kültürü",
+     "aciklama": "Paylaşılan değer ve gelenek kültürdür.",
+     "yanlisNeden": "İklim çalışanların algısıdır.",
+     "anlat": [
+      "**Bu bölümün beş kavramı:**\n• **Karar verme:** yönetimin özü (Simon)\n• **İletişim:** kaynak, ileti, kanal, alıcı, geri bildirim\n• **Kültür:** paylaşılan derin değerler\n• **İklim:** çalışanların örgüt algısı\n• **Örgüt sağlığı:** uzun vadede yaşama ve gelişme gücü"
+     ]
     },
     {
-     "id": "q03",
-     "olay": "Örgüt iklimiyle ilgili\nI. Çalışanların örgüte ilişkin ortak algılarını yansıtır.\nII. Örgüt kültürüne göre daha kısa sürede değişebilir.\nIII. Örgüt kültürünün en derin ve değiştirilmesi en zor düzeyidir.",
-     "soru": "ifadelerinden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "Yalnız III",
-     "dogruSolda": true,
-     "tabela": "Örgüt Kültürü ve İklimi",
-     "aciklama": "III seçilir; en derin ve değiştirilmesi en zor düzey iklim değil, kültürün temel varsayımlarıdır (Schein). İklim çalışanların algılarıdır ve kültüre göre daha çabuk değişir.",
-     "yanlisNeden": "Yanlış öncül: En derin düzey kültürün temel varsayımlarıdır."
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Örgüt Kültürü ve İklimi",
-   "alt": "Örgüt sağlığı, Johari Penceresi ve Etkili Okul",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q16",
-     "olay": "Bir okulda yapılan anket çalışmasında öğretmenlerin büyük çoğunluğu okulu \"destekleyici, adil ve güven veren bir yer\" olarak nitelendirmiştir.",
-     "soru": "Çalışanların okul hakkındaki bu ortak algıları aşağıdaki kavramlardan hangisiyle ifade edilir?",
+     "id": "k2",
+     "olay": "Öğretmenlerin \"Bu okulda kendimi rahat ve değerli hissediyorum\" demesi.",
+     "soru": "Bu hangi kavram?",
      "dogru": "Örgüt iklimi",
      "yanlis": "Örgüt kültürü",
      "dogruSolda": false,
      "tabela": "Örgüt iklimi",
-     "aciklama": "Kültür paylaşılan değer ve inançlardır; çalışanların okula ilişkin ortak algısı örgüt iklimidir.",
-     "yanlisNeden": "Yakın kavram: Kültür paylaşılan değer, inanç ve varsayımlardır; en çok düşülen şık budur."
-    },
+     "aciklama": "Algı, his, atmosfer iklimdir.",
+     "yanlisNeden": "Kültür derin değer ve varsayımlardır."
+    }
+   ]
+  },
+  {
+   "id": "karar",
+   "ad": "Karar yolu",
+   "alt": "Simon, aşamalar, çöp tenekesi, grup teknikleri",
+   "varis": "Okul",
+   "duraklar": [
     {
-     "id": "q21",
-     "olay": "Bir okulda yıllardır süren mezuniyet töreni, okulun kahramanlarına dair anlatılan hikâyeler ve okul arması gibi unsurlar dikkat çekmektedir.",
-     "soru": "Schein'e göre bu unsurlar örgüt kültürünün aşağıdaki düzeylerinden hangisinde yer alır?",
-     "dogru": "Yapay ürünler",
-     "yanlis": "Örgüt iklimi",
+     "id": "r1",
+     "olay": "Müdür, \"Elimizdeki bilgiyle yeterince iyi bir çözüm bu\" diyerek seçimini yaptı.",
+     "soru": "Simon'a göre bu nedir?",
+     "dogru": "Sınırlı rasyonellik",
+     "yanlis": "Grup düşüncesi",
      "dogruSolda": false,
-     "tabela": "Yapay ürünler",
-     "aciklama": "Tören, hikâye, sembol gibi görünen unsurlar kültürün yapay ürünleridir. En derin düzey temel varsayımlardır."
-    },
-    {
-     "id": "q04",
-     "olay": "Bir okulda öğretmenler birbirine ve müdüre güvenmekte; müdür öğretmenlere destek olmakta, ilişkiler içten ve samimi bir biçimde sürmektedir.",
-     "soru": "Bu okulun iklimi hangisiyle adlandırılır?",
-     "dogru": "Açık iklim",
-     "yanlis": "Kopuk iklim",
-     "dogruSolda": false,
-     "tabela": "Açık iklim",
-     "aciklama": "Halpin ve Croft'a göre açık iklimde ilişkiler içten ve güvene dayalıdır.",
-     "yanlisNeden": "\"Kopuk\" iklim Halpin-Croft'un tipleri arasında bu adla geçmez.",
+     "tabela": "Sınırlı rasyonellik",
+     "aciklama": "Tatmin edici kararı seçmek sınırlı rasyonelliktir.",
+     "yanlisNeden": "Grup düşüncesi uyum baskısıyla eleştirinin susmasıdır.",
      "anlat": [
-      "**Örgüt Kültürü ve İklimi**\n\n• **Örgüt iklimi:** Çalışanların örgüt hakkındaki **algıları** ve örgütün \"kişiliği\"dir; kültüre göre daha yüzeysel ve değişkendir. Halpin ve Croft okul iklimini **açık**tan **kapalı**ya uzanan tiplerle sınıflandırdı.\n**Kültür mü iklim mi?** **Değerler, inançlar, varsayımlar** → kültür. **Algı, his, atmosfer** → iklim. Okulun yıllardır süren törenleri, hikâyeleri, kahramanları → kültür (yapay ürünler)."
+      "**Herbert Simon:** yönetim bir **karar verme sürecidir**.\n\n**Sınırlı rasyonellik:** yönetici tüm seçenekleri bilemez; en iyiyi değil **tatmin edici** olanı seçer.\n\n**Karar verme aşamaları:**\nsorunun tanımlanması → seçeneklerin belirlenmesi → seçeneklerin değerlendirilmesi → karar → uygulama ve değerlendirme"
      ]
     },
     {
-     "id": "q22",
-     "olay": "I. Değerler, inançlar ve varsayımlar kültürle ilgilidir.\nII. Çalışanların örgüt hakkındaki algıları iklimle ilgilidir.\nIII. İklim kültüre göre daha derin ve kalıcıdır.",
-     "soru": "Örgüt kültürü ve iklimiyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-     "dogru": "I ve II",
-     "yanlis": "I ve III",
-     "dogruSolda": true,
-     "tabela": "Örgüt Kültürü ve İklimi",
-     "aciklama": "Kültür derin ve kalıcı, iklim ise daha yüzeysel ve değişkendir."
-    },
-    {
-     "id": "q25",
-     "olay": "Hangisi sağlıklı bir örgütün özelliği değildir?",
+     "id": "r2",
+     "olay": "Karar sürecinde ilk aşama hangisidir?",
      "soru": "",
-     "dogru": "Sorunlar ortaya çıktıktan sonra tepki vermesi",
-     "yanlis": "Örgütsel bağlılığın gelişmiş olması",
+     "dogru": "Sorunun tanımlanması",
+     "yanlis": "Seçeneklerin değerlendirilmesi",
      "dogruSolda": true,
-     "tabela": "Örgüt sağlığı",
-     "aciklama": "Sağlıklı örgüt proaktiftir, sorun çıkmadan önlem alır; yalnızca sorun çıktıktan sonra tepki vermek sağlıksız örgütün özelliğidir.",
-     "yanlisNeden": "Sağlıklı örgütte örgütsel bağlılık ve moral yüksektir.",
+     "tabela": "Sorunun tanımlanması",
+     "aciklama": "Önce sorun tanımlanır.",
+     "yanlisNeden": "Seçenekleri değerlendirmek üçüncü aşamadır."
+    },
+    {
+     "id": "r3",
+     "olay": "Müdür devamsızlık sorununu tanımladı ve olası üç çözüm yazdı. Sırada ne var?",
+     "soru": "",
+     "dogru": "Seçenekleri değerlendirmek",
+     "yanlis": "Uygulamak",
+     "dogruSolda": false,
+     "tabela": "Seçenekleri değerlendirmek",
+     "aciklama": "Seçenekler belirlendikten sonra değerlendirilir.",
+     "yanlisNeden": "Uygulama karardan sonradır."
+    },
+    {
+     "id": "r4",
+     "olay": "Okulda bir toplantıda kimin geleceği, hangi sorunun konuşulacağı belirsizdi; karar tesadüfen çıktı.",
+     "soru": "Hangi model?",
+     "dogru": "Çöp tenekesi",
+     "yanlis": "Sınırlı rasyonellik",
+     "dogruSolda": true,
+     "tabela": "Çöp tenekesi",
+     "aciklama": "Sorun, çözüm ve katılımcıların rastlantısal buluşması çöp tenekesi modelidir.",
+     "yanlisNeden": "Sınırlı rasyonellik tek yöneticinin tatmin edici seçimidir.",
      "anlat": [
-      "**Örgüt sağlığı**\n\n**Örgüt sağlığı (Miles):** Örgütün yalnızca bugün işini yapması değil, **uzun vadede** varlığını sürdürmesi, çevreye uyum sağlaması ve gelişmesidir.\n• **Uzun vadede etkili**: Uzun vadede etkili değil\n• **Yeniliğe ve gelişime açık**: Yeniliğe kapalı\n• Çalışanlar kararlara **katılır**: Kararları tepe yönetim alır, çalışan uygular\n• **Örgütsel bağlılık ve moral yüksek**: Bağlılık ve moral düşük",
-      "**Örgüt sağlığı**\n\n• **Proaktif**: sorun çıkmadan önlem alır: **Reaktif**: sorun çıktıktan sonra tepki verir\n• **İş stresi, devamsızlık ve işten ayrılma az**: İş stresi, devamsızlık ve işten ayrılma çok\n• **İletişim açık ve güçlü**: İletişim zayıf\nBak hocam: \"Örgüt iklimi\" çalışanların örgütü nasıl **algıladığıdır**; \"örgüt sağlığı\" örgütün **uzun vadede yaşama ve gelişme gücüdür**."
+      "**Çöp tenekesi modeli (Cohen, March, Olsen):** okul gibi **belirsiz örgütlerde** sorunlar, çözümler ve katılımcılar **rastlantısal** biçimde bir araya gelir.\n\n**Grup düşüncesi (groupthink):** **uyum baskısı** yüzünden eleştirel düşüncenin bastırılması."
      ]
     },
     {
-     "id": "q05",
-     "olay": "Bir okul müdürü, öğretmenlere gönderdiği duyuruların doğru anlaşılıp anlaşılmadığını öğrenmek için onlardan görüş istemekte ve gelen yanıtlara göre mesajını yeniden düzenlemektedir.",
-     "soru": "İletişimi tek yönlü olmaktan çıkaran bu öğe hangisidir?",
+     "id": "r5",
+     "olay": "Kurulda herkes müdürün önerisine itiraz etmek istedi ama \"uyumu bozmayalım\" diye susup onayladı.",
+     "soru": "Bu nedir?",
+     "dogru": "Grup düşüncesi (groupthink)",
+     "yanlis": "Beyin fırtınası",
+     "dogruSolda": false,
+     "tabela": "Grup düşüncesi (groupthink)",
+     "aciklama": "Uyum baskısıyla eleştirinin susması grup düşüncesidir.",
+     "yanlisNeden": "Beyin fırtınası özgürce fikir üretmektir."
+    },
+    {
+     "id": "r6",
+     "olay": "Çöp tenekesi modeli kimlerindir?",
+     "soru": "",
+     "dogru": "Cohen, March, Olsen",
+     "yanlis": "Luft ve Ingham",
+     "dogruSolda": true,
+     "tabela": "Cohen, March, Olsen",
+     "aciklama": "Çöp tenekesi modeli Cohen, March ve Olsen'indir.",
+     "yanlisNeden": "Luft ve Ingham Johari penceresidir."
+    },
+    {
+     "id": "r7",
+     "olay": "Öğretmenler, hiç eleştirmeden aklına gelen her fikri tahtaya yazdı.",
+     "soru": "Hangi teknik?",
+     "dogru": "Beyin fırtınası",
+     "yanlis": "Delphi",
+     "dogruSolda": false,
+     "tabela": "Beyin fırtınası",
+     "aciklama": "Eleştirisiz serbest fikir üretimi beyin fırtınasıdır.",
+     "yanlisNeden": "Delphi'de uzmanlar yüz yüze gelmez.",
+     "anlat": [
+      "**Grup karar teknikleri:**\n• **Beyin fırtınası:** eleştirmeden çok sayıda fikir üretmek\n• **Delphi:** uzmanlar **yüz yüze gelmeden**, yazılı turlarla görüş birliğine varır\n• **Nominal grup tekniği:** herkes **önce tek başına** fikir yazar, sonra **oylanır**"
+     ]
+    },
+    {
+     "id": "r8",
+     "olay": "İlçe, farklı şehirlerdeki uzmanlara anketi üç tur e-postayla gönderip görüş birliği sağladı.",
+     "soru": "Hangi teknik?",
+     "dogru": "Delphi",
+     "yanlis": "Nominal grup",
+     "dogruSolda": true,
+     "tabela": "Delphi",
+     "aciklama": "Yüz yüze gelmeden yazılı turlarla uzlaşma Delphi'dir.",
+     "yanlisNeden": "Nominal grupta katılımcılar bir aradadır."
+    },
+    {
+     "id": "r9",
+     "olay": "Toplantıda herkes önce fikrini sessizce kâğıda yazdı, sonra fikirler sıralanıp oylandı.",
+     "soru": "Hangi teknik?",
+     "dogru": "Nominal grup tekniği",
+     "yanlis": "Beyin fırtınası",
+     "dogruSolda": false,
+     "tabela": "Nominal grup tekniği",
+     "aciklama": "Bireysel fikir yazımı ve oylama nominal gruptur.",
+     "yanlisNeden": "Beyin fırtınasında fikirler sesli ve hep birlikte üretilir."
+    }
+   ]
+  },
+  {
+   "id": "iletisim",
+   "ad": "İletişim yolu",
+   "alt": "Süreç ve yönler",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "i1",
+     "olay": "Müdür duyuruyu okudu ama hoparlör cızırdadığı için öğrenciler anlamadı.",
+     "soru": "İletişim sürecinde cızırtı nedir?",
+     "dogru": "Gürültü",
+     "yanlis": "Geri bildirim",
+     "dogruSolda": true,
+     "tabela": "Gürültü",
+     "aciklama": "İletiyi bozan engel gürültüdür.",
+     "yanlisNeden": "Geri bildirim alıcının kaynağa dönüşüdür.",
+     "anlat": [
+      "**İletişim süreci:** **kaynak → ileti → kanal → alıcı → geri bildirim**; arada **gürültü** (engel).\n\n• **Etkin dinleme ve empati:** sağlıklı iletişimin temel becerileri"
+     ]
+    },
+    {
+     "id": "i2",
+     "olay": "Öğretmen, \"Anlattığımı anladınız mı?\" diye sorup öğrencilerin cevabını dinledi.",
+     "soru": "Sürecin hangi öğesi?",
      "dogru": "Geri bildirim",
-     "yanlis": "Gürültü",
+     "yanlis": "Kanal",
      "dogruSolda": false,
      "tabela": "Geri bildirim",
-     "aciklama": "Geri bildirim, alıcının kaynağa dönüt vermesidir ve iletişimi iki yönlü yapar.",
-     "yanlisNeden": "Gürültü iletişimi bozan engeldir.",
+     "aciklama": "Alıcının cevabı geri bildirimdir.",
+     "yanlisNeden": "Kanal iletinin gittiği yoldur."
+    },
+    {
+     "id": "i3",
+     "olay": "Müdür, duyuruyu e-posta yerine panoya astı.",
+     "soru": "Pano iletişim sürecinde nedir?",
+     "dogru": "Kanal",
+     "yanlis": "İleti",
+     "dogruSolda": true,
+     "tabela": "Kanal",
+     "aciklama": "İletinin gittiği yol kanaldır.",
+     "yanlisNeden": "İleti duyurunun içeriğidir."
+    },
+    {
+     "id": "i4",
+     "olay": "Müdür, veliyi sözünü kesmeden dinledi, söylediğini kendi cümlesiyle tekrar etti.",
+     "soru": "Hangi beceri?",
+     "dogru": "Etkin dinleme",
+     "yanlis": "Gürültü",
+     "dogruSolda": false,
+     "tabela": "Etkin dinleme",
+     "aciklama": "Dikkatle dinleyip yansıtmak etkin dinlemedir.",
+     "yanlisNeden": "Gürültü iletişimi bozan engeldir."
+    },
+    {
+     "id": "i5",
+     "olay": "Müdür, öğretmenlere yeni nöbet talimatını yazıyla bildirdi.",
+     "soru": "Hangi iletişim?",
+     "dogru": "Dikey (yukarıdan aşağı)",
+     "yanlis": "Yatay",
+     "dogruSolda": true,
+     "tabela": "Dikey (yukarıdan aşağı)",
+     "aciklama": "Amirden asta emir dikey iletişimdir.",
+     "yanlisNeden": "Yatay iletişim aynı düzeydekiler arasındadır.",
      "anlat": [
-      "**Johari Penceresi ve Etkili Okul**\n\n**Johari Penceresi (Luft ve Ingham):** Kişinin kendisi hakkında bildiği ile başkalarının bildiği.\n• **Başkaları biliyor**: Ben biliyorum: **Açık** alan; Ben bilmiyorum: **Kör** alan\n• **Başkaları bilmiyor**: Ben biliyorum: **Gizli** alan; Ben bilmiyorum: **Bilinmeyen** alan\n• Kör alan **geri bildirimle**, gizli alan **kendini açmayla** küçülür; açık alan büyüdükçe iletişim güçlenir."
+      "**İletişimin yönleri:**\n• **Dikey:** yukarıdan aşağı (emir, bilgi), aşağıdan yukarı (öneri, rapor)\n• **Yatay:** aynı düzeydekiler arasında (zümre öğretmenleri)\n• **Çapraz:** farklı birim ve düzeyler arasında\n• **Formal ve informal:** resmî kanallar ve **söylenti (dedikodu) zinciri**"
      ]
     },
     {
-     "id": "q26",
-     "olay": "Etkili okul araştırmalarına göre bir okulun \"etkili\" sayılmasındaki temel ölçüt hangisidir?",
-     "soru": "",
-     "dogru": "Bütün öğrencilerin temel becerileri kazanması",
-     "yanlis": "Öğrencilerin sınavla seçilerek alınması",
+     "id": "i6",
+     "olay": "Öğretmen, müdüre yeni bir proje önerisi sundu.",
+     "soru": "Hangi iletişim?",
+     "dogru": "Dikey (aşağıdan yukarı)",
+     "yanlis": "Çapraz",
      "dogruSolda": false,
-     "tabela": "Johari Penceresi ve Etkili",
-     "aciklama": "Donanım ve gelir akla gelir. Etkili okul, öğrencinin sosyoekonomik durumuna bakmadan herkesin temel becerileri kazandığı okuldur.",
-     "yanlisNeden": "Seçme etkisi: Başarı okuldan değil seçimden gelir.",
+     "tabela": "Dikey (aşağıdan yukarı)",
+     "aciklama": "Asttan üste öneri dikey iletişimdir.",
+     "yanlisNeden": "Çapraz iletişim farklı birim ve düzeyler arasındadır."
+    },
+    {
+     "id": "i7",
+     "olay": "İki matematik öğretmeni ortak sınav için birbiriyle görüştü.",
+     "soru": "Hangi iletişim?",
+     "dogru": "Yatay",
+     "yanlis": "Dikey",
+     "dogruSolda": true,
+     "tabela": "Yatay",
+     "aciklama": "Aynı düzeydekiler arasındaki iletişim yataydır.",
+     "yanlisNeden": "Dikey iletişim amir-ast arasındadır."
+    },
+    {
+     "id": "i8",
+     "olay": "Rehber öğretmen, başka birimdeki müdür yardımcısı ile doğrudan görüştü.",
+     "soru": "Hangi iletişim?",
+     "dogru": "Çapraz",
+     "yanlis": "Yatay",
+     "dogruSolda": false,
+     "tabela": "Çapraz",
+     "aciklama": "Farklı birim ve düzeyler arası iletişim çaprazdır.",
+     "yanlisNeden": "Yatay iletişim aynı düzeyde, genelde aynı birimdedir."
+    },
+    {
+     "id": "i9",
+     "olay": "\"Müdür tayin istemiş\" haberi resmî bir yazı olmadan bütün okula yayıldı.",
+     "soru": "Hangi iletişim?",
+     "dogru": "İnformal (söylenti zinciri)",
+     "yanlis": "Formal",
+     "dogruSolda": true,
+     "tabela": "İnformal (söylenti zinciri)",
+     "aciklama": "Resmî kanal dışında yayılan haber informal iletişimdir.",
+     "yanlisNeden": "Formal iletişim resmî kanallardan yapılır."
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür ve iklim yolu",
+   "alt": "Schein, Halpin-Croft",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "c1",
+     "olay": "Okulun arması, marşı ve her yıl yapılan bahar şenliği.",
+     "soru": "Schein'e göre hangi düzey?",
+     "dogru": "Yapay ürünler",
+     "yanlis": "Temel varsayımlar",
+     "dogruSolda": true,
+     "tabela": "Yapay ürünler",
+     "aciklama": "Görünen semboller ve törenler yapay ürünlerdir.",
+     "yanlisNeden": "Temel varsayımlar görünmez, en derin inançlardır.",
      "anlat": [
-      "**Johari Penceresi ve Etkili Okul**\n\n**Etkili okul (Edmonds):** Öğrencilerin tamamının, **sosyoekonomik durumuna bakılmadan**, temel becerileri kazandığı okul. Özellikleri: **güçlü öğretim liderliği**, yüksek başarı beklentisi, güvenli ve düzenli ortam, temel becerilere odaklanma, başarının **sürekli izlenmesi**.\nBak hocam: Etkili okul zengin okul değildir. Ölçü, dezavantajlı öğrencinin de öğrenmesidir."
+      "**Örgüt kültürü:** üyelerin paylaştığı **değer, inanç, norm ve varsayımlar**; **derin ve kalıcıdır**.\n\n**Schein'e göre üç düzey:**\n• **Yapay ürünler:** semboller, törenler (görünen)\n• **Benimsenen değerler:** dile getirilen değerler\n• **Temel varsayımlar:** sorgulanmadan kabul edilen en derin inançlar"
      ]
+    },
+    {
+     "id": "c2",
+     "olay": "Okul, panosuna \"Biz dürüstlüğe ve emeğe inanırız\" yazdı.",
+     "soru": "Schein'e göre hangi düzey?",
+     "dogru": "Benimsenen değerler",
+     "yanlis": "Yapay ürünler",
+     "dogruSolda": false,
+     "tabela": "Benimsenen değerler",
+     "aciklama": "Dile getirilen değerler benimsenen değerlerdir.",
+     "yanlisNeden": "Yapay ürünler sembol ve törenlerdir."
+    },
+    {
+     "id": "c3",
+     "olay": "Öğretmenlerin hiç tartışmadan kabul ettiği inanç: \"Her çocuk öğrenebilir.\"",
+     "soru": "Schein'e göre hangi düzey?",
+     "dogru": "Temel varsayımlar",
+     "yanlis": "Benimsenen değerler",
+     "dogruSolda": true,
+     "tabela": "Temel varsayımlar",
+     "aciklama": "Sorgulanmadan kabul edilen en derin inanç temel varsayımdır.",
+     "yanlisNeden": "Benimsenen değerler açıkça söylenen değerlerdir."
+    },
+    {
+     "id": "c4",
+     "olay": "Yeni müdür gelince öğretmenler okulun havasını bir ayda çok daha sıcak hissetmeye başladı.",
+     "soru": "Değişen nedir?",
+     "dogru": "Örgüt iklimi",
+     "yanlis": "Örgüt kültürü",
+     "dogruSolda": false,
+     "tabela": "Örgüt iklimi",
+     "aciklama": "Kısa sürede değişen algı ve atmosfer iklimdir.",
+     "yanlisNeden": "Kültür derin ve kalıcıdır; bir ayda değişmez.",
+     "anlat": [
+      "**Örgüt iklimi:** çalışanların örgüt hakkındaki **algıları**; örgütün **\"kişiliği\"**. Kültüre göre **daha yüzeysel ve değişkendir**.\n\n**Halpin ve Croft:** okul iklimini **açıktan kapalıya** uzanan tiplerle sınıflandırdı.\n\n**Kural:** değer, inanç, varsayım → **kültür**; algı, his, atmosfer → **iklim**."
+     ]
+    },
+    {
+     "id": "c5",
+     "olay": "Okul iklimini açıktan kapalıya uzanan tiplerle sınıflandıran kimdir?",
+     "soru": "",
+     "dogru": "Halpin ve Croft",
+     "yanlis": "Schein",
+     "dogruSolda": true,
+     "tabela": "Halpin ve Croft",
+     "aciklama": "Okul iklimi tipleri Halpin ve Croft'undur.",
+     "yanlisNeden": "Schein kültürün üç düzeyidir."
+    },
+    {
+     "id": "c6",
+     "olay": "İklim ile kültür arasındaki fark hangisidir?",
+     "soru": "",
+     "dogru": "İklim daha yüzeysel ve değişkendir",
+     "yanlis": "Kültür daha yüzeysel ve değişkendir",
+     "dogruSolda": false,
+     "tabela": "İklim daha yüzeysel",
+     "aciklama": "İklim algıdır ve değişkendir; kültür derin ve kalıcıdır.",
+     "yanlisNeden": "Tersi doğrudur."
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Örgüt sağlığı yolu",
+   "alt": "Miles, sağlıklı ve sağlıksız örgüt",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "s1",
+     "olay": "Örgüt sağlığı kavramı kimindir?",
+     "soru": "",
+     "dogru": "Miles",
+     "yanlis": "Halpin",
+     "dogruSolda": true,
+     "tabela": "Miles",
+     "aciklama": "Örgüt sağlığı Miles'ındır.",
+     "yanlisNeden": "Halpin ve Croft örgüt iklimi tipleridir.",
+     "anlat": [
+      "**Örgüt sağlığı (Miles):** örgütün yalnız bugün işini yapması değil, **uzun vadede** varlığını sürdürmesi, çevreye **uyum** sağlaması ve **gelişmesidir**.\n\n**Sağlıklı örgüt:** uzun vadede etkili, **yeniliğe açık**, çalışanlar **kararlara katılır**, bağlılık ve moral yüksek.\n\n**Sağlıksız örgüt:** yeniliğe kapalı, kararları tepe alır, bağlılık ve moral düşük."
+     ]
+    },
+    {
+     "id": "s2",
+     "olay": "Örgüt sağlığı neyi anlatır?",
+     "soru": "",
+     "dogru": "Uzun vadede yaşama ve gelişme gücünü",
+     "yanlis": "Çalışanların örgüt algısını",
+     "dogruSolda": false,
+     "tabela": "Uzun vadede yaşama",
+     "aciklama": "Örgüt sağlığı uzun vadeli yaşama ve gelişmedir.",
+     "yanlisNeden": "Algı örgüt iklimidir."
+    },
+    {
+     "id": "s3",
+     "olay": "Okulda kararları yalnız müdür alıyor, öğretmenler yalnız uyguluyor, yeniliklere herkes kapalı.",
+     "soru": "Bu okul nasıl?",
+     "dogru": "Sağlıksız",
+     "yanlis": "Sağlıklı",
+     "dogruSolda": true,
+     "tabela": "Sağlıksız",
+     "aciklama": "Tepeden karar ve yeniliğe kapalılık sağlıksız örgütün işaretidir.",
+     "yanlisNeden": "Sağlıklı örgütte çalışan karara katılır."
+    },
+    {
+     "id": "s4",
+     "olay": "Okulda öğretmenler okula bağlı, morali yüksek ve yeni uygulamalara istekli.",
+     "soru": "Bu okul nasıl?",
+     "dogru": "Sağlıklı",
+     "yanlis": "Sağlıksız",
+     "dogruSolda": false,
+     "tabela": "Sağlıklı",
+     "aciklama": "Bağlılık, moral ve yeniliğe açıklık sağlıklı örgütü gösterir.",
+     "yanlisNeden": "Sağlıksız örgütte moral ve bağlılık düşüktür."
+    },
+    {
+     "id": "s5",
+     "olay": "Müdür, kış gelmeden çatıyı onarttı; su sızıntısı hiç yaşanmadı.",
+     "soru": "Bu davranış nasıl?",
+     "dogru": "Proaktif",
+     "yanlis": "Reaktif",
+     "dogruSolda": true,
+     "tabela": "Proaktif",
+     "aciklama": "Sorun çıkmadan önlem almak proaktiftir.",
+     "yanlisNeden": "Reaktif davranış sorundan sonra tepkidir.",
+     "anlat": [
+      "**Proaktif ve reaktif:**\n• **Sağlıklı örgüt proaktiftir:** sorun çıkmadan önlem alır.\n• **Sağlıksız örgüt reaktiftir:** sorun çıktıktan sonra tepki verir.\n\nSağlıklı örgütte **iş stresi, devamsızlık ve işten ayrılma az**, **iletişim açık ve güçlüdür**."
+     ]
+    },
+    {
+     "id": "s6",
+     "olay": "Okulda ancak veli şikâyet edince güvenlik önlemi alındı.",
+     "soru": "Bu davranış nasıl?",
+     "dogru": "Reaktif",
+     "yanlis": "Proaktif",
+     "dogruSolda": false,
+     "tabela": "Reaktif",
+     "aciklama": "Sorun çıktıktan sonra tepki reaktiftir.",
+     "yanlisNeden": "Proaktif önceden önlemdir."
+    },
+    {
+     "id": "s7",
+     "olay": "Okulda öğretmenlerin sık rapor alması ve tayin istemesi neyin işaretidir?",
+     "soru": "",
+     "dogru": "Sağlıksız örgüt",
+     "yanlis": "Sağlıklı örgüt",
+     "dogruSolda": true,
+     "tabela": "Sağlıksız örgüt",
+     "aciklama": "Yüksek devamsızlık ve işten ayrılma sağlıksız örgütü gösterir.",
+     "yanlisNeden": "Sağlıklı örgütte bunlar azdır."
+    }
+   ]
+  },
+  {
+   "id": "johari",
+   "ad": "Johari ve etkili okul yolu",
+   "alt": "Dört alan, Edmonds",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "j1",
+     "olay": "Müdürün toplantıda sürekli sözü kestiğini herkes biliyor ama kendisi farkında değil.",
+     "soru": "Johari'de hangi alan?",
+     "dogru": "Kör alan",
+     "yanlis": "Gizli alan",
+     "dogruSolda": false,
+     "tabela": "Kör alan",
+     "aciklama": "Başkalarının bilip kişinin bilmediği alan kördür.",
+     "yanlisNeden": "Gizli alanı kişi bilir, başkaları bilmez.",
+     "anlat": [
+      "**Johari Penceresi (Luft ve Ingham):** kişinin kendisi hakkında bildiği ve başkalarının bildiği.\n• **Açık alan:** ben biliyorum, başkaları da biliyor\n• **Kör alan:** ben bilmiyorum, başkaları biliyor\n• **Gizli alan:** ben biliyorum, başkaları bilmiyor\n• **Bilinmeyen alan:** ne ben ne başkaları biliyor\n\n**Kör alan geri bildirimle**, **gizli alan kendini açmayla** küçülür. Açık alan büyüdükçe iletişim güçlenir."
+     ]
+    },
+    {
+     "id": "j2",
+     "olay": "Öğretmen, sağlık sorununu biliyor ama kimseye anlatmadı.",
+     "soru": "Johari'de hangi alan?",
+     "dogru": "Gizli alan",
+     "yanlis": "Kör alan",
+     "dogruSolda": true,
+     "tabela": "Gizli alan",
+     "aciklama": "Kişinin bilip başkalarının bilmediği alan gizlidir.",
+     "yanlisNeden": "Kör alanı kişi bilmez."
+    },
+    {
+     "id": "j3",
+     "olay": "Müdürün dakik biri olduğunu hem kendisi hem bütün okul biliyor.",
+     "soru": "Johari'de hangi alan?",
+     "dogru": "Açık alan",
+     "yanlis": "Bilinmeyen alan",
+     "dogruSolda": false,
+     "tabela": "Açık alan",
+     "aciklama": "Herkesin bildiği alan açıktır.",
+     "yanlisNeden": "Bilinmeyen alanı kimse bilmez."
+    },
+    {
+     "id": "j4",
+     "olay": "Müdürün kriz anında nasıl davranacağını henüz ne kendisi ne de başkaları biliyor.",
+     "soru": "Johari'de hangi alan?",
+     "dogru": "Bilinmeyen alan",
+     "yanlis": "Gizli alan",
+     "dogruSolda": true,
+     "tabela": "Bilinmeyen alan",
+     "aciklama": "Kimsenin bilmediği alan bilinmeyendir.",
+     "yanlisNeden": "Gizli alanı kişi bilir."
+    },
+    {
+     "id": "j5",
+     "olay": "Johari'de kör alan nasıl küçülür?",
+     "soru": "",
+     "dogru": "Geri bildirim alarak",
+     "yanlis": "Kendini açarak",
+     "dogruSolda": false,
+     "tabela": "Geri bildirim alarak",
+     "aciklama": "Kör alan başkalarının geri bildirimiyle küçülür.",
+     "yanlisNeden": "Kendini açmak gizli alanı küçültür."
+    },
+    {
+     "id": "j6",
+     "olay": "Johari penceresini geliştirenler kimdir?",
+     "soru": "",
+     "dogru": "Luft ve Ingham",
+     "yanlis": "Cohen ve March",
+     "dogruSolda": true,
+     "tabela": "Luft ve Ingham",
+     "aciklama": "Johari, Luft ve Ingham'ın adlarından gelir.",
+     "yanlisNeden": "Cohen ve March çöp tenekesi modelindedir."
+    },
+    {
+     "id": "j7",
+     "olay": "Edmonds'a göre etkili okulun ölçütü nedir?",
+     "soru": "",
+     "dogru": "Bütün öğrencilerin, sosyoekonomik durumdan bağımsız öğrenmesi",
+     "yanlis": "Okulun bütçesinin yüksek olması",
+     "dogruSolda": false,
+     "tabela": "Bütün öğrencilerin",
+     "aciklama": "Etkili okulda her öğrenci temel becerileri kazanır.",
+     "yanlisNeden": "Etkili okul zengin okul demek değildir.",
+     "anlat": [
+      "**Etkili okul (Edmonds):** öğrencilerin **tamamının, sosyoekonomik durumuna bakılmadan**, temel becerileri kazandığı okul.\n\nÖzellikleri:\n• **Güçlü öğretim liderliği**\n• **Yüksek başarı beklentisi**\n• **Güvenli ve düzenli ortam**\n• **Temel becerilere odaklanma**\n• **Başarının sürekli izlenmesi**\n\nEtkili okul **zengin okul değildir**; ölçü, dezavantajlı öğrencinin de öğrenmesidir."
+     ]
+    },
+    {
+     "id": "j8",
+     "olay": "Müdür, her öğretmenin \"Bu çocuklar başarır\" inancıyla derse girmesini sağladı.",
+     "soru": "Etkili okulun hangi özelliği?",
+     "dogru": "Yüksek başarı beklentisi",
+     "yanlis": "Güvenli ortam",
+     "dogruSolda": true,
+     "tabela": "Yüksek başarı beklentisi",
+     "aciklama": "Her öğrenciden başarı beklemek yüksek başarı beklentisidir.",
+     "yanlisNeden": "Güvenli ortam düzen ve güvenlikle ilgilidir."
+    },
+    {
+     "id": "j9",
+     "olay": "Okul, her ay öğrencilerin okuma düzeyini ölçüp sonuçları izledi.",
+     "soru": "Etkili okulun hangi özelliği?",
+     "dogru": "Başarının sürekli izlenmesi",
+     "yanlis": "Güçlü öğretim liderliği",
+     "dogruSolda": false,
+     "tabela": "Başarının sürekli izlenmesi",
+     "aciklama": "Düzenli ölçüp izlemek başarının sürekli izlenmesidir.",
+     "yanlisNeden": "Öğretim liderliği müdürün öğretime önderliğidir."
+    },
+    {
+     "id": "j10",
+     "olay": "Müdür, ders gözlemine girip öğretmenlere öğretim konusunda önderlik etti.",
+     "soru": "Etkili okulun hangi özelliği?",
+     "dogru": "Güçlü öğretim liderliği",
+     "yanlis": "Temel becerilere odaklanma",
+     "dogruSolda": false,
+     "tabela": "Güçlü öğretim liderliği",
+     "aciklama": "Öğretime önderlik güçlü öğretim liderliğidir.",
+     "yanlisNeden": "Temel becerilere odaklanma programın odağıdır."
+    },
+    {
+     "id": "j11",
+     "olay": "Okulda kavga ve kargaşa yok; öğrenciler kendini güvende hissediyor.",
+     "soru": "Etkili okulun hangi özelliği?",
+     "dogru": "Güvenli ve düzenli ortam",
+     "yanlis": "Yüksek beklenti",
+     "dogruSolda": true,
+     "tabela": "Güvenli ve düzenli ortam",
+     "aciklama": "Güvenlik ve düzen etkili okulun özelliğidir.",
+     "yanlisNeden": "Yüksek beklenti öğrencinin başaracağına inanmaktır."
+    },
+    {
+     "id": "j12",
+     "olay": "Okul, okuma, yazma ve aritmetiği her şeyin önüne koydu.",
+     "soru": "Etkili okulun hangi özelliği?",
+     "dogru": "Temel becerilere odaklanma",
+     "yanlis": "Başarının izlenmesi",
+     "dogruSolda": false,
+     "tabela": "Temel becerilere odaklanma",
+     "aciklama": "Okuma, yazma, aritmetik temel becerilerdir.",
+     "yanlisNeden": "Başarının izlenmesi ölçme ile ilgilidir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Simon'a göre yönetici neden en iyi kararı veremez?",
+   "soru": "",
+   "dogru": "Bütün seçenekleri ve sonuçları bilemez",
+   "yanlis": "Grup baskısı altındadır",
+   "dogruSolda": true,
+   "tabela": "Bütün seçenekleri",
+   "aciklama": "Sınırlı rasyonellik: bilgi ve zaman sınırlıdır.",
+   "yanlisNeden": "Grup baskısı grup düşüncesinin konusudur."
+  },
+  {
+   "id": "e2",
+   "olay": "Müdür kararı uyguladı, sonra sonuçlarını değerlendirdi.",
+   "soru": "Bu karar sürecinin hangi aşaması?",
+   "dogru": "Son aşama: uygulama ve değerlendirme",
+   "yanlis": "İlk aşama: sorunu tanımlama",
+   "dogruSolda": false,
+   "tabela": "Son aşama: uygulama",
+   "aciklama": "Uygulama ve değerlendirme son aşamadır.",
+   "yanlisNeden": "Sorunu tanımlamak ilk aşamadır."
+  },
+  {
+   "id": "e3",
+   "olay": "Müdür, olası çözümlerin maliyetini ve yararını tek tek karşılaştırdı.",
+   "soru": "Karar sürecinin hangi aşaması?",
+   "dogru": "Seçeneklerin değerlendirilmesi",
+   "yanlis": "Seçeneklerin belirlenmesi",
+   "dogruSolda": true,
+   "tabela": "Seçeneklerin",
+   "aciklama": "Karşılaştırmak değerlendirme aşamasıdır.",
+   "yanlisNeden": "Belirleme seçenekleri listelemektir."
+  },
+  {
+   "id": "e4",
+   "olay": "Okullarda kararların belirsizlik içinde, rastlantısal biçimde çıkmasını anlatan model hangisi?",
+   "soru": "",
+   "dogru": "Çöp tenekesi",
+   "yanlis": "Delphi",
+   "dogruSolda": false,
+   "tabela": "Çöp tenekesi",
+   "aciklama": "Rastlantısal buluşma çöp tenekesi modelidir.",
+   "yanlisNeden": "Delphi bir grup karar tekniğidir."
+  },
+  {
+   "id": "e5",
+   "olay": "Kurulda kimse karşı fikir söylemedi; sonradan herkes kararın yanlış olduğunu fark etti.",
+   "soru": "Bu ne?",
+   "dogru": "Grup düşüncesi",
+   "yanlis": "Nominal grup",
+   "dogruSolda": true,
+   "tabela": "Grup düşüncesi",
+   "aciklama": "Uyum baskısıyla eleştiri susmuştur.",
+   "yanlisNeden": "Nominal grupta herkes önce kendi fikrini yazar."
+  },
+  {
+   "id": "e6",
+   "olay": "Bakanlık, program değişikliği için uzmanlara isimsiz anket gönderip yanıtları tekrar tekrar onlara geri yolladı.",
+   "soru": "Hangi teknik?",
+   "dogru": "Delphi",
+   "yanlis": "Beyin fırtınası",
+   "dogruSolda": false,
+   "tabela": "Delphi",
+   "aciklama": "Yüz yüze gelmeyen uzmanlarla yazılı turlar Delphi'dir.",
+   "yanlisNeden": "Beyin fırtınası yüz yüze, serbest fikir üretimidir."
+  },
+  {
+   "id": "e7",
+   "olay": "Öğretmenler önce kendi önerilerini yazdı, sonra tüm öneriler puanlanıp en yükseği seçildi.",
+   "soru": "Hangi teknik?",
+   "dogru": "Nominal grup",
+   "yanlis": "Delphi",
+   "dogruSolda": true,
+   "tabela": "Nominal grup",
+   "aciklama": "Bireysel yazım ve oylama nominal gruptur.",
+   "yanlisNeden": "Delphi'de katılımcılar bir araya gelmez."
+  },
+  {
+   "id": "e8",
+   "olay": "Zümre, \"Hiçbir fikir saçma değil\" kuralıyla on beş dakikada otuz fikir üretti.",
+   "soru": "Hangi teknik?",
+   "dogru": "Beyin fırtınası",
+   "yanlis": "Grup düşüncesi",
+   "dogruSolda": false,
+   "tabela": "Beyin fırtınası",
+   "aciklama": "Eleştirisiz çok fikir beyin fırtınasıdır.",
+   "yanlisNeden": "Grup düşüncesi eleştirinin bastırılmasıdır, teknik değildir."
+  },
+  {
+   "id": "e9",
+   "olay": "İletişim sürecinde iletiyi gönderen kimdir?",
+   "soru": "",
+   "dogru": "Kaynak",
+   "yanlis": "Alıcı",
+   "dogruSolda": true,
+   "tabela": "Kaynak",
+   "aciklama": "İletiyi gönderen kaynaktır.",
+   "yanlisNeden": "Alıcı iletiyi alandır."
+  },
+  {
+   "id": "e10",
+   "olay": "Öğrencinin, öğretmenin anlattığını yanlış anlamasına yol açan kafa karışıklığı.",
+   "soru": "Sürecin hangi öğesi?",
+   "dogru": "Gürültü",
+   "yanlis": "Kanal",
+   "dogruSolda": true,
+   "tabela": "Gürültü",
+   "aciklama": "İletiyi bozan her engel gürültüdür.",
+   "yanlisNeden": "Kanal iletinin yoludur."
+  },
+  {
+   "id": "e11",
+   "olay": "Öğretmenin anlattığı konunun içeriği iletişim sürecinde nedir?",
+   "soru": "",
+   "dogru": "İleti",
+   "yanlis": "Kaynak",
+   "dogruSolda": false,
+   "tabela": "İleti",
+   "aciklama": "Gönderilen içerik iletidir.",
+   "yanlisNeden": "Kaynak gönderen kişidir."
+  },
+  {
+   "id": "e12",
+   "olay": "Müdür, ilçeye aylık faaliyet raporu gönderdi.",
+   "soru": "Hangi iletişim?",
+   "dogru": "Dikey (aşağıdan yukarı)",
+   "yanlis": "Yatay",
+   "dogruSolda": true,
+   "tabela": "Dikey (aşağıdan yukarı)",
+   "aciklama": "Asttan üste rapor dikey iletişimdir.",
+   "yanlisNeden": "Yatay iletişim aynı düzeyde olur."
+  },
+  {
+   "id": "e13",
+   "olay": "Sınıf rehber öğretmenleri ortak bir veli toplantısı için kendi aralarında yazıştı.",
+   "soru": "Hangi iletişim?",
+   "dogru": "Yatay",
+   "yanlis": "Çapraz",
+   "dogruSolda": false,
+   "tabela": "Yatay",
+   "aciklama": "Aynı düzeydekiler arası yataydır.",
+   "yanlisNeden": "Çapraz iletişim farklı birim ve düzeyler arasındadır."
+  },
+  {
+   "id": "e14",
+   "olay": "Okul hemşiresi, doğrudan bir sınıf öğretmeniyle öğrencinin durumunu konuştu.",
+   "soru": "Hangi iletişim?",
+   "dogru": "Çapraz",
+   "yanlis": "Dikey",
+   "dogruSolda": true,
+   "tabela": "Çapraz",
+   "aciklama": "Farklı birim ve düzeyler arası doğrudan iletişim çaprazdır.",
+   "yanlisNeden": "Dikey iletişim amir-ast hattındadır."
+  },
+  {
+   "id": "e15",
+   "olay": "Okulda bir haber, resmî yoldan duyurulmadan kulaktan kulağa yayıldı.",
+   "soru": "Hangi iletişim?",
+   "dogru": "İnformal (dedikodu zinciri)",
+   "yanlis": "Formal",
+   "dogruSolda": false,
+   "tabela": "İnformal (dedikodu zinciri)",
+   "aciklama": "Resmî kanal dışı yayılma informaldir.",
+   "yanlisNeden": "Formal iletişim resmî kanallardandır."
+  },
+  {
+   "id": "e16",
+   "olay": "Müdür, öğretmenin yerine kendini koyup onun duygusunu anladığını gösterdi.",
+   "soru": "Hangi iletişim becerisi?",
+   "dogru": "Empati",
+   "yanlis": "Gürültü",
+   "dogruSolda": true,
+   "tabela": "Empati",
+   "aciklama": "Karşıdakinin duygusunu anlamak empatidir.",
+   "yanlisNeden": "Gürültü bir engeldir."
+  },
+  {
+   "id": "e17",
+   "olay": "Örgüt kültürünün tanımına en uygun olan hangisidir?",
+   "soru": "",
+   "dogru": "Paylaşılan değer, inanç, norm ve varsayımlar",
+   "yanlis": "Çalışanların örgüt algısı",
+   "dogruSolda": false,
+   "tabela": "Paylaşılan değer, inanç",
+   "aciklama": "Kültür paylaşılan derin değerlerdir.",
+   "yanlisNeden": "Algı iklimdir."
+  },
+  {
+   "id": "e18",
+   "olay": "Okulun duvarındaki mezun fotoğrafları ve her yıl tekrarlanan tören.",
+   "soru": "Schein'e göre hangi düzey?",
+   "dogru": "Yapay ürünler",
+   "yanlis": "Benimsenen değerler",
+   "dogruSolda": true,
+   "tabela": "Yapay ürünler",
+   "aciklama": "Görünen semboller yapay ürünlerdir.",
+   "yanlisNeden": "Benimsenen değerler dile getirilen değerlerdir."
+  },
+  {
+   "id": "e19",
+   "olay": "Okulun misyon belgesinde yazan \"Saygı ve sorumluluk\" değerleri.",
+   "soru": "Schein'e göre hangi düzey?",
+   "dogru": "Benimsenen değerler",
+   "yanlis": "Temel varsayımlar",
+   "dogruSolda": false,
+   "tabela": "Benimsenen değerler",
+   "aciklama": "Açıkça dile getirilen değerler benimsenen değerlerdir.",
+   "yanlisNeden": "Temel varsayımlar yazılmaz, sorgulanmadan kabul edilir."
+  },
+  {
+   "id": "e20",
+   "olay": "Kimsenin dile getirmediği ama herkesin davrandığı derin inanç: \"Öğretmen her zaman haklıdır.\"",
+   "soru": "Schein'e göre hangi düzey?",
+   "dogru": "Temel varsayımlar",
+   "yanlis": "Yapay ürünler",
+   "dogruSolda": false,
+   "tabela": "Temel varsayımlar",
+   "aciklama": "Sorgulanmayan derin inanç temel varsayımdır.",
+   "yanlisNeden": "Yapay ürünler görünen sembollerdir."
+  },
+  {
+   "id": "e21",
+   "olay": "Schein'e göre kültürün en derin düzeyi hangisidir?",
+   "soru": "",
+   "dogru": "Temel varsayımlar",
+   "yanlis": "Yapay ürünler",
+   "dogruSolda": true,
+   "tabela": "Temel varsayımlar",
+   "aciklama": "En derin düzey temel varsayımlardır.",
+   "yanlisNeden": "Yapay ürünler en görünen, en yüzey düzeydir."
+  },
+  {
+   "id": "e22",
+   "olay": "Bir anket öğretmenlere \"Okulunuzda kendinizi nasıl hissediyorsunuz?\" diye soruyor.",
+   "soru": "Anket neyi ölçüyor?",
+   "dogru": "Örgüt iklimi",
+   "yanlis": "Örgüt kültürü",
+   "dogruSolda": false,
+   "tabela": "Örgüt iklimi",
+   "aciklama": "His ve algı iklimdir.",
+   "yanlisNeden": "Kültür derin değer ve varsayımlardır."
+  },
+  {
+   "id": "e23",
+   "olay": "Okulun yıllardır anlatılan kahramanları ve hikâyeleri hangi kavrama girer?",
+   "soru": "",
+   "dogru": "Kültür (yapay ürünler)",
+   "yanlis": "İklim",
+   "dogruSolda": true,
+   "tabela": "Kültür (yapay ürünler)",
+   "aciklama": "Hikâye, kahraman, tören kültürün yapay ürünleridir.",
+   "yanlisNeden": "İklim algı ve atmosferdir."
+  },
+  {
+   "id": "e24",
+   "olay": "Halpin ve Croft okul iklimini nasıl sınıflandırdı?",
+   "soru": "",
+   "dogru": "Açıktan kapalıya",
+   "yanlis": "Proaktiften reaktife",
+   "dogruSolda": false,
+   "tabela": "Açıktan kapalıya",
+   "aciklama": "İklim tipleri açıktan kapalıya uzanır.",
+   "yanlisNeden": "Proaktif-reaktif örgüt sağlığıyla ilgilidir."
+  },
+  {
+   "id": "e25",
+   "olay": "Okul bugün işini yapıyor ama hiç yenilenmediği için birkaç yıl içinde çökecek.",
+   "soru": "Miles'a göre bu okul nasıl?",
+   "dogru": "Sağlıksız",
+   "yanlis": "Sağlıklı",
+   "dogruSolda": true,
+   "tabela": "Sağlıksız",
+   "aciklama": "Örgüt sağlığı uzun vadede yaşamaktır; bu okulda yok.",
+   "yanlisNeden": "Bugün iş yapmak sağlık için yetmez."
+  },
+  {
+   "id": "e26",
+   "olay": "Okulda öğretmenler kararlara katılıyor, iletişim açık ve güçlü.",
+   "soru": "Bu okul nasıl?",
+   "dogru": "Sağlıklı",
+   "yanlis": "Sağlıksız",
+   "dogruSolda": false,
+   "tabela": "Sağlıklı",
+   "aciklama": "Katılım ve açık iletişim sağlıklı örgütün işaretidir.",
+   "yanlisNeden": "Sağlıksız örgütte iletişim zayıftır."
+  },
+  {
+   "id": "e27",
+   "olay": "Müdür, sınav dönemi gelmeden öğretmenlerin iş yükünü dengeleyip stresi önledi.",
+   "soru": "Bu davranış nasıl?",
+   "dogru": "Proaktif",
+   "yanlis": "Reaktif",
+   "dogruSolda": true,
+   "tabela": "Proaktif",
+   "aciklama": "Önceden önlem proaktiftir.",
+   "yanlisNeden": "Reaktif tepki sorundan sonradır."
+  },
+  {
+   "id": "e28",
+   "olay": "Bahçede kaza olduktan sonra kırık banklar değiştirildi.",
+   "soru": "Bu davranış nasıl?",
+   "dogru": "Reaktif",
+   "yanlis": "Proaktif",
+   "dogruSolda": false,
+   "tabela": "Reaktif",
+   "aciklama": "Sorundan sonra tepki reaktiftir.",
+   "yanlisNeden": "Proaktif önceden önlemdir."
+  },
+  {
+   "id": "e29",
+   "olay": "Örgüt sağlığı ile örgüt iklimi arasındaki fark hangisidir?",
+   "soru": "",
+   "dogru": "Sağlık: uzun vadeli yaşama gücü; iklim: algı",
+   "yanlis": "Sağlık: algı; iklim: uzun vadeli yaşama gücü",
+   "dogruSolda": true,
+   "tabela": "Sağlık: uzun vadeli yaşama",
+   "aciklama": "Sağlık uzun vadeli yaşama ve gelişme, iklim algıdır.",
+   "yanlisNeden": "Tersi yanlıştır."
+  },
+  {
+   "id": "e30",
+   "olay": "Müdür, meslektaşının \"Toplantıda çok konuşuyorsun\" uyarısıyla kendi bilmediği bir yanını öğrendi.",
+   "soru": "Johari'de hangi alan küçüldü?",
+   "dogru": "Kör alan",
+   "yanlis": "Gizli alan",
+   "dogruSolda": true,
+   "tabela": "Kör alan",
+   "aciklama": "Geri bildirim kör alanı küçültür.",
+   "yanlisNeden": "Gizli alan kendini açınca küçülür."
+  },
+  {
+   "id": "e31",
+   "olay": "Öğretmen, ilk kez kendi kaygısını meslektaşlarına anlattı.",
+   "soru": "Johari'de hangi alan küçüldü?",
+   "dogru": "Gizli alan",
+   "yanlis": "Kör alan",
+   "dogruSolda": false,
+   "tabela": "Gizli alan",
+   "aciklama": "Kendini açmak gizli alanı küçültür.",
+   "yanlisNeden": "Kör alan geri bildirimle küçülür."
+  },
+  {
+   "id": "e32",
+   "olay": "Johari'de açık alan büyüdükçe ne olur?",
+   "soru": "",
+   "dogru": "İletişim güçlenir",
+   "yanlis": "İletişim zayıflar",
+   "dogruSolda": true,
+   "tabela": "İletişim güçlenir",
+   "aciklama": "Açık alan büyüdükçe iletişim güçlenir.",
+   "yanlisNeden": "Açık alan büyümesi iletişimi zayıflatmaz."
+  },
+  {
+   "id": "e33",
+   "olay": "Bir okul, dezavantajlı mahalledeki öğrencilerinin de tamamına okuma ve aritmetik kazandırdı.",
+   "soru": "Bu okul nedir?",
+   "dogru": "Etkili okul (Edmonds)",
+   "yanlis": "Sağlıksız okul",
+   "dogruSolda": false,
+   "tabela": "Etkili okul (Edmonds)",
+   "aciklama": "Sosyoekonomik durumdan bağımsız öğrenme etkili okuldur.",
+   "yanlisNeden": "Sağlıksız okul uzun vadede yaşayamaz."
+  },
+  {
+   "id": "e34",
+   "olay": "Etkili okul kavramı kiminle anılır?",
+   "soru": "",
+   "dogru": "Edmonds",
+   "yanlis": "Miles",
+   "dogruSolda": true,
+   "tabela": "Edmonds",
+   "aciklama": "Etkili okul Edmonds'undur.",
+   "yanlisNeden": "Miles örgüt sağlığıdır."
+  },
+  {
+   "id": "e35",
+   "olay": "Hangisi etkili okulun özelliği değildir?",
+   "soru": "",
+   "dogru": "Zengin bütçe",
+   "yanlis": "Yüksek başarı beklentisi",
+   "dogruSolda": false,
+   "tabela": "Zengin bütçe",
+   "aciklama": "Etkili okul zengin okul değildir.",
+   "yanlisNeden": "Yüksek beklenti etkili okulun özelliğidir."
+  }
+ ]
 }

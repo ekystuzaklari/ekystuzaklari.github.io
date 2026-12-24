@@ -1,363 +1,835 @@
 {
  "konu": "eb-b10",
  "ad": "Sınıf Yönetimi",
- "alt": "14 anlatım, 27 çatal.",
+ "alt": "Sınıf yönetimi: boyutlar, modeller, sekiz kuramcı, ben dili, müdahale, pekiştirme.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Sınıf yönetiminin boyutları",
-   "alt": "Sınıf yönetimi modelleri, Kuramcılar ve kavramları",
+   "id": "kisa",
+   "ad": "Kısa yol: önce önlem",
+   "alt": "Sınıf yönetimi nedir?",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q12",
-     "olay": "Bir öğretmen grup çalışması yapacağı derslerde sıraları küme düzenine, tartışma yapacağı derslerde ise U düzenine getirmektedir.",
-     "soru": "Öğretmenin bu uygulaması sınıf yönetiminin aşağıdaki boyutlarından hangisiyle ilgilidir?",
+     "id": "k1",
+     "olay": "Sınıf yönetiminin özü hangisidir?",
+     "soru": "",
+     "dogru": "Sorun çıkmadan düzeni ve ilişkileri kurmak",
+     "yanlis": "Sorun çıkınca cezalandırmak",
+     "dogruSolda": true,
+     "tabela": "Sorun çıkmadan düzeni",
+     "aciklama": "Sınıf yönetimi önleyicidir.",
+     "yanlisNeden": "Sonradan ceza tepkisel modeldir.",
+     "anlat": [
+      "**Sınıf yönetimi:** sorun çıktıktan sonra cezalandırmak değil, **sorun çıkmadan düzeni ve ilişkileri kurmaktır**.\n\nSınıf yönetimi **yalnız disiplin değildir**; fiziksel düzenden ilişkilere kadar beş boyutu vardır."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boyut",
+   "ad": "Boyutlar yolu",
+   "alt": "Beş boyut",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "b1",
+     "olay": "Öğretmen, grup çalışması için sıraları U biçiminde dizdi ve perdeleri açtı.",
+     "soru": "Sınıf yönetiminin hangi boyutu?",
      "dogru": "Fiziksel düzen",
      "yanlis": "Zaman yönetimi",
-     "dogruSolda": true,
+     "dogruSolda": false,
      "tabela": "Fiziksel düzen",
-     "aciklama": "Oturma düzeni, ışık, ısı ve gürültü gibi unsurlar sınıf yönetiminin fiziksel düzen boyutuna girer.",
-     "yanlisNeden": "Zaman yönetimi öğretim süresinin kullanımıdır.",
+     "aciklama": "Oturma düzeni ve ışık fiziksel düzendir.",
+     "yanlisNeden": "Zaman yönetimi sürenin verimli kullanımıdır.",
      "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Sınıf yönetimi, sorun çıktıktan sonra cezalandırmak değil, sorun çıkmadan düzeni ve ilişkileri kurmaktır.",
-      "**Sınıf yönetiminin boyutları**\n\nSınıf yönetimi yalnız disiplin değildir. Şu boyutları kapsar:\n• **Fiziksel düzen:** Oturma düzeni, ışık, ısı, gürültü\n• **Plan ve program:** Derslerin ve etkinliklerin planlanması\n• **Zaman yönetimi:** Öğretime ayrılan zamanın verimli kullanılması\n• **Davranış düzenleme:** Kurallar, istenmeyen davranışa müdahale\n• **İlişki düzenleme:** Öğretmen-öğrenci ve öğrenci-öğrenci ilişkileri"
+      "• **Fiziksel düzen:** oturma düzeni, ışık, ısı, gürültü\n• **Plan ve program:** derslerin ve etkinliklerin planlanması\n• **Zaman yönetimi:** öğretime ayrılan zamanın verimli kullanılması\n• **Davranış düzenleme:** kurallar, istenmeyen davranışa müdahale\n• **İlişki düzenleme:** öğretmen-öğrenci ve öğrenci-öğrenci ilişkileri"
      ]
     },
     {
-     "id": "q01",
-     "olay": "Bir öğretmen öğretim yılının ilk haftasında öğrencileriyle birlikte sınıf kurallarını belirlemiş, oturma düzenini ve derslerdeki rutinleri planlamış; böylece istenmeyen davranışlar ortaya çıkmadan önlem almıştır.",
-     "soru": "Öğretmenin uyguladığı sınıf yönetimi modeli hangisidir?",
-     "dogru": "Önlemsel model",
-     "yanlis": "Tepkisel model",
-     "dogruSolda": false,
-     "tabela": "Önlemsel model",
-     "aciklama": "Önlemsel (proaktif) model, istenmeyen davranışlar ortaya çıkmadan önce kurallar ve düzen oluşturmayı esas alır.",
-     "yanlisNeden": "Tepkisel model sorun çıktıktan sonra müdahale eder.",
-     "anlat": [
-      "**Sınıf yönetimi modelleri**\n\n• **Geleneksel (tepkisel)**: Sorun çıktıktan sonra müdahale edilir; ceza ön plandadır\n• **Önlemsel (proaktif)**: Sorun çıkmadan önce kurallar ve düzen kurulur\n• **Gelişimsel**: Öğrencinin yaş ve gelişim özellikleri dikkate alınır\n• **Bütünsel**: Bütün boyutlar birlikte ve sistemli ele alınır",
-      "**Sınıf yönetimi modelleri**\n\nSakın düşme: Kuralları **ilk günden** öğrencilerle birlikte belirleyen öğretmen **önlemsel** modeli uygular. İstenmeyen davranış olduktan sonra ceza veren öğretmen **tepkisel** modeldedir."
-     ]
-    },
-    {
-     "id": "q19",
-     "olay": "Bir öğretmen eğitim-öğretim yılının ilk gününde sınıf kurallarını öğrencileriyle birlikte belirliyor ve sonuçlarını önceden konuşuyor.",
-     "soru": "Öğretmenin uyguladığı sınıf yönetimi modeli hangisidir?",
-     "dogru": "Önlemsel (proaktif) model",
-     "yanlis": "Tepkisel-düzeltici model",
-     "dogruSolda": false,
-     "tabela": "Önlemsel (proaktif) model",
-     "aciklama": "Kuralları ilk günden birlikte belirlemek önlemsel modeldir. Sorun çıkınca ceza vermek tepkiseldir."
-    },
-    {
-     "id": "q04",
-     "olay": "Bir öğretmen yılın başında sınıf kurallarını ve bu kurallara uyulduğunda ya da uyulmadığında ortaya çıkacak sonuçları açıkça belirlemiştir. Öğretmen bu kuralları uygularken kararlı ve tutarlı davranmakta, öğrencilere de net mesajlar vermektedir.",
-     "soru": "Öğretmenin uyguladığı model hangisidir?",
-     "dogru": "Canter'in atılgan (iddialı) disiplin modeli",
-     "yanlis": "Gordon'un etkili öğretmenlik modeli",
-     "dogruSolda": false,
-     "tabela": "Kuramcılar ve kavramları",
-     "aciklama": "Canter'in atılgan disiplin modelinde kurallar ve olumlu-olumsuz sonuçlar önceden belirlenir; öğretmen bunları kararlılıkla uygular.",
-     "yanlisNeden": "Gordon ben dili ve etkin dinlemeyi önerir.",
-     "anlat": [
-      "**Kuramcılar ve kavramları**\n\n• **Kounin**: Model / kavram: Grup yönetimi; Ana fikir: **Ortamın farkında olma**, aynı anda birden çok işi yönetme, akıcı geçişler, **dalgalanma etkisi**\n• **Canter**: Model / kavram: **Atılgan (iddialı) disiplin**; Ana fikir: Kurallar ile olumlu ve olumsuz sonuçlar **önceden** belirlenir, öğretmen kararlı ve tutarlıdır"
-     ]
-    },
-    {
-     "id": "q23",
-     "olay": "Bir öğretmen yılın ilk günü sınıf kurallarını ve uyulduğunda ya da uyulmadığında ne olacağını tahtaya yazmış, yıl boyunca bu sonuçları kararlı ve tutarlı biçimde uygulamıştır.",
-     "soru": "Öğretmenin uyguladığı model hangisidir?",
-     "dogru": "Canter'ın atılgan disiplin modeli",
-     "yanlis": "Jones'un olumlu disiplin modeli",
+     "id": "b2",
+     "olay": "Öğretmen, ders başında yoklamayı kısa tutup öğretime ayrılan süreyi artırdı.",
+     "soru": "Sınıf yönetiminin hangi boyutu?",
+     "dogru": "Zaman yönetimi",
+     "yanlis": "Plan ve program",
      "dogruSolda": true,
-     "tabela": "Kuramcılar ve kavramları",
-     "aciklama": "Kural ve sonuçların önceden belirlendiği, kararlı ve tutarlı uygulanan model Canter'ın atılgan disiplinidir."
+     "tabela": "Zaman yönetimi",
+     "aciklama": "Öğretim süresini verimli kullanmak zaman yönetimidir.",
+     "yanlisNeden": "Plan ve program etkinliklerin önceden düzenlenmesidir."
     },
     {
-     "id": "q05",
-     "olay": "Bir öğretmen, öğrencilerin davranışlarının kendi seçimleri olduğunu ve bu seçimlerin sorumluluğunu üstlenmeleri gerektiğini düşünmektedir. Sınıf sorunlarını çözmek için düzenli olarak sınıf toplantıları yapmaktadır.",
-     "soru": "Öğretmenin bu yaklaşımı aşağıdaki kuramcılardan hangisinin görüşlerine dayanmaktadır?",
-     "dogru": "Glasser",
-     "yanlis": "Skinner",
+     "id": "b3",
+     "olay": "Öğretmen, dönem başında hangi hafta hangi etkinliğin yapılacağını planladı.",
+     "soru": "Sınıf yönetiminin hangi boyutu?",
+     "dogru": "Plan ve program",
+     "yanlis": "Davranış düzenleme",
      "dogruSolda": false,
-     "tabela": "Glasser",
-     "aciklama": "Glasser'in seçim (gerçeklik) kuramına göre davranış öğrencinin seçimidir; öğrenciler temel ihtiyaçlarını karşılamak için seçim yapar.",
-     "yanlisNeden": "Skinner pekiştirmeyle davranış değiştirir.",
+     "tabela": "Plan ve program",
+     "aciklama": "Ders ve etkinlik planı plan ve programdır.",
+     "yanlisNeden": "Davranış düzenleme kurallar ve müdahaledir."
+    },
+    {
+     "id": "b4",
+     "olay": "Öğretmen, sınıf kurallarını koydu ve kurala uymayan davranışa müdahale etti.",
+     "soru": "Sınıf yönetiminin hangi boyutu?",
+     "dogru": "Davranış düzenleme",
+     "yanlis": "İlişki düzenleme",
+     "dogruSolda": true,
+     "tabela": "Davranış düzenleme",
+     "aciklama": "Kural ve müdahale davranış düzenlemedir.",
+     "yanlisNeden": "İlişki düzenleme kişiler arası bağlardır."
+    },
+    {
+     "id": "b5",
+     "olay": "Öğretmen, sınıfta yalnız kalan öğrenciyi gruplara kattı, arkadaşlık ilişkilerini güçlendirdi.",
+     "soru": "Sınıf yönetiminin hangi boyutu?",
+     "dogru": "İlişki düzenleme",
+     "yanlis": "Fiziksel düzen",
+     "dogruSolda": false,
+     "tabela": "İlişki düzenleme",
+     "aciklama": "Öğrenciler arası ilişkiler ilişki düzenlemedir.",
+     "yanlisNeden": "Fiziksel düzen ortamın kendisidir."
+    }
+   ]
+  },
+  {
+   "id": "model",
+   "ad": "Modeller yolu",
+   "alt": "Tepkisel, önlemsel, gelişimsel, bütünsel",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "m1",
+     "olay": "Öğretmen, kuralları ilk gün öğrencilerle birlikte belirledi.",
+     "soru": "Hangi model?",
+     "dogru": "Önlemsel (proaktif)",
+     "yanlis": "Tepkisel",
+     "dogruSolda": true,
+     "tabela": "Önlemsel (proaktif)",
+     "aciklama": "Sorun çıkmadan kural koymak önlemseldir.",
+     "yanlisNeden": "Tepkisel model sorundan sonra ceza verir.",
      "anlat": [
-      "**Kuramcılar ve kavramları**\n\n• **Glasser**: Model / kavram: **Seçim (gerçeklik) kuramı**; Ana fikir: Davranış öğrencinin **seçimidir**; temel ihtiyaçlar (ait olma, güç, özgürlük, eğlence, hayatta kalma); sınıf toplantıları\n• **Dreikurs**: Model / kavram: Mantıksal sonuçlar; Ana fikir: İstenmeyen davranışın ardında **yanlış amaçlar** vardır: ilgi çekme, güç gösterme, intikam, yetersizlik gösterme"
+      "• **Geleneksel (tepkisel):** sorun **çıktıktan sonra** müdahale; ceza ön planda.\n• **Önlemsel (proaktif):** sorun **çıkmadan önce** kurallar ve düzen kurulur.\n• **Gelişimsel:** öğrencinin **yaş ve gelişim özellikleri** dikkate alınır.\n• **Bütünsel:** **bütün boyutlar birlikte** ve sistemli ele alınır."
      ]
     },
     {
-     "id": "q06",
-     "olay": "Dreikurs'a göre öğrencilerin istenmeyen davranışlarının ardında bazı \"yanlış amaçlar\" yer almaktadır.",
-     "soru": "Hangisi bu yanlış amaçlardan biri değildir?",
-     "dogru": "Kendini gerçekleştirme",
+     "id": "m2",
+     "olay": "Öğretmen, ancak kavga çıktıktan sonra öğrencilere ceza verdi.",
+     "soru": "Hangi model?",
+     "dogru": "Geleneksel (tepkisel)",
+     "yanlis": "Önlemsel",
+     "dogruSolda": false,
+     "tabela": "Geleneksel (tepkisel)",
+     "aciklama": "Sorundan sonra ceza tepkiseldir.",
+     "yanlisNeden": "Önlemsel model önceden önlem alır."
+    },
+    {
+     "id": "m3",
+     "olay": "Öğretmen, birinci sınıflara on dakikada bir hareket molası verdi; çünkü dikkat süreleri kısadır.",
+     "soru": "Hangi model?",
+     "dogru": "Gelişimsel",
+     "yanlis": "Bütünsel",
+     "dogruSolda": true,
+     "tabela": "Gelişimsel",
+     "aciklama": "Yaş ve gelişim özelliğine göre yönetmek gelişimseldir.",
+     "yanlisNeden": "Bütünsel model bütün boyutları birlikte ele alır."
+    },
+    {
+     "id": "m4",
+     "olay": "Öğretmen fiziksel düzeni, zamanı, kuralları ve ilişkileri birlikte, sistemli biçimde planladı.",
+     "soru": "Hangi model?",
+     "dogru": "Bütünsel",
+     "yanlis": "Gelişimsel",
+     "dogruSolda": false,
+     "tabela": "Bütünsel",
+     "aciklama": "Bütün boyutları birlikte ele almak bütünseldir.",
+     "yanlisNeden": "Gelişimsel model yaş özelliğine odaklanır."
+    }
+   ]
+  },
+  {
+   "id": "kuram",
+   "ad": "Kuramcılar yolu",
+   "alt": "Kounin, Canter, Glasser, Dreikurs",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "q1",
+     "olay": "Öğretmen tahtaya yazarken arkasını dönmeden \"Ahmet, telefonu kaldır\" dedi; sınıf hocanın her şeyi gördüğünü anladı.",
+     "soru": "Kounin'e göre bu nedir?",
+     "dogru": "Ortamın farkında olma",
+     "yanlis": "Dalgalanma etkisi",
+     "dogruSolda": true,
+     "tabela": "Ortamın farkında olma",
+     "aciklama": "Her şeyden haberdar olduğunu hissettirmek ortamın farkında olmadır.",
+     "yanlisNeden": "Dalgalanma etkisi uyarının başkalarını etkilemesidir.",
+     "anlat": [
+      "**Kounin, grup yönetimi:**\n• **Ortamın farkında olma:** öğretmen sınıfta olan **her şeyden haberdar** olduğunu hissettirir\n• **Aynı anda birden çok işi yönetme**\n• **Akıcı geçişler**\n• **Dalgalanma etkisi:** bir öğrenciye yapılan uyarı **öteki öğrencileri de** etkiler"
+     ]
+    },
+    {
+     "id": "q2",
+     "olay": "Öğretmen bir öğrenciyi uyarınca, konuşan öteki öğrenciler de sustu.",
+     "soru": "Kounin'e göre bu nedir?",
+     "dogru": "Dalgalanma etkisi",
+     "yanlis": "Ortamın farkında olma",
+     "dogruSolda": false,
+     "tabela": "Dalgalanma etkisi",
+     "aciklama": "Bir uyarının başkalarını da etkilemesi dalgalanma etkisidir.",
+     "yanlisNeden": "Ortamın farkında olma her şeyi görmektir."
+    },
+    {
+     "id": "q3",
+     "olay": "Öğretmen, bir grubun sorusunu cevaplarken öteki grubun çalışmasını da izledi.",
+     "soru": "Kounin'e göre hangi beceri?",
+     "dogru": "Aynı anda birden çok işi yönetme",
+     "yanlis": "Akıcı geçiş",
+     "dogruSolda": true,
+     "tabela": "Aynı anda birden çok işi",
+     "aciklama": "Birden çok işi birlikte yürütmek bu beceridir.",
+     "yanlisNeden": "Akıcı geçiş etkinlikler arası kesintisiz geçiştir."
+    },
+    {
+     "id": "q4",
+     "olay": "Öğretmen, anlatımdan grup çalışmasına sınıfı hiç dağıtmadan, zaman kaybetmeden geçti.",
+     "soru": "Kounin'e göre hangi beceri?",
+     "dogru": "Akıcı geçiş",
+     "yanlis": "Dalgalanma etkisi",
+     "dogruSolda": false,
+     "tabela": "Akıcı geçiş",
+     "aciklama": "Kesintisiz geçiş akıcı geçiştir.",
+     "yanlisNeden": "Dalgalanma etkisi uyarının yayılmasıdır."
+    },
+    {
+     "id": "q5",
+     "olay": "Öğretmen, ilk gün \"Kurala uyana şu ödül, uymayana şu sonuç\" diye listeyi astı ve her seferinde aynen uyguladı.",
+     "soru": "Hangi model?",
+     "dogru": "Canter (atılgan disiplin)",
+     "yanlis": "Glasser (seçim kuramı)",
+     "dogruSolda": true,
+     "tabela": "Canter (atılgan disiplin)",
+     "aciklama": "Önceden belirlenen sonuçlar ve kararlılık Canter'dır.",
+     "yanlisNeden": "Glasser davranışı öğrencinin seçimi sayar.",
+     "anlat": [
+      "• **Canter, atılgan (iddialı) disiplin:** kurallar ile olumlu ve olumsuz **sonuçlar önceden** belirlenir; öğretmen **kararlı ve tutarlıdır**.\n• **Glasser, seçim (gerçeklik) kuramı:** davranış öğrencinin **seçimidir**. Temel ihtiyaçlar: **ait olma, güç, özgürlük, eğlence, hayatta kalma**. **Sınıf toplantıları** yapılır."
+     ]
+    },
+    {
+     "id": "q6",
+     "olay": "Öğretmen öğrenciye, \"Bu davranışı sen seçtin; bundan sonra ne seçeceksin?\" diye sordu ve sınıf toplantısı yaptı.",
+     "soru": "Hangi model?",
+     "dogru": "Glasser (seçim kuramı)",
+     "yanlis": "Canter",
+     "dogruSolda": false,
+     "tabela": "Glasser (seçim kuramı)",
+     "aciklama": "Davranış öğrencinin seçimidir; sınıf toplantısı Glasser'dır.",
+     "yanlisNeden": "Canter sonuçları önceden belirleyip uygular."
+    },
+    {
+     "id": "q7",
+     "olay": "Glasser'e göre temel ihtiyaçlarda hangisi yoktur?",
+     "soru": "",
+     "dogru": "Saygınlık",
+     "yanlis": "Eğlence",
+     "dogruSolda": true,
+     "tabela": "Saygınlık",
+     "aciklama": "Glasser: ait olma, güç, özgürlük, eğlence, hayatta kalma.",
+     "yanlisNeden": "Eğlence Glasser'in temel ihtiyaçlarındandır."
+    },
+    {
+     "id": "q8",
+     "olay": "Öğrenci, öğretmen onunla ilgilenmediği her an kalemini yere düşürüp ses çıkarıyor.",
+     "soru": "Dreikurs'a göre yanlış amaç?",
+     "dogru": "İlgi çekme",
+     "yanlis": "İntikam",
+     "dogruSolda": false,
+     "tabela": "İlgi çekme",
+     "aciklama": "Dikkati üstüne toplama isteği ilgi çekmedir.",
+     "yanlisNeden": "İntikam incinmişliğe karşı zarar vermektir.",
+     "anlat": [
+      "**Dreikurs, mantıksal sonuçlar:** istenmeyen davranışın ardında **yanlış amaçlar** vardır:\n• **İlgi çekme**\n• **Güç gösterme**\n• **İntikam**\n• **Yetersizlik gösterme**"
+     ]
+    },
+    {
+     "id": "q9",
+     "olay": "Öğrenci, öğretmenle inatlaşıyor: \"Yapmayacağım, ne yapabilirsin?\" diyor.",
+     "soru": "Dreikurs'a göre yanlış amaç?",
+     "dogru": "Güç gösterme",
      "yanlis": "Yetersizlik gösterme",
      "dogruSolda": true,
-     "tabela": "Kendini gerçekleştirme",
-     "aciklama": "Dreikurs'un yanlış amaçları ilgi çekme, güç gösterme, intikam alma ve yetersizlik göstermedir. Kendini gerçekleştirme Maslow'un kavramıdır.",
-     "yanlisNeden": "Yetersizlik gösterme yanlış amaçtır."
-    }
-   ]
-  },
-  {
-   "id": "y2",
-   "ad": "2. Kuramcılar ve kavramları",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q15",
-     "olay": "Bir okul müdürü, öğretmenlere öğrencilerin davranışlarının kendi seçimleri olduğunu hatırlatmakta ve sınıf sorunlarının sınıf toplantılarında öğrencilerle birlikte çözülmesini önermektedir.",
-     "soru": "Müdürün önerileri aşağıdaki kuramcılardan hangisinin görüşleriyle örtüşmektedir?",
-     "dogru": "Glasser",
-     "yanlis": "Skinner",
-     "dogruSolda": true,
-     "tabela": "Glasser",
-     "aciklama": "Dreikurs yanlış amaçları anlatır; davranışı öğrencinin seçimi sayan seçim (gerçeklik) kuramı Glasser'indir.",
-     "yanlisNeden": "Zıt yaklaşım: Skinner davranışı pekiştirmeyle açıklar."
-    },
-    {
-     "id": "q22",
-     "olay": "Dreikurs'a göre istenmeyen davranışın ardındaki yanlış amaçlardan biri hangisi değildir?",
-     "soru": "",
-     "dogru": "Başarı kazanma",
-     "yanlis": "Güç gösterme",
-     "dogruSolda": true,
-     "tabela": "Başarı kazanma",
-     "aciklama": "Dreikurs'un dört yanlış amacı ilgi çekme, güç gösterme, intikam ve yetersizlik göstermedir."
-    },
-    {
-     "id": "q25",
-     "olay": "Bir öğretmen, istenmeyen davranış gösteren öğrenciyle birlikte \"Bu davranışı sen seçtin; başka ne seçebilirdin?\" sorusunu konuşmakta ve sorunları sınıf toplantılarında ele almaktadır.",
-     "soru": "Öğretmenin yaklaşımı aşağıdaki kuramcılardan hangisine aittir?",
-     "dogru": "Glasser",
-     "yanlis": "Canter",
-     "dogruSolda": true,
-     "tabela": "Glasser",
-     "aciklama": "Davranışı öğrencinin seçimi sayan ve sınıf toplantılarını kullanan yaklaşım Glasser'ın seçim (gerçeklik) kuramıdır."
-    },
-    {
-     "id": "q07",
-     "olay": "Bir öğretmen, sınıfta yaşanan sorunlarda öğrencileri suçlamak yerine kendi duygularını anlatan ifadeler kullanmakta, öğrencileri yargılamadan dinlemekte ve çatışmaları her iki tarafın da kazançlı çıkacağı biçimde çözmeye çalışmaktadır.",
-     "soru": "Öğretmenin kullandığı \"ben dili\", \"etkin dinleme\" ve \"kaybedenin olmadığı yöntem\" kavramları aşağıdaki kuramcılardan hangisine aittir?",
-     "dogru": "Gordon",
-     "yanlis": "Canter",
-     "dogruSolda": false,
-     "tabela": "Gordon",
-     "aciklama": "Bu kavramlar Gordon'un etkili öğretmenlik modeline aittir.",
-     "yanlisNeden": "Canter atılgan disiplinle bilinir.",
-     "anlat": [
-      "**Kuramcılar ve kavramları**\n\n• **Gordon**: Model / kavram: Etkili öğretmenlik; Ana fikir: **Ben dili**, etkin dinleme, problemin sahibini belirleme, **kaybedenin olmadığı yöntem**\n• **Ginott**: Model / kavram: Uyumlu iletişim; Ana fikir: Öğretmen **kişiliğe değil davranışa** yönelik konuşur\n• **Jones**: Model / kavram: Olumlu disiplin; Ana fikir: **Beden dili** ve yakınlık ile müdahale"
-     ]
-    },
-    {
-     "id": "q09",
-     "olay": "Bir öğretmen ödevini yapmayan bir öğrenciye \"Sen zaten tembelsin\" demek yerine \"Ödevin bugün teslim edilmedi, bunu nasıl telafi edebileceğimizi konuşalım\" demiştir.",
-     "soru": "Öğretmenin öğrencinin kişiliğine değil davranışına yönelik konuşmasını temel alan model hangisidir?",
-     "dogru": "Ginott'un uyumlu iletişim modeli",
-     "yanlis": "Canter'in atılgan disiplin modeli",
-     "dogruSolda": false,
-     "tabela": "Kuramcılar ve kavramları",
-     "aciklama": "Ginott'un uyumlu iletişim modeli, öğretmenin öğrencinin kişiliğini değil davranışını konu alan mesajlar vermesini savunur.",
-     "yanlisNeden": "Canter kuralları kararlılıkla uygular."
-    },
-    {
-     "id": "q13",
-     "olay": "Bir öğretmen derste dikkati dağılan bir öğrenciye sözlü uyarıda bulunmak yerine göz teması kurmuş, beden dilini kullanmış ve öğrencinin sırasına doğru yürüyerek ona yaklaşmıştır.",
-     "soru": "İstenmeyen davranışa bu şekilde müdahale etmeyi öneren kuramcı hangisidir?",
-     "dogru": "Jones",
-     "yanlis": "Gordon",
-     "dogruSolda": false,
-     "tabela": "Jones",
-     "aciklama": "Jones'un olumlu disiplin modeli, istenmeyen davranışa beden dili ve yakınlık yoluyla müdahaleyi öne çıkarır.",
-     "yanlisNeden": "Gordon ben diliyle bilinir."
-    },
-    {
-     "id": "q16",
-     "olay": "Bir öğretmen, kavga eden bir öğrenciye \"Sen saldırgan birisin\" demek yerine \"Arkadaşına vurmak kabul edilemez bir davranış\" diyerek tepkisini öğrencinin kişiliğine değil davranışına yöneltmiştir.",
-     "soru": "Öğretmenin bu tutumunu öneren kuramcı hangisidir?",
-     "dogru": "Ginott",
-     "yanlis": "Gordon",
-     "dogruSolda": true,
-     "tabela": "Ginott",
-     "aciklama": "Gordon ben dilini önerir; \"kişiliğe değil davranışa konuş\" ilkesi Ginott'un uyumlu iletişimidir.",
-     "yanlisNeden": "Yakın kuramcı: Gordon ben dilini önerir; ilke benzediği için en çok düşülen şıktır."
-    }
-   ]
-  },
-  {
-   "id": "y3",
-   "ad": "3. Kuramcılar ve kavramları (2)",
-   "alt": "Konuyu öğren, çatalda dene.",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q21",
-     "olay": "Bir öğretmen, sözünü kesen öğrenciye \"Konuşurken sözüm kesilince ne anlattığımı unutuyorum ve üzülüyorum.\" demiştir.",
-     "soru": "Öğretmenin kullandığı iletişim tekniği aşağıdaki kuramcılardan hangisiyle ilişkilidir?",
-     "dogru": "Gordon",
-     "yanlis": "Canter",
-     "dogruSolda": true,
-     "tabela": "Gordon",
-     "aciklama": "Ben dili, etkin dinleme ve kaybedeni olmayan yöntem Gordon'ındır."
-    },
-    {
-     "id": "q02",
-     "olay": "Bir öğretmen tahtaya yazı yazarken arkasını dönmeden, sınıfın arka sırasında konuşan iki öğrenciyi adlarıyla uyarmıştır. Öğrenciler, öğretmenin sınıfta olan her şeyden haberdar olduğunu düşünmeye başlamıştır.",
-     "soru": "Kounin'e göre öğretmenin bu özelliği aşağıdaki kavramlardan hangisiyle açıklanır?",
-     "dogru": "Ortamın farkında olma",
-     "yanlis": "Dalgalanma etkisi",
-     "dogruSolda": false,
-     "tabela": "Ortamın farkında olma",
-     "aciklama": "Ortamın farkında olma, öğretmenin sınıfın her köşesinde olan biteni izlediğini öğrencilere hissettirmesidir.",
-     "yanlisNeden": "Dalgalanma etkisi bir uyarının diğer öğrencileri de etkilemesidir.",
-     "anlat": [
-      "**Kuramcılar ve kavramları**\n\n• **Skinner**: Model / kavram: Davranışçı yaklaşım; Ana fikir: Pekiştirme ile davranış değiştirme\nBak hocam: Kounin'in **dalgalanma etkisi**, bir öğrenciye yapılan uyarının sınıftaki diğer öğrencileri de etkilemesidir. **Ortamın farkında olma** ise öğretmenin sınıfta olan her şeyden haberdar olduğunu öğrencilere hissettirmesidir."
-     ]
-    },
-    {
-     "id": "q03",
-     "olay": "Bir öğretmen derste telefonuyla ilgilenen bir öğrenciyi uyarmış; bu uyarıdan sonra telefonuyla ilgilenen diğer öğrencilerin de telefonlarını kaldırdığı görülmüştür.",
-     "soru": "Öğretmenin bir öğrenciye yaptığı uyarının diğer öğrencilerin davranışını da etkilemesi aşağıdaki kavramlardan hangisiyle açıklanır?",
-     "dogru": "Dalgalanma etkisi",
-     "yanlis": "Pygmalion etkisi",
-     "dogruSolda": false,
-     "tabela": "Dalgalanma etkisi",
-     "aciklama": "Kounin'in dalgalanma etkisi, bir öğrenciye yapılan müdahalenin diğer öğrencilere de yayılmasıdır.",
-     "yanlisNeden": "Pygmalion etkisi öğretmen beklentisiyle ilgilidir."
-    },
-    {
-     "id": "q14",
-     "olay": "Bir öğretmen sınıfta grup çalışması yürütürken bir yandan da sınıfın her köşesini gözlemekte ve öğrencilerin, öğretmenin her şeyden haberdar olduğunu hissetmesini sağlamaktadır.",
-     "soru": "Kounin'e göre öğretmenin bu davranışı aşağıdaki kavramlardan hangisiyle açıklanır?",
-     "dogru": "Ortamın farkında olma",
-     "yanlis": "Dalgalanma etkisi",
-     "dogruSolda": false,
-     "tabela": "Ortamın farkında olma",
-     "aciklama": "Dalgalanma etkisi uyarının diğer öğrencilere yayılmasıdır; öğretmenin her şeyi görüyor olması ortamın farkında olmadır.",
-     "yanlisNeden": "Kounin'in diğer kavramı: Dalgalanma etkisi uyarının diğer öğrencilere yayılmasıdır."
-    },
-    {
-     "id": "q20",
-     "olay": "Bir öğretmen tahtaya yazarken arkasında olanları fark edip bir öğrenciyi uyarmış, bu uyarı sınıftaki diğer öğrencilerin davranışlarını da düzeltmiştir.",
-     "soru": "Kounin'e göre uyarının diğer öğrencileri de etkilemesi aşağıdaki kavramlardan hangisiyle açıklanır?",
-     "dogru": "Dalgalanma etkisi",
-     "yanlis": "Hawthorne etkisi",
-     "dogruSolda": false,
-     "tabela": "Dalgalanma etkisi",
-     "aciklama": "Bir öğrenciye yapılan müdahalenin diğerlerini de etkilemesi Kounin'in dalgalanma etkisidir."
-    },
-    {
-     "id": "q24",
-     "olay": "Bir öğretmen tahtaya yazı yazarken arka sıradaki öğrencinin konuşmaya başladığını fark edip dönmeden adını söyleyerek uyarmıştır. Öğrenciler öğretmenin sınıfta olan her şeyin farkında olduğunu düşünmektedir.",
-     "soru": "Bu durum Kounin'in aşağıdaki kavramlarından hangisiyle açıklanır?",
-     "dogru": "Ortamın farkında olma",
-     "yanlis": "Dalgalanma etkisi",
-     "dogruSolda": false,
-     "tabela": "Ortamın farkında olma",
-     "aciklama": "Dalgalanma etkisi bir uyarının diğer öğrencileri etkilemesidir. Her şeyden haberdar olduğunu hissettirmek ortamın farkında olmadır."
-    }
-   ]
-  },
-  {
-   "id": "y4",
-   "ad": "4. Kuramcılar ve kavramları (3)",
-   "alt": "Ben dili ve sen dili, İstenmeyen davranışa müdahale",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q26",
-     "olay": "Kounin'e göre öğretmenin sınıfta olup biten her şeyden haberdar olduğunu öğrencilere hissettirmesi hangisidir?",
-     "soru": "",
-     "dogru": "Her şeyden haberdar olma",
-     "yanlis": "Dalgalanma",
-     "dogruSolda": false,
-     "tabela": "Her şeyden haberdar olma",
-     "aciklama": "Kounin'in sınıf yönetimi kavramlarından \"her şeyden haberdar olma\", öğretmenin sınıfta olan her şeyin farkında olmasıdır."
-    },
-    {
-     "id": "q08",
-     "olay": "Bir öğretmen, ders anlatırken arka sıralarda sürekli konuşan öğrencilerle ilgili duygusunu ben dili kullanarak ifade etmek istemektedir.",
-     "soru": "Öğretmenin kullanacağı aşağıdaki ifadelerden hangisi ben dili ile kurulmuştur?",
-     "dogru": "\"Konuşmalar olunca anlattığımı duyuramıyorum ve rahatsız oluyorum.\"",
-     "yanlis": "\"Bir daha konuşursan dışarı çıkarsın.\"",
-     "dogruSolda": false,
-     "tabela": "Ben dili ve sen dili",
-     "aciklama": "Ben dili davranışı, etkisini ve öğretmenin duygusunu suçlamadan anlatır.",
-     "yanlisNeden": "Tehdit içerir, ben dili değildir.",
-     "anlat": [
-      "**Ben dili ve sen dili**\n\n• **\"Sen hep dersi bölüyorsun!\"**: \"Ders bölününce anlattıklarımı yetiştiremiyorum ve üzülüyorum.\"\n• **Suçlar, savunmaya iter**: Davranışı, etkisini ve öğretmenin duygusunu anlatır"
-     ]
+     "tabela": "Güç gösterme",
+     "aciklama": "Otoriteyle inatlaşmak güç gösterme amacıdır.",
+     "yanlisNeden": "Yetersizlik gösterme vazgeçmektir."
     },
     {
      "id": "q10",
-     "olay": "Bir öğretmen ders anlatırken bir öğrencinin yanındaki arkadaşıyla konuşmaya başladığını fark etmiştir.",
-     "soru": "Bu durumda öğretmenin ilk aşamada yapması gereken en uygun müdahale hangisidir?",
-     "dogru": "Göz teması kurmak veya öğrenciye yaklaşmak",
-     "yanlis": "Disiplin kuruluna sevk etmek",
+     "olay": "Kendini haksızlığa uğramış hisseden öğrenci, öğretmenin eşyasına zarar verdi.",
+     "soru": "Dreikurs'a göre yanlış amaç?",
+     "dogru": "İntikam",
+     "yanlis": "İlgi çekme",
      "dogruSolda": true,
-     "tabela": "İstenmeyen davranışa",
-     "aciklama": "İstenmeyen davranışa önce en hafif müdahale ile (göz teması, sözsüz işaret, yaklaşma) başlanır.",
-     "yanlisNeden": "Disiplin kuruluna sevk en son başvurulacak yoldur.",
-     "anlat": [
-      "**İstenmeyen davranışa müdahale**\n\n• Önce **en hafif müdahale** kullanılır: göz teması, sözsüz işaret, öğrenciye yaklaşma, adını derse katma.\n• İşe yaramazsa sözlü uyarıya, sonra daha ciddi önlemlere geçilir.\n• Kurallar **az sayıda**, **olumlu cümlelerle** ve mümkünse **öğrencilerle birlikte** belirlenir."
-     ]
-    },
-    {
-     "id": "q17",
-     "olay": "Bir öğretmen derste kalemiyle sürekli sırasına vurarak ses çıkaran bir öğrenci olduğunu fark etmiştir.",
-     "soru": "Bu istenmeyen davranış karşısında öğretmenin ilk başvurması gereken müdahale hangisidir?",
-     "dogru": "Göz teması ya da sözsüz işaret",
-     "yanlis": "Veliyi okula çağırmak",
-     "dogruSolda": true,
-     "tabela": "İstenmeyen davranışa",
-     "aciklama": "Ağır önlemler son çaredir; önce en hafif müdahale kullanılır: göz teması, sözsüz işaret, öğrenciye yaklaşma.",
-     "yanlisNeden": "Sıra atlandı: Veli çağırmak ileri bir adımdır."
+     "tabela": "İntikam",
+     "aciklama": "Haksızlığa karşılık zarar vermek intikamdır.",
+     "yanlisNeden": "İlgi çekme dikkat isteğidir."
     },
     {
      "id": "q11",
-     "olay": "Bir öğretmen, sınıf kurallarını öğrencileriyle birlikte belirlemekte ve kuralları olumlu, kısa ve \"biz\" diliyle yazmaya özen göstermektedir.",
-     "soru": "Buna göre aşağıdaki sınıf kurallarından hangisi doğru biçimde ifade edilmiştir?",
-     "dogru": "Söz almak için parmak kaldıralım",
-     "yanlis": "Ödevini yapmayan teneffüse çıkmaz",
+     "olay": "Öğrenci, \"Ben zaten beceremem, beni rahat bırakın\" deyip hiçbir şey yapmıyor.",
+     "soru": "Dreikurs'a göre yanlış amaç?",
+     "dogru": "Yetersizlik gösterme",
+     "yanlis": "Güç gösterme",
+     "dogruSolda": false,
+     "tabela": "Yetersizlik gösterme",
+     "aciklama": "Vazgeçip yetersiz görünmek bu amaçtır.",
+     "yanlisNeden": "Güç gösterme inatlaşmaktır."
+    }
+   ]
+  },
+  {
+   "id": "kuram2",
+   "ad": "Kuramcılar yolu (2)",
+   "alt": "Gordon, Ginott, Jones, Skinner",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "g1",
+     "olay": "Öğretmen ile öğrenci arasındaki çatışma, ikisinin de kazandığı bir çözümle bitti.",
+     "soru": "Gordon'a göre hangi yöntem?",
+     "dogru": "Kaybedenin olmadığı yöntem",
+     "yanlis": "Atılgan disiplin",
      "dogruSolda": true,
-     "tabela": "İstenmeyen davranışa",
-     "aciklama": "Sınıf kuralları beklenen davranışı gösteren olumlu cümlelerle yazılmalıdır. Diğer seçenekler yasaklayıcı (olumsuz) ifadelerdir.",
-     "yanlisNeden": "Ceza bildiren ifadedir.",
+     "tabela": "Kaybedenin olmadığı yöntem",
+     "aciklama": "İki tarafın da kazandığı çözüm Gordon'undur.",
+     "yanlisNeden": "Atılgan disiplin Canter'ındır.",
      "anlat": [
-      "**İstenmeyen davranışa müdahale**\n\nBurada çok kişi yanılıyor: Sınıf kuralı \"Sınıfta koşmayın\" değil, \"Sınıfta yürüyelim\" gibi **olumlu** ifade edilmelidir. Olumlu kural, beklenen davranışı açıkça gösterir."
+      "• **Gordon, etkili öğretmenlik:** **ben dili**, **etkin dinleme**, **problemin sahibini belirleme**, **kaybedenin olmadığı yöntem**.\n• **Ginott, uyumlu iletişim:** öğretmen **kişiliğe değil davranışa** yönelik konuşur.\n• **Jones, olumlu disiplin:** **beden dili ve yakınlık** ile müdahale.\n• **Skinner, davranışçı yaklaşım:** **pekiştirme** ile davranış değiştirme."
      ]
     },
     {
-     "id": "q18",
-     "olay": "Bir öğretmen sınıf kurallarını belirlerken kuralların olumlu ifade edilmesine ve \"biz\" diliyle yazılmasına dikkat etmektedir.",
-     "soru": "Buna göre aşağıdaki sınıf kurallarından hangisi doğru biçimde yazılmıştır?",
-     "dogru": "Sınıfta yürüyelim",
-     "yanlis": "Sınıfta koşmayın",
+     "id": "g2",
+     "olay": "Öğretmen önce \"Bu sorun kimin sorunu: benim mi, öğrencinin mi?\" diye düşündü.",
+     "soru": "Gordon'un hangi kavramı?",
+     "dogru": "Problemin sahibini belirleme",
+     "yanlis": "Dalgalanma etkisi",
      "dogruSolda": false,
-     "tabela": "Sınıfta yürüyelim",
-     "aciklama": "Yasaklayan cümle beklenen davranışı göstermez; kurallar olumlu cümlelerle yazılır.",
-     "yanlisNeden": "Olumsuz cümle: Yasak bildirir, beklenen davranışı göstermez."
+     "tabela": "Problemin sahibini belirleme",
+     "aciklama": "Sorunun kime ait olduğunu belirlemek Gordon'un kavramıdır.",
+     "yanlisNeden": "Dalgalanma etkisi Kounin'indir."
     },
     {
-     "id": "q27",
-     "olay": "Bir okul müdürü, futbol takımına girmeyi çok isteyen ancak arkadaşlarına ve öğretmenlerine kaba davranan bir öğrenciyle konuşmuştur. Müdür, öğrencinin bir ay boyunca arkadaşlarına ve öğretmenlerine saygılı davranması hâlinde takıma alınacağını söylemiştir.",
-     "soru": "Müdürün uyguladığı yöntem hangisidir?",
+     "id": "g3",
+     "olay": "Öğretmen, \"Sen tembelsin\" yerine \"Ödevin bu hafta iki kez gelmedi\" dedi.",
+     "soru": "Hangi kuramcı?",
+     "dogru": "Ginott",
+     "yanlis": "Jones",
+     "dogruSolda": true,
+     "tabela": "Ginott",
+     "aciklama": "Kişiliğe değil davranışa yönelik konuşmak Ginott'tur.",
+     "yanlisNeden": "Jones beden diliyle müdahale eder."
+    },
+    {
+     "id": "g4",
+     "olay": "Öğretmen hiç konuşmadan konuşan öğrencinin yanına gidip durdu; öğrenci sustu.",
+     "soru": "Hangi kuramcı?",
+     "dogru": "Jones (olumlu disiplin)",
+     "yanlis": "Glasser",
+     "dogruSolda": false,
+     "tabela": "Jones (olumlu disiplin)",
+     "aciklama": "Beden dili ve yakınlıkla müdahale Jones'tur.",
+     "yanlisNeden": "Glasser seçim ve sınıf toplantısıdır."
+    },
+    {
+     "id": "g5",
+     "olay": "Öğretmen, istenen davranışı her gösterişte ödüllendirerek davranışı kalıcı yaptı.",
+     "soru": "Hangi kuramcı?",
+     "dogru": "Skinner",
+     "yanlis": "Dreikurs",
+     "dogruSolda": true,
+     "tabela": "Skinner",
+     "aciklama": "Pekiştirmeyle davranış değiştirmek Skinner'dır.",
+     "yanlisNeden": "Dreikurs yanlış amaçları anlatır."
+    },
+    {
+     "id": "g6",
+     "olay": "Öğretmen, öğrencinin anlattığını dikkatle dinleyip duygusunu ona geri yansıttı.",
+     "soru": "Gordon'un hangi becerisi?",
+     "dogru": "Etkin dinleme",
+     "yanlis": "Ben dili",
+     "dogruSolda": false,
+     "tabela": "Etkin dinleme",
+     "aciklama": "Dinleyip duyguyu yansıtmak etkin dinlemedir.",
+     "yanlisNeden": "Ben dili öğretmenin kendi duygusunu anlatmasıdır."
+    },
+    {
+     "id": "g7",
+     "olay": "\"Gürültü olunca sesimi duyuramıyorum ve yoruluyorum.\"",
+     "soru": "Bu hangi dil?",
+     "dogru": "Ben dili",
+     "yanlis": "Sen dili",
+     "dogruSolda": true,
+     "tabela": "Ben dili",
+     "aciklama": "Davranış, etkisi ve öğretmenin duygusu ben dilidir.",
+     "yanlisNeden": "Sen dili suçlar.",
+     "anlat": [
+      "**Ben dili ve sen dili:**\n• **Sen dili:** \"Sen hep dersi bölüyorsun!\" **Suçlar**, savunmaya iter.\n• **Ben dili:** \"Ders bölününce anlattıklarımı yetiştiremiyorum ve üzülüyorum.\" **Davranışı, etkisini ve öğretmenin duygusunu** anlatır."
+     ]
+    },
+    {
+     "id": "g8",
+     "olay": "\"Sen hiç söz dinlemiyorsun!\"",
+     "soru": "Bu hangi dil?",
+     "dogru": "Sen dili",
+     "yanlis": "Ben dili",
+     "dogruSolda": false,
+     "tabela": "Sen dili",
+     "aciklama": "Suçlayan ifade sen dilidir.",
+     "yanlisNeden": "Ben dili öğretmenin duygusunu anlatır."
+    },
+    {
+     "id": "g9",
+     "olay": "Ben dilinde hangisi bulunmaz?",
+     "soru": "",
+     "dogru": "Öğrencinin kişiliğine dair suçlama",
+     "yanlis": "Davranışın öğretmene etkisi",
+     "dogruSolda": true,
+     "tabela": "Öğrencinin kişiliğine dair",
+     "aciklama": "Ben dili davranışı, etkisini ve duyguyu anlatır; suçlamaz.",
+     "yanlisNeden": "Davranışın etkisi ben dilinin parçasıdır."
+    }
+   ]
+  },
+  {
+   "id": "mudahale",
+   "ad": "Müdahale yolu",
+   "alt": "En hafiften başla, olumlu kural",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "h1",
+     "olay": "Öğrenci derste fısıldaşıyor. Öğretmenin ilk yapması gereken hangisidir?",
+     "soru": "",
+     "dogru": "Göz teması kurmak",
+     "yanlis": "Disiplin kuruluna göndermek",
+     "dogruSolda": false,
+     "tabela": "Göz teması kurmak",
+     "aciklama": "Önce en hafif müdahale kullanılır.",
+     "yanlisNeden": "Ağır önlem en son yoldur.",
+     "anlat": [
+      "• Önce **en hafif müdahale**: **göz teması**, **sözsüz işaret**, **öğrenciye yaklaşma**, **adını derse katma**.\n• İşe yaramazsa **sözlü uyarı**, sonra daha ciddi önlemler.\n\n**Kurallar:** **az sayıda**, **olumlu cümlelerle** ve mümkünse **öğrencilerle birlikte** belirlenir.\n\"Sınıfta koşmayın\" değil, **\"Sınıfta yürüyelim\"**."
+     ]
+    },
+    {
+     "id": "h2",
+     "olay": "Öğretmen, dalgın öğrencinin adını anlatımın içine kattı: \"Mesela Elif bir pazara gitse...\"",
+     "soru": "Bu nedir?",
+     "dogru": "Hafif müdahale (adını derse katma)",
+     "yanlis": "Sözlü uyarı",
+     "dogruSolda": true,
+     "tabela": "Hafif müdahale (adını derse",
+     "aciklama": "Adını derse katmak sözsüz, hafif bir müdahaledir.",
+     "yanlisNeden": "Sözlü uyarı doğrudan uyarmaktır."
+    },
+    {
+     "id": "h3",
+     "olay": "Hangisi olumlu ifade edilmiş bir sınıf kuralıdır?",
+     "soru": "",
+     "dogru": "Söz alarak konuşalım",
+     "yanlis": "Bağırmayın",
+     "dogruSolda": false,
+     "tabela": "Söz alarak konuşalım",
+     "aciklama": "Olumlu kural beklenen davranışı söyler.",
+     "yanlisNeden": "\"Bağırmayın\" olumsuz ifadedir."
+    },
+    {
+     "id": "h4",
+     "olay": "Sınıf kuralları nasıl olmalıdır?",
+     "soru": "",
+     "dogru": "Az sayıda, olumlu ve öğrencilerle birlikte",
+     "yanlis": "Çok sayıda ve yasaklarla dolu",
+     "dogruSolda": true,
+     "tabela": "Az sayıda, olumlu",
+     "aciklama": "Az, olumlu ve birlikte belirlenen kural etkilidir.",
+     "yanlisNeden": "Uzun yasak listesi akılda kalmaz, beklenen davranışı göstermez."
+    }
+   ]
+  },
+  {
+   "id": "pekistir",
+   "ad": "Pekiştirme yolu",
+   "alt": "Premack, şekillendirme, olumsuz pekiştirme, sönme",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "p1",
+     "olay": "Öğretmen, \"Önce matematik etkinliğini bitirin, sonra resim yapacağız\" dedi.",
+     "soru": "Bu nedir?",
      "dogru": "Premack ilkesi",
      "yanlis": "Şekillendirme",
      "dogruSolda": false,
      "tabela": "Premack ilkesi",
-     "aciklama": "Öğrencinin sevdiği etkinliğin istenen davranışın ödülü olarak kullanılması Premack ilkesidir.",
-     "yanlisNeden": "Şekillendirmede hedefe yaklaşan küçük adımlar sırayla pekiştirilir.",
+     "aciklama": "Sevilen etkinliği istenen davranışa bağlamak Premack'tır.",
+     "yanlisNeden": "Şekillendirme küçük adımları sırayla pekiştirmektir.",
      "anlat": [
-      "**Davranışı pekiştirmenin pratik yolları**\n\n• **Premack ilkesi (Büyükanne kuralı):** Öğrencinin **sevdiği, sık yaptığı** bir etkinlik, **az yaptığı ama istenen** davranışın pekiştiricisi olarak kullanılır. \"Önce ödevini bitir, sonra top oynarsın.\"\n• **Şekillendirme:** Hedef davranışa yaklaşan **küçük adımların** sırayla pekiştirilmesi.",
-      "**Davranışı pekiştirmenin pratik yolları**\n\n• **Olumsuz pekiştirme:** İstenmeyen bir uyarıcıyı **ortadan kaldırarak** davranışı artırmak (ödevini yapan öğrencinin ek ödevinin kaldırılması). Ceza değildir.\n• **Sönme:** Pekiştirilmeyen davranışın zamanla azalması (ilgi çekmek için yapılan davranışı görmezden gelmek).",
-      "**Davranışı pekiştirmenin pratik yolları**\n\nSakın düşme: Olumsuz pekiştirme davranışı **artırır**; ceza davranışı **azaltır**. \"Sevdiği etkinliğe katılmayı istenen davranışa bağladı\" deniyorsa **Premack**."
+      "• **Premack ilkesi (Büyükanne kuralı):** öğrencinin **sevdiği, sık yaptığı** etkinlik, **az yaptığı ama istenen** davranışın pekiştiricisi olur. \"Önce ödevini bitir, sonra top oynarsın.\"\n• **Şekillendirme:** hedef davranışa yaklaşan **küçük adımlar** sırayla pekiştirilir."
      ]
+    },
+    {
+     "id": "p2",
+     "olay": "Hiç konuşmayan öğrenci önce başını sallayınca, sonra bir kelime söyleyince, sonra cümle kurunca övüldü.",
+     "soru": "Bu nedir?",
+     "dogru": "Şekillendirme",
+     "yanlis": "Sönme",
+     "dogruSolda": true,
+     "tabela": "Şekillendirme",
+     "aciklama": "Hedefe yaklaşan küçük adımları pekiştirmek şekillendirmedir.",
+     "yanlisNeden": "Sönme davranışı görmezden gelip azaltmaktır."
+    },
+    {
+     "id": "p3",
+     "olay": "Premack ilkesinin öteki adı hangisidir?",
+     "soru": "",
+     "dogru": "Büyükanne kuralı",
+     "yanlis": "Dalgalanma etkisi",
+     "dogruSolda": false,
+     "tabela": "Büyükanne kuralı",
+     "aciklama": "Premack ilkesine büyükanne kuralı denir.",
+     "yanlisNeden": "Dalgalanma etkisi Kounin'indir."
+    },
+    {
+     "id": "p4",
+     "olay": "Öğretmen, ödevini düzenli yapan öğrencilerin hafta sonu ek ödevini kaldırdı.",
+     "soru": "Bu nedir?",
+     "dogru": "Olumsuz pekiştirme",
+     "yanlis": "Ceza",
+     "dogruSolda": true,
+     "tabela": "Olumsuz pekiştirme",
+     "aciklama": "Hoş olmayanı kaldırıp davranışı artırmak olumsuz pekiştirmedir.",
+     "yanlisNeden": "Ceza davranışı azaltır.",
+     "anlat": [
+      "• **Olumsuz pekiştirme:** istenmeyen bir uyarıcıyı **ortadan kaldırarak** davranışı **artırmak** (ödevini yapanın ek ödevi kaldırılır). **Ceza değildir.**\n• **Sönme:** **pekiştirilmeyen** davranış zamanla azalır (ilgi için yapılan davranışı görmezden gelmek).\n\nOlumsuz pekiştirme davranışı **artırır**; ceza davranışı **azaltır**."
+     ]
+    },
+    {
+     "id": "p5",
+     "olay": "Öğrenci ilgi çekmek için komiklik yapıyordu; öğretmen ve sınıf görmezden gelince davranış azaldı.",
+     "soru": "Bu nedir?",
+     "dogru": "Sönme",
+     "yanlis": "Olumsuz pekiştirme",
+     "dogruSolda": false,
+     "tabela": "Sönme",
+     "aciklama": "Pekiştirilmeyen davranışın azalması sönmedir.",
+     "yanlisNeden": "Olumsuz pekiştirme davranışı artırır."
+    },
+    {
+     "id": "p6",
+     "olay": "Olumsuz pekiştirme davranışı nasıl etkiler?",
+     "soru": "",
+     "dogru": "Artırır",
+     "yanlis": "Azaltır",
+     "dogruSolda": true,
+     "tabela": "Artırır",
+     "aciklama": "Olumsuz pekiştirme davranışı artırır.",
+     "yanlisNeden": "Davranışı azaltan cezadır."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Öğretmen, tahtadaki yazının arka sıradan okunabilmesi için ışığı ve oturma düzenini değiştirdi.",
+   "soru": "Hangi boyut?",
+   "dogru": "Fiziksel düzen",
+   "yanlis": "Davranış düzenleme",
+   "dogruSolda": true,
+   "tabela": "Fiziksel düzen",
+   "aciklama": "Işık ve oturma fiziksel düzendir.",
+   "yanlisNeden": "Davranış düzenleme kurallardır."
+  },
+  {
+   "id": "e2",
+   "olay": "Öğretmen, ders arasında boş geçen dakikaları azaltmak için malzemeleri önceden hazırladı.",
+   "soru": "Hangi boyut?",
+   "dogru": "Zaman yönetimi",
+   "yanlis": "İlişki düzenleme",
+   "dogruSolda": false,
+   "tabela": "Zaman yönetimi",
+   "aciklama": "Öğretim süresini korumak zaman yönetimidir.",
+   "yanlisNeden": "İlişki düzenleme kişiler arası bağdır."
+  },
+  {
+   "id": "e3",
+   "olay": "Öğretmen, öğrencilerle güvene dayalı sıcak bir ilişki kurdu.",
+   "soru": "Hangi boyut?",
+   "dogru": "İlişki düzenleme",
+   "yanlis": "Plan ve program",
+   "dogruSolda": true,
+   "tabela": "İlişki düzenleme",
+   "aciklama": "Öğretmen-öğrenci ilişkisi ilişki düzenlemedir.",
+   "yanlisNeden": "Plan ve program etkinlik planıdır."
+  },
+  {
+   "id": "e4",
+   "olay": "Sınıf yönetimi yalnız disiplinden mi ibarettir?",
+   "soru": "",
+   "dogru": "Hayır, beş boyutu vardır",
+   "yanlis": "Evet, yalnız disiplindir",
+   "dogruSolda": false,
+   "tabela": "Hayır, beş boyutu vardır",
+   "aciklama": "Fiziksel düzen, plan, zaman, davranış ve ilişki boyutları vardır.",
+   "yanlisNeden": "Disiplin davranış düzenlemenin yalnız bir parçasıdır."
+  },
+  {
+   "id": "e5",
+   "olay": "Öğretmen, olası sorunları önceden düşünüp sınıf düzenini ona göre kurdu.",
+   "soru": "Hangi model?",
+   "dogru": "Önlemsel",
+   "yanlis": "Tepkisel",
+   "dogruSolda": true,
+   "tabela": "Önlemsel",
+   "aciklama": "Önceden önlem almak önlemsel modeldir.",
+   "yanlisNeden": "Tepkisel model sorundan sonra müdahale eder."
+  },
+  {
+   "id": "e6",
+   "olay": "Ergenlik dönemindeki öğrencilerin bağımsızlık ihtiyacını dikkate alan öğretmen hangi modeli uygular?",
+   "soru": "",
+   "dogru": "Gelişimsel",
+   "yanlis": "Tepkisel",
+   "dogruSolda": false,
+   "tabela": "Gelişimsel",
+   "aciklama": "Gelişim dönemi özelliğine bakmak gelişimsel modeldir.",
+   "yanlisNeden": "Tepkisel model sorundan sonra cezadır."
+  },
+  {
+   "id": "e7",
+   "olay": "Öğretmen, sınıfın her köşesinde neler olduğunu bildiğini öğrencilere hissettirdi.",
+   "soru": "Hangi kavram?",
+   "dogru": "Ortamın farkında olma (Kounin)",
+   "yanlis": "Ben dili (Gordon)",
+   "dogruSolda": true,
+   "tabela": "Ortamın farkında olma",
+   "aciklama": "Her şeyden haberdar olmak Kounin'in kavramıdır.",
+   "yanlisNeden": "Ben dili duyguyu anlatmaktır."
+  },
+  {
+   "id": "e8",
+   "olay": "Öğretmen arka sıradaki öğrenciyi uyarınca ön sıradakiler de toparlandı.",
+   "soru": "Hangi kavram?",
+   "dogru": "Dalgalanma etkisi",
+   "yanlis": "Sönme",
+   "dogruSolda": false,
+   "tabela": "Dalgalanma etkisi",
+   "aciklama": "Uyarının başkalarını etkilemesi dalgalanma etkisidir.",
+   "yanlisNeden": "Sönme pekiştirilmeyen davranışın azalmasıdır."
+  },
+  {
+   "id": "e9",
+   "olay": "Öğretmen, sınıfta kararlı ve tutarlı; önceden açıkladığı sonuçları hiç esnetmeden uyguluyor.",
+   "soru": "Hangi model?",
+   "dogru": "Canter",
+   "yanlis": "Ginott",
+   "dogruSolda": true,
+   "tabela": "Canter",
+   "aciklama": "Kararlı, tutarlı, önceden belirlenmiş sonuç Canter'dır.",
+   "yanlisNeden": "Ginott davranışa yönelik iletişimdir."
+  },
+  {
+   "id": "e10",
+   "olay": "Glasser'e göre davranış nedir?",
+   "soru": "",
+   "dogru": "Öğrencinin seçimi",
+   "yanlis": "Çevrenin zorunlu sonucu",
+   "dogruSolda": true,
+   "tabela": "Öğrencinin seçimi",
+   "aciklama": "Glasser'e göre davranış seçimdir.",
+   "yanlisNeden": "Glasser davranışı zorunlu sonuç saymaz."
+  },
+  {
+   "id": "e11",
+   "olay": "Öğretmen haftada bir sınıf toplantısı yapıp sorunları öğrencilerle konuştu.",
+   "soru": "Hangi kuramcı?",
+   "dogru": "Glasser",
+   "yanlis": "Jones",
+   "dogruSolda": false,
+   "tabela": "Glasser",
+   "aciklama": "Sınıf toplantıları Glasser'in seçim kuramındadır.",
+   "yanlisNeden": "Jones beden diliyle müdahaledir."
+  },
+  {
+   "id": "e12",
+   "olay": "Dreikurs'a göre istenmeyen davranışın ardında ne vardır?",
+   "soru": "",
+   "dogru": "Yanlış amaçlar",
+   "yanlis": "Hijyen eksikliği",
+   "dogruSolda": true,
+   "tabela": "Yanlış amaçlar",
+   "aciklama": "Dreikurs: ilgi, güç, intikam, yetersizlik.",
+   "yanlisNeden": "Hijyen Herzberg'in kavramıdır."
+  },
+  {
+   "id": "e13",
+   "olay": "Öğrenci sürekli el kaldırıp gereksiz sorular soruyor, öğretmenin onu fark etmesini istiyor.",
+   "soru": "Dreikurs'a göre yanlış amaç?",
+   "dogru": "İlgi çekme",
+   "yanlis": "Güç gösterme",
+   "dogruSolda": false,
+   "tabela": "İlgi çekme",
+   "aciklama": "Fark edilme isteği ilgi çekmedir.",
+   "yanlisNeden": "Güç gösterme inatlaşmadır."
+  },
+  {
+   "id": "e14",
+   "olay": "Öğrenci kendini çaresiz gösterip hiçbir etkinliğe katılmıyor.",
+   "soru": "Dreikurs'a göre yanlış amaç?",
+   "dogru": "Yetersizlik gösterme",
+   "yanlis": "İntikam",
+   "dogruSolda": true,
+   "tabela": "Yetersizlik gösterme",
+   "aciklama": "Vazgeçip yetersiz görünmek bu amaçtır.",
+   "yanlisNeden": "İntikam zarar vermektir."
+  },
+  {
+   "id": "e15",
+   "olay": "Azarlanan öğrenci, ertesi gün öğretmenin panosunu bozdu.",
+   "soru": "Dreikurs'a göre yanlış amaç?",
+   "dogru": "İntikam",
+   "yanlis": "İlgi çekme",
+   "dogruSolda": false,
+   "tabela": "İntikam",
+   "aciklama": "Kırgınlığa karşılık zarar vermek intikamdır.",
+   "yanlisNeden": "İlgi çekme dikkat istemektir."
+  },
+  {
+   "id": "e16",
+   "olay": "Öğretmenin \"kazan-kazan\" çözümü hangi kuramcıya aittir?",
+   "soru": "",
+   "dogru": "Gordon",
+   "yanlis": "Canter",
+   "dogruSolda": true,
+   "tabela": "Gordon",
+   "aciklama": "Kaybedenin olmadığı yöntem Gordon'undur.",
+   "yanlisNeden": "Canter atılgan disiplindir."
+  },
+  {
+   "id": "e17",
+   "olay": "Öğretmen, \"Defterin dağınık\" dedi; \"Sen dağınık birisin\" demedi.",
+   "soru": "Hangi kuramcıya uygun?",
+   "dogru": "Ginott",
+   "yanlis": "Kounin",
+   "dogruSolda": false,
+   "tabela": "Ginott",
+   "aciklama": "Kişiliğe değil davranışa yönelmek Ginott'tur.",
+   "yanlisNeden": "Kounin grup yönetimidir."
+  },
+  {
+   "id": "e18",
+   "olay": "Öğretmen, konuşan öğrenciye kaşını kaldırıp yaklaşarak sessizce uyardı.",
+   "soru": "Hangi kuramcıya uygun?",
+   "dogru": "Jones",
+   "yanlis": "Gordon",
+   "dogruSolda": true,
+   "tabela": "Jones",
+   "aciklama": "Beden dili ve yakınlık Jones'tur.",
+   "yanlisNeden": "Gordon ben dili ve etkin dinlemedir."
+  },
+  {
+   "id": "e19",
+   "olay": "\"Sınıf dağınık kalınca ders başlayamıyor ve ben de sıkıntı duyuyorum.\"",
+   "soru": "Bu hangi dil?",
+   "dogru": "Ben dili",
+   "yanlis": "Sen dili",
+   "dogruSolda": false,
+   "tabela": "Ben dili",
+   "aciklama": "Davranış, etki ve duygu ben dilidir.",
+   "yanlisNeden": "Sen dili suçlar."
+  },
+  {
+   "id": "e20",
+   "olay": "\"Siz zaten hiç düzenli olmazsınız!\"",
+   "soru": "Bu hangi dil?",
+   "dogru": "Sen dili",
+   "yanlis": "Ben dili",
+   "dogruSolda": false,
+   "tabela": "Sen dili",
+   "aciklama": "Suçlama sen dilidir.",
+   "yanlisNeden": "Ben dili öğretmenin duygusunu anlatır."
+  },
+  {
+   "id": "e21",
+   "olay": "Öğretmen, telefonla uğraşan öğrencinin sırasına doğru yürüdü; öğrenci telefonu kaldırdı.",
+   "soru": "Bu hangi müdahale?",
+   "dogru": "Öğrenciye yaklaşma (hafif)",
+   "yanlis": "Disiplin cezası",
+   "dogruSolda": true,
+   "tabela": "Öğrenciye yaklaşma (hafif)",
+   "aciklama": "Yaklaşmak hafif, sözsüz müdahaledir.",
+   "yanlisNeden": "Ceza ağır önlemdir."
+  },
+  {
+   "id": "e22",
+   "olay": "Hangisi olumlu ifade edilmiş bir kuraldır?",
+   "soru": "",
+   "dogru": "Sınıfı temiz tutalım",
+   "yanlis": "Yere çöp atmayın",
+   "dogruSolda": false,
+   "tabela": "Sınıfı temiz tutalım",
+   "aciklama": "Olumlu kural beklenen davranışı söyler.",
+   "yanlisNeden": "\"Atmayın\" olumsuz ifadedir."
+  },
+  {
+   "id": "e23",
+   "olay": "Öğretmen, öğrencinin sevdiği bilgisayar saatini, kitap okuma görevini bitirmesine bağladı.",
+   "soru": "Bu nedir?",
+   "dogru": "Premack ilkesi",
+   "yanlis": "Olumsuz pekiştirme",
+   "dogruSolda": true,
+   "tabela": "Premack ilkesi",
+   "aciklama": "Sevilen etkinliği istenen davranışa bağlamak Premack'tır.",
+   "yanlisNeden": "Olumsuz pekiştirme hoş olmayanı kaldırmaktır."
+  },
+  {
+   "id": "e24",
+   "olay": "Öğretmen, yazı yazmakta zorlanan öğrenciyi önce kalemi doğru tutunca, sonra harf çizince, sonra kelime yazınca övdü.",
+   "soru": "Bu nedir?",
+   "dogru": "Şekillendirme",
+   "yanlis": "Premack",
+   "dogruSolda": false,
+   "tabela": "Şekillendirme",
+   "aciklama": "Küçük adımları sırayla pekiştirmek şekillendirmedir.",
+   "yanlisNeden": "Premack sevilen etkinliği ödül yapmaktır."
+  },
+  {
+   "id": "e25",
+   "olay": "Sınıf sessiz kalırsa öğretmen gürültülü havalandırmayı kapatacağını söyledi; sınıf sustu.",
+   "soru": "Bu nedir?",
+   "dogru": "Olumsuz pekiştirme",
+   "yanlis": "Ceza",
+   "dogruSolda": true,
+   "tabela": "Olumsuz pekiştirme",
+   "aciklama": "Hoş olmayan uyarıcıyı kaldırıp davranışı artırmak olumsuz pekiştirmedir.",
+   "yanlisNeden": "Ceza davranışı azaltmayı amaçlar."
+  },
+  {
+   "id": "e26",
+   "olay": "Öğretmen, sınıfı güldürmek için yapılan şaklabanlığa hiç tepki vermedi; davranış zamanla kayboldu.",
+   "soru": "Bu nedir?",
+   "dogru": "Sönme",
+   "yanlis": "Şekillendirme",
+   "dogruSolda": false,
+   "tabela": "Sönme",
+   "aciklama": "Pekiştirilmeyen davranışın azalması sönmedir.",
+   "yanlisNeden": "Şekillendirme davranışı adım adım kurmaktır."
+  },
+  {
+   "id": "e27",
+   "olay": "Olumsuz pekiştirme ile ceza arasındaki fark hangisidir?",
+   "soru": "",
+   "dogru": "Olumsuz pekiştirme artırır, ceza azaltır",
+   "yanlis": "İkisi de azaltır",
+   "dogruSolda": true,
+   "tabela": "Olumsuz pekiştirme artırır",
+   "aciklama": "Olumsuz pekiştirme davranışı artırır, ceza azaltır.",
+   "yanlisNeden": "Olumsuz pekiştirme ceza değildir."
+  }
+ ]
 }

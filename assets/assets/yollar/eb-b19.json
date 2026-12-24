@@ -1,236 +1,1072 @@
 {
  "konu": "eb-b19",
  "ad": "Kim Ne Dedi? Kuramcılar Rehberi",
- "alt": "16 anlatım, 16 çatal.",
+ "alt": "Kim ne dedi: her isme tek imza kavram; en çok karışan çiftler.",
  "yollar": [
   {
-   "id": "y1",
-   "ad": "1. Yönetim kuramcıları",
-   "alt": "Motivasyon kuramcıları, Liderlik ve denetim kuramcıları",
+   "id": "kisa",
+   "ad": "Kısa yol: imza kavram",
+   "alt": "Sınav isimleri karıştırır",
    "varis": "Okul",
    "duraklar": [
     {
-     "id": "q01",
-     "olay": "Bir kuramcı yönetime üst kademe yöneticisinin gözüyle bakmış, yönetimi her örgütte geçerli evrensel bir süreç olarak tanımlamış ve yöneticilere yol gösterecek 14 yönetim ilkesi geliştirmiştir.",
-     "soru": "Bu kuramcı hangisidir?",
-     "dogru": "Henri Fayol",
-     "yanlis": "Max Weber",
-     "dogruSolda": false,
-     "tabela": "Henri Fayol",
-     "aciklama": "Fayol yönetim süreci yaklaşımının kurucusudur ve 14 ilkeyi geliştirmiştir. Taylor iş düzeyinde verimliliğe odaklanır.",
-     "yanlisNeden": "Aynı dönem: Weber bürokrasinin özelliklerini sayar.",
-     "anlat": [
-      "**Genel bakış**\n\n**Tek cümlede:** Her isme tek bir \"imza kavram\" bağla; sınav o imzayı çeldiriciyle karıştırır.",
-      "**Yönetim kuramcıları**\n\n**Klasik dönem**\n• **Taylor**: İmza kavramı: Bilimsel yönetim, **en iyi tek yol**, zaman-hareket etüdü, parça başı ücret; Bölüm: Klasik\n• **Fayol**: İmza kavramı: Yönetim süreci (**PÖKED**), **14 ilke**, emir birliği, yönetim birliği; Bölüm: Klasik\n• **Weber**: İmza kavramı: **Bürokrasi**, otoritenin üç türü (geleneksel, karizmatik, **yasal-ussal**); Bölüm: Klasik"
-     ]
-    },
-    {
-     "id": "q06",
-     "olay": "Bir kuramcı, \"Her işin en iyi tek bir yolu vardır\" görüşünden hareketle işçilerin hareketlerini zaman ve hareket etüdüyle incelemiş, verimi artırmak için parça başı ücret sistemini savunmuştur.",
-     "soru": "Bu kuramcı hangisidir?",
+     "id": "k1",
+     "olay": "İşçinin tek tek işlerini inceleyen, iş düzeyinde verimlilik arayan kimdir?",
+     "soru": "",
      "dogru": "Taylor",
-     "yanlis": "Gulick",
-     "dogruSolda": true,
+     "yanlis": "Fayol",
+     "dogruSolda": false,
      "tabela": "Taylor",
-     "aciklama": "Bilimsel yönetimin kurucusu Taylor'dır; iş düzeyinde verimliliği artırmayı amaçlar.",
-     "yanlisNeden": "Aynı dönem: Gulick yönetim sürecini (POSDCORB) anlatır."
-    },
-    {
-     "id": "q08",
-     "olay": "Bir kuramcı yönetimi temelde bir karar verme süreci olarak tanımlamış; bilgi, zaman ve bilişsel kapasite sınırlı olduğu için yöneticilerin en iyi seçeneği değil, tatmin edici olanı seçtiğini ileri sürmüştür.",
-     "soru": "Bu kuramcı hangisidir?",
-     "dogru": "Herbert Simon",
-     "yanlis": "Edwards Deming",
-     "dogruSolda": false,
-     "tabela": "Herbert Simon",
-     "aciklama": "Sınırlı rasyonellik ve tatmin edici karar Simon'a aittir. Barnard kabul alanı ve iş birliği sistemiyle anılır.",
-     "yanlisNeden": "Farklı dönem: Deming toplam kaliteyi anlatır.",
+     "aciklama": "Taylor iş düzeyine, Fayol üst yönetime bakar.",
+     "yanlisNeden": "Fayol yönetim sürecini ve üst yönetimi inceler.",
      "anlat": [
-      "**Yönetim kuramcıları**\n\n• **Gulick ve Urwick**: İmza kavramı: **POSDCORB**, denetim alanı (kontrol genişliği); Bölüm: Klasik\n• **Merton**: İmza kavramı: Bürokratik aksaklık: **araçların amaç hâline gelmesi**; Bölüm: Klasik\n**Neoklasik dönem**\n• **Mayo**: İmza kavramı: **Hawthorne** araştırmaları, sosyal insan, informal gruplar; Bölüm: Neoklasik\n• **Follett**: İmza kavramı: Çatışmanın **bütünleştirme** yoluyla çözümü; Bölüm: Neoklasik",
-      "**Yönetim kuramcıları**\n\n• **Barnard**: İmza kavramı: Örgüt bir **iş birliği sistemidir**; **kabul (kayıtsızlık) alanı**; Bölüm: Neoklasik\n**Karar, kültür ve çağdaş yaklaşımlar**\n• **Simon**: İmza kavramı: Yönetim = karar verme; **sınırlı rasyonellik**, \"tatmin edici\" karar; Bölüm: Karar verme\n• **Cohen, March, Olsen**: İmza kavramı: **Çöp tenekesi** karar modeli; Bölüm: Karar verme"
+      "Her isme **tek bir imza kavram** bağla; sınav o imzayı çeldiriciyle karıştırır.\n\n**En çok karışan çiftler:**\n• **Taylor-Fayol:** iş düzeyi - üst yönetim\n• **Maslow-Herzberg:** basamak - iki faktör\n• **Fiedler-Hersey/Blanchard:** durum - izleyenin olgunluğu\n• **Glickman-Glatthorn:** gelişim düzeyi - seçenek\n• **Ausubel-Bruner:** genelden özele - özelden genele\n• **Piaget-Vygotsky:** bireysel gelişim - sosyal etkileşim\n• **Lewin-Kotter:** üç aşama - sekiz adım\n• **Schein-Halpin/Croft:** kültür - iklim"
      ]
     },
     {
-     "id": "q09",
-     "olay": "Bir kuramcı örgütü bireylerin gönüllü katkılarına dayanan bir iş birliği sistemi olarak görmüş; astların bazı emirleri hiç sorgulamadan kabul ettiği \"kabul (kayıtsızlık) alanı\" kavramını ortaya koymuştur.",
-     "soru": "Bu kuramcı hangisidir?",
-     "dogru": "Chester Barnard",
-     "yanlis": "Herbert Simon",
-     "dogruSolda": true,
-     "tabela": "Chester Barnard",
-     "aciklama": "Kabul (kayıtsızlık) alanı Barnard'a aittir. Follett çatışmanın bütünleştirme yoluyla çözümünü savunur.",
-     "yanlisNeden": "Yakın kuramcı: Simon kavramı \"kabul bölgesi\" olarak geliştirdi; kökeni Barnard'dır."
-    },
-    {
-     "id": "q02",
-     "olay": "Bir okul müdürü, okulun kültürünü anlamak için önce bayrak töreni ve panolar gibi görünen öğeleri, sonra öğretmenlerin dile getirdiği değerleri, en son da kimsenin sorgulamadığı örtük inançları incelemiştir.",
-     "soru": "Örgüt kültürünü yapay ürünler, benimsenen değerler ve temel varsayımlar olmak üzere üç düzeyde açıklayan kuramcı hangisidir?",
-     "dogru": "Schein",
-     "yanlis": "Senge",
-     "dogruSolda": false,
-     "tabela": "Schein",
-     "aciklama": "Schein örgüt kültürünü üç düzeyde açıklar. Halpin ve Croft okul iklimini açıktan kapalıya uzanan tiplerle sınıflandırır.",
-     "yanlisNeden": "Benzer konu: Senge öğrenen örgütü anlatır.",
-     "anlat": [
-      "**Yönetim kuramcıları**\n\n• **Schein**: İmza kavramı: Örgüt kültürünün üç düzeyi: **yapay ürünler, benimsenen değerler, temel varsayımlar**; Bölüm: Kültür\n• **Halpin ve Croft**: İmza kavramı: Okul **iklimi**: açıktan kapalıya; Bölüm: İklim\n• **Senge**: İmza kavramı: **Öğrenen örgüt**, beş disiplin (beşincisi **sistem düşüncesi**); Bölüm: Çağdaş\n• **Deming**: İmza kavramı: **Toplam kalite**, **PUKÖ** döngüsü; Bölüm: Çağdaş"
-     ]
-    },
-    {
-     "id": "q14",
-     "olay": "Bir kuramcı, öğrenen örgütü kişisel ustalık, zihinsel modeller, ortak vizyon, takım hâlinde öğrenme ve sistem düşüncesi disiplinleriyle açıklamış; sistem düşüncesini bunları birleştiren beşinci disiplin olarak öne çıkarmıştır.",
-     "soru": "Bu kuramcı hangisidir?",
-     "dogru": "Peter Senge",
-     "yanlis": "Elton Mayo",
-     "dogruSolda": true,
-     "tabela": "Peter Senge",
-     "aciklama": "Öğrenen örgüt ve beş disiplin Senge'ye aittir. Deming toplam kalite yönetimi ve PUKÖ döngüsüyle anılır.",
-     "yanlisNeden": "Farklı dönem: Mayo neoklasiktir."
-    },
-    {
-     "id": "q07",
-     "olay": "Güdülenme kuramları, bireyi neyin güdülediğini açıklayan kapsam kuramları ve güdülenmenin nasıl gerçekleştiğini açıklayan süreç kuramları olarak ikiye ayrılır.",
-     "soru": "Hangisi süreç (bilişsel) güdülenme kuramcılarından biridir?",
-     "dogru": "Adams",
+     "id": "k2",
+     "olay": "Motivasyonu iki ayrı faktör grubuyla açıklayan kimdir?",
+     "soru": "",
+     "dogru": "Herzberg",
      "yanlis": "Maslow",
      "dogruSolda": true,
-     "tabela": "Adams",
-     "aciklama": "Vroom, Adams ve Locke süreç kuramcılarıdır; güdülenmenin nasıl gerçekleştiğini açıklarlar. Maslow, Herzberg, Alderfer ve McClelland kapsam kuramcılarıdır.",
-     "yanlisNeden": "Sınıf karıştırıldı: Maslow kapsam kuramcısıdır.",
-     "anlat": [
-      "**Motivasyon kuramcıları**\n\n• **Maslow**: İmza kavramı: **İhtiyaçlar hiyerarşisi**; en üstte kendini gerçekleştirme; Tür: Kapsam\n• **Herzberg**: İmza kavramı: **Çift faktör**: hijyen (ücret, koşullar) ve güdüleyiciler (başarı, tanınma); Tür: Kapsam\n• **Alderfer**: İmza kavramı: **ERG**: varolma, ilişki, gelişme; **engellenme-gerileme**; Tür: Kapsam\n• **McClelland**: İmza kavramı: **Başarma, güç, bağlılık** ihtiyaçları; Tür: Kapsam"
-     ]
+     "tabela": "Herzberg",
+     "aciklama": "İki faktör Herzberg'indir.",
+     "yanlisNeden": "Maslow basamaklı hiyerarşidir."
     },
     {
-     "id": "q03",
-     "olay": "Bir okul müdürü, öğretmenlerin işe ilişkin yeterlik ve istekliliklerini dikkate alarak kimine anlatma, kimine satma, kimine katılma, kimine de devretme tarzıyla liderlik etmektedir.",
-     "soru": "Liderlik tarzının izleyenlerin olgunluk düzeyine göre değişmesi gerektiğini savunan kuramcılar hangisidir?",
+     "id": "k3",
+     "olay": "Liderin etkililiğini izleyenlerin olgunluğuna bağlayan kimdir?",
+     "soru": "",
      "dogru": "Hersey ve Blanchard",
-     "yanlis": "House (yol-amaç)",
+     "yanlis": "Fiedler",
      "dogruSolda": false,
      "tabela": "Hersey ve Blanchard",
-     "aciklama": "İzleyenin olgunluğuna göre tarz değiştirme Hersey ve Blanchard'ın durumsal liderlik modelidir. Fiedler lider-üye ilişkisi, görev yapısı ve pozisyon gücünü esas alır.",
-     "yanlisNeden": "Aynı aile: House izleyenin amacına giden yolu açmayı anlatır.",
-     "anlat": [
-      "**Motivasyon kuramcıları**\n\n• **McGregor**: İmza kavramı: **X ve Y** kuramı; Tür: İnsan doğası varsayımı\n• **Vroom**: İmza kavramı: **Beklenti**: beklenti × araçsallık × valens; Tür: Süreç\n• **Adams**: İmza kavramı: **Eşitlik (hakkaniyet)**: başkasıyla karşılaştırma; Tür: Süreç\n• **Locke**: İmza kavramı: **Amaç belirleme**: belirgin, zor ama gerçekçi amaç; Tür: Süreç",
-      "**Liderlik ve denetim kuramcıları**\n\n**Liderlik**\n• **Ohio ve Michigan**: Görev (yapıyı kurma) ve insan (anlayış gösterme) boyutları; iş ve çalışan merkezli\n• **Blake ve Mouton**: **Yönetim ızgarası**\n• **Fiedler**: Durumsal liderlik: **lider-üye ilişkisi, görev yapısı, pozisyon gücü**\n• **Hersey ve Blanchard**: İzleyenin **olgunluğuna** göre anlatma, satma, katılma, devretme"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "y2",
-   "ad": "2. Liderlik ve denetim kuramcıları",
-   "alt": "Öğretim kuramcıları, Sınıf yönetimi ve etik",
-   "varis": "Okul",
-   "duraklar": [
-    {
-     "id": "q13",
-     "olay": "Sergiovanni liderliği çeşitli güç kaynaklarıyla, Bolman ve Deal ise örgütleri farklı çerçevelerle açıklamıştır.",
-     "soru": "Bu iki sınıflama karşılaştırıldığında her ikisinde de ortak olarak yer alan kavram hangisidir?",
-     "dogru": "Sembolik",
-     "yanlis": "Kültürel",
-     "dogruSolda": false,
-     "tabela": "Sembolik",
-     "aciklama": "Sergiovanni'nin beş gücü teknik, insancıl, eğitimsel, sembolik ve kültüreldir. Bolman ve Deal'in dört çerçevesi yapısal, insan kaynakları, politik ve semboliktir. Ortak kavram semboliktir.",
-     "yanlisNeden": "Yalnız birinde: Kültürel yalnız Sergiovanni'dedir.",
-     "anlat": [
-      "**Liderlik ve denetim kuramcıları**\n\n• **Burns ve Bass**: **Dönüşümcü liderlik**, \"4İ\": idealleştirilmiş etki, ilham, entelektüel uyarım, bireysel ilgi\n• **Greenleaf**: **Hizmetkâr liderlik**\n• **Sergiovanni**: Beş liderlik gücü: teknik, insancıl, eğitimsel, **sembolik, kültürel**\n• **Bolman ve Deal**: Dört çerçeve: yapısal, insan kaynakları, **politik**, sembolik\n**Denetim**\n• **Goldhammer, Cogan**: **Klinik denetim**: gözlem ve yüz yüze görüşme"
-     ]
+     "aciklama": "İzleyenin olgunluğu Hersey-Blanchard'dır.",
+     "yanlisNeden": "Fiedler durumun uygunluğuna bakar."
     },
     {
-     "id": "q15",
-     "olay": "Aşağıdaki kuramcı - kavram eşleştirmelerinden hangisi yanlıştır?",
+     "id": "k4",
+     "olay": "Öğretmene denetim biçimi için seçenek sunan kimdir?",
      "soru": "",
-     "dogru": "Goldhammer ve Cogan – Farklılaştırılmış denetim",
-     "yanlis": "Cohen, March ve Olsen – Çöp tenekesi modeli",
-     "dogruSolda": true,
-     "tabela": "Liderlik ve denetim",
-     "aciklama": "Goldhammer ve Cogan klinik denetimin kuramcılarıdır. Farklılaştırılmış denetim Glatthorn'a aittir."
-    },
-    {
-     "id": "q04",
-     "olay": "Bir okul müdürü öğretmenlere yoğun geliştirme, meslektaşlarla iş birlikli gelişim ve kendini yönlendirerek gelişim gibi seçenekler sunmuş; her öğretmenin kendisine uygun seçeneği belirlemesine olanak tanımıştır.",
-     "soru": "Bu denetim modelini geliştiren kuramcı hangisidir?",
      "dogru": "Glatthorn",
      "yanlis": "Glickman",
      "dogruSolda": true,
      "tabela": "Glatthorn",
-     "aciklama": "Farklılaştırılmış denetim Glatthorn'a aittir. Glickman öğretmenin gelişim düzeyine göre yaklaşım seçen geliştirici denetimi, Goldhammer ve Cogan klinik denetimi, Eisner sanatsal denetimi geliştirmiştir.",
-     "yanlisNeden": "Benzer ad ve fikir: Glickman da öğretmen düzeyine bakar ama seçimi denetmen yapar.",
-     "anlat": [
-      "**Liderlik ve denetim kuramcıları**\n\n• **Glickman**: **Geliştirici denetim**: öğretmenin gelişim düzeyine göre yönlendirici, iş birlikçi, yönlendirici olmayan\n• **Glatthorn**: **Farklılaştırılmış denetim**: öğretmene seçenek\n• **Eisner**: **Sanatsal denetim**, eğitsel eleştiri\n**Çatışma, değişim ve kriz**\n• **Thomas ve Kilmann**: Beş çatışma stratejisi: kaçınma, uyma, rekabet, uzlaşma, **iş birliği**"
-     ]
+     "aciklama": "Seçenek sunan farklılaştırılmış denetim Glatthorn'undur.",
+     "yanlisNeden": "Glickman öğretmenin gelişim düzeyine bakar."
     },
     {
-     "id": "q11",
-     "olay": "Değişim, çatışma ve kriz yönetimine ilişkin kavramlar belirli kuramcılarla birlikte anılmaktadır.",
-     "soru": "Aşağıdaki kuramcı - kavram eşleştirmelerinden hangisi doğrudur?",
-     "dogru": "Lewin - Çözülme, değişme, yeniden donma",
-     "yanlis": "Lewin - Aciliyet duygusu yaratma",
-     "dogruSolda": true,
-     "tabela": "Liderlik ve denetim",
-     "aciklama": "Lewin üç aşamalı değişim modelini ve güç alanı analizini geliştirmiştir. Kotter sekiz adımlı değişimi (ilk adım aciliyet duygusu), Mitroff kriz aşamalarını, Thomas ve Kilmann çatışma stratejilerini ortaya koymuştur.",
-     "yanlisNeden": "Kavramlar yer değiştirdi: Aciliyet duygusu Kotter'ın ilk adımıdır.",
-     "anlat": [
-      "**Liderlik ve denetim kuramcıları**\n\n• **Lewin**: Değişim: **çözülme → değişme → yeniden donma**; güç alanı analizi\n• **Kotter**: **Sekiz adımlı** değişim; ilk adım **aciliyet duygusu**\n• **Mitroff**: Kriz aşamaları: sinyal algılama, hazırlık, zararı sınırlama, iyileşme, öğrenme"
-     ]
-    },
-    {
-     "id": "q05",
-     "olay": "Eğitim bilimlerinde gelişim ve öğrenmeye ilişkin pek çok kavram belirli kuramcılarla birlikte anılmaktadır.",
-     "soru": "Aşağıdaki kuramcı - kavram eşleştirmelerinden hangisi yanlıştır?",
-     "dogru": "Ausubel - Buluş yoluyla öğretim",
-     "yanlis": "Vygotsky - Yakınsal gelişim alanı",
-     "dogruSolda": true,
-     "tabela": "Öğretim kuramcıları",
-     "aciklama": "Ausubel sunuş yoluyla öğretim ve ön örgütleyicilerle anılır. Buluş yoluyla öğretim Bruner'e aittir.",
-     "yanlisNeden": "Doğru bilgi: Yakınsal gelişim alanı Vygotsky'nindir.",
-     "anlat": [
-      "**Öğretim kuramcıları**\n\n• **Piaget**: Bilişsel gelişim dönemleri; **korunum** (somut işlemler)\n• **Vygotsky**: **Yakınsal gelişim alanı**, iskele\n• **Erikson**: Psikososyal gelişim; okul çağı **çalışkanlığa karşı aşağılık**, ergenlik **kimlik**\n• **Kohlberg**: Ahlak gelişimi: gelenek öncesi, geleneksel, gelenek sonrası; **ikilemler**\n• **Pavlov / Skinner**: Klasik koşullanma / **edimsel koşullanma**, pekiştirme\n• **Bandura**: **Model alma**, öz yeterlilik",
-      "**Öğretim kuramcıları**\n\n• **Ausubel**: **Sunuş yoluyla** öğretim, **ön örgütleyici**, genelden özele\n• **Bruner**: **Buluş yoluyla** öğretim, özelden genele; **sarmal** program\n• **Dewey**: **Araştırma-inceleme**, problem çözme\n• **Gardner**: **Çoklu zekâ**\n• **Tyler**: Program geliştirmede **hedef merkezli** dört soru\n• **Taba**: Öğretmenin **tabandan** katıldığı program geliştirme"
-     ]
-    },
-    {
-     "id": "q10",
-     "olay": "Bir öğretmen, sınıftaki sorunlarda öğrencileri suçlamak yerine kendi duygularını anlatmakta ve çatışmaları her iki tarafın da kazançlı çıkacağı biçimde çözmektedir.",
-     "soru": "Sınıf yönetiminde \"ben dili\" ve \"kaybedenin olmadığı yöntem\" kavramlarıyla anılan kuramcı hangisidir?",
-     "dogru": "Gordon",
-     "yanlis": "Ginott",
-     "dogruSolda": true,
-     "tabela": "Gordon",
-     "aciklama": "Ben dili, etkin dinleme ve kaybedenin olmadığı yöntem Gordon'un etkili öğretmenlik modeline aittir. Ginott kişiliğe değil davranışa yönelik konuşmayı vurgular.",
-     "yanlisNeden": "Yakın kuramcı: Ginott da iletişimi anlatır; en çok düşülen şık budur.",
-     "anlat": [
-      "**Sınıf yönetimi ve etik**\n\n• **Kounin**: **Ortamın farkında olma**, dalgalanma etkisi\n• **Canter**: **Atılgan disiplin**: kural ve sonuçlar önceden\n• **Glasser**: **Seçim (gerçeklik) kuramı**: davranış bir seçimdir\n• **Dreikurs**: **Yanlış amaçlar**: ilgi, güç, intikam, yetersizlik\n• **Gordon**: **Ben dili**, kaybedenin olmadığı yöntem\n• **Ginott**: **Kişiliğe değil davranışa** yönelik konuşma\n• **Jones**: **Beden dili** ve yakınlık"
-     ]
-    },
-    {
-     "id": "q16",
-     "olay": "Aşağıdaki kuramcı - kavram eşleştirmelerinden hangisi doğrudur?",
+     "id": "k5",
+     "olay": "Genelden özele giden, ön örgütleyici kullanan kimdir?",
      "soru": "",
-     "dogru": "Gordon – Ben dili",
-     "yanlis": "Kounin – Seçim kuramı",
-     "dogruSolda": true,
-     "tabela": "Gordon – Ben dili",
-     "aciklama": "Gordon ben dili ve kaybedensiz yöntemle bilinir. Atılgan disiplin Canter'ın, yanlış amaçlar Dreikurs'un, seçim kuramı Glasser'ın, dalgalanma etkisi Kounin'indir."
+     "dogru": "Ausubel",
+     "yanlis": "Bruner",
+     "dogruSolda": false,
+     "tabela": "Ausubel",
+     "aciklama": "Genelden özele Ausubel'dir.",
+     "yanlisNeden": "Bruner özelden genele gider."
     },
     {
-     "id": "q12",
-     "olay": "Bir okul müdürü, öğretmenlerin kararlarında sonuca değil, her durumda herkes için geçerli olabilecek evrensel ahlak ilkelerine ve ödeve uygunluğa bakmaları gerektiğini savunmaktadır.",
-     "soru": "Bu etik yaklaşımın temsilcisi hangisidir?",
+     "id": "k6",
+     "olay": "Gelişimi sosyal etkileşimle açıklayan kimdir?",
+     "soru": "",
+     "dogru": "Vygotsky",
+     "yanlis": "Piaget",
+     "dogruSolda": true,
+     "tabela": "Vygotsky",
+     "aciklama": "Sosyal etkileşim Vygotsky'dir.",
+     "yanlisNeden": "Piaget bireysel bilişsel gelişime bakar."
+    },
+    {
+     "id": "k7",
+     "olay": "Değişimi sekiz adımla anlatan kimdir?",
+     "soru": "",
+     "dogru": "Kotter",
+     "yanlis": "Lewin",
+     "dogruSolda": false,
+     "tabela": "Kotter",
+     "aciklama": "Sekiz adım Kotter'dır.",
+     "yanlisNeden": "Lewin üç aşamadır."
+    },
+    {
+     "id": "k8",
+     "olay": "Okul iklimini açıktan kapalıya sınıflayan kimlerdir?",
+     "soru": "",
+     "dogru": "Halpin ve Croft",
+     "yanlis": "Schein",
+     "dogruSolda": true,
+     "tabela": "Halpin ve Croft",
+     "aciklama": "İklim Halpin ve Croft'undur.",
+     "yanlisNeden": "Schein örgüt kültürünün düzeyleridir."
+    }
+   ]
+  },
+  {
+   "id": "klasik",
+   "ad": "Klasik ve neoklasik isimler yolu",
+   "alt": "Taylor'dan Barnard'a",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "c1",
+     "olay": "Fabrikada her işin süresi kronometreyle ölçüldü, işçiye ürettiği parça başına ücret verildi.",
+     "soru": "Kimin fikri?",
+     "dogru": "Taylor",
+     "yanlis": "Fayol",
+     "dogruSolda": false,
+     "tabela": "Taylor",
+     "aciklama": "Zaman-hareket etüdü ve parça başı ücret Taylor'dır.",
+     "yanlisNeden": "Fayol yönetim süreci ve ilkeleridir.",
+     "anlat": [
+      "• **Taylor:** bilimsel yönetim, **en iyi tek yol**, zaman-hareket etüdü, parça başı ücret\n• **Fayol:** yönetim süreci (**PÖKED**), **14 ilke**, emir birliği, yönetim birliği\n• **Weber:** **bürokrasi**; otoritenin üç türü (geleneksel, karizmatik, **yasal-ussal**)\n• **Gulick ve Urwick:** **POSDCORB**, denetim alanı (kontrol genişliği)\n• **Merton:** bürokratik aksaklık, **araçların amaç hâline gelmesi**"
+     ]
+    },
+    {
+     "id": "c2",
+     "olay": "On dört yönetim ilkesi ve emir birliği kimin imzasıdır?",
+     "soru": "",
+     "dogru": "Fayol",
+     "yanlis": "Weber",
+     "dogruSolda": true,
+     "tabela": "Fayol",
+     "aciklama": "14 ilke ve emir birliği Fayol'undur.",
+     "yanlisNeden": "Weber bürokrasidir."
+    },
+    {
+     "id": "c3",
+     "olay": "Yazılı kurallara, hiyerarşiye ve yasal-ussal otoriteye dayanan örgüt kimin modelidir?",
+     "soru": "",
+     "dogru": "Weber (bürokrasi)",
+     "yanlis": "Taylor",
+     "dogruSolda": false,
+     "tabela": "Weber (bürokrasi)",
+     "aciklama": "Bürokrasi ve yasal-ussal otorite Weber'dir.",
+     "yanlisNeden": "Taylor bilimsel yönetimdir."
+    },
+    {
+     "id": "c4",
+     "olay": "Bir yöneticinin etkili biçimde yönetebileceği kişi sayısını (kontrol genişliği) öne çıkaranlar kimlerdir?",
+     "soru": "",
+     "dogru": "Gulick ve Urwick",
+     "yanlis": "Mayo",
+     "dogruSolda": true,
+     "tabela": "Gulick ve Urwick",
+     "aciklama": "Denetim alanı ve POSDCORB Gulick-Urwick'tir.",
+     "yanlisNeden": "Mayo Hawthorne araştırmalarıdır."
+    },
+    {
+     "id": "c5",
+     "olay": "Memur, işi çözmek yerine formu eksiksiz doldurmayı amaç saydı; vatandaşın işi çözülmedi.",
+     "soru": "Bu kimin kavramıdır?",
+     "dogru": "Merton (araçların amaç hâline gelmesi)",
+     "yanlis": "Weber",
+     "dogruSolda": false,
+     "tabela": "Merton (araçların amaç",
+     "aciklama": "Kuralların amaç olması Merton'un bürokratik aksaklığıdır.",
+     "yanlisNeden": "Weber bürokrasiyi ideal model olarak kurdu."
+    },
+    {
+     "id": "c6",
+     "olay": "Işık deneyinde, işçiler ilgi gördükleri için ışık azalsa da verim arttı.",
+     "soru": "Kimin araştırması?",
+     "dogru": "Mayo (Hawthorne)",
+     "yanlis": "Taylor",
+     "dogruSolda": true,
+     "tabela": "Mayo (Hawthorne)",
+     "aciklama": "Hawthorne araştırmaları Mayo'nundur.",
+     "yanlisNeden": "Taylor fiziksel koşul ve süreye bakar.",
+     "anlat": [
+      "• **Mayo:** **Hawthorne** araştırmaları, sosyal insan, informal gruplar\n• **Follett:** çatışmanın **bütünleştirme** yoluyla çözümü\n• **Barnard:** örgüt bir **iş birliği sistemidir**; **kabul (kayıtsızlık) alanı**"
+     ]
+    },
+    {
+     "id": "c7",
+     "olay": "İki tarafın da isteğini karşılayan üçüncü bir çözüm bulmayı (bütünleştirme) savunan kimdir?",
+     "soru": "",
+     "dogru": "Follett",
+     "yanlis": "Barnard",
+     "dogruSolda": false,
+     "tabela": "Follett",
+     "aciklama": "Bütünleştirme Follett'tir.",
+     "yanlisNeden": "Barnard kabul alanıdır."
+    },
+    {
+     "id": "c8",
+     "olay": "Öğretmenin hiç sorgulamadan kabul ettiği emirlerin alanına ne denir, kimin kavramıdır?",
+     "soru": "",
+     "dogru": "Kabul (kayıtsızlık) alanı, Barnard",
+     "yanlis": "Sınırlı rasyonellik, Simon",
+     "dogruSolda": true,
+     "tabela": "Kabul (kayıtsızlık) alanı",
+     "aciklama": "Kabul alanı Barnard'ındır.",
+     "yanlisNeden": "Sınırlı rasyonellik Simon'un kavramıdır."
+    }
+   ]
+  },
+  {
+   "id": "karar",
+   "ad": "Karar, kültür ve çağdaş isimler yolu",
+   "alt": "Simon'dan Deming'e",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "r1",
+     "olay": "Müdür, bütün seçenekleri değerlendiremedi; yeterince iyi ilk seçeneği seçti.",
+     "soru": "Kimin kavramı?",
+     "dogru": "Simon (sınırlı rasyonellik)",
+     "yanlis": "Cohen, March, Olsen",
+     "dogruSolda": true,
+     "tabela": "Simon (sınırlı rasyonellik)",
+     "aciklama": "Tatmin edici karar ve sınırlı rasyonellik Simon'undur.",
+     "yanlisNeden": "Çöp tenekesi modeli düzensiz karar ortamıdır.",
+     "anlat": [
+      "• **Simon:** yönetim = karar verme; **sınırlı rasyonellik**, **\"tatmin edici\"** karar\n• **Cohen, March, Olsen:** **çöp tenekesi** karar modeli\n• **Schein:** kültürün üç düzeyi: **yapay ürünler, benimsenen değerler, temel varsayımlar**\n• **Halpin ve Croft:** okul **iklimi**, açıktan kapalıya\n• **Senge:** **öğrenen örgüt**, beş disiplin; beşincisi **sistem düşüncesi**\n• **Deming:** **toplam kalite**, **PUKÖ** döngüsü"
+     ]
+    },
+    {
+     "id": "r2",
+     "olay": "Okulda sorunlar, çözümler ve katılımcılar rastgele bir araya gelince karar çıkıyor.",
+     "soru": "Hangi model, kimin?",
+     "dogru": "Çöp tenekesi, Cohen-March-Olsen",
+     "yanlis": "Sınırlı rasyonellik, Simon",
+     "dogruSolda": false,
+     "tabela": "Çöp tenekesi",
+     "aciklama": "Rastgele buluşan sorun-çözüm çöp tenekesi modelidir.",
+     "yanlisNeden": "Simon bilinçli ama sınırlı karardır."
+    },
+    {
+     "id": "r3",
+     "olay": "Örgüt kültürünü yapay ürünler, benimsenen değerler ve temel varsayımlar diye üç düzeyde inceleyen kimdir?",
+     "soru": "",
+     "dogru": "Schein",
+     "yanlis": "Halpin ve Croft",
+     "dogruSolda": true,
+     "tabela": "Schein",
+     "aciklama": "Kültürün üç düzeyi Schein'indir.",
+     "yanlisNeden": "Halpin-Croft iklimdir."
+    },
+    {
+     "id": "r4",
+     "olay": "Beş disiplinli öğrenen örgütün beşinci disiplini nedir, kimindir?",
+     "soru": "",
+     "dogru": "Sistem düşüncesi, Senge",
+     "yanlis": "Toplam kalite, Deming",
+     "dogruSolda": false,
+     "tabela": "Sistem düşüncesi, Senge",
+     "aciklama": "Beşinci disiplin sistem düşüncesidir; Senge.",
+     "yanlisNeden": "Deming toplam kalitedir."
+    },
+    {
+     "id": "r5",
+     "olay": "Planla, uygula, kontrol et, önlem al döngüsü kimindir?",
+     "soru": "",
+     "dogru": "Deming (PUKÖ)",
+     "yanlis": "Senge",
+     "dogruSolda": true,
+     "tabela": "Deming (PUKÖ)",
+     "aciklama": "PUKÖ Deming'indir.",
+     "yanlisNeden": "Senge öğrenen örgüttür."
+    }
+   ]
+  },
+  {
+   "id": "motivasyon",
+   "ad": "Motivasyon isimleri yolu",
+   "alt": "Maslow'dan Locke'a",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "m1",
+     "olay": "En üstte kendini gerçekleştirmenin olduğu basamaklı ihtiyaçlar kimindir?",
+     "soru": "",
+     "dogru": "Maslow",
+     "yanlis": "Alderfer",
+     "dogruSolda": false,
+     "tabela": "Maslow",
+     "aciklama": "Hiyerarşi Maslow'undur.",
+     "yanlisNeden": "Alderfer üç ihtiyaçlı ERG'dir.",
+     "anlat": [
+      "• **Maslow:** **ihtiyaçlar hiyerarşisi**; en üstte kendini gerçekleştirme (kapsam)\n• **Herzberg:** **çift faktör**: hijyen (ücret, koşullar) ve güdüleyiciler (başarı, tanınma) (kapsam)\n• **Alderfer:** **ERG**: varolma, ilişki, gelişme; **engellenme-gerileme** (kapsam)\n• **McClelland:** **başarma, güç, bağlılık** ihtiyaçları (kapsam)\n• **McGregor:** **X ve Y** kuramı (insan doğası varsayımı)"
+     ]
+    },
+    {
+     "id": "m2",
+     "olay": "Öğretmen ücreti artınca memnuniyetsizliği azaldı ama daha istekli çalışmadı; takdir edilince istekliliği arttı.",
+     "soru": "Kimin kuramı?",
+     "dogru": "Herzberg (çift faktör)",
+     "yanlis": "Maslow",
+     "dogruSolda": true,
+     "tabela": "Herzberg (çift faktör)",
+     "aciklama": "Ücret hijyen, takdir güdüleyicidir: Herzberg.",
+     "yanlisNeden": "Maslow basamaklı ihtiyaçlardır."
+    },
+    {
+     "id": "m3",
+     "olay": "Gelişme ihtiyacı engellenen öğretmen, ilişki ihtiyacına daha çok yöneldi.",
+     "soru": "Kimin kavramı?",
+     "dogru": "Alderfer (engellenme-gerileme)",
+     "yanlis": "McClelland",
+     "dogruSolda": false,
+     "tabela": "Alderfer",
+     "aciklama": "Engellenince alt ihtiyaca dönmek Alderfer'in kavramıdır.",
+     "yanlisNeden": "McClelland başarma, güç, bağlılıktır."
+    },
+    {
+     "id": "m4",
+     "olay": "Öğretmen zor hedefler koymayı, başarı hissini, başkalarını etkilemeyi ve kabul görmeyi önemsiyor.",
+     "soru": "Kimin ihtiyaçları?",
+     "dogru": "McClelland (başarma, güç, bağlılık)",
+     "yanlis": "Alderfer",
+     "dogruSolda": true,
+     "tabela": "McClelland (başarma, güç",
+     "aciklama": "Başarma, güç, bağlılık McClelland'dır.",
+     "yanlisNeden": "Alderfer varolma, ilişki, gelişmedir."
+    },
+    {
+     "id": "m5",
+     "olay": "Müdür, \"Öğretmenler tembeldir, sıkı denetlenmeli\" diye düşünüyor.",
+     "soru": "Kimin kuramında hangi varsayım?",
+     "dogru": "McGregor, X kuramı",
+     "yanlis": "McGregor, Y kuramı",
+     "dogruSolda": false,
+     "tabela": "McGregor, X kuramı",
+     "aciklama": "Tembel ve denetlenmesi gereken insan X kuramıdır.",
+     "yanlisNeden": "Y kuramı insanı istekli ve sorumluluk alan sayar."
+    },
+    {
+     "id": "m6",
+     "olay": "Öğretmen, \"Çok çalışırsam ödül alırım, o ödül de benim için değerli\" diye düşünüyor.",
+     "soru": "Kimin kuramı?",
+     "dogru": "Vroom (beklenti)",
+     "yanlis": "Adams",
+     "dogruSolda": true,
+     "tabela": "Vroom (beklenti)",
+     "aciklama": "Beklenti, araçsallık ve valens Vroom'dur.",
+     "yanlisNeden": "Adams karşılaştırmadır.",
+     "anlat": [
+      "• **Vroom:** **beklenti**: beklenti × araçsallık × valens (süreç)\n• **Adams:** **eşitlik (hakkaniyet)**, başkasıyla karşılaştırma (süreç)\n• **Locke:** **amaç belirleme**: belirgin, zor ama gerçekçi amaç (süreç)"
+     ]
+    },
+    {
+     "id": "m7",
+     "olay": "Öğretmen, aynı işi yapan meslektaşının daha fazla ek ders aldığını görünce isteksizleşti.",
+     "soru": "Kimin kuramı?",
+     "dogru": "Adams (eşitlik)",
+     "yanlis": "Locke",
+     "dogruSolda": false,
+     "tabela": "Adams (eşitlik)",
+     "aciklama": "Başkasıyla karşılaştırma Adams'tır.",
+     "yanlisNeden": "Locke amaç belirlemedir."
+    },
+    {
+     "id": "m8",
+     "olay": "Müdür, öğretmenle birlikte belirgin, zor ama ulaşılabilir hedefler koydu.",
+     "soru": "Kimin kuramı?",
+     "dogru": "Locke (amaç belirleme)",
+     "yanlis": "Vroom",
+     "dogruSolda": true,
+     "tabela": "Locke (amaç belirleme)",
+     "aciklama": "Belirgin ve zor amaç Locke'tur.",
+     "yanlisNeden": "Vroom beklenti hesabıdır."
+    }
+   ]
+  },
+  {
+   "id": "liderlik",
+   "ad": "Liderlik isimleri yolu",
+   "alt": "Ohio'dan Bolman-Deal'e",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "l1",
+     "olay": "Liderliği \"yapıyı kurma\" ve \"anlayış gösterme\" boyutlarıyla inceleyen araştırmalar hangisidir?",
+     "soru": "",
+     "dogru": "Ohio (ve Michigan)",
+     "yanlis": "Blake ve Mouton",
+     "dogruSolda": true,
+     "tabela": "Ohio (ve Michigan)",
+     "aciklama": "Görev ve insan boyutu Ohio-Michigan araştırmalarıdır.",
+     "yanlisNeden": "Blake-Mouton yönetim ızgarasıdır.",
+     "anlat": [
+      "• **Ohio ve Michigan:** görev (yapıyı kurma) ve insan (anlayış gösterme) boyutları; iş ve çalışan merkezli\n• **Blake ve Mouton:** **yönetim ızgarası**\n• **Fiedler:** durumsal liderlik: **lider-üye ilişkisi, görev yapısı, pozisyon gücü**\n• **Hersey ve Blanchard:** izleyenin **olgunluğuna** göre **anlatma, satma, katılma, devretme**"
+     ]
+    },
+    {
+     "id": "l2",
+     "olay": "Liderleri iki eksenli bir ızgara üzerinde (1,1'den 9,9'a) konumlayan kimlerdir?",
+     "soru": "",
+     "dogru": "Blake ve Mouton",
+     "yanlis": "Fiedler",
+     "dogruSolda": false,
+     "tabela": "Blake ve Mouton",
+     "aciklama": "Yönetim ızgarası Blake ve Mouton'undur.",
+     "yanlisNeden": "Fiedler durumsal liderliktir."
+    },
+    {
+     "id": "l3",
+     "olay": "Liderin etkililiğini lider-üye ilişkisi, görev yapısı ve pozisyon gücüne bağlayan kimdir?",
+     "soru": "",
+     "dogru": "Fiedler",
+     "yanlis": "Hersey ve Blanchard",
+     "dogruSolda": true,
+     "tabela": "Fiedler",
+     "aciklama": "Bu üç durum değişkeni Fiedler'indir.",
+     "yanlisNeden": "Hersey-Blanchard izleyenin olgunluğuna bakar."
+    },
+    {
+     "id": "l4",
+     "olay": "Müdür, yeni gelen deneyimsiz öğretmene işi adım adım anlattı; deneyimli öğretmene işi tümüyle devretti.",
+     "soru": "Kimin modeli?",
+     "dogru": "Hersey ve Blanchard",
+     "yanlis": "Fiedler",
+     "dogruSolda": false,
+     "tabela": "Hersey ve Blanchard",
+     "aciklama": "Olgunluğa göre anlatma-devretme Hersey-Blanchard'dır.",
+     "yanlisNeden": "Fiedler lideri değil durumu değiştirmeyi önerir."
+    },
+    {
+     "id": "l5",
+     "olay": "Müdür, öğretmenlere ilham veriyor, onları yeni fikirlere kışkırtıyor, her birine ayrı ilgi gösteriyor.",
+     "soru": "Kimin liderlik kuramı?",
+     "dogru": "Burns ve Bass (dönüşümcü)",
+     "yanlis": "Greenleaf",
+     "dogruSolda": true,
+     "tabela": "Burns ve Bass (dönüşümcü)",
+     "aciklama": "4İ dönüşümcü liderliktir.",
+     "yanlisNeden": "Greenleaf hizmetkâr liderliktir.",
+     "anlat": [
+      "• **Burns ve Bass:** **dönüşümcü liderlik**, \"4İ\": idealleştirilmiş etki, ilham, entelektüel uyarım, bireysel ilgi\n• **Greenleaf:** **hizmetkâr liderlik**\n• **Sergiovanni:** beş liderlik gücü: teknik, insancıl, eğitimsel, **sembolik, kültürel**\n• **Bolman ve Deal:** dört çerçeve: yapısal, insan kaynakları, **politik**, sembolik"
+     ]
+    },
+    {
+     "id": "l6",
+     "olay": "Müdür, kendini öğretmen ve öğrencilere hizmet eden biri olarak görüyor; önce onların ihtiyacını düşünüyor.",
+     "soru": "Kimin kuramı?",
+     "dogru": "Greenleaf (hizmetkâr liderlik)",
+     "yanlis": "Sergiovanni",
+     "dogruSolda": false,
+     "tabela": "Greenleaf (hizmetkâr",
+     "aciklama": "Önce hizmet eden lider Greenleaf'tir.",
+     "yanlisNeden": "Sergiovanni beş liderlik gücüdür."
+    },
+    {
+     "id": "l7",
+     "olay": "Teknik, insancıl, eğitimsel, sembolik ve kültürel liderlik güçleri kimindir?",
+     "soru": "",
+     "dogru": "Sergiovanni",
+     "yanlis": "Bolman ve Deal",
+     "dogruSolda": true,
+     "tabela": "Sergiovanni",
+     "aciklama": "Beş güç Sergiovanni'nindir.",
+     "yanlisNeden": "Bolman-Deal dört çerçevedir."
+    },
+    {
+     "id": "l8",
+     "olay": "Örgütü yapısal, insan kaynakları, politik ve sembolik çerçeveden okuyan kimlerdir?",
+     "soru": "",
+     "dogru": "Bolman ve Deal",
+     "yanlis": "Sergiovanni",
+     "dogruSolda": false,
+     "tabela": "Bolman ve Deal",
+     "aciklama": "Dört çerçeve Bolman ve Deal'indir.",
+     "yanlisNeden": "Sergiovanni beş güçtür."
+    }
+   ]
+  },
+  {
+   "id": "denetim",
+   "ad": "Denetim ve değişim isimleri yolu",
+   "alt": "Goldhammer'dan Mitroff'a",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "d1",
+     "olay": "Denetçi, öğretmenle ön görüşme yaptı, dersi gözledi, sonra yüz yüze değerlendirdi.",
+     "soru": "Kimin denetim modeli?",
+     "dogru": "Goldhammer ve Cogan (klinik)",
+     "yanlis": "Eisner",
+     "dogruSolda": true,
+     "tabela": "Goldhammer ve Cogan (klinik)",
+     "aciklama": "Gözlem ve yüz yüze görüşme klinik denetimdir.",
+     "yanlisNeden": "Eisner sanatsal denetimdir.",
+     "anlat": [
+      "• **Goldhammer, Cogan:** **klinik denetim**: gözlem ve yüz yüze görüşme\n• **Glickman:** **geliştirici denetim**: öğretmenin gelişim düzeyine göre yönlendirici, iş birlikçi, yönlendirici olmayan\n• **Glatthorn:** **farklılaştırılmış denetim**: öğretmene seçenek\n• **Eisner:** **sanatsal denetim**, eğitsel eleştiri"
+     ]
+    },
+    {
+     "id": "d2",
+     "olay": "Denetçi, deneyimsiz öğretmene yönlendirici, uzman öğretmene yönlendirici olmayan yaklaşımla destek verdi.",
+     "soru": "Kimin modeli?",
+     "dogru": "Glickman (geliştirici)",
+     "yanlis": "Glatthorn",
+     "dogruSolda": false,
+     "tabela": "Glickman (geliştirici)",
+     "aciklama": "Gelişim düzeyine göre denetim Glickman'dır.",
+     "yanlisNeden": "Glatthorn öğretmene seçenek sunar."
+    },
+    {
+     "id": "d3",
+     "olay": "Öğretmenler, hangi denetim biçimiyle desteklenmek istediklerini kendileri seçti.",
+     "soru": "Kimin modeli?",
+     "dogru": "Glatthorn (farklılaştırılmış)",
+     "yanlis": "Glickman",
+     "dogruSolda": true,
+     "tabela": "Glatthorn",
+     "aciklama": "Seçenek sunmak Glatthorn'dur.",
+     "yanlisNeden": "Glickman'da seçimi denetçi yapar."
+    },
+    {
+     "id": "d4",
+     "olay": "Denetçi, dersi bir sanat eleştirmeni gibi okuyup eğitsel eleştiri yazdı.",
+     "soru": "Kimin modeli?",
+     "dogru": "Eisner (sanatsal)",
+     "yanlis": "Goldhammer",
+     "dogruSolda": false,
+     "tabela": "Eisner (sanatsal)",
+     "aciklama": "Eğitsel eleştiri Eisner'in sanatsal denetimidir.",
+     "yanlisNeden": "Goldhammer klinik denetimdir."
+    },
+    {
+     "id": "d5",
+     "olay": "Kaçınma, uyma, rekabet, uzlaşma ve iş birliği stratejileri kimindir?",
+     "soru": "",
+     "dogru": "Thomas ve Kilmann",
+     "yanlis": "Follett",
+     "dogruSolda": true,
+     "tabela": "Thomas ve Kilmann",
+     "aciklama": "Beş strateji Thomas-Kilmann'dır.",
+     "yanlisNeden": "Follett bütünleştirmedir.",
+     "anlat": [
+      "• **Thomas ve Kilmann:** beş çatışma stratejisi: kaçınma, uyma, rekabet, uzlaşma, **iş birliği**\n• **Lewin:** değişim: **çözülme → değişme → yeniden donma**; güç alanı analizi\n• **Kotter:** **sekiz adımlı** değişim; ilk adım **aciliyet duygusu**\n• **Mitroff:** kriz aşamaları: sinyal algılama, hazırlık, zararı sınırlama, iyileşme, öğrenme"
+     ]
+    },
+    {
+     "id": "d6",
+     "olay": "Değişimde güç alanı analizi kimin aracıdır?",
+     "soru": "",
+     "dogru": "Lewin",
+     "yanlis": "Kotter",
+     "dogruSolda": false,
+     "tabela": "Lewin",
+     "aciklama": "Güç alanı analizi Lewin'indir.",
+     "yanlisNeden": "Kotter sekiz adımdır."
+    },
+    {
+     "id": "d7",
+     "olay": "Krizi sinyal algılama, hazırlık, zararı sınırlama, iyileşme ve öğrenme aşamalarıyla anlatan kimdir?",
+     "soru": "",
+     "dogru": "Mitroff",
+     "yanlis": "Kotter",
+     "dogruSolda": true,
+     "tabela": "Mitroff",
+     "aciklama": "Kriz aşamaları Mitroff'undur.",
+     "yanlisNeden": "Kotter değişim adımlarıdır."
+    }
+   ]
+  },
+  {
+   "id": "ogretim",
+   "ad": "Öğretim isimleri yolu",
+   "alt": "Piaget'den Taba'ya",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "o1",
+     "olay": "Çocuklara ahlaki ikilemler sorup verdikleri cevaplara göre ahlak düzeyini belirleyen kimdir?",
+     "soru": "",
+     "dogru": "Kohlberg",
+     "yanlis": "Erikson",
+     "dogruSolda": false,
+     "tabela": "Kohlberg",
+     "aciklama": "Ahlaki ikilemler Kohlberg'indir.",
+     "yanlisNeden": "Erikson psikososyal evrelerdir.",
+     "anlat": [
+      "• **Piaget:** bilişsel gelişim dönemleri; **korunum** (somut işlemler)\n• **Vygotsky:** **yakınsal gelişim alanı**, iskele\n• **Erikson:** psikososyal gelişim; okul çağı **çalışkanlığa karşı aşağılık**, ergenlik **kimlik**\n• **Kohlberg:** ahlak gelişimi; **ikilemler**\n• **Pavlov / Skinner:** klasik koşullanma / **edimsel koşullanma**, pekiştirme\n• **Bandura:** **model alma**, öz yeterlilik"
+     ]
+    },
+    {
+     "id": "o2",
+     "olay": "Ergenlikte kimlik arayışını tanımlayan kimdir?",
+     "soru": "",
+     "dogru": "Erikson",
+     "yanlis": "Piaget",
+     "dogruSolda": true,
+     "tabela": "Erikson",
+     "aciklama": "Kimlik evresi Erikson'undur.",
+     "yanlisNeden": "Piaget bilişsel gelişimdir."
+    },
+    {
+     "id": "o3",
+     "olay": "Davranışın sonucuna göre pekiştirilmesini (edimsel koşullanma) anlatan kimdir?",
+     "soru": "",
+     "dogru": "Skinner",
+     "yanlis": "Pavlov",
+     "dogruSolda": false,
+     "tabela": "Skinner",
+     "aciklama": "Edimsel koşullanma Skinner'ındır.",
+     "yanlisNeden": "Pavlov klasik koşullanmadır."
+    },
+    {
+     "id": "o4",
+     "olay": "Öğrencinin örnek aldığı kişiyi izleyerek öğrenmesini ve öz yeterliliği anlatan kimdir?",
+     "soru": "",
+     "dogru": "Bandura",
+     "yanlis": "Skinner",
+     "dogruSolda": true,
+     "tabela": "Bandura",
+     "aciklama": "Model alma ve öz yeterlilik Bandura'nındır.",
+     "yanlisNeden": "Skinner pekiştirmedir."
+    },
+    {
+     "id": "o5",
+     "olay": "Korunum kavramı kimindir?",
+     "soru": "",
+     "dogru": "Piaget",
+     "yanlis": "Vygotsky",
+     "dogruSolda": false,
+     "tabela": "Piaget",
+     "aciklama": "Korunum Piaget'nin somut işlemler kazanımıdır.",
+     "yanlisNeden": "Vygotsky yakınsal gelişimdir."
+    },
+    {
+     "id": "o6",
+     "olay": "Öğretmen derse konunun genel çerçevesini gösteren bir şemayla (ön örgütleyici) başladı.",
+     "soru": "Kimin yaklaşımı?",
+     "dogru": "Ausubel (sunuş)",
+     "yanlis": "Bruner (buluş)",
+     "dogruSolda": true,
+     "tabela": "Ausubel (sunuş)",
+     "aciklama": "Ön örgütleyici Ausubel'indir.",
+     "yanlisNeden": "Bruner öğrencinin kendisinin bulmasını ister.",
+     "anlat": [
+      "• **Ausubel:** **sunuş yoluyla** öğretim, **ön örgütleyici**, genelden özele\n• **Bruner:** **buluş yoluyla** öğretim, özelden genele; **sarmal** program\n• **Dewey:** **araştırma-inceleme**, problem çözme\n• **Gardner:** **çoklu zekâ**\n• **Tyler:** program geliştirmede **hedef merkezli** dört soru\n• **Taba:** öğretmenin **tabandan** katıldığı program geliştirme"
+     ]
+    },
+    {
+     "id": "o7",
+     "olay": "Öğretmen örnekler verdi, öğrenciler kuralı kendileri çıkardı.",
+     "soru": "Kimin yaklaşımı?",
+     "dogru": "Bruner (buluş)",
+     "yanlis": "Ausubel",
+     "dogruSolda": false,
+     "tabela": "Bruner (buluş)",
+     "aciklama": "Özelden genele, kendi bulma Bruner'dir.",
+     "yanlisNeden": "Ausubel genelden özele sunuştur."
+    },
+    {
+     "id": "o8",
+     "olay": "Öğrenciler mahalledeki çöp sorununu araştırıp çözüm önerdi.",
+     "soru": "Kimin yaklaşımı?",
+     "dogru": "Dewey (araştırma-inceleme)",
+     "yanlis": "Ausubel",
+     "dogruSolda": true,
+     "tabela": "Dewey (araştırma-inceleme)",
+     "aciklama": "Problem çözme ve araştırma Dewey'dir.",
+     "yanlisNeden": "Ausubel sunuştur."
+    },
+    {
+     "id": "o9",
+     "olay": "Her öğrencinin farklı zekâ alanlarında güçlü olabileceğini söyleyen kimdir?",
+     "soru": "",
+     "dogru": "Gardner",
+     "yanlis": "Bandura",
+     "dogruSolda": false,
+     "tabela": "Gardner",
+     "aciklama": "Çoklu zekâ Gardner'ındır.",
+     "yanlisNeden": "Bandura sosyal öğrenmedir."
+    },
+    {
+     "id": "o10",
+     "olay": "Program geliştirmede hedef merkezli dört soru kimindir?",
+     "soru": "",
+     "dogru": "Tyler",
+     "yanlis": "Taba",
+     "dogruSolda": false,
+     "tabela": "Tyler",
+     "aciklama": "Dört soru Tyler'indir.",
+     "yanlisNeden": "Taba tabandan katılımdır."
+    },
+    {
+     "id": "o11",
+     "olay": "Programı öğretmenlerin tabandan katılımıyla geliştirmeyi savunan kimdir?",
+     "soru": "",
+     "dogru": "Taba",
+     "yanlis": "Tyler",
+     "dogruSolda": true,
+     "tabela": "Taba",
+     "aciklama": "Tabandan katılım Taba'dır.",
+     "yanlisNeden": "Tyler hedef merkezlidir."
+    }
+   ]
+  },
+  {
+   "id": "sinif",
+   "ad": "Sınıf yönetimi ve etik isimleri yolu",
+   "alt": "Kounin'den Aristoteles'e",
+   "varis": "Okul",
+   "duraklar": [
+    {
+     "id": "s1",
+     "olay": "Öğretmen, tahtaya yazarken arkadaki öğrencinin ne yaptığını fark ediyor; bir öğrenciye yaptığı uyarı bütün sınıfı etkiliyor.",
+     "soru": "Kimin kavramları?",
+     "dogru": "Kounin",
+     "yanlis": "Canter",
+     "dogruSolda": false,
+     "tabela": "Kounin",
+     "aciklama": "Ortamın farkında olma ve dalgalanma etkisi Kounin'dir.",
+     "yanlisNeden": "Canter atılgan disiplindir.",
+     "anlat": [
+      "• **Kounin:** **ortamın farkında olma**, dalgalanma etkisi\n• **Canter:** **atılgan disiplin**: kural ve sonuçlar önceden\n• **Glasser:** **seçim (gerçeklik) kuramı**: davranış bir seçimdir\n• **Dreikurs:** **yanlış amaçlar**: ilgi, güç, intikam, yetersizlik\n• **Gordon:** **ben dili**, kaybedenin olmadığı yöntem\n• **Ginott:** **kişiliğe değil davranışa** yönelik konuşma\n• **Jones:** **beden dili** ve yakınlık"
+     ]
+    },
+    {
+     "id": "s2",
+     "olay": "Öğretmen, yılın başında kuralları ve uyulmazsa ne olacağını açıkça ilan etti.",
+     "soru": "Kimin modeli?",
+     "dogru": "Canter (atılgan disiplin)",
+     "yanlis": "Glasser",
+     "dogruSolda": true,
+     "tabela": "Canter (atılgan disiplin)",
+     "aciklama": "Kural ve sonuçları önceden belirlemek Canter'dır.",
+     "yanlisNeden": "Glasser davranışı seçim sayar."
+    },
+    {
+     "id": "s3",
+     "olay": "Öğretmen öğrenciye, \"Bu davranışı sen seçtin; sonucunu da sen seçeceksin\" dedi.",
+     "soru": "Kimin kuramı?",
+     "dogru": "Glasser (seçim kuramı)",
+     "yanlis": "Dreikurs",
+     "dogruSolda": false,
+     "tabela": "Glasser (seçim kuramı)",
+     "aciklama": "Davranışın seçim olması Glasser'dır.",
+     "yanlisNeden": "Dreikurs yanlış amaçlardır."
+    },
+    {
+     "id": "s4",
+     "olay": "Öğretmen, sürekli dersi bölen öğrencinin aslında ilgi istediğini fark etti.",
+     "soru": "Kimin kavramı?",
+     "dogru": "Dreikurs (yanlış amaçlar)",
+     "yanlis": "Kounin",
+     "dogruSolda": true,
+     "tabela": "Dreikurs (yanlış amaçlar)",
+     "aciklama": "Yanlış amaçlar Dreikurs'undur.",
+     "yanlisNeden": "Kounin ortamın farkında olmadır."
+    },
+    {
+     "id": "s5",
+     "olay": "Öğretmen, \"Konuştuğunda ben dersi anlatamıyorum ve üzülüyorum\" dedi.",
+     "soru": "Kimin kavramı?",
+     "dogru": "Gordon (ben dili)",
+     "yanlis": "Ginott",
+     "dogruSolda": false,
+     "tabela": "Gordon (ben dili)",
+     "aciklama": "Ben dili Gordon'undur.",
+     "yanlisNeden": "Ginott davranışa yönelik konuşmadır."
+    },
+    {
+     "id": "s6",
+     "olay": "Öğretmen, \"Sen tembelsin\" yerine \"Ödevin eksik\" dedi.",
+     "soru": "Kimin ilkesi?",
+     "dogru": "Ginott (kişiliğe değil davranışa)",
+     "yanlis": "Gordon",
+     "dogruSolda": true,
+     "tabela": "Ginott (kişiliğe değil",
+     "aciklama": "Kişiliğe değil davranışa konuşmak Ginott'tur.",
+     "yanlisNeden": "Gordon ben dilidir."
+    },
+    {
+     "id": "s7",
+     "olay": "Öğretmen, konuşan öğrenciye bir şey demeden yanına yürüyüp göz teması kurdu.",
+     "soru": "Kimin modeli?",
+     "dogru": "Jones (beden dili ve yakınlık)",
+     "yanlis": "Canter",
+     "dogruSolda": false,
+     "tabela": "Jones (beden dili",
+     "aciklama": "Beden dili ve yakınlık Jones'tur.",
+     "yanlisNeden": "Canter kural ve sonuçlardır."
+    },
+    {
+     "id": "s8",
+     "olay": "Ödev etiği kiminle anılır?",
+     "soru": "",
      "dogru": "Kant",
-     "yanlis": "Mill",
+     "yanlis": "Bentham",
      "dogruSolda": true,
      "tabela": "Kant",
-     "aciklama": "Ödev (deontolojik) etiği Kant'a aittir. Bentham ve Mill faydacı etiğin, Aristoteles erdem etiğinin temsilcisidir.",
-     "yanlisNeden": "Zıt yaklaşım: Mill faydacıdır.",
+     "aciklama": "Ödev etiği Kant'ındır.",
+     "yanlisNeden": "Bentham faydacı etiktir.",
      "anlat": [
-      "**Sınıf yönetimi ve etik**\n\n• **Kant**: **Ödev (deontolojik) etiği**\n• **Bentham, Mill**: **Faydacı (sonuççu)** etik\n• **Aristoteles**: **Erdem etiği**",
-      "**Sınıf yönetimi ve etik**\n\nSakın düşme: En çok karışan çiftler: **Taylor-Fayol** (iş düzeyi - üst yönetim), **Maslow-Herzberg** (basamak - iki faktör), **Fiedler-Hersey/Blanchard** (durum - izleyenin olgunluğu), **Glickman-Glatthorn** (gelişim düzeyi - seçenek), **Ausubel-Bruner** (genelden özele - özelden genele), **Piaget-Vygotsky** (bireysel gelişim - sosyal etkileşim), **Lewin-Kotter** (üç aşama - sekiz adım), **Schein-Halpin/Croft** (kültür - iklim)."
+      "• **Kant:** **ödev (deontolojik) etiği**\n• **Bentham, Mill:** **faydacı (sonuççu)** etik\n• **Aristoteles:** **erdem etiği**"
      ]
+    },
+    {
+     "id": "s9",
+     "olay": "Faydacı etik kimlerle anılır?",
+     "soru": "",
+     "dogru": "Bentham ve Mill",
+     "yanlis": "Aristoteles",
+     "dogruSolda": false,
+     "tabela": "Bentham ve Mill",
+     "aciklama": "Faydacılık Bentham ve Mill'indir.",
+     "yanlisNeden": "Aristoteles erdem etiğidir."
+    },
+    {
+     "id": "s10",
+     "olay": "Erdem etiği kiminle anılır?",
+     "soru": "",
+     "dogru": "Aristoteles",
+     "yanlis": "Kant",
+     "dogruSolda": false,
+     "tabela": "Aristoteles",
+     "aciklama": "Erdem etiği Aristoteles'tir.",
+     "yanlisNeden": "Kant ödev etiğidir."
     }
    ]
   }
  ],
- "egzersiz": []
+ "egzersiz": [
+  {
+   "id": "e1",
+   "olay": "Zaman-hareket etüdü kimin imzasıdır?",
+   "soru": "",
+   "dogru": "Taylor",
+   "yanlis": "Gulick ve Urwick",
+   "dogruSolda": false,
+   "tabela": "Taylor",
+   "aciklama": "Zaman-hareket etüdü Taylor'dır.",
+   "yanlisNeden": "Gulick-Urwick POSDCORB'dur."
+  },
+  {
+   "id": "e2",
+   "olay": "Yönetim birliği ilkesi kimindir?",
+   "soru": "",
+   "dogru": "Fayol",
+   "yanlis": "Taylor",
+   "dogruSolda": true,
+   "tabela": "Fayol",
+   "aciklama": "Yönetim birliği Fayol'un 14 ilkesindendir.",
+   "yanlisNeden": "Taylor bilimsel yönetimdir."
+  },
+  {
+   "id": "e3",
+   "olay": "Otoritenin geleneksel, karizmatik ve yasal-ussal türleri kimindir?",
+   "soru": "",
+   "dogru": "Weber",
+   "yanlis": "Barnard",
+   "dogruSolda": false,
+   "tabela": "Weber",
+   "aciklama": "Otoritenin üç türü Weber'dir.",
+   "yanlisNeden": "Barnard kabul alanıdır."
+  },
+  {
+   "id": "e4",
+   "olay": "Örgütü bir iş birliği sistemi olarak tanımlayan kimdir?",
+   "soru": "",
+   "dogru": "Barnard",
+   "yanlis": "Mayo",
+   "dogruSolda": true,
+   "tabela": "Barnard",
+   "aciklama": "İş birliği sistemi Barnard'ındır.",
+   "yanlisNeden": "Mayo Hawthorne'dur."
+  },
+  {
+   "id": "e5",
+   "olay": "\"Yönetim karar vermektir\" diyen kimdir?",
+   "soru": "",
+   "dogru": "Simon",
+   "yanlis": "Fayol",
+   "dogruSolda": false,
+   "tabela": "Simon",
+   "aciklama": "Yönetimi karar verme sayan Simon'dur.",
+   "yanlisNeden": "Fayol yönetimi süreçlerle anlatır."
+  },
+  {
+   "id": "e6",
+   "olay": "Okulun duvarlarındaki törenler ve semboller Schein'in hangi düzeyidir?",
+   "soru": "",
+   "dogru": "Yapay ürünler",
+   "yanlis": "Temel varsayımlar",
+   "dogruSolda": true,
+   "tabela": "Yapay ürünler",
+   "aciklama": "Görünen semboller yapay ürünlerdir.",
+   "yanlisNeden": "Temel varsayımlar en derindeki görünmez inançlardır."
+  },
+  {
+   "id": "e7",
+   "olay": "ERG kuramı kimindir?",
+   "soru": "",
+   "dogru": "Alderfer",
+   "yanlis": "McClelland",
+   "dogruSolda": false,
+   "tabela": "Alderfer",
+   "aciklama": "ERG Alderfer'indir.",
+   "yanlisNeden": "McClelland başarma, güç, bağlılıktır."
+  },
+  {
+   "id": "e8",
+   "olay": "Müdür, \"Öğretmenler işini sever, sorumluluk alır\" diye düşünüyor.",
+   "soru": "Kimin kuramında hangi varsayım?",
+   "dogru": "McGregor, Y kuramı",
+   "yanlis": "McGregor, X kuramı",
+   "dogruSolda": true,
+   "tabela": "McGregor, Y kuramı",
+   "aciklama": "İstekli ve sorumluluk alan insan Y kuramıdır.",
+   "yanlisNeden": "X kuramı insanı tembel sayar."
+  },
+  {
+   "id": "e9",
+   "olay": "Valens kimin motivasyon kuramındadır?",
+   "soru": "",
+   "dogru": "Vroom",
+   "yanlis": "Adams",
+   "dogruSolda": false,
+   "tabela": "Vroom",
+   "aciklama": "Valens (değer) Vroom'un beklenti kuramındadır.",
+   "yanlisNeden": "Adams eşitliktir."
+  },
+  {
+   "id": "e10",
+   "olay": "Satma ve katılma liderlik biçimleri kimin modelindedir?",
+   "soru": "",
+   "dogru": "Hersey ve Blanchard",
+   "yanlis": "Blake ve Mouton",
+   "dogruSolda": false,
+   "tabela": "Hersey ve Blanchard",
+   "aciklama": "Anlatma, satma, katılma, devretme Hersey-Blanchard'dır.",
+   "yanlisNeden": "Blake-Mouton yönetim ızgarasıdır."
+  },
+  {
+   "id": "e11",
+   "olay": "Pozisyon gücü kimin liderlik kuramındadır?",
+   "soru": "",
+   "dogru": "Fiedler",
+   "yanlis": "Greenleaf",
+   "dogruSolda": true,
+   "tabela": "Fiedler",
+   "aciklama": "Pozisyon gücü Fiedler'in durum değişkenidir.",
+   "yanlisNeden": "Greenleaf hizmetkâr liderliktir."
+  },
+  {
+   "id": "e12",
+   "olay": "Entelektüel uyarım kimin liderlik kavramıdır?",
+   "soru": "",
+   "dogru": "Burns ve Bass",
+   "yanlis": "Fiedler",
+   "dogruSolda": false,
+   "tabela": "Burns ve Bass",
+   "aciklama": "4İ'den entelektüel uyarım dönüşümcü liderliktir.",
+   "yanlisNeden": "Fiedler durumsal liderliktir."
+  },
+  {
+   "id": "e13",
+   "olay": "Politik çerçeve kimin modelindedir?",
+   "soru": "",
+   "dogru": "Bolman ve Deal",
+   "yanlis": "Sergiovanni",
+   "dogruSolda": true,
+   "tabela": "Bolman ve Deal",
+   "aciklama": "Politik çerçeve Bolman ve Deal'in dört çerçevesindedir.",
+   "yanlisNeden": "Sergiovanni beş güçtür."
+  },
+  {
+   "id": "e14",
+   "olay": "Kültürel liderlik gücü kimin modelindedir?",
+   "soru": "",
+   "dogru": "Sergiovanni",
+   "yanlis": "Bolman ve Deal",
+   "dogruSolda": false,
+   "tabela": "Sergiovanni",
+   "aciklama": "Kültürel güç Sergiovanni'nindir.",
+   "yanlisNeden": "Bolman-Deal'de kültürel değil sembolik çerçeve vardır."
+  },
+  {
+   "id": "e15",
+   "olay": "Kotter'ın değişim modelinin ilk adımı nedir?",
+   "soru": "",
+   "dogru": "Aciliyet duygusu yaratma",
+   "yanlis": "Çözülme",
+   "dogruSolda": true,
+   "tabela": "Aciliyet duygusu yaratma",
+   "aciklama": "Kotter aciliyet duygusuyla başlar.",
+   "yanlisNeden": "Çözülme Lewin'in ilk aşamasıdır."
+  },
+  {
+   "id": "e16",
+   "olay": "Lewin'in değişim aşamaları hangisidir?",
+   "soru": "",
+   "dogru": "Çözülme, değişme, yeniden donma",
+   "yanlis": "Sinyal, hazırlık, iyileşme",
+   "dogruSolda": false,
+   "tabela": "Çözülme, değişme, yeniden",
+   "aciklama": "Lewin üç aşamadır.",
+   "yanlisNeden": "Sinyal ve hazırlık Mitroff'un kriz aşamalarıdır."
+  },
+  {
+   "id": "e17",
+   "olay": "İskele kavramı kimindir?",
+   "soru": "",
+   "dogru": "Vygotsky",
+   "yanlis": "Bruner",
+   "dogruSolda": true,
+   "tabela": "Vygotsky",
+   "aciklama": "İskele Vygotsky'nin yakınsal gelişim alanıyla anılır.",
+   "yanlisNeden": "Bruner sarmal programdır."
+  },
+  {
+   "id": "e18",
+   "olay": "Sarmal program kimin kavramıdır?",
+   "soru": "",
+   "dogru": "Bruner",
+   "yanlis": "Ausubel",
+   "dogruSolda": false,
+   "tabela": "Bruner",
+   "aciklama": "Sarmal program Bruner'indir.",
+   "yanlisNeden": "Ausubel ön örgütleyicidir."
+  },
+  {
+   "id": "e19",
+   "olay": "Klasik koşullanma kimindir?",
+   "soru": "",
+   "dogru": "Pavlov",
+   "yanlis": "Skinner",
+   "dogruSolda": true,
+   "tabela": "Pavlov",
+   "aciklama": "Klasik koşullanma Pavlov'undur.",
+   "yanlisNeden": "Skinner edimsel koşullanmadır."
+  },
+  {
+   "id": "e20",
+   "olay": "Kaybedenin olmadığı yöntem kimindir?",
+   "soru": "",
+   "dogru": "Gordon",
+   "yanlis": "Canter",
+   "dogruSolda": true,
+   "tabela": "Gordon",
+   "aciklama": "Kaybedenin olmadığı yöntem Gordon'undur.",
+   "yanlisNeden": "Canter atılgan disiplindir."
+  },
+  {
+   "id": "e21",
+   "olay": "Davranış bozukluğunun ardında ilgi, güç, intikam ve yetersizlik arayan kimdir?",
+   "soru": "",
+   "dogru": "Dreikurs",
+   "yanlis": "Glasser",
+   "dogruSolda": false,
+   "tabela": "Dreikurs",
+   "aciklama": "Yanlış amaçlar Dreikurs'tur.",
+   "yanlisNeden": "Glasser seçim kuramıdır."
+  },
+  {
+   "id": "e22",
+   "olay": "Okul iklimini sınıflayan Halpin ve Croft hangi kavramla anılır?",
+   "soru": "",
+   "dogru": "İklim",
+   "yanlis": "Kültür",
+   "dogruSolda": true,
+   "tabela": "İklim",
+   "aciklama": "Halpin-Croft iklimdir.",
+   "yanlisNeden": "Kültür Schein'dir."
+  }
+ ]
 }
