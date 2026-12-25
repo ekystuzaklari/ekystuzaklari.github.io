@@ -1,76 +1,76 @@
 // Birden çok bölümde çıkabilen oyunlar (elle yazıldı).
-// @ bölümler | ip | ad · altında: sol = sağ (hat ve gittiği yer)
-// @ bölümler | tren | ad | görev · altında sırayla: vagon = ipucu
-// @ bölümler | evrak | ad | görev · altında: evrak = kutu
-// @ bölümler | harita | ad | soru kalıbı ({} etiketin yeri) · altında:
+// @ bölümler | ip | ad | konu · altında: sol = sağ (hat ve gittiği yer)
+// @ bölümler | tren | ad | konu | görev · altında sırayla: vagon = ipucu
+// @ bölümler | evrak | ad | konu | görev · altında: evrak = kutu
+// @ bölümler | harita | ad | konu | soru kalıbı ({} etiketin yeri) · altında:
 //   etiket = açıklama = boylam enlem [ust|alt|sag|sol]
-@ mev-b1, mev-b37 | ip | Disiplin ipi
+@ mev-b1, mev-b37 | ip | Disiplin ipi | Göreve gelmemenin cezaları
 Göreve geç gelme = Uyarma
 1-2 gün gelmeme = Aylıktan kesme
 3-9 gün gelmeme = Kademe durdurma
 10 gün gelmeme = Çekilmiş sayılır
 Yılda 20 gün gelmeme = Çıkarma
-@ mev-b1, mev-b37 | tren | Ceza treni | Cezaları hafiften ağıra diz
+@ mev-b1, mev-b37 | tren | Ceza treni | Disiplin cezalarının sırası | Cezaları hafiften ağıra diz
 Uyarma = Daha dikkatli ol
 Kınama = Kusurlusun
 Aylıktan kesme = Paradan kesilir
 Kademe durdurma = Yükselmesi durur
 Çıkarma = Memurluk biter
-@ mev-b8 | ip | İzin ipi
+@ mev-b8 | ip | İzin ipi | Yıllık izin ve mazeret izni süreleri
 10 yıla kadar hizmet = 20 gün
 10 yıldan fazla hizmet = 30 gün
 Yıllık izne yol süresi = İkişer gün
 Evlenme ya da ölüm = 7 gün
 Babalık = 10 gün
-@ mev-b7 | tren | Gizlilik treni | En gizliden en düşüğe diz
+@ mev-b7 | tren | Gizlilik treni | Gizlilik dereceleri | En gizliden en düşüğe diz
 Çok gizli = En üst derece
 Gizli = İkinci derece
 Özel = Üçüncü derece
 Hizmete özel = En düşük derece
-@ mev-b14 | ip | Bütçe ipi
+@ mev-b14 | ip | Bütçe ipi | Harcama yetkilileri ve bütçe cetvelleri
 Harcama talimatı = Harcama yetkilisi
 İşi yaptırma = Gerçekleştirme görevlisi
 Ödeme yapma = Muhasebe yetkilisi
 (I) sayılı cetvel = Genel bütçe
 (II) sayılı cetvel = Özel bütçe
-@ mev-b28 | tren | Eğitim treni | Örgün eğitimi baştan sona diz
+@ mev-b28 | tren | Eğitim treni | Örgün eğitimin basamakları | Örgün eğitimi baştan sona diz
 Okul öncesi = İsteğe bağlı
 İlköğretim = İlkokul ve ortaokul
 Ortaöğretim = Lise
 Yükseköğretim = Üniversite
-@ mev-b9, mev-b29 | tren | Kariyer treni | Öğretmenlik basamaklarını diz
+@ mev-b9, mev-b29 | tren | Kariyer treni | Öğretmenlik kariyer basamakları | Öğretmenlik basamaklarını diz
 Aday öğretmen = İlk görev
 Öğretmen = Adaylık bitti
 Uzman öğretmen = On yıl sonra
 Başöğretmen = Uzmanlıkta on yıl sonra
-@ mev-b41 | ip | Anayasa Mahkemesi ipi
+@ mev-b41 | ip | Anayasa Mahkemesi ipi | Anayasa Mahkemesinin yapısı
 Toplam üye = 15
 Cumhurbaşkanının seçtiği = 12 üye
 TBMM'nin seçtiği = 3 üye
 En az yaş = 45
 Emeklilik yaşı = 65
-@ maa-b3 | ip | Beceri ipi
+@ maa-b3 | ip | Beceri ipi | Kavramsal beceriler ve akıl yürütme
 Örnekten kurala = Tümevarım
 Kuraldan örneğe = Tümdengelim
 Benzerden benzere = Analoji
 Zemin kat = Temel beceriler
 Çatı katı = Üst düzey düşünme
-@ maa-b5 | ip | Okuryazarlık ipi: OB1-OB5
+@ maa-b5 | ip | Okuryazarlık ipi: OB1-OB5 | Okuryazarlık becerileri: OB1-OB5
 OB1 = Bilgi
 OB2 = Dijital
 OB3 = Finansal
 OB4 = Görsel
 OB5 = Kültür
-@ maa-b5 | ip | Okuryazarlık ipi: OB6-OB9
+@ maa-b5 | ip | Okuryazarlık ipi: OB6-OB9 | Okuryazarlık becerileri: OB6-OB9
 OB6 = Vatandaşlık
 OB7 = Veri
 OB8 = Sürdürülebilirlik
 OB9 = Sanat
-@ maa-b5 | tren | Vana treni | Okuryazarlık basamaklarını diz
+@ maa-b5 | tren | Vana treni | Okuryazarlığın üç basamağı | Okuryazarlık basamaklarını diz
 Farkındalık = Sorunu fark et
 İşlevsellik = Sayacı ölç
 Eylemsellik = Söylemeden vanaya bak
-@ maa-b7 | tren | Şablon treni | Programın yedi bölümünü diz
+@ maa-b7 | tren | Şablon treni | Öğretim programının yedi bölümü | Programın yedi bölümünü diz
 Amaç = Neden?
 Öğrenme çıktıları = Neye ulaşacak?
 İçerik = Ne?
@@ -78,32 +78,32 @@ Amaç = Neden?
 Yaşantılar = Nasıl yaşarım?
 Farklılaştırma = Kime göre?
 Öğretmen yansıtmaları = Nasıl gitti?
-@ maa-b10 | ip | Profil ipi: ilk beş
+@ maa-b10 | ip | Profil ipi: ilk beş | Öğrenci profili: ilk beş özellik
 Kopyayı reddetti = Ahlaklı
 Münazarada konuştu = Bilge
 Fidan sattı = Cesaretli
 Panoyu süsledi = Estetik
 Sözünü tuttu = İradeli
-@ maa-b10 | ip | Profil ipi: son beş
+@ maa-b10 | ip | Profil ipi: son beş | Öğrenci profili: son beş özellik
 Arkadaşını affetti = Merhametli
 Spor yaptı = Sağlıklı
 Su sorununu araştırdı = Sorgulayıcı
 Robot yaptı = Üretken
 Türkçeye sahip çıktı = Vatansever
-@ ink-b1, ink-b12 | ip | Kongre ipi
+@ ink-b1, ink-b12 | ip | Kongre ipi | Genelge ve kongrelerin kararları
 Miting çağrısı = Havza
 Milletin azim ve kararı = Amasya
 Mandaya ilk ret = Erzurum
 Cemiyetler birleşti = Sivas
 Halkoyu istenen yerler = Misak-ı Millî
-@ ink-b1 | tren | Millî Mücadele treni | Durakları gidiş sırasına diz
+@ ink-b1 | tren | Millî Mücadele treni | Millî Mücadele'nin durakları | Durakları gidiş sırasına diz
 Samsun = 19 Mayıs 1919
 Havza = Miting çağrısı
 Amasya = Genelge
 Erzurum = İlk büyük kongre
 Sivas = Cemiyetler birleşir
 Ankara = Son durak
-@ ink-b7 | tren | Mustafa Kemal'in okulları | Okulları sırayla diz
+@ ink-b7 | tren | Mustafa Kemal'in okulları | Mustafa Kemal'in okuduğu okullar | Okulları sırayla diz
 Mahalle Mektebi = İlk okul
 Şemsi Efendi = Yeni usul okul
 Mülkiye Rüştiyesi = Sivil okul
@@ -111,56 +111,56 @@ Askerî Rüştiye = Askerlik yolu başlar
 Manastır İdadisi = Askerî lise
 Harp Okulu = Harbiye
 Harp Akademisi = Son okul
-@ ink-b7 | ip | Fikir akımları ipi
+@ ink-b7 | ip | Fikir akımları ipi | Dört fikir akımı
 Herkes eşit sayılacak = Osmanlıcılık
 Müslümanlar birleşecek = İslamcılık
 Türkler birleşecek = Türkçülük
 Batı'nın bilimi alınacak = Batıcılık
-@ ink-b8 | ip | Cephe ipi
+@ ink-b8 | ip | Cephe ipi | I. Dünya Savaşı cepheleri
 Sarıkamış = Kafkas
 Süveyş'i almak = Kanal
 Kazanılan tek cephe = Çanakkale
 Kut'ül-Amare = Irak
 Fahrettin Paşa = Hicaz-Yemen
 Müttefike yardım = Galiçya
-@ ink-b9 | tren | Zafer treni | Olayları tarih sırasına diz
+@ ink-b9 | tren | Zafer treni | Kurtuluş Savaşı kronolojisi | Olayları tarih sırasına diz
 Gümrü Antlaşması = 3 Aralık 1920
 Moskova Antlaşması = 16 Mart 1921
 Sakarya Zaferi = 13 Eylül 1921
 Büyük Taarruz = 26 Ağustos 1922
 Mudanya Ateşkesi = 11 Ekim 1922
-@ ink-b3, ink-b11 | tren | Cumhuriyet treni | Olayları tarih sırasına diz
+@ ink-b3, ink-b11 | tren | Cumhuriyet treni | Saltanattan halifeliğin kaldırılmasına | Olayları tarih sırasına diz
 Saltanat kalktı = 1 Kasım 1922
 Lozan imzalandı = 24 Temmuz 1923
 Ankara başkent = 13 Ekim 1923
 Cumhuriyet ilanı = 29 Ekim 1923
 Halifelik kalktı = 3 Mart 1924
-@ ink-b5, ink-b11 | tren | İnkılap treni | İnkılapları tarih sırasına diz
+@ ink-b5, ink-b11 | tren | İnkılap treni | İnkılapların kronolojisi | İnkılapları tarih sırasına diz
 Şapka Kanunu = 25 Kasım 1925
 Medeni Kanun = 17 Şubat 1926
 Harf İnkılabı = 1 Kasım 1928
 Soyadı Kanunu = 21 Haziran 1934
-@ ink-b6 | ip | Altı ilke ipi
+@ ink-b6 | ip | Altı ilke ipi | Atatürk ilkeleri ve örnekleri
 Yönetim millete ait = Cumhuriyetçilik
 Kabotaj Kanunu = Milliyetçilik
 Aşarın kaldırılması = Halkçılık
 Sümerbank, Etibank = Devletçilik
 Halifeliğin kaldırılması = Laiklik
 Ötekilerin koruyucusu = İnkılapçılık
-@ ink-b10 | tren | Dış politika treni | Olayları tarih sırasına diz
+@ ink-b10 | tren | Dış politika treni | Dış politika kronolojisi: 1926-1939 | Olayları tarih sırasına diz
 Musul Irak'a kaldı = 1926
 Milletler Cemiyeti = 1932
 Balkan Antantı = 1934
 Montrö = 1936
 Sadabat Paktı = 1937
 Hatay katıldı = 1939
-@ ink-b14 | tren | Soğuk Savaş treni | Olayları tarih sırasına diz
+@ ink-b14 | tren | Soğuk Savaş treni | 1950 sonrası kronoloji | Olayları tarih sırasına diz
 NATO üyeliği = 1952
 Bağdat Paktı = 1955
 Ankara Antlaşması = 1963
 Barış Harekâtı = 1974
 KKTC'nin ilanı = 1983
-@ gk-b1 | ip | Sınır kapısı ipi
+@ gk-b1 | ip | Sınır kapısı ipi | Sınır kapıları ve komşular
 Kapıkule = Bulgaristan
 İpsala = Yunanistan
 Sarp = Gürcistan
@@ -168,7 +168,7 @@ Gürbulak = İran
 Habur = Irak
 Cilvegözü = Suriye
 Dilucu = Nahçıvan
-@ gk-b7 | tren | Eğitim tarihi treni | Olayları tarih sırasına diz
+@ gk-b7 | tren | Eğitim tarihi treni | Türk eğitim tarihi kronolojisi | Olayları tarih sırasına diz
 Maarif Kongresi = 1921
 Tevhid-i Tedrisat = 1924
 Halkevleri = 1932
@@ -176,12 +176,12 @@ Köy Enstitüleri = 1940
 Temel Kanun = 1973
 YÖK = 1981
 4+4+4 = 2012
-@ gk-b13, gk-b18 | tren | Selçuklu treni | Savaşları tarih sırasına diz
+@ gk-b13, gk-b18 | tren | Selçuklu treni | Selçuklu savaşlarının sırası | Savaşları tarih sırasına diz
 Dandanakan = 1040, devlet kurulur
 Malazgirt = 1071, kapı açılır
 Miryokefalon = 1176, yurt kesinleşir
 Kösedağ = 1243, Moğol'a yenilgi
-@ gk-b14 | tren | Osmanlı savaş treni | Savaşları tarih sırasına diz
+@ gk-b14 | tren | Osmanlı savaş treni | Osmanlı savaşlarının sırası | Savaşları tarih sırasına diz
 Koyunhisar = 1302
 I. Kosova = 1389
 Niğbolu = 1396
@@ -189,25 +189,25 @@ Ankara Savaşı = 1402
 Varna = 1444
 İstanbul'un fethi = 1453
 Çaldıran = 1514
-@ gk-b15, gk-b18 | ip | Antlaşma ipi
+@ gk-b15, gk-b18 | ip | Antlaşma ipi | Gerileme antlaşmaları
 İlk büyük kayıp = Karlofça
 Lale Devri başlar = Pasarofça
 Son kazanç = Belgrat
 İlk tazminat = Küçük Kaynarca
-@ gk-b15, gk-b18 | tren | Yenileşme treni | Olayları tarih sırasına diz
+@ gk-b15, gk-b18 | tren | Yenileşme treni | Osmanlı yenileşmesinin sırası | Olayları tarih sırasına diz
 Sened-i İttifak = 1808
 Vaka-i Hayriye = 1826
 Tanzimat Fermanı = 1839
 Islahat Fermanı = 1856
 I. Meşrutiyet = 1876
-@ eb-b1 | ip | Kuramcı ipi
+@ eb-b1 | ip | Kuramcı ipi | Klasik yönetim kuramcıları
 Bilimsel yönetim = Taylor
 Yönetim süreci = Fayol
 Bürokrasi = Weber
 POSDCORB = Gulick ve Urwick
 İş çizelgesi = Gantt
 Hareket etüdü = Gilbreth
-@ eb-b3 | ip | Liderlik ipi
+@ eb-b3 | ip | Liderlik ipi | Liderlik kuramları ve kuramcıları
 Tarz ile durumun uyumu = Fiedler
 İzleyenin olgunluğu = Hersey-Blanchard
 Yönetim ızgarası = Blake-Mouton
@@ -215,38 +215,38 @@ Yönetim ızgarası = Blake-Mouton
 Dönüştüren lider = Burns ve Bass
 Ödül-ceza alışverişi = Etkileşimci
 Odağı öğrenme = Öğretimsel
-@ eb-b4 | tren | Maslow treni | İhtiyaçları alttan üste diz
+@ eb-b4 | tren | Maslow treni | Maslow'un ihtiyaçlar hiyerarşisi | İhtiyaçları alttan üste diz
 Fizyolojik = Karnını doyur
 Güvenlik = Kapıyı kilitle
 Ait olma = Aileni bul
 Saygınlık = Saygı gör
 Kendini gerçekleştirme = Kendin ol
-@ eb-b7 | tren | Klinik denetim treni | Adımları sırayla diz
+@ eb-b7 | tren | Klinik denetim treni | Klinik denetimin adımları | Adımları sırayla diz
 Ön görüşme = Önce konuş
 Gözlem = Sınıfta izle
 Analiz = Çözümle
 Son görüşme = Yine konuş
 Değerlendirme = Süreci tart
-@ eb-b9 | tren | Bloom treni | Bilişsel basamakları alttan üste diz
+@ eb-b9 | tren | Bloom treni | Bloom taksonomisi | Bilişsel basamakları alttan üste diz
 Bilgi = Hatırla
 Kavrama = Kendi cümlenle anlat
 Uygulama = Kullan
 Analiz = Parçalara ayır
 Sentez = Yeni bütün kur
 Değerlendirme = Yargıya var
-@ eb-b12 | ip | Değer ipi
+@ eb-b12 | ip | Değer ipi | Schwartz'ın değerleri ve kayırmacılık
 Bütün insanlık = Evrenselcilik
 Yakın çevre = İyilikseverlik
 Akrabayı kayırma = Nepotizm
 Arkadaşı kayırma = Kronizm
 Partiliyi kayırma = Patronaj
-@ eb-b13 | tren | Fayol treni | Yönetim sürecini sırayla diz
+@ eb-b13 | tren | Fayol treni | Fayol'un yönetim süreçleri | Yönetim sürecini sırayla diz
 Planlama = Önce düşün
 Örgütleme = İşi böl
 Komuta = Harekete geçir
 Eşgüdüm = Uyumlaştır
 Denetim = Sonucu yokla
-@ eb-b14 | tren | Kotter treni | Değişimin ilk yedi adımını diz
+@ eb-b14 | tren | Kotter treni | Kotter'in değişim adımları | Değişimin ilk yedi adımını diz
 Aciliyet = Neden şimdi?
 Koalisyon = Ekip kur
 Vizyon = Hedefi çiz
@@ -254,18 +254,18 @@ Vizyonu iletme = Herkese anlat
 Engelleri kaldırma = Yolu aç
 Kısa vadeli kazanım = İlk başarı
 Pekiştirme = Sonra kültüre yerleşir
-@ eb-b15 | tren | Kriz treni | Mitroff'un aşamalarını diz
+@ eb-b15 | tren | Kriz treni | Mitroff'un kriz aşamaları | Mitroff'un aşamalarını diz
 Sinyal = Sezdim
 Hazırlık = Hazırlandım
 Zarar sınırlama = Sınırladım
 İyileşme = İyileştim
 Öğrenme = Öğrendim
-@ eb-b16 | tren | Piaget treni | Dönemleri yaş sırasına diz
+@ eb-b16 | tren | Piaget treni | Piaget'nin gelişim dönemleri | Dönemleri yaş sırasına diz
 Duyusal-motor = Bebek dokunur
 İşlem öncesi = "Hepsi benim" der
 Somut işlemler = Elma sayar
 Soyut işlemler = "Ya öyleyse?" der
-@ eb-b16 | tren | Erikson treni | İlk yedi evreyi yaş sırasına diz
+@ eb-b16 | tren | Erikson treni | Erikson'un gelişim evreleri | İlk yedi evreyi yaş sırasına diz
 Güven = Bebek
 Özerklik = Yürüyen çocuk
 Girişimcilik = Okul öncesi
@@ -273,17 +273,17 @@ Girişimcilik = Okul öncesi
 Kimlik = Ergenlik
 Yakınlık = Genç yetişkin
 Üretkenlik = Yetişkin
-@ eb-b17 | ip | Program ipi
+@ eb-b17 | ip | Program ipi | Program geliştirme modelleri
 Hedefle başlar = Tyler
 Tabandan yukarı = Taba
 Sarmal = Bruner
 CIPP = Stufflebeam
-@ eb-b2, eb-b18 | tren | Kuram treni | Kuramları tarih sırasına diz
+@ eb-b2, eb-b18 | tren | Kuram treni | Yönetim kuramlarının sırası | Kuramları tarih sırasına diz
 Klasik = Örgüt makine
 Neoklasik = İnsan ilişkileri
 Modern sistem = Parça ve bütün
 Çağdaş = Öğrenen örgüt
-@ mev-b1, mev-b37 | evrak | Disiplin evrakı | Fiili cezasının kutusuna at
+@ mev-b1, mev-b37 | evrak | Disiplin evrakı | Fiiller ve disiplin cezaları | Fiili cezasının kutusuna at
 Göreve özürsüz geç geldi = Uyarma
 Kılık kıyafete aykırı giyindi = Uyarma
 Tasarruf tedbirlerine uymadı = Uyarma
@@ -293,14 +293,14 @@ Resmî belgeyi kaybetti = Kınama
 Resmî aracı özel menfaat için kullandı = Aylıktan kesme
 Amire sözle saygısızlık etti = Aylıktan kesme
 Yalan ve yanlış beyanda bulundu = Aylıktan kesme
-@ gk-b3, gk-b19 | harita | Maden haritası | {} nerede çıkar?
+@ gk-b3, gk-b19 | harita | Maden haritası | Madenlerin çıktığı yerler | {} nerede çıkar?
 Bor = Eskişehir = 30.52 39.77 alt
 Krom = Elazığ, Guleman = 39.22 38.6 alt
 Taşkömürü = Zonguldak = 31.79 41.35 ust
 Boksit = Konya, Seydişehir = 31.85 37.42 alt
 Demir = Sivas, Divriği = 38.12 39.45 ust
 Bakır = Artvin, Murgul = 41.56 41.15 alt
-@ gk-b1 | harita | Sınır kapıları haritası | {} nerede?
+@ gk-b1 | harita | Sınır kapıları haritası | Sınır kapılarının yeri | {} nerede?
 Kapıkule = Bulgaristan'a açılır = 26.5 41.78 ust
 İpsala = Yunanistan'a açılır = 26.45 40.7 alt
 Sarp = Gürcistan'a açılır = 41.55 41.5 ust
@@ -308,37 +308,37 @@ Gürbulak = İran'a açılır = 44.1 38.85 alt
 Dilucu = Nahçıvan'a açılır = 44.65 40.0 ust
 Habur = Irak'a açılır = 42.57 37.05 alt
 Cilvegözü = Suriye'ye açılır = 36.64 36.25 sag
-@ gk-b1 | harita | Uç noktalar haritası | Türkiye'nin {} noktası neresi?
+@ gk-b1 | harita | Uç noktalar haritası | Türkiye'nin uç noktaları | Türkiye'nin {} noktası neresi?
 en kuzey = Sinop, İnceburun = 34.95 42.05 alt
 en güney = Hatay, Beysun köyü = 36.15 35.95 sag
 en doğu = Iğdır, Dilucu = 44.65 39.7 ust
 en batı = Gökçeada, Avlaka = 25.85 40.15 alt
-@ gk-b2 | harita | İklim haritası | {} olan hangi il?
+@ gk-b2 | harita | İklim haritası | İklimlerin görüldüğü iller | {} olan hangi il?
 Hep yağışlı = Rize = 40.52 41.02 ust
 Yazı kurak = Antalya = 30.71 36.9 alt
 İlkbaharı yağışlı = Konya = 32.49 38.1 ust
 Çok soğuk = Erzurum = 41.27 39.7 alt
-@ ink-b1 | harita | Millî Mücadele haritası | {} nerede?
+@ ink-b1 | harita | Millî Mücadele haritası | Millî Mücadele'nin merkezleri | {} nerede?
 Karaya çıkış = Samsun = 36.33 41.29 ust
 Azim ve karar = Amasya = 35.6 40.5 sol
 İlk manda reddi = Erzurum = 41.27 39.9 alt
 Birleşme = Sivas = 37.02 39.55 alt
 Meclis = Ankara = 32.85 39.65 alt
-@ gk-b20 | harita | Uygarlık haritası | {} başkenti nerede?
+@ gk-b20 | harita | Uygarlık haritası | Uygarlıkların başkentleri | {} başkenti nerede?
 Hitit = Hattuşa, Çorum = 34.62 40.02 ust
 Frig = Gordion, Ankara = 31.98 39.65 alt
 Lidya = Sardes, Manisa = 28.04 38.49 ust
 Likya = Xanthos = 29.5 36.45 sag
-@ ink-b9 | harita | Unvan haritası | {} hangi şehir?
+@ ink-b9 | harita | Unvan haritası | Unvan alan şehirler | {} hangi şehir?
 Gazi = Gaziantep = 37.38 37.0 alt
 Kahraman = Kahramanmaraş = 36.93 37.75 ust
 Şanlı = Şanlıurfa = 38.79 37.3 ust
-@ mev-b14, mev-b21 | evrak | Denetim evrakı | Hangi denetim?
+@ mev-b14, mev-b21 | evrak | Denetim evrakı | İç denetim ile dış denetim | Hangi denetim?
 Üst yöneticiye rapor verir = İç denetim
 Kurumun içinden yapılır = İç denetim
 Sayıştay yapar = Dış denetim
 TBMM adına yapılır = Dış denetim
-@ maa-b14 | evrak | İki kutu evrakı | Hangi kutuya girer?
+@ maa-b14 | evrak | İki kutu evrakı | Çıktı ve nüfuz bileşenleri | Hangi kutuya girer?
 Kavramsal beceriler (KB) = Çıktı
 Eğilimler (E) = Çıktı
 Sosyal-duygusal beceriler (SDB) = Nüfuz

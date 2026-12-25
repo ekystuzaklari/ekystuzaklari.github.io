@@ -1,589 +1,501 @@
-// "Zihin kodu" kasaları (elle yazıldı). Biçim: @ bölüm · # ad | şifre cümlesi · soru = cevap · ! yanlış tuşlar
+// "Zihin kodu" şifreleri (elle yazıldı). Cevapların hepsi sayıysa kasa, değilse ip olur. Biçim:
+// @ bölüm · # ad | şifre cümlesi | konu · soru = cevap
 @ mev-b1
-# Davranış kasası | Kayıtsız uyarılır, kusurlu kınanır, kasıtlının aylığı kesilir
+# Davranış kasası | Kayıtsız uyarılır, kusurlu kınanır, kasıtlının aylığı kesilir | Hangi davranışa hangi disiplin cezası?
 Kayıtsızlık = Uyarma
 Kusur = Kınama
 Kasıt = Aylıktan kesme
-! Çıkarma
-# Göreve gelmeme kasası | Bir iki para gider, üç dokuz kademe düşer, on günde çekilir, yirmi günde iş biter
+# Göreve gelmeme kasası | Bir iki para gider, üç dokuz kademe düşer, on günde çekilir, yirmi günde iş biter | Göreve gelmemenin cezaları
 Özürsüz 1-2 gün gelmedi = Aylıktan kesme
 Kesintisiz 3-9 gün gelmedi = Kademe durdurma
 Kesintisiz 10 gün gelmedi = Çekilmiş sayılır
 Bir yılda toplam 20 gün gelmedi = Çıkarma
-# Amire saygısızlık kasası | Önce hâli, sonra dili, sonra hakareti, en son eli
+# Amire saygısızlık kasası | Önce hâli, sonra dili, sonra hakareti, en son eli | Amire saygısızlığın cezaları
 Hâl ve hareketle saygısızlık = Kınama
 Sözle saygısızlık = Aylıktan kesme
 Hakaret veya tehdit = Kademe durdurma
 Fiilî tecavüz = Çıkarma
-# İtiraz kasası | Savun yedi, itiraz yedi, karar otuzda geldi
+# İtiraz kasası | Savun yedi, itiraz yedi, karar otuzda geldi | Savunma ve itiraz süreleri
 Savunma süresi en az kaç gün? = 7
 Cezaya kaç günde itiraz edilir? = 7
 İtiraza kaç günde karar verilir? = 30
-! 10, 15
-# Silinme kasası | Hafifi beşte, ağırı onda, çıkarma hiç
+# Silinme kasası | Hafifi beşte, ağırı onda, çıkarma hiç | Cezaların sicilden silinmesi
 Uyarma ve kınama kaç yılda silinir? = 5
 Aylıktan kesme ve kademe kaç yılda silinir? = 10
 Memurluktan çıkarma ne zaman silinir? = Hiç
-! 7
 @ mev-b2
-# Emre Bey'in çantası | Çantada dosya kutusu, merdiven, diploma
+# Emre Bey'in çantası | Çantada dosya kutusu, merdiven, diploma | 657'nin üç temel ilkesi
 Dosya kutusu: her memur bir sınıfta = Sınıflandırma
 Merdiven: basamak basamak yükselme = Kariyer
 Diploma: işi bilen yükselir = Liyakat
-! Tarafsızlık
-# İstihdam kasası | A memur, B sözleşmeli, D işçi
+# İstihdam kasası | A memur, B sözleşmeli, D işçi | İstihdam şekilleri (4/A, 4/B, 4/D)
 4/A = Memur
 4/B = Sözleşmeli personel
 4/D = İşçi
-! Geçici personel
-# Hizmet sınıfı kasası | On iki sınıf var, asker ve akademik yok, veteriner sağlıkta
+# Hizmet sınıfı kasası | On iki sınıf var, asker ve akademik yok, veteriner sağlıkta | Hizmet sınıfları
 Kaç hizmet sınıfı var? = 12
 Veteriner hangi sınıftadır? = Sağlık
 Asker hangi sınıftadır? = Sınıfı yok
-! 10, Teknik
-# Bildirim ve emir kasası | Eşin ticareti on beş günde bildirilir, suç emri yazılı da olsa yapılmaz
+# Bildirim ve emir kasası | Eşin ticareti on beş günde bildirilir, suç emri yazılı da olsa yapılmaz | Bildirim yükümlülüğü ve suç olan emir
 Eşin ticareti kaç günde bildirilir? = 15 gün
 Konusu suç olan yazılı emir ne olur? = Yapılmaz
-! 30 gün, Yapılır
 @ mev-b3
-# Üç katlı pasta | Alt kat yurttaş, orta kat kişilik, üst kat meslek, tepede mum
+# Üç katlı pasta | Alt kat yurttaş, orta kat kişilik, üst kat meslek, tepede mum | Millî eğitimin genel amaçları
 Alt kat = Yurdunu seven yurttaş
 Orta kat = Dengeli kişilik
 Üst kat = Meslek sahibi
 Tepedeki mum = Çağdaş uygarlığa ortak
 @ mev-b4
-# Ön inceleme kasası | Otuz gün çalış, zorda on beş ekle
+# Ön inceleme kasası | Otuz gün çalış, zorda on beş ekle | Ön inceleme süreleri
 İzin kararı için süre kaç gün? = 30
 Zorunlu hâlde kaç gün uzatılır? = 15
-! 7, 10
-# İzin makamı kasası | İlçede kaymakam, ilde vali, merkezde en üst amir
+# İzin makamı kasası | İlçede kaymakam, ilde vali, merkezde en üst amir | Soruşturma iznini kim verir?
 İlçede izni kim verir? = Kaymakam
 İlde izni kim verir? = Vali
 Merkezde izni kim verir? = En üst idari amir
-! Savcı
-# İtiraz yolu kasası | On günde itiraz, validen bölgeye, merkezden Danıştaya, üç ayda karar
+# İtiraz yolu kasası | On günde itiraz, validen bölgeye, merkezden Danıştaya, üç ayda karar | İzin kararına itiraz
 Kaç günde itiraz edilir? = 10 gün
 Vali ve kaymakam kararına itiraz nereye? = Bölge idare mahkemesi
 Merkezin kararına itiraz nereye? = Danıştay
 Karar en geç ne kadar sürede? = 3 ay
-! 30 gün
 @ mev-b5
-# Dilekçe zarfı | Adını yaz, imzanı at, adresini ekle, otuz gün bekle
+# Dilekçe zarfı | Adını yaz, imzanı at, adresini ekle, otuz gün bekle | Dilekçede bulunması gerekenler
 Kim yazdı? = Ad ve soyad
 Altına ne atılır? = İmza
 Cevap nereye gelecek? = İş ya da ev adresi
 Cevap en geç kaç günde? = 30 gün
-! 15 iş günü, Telefon
 @ mev-b7
-# Son cümle kasası | Yukarı arz, aşağı rica, ikisine birden arz ve rica
+# Son cümle kasası | Yukarı arz, aşağı rica, ikisine birden arz ve rica | Yazının son cümlesi: arz ve rica
 Üst makama = Arz ederim
 Aynı düzeye = Arz ederim
 Alt makama = Rica ederim
 Üst ve alta birlikte = Arz ve rica ederim
-! Bilginize
-# İmza kasası | Adına a, vekile V
+# İmza kasası | Adına a, vekile V | Yetki devri ve vekâlette imza
 Yetki devrinde = a.
 Vekâlette = V.
-! p., i.
-# Sayı kasası | E harfi, DETSİS, dosya, kayıt: soldan sağa dört vagon
+# Sayı kasası | E harfi, DETSİS, dosya, kayıt: soldan sağa dört vagon | Belge sayısının bölümleri
 1. vagon = Hazırlanma harfi
 2. vagon = DETSİS numarası
 3. vagon = Dosya planı kodu
 4. vagon = Kayıt numarası
-# Yazı tipi kasası | Times on iki, Arial on bir, girinti bir çeyrek
+# Yazı tipi kasası | Times on iki, Arial on bir, girinti bir çeyrek | Yazı tipi ve boyutu
 Times New Roman kaç punto? = 12
 Arial kaç punto? = 11
 Paragraf girintisi kaç cm? = 1,25
-! 10
 @ mev-b8
-# Yıllık izin kasası | Ona kadar yirmi, ondan çok otuz, yol ikişer gün
+# Yıllık izin kasası | Ona kadar yirmi, ondan çok otuz, yol ikişer gün | Yıllık izin süreleri
 10 yıla kadar hizmette kaç gün? = 20
 10 yıldan fazla hizmette kaç gün? = 30
 Yol için gidiş ve dönüşte en çok ikişer kaç gün? = 2
-! 10
-# Mazeret izni kasası | Evlen yedi, vefat yedi, baba on, amir on artı on
+# Mazeret izni kasası | Evlen yedi, vefat yedi, baba on, amir on artı on | Mazeret izni süreleri
 Evlilik kaç gün? = 7
 Ölüm kaç gün? = 7
 Babalık kaç gün? = 10
 Amirin verdiği mazeret izni kaç gün? = 10
-! 5, 15
 @ mev-b9
-# Yöneticilik kasası | Dört yıl görev, sekiz yıl sınır, altmış puan baraj
+# Yöneticilik kasası | Dört yıl görev, sekiz yıl sınır, altmış puan baraj | Yöneticilik görev süreleri
 Görev kaç ders yılı? = 4
 Aynı okulda en çok kaç yıl? = 8
 Başarı için kaç puan? = 60
-! 5, 70
-# Kariyer kasası | On yılda uzman, on yıl daha başöğretmen
+# Kariyer kasası | On yılda uzman, on yıl daha başöğretmen | Öğretmenlik kariyer basamakları
 Uzman için öğretmenlikte kaç yıl? = 10 yıl
 Başöğretmen için uzmanlıkta kaç yıl? = 10 yıl
 Son basamak hangisi? = Başöğretmen
-! 5 yıl, Uzman öğretmen
-# Ceza kasası | Görüntü kınar, özel ders keser
+# Ceza kasası | Görüntü kınar, özel ders keser | Öğretmene özel disiplin cezaları
 Öğrencinin görüntüsünü paylaşmak = Kınama
 Menfaat için özel ders = Aylıktan kesme
-! Uyarma, Çıkarma
 @ mev-b10
-# Yaş ve adaylık kasası | On sekizde girer, bir iki yıl aday kalır, başaramayan üç yıl bekler
+# Yaş ve adaylık kasası | On sekizde girer, bir iki yıl aday kalır, başaramayan üç yıl bekler | Memurluğa giriş yaşı ve adaylık
 Genel yaş şartı kaç? = 18
 Adaylık en az kaç yıl? = 1
 Adaylık en çok kaç yıl? = 2
 Başarısız aday kaç yıl memur olamaz? = 3
-! 15
-# Yol ve ödül kasası | Temiz sekiz yıla bir kademe, yola on beş gün
+# Yol ve ödül kasası | Temiz sekiz yıla bir kademe, yola on beş gün | Göreve başlama ve kademe ödülü
 Kaç yıl disiplinsiz çalışan bir kademe alır? = 8 yıl
 Başka yere atanan kaç günde yola çıkar? = 15 gün
-! 5 yıl, 10 gün
 @ mev-b11
-# Tedbir kasası | Ceza değil tedbir, üç ay sürer, iki ayda bakılır, aylığın üçte ikisi
+# Tedbir kasası | Ceza değil tedbir, üç ay sürer, iki ayda bakılır, aylığın üçte ikisi | Görevden uzaklaştırma tedbiri
 Görevden uzaklaştırma nedir? = Tedbir
 Disiplin soruşturmasında en çok kaç ay? = 3 ay
 Ceza kovuşturmasında kaç ayda bir incelenir? = 2 ay
 Aylığın ne kadarı ödenir? = Üçte ikisi
-! Ceza, Yarısı
 @ mev-b12
-# Kayıt yaşı kasası | Altmış altıda veli ister, altmış dokuzda kapı mecbur
+# Kayıt yaşı kasası | Altmış altıda veli ister, altmış dokuzda kapı mecbur | İlkokula kayıt yaşı
 Veli isteğiyle en erken kaç ay? = 66
 Zorunlu kayıt kaç ayda? = 69
-! 60, 72
-# İki kanun kasası | 1739 ne der, 222 nasıl der
+# İki kanun kasası | 1739 ne der, 222 nasıl der | 1739 ile 222'nin farkı
 Ne olacağını söyleyen kanun = 1739
 Nasıl olacağını söyleyen kanun = 222
-! 657, 7528
 @ mev-b13
-# Sendika kasası | Yedi kişi, izinsiz, hizmet koluyla kurulur
+# Sendika kasası | Yedi kişi, izinsiz, hizmet koluyla kurulur | Sendika kurma
 En az kaç kişi kurar? = 7
 Önceden izin gerekir mi? = İzinsiz
 Neye göre örgütlenir? = Hizmet kolu
-! 10, Valilik izni
-# Üyelik kasası | e-Devletten gir, otuz gün bekle, tek sendikada kal
+# Üyelik kasası | e-Devletten gir, otuz gün bekle, tek sendikada kal | Sendika üyeliği
 Üyelik nereden yapılır? = e-Devlet
 Kabul süresi kaç gün? = 30 gün
 Aynı anda kaç sendika? = Tek
-! Okul müdürlüğü, 15 gün
-# Toplantı kasası | Kurul yılda iki, sözleşme iki yılda bir
+# Toplantı kasası | Kurul yılda iki, sözleşme iki yılda bir | Kurul toplantıları ve toplu sözleşme
 Kurum idari kurulu yılda kaç kez toplanır? = Yılda 2 kez
 Toplu sözleşme ne sıklıkta yapılır? = 2 yılda bir
-! Yılda 1 kez, Her yıl
 @ mev-b14
-# Cam kasa | Camdan gör, hesabını sor, işe yarasın, ucuz olsun, sonuç versin
+# Cam kasa | Camdan gör, hesabını sor, işe yarasın, ucuz olsun, sonuç versin | 5018'in temel ilkeleri
 Kasa camdan = Saydamlık
 Her kuruşun hesabı sorulur = Hesap verebilirlik
 İşe yarar yere harcanır = Etkililik
 Ucuza alınır = Ekonomiklik
 En çok sonucu verir = Verimlilik
-# Dört aktör kasası | Üstte strateji, harcamada talimat, gerçekleştirmede iş, muhasebede ödeme
+# Dört aktör kasası | Üstte strateji, harcamada talimat, gerçekleştirmede iş, muhasebede ödeme | Mali yönetim aktörleri
 Stratejiden sorumlu = Üst yönetici
 Harcama talimatı verir = Harcama yetkilisi
 İşi yaptırır, belgeyi hazırlar = Gerçekleştirme görevlisi
 Ödemeyi yapar = Muhasebe yetkilisi
-# Cetvel kasası | Genel bir, özel iki, düzenleyici üç; MEB genelde
+# Cetvel kasası | Genel bir, özel iki, düzenleyici üç; MEB genelde | Bütçe cetvelleri
 (I) sayılı cetvel = Genel bütçe
 (II) sayılı cetvel = Özel bütçe
 (III) sayılı cetvel = Düzenleyici kurum bütçesi
 MEB hangisinde? = Genel bütçe
 @ mev-b15
-# Vali kasası | Vali Cumhurbaşkanını temsil eder, adliyeye ve kışlaya karışmaz
+# Vali kasası | Vali Cumhurbaşkanını temsil eder, adliyeye ve kışlaya karışmaz | Valinin görevleri
 Vali kimin temsilcisidir? = Cumhurbaşkanı
 Valinin denetimi dışındaki iki kuruluş = Adli ve askerî
-! Bakanlar, Millî eğitim
-# Kaymakam kasası | Kaymakam ilçenin başı, valinin emrinde
+# Kaymakam kasası | Kaymakam ilçenin başı, valinin emrinde | Kaymakamın konumu
 Kaymakam nerenin başıdır? = İlçe
 Kimin emri altındadır? = Vali
-! İl, Belediye başkanı
 @ mev-b16
-# İki kurul kasası | Şûra danışır, Talim Terbiye inceler
+# İki kurul kasası | Şûra danışır, Talim Terbiye inceler | Şûra ile Talim ve Terbiye Kurulu
 En yüksek danışma kurulu = Millî Eğitim Şûrası
 Bilimsel danışma ve inceleme organı = Talim ve Terbiye Kurulu
-! Müdürler Kurulu, Teftiş Kurulu
-# Teşkilat kasası | Bir sayılı kararname, iki bin on sekiz, üç parça
+# Teşkilat kasası | Bir sayılı kararname, iki bin on sekiz, üç parça | MEB teşkilatı
 Teşkilat kaç sayılı kararnamede? = 1 sayılı
 Hangi yılda? = 2018
 Kaç parçadır? = 3
-! 2011, 652 sayılı
 @ mev-b18
-# Bina kasası | Birinci kat Cumhuriyet, ikinci kat nitelik, üçüncü kat bütünlük, dördüncü kat kilit
+# Bina kasası | Birinci kat Cumhuriyet, ikinci kat nitelik, üçüncü kat bütünlük, dördüncü kat kilit | Anayasa'nın ilk dört maddesi
 1. madde = Devletin şekli Cumhuriyet
 2. madde = Cumhuriyetin nitelikleri
 3. madde = Dil, bayrak, marş, başkent
 4. madde = Değiştirilemeyecek hükümler
-# Üç yetki kasası | Yedi yasar, sekiz yürütür, dokuz yargılar
+# Üç yetki kasası | Yedi yasar, sekiz yürütür, dokuz yargılar | Yasama, yürütme, yargı
 Yasama (md. 7) = TBMM
 Yürütme (md. 8) = Cumhurbaşkanı
 Yargı (md. 9) = Mahkemeler
-! Danıştay
 @ mev-b19
-# Meclis sayıları | Altı yüz üye, iki yüz toplanır, yüz elli bir karar, üç yüz altmış yeniden seçim
+# Meclis sayıları | Altı yüz üye, iki yüz toplanır, yüz elli bir karar, üç yüz altmış yeniden seçim | Meclisin sayıları
 Üye sayısı = 600
 Toplantı yeter sayısı = 200
 Karar yeter sayısı en az = 151
 Seçimlerin yenilenmesi = 360
-! 301, 400
-# Denetim kasası | Araştırır, konuşur, soruşturur, yazıyla sorar
+# Denetim kasası | Araştırır, konuşur, soruşturur, yazıyla sorar | Meclisin bilgi edinme ve denetim yolları
 Belli bir konuda komisyonla bilgi edinme = Meclis araştırması
 Genel Kurulda konuşma = Genel görüşme
 Cumhurbaşkanı yardımcısı ve bakan için = Meclis soruşturması
 15 günde cevaplanır = Yazılı soru
-! Gensoru
-# Af ve oran kasası | Affa beşte üç gerekir
+# Af ve oran kasası | Affa beşte üç gerekir | Af için gereken çoğunluk
 Genel ve özel af için çoğunluk = Beşte üç
-! Salt çoğunluk, Üçte iki, Yarısı
 @ mev-b20
-# Bordro kasası | On beş derece, en yüksek bir, yılda bir kademe, dört yıllık dokuza bir
+# Bordro kasası | On beş derece, en yüksek bir, yılda bir kademe, dört yıllık dokuza bir | Derece ve kademe
 Kaç derece var? = 15
 En yüksek derece hangisi? = 1
 Bir kademe için kaç yıl? = 1
 4 yıllık fakülte mezunu nereden başlar? = 9/1
-! 10/1, 12
-# Ayrılma kasası | İstifa bir ay bekler, terk on gün, çekilen altı ay, çekilmiş sayılan bir yıl
+# Ayrılma kasası | İstifa bir ay bekler, terk on gün, çekilen altı ay, çekilmiş sayılan bir yıl | Görevden ayrılma ve geri dönüş
 Çekilen, yerine geleni en çok ne kadar bekler? = 1 ay
 Kaç gün gelmeyen çekilmiş sayılır? = 10 gün
 Usulüyle çekilen ne kadar dönemez? = 6 ay
 Çekilmiş sayılan ne kadar dönemez? = 1 yıl
-! 3 yıl
 @ mev-b21
-# Beş halkalı zincir | Havası temiz, riski bilir, tutanak tutar, duyurur, sayar
+# Beş halkalı zincir | Havası temiz, riski bilir, tutanak tutar, duyurur, sayar | İç kontrolün beş bileşeni
 Okulun havası: demirbaş eve gitmez = Kontrol ortamı
 En çok ne kaybolur? = Risk değerlendirmesi
 Zimmet tutanağı, çıkış imzası = Kontrol faaliyetleri
 Panodaki duyuru = Bilgi ve iletişim
 Yıl sonu sayımı = İzleme
-! Dış denetim
-# İç dış kasası | İç içeriye, dış Meclise
+# İç dış kasası | İç içeriye, dış Meclise | İç denetim ile dış denetim
 İç denetçi kime rapor verir? = Üst yönetici
 Dış denetimi kim yapar? = Sayıştay
 Dış denetim kimin adınadır? = TBMM
-! Danıştay
 @ mev-b22
-# Anayasa değişikliği kasası | İki yüz ister, üç yüz altmış kabul eder, dört yüz doğrudan yayımlar
+# Anayasa değişikliği kasası | İki yüz ister, üç yüz altmış kabul eder, dört yüz doğrudan yayımlar | Anayasa değişikliği sayıları
 Teklif = 200
 Kabul = 360
 Doğrudan yayım = 400
-! 151, 301
-# Mahkeme kasası | Anayasa Mahkemesi on beşe on iki, HSK on üç
+# Mahkeme kasası | Anayasa Mahkemesi on beşe on iki, HSK on üç | Anayasa Mahkemesi ve HSK
 Anayasa Mahkemesi kaç üye? = 15
 Görev süresi kaç yıl? = 12
 HSK kaç üye? = 13
-! 11, 17
 @ mev-b23
-# Aday kasası | Kırk yaşında, okumuş, beş yıllık, iki dönem
+# Aday kasası | Kırk yaşında, okumuş, beş yıllık, iki dönem | Cumhurbaşkanı adaylığı
 En az kaç yaş? = 40
 Öğrenim şartı ne? = Yükseköğrenim
 Bir dönem kaç yıl? = 5
 En çok kaç dönem? = 2
-! 35, 4
-# Kararname kasası | Hakka dokunmaz, kanun varsa susar, çatışırsa kanun kazanır
+# Kararname kasası | Hakka dokunmaz, kanun varsa susar, çatışırsa kanun kazanır | Cumhurbaşkanlığı kararnamesi
 Kişi haklarını düzenleyebilir mi? = Düzenleyemez
 Kanunda açıkça düzenlenen konuda? = Çıkarılamaz
 Kanunla çatışırsa? = Kanun uygulanır
-! Kararname uygulanır
 @ mev-b25
-# Analık kasası | Sekiz önce, on altı sonra, yirmi dört toplam
+# Analık kasası | Sekiz önce, on altı sonra, yirmi dört toplam | Analık izni
 Tekil doğumdan önce kaç hafta? = 8
 Doğumdan sonra kaç hafta? = 16
 Toplam kaç hafta? = 24
-! 10, 26
-# İkiz kasası | İkizde iki hafta fazla: on, on altı, yirmi altı
+# İkiz kasası | İkizde iki hafta fazla: on, on altı, yirmi altı | Çoğul doğumda analık izni
 Çoğul doğumdan önce kaç hafta? = 10
 Doğumdan sonra kaç hafta? = 16
 Toplam kaç hafta? = 26
-! 8, 24
-# Süt izni kasası | İlk altı ay üç saat, sonra yarısı
+# Süt izni kasası | İlk altı ay üç saat, sonra yarısı | Süt izni
 İlk altı ay günde kaç saat? = 3 saat
 İkinci altı ay günde kaç saat? = 1,5 saat
-! 2 saat, 1 saat
-# Yeni kanun kasası | 7578, bir Mayıs iki bin yirmi altı
+# Yeni kanun kasası | 7578, bir Mayıs iki bin yirmi altı | 7578 sayılı Kanun değişikliği
 Değişikliğin kanun numarası = 7578
 Yürürlük tarihi = 1 Mayıs 2026
-! 7528, 1 Ocak 2026
 @ mev-b26
-# Hastalık kasası | Diğeri on iki, ağırı on sekiz, iyileşmezse bir katı daha
+# Hastalık kasası | Diğeri on iki, ağırı on sekiz, iyileşmezse bir katı daha | Hastalık izni
 Kanser, verem, akıl hastalığı kaç ay? = 18 ay
 Diğer hastalıklar kaç ay? = 12 ay
 İyileşmezse ne kadar uzar? = Bir katı
-! 6 ay, Yarısı
-# Refakat kasası | Üç ay, gerekirse üç ay daha
+# Refakat kasası | Üç ay, gerekirse üç ay daha | Refakat izni
 Refakat izni kaç ay? = 3
 Kaç ay uzatılabilir? = 3
-! 6, 1, 12
-# Aylıksız izin kasası | Beş yıl çalış, iki parçada bir yıl al
+# Aylıksız izin kasası | Beş yıl çalış, iki parçada bir yıl al | Aylıksız izin
 En az kaç hizmet yılı? = 5
 En çok kaç defada? = 2
 Toplam kaç yıl? = 1
-! 10
 @ mev-b27
-# Okul turu 1: giriş katı | Kapı açık, ihtiyaç defteri, pusula, sıra, burs
+# Okul turu 1: giriş katı | Kapı açık, ihtiyaç defteri, pusula, sıra, burs | 1739'un temel ilkeleri: ilk beş
 Kapı herkese açık = Genellik ve eşitlik
 Çocuk ve toplumun ihtiyaç defteri = Ferdin ve toplumun ihtiyaçları
 Rehberlikteki pusula = Yöneltme
 İlköğretim herkesin = Eğitim hakkı
 Burs panosu = Fırsat ve imkân eşitliği
-# Okul turu 2: üst kat | Hayat boyu afişi, Atatürk köşesi, sandık, din dersi, deney tüpü
+# Okul turu 2: üst kat | Hayat boyu afişi, Atatürk köşesi, sandık, din dersi, deney tüpü | 1739'un temel ilkeleri: 6-10
 Hayat boyu kurs afişi = Süreklilik
 Atatürk köşesi = Atatürk milliyetçiliği
 Sandık var, parti afişi yok = Demokrasi eğitimi
 Din kültürü dersi = Laiklik
 Laboratuvar = Bilimsellik
-# Okul turu 3: bahçe | Takvim, voleybol, birlik masası, kütüphane otobüsü
+# Okul turu 3: bahçe | Takvim, voleybol, birlik masası, kütüphane otobüsü | 1739'un temel ilkeleri: son dört
 Kalkınma takvimi = Planlılık
 Karma voleybol = Karma eğitim
 Okul-aile birliği masası = Okul-aile iş birliği
 Sokaktaki kütüphane otobüsü = Her yerde eğitim
 @ mev-b28
-# Eğitim treni | Okul öncesi isteğe bağlı, ilköğretim, lise, en arkada üniversite
+# Eğitim treni | Okul öncesi isteğe bağlı, ilköğretim, lise, en arkada üniversite | Örgün eğitimin basamakları
 İsteğe bağlı ilk vagon = Okul öncesi
 İlkokul ve ortaokul vagonu = İlköğretim
 Lise vagonu = Ortaöğretim
 Son vagon = Yükseköğretim
-# Zorunluluk kasası | Üç dört, on iki eder, 6287 der
+# Zorunluluk kasası | Üç dört, on iki eder, 6287 der | 12 yıllık zorunlu eğitim
 Kaç yıl zorunlu? = 12
 Kanun numarası = 6287
 Başladığı yıl = 2012
-! 8, 1997
 @ mev-b29
-# Üç ayak kasası | Dünyayı bil, dersini bil, öğretmeyi bil
+# Üç ayak kasası | Dünyayı bil, dersini bil, öğretmeyi bil | Öğretmenin hazırlık alanları
 Dünyayı bil = Genel kültür
 Dersini bil = Özel alan eğitimi
 Öğretmeyi bil = Öğretmenlik meslek bilgisi
-! Pedagojik formasyon
-# Kariyer merdiveni | Öğretmen, on yıl, uzman, on yıl, başöğretmen
+# Kariyer merdiveni | Öğretmen, on yıl, uzman, on yıl, başöğretmen | Öğretmenlik kariyer basamakları
 İlk basamak = Öğretmen
 On yıl sonra = Uzman öğretmen
 Uzmanlıkta on yıl sonra = Başöğretmen
-! Müdür
 @ mev-b30
-# Devamsızlık zinciri | Okul görür, veli duyar, kaymakam keser
+# Devamsızlık zinciri | Okul görür, veli duyar, kaymakam keser | Devamsızlık takibi ve ceza
 İlk kim takip eder? = Okul
 Kime bildirir? = Veli
 Sürerse kime bildirir? = Mülki amir
 Cezayı kim verir? = Mülki amir
-! Savcı
 @ mev-b31
-# Ücretsiz kasası | Kitap, taşıma, yemek
+# Ücretsiz kasası | Kitap, taşıma, yemek | Öğrenciye ücretsiz verilenler
 Dersin malzemesi = Ders kitabı
 Uzak köyden okula = Taşımalı eğitim
 Taşınan öğrenciye öğlen = Öğle yemeği
-! Kıyafet
-# Bağış kasası | Gönülden verilir, şart koşulmaz
+# Bağış kasası | Gönülden verilir, şart koşulmaz | Okula bağış
 Bağış nasıl alınır? = Gönüllü
 Kayıt bağışa bağlanabilir mi? = Bağlanamaz
-! Zorunlu, Bağlanabilir
 @ mev-b32
-# Cevap süresi kasası | Dilekçe otuz gün, bilgi on beş iş günü
+# Cevap süresi kasası | Dilekçe otuz gün, bilgi on beş iş günü | Bilgi edinme ve dilekçede cevap süresi
 Dilekçeye cevap = 30 gün
 Bilgi edinmeye cevap = 15 iş günü
-! 15 gün, 30 iş günü
 @ mev-b36
-# Hangi kanun kasası | Dilekçe üç bin yetmiş bir, bilgi kırk dokuz seksen iki
+# Hangi kanun kasası | Dilekçe üç bin yetmiş bir, bilgi kırk dokuz seksen iki | Hangi kanun neyi düzenler?
 Dilekçe hakkı = 3071
 Bilgi edinme = 4982
 Memurun görev suçu izni = 4483
 Memurun disiplin cezası = 657
-! 5018
-# Süre kasası | Dilekçe otuz, bilgi on beş iş
+# Süre kasası | Dilekçe otuz, bilgi on beş iş | Dilekçe ve bilgi edinme süreleri
 3071'de cevap süresi = 30 gün
 4982'de cevap süresi = 15 iş günü
-! 15 gün, 60 gün
 @ mev-b37
-# Yedi yedi otuz | Savun yedi, itiraz yedi, karar otuz
+# Yedi yedi otuz | Savun yedi, itiraz yedi, karar otuz | Disiplinde savunma ve itiraz süreleri
 Savunma en az = 7 gün
 İtiraz = 7 gün
 İtiraz kararı = 30 gün
-! 10 gün, 15 gün
-# Bir altı iki | Bir ayda başla, çıkarmada altı, iki yılda biter
+# Bir altı iki | Bir ayda başla, çıkarmada altı, iki yılda biter | Disiplinde zamanaşımı
 Soruşturmaya başlama = 1 ay
 Çıkarmada soruşturmaya başlama = 6 ay
 Ceza verme yetkisi = 2 yıl
-! 3 ay, 5 yıl
-# Ceza merdiveni | Uyar, kes, durdur, çekil, çıkar
+# Ceza merdiveni | Uyar, kes, durdur, çekil, çıkar | Göreve gelmemenin cezaları
 Geç gelme = Uyarma
 1-2 gün = Aylıktan kesme
 3-9 gün kesintisiz = Kademe durdurma
 10 gün kesintisiz = Çekilmiş sayılır
 Yılda toplam 20 gün = Çıkarma
 @ mev-b38
-# Harita kasası | Kişi on yedi, sosyal kırk bir, siyasi altmış altı
+# Harita kasası | Kişi on yedi, sosyal kırk bir, siyasi altmış altı | Hak gruplarının Anayasa'daki yeri
 Kişinin hakları kaçıncı maddede başlar? = 17
 Sosyal haklar kaçıncı maddede başlar? = 41
 Siyasi haklar kaçıncı maddede başlar? = 66
-! 12, 53
-# Gözaltı kasası | Tek kişi kırk sekiz saat, topluca dört gün
+# Gözaltı kasası | Tek kişi kırk sekiz saat, topluca dört gün | Gözaltı süreleri
 Gözaltı en çok = 48 saat
 Toplu suçta en çok = 4 gün
-! 24 saat, 7 gün
-# İzinsiz sansürsüz | Dernek izin almaz, basın sansür tanımaz
+# İzinsiz sansürsüz | Dernek izin almaz, basın sansür tanımaz | Dernek ve basın hürriyeti
 Önceden izin almadan kurulur (md. 33) = Dernek
 Sansür edilemez (md. 28) = Basın
-! Siyasi parti, Üniversite
 @ mev-b39
-# Kamulaştırma kasası | Peşin öde, beş yıl taksit, küçük çiftçi yine peşin
+# Kamulaştırma kasası | Peşin öde, beş yıl taksit, küçük çiftçi yine peşin | Kamulaştırma
 Kural nedir? = Peşin
 Taksit en çok kaç yıl? = 5 yıl
 Küçük çiftçiye nasıl ödenir? = Peşin
-! 10 yıl, Taksitle
-# Memur hakkı kasası | Sözleşme var, grev yok
+# Memur hakkı kasası | Sözleşme var, grev yok | Memurun toplu sözleşme ve grev hakkı
 Memurun toplu sözleşme hakkı = Var
 Memurun grev hakkı = Yok
-! Bakana bağlı, İzinle
-# Kasa maddesi | Altmış beş, para varsa
+# Kasa maddesi | Altmış beş, para varsa | Sosyal görevlerin sınırı
 Sosyal görevlerin sınırı hangi madde? = 65
 Ölçüsü ne? = Mali kaynaklar
-! 41, Nüfus
 @ mev-b40
-# Sandık kasası | Er, öğrenci, hükümlü oy veremez; taksirli verir
+# Sandık kasası | Er, öğrenci, hükümlü oy veremez; taksirli verir | Kimler oy kullanamaz?
 Silah altındaki er = Oy kullanamaz
 Askerî öğrenci = Oy kullanamaz
 Kasıtlı suçtan hükümlü = Oy kullanamaz
 Taksirli suçtan hükümlü = Oy kullanır
-! 25 yaşında kullanır, İzinle kullanır
-# Parti kapatma kasası | Başsavcı açar, Anayasa Mahkemesi üçte ikiyle kapatır
+# Parti kapatma kasası | Başsavcı açar, Anayasa Mahkemesi üçte ikiyle kapatır | Siyasi partilerin kapatılması
 Davayı kim açar? = Yargıtay Cumhuriyet Başsavcısı
 Kim karar verir? = Anayasa Mahkemesi
 Hangi çoğunlukla? = Üçte iki
-! TBMM, Salt çoğunluk
-# Seçim kanunu kasası | Yeni kural bir yıl bekler
+# Seçim kanunu kasası | Yeni kural bir yıl bekler | Seçim kanunu değişikliği
 Seçim kanunu değişikliği ne kadar uygulanmaz? = Bir yıl
-! Altı ay, İki yıl, Üç ay
 @ mev-b41
-# Olağanüstü hâl kasası | Altı ay ilan, dört ay uzatma, üç ayda onay
+# Olağanüstü hâl kasası | Altı ay ilan, dört ay uzatma, üç ayda onay | Olağanüstü hâl süreleri
 İlk ilan en çok kaç ay? = 6 ay
 Her uzatma en çok kaç ay? = 4 ay
 Kararname kaç ayda onaylanır? = 3 ay
-! 1 ay, 12 ay
-# Anayasa Mahkemesi süreleri | Altmış günde aç, beş ayda bitir, on yıl sus, bir yıl ertele
+# Anayasa Mahkemesi süreleri | Altmış günde aç, beş ayda bitir, on yıl sus, bir yıl ertele | Anayasa Mahkemesi süreleri
 İptal davası = 60 gün
 İtirazda karar = 5 ay
 Reddedilen kurala yeni itiraz = 10 yıl
 İptalin ertelenmesi en çok = 1 yıl
-! 30 gün
-# Soruşturma kasası | Yarıyla iste, beşte üçle aç, üçte ikiyle Yüce Divana
+# Soruşturma kasası | Yarıyla iste, beşte üçle aç, üçte ikiyle Yüce Divana | Cumhurbaşkanı hakkında soruşturma
 Önerge = Salt çoğunluk
 Soruşturma açma = Beşte üç
 Yüce Divana sevk = Üçte iki
-! Dörtte üç
 @ mev-b42
-# Emir kasası | Bildir, yazılıysa yap, suçsa asla
+# Emir kasası | Bildir, yazılıysa yap, suçsa asla | Kanunsuz emir
 Kanuna aykırı emir gelince ilk iş = Amire bildir
 Amir yazıyla yenilerse = Yerine getir
 Emrin konusu suçsa = Asla yapma
-! Valiye şikâyet et
-# Tazminat kasası | Dava kuruma, rücu memura
+# Tazminat kasası | Dava kuruma, rücu memura | Zarar ve rücu
 Zarar gören kime dava açar? = Kurum
 Ödeyen kurum kime döner? = Memur
-! Vali, Savcı
-# Saat kasası | Haftada kırk, merkezde Cumhurbaşkanı, ilde vali
+# Saat kasası | Haftada kırk, merkezde Cumhurbaşkanı, ilde vali | Çalışma saatleri
 Haftalık çalışma süresi = 40 saat
 Merkezde günlük saati kim belirler? = Cumhurbaşkanı
 İlde kim belirler? = Vali
-! 45 saat, Kaymakam
 @ maa-b1
-# Hedef kasası | Bilgisi olan yetkin, ahlakı olan erdemli
+# Hedef kasası | Bilgisi olan yetkin, ahlakı olan erdemli | Yetkin ve erdemli insan
 Bilgi ve becerisi olan = Yetkin
 Ruhsal olgunluğu olan = Erdemli
-! Üretken, Girişimci
-# Beş kefeli terazi | Ekmek ile anlam, akıl ile duygu, istek ile vicdan, ben ile biz, bugün ile burası
+# Beş kefeli terazi | Ekmek ile anlam, akıl ile duygu, istek ile vicdan, ben ile biz, bugün ile burası | Modeldeki beş denge
 Ekmek ile anlam = Madde-mana
 Akıl ile duygu = Akıl-duygu
 İstek ile vicdan = Nefis-vicdan
 Ben ile biz = İnsan-toplum
 Bugün ile burası = Zaman-mekân
-# Üç selim kasası | Aklı, kalbi, zevki sağlam
+# Üç selim kasası | Aklı, kalbi, zevki sağlam | Aklıselim, kalbiselim, zevkiselim
 Sağlam akıl = Aklıselim
 Sağlam kalp = Kalbiselim
 Sağlam zevk = Zevkiselim
-! Ruhuselim
-# Başlangıç kasası | Yeni program, yeni başlayan sınıfa: bir, beş, dokuz
+# Başlangıç kasası | Yeni program, yeni başlayan sınıfa: bir, beş, dokuz | Modelin başladığı sınıflar
 İlkokulda hangi sınıf? = 1
 Ortaokulda hangi sınıf? = 5
 Lisede hangi sınıf? = 9
-! 2, 6
 @ maa-b2
-# Üç kirişli çatı | Say, üstlen, hakkını ver; altında yirmi değer
+# Üç kirişli çatı | Say, üstlen, hakkını ver; altında yirmi değer | Çatı değerler
 Say = Saygı
 Üstlen = Sorumluluk
 Hakkını ver = Adalet
 Toplam değer sayısı = 20
-! Merhamet, 17
-# Su kabı kasası | Kediye su ver, değer görünsün, erdem büyüsün, toplum huzur bulsun
+# Su kabı kasası | Kediye su ver, değer görünsün, erdem büyüsün, toplum huzur bulsun | Eylem, değer, erdem ilişkisi
 Kediye su vermek = Eylem
 Eylemin gösterdiği = Değer
 Değerin insanı taşıdığı yer = Erdem
 Erdemli insanın kurduğu = Huzurlu toplum
 @ maa-b3
-# Üç katlı bina | Zeminde temel, ortada yirmi oda, çatıda üç oda
+# Üç katlı bina | Zeminde temel, ortada yirmi oda, çatıda üç oda | Kavramsal becerilerin üç düzeyi
 Zemin kat: say, oku, yaz = Temel beceriler
 Orta kattaki yirmi oda = Bütünleşik beceriler
 Çatı katı = Üst düzey düşünme
-! Eğilimler
-# Çatı katı kasası | Karar ver, sorunu çöz, eleştir
+# Çatı katı kasası | Karar ver, sorunu çöz, eleştir | Üst düzey düşünme becerileri
 Birinci oda = Karar verme
 İkinci oda = Problem çözme
 Üçüncü oda = Eleştirel düşünme
-! Yaratıcılık
-# Üç yol kasası | Örnekten kurala, kuraldan örneğe, benzerden benzere
+# Üç yol kasası | Örnekten kurala, kuraldan örneğe, benzerden benzere | Akıl yürütme yolları
 Örnekten kurala = Tümevarım
 Kuraldan örneğe = Tümdengelim
 Benzerden benzere = Analoji
-! Sentez
 @ maa-b4
-# Öz sosyal ortak | Önce ben, sonra biz, en son ortak
+# Öz sosyal ortak | Önce ben, sonra biz, en son ortak | Sosyal-duygusal becerilerin üç grubu
 SDB1 = Öz (benlik) becerileri
 SDB2 = Sosyal yaşam becerileri
 SDB3 = Ortak beceriler
-! Alan becerileri
-# Ben odası | Kendimi tanırım, ayarlarım, aynaya bakarım
+# Ben odası | Kendimi tanırım, ayarlarım, aynaya bakarım | SDB1: Öz (benlik) becerileri
 Kendimi tanırım = Öz farkındalık
 Kendimi ayarlarım = Öz düzenleme
 Aynaya bakarım = Öz yansıtma
-! Öz güven
-# Biz ve ortak odası | Konuş, birlikte yap, anla; uy, esne, sorumlu karar ver
+# Biz ve ortak odası | Konuş, birlikte yap, anla; uy, esne, sorumlu karar ver | SDB2 ve SDB3 becerileri
 Konuşmak hangi grupta? = SDB2
 Birlikte iş yapmak hangi grupta? = SDB2
 Uyum ve esneklik hangi grupta? = SDB3
 Sorumlu karar verme hangi grupta? = SDB3
-! SDB1, KB3
-# Programlar arası kasası | Sosyal, değer, okur; üstüne sistem
+# Programlar arası kasası | Sosyal, değer, okur; üstüne sistem | Programlar arası bileşenler
 SDB = Sosyal-duygusal öğrenme
 D = Değerler
 OB = Okuryazarlık
 Üstüne eklenen = Sistem düşüncesi
 @ maa-b5
-# Vana projesi 1 | Bil, tıkla, öde, bak, kültürlen
+# Vana projesi 1 | Bil, tıkla, öde, bak, kültürlen | Okuryazarlık becerileri: OB1-OB5
 Bil = Bilgi
 Tıkla = Dijital
 Öde = Finansal
 Bak = Görsel
 Kültürlen = Kültür
-! Medya
-# Vana projesi 2 | Oy ver, say, koru, çiz
+# Vana projesi 2 | Oy ver, say, koru, çiz | Okuryazarlık becerileri: OB6-OB9
 Oy ver = Vatandaşlık
 Say = Veri
 Koru = Sürdürülebilirlik
 Çiz = Sanat
-! Sağlık
-# Üç basamak kasası | Fark et, ölç, kendin harekete geç
+# Üç basamak kasası | Fark et, ölç, kendin harekete geç | Okuryazarlığın üç basamağı
 Sorunu fark et = Farkındalık
 Sayaçları ölç = İşlevsellik
 Söylemeden vanaya bak = Eylemsellik
-! Yansıtma
 @ maa-b6
-# Dört kapı kasası | Ne bilmeli, ne biliyor, köprüyü kur, uygula
+# Dört kapı kasası | Ne bilmeli, ne biliyor, köprüyü kur, uygula | Öğrenme-öğretme yaşantılarının dört öğesi
 Ne bilmesi gerekir? = Temel kabuller
 Ne biliyor? = Ön değerlendirme
 Günlük hayata bağla = Köprü kurma
 Beş odaya gir = Uygulamalar
-# Beş oda kasası | Çanta, senaryo, maket, soru, takım
+# Beş oda kasası | Çanta, senaryo, maket, soru, takım | Öğretme yaklaşımları
 Deprem çantası hazırla = Yaşantı temelli
 Toplanma noktasını sen seç = Bağlam temelli
 Maket yap = Proje temelli
 Neden yıkılmadı? = Sorgulamaya dayalı
 Rollü takım = İş birlikli
 @ maa-b7
-# Dört bilgi kasası | Dersin bilgisi, köprü bilgi, üretilen bilgi, yapılan bilgi
+# Dört bilgi kasası | Dersin bilgisi, köprü bilgi, üretilen bilgi, yapılan bilgi | Bilgi türleri
 Dersin kendi bilgisi = Disipline özgü
 Dersleri bağlayan = Disiplinler arası
 Nasıl üretildiğinin bilgisi = Epistemik
 Nasıl yapılacağının bilgisi = İşlemsel
-# Yedi oda kasası | Neden, neye, ne, nasıl anlarım, nasıl yaşarım, kime göre, nasıl gitti
+# Yedi oda kasası | Neden, neye, ne, nasıl anlarım, nasıl yaşarım, kime göre, nasıl gitti | Öğretim programının yedi bölümü
 1. oda: neden? = Amaç
 2. oda: neye ulaşacak? = Öğrenme çıktıları
 3. oda: ne? = İçerik
@@ -592,11 +504,10 @@ Nasıl yapılacağının bilgisi = İşlemsel
 6. oda: kime göre? = Farklılaştırma
 7. oda: nasıl gitti? = Öğretmen yansıtmaları
 @ maa-b9
-# Hamsi dersi kasası | Hamsiye zümre karar verir, süresi yıllık planda durur
+# Hamsi dersi kasası | Hamsiye zümre karar verir, süresi yıllık planda durur | Okul temelli planlama
 Okul temelli planlamaya kim karar verir? = Zümre
 Süresi nerede yazılır? = Yıllık plan
-! Müdür, Günlük plan
-# Sahil temizliği kasası | Oku, oyna, koş, iyileş, yardım et, koru, kurtar
+# Sahil temizliği kasası | Oku, oyna, koş, iyileş, yardım et, koru, kurtar | Toplum hizmeti alanları
 Oku = Eğitim
 Oyna = Kültür
 Koş = Spor
@@ -605,221 +516,194 @@ Yardım et = Sosyal hizmet
 Koru = Çevre koruma
 Kurtar = Afet ve acil durum
 @ maa-b10
-# On plaket: ilk beş | Kerem kopyayı reddetti, Zeynep konuştu, Ali fidan sattı, Selin süsledi, Efe söz tuttu
+# On plaket: ilk beş | Kerem kopyayı reddetti, Zeynep konuştu, Ali fidan sattı, Selin süsledi, Efe söz tuttu | Öğrenci profili: ilk beş özellik
 Kerem kopyayı reddetti = Ahlaklı
 Zeynep münazarada konuştu = Bilge
 Ali fidan sattı = Cesaretli
 Selin panoyu süsledi = Estetik
 Efe sözünü tuttu = İradeli
-! Yaratıcı
-# On plaket: son beş | Ece affetti, Can koştu, Defne sordu, Mert üretti, Ayşe sahip çıktı
+# On plaket: son beş | Ece affetti, Can koştu, Defne sordu, Mert üretti, Ayşe sahip çıktı | Öğrenci profili: son beş özellik
 Ece affetti = Merhametli
 Can spor yaptı = Sağlıklı
 Defne su sorununu çözdü = Sorgulayıcı
 Mert robotu buldu = Üretken
 Ayşe Türkçeye sahip çıktı = Vatansever
-! Girişimci
-# Plaketin arkası | Ruh beden, bilgi bilgelik, dün yarın, ahlak estetik
+# Plaketin arkası | Ruh beden, bilgi bilgelik, dün yarın, ahlak estetik | Profilin bütünlükleri
 Ruh ile beden bir = Ontolojik bütünlük
 Bilgi bilgeliğe döner = Epistemolojik bütünlük
 Dünden yarına = Zamansal bütünlük
 Ahlak ve estetik = Aksiyolojik olgunluk
-! Aksiyolojik bütünlük
 @ maa-b11
-# Eğilim sayıları | Altı ben, beş biz, on akıl
+# Eğilim sayıları | Altı ben, beş biz, on akıl | Eğilimlerin sayıları
 Benlik kaç tane? = 6
 Sosyal kaç tane? = 5
 Entelektüel kaç tane? = 10
 Toplam? = 21
-! 20
-# Bekçi Ali kasası | Meraklı Bekçi Ali, Öğlen Öğretmene Seslendi
+# Bekçi Ali kasası | Meraklı Bekçi Ali, Öğlen Öğretmene Seslendi | Benlik eğilimleri
 Meraklı = Merak
 Bekçi = Bağımsızlık
 Ali = Azim ve kararlılık
 Öğlen = Öz yeterlilik
 Öğretmene = Öz güven
 Seslendi = Seçicilik
-! Empati
-# Elif kasası | Elif Sokakta Gülerek Güven içinde Oynar
+# Elif kasası | Elif Sokakta Gülerek Güven içinde Oynar | Sosyal eğilimler
 Elif = Empati
 Sokakta = Sorumluluk
 Gülerek = Girişkenlik
 Güven içinde = Güven
 Oynar = Oyunseverlik
-! Merak
-# Kâğıt gemi 1 | Murat Okulda Yeni Gemi Ararken
+# Kâğıt gemi 1 | Murat Okulda Yeni Gemi Ararken | Entelektüel eğilimler: ilk beş
 Murat = Muhakeme
 Okulda = Odaklanma
 Yeni = Yaratıcılık
 Gemi = Gerçeği arama
 Ararken = Açık fikirlilik
-! Azim
-# Kâğıt gemi 2 | Ayşe Sessizce Soru Şıklarını Eledi
+# Kâğıt gemi 2 | Ayşe Sessizce Soru Şıklarını Eledi | Entelektüel eğilimler: son beş
 Ayşe = Analitiklik
 Sessizce = Sistematiklik
 Soru = Soru sorma
 Şıklarını = Şüphe duyma
 Eledi = Eleştirel bakma
-! Seçicilik
 @ maa-b12
-# İki yol kasası | Hızlıya zengin, zorlanana destek
+# İki yol kasası | Hızlıya zengin, zorlanana destek | Zenginleştirme ve destekleme
 İleride olan Defne = Zenginleştirme
 Zorlanan Can = Destekleme
-! Yöneltme, Eleme
-# Dört soru kasası | Ne, nasıl, neyle gösteriyor, nerede
+# Dört soru kasası | Ne, nasıl, neyle gösteriyor, nerede | Farklılaştırmanın dört öğesi
 Ne öğreniyor? = İçerik
 Nasıl öğreniyor? = Süreç
 Öğrendiğini nasıl gösteriyor? = Ürün
 Nerede öğreniyor? = Ortam
 @ maa-b13
-# Altın kural kasası | Her üniteye en az bir görev
+# Altın kural kasası | Her üniteye en az bir görev | Performans görevi kuralı
 Her ünitede en az kaç performans görevi? = 1
-! 2, 3, 0
-# Değerlendirme kasası | Geliştirir, yolda bakar, durağa bakar, sona bakar, her yönden bakar
+# Değerlendirme kasası | Geliştirir, yolda bakar, durağa bakar, sona bakar, her yönden bakar | Ölçme ve değerlendirmenin özellikleri
 Amacı ne? = Geliştirici
 Yolda bakar = Süreç temelli
 Durağa bakar = Durum temelli
 Sona bakar = Sonuç temelli
 Her yönden bakar = Çok boyutlu
 @ maa-b14
-# Beş soru kasası | Kim, ne, nasıl yazılır, nasıl öğretilir, nasıl anlaşılır
+# Beş soru kasası | Kim, ne, nasıl yazılır, nasıl öğretilir, nasıl anlaşılır | Modelin beş temel sorusu
 Kim? = Öğrenci profili
 Ne? = Beceri, eğilim, değer
 Nasıl yazılır? = Bilgi + beceri
 Nasıl öğretilir? = Öğrenme yaşantıları
 Nasıl anlaşılır? = Öğrenme kanıtları
-# İki kutu kasası | Çıktıya KB ve E, içe sinene SDB, D, OB
+# İki kutu kasası | Çıktıya KB ve E, içe sinene SDB, D, OB | Çıktı ve nüfuz bileşenleri
 Kavramsal beceriler (KB) = Çıktı kutusu
 Eğilimler (E) = Çıktı kutusu
 Sosyal-duygusal (SDB) = Nüfuz kutusu
 Değerler (D) = Nüfuz kutusu
 Okuryazarlık (OB) = Nüfuz kutusu
-! İkisi de, Hiçbiri
 @ maa-b15
-# Kutu sayıları kasası | Eğilim yirmi bir, değer yirmi, profil on
+# Kutu sayıları kasası | Eğilim yirmi bir, değer yirmi, profil on | Eğilim, değer ve profil sayıları
 Eğilim kaç tane? = 21
 Değer kaç tane? = 20
 Profil özelliği kaç tane? = 10
-! 9, 17
-# Üç adresli kasa | Muhakeme düşünür, sorumluluk üstlenir, esneklik eğilir
+# Üç adresli kasa | Muhakeme düşünür, sorumluluk üstlenir, esneklik eğilir | Birden çok listede geçen kavramlar
 Beceri, eğilim ve alan becerisi = Muhakeme
 Değer, eğilim ve SDB = Sorumluluk
 SDB, farklılaştırma ve profil = Esneklik
-! Yaratıcılık
 @ ink-b1
-# Telgrafçının sırası | Havza miting der, Amasya karar der, Erzurum sivil toplanır, Sivas birleştirir
+# Telgrafçının sırası | Havza miting der, Amasya karar der, Erzurum sivil toplanır, Sivas birleştirir | Genelge ve kongrelerin sırası
 Miting çağrısı = Havza
 Milletin azim ve kararı = Amasya
 Sivil kıyafetli kongre = Erzurum
 Cemiyetler birleşti = Sivas
-# Manda kasası | Erzurum ilk ret, Sivas kesin ret
+# Manda kasası | Erzurum ilk ret, Sivas kesin ret | Manda ve himayenin reddi
 Manda ilk kez nerede reddedildi? = Erzurum
 Kesin olarak nerede reddedildi? = Sivas
-! Amasya, Havza
-# Gazete kasası | Sivas'ta irade, Ankara'da hâkimiyet
+# Gazete kasası | Sivas'ta irade, Ankara'da hâkimiyet | Millî Mücadele gazeteleri
 Sivas'ta çıkan gazete = İrade-i Millîye
 Ankara'da çıkan gazete = Hâkimiyet-i Millîye
-! Minber, Takvim-i Vekayi
-# Tanınma kasası | Salih Paşa Amasya'ya gelir, İstanbul tanır
+# Tanınma kasası | Salih Paşa Amasya'ya gelir, İstanbul tanır | Amasya Görüşmeleri
 İstanbul, Temsil Heyetini nerede tanıdı? = Amasya Görüşmeleri
 İstanbul adına kim geldi? = Salih Paşa
-! Sivas Kongresi, Damat Ferit
-# Misak-ı Millî kasası | Araplara, üç şehre, Batı Trakya'ya sorulsun
+# Misak-ı Millî kasası | Araplara, üç şehre, Batı Trakya'ya sorulsun | Misak-ı Millî'de halkoyu
 Güneyde halkoyu = Arap toprakları
 Doğuda halkoyu = Kars-Ardahan-Batum
 Batıda halkoyu = Batı Trakya
-! Musul
 @ ink-b2
-# Üç güç tek elde | Yasar, yürütür, yargılar; ülkeyi kurar
+# Üç güç tek elde | Yasar, yürütür, yargılar; ülkeyi kurar | I. TBMM'nin özellikleri
 Üç gücün tek elde olması = Güçler birliği
 Bakanları Meclisin seçmesi = Meclis hükümeti
 Anayasa yapan Meclis = Kurucu meclis
-! Güçler ayrılığı
-# Ayaklanma kasası | İstanbul kışkırtır, azınlık kalkar, düzensiz birlik direnir
+# Ayaklanma kasası | İstanbul kışkırtır, azınlık kalkar, düzensiz birlik direnir | Ayaklanmaların çıkaranları
 Halifeyi öne süren = İstanbul Hükûmeti
 İtilaf desteğiyle kalkan = Azınlıklar
 Çerkez Ethem = Kuva-yı Millîye
-! Temsil Heyeti
-# Önlem kasası | Hainliğe kanun, kanuna mahkeme, fetvaya fetva
+# Önlem kasası | Hainliğe kanun, kanuna mahkeme, fetvaya fetva | Ayaklanmalara karşı önlemler
 Hainliğe karşı kanun = Hıyanet-i Vataniye
 Kanunu uygulayan = İstiklal Mahkemeleri
 İstanbul'un fetvasına karşı = Karşı fetva
-! Tekalif-i Millîye
-# Sevr kasası | İstanbul imzalar, Şûra kabul eder, Meclis yok, kâğıtta kalır
+# Sevr kasası | İstanbul imzalar, Şûra kabul eder, Meclis yok, kâğıtta kalır | Sevr Antlaşması
 İmzalayan = İstanbul Hükûmeti
 Kabul eden = Saltanat Şûrası
 Onaylaması gereken ama kapalı olan = Mebusan Meclisi
 Sonuç = Uygulanmadı
 @ ink-b3
-# Davetiye kasası | Önce davetiye, sonra adres, sonra ad, sonra halife
+# Davetiye kasası | Önce davetiye, sonra adres, sonra ad, sonra halife | Saltanattan halifeliğin kaldırılmasına
 İki davetiye gelince kalktı (1922) = Saltanat
 Adres değişti (13 Ekim 1923) = Ankara başkent
 Ad kondu (29 Ekim 1923) = Cumhuriyet
 En son kalktı (3 Mart 1924) = Halifelik
-# Dört telgraf kasası | Halife gitti, vakıf ayrıldı, okul birleşti, ordu çekildi
+# Dört telgraf kasası | Halife gitti, vakıf ayrıldı, okul birleşti, ordu çekildi | 3 Mart 1924 kanunları
 Halife gitti = Halifeliğin kaldırılması
 Vakıf ve diyanet ayrıldı = Şer'iye ve Evkaf
 Okullar tek çatıya girdi = Tevhid-i Tedrisat
 Ordu siyasetten çekildi = Erkân-ı Harbiye
-# Nazlı'nın oyları | Otuzda belediye, otuz üçte muhtar, otuz dörtte vekil
+# Nazlı'nın oyları | Otuzda belediye, otuz üçte muhtar, otuz dörtte vekil | Kadınların siyasi hakları
 Belediye = 1930
 Muhtarlık = 1933
 Milletvekilliği = 1934
-! 1935, 1924
 @ ink-b4
-# Nazlı'nın öğretmenlik yolu | Kongre, tek çatı, yeni harf, akşam dersi, üniversite
+# Nazlı'nın öğretmenlik yolu | Kongre, tek çatı, yeni harf, akşam dersi, üniversite | Eğitim inkılapları
 Cephe dururken öğretmen kongresi = 1921
 Okullar tek çatıda = 1924
 Köy kahvesinde yeni harfler = 1928
 Fadime Nine akşam dersinde = 1929
 Darülfünun üniversite olur = 1933
-# Aşar'dan fabrikaya | Aşar kalkar, Türk gemisi yanaşır, sanayi teşvik görür, Sümer açılır, Eti gelir
+# Aşar'dan fabrikaya | Aşar kalkar, Türk gemisi yanaşır, sanayi teşvik görür, Sümer açılır, Eti gelir | Ekonomi alanındaki adımlar
 Aşar kalktı = 1925
 Kıyıda Türk gemisi = 1926
 Teşvik-i Sanayi = 1927
 Sümerbank = 1933
 Etibank = 1935
-# Kurum yılları | Otuz bir tarih, otuz iki dil, otuz üç üniversite
+# Kurum yılları | Otuz bir tarih, otuz iki dil, otuz üç üniversite | Kültür kurumları
 Türk Tarih Kurumu = 1931
 Türk Dil Kurumu = 1932
 İstanbul Üniversitesi = 1933
-! 1928, 1935
 @ ink-b5
-# Dört bayraklı raf | İki İsviçre, bir İtalya, bir Almanya
+# Dört bayraklı raf | İki İsviçre, bir İtalya, bir Almanya | Kanunların alındığı ülkeler
 Medeni Kanun = İsviçre
 Borçlar Kanunu = İsviçre
 Ceza Kanunu = İtalya
 Ticaret Kanunu = Almanya
-! Fransa
-# 1925 sonbaharı | Başa şapka, tekkeye kilit, duvara takvim
+# 1925 sonbaharı | Başa şapka, tekkeye kilit, duvara takvim | 1925'in toplumsal inkılapları
 25 Kasım = Şapka
 30 Kasım = Tekke ve zaviyeler
 26 Aralık = Takvim ve saat
-! Soyadı
-# 1934 sonbaharı | Kapıya soyadı, Meclisten Atatürk, efendi gider
+# 1934 sonbaharı | Kapıya soyadı, Meclisten Atatürk, efendi gider | 1934'ün toplumsal inkılapları
 21 Haziran = Soyadı Kanunu
 24 Kasım = Atatürk soyadı
 26 Kasım = Lakap ve unvanlar
-! Şapka
 @ ink-b6
-# Altı hatıra kasası | Toplar atılır, gemi yanaşır, efendi düşer, fabrika çalışır, üç Mart gelir, bekçi bekler
+# Altı hatıra kasası | Toplar atılır, gemi yanaşır, efendi düşer, fabrika çalışır, üç Mart gelir, bekçi bekler | Altı ilke ve örnekleri
 Topların atıldığı 29 Ekim gecesi = Cumhuriyetçilik
 Kıyıda yalnız Türk gemisi = Milliyetçilik
 Kapıdan düşen "efendi" = Halkçılık
 Devletin dokuma fabrikası = Devletçilik
 3 Mart'ın kanunları = Laiklik
 Hepsini koruyan bekçi = İnkılapçılık
-# Üç tarih kasası | Yirmi yedi tüzük, otuz bir program, otuz yedi anayasa
+# Üç tarih kasası | Yirmi yedi tüzük, otuz bir program, otuz yedi anayasa | İlkelerin tüzüğe ve anayasaya girişi
 Tüzükte = 1927
 Programda altı ok = 1931
 Anayasada = 1937
-! 1924, 1934
-# Çeldirici kasası | Kabotaj millet, aşar halk
+# Çeldirici kasası | Kabotaj millet, aşar halk | Karıştırılan ilkeler
 Kabotaj Kanunu = Milliyetçilik
 Aşarın kaldırılması = Halkçılık
-! Devletçilik, Laiklik
 @ ink-b7
-# Okul sırası | Mahalle, Şemsi, Mülkiye, Askerî, Manastır, Harbiye, Akademi
+# Okul sırası | Mahalle, Şemsi, Mülkiye, Askerî, Manastır, Harbiye, Akademi | Mustafa Kemal'in okulları
 1. okul = Mahalle Mektebi
 2. okul = Şemsi Efendi
 3. okul = Mülkiye Rüştiyesi
@@ -827,167 +711,144 @@ Aşarın kaldırılması = Halkçılık
 5. okul = Manastır İdadisi
 6. okul = Harp Okulu
 7. okul = Harp Akademisi
-# Şam kasası | İlk görev Şam, ilk cemiyet Vatan ve Hürriyet
+# Şam kasası | İlk görev Şam, ilk cemiyet Vatan ve Hürriyet | Mustafa Kemal'in ilk görevi
 İlk görev yeri = Şam
 Hangi orduda? = 5. Ordu
 Kurduğu cemiyet = Vatan ve Hürriyet
-! Selanik, İttihat ve Terakki
-# Dört akım kasası | Herkes eşit, ümmet birlik, Türk birlik, Batı'nın bilimi
+# Dört akım kasası | Herkes eşit, ümmet birlik, Türk birlik, Batı'nın bilimi | Dört fikir akımı
 Herkes eşit sayılacak = Osmanlıcılık
 Müslümanlar halifede birleşecek = İslamcılık
 Türkler millî bilinçle birleşecek = Türkçülük
 Batı'nın bilimi alınacak = Batıcılık
-# Dört komşu kasası | Bulgar, Yunan, Sırp, Karadağ; Romanya ikincide gelir
+# Dört komşu kasası | Bulgar, Yunan, Sırp, Karadağ; Romanya ikincide gelir | Balkan Savaşları
 I. Balkan'da Osmanlı'ya karşı kaç devlet? = 4
 Yalnız II. Balkan'da olan = Romanya
 II. Balkan'da Romanya kime karşı? = Bulgaristan
-! 5, Karadağ
-# Uşi kasası | Trablus gider, adalar emanet
+# Uşi kasası | Trablus gider, adalar emanet | Uşi Antlaşması
 İtalya'ya giden yer = Trablusgarp
 Geçici olarak İtalya'da kalan = On İki Ada
-! Girit, Mısır
 @ ink-b8
-# Üç renk iğne | İki kırmızı saldırır, üç sarı yardıma koşar, mavi savunur
+# Üç renk iğne | İki kırmızı saldırır, üç sarı yardıma koşar, mavi savunur | I. Dünya Savaşı cephe türleri
 Kafkas = Taarruz
 Kanal = Taarruz
 Galiçya = Yardım
 Makedonya = Yardım
 Çanakkale = Savunma
-# Mustafa Kemal'in iğneleri | Çanakkale'de durdu, Kafkas'ta aldı, Suriye'de bitirdi
+# Mustafa Kemal'in iğneleri | Çanakkale'de durdu, Kafkas'ta aldı, Suriye'de bitirdi | Mustafa Kemal'in savaştığı cepheler
 Çanakkale = Orada savaştı
 Kafkas = Orada savaştı
 Suriye-Filistin = Orada savaştı
 Kanal = Orada değildi
 Irak = Orada değildi
-! Belli değil
-# Mondros kasası | Yedi her yer, yirmi dört altı vilayet
+# Mondros kasası | Yedi her yer, yirmi dört altı vilayet | Mondros'un 7. ve 24. maddeleri
 İtilaf istediği yeri işgal eder = Madde 7
 Altı vilayet karışırsa işgal = Madde 24
-! Madde 1, Madde 10
-# Yavuz ile Midilli | Goben Yavuz oldu, Breslav Midilli
+# Yavuz ile Midilli | Goben Yavuz oldu, Breslav Midilli | Osmanlı'nın savaşa girişi
 Goben'in yeni adı = Yavuz
 Breslav'ın yeni adı = Midilli
 Rusya'nın çekildiği antlaşma = Brest-Litovsk
-! Hamidiye, Mondros
 @ ink-b9
-# Beş telgraf | Anayasa, davet, Afgan, marş, Moskova
+# Beş telgraf | Anayasa, davet, Afgan, marş, Moskova | Sakarya öncesi gelişmeler
 İlk anayasa = Teşkilat-ı Esasiye
 Davet nereye? = Londra Konferansı
 Doğudaki dostluk = Afganistan
 Mehmet Akif'in yazdığı = İstiklal Marşı
 Ruslarla antlaşma = Moskova Antlaşması
-# Taviz kasası | Batum Gürcü'ye, Hatay dışarıda, Musul Irak'a
+# Taviz kasası | Batum Gürcü'ye, Hatay dışarıda, Musul Irak'a | Misak-ı Millî'den verilen tavizler
 Gürcistan'a kalan = Batum
 1939'da dönen = Hatay
 Irak'a kalan = Musul
-! Kars
-# Unvan kasası | Gazi yirmi bir, Kahraman yetmiş üç, Şanlı seksen dört
+# Unvan kasası | Gazi yirmi bir, Kahraman yetmiş üç, Şanlı seksen dört | Şehirlerin unvan yılları
 Gaziantep = 1921
 Kahramanmaraş = 1973
 Şanlıurfa = 1984
-! 1925
-# Kurşunsuz kasa | Mudanya'da kurşun yok: İstanbul, Boğazlar, Trakya
+# Kurşunsuz kasa | Mudanya'da kurşun yok: İstanbul, Boğazlar, Trakya | Mudanya'da savaşsız kurtarılanlar
 Şehir = İstanbul
 Su yolu = Boğazlar
 Avrupa yakası = Doğu Trakya
-! Batı Trakya
 @ ink-b10
-# Ankara'nın üç kâğıdı | Yirmi bir Fransa, yirmi altı Irak, otuz Yunan
+# Ankara'nın üç kâğıdı | Yirmi bir Fransa, yirmi altı Irak, otuz Yunan | Üç Ankara Antlaşması
 1921 Ankara = Fransa ile güney sınırı
 1926 Ankara = Musul Irak'a kaldı
 1930 Ankara = Yunanistan ile dostluk
-! Hatay anavatana
-# İki barış halkası | Balkan'da Yunan, Yugoslav, Romen; doğuda İran, Irak, Afgan
+# İki barış halkası | Balkan'da Yunan, Yugoslav, Romen; doğuda İran, Irak, Afgan | Balkan Antantı ve Sadabat Paktı
 Yunanistan, Yugoslavya, Romanya = Balkan Antantı
 İran, Irak, Afganistan = Sadabat Paktı
 Bulgaristan hangisinde? = Hiçbirinde
-! Milletler Cemiyeti
-# Çözüm yılları | Musul yirmi altı, Montrö otuz altı, Hatay otuz dokuz
+# Çözüm yılları | Musul yirmi altı, Montrö otuz altı, Hatay otuz dokuz | Musul, Boğazlar ve Hatay'ın çözümü
 Musul = 1926
 Montrö = 1936
 Hatay = 1939
-! 1932
-# Ege kasası | İmroz, Bozca, Tavşan bizde; On İki Ada İtalya'da
+# Ege kasası | İmroz, Bozca, Tavşan bizde; On İki Ada İtalya'da | Ege adaları
 Türkiye'ye kalan = İmroz ve Bozcaada
 İtalya'da kalan = On İki Ada
-! Midilli ve Sakız, Kıbrıs
 @ ink-b11
-# 1919 yürüyüşü | Mayısta çıkar, Haziranda Amasya, Temmuzda Erzurum, Eylülde Sivas
+# 1919 yürüyüşü | Mayısta çıkar, Haziranda Amasya, Temmuzda Erzurum, Eylülde Sivas | 1919'un olayları
 İzmir'in işgali = 15 Mayıs
 Samsun'a çıkış = 19 Mayıs
 Amasya Genelgesi = Haziran
 Erzurum Kongresi = Temmuz
 Sivas Kongresi = Eylül
-# Altı önce kasası | Savaş, marş, doğu, ateşkes, barış, kanun hep önce gelir
+# Altı önce kasası | Savaş, marş, doğu, ateşkes, barış, kanun hep önce gelir | Hangisi önce oldu?
 Savaş mı, 1921 Anayasası mı? = Savaş
 Marş mı, Moskova Antlaşması mı? = Marş
 Doğu mu, güney cephesi mi kapandı? = Doğu
 Mudanya mı, saltanatın kaldırılması mı? = Mudanya
 Lozan mı, Ankara'nın başkent olması mı? = Lozan
 Medeni Kanun mu, Harf İnkılabı mı? = Medeni Kanun
-# Nazlı'nın oyları | Belediye otuz, muhtar otuz üç, vekil otuz dört
+# Nazlı'nın oyları | Belediye otuz, muhtar otuz üç, vekil otuz dört | Kadınların siyasi hakları
 Belediye = 1930
 Muhtarlık = 1933
 Milletvekilliği = 1934
-! 1928
 @ ink-b12
-# Cephe ve belge | Doğu Gümrü, Güney Ankara, Batı Mudanya
+# Cephe ve belge | Doğu Gümrü, Güney Ankara, Batı Mudanya | Cepheler ve kapatan antlaşmalar
 Doğu Cephesi = Gümrü
 Güney Cephesi = Ankara
 Batı Cephesi = Mudanya
-! Sevr
-# Manda kasası | İlk Erzurum, kesin Sivas
+# Manda kasası | İlk Erzurum, kesin Sivas | Manda ve himayenin reddi
 İlk ret = Erzurum
 Kesin ret = Sivas
-! Amasya, Balıkesir
-# İlke eşleme | Lakap halk, kabotaj millet, halife laik, plan devlet
+# İlke eşleme | Lakap halk, kabotaj millet, halife laik, plan devlet | İnkılaplar ve ilkeler
 Lakap ve unvanlar kalktı = Halkçılık
 Kabotaj Kanunu = Milliyetçilik
 Halifelik kalktı = Laiklik
 Sanayi planı = Devletçilik
 @ ink-b13
-# Görüşme kasası | Adana iki kişi, Kahire üç kişi
+# Görüşme kasası | Adana iki kişi, Kahire üç kişi | Savaş yıllarındaki görüşmeler
 İnönü ve Churchill = Adana
 İnönü, Churchill ve Roosevelt = Kahire
-! Yalta, Potsdam
-# Parti kasası | Kırk beş Kalkınma, kırk altı Demokrat, elli iktidar
+# Parti kasası | Kırk beş Kalkınma, kırk altı Demokrat, elli iktidar | Çok partili hayata geçiş
 Millî Kalkınma Partisi = 1945
 Demokrat Parti kuruldu = 1946
 Demokrat Parti iktidar = 1950
-! 1947
-# Yardım kasası | Truman tank, Marshall makine
+# Yardım kasası | Truman tank, Marshall makine | Truman ve Marshall yardımları
 Askerî yardım = Truman Doktrini
 Ekonomik yardım = Marshall Planı
-! NATO, Balkan Paktı
 @ ink-b14
-# Kıbrıs kasası | Elli dokuz imza, yetmiş dört harekât, seksen üç cumhuriyet
+# Kıbrıs kasası | Elli dokuz imza, yetmiş dört harekât, seksen üç cumhuriyet | Kıbrıs sorunu
 Garantörlük imzası = 1959
 Barış Harekâtı = 1974
 KKTC'nin ilanı = 1983
-! 1964
-# Darbe ve anayasa | Altmışın altmış biri, seksenin seksen ikisi, yetmiş birin yok
+# Darbe ve anayasa | Altmışın altmış biri, seksenin seksen ikisi, yetmiş birin yok | Müdahaleler ve anayasalar
 1960 müdahalesinin anayasası = 1961
 1980 müdahalesinin anayasası = 1982
 1971 muhtırasının anayasası = Yok
-! 1971
-# Üç Ankara Antlaşması | Yirmi bir Fransa, yirmi altı Musul, altmış üç Avrupa
+# Üç Ankara Antlaşması | Yirmi bir Fransa, yirmi altı Musul, altmış üç Avrupa | Üç Ankara Antlaşması
 1921 = Fransa
 1926 = Musul
 1963 = Avrupa Ekonomik Topluluğu
-! NATO
 @ gk-b1
-# Koordinat kasası | Otuz altı kırk iki kuzey, yirmi altı kırk beş doğu
+# Koordinat kasası | Otuz altı kırk iki kuzey, yirmi altı kırk beş doğu | Türkiye'nin enlem ve boylamları
 En güney enlem = 36
 En kuzey enlem = 42
 En batı boylam = 26
 En doğu boylam = 45
-! 30
-# Dört köşe kasası | Sinop üşür, Hatay yanar, Iğdır uyanır, Gökçeada uyur
+# Dört köşe kasası | Sinop üşür, Hatay yanar, Iğdır uyanır, Gökçeada uyur | Türkiye'nin uç noktaları
 En kuzey = Sinop
 En güney = Hatay
 En doğu = Iğdır
 En batı = Gökçeada
-# Kapılar kasası | Kapıkule Bulgar, İpsala Yunan, Sarp Gürcü, Gürbulak İran, Habur Irak, Cilve Suriye, Dilucu Nahçıvan
+# Kapılar kasası | Kapıkule Bulgar, İpsala Yunan, Sarp Gürcü, Gürbulak İran, Habur Irak, Cilve Suriye, Dilucu Nahçıvan | Sınır kapıları
 Kapıkule = Bulgaristan
 İpsala = Yunanistan
 Sarp = Gürcistan
@@ -996,489 +857,430 @@ Habur = Irak
 Cilvegözü = Suriye
 Dilucu = Nahçıvan
 @ gk-b2
-# Dört bavul | Rize'ye şemsiye, Antalya'ya şapka, Konya'ya su, Erzurum'a mont
+# Dört bavul | Rize'ye şemsiye, Antalya'ya şapka, Konya'ya su, Erzurum'a mont | İklim tipleri
 Rize'ye = Şemsiye: her mevsim yağış
 Antalya'ya = Şapka: yağış kışın
 Konya'ya = Su şişesi: yağış ilkbaharda
 Erzurum'a = Mont: yükselti, soğuk
-# Bitki kasası | Karadeniz orman, Akdeniz maki, içeri bozkır, doğu çayır
+# Bitki kasası | Karadeniz orman, Akdeniz maki, içeri bozkır, doğu çayır | Bitki örtüsü
 Karadeniz = Orman
 Akdeniz = Maki
 Karasal iç bölge = Bozkır
 Doğu Anadolu yaylaları = Çayır
 @ gk-b3
-# Sayım kasası | Yirmi yedide saydık, iki bin yedide adrese yazdık
+# Sayım kasası | Yirmi yedide saydık, iki bin yedide adrese yazdık | Nüfus sayımları
 İlk nüfus sayımı = 1927
 Adrese dayalı sistem = 2007
 Yedi bölgeyi çizen kongre = 1941
-! 1935, 2000
-# Maden kasası | Eskişehir bor, Elazığ krom, Zonguldak kömür
+# Maden kasası | Eskişehir bor, Elazığ krom, Zonguldak kömür | Madenlerin çıktığı iller
 Bor = Eskişehir
 Krom = Elazığ
 Taşkömürü = Zonguldak
-! Batman
-# Bölge kasası | Doğu en büyük, Güneydoğu en küçük
+# Bölge kasası | Doğu en büyük, Güneydoğu en küçük | Bölgelerin büyüklüğü
 Yüzölçümü en büyük = Doğu Anadolu
 Yüzölçümü en küçük = Güneydoğu Anadolu
-! İç Anadolu, Marmara
 @ gk-b5
-# İlkler kasası | Hun kurar, Kök yazar, Uygur yerleşir
+# İlkler kasası | Hun kurar, Kök yazar, Uygur yerleşir | Türk tarihinde ilkler
 İlk teşkilatlı Türk devleti = Asya Hun
 "Türk" adını devlet adı yapan = Kök Türk
 Yerleşik hayata ilk geçen = Uygur
-! Avar
-# Orhun'un üç taşı | İki kardeş, bir vezir
+# Orhun'un üç taşı | İki kardeş, bir vezir | Orhun Yazıtları
 Genç kardeş = Kül Tigin
 Ağabey hükümdar = Bilge Kağan
 Bilge vezir = Tonyukuk
-! Mete Han
 @ gk-b7
-# Eğitim çizgisi 1 | Kongre yirmi bir, Tevhid yirmi dört, Şûra otuz dokuz, Enstitü kırk
+# Eğitim çizgisi 1 | Kongre yirmi bir, Tevhid yirmi dört, Şûra otuz dokuz, Enstitü kırk | Eğitim tarihi: 1921-1940
 Maarif Kongresi = 1921
 Tevhid-i Tedrisat = 1924
 İlk Maarif Şûrası = 1939
 Köy Enstitüleri = 1940
-! 1932
-# Eğitim çizgisi 2 | Temel Kanun yetmiş üç, sekiz yıl doksan yedi, on iki yıl iki bin on iki
+# Eğitim çizgisi 2 | Temel Kanun yetmiş üç, sekiz yıl doksan yedi, on iki yıl iki bin on iki | Eğitim tarihi: 1973-2012
 Millî Eğitim Temel Kanunu = 1973
 8 yıllık kesintisiz eğitim = 1997
 4+4+4 = 2012
-! 1981
-# Öğretmen okulu kasası | Erkek kırk sekiz, kız yetmiş
+# Öğretmen okulu kasası | Erkek kırk sekiz, kız yetmiş | İlk öğretmen okulları
 Darülmuallimin = 1848
 Darülmuallimat = 1870
-! 1838, 1924
 @ gk-b8
-# Sinan'ın üç derecesi | Çırak Şehzade, kalfa Süleymaniye, usta Selimiye
+# Sinan'ın üç derecesi | Çırak Şehzade, kalfa Süleymaniye, usta Selimiye | Mimar Sinan'ın eserleri
 Çıraklık = Şehzade Camii
 Kalfalık = Süleymaniye Camii
 Ustalık = Selimiye Camii
-! Sultanahmet Camii
-# Nobel kasası | Pamuk altıda yazdı, Sancar on beşte onardı
+# Nobel kasası | Pamuk altıda yazdı, Sancar on beşte onardı | Nobel alan Türkler
 Orhan Pamuk'un alanı = Edebiyat
 Orhan Pamuk'un yılı = 2006
 Aziz Sancar'ın alanı = Kimya
 Aziz Sancar'ın yılı = 2015
-! Fizik
-# Tanpınar kasası | Huzurlu adam beş şehirde saat ayarlar
+# Tanpınar kasası | Huzurlu adam beş şehirde saat ayarlar | Ahmet Hamdi Tanpınar
 Roman = Huzur
 Saatlerin kurumu = Saatleri Ayarlama Enstitüsü
 Deneme = Beş Şehir
-! Kuyucaklı Yusuf
 @ gk-b9
-# Avrupa yolu | Seksen yedi başvur, doksan altı gümrük, doksan dokuz aday, beşte müzakere
+# Avrupa yolu | Seksen yedi başvur, doksan altı gümrük, doksan dokuz aday, beşte müzakere | Türkiye'nin Avrupa Birliği süreci
 Tam üyelik başvurusu = 1987
 Gümrük Birliği = 1996
 Adaylık = 1999
 Müzakere = 2005
-! 1963
-# Sınav aralığı kasası | PISA üç, TIMSS dört, PIRLS beş
+# Sınav aralığı kasası | PISA üç, TIMSS dört, PIRLS beş | PISA, TIMSS ve PIRLS
 PISA kaç yılda bir? = 3
 TIMSS kaç yılda bir? = 4
 PIRLS kaç yılda bir? = 5
-! 2
 @ gk-b10
-# Üç hak kasası | Karışma, ver, katılayım
+# Üç hak kasası | Karışma, ver, katılayım | Hak türleri
 "Dolabıma karışma" = Negatif statü
 "Ücretsiz kitap ver" = Pozitif statü
 "Aday olayım" = Aktif statü
-! Nötr statü
-# Sandık başı kasası | Perdeyi çek, bir oy at, kimse zorlamasın, herkes gelsin, önümde say
+# Sandık başı kasası | Perdeyi çek, bir oy at, kimse zorlamasın, herkes gelsin, önümde say | Seçim ilkeleri
 Perdeli kabin = Gizli oy
 Herkesin oyu bir = Eşit oy
 Kimse zorlamaz = Serbest seçim
 Herkes oy verir = Genel oy
 Sandık herkesin önünde açılır = Açık sayım ve döküm
 @ gk-b12
-# İki zirve kasası | Temmuz Ankara NATO, Kasım Antalya COP
+# İki zirve kasası | Temmuz Ankara NATO, Kasım Antalya COP | 2026 zirveleri
 NATO zirvesi nerede? = Ankara
 Hangi ayda? = Temmuz
 COP31 nerede? = Antalya
 Hangi ayda? = Kasım
-! İstanbul
-# Mekke kasası | Türkiye, Suudi, Pakistan: birine saldırı hepsine
+# Mekke kasası | Türkiye, Suudi, Pakistan: birine saldırı hepsine | Mekke Paktı
 Türkiye ile birlikte Körfez'den = Suudi Arabistan
 Asya'dan = Pakistan
-! Katar, Mısır
-# 7578 kasası | On beş altına ekran sınırı, anneye yirmi dört hafta
+# 7578 kasası | On beş altına ekran sınırı, anneye yirmi dört hafta | 7578 sayılı Kanun
 Sosyal medya kısıtı kaç yaş altı? = 15
 Analık izni toplam kaç hafta? = 24
-! 13, 26
-# Uydu ve uzay kasası | İMECE bakar, 6A konuşur, Gezeravcı kalır, Atasever dokunur
+# Uydu ve uzay kasası | İMECE bakar, 6A konuşur, Gezeravcı kalır, Atasever dokunur | Türkiye'nin uzay çalışmaları
 Gözlem uydusu = İMECE
 Haberleşme uydusu = TÜRKSAT 6A
 Uzay istasyonuna giden = Alper Gezeravcı
 Yörünge altı uçan = Tuva Cihangir Atasever
 @ gk-b13
-# Üç kitap kasası | Kut yönetir, Divan sözlük, Atabet ahlak
+# Üç kitap kasası | Kut yönetir, Divan sözlük, Atabet ahlak | İlk Türk-İslam eserleri
 Yönetim öğüdü = Kutadgu Bilig
 Türkçe sözlük = Divan-ı Lügati't-Türk
 Ahlak öğüdü = Atabetü'l-Hakayık
-! Siyasetname
-# Dört savaş kasası | Dandan kurar, Malaz açar, Miryo tapular, Köse kaybeder
+# Dört savaş kasası | Dandan kurar, Malaz açar, Miryo tapular, Köse kaybeder | Selçuklu savaşları
 Devleti kurdu = Dandanakan 1040
 Kapıyı açtı = Malazgirt 1071
 Tapuyu verdi = Miryokefalon 1176
 Moğol'a bıraktı = Kösedağ 1243
 @ gk-b14
-# Orhan'ın ilkleri | Ordu kurar, para basar, medrese açar, Rumeli'ye geçer
+# Orhan'ın ilkleri | Ordu kurar, para basar, medrese açar, Rumeli'ye geçer | Orhan Bey döneminin ilkleri
 Asker = İlk düzenli ordu
 Cüzdan = İlk para
 Okul = İlk medrese
 Gemi = Rumeli'ye geçiş
-! İlk divan
-# Yavuz'un yolu | Çaldıran doğu, Mercidabık Suriye, Ridaniye Mısır
+# Yavuz'un yolu | Çaldıran doğu, Mercidabık Suriye, Ridaniye Mısır | Yavuz Sultan Selim'in savaşları
 Safevi'ye karşı = Çaldıran 1514
 Memlük'e karşı ilk = Mercidabık 1516
 Memlük'e son = Ridaniye 1517
-! Mohaç 1526
 @ gk-b15
-# Antlaşmalar odası | Zitva eşit, Karlofça kayıp, Pasarofça lale, Belgrat son kazanç, Kaynarca Kırım
+# Antlaşmalar odası | Zitva eşit, Karlofça kayıp, Pasarofça lale, Belgrat son kazanç, Kaynarca Kırım | Duraklama ve gerileme antlaşmaları
 Avusturya ile eşitlik = Zitvatorok
 İlk büyük kayıp = Karlofça
 Lale Devri başlar = Pasarofça
 Son kazanç = Belgrat
 Kırım ve ilk tazminat = Küçük Kaynarca
-# Eğitim ilkleri | Bas, zorunlu kıl, rüştiye aç, öğretmen yetiştir
+# Eğitim ilkleri | Bas, zorunlu kıl, rüştiye aç, öğretmen yetiştir | Osmanlı eğitiminde ilkler
 Matbaa = 1727
 Zorunlu ilköğretim = 1824
 Rüştiye = 1838
 Darülmuallimin = 1848
-! 1869
 @ gk-b16
-# Enler kasası | Ağrı yüksek, Kızıl uzun, Van geniş, Atatürk büyük
+# Enler kasası | Ağrı yüksek, Kızıl uzun, Van geniş, Atatürk büyük | Türkiye'nin enleri
 En yüksek dağ = Ağrı
 En uzun akarsu = Kızılırmak
 En büyük göl = Van
 En büyük baraj = Atatürk
-! Sakarya
-# Kıyı kasası | Ege enine, ötekiler boyuna
+# Kıyı kasası | Ege enine, ötekiler boyuna | Kıyı tipleri
 Ege'de dağlar = Enine
 Karadeniz'de dağlar = Boyuna
 Akdeniz'de dağlar = Boyuna
-! Dalmaçya, Haliçli
 @ gk-b17
-# Hayvanat kasası | Palmiye Cannes'da, ayı Berlin'de, aslan Venedik'te
+# Hayvanat kasası | Palmiye Cannes'da, ayı Berlin'de, aslan Venedik'te | Film festivali ödülleri
 Altın Palmiye = Cannes
 Altın Ayı = Berlin
 Altın Aslan = Venedik
-! Oscar
-# Üç yazar kasası | Evliya gezer, Piri yüzer, Kâtip okur
+# Üç yazar kasası | Evliya gezer, Piri yüzer, Kâtip okur | Osmanlı yazarları
 Gezgin = Evliya Çelebi
 Denizci = Piri Reis
 Kitap kurdu = Kâtip Çelebi
-! Nâbî
-# Film kasası | Yol seksen iki, Bal on, Kış on dört
+# Film kasası | Yol seksen iki, Bal on, Kış on dört | Türk filmlerinin yılları
 Yol = 1982
 Bal = 2010
 Kış Uykusu = 2014
-! 2003
-# Film ödülü kasası | Yol ve Kış palmiye, Bal ayı
+# Film ödülü kasası | Yol ve Kış palmiye, Bal ayı | Türk filmlerinin ödülleri
 Yol = Altın Palmiye
 Kış Uykusu = Altın Palmiye
 Bal = Altın Ayı
-! Altın Aslan
 @ gk-b18
-# Selçuklu kasası | Kapı, kesin, kaybet
+# Selçuklu kasası | Kapı, kesin, kaybet | Selçuklu savaşları
 Kapı açılır = Malazgirt 1071
 Yurt kesinleşir = Miryokefalon 1176
 Moğol'a kaybedilir = Kösedağ 1243
-! Dandanakan 1040
-# Gerileme kasası | Karlofça kayıp, Belgrat son kazanç, Kaynarca tazminat
+# Gerileme kasası | Karlofça kayıp, Belgrat son kazanç, Kaynarca tazminat | Gerileme antlaşmaları
 İlk büyük kayıp = Karlofça
 Son kazanç = Belgrat
 İlk tazminat = Küçük Kaynarca
-! Zitvatorok
-# Yenileşme kasası | Sened, Vaka, Tanzimat, Islahat, Meşrutiyet
+# Yenileşme kasası | Sened, Vaka, Tanzimat, Islahat, Meşrutiyet | Osmanlı yenileşmesi
 Sened-i İttifak = 1808
 Vaka-i Hayriye = 1826
 Tanzimat Fermanı = 1839
 Islahat Fermanı = 1856
 I. Meşrutiyet = 1876
 @ gk-b19
-# İlk devletler | Hun ilk, Kök ad, Uygur yerleşik, Karahan Müslüman
+# İlk devletler | Hun ilk, Kök ad, Uygur yerleşik, Karahan Müslüman | İlk Türk devletleri
 İlk Türk devleti = Asya Hun
 Türk adını kullanan = Kök Türk
 Yerleşik hayata geçen = Uygur
 İlk Müslüman Türk devleti = Karahanlı
-# Maden adresi | Zonguldak taş, Seydi boksit, Divriği demir, Murgul bakır, Guleman krom
+# Maden adresi | Zonguldak taş, Seydi boksit, Divriği demir, Murgul bakır, Guleman krom | Madenlerin çıktığı yerler
 Taşkömürü = Zonguldak
 Boksit = Seydişehir
 Demir = Divriği
 Bakır = Murgul
 Krom = Guleman
-# Enler kasası | Ağrı yüksek, Kızılırmak uzun, Van büyük, Rize ıslak
+# Enler kasası | Ağrı yüksek, Kızılırmak uzun, Van büyük, Rize ıslak | Türkiye'nin enleri
 En yüksek dağ = Ağrı
 En uzun akarsu = Kızılırmak
 En büyük göl = Van
 En çok yağış = Rize
 @ gk-b20
-# Üç kapı kasası | Seksen beşte İstanbul, Kapadokya, Divriği
+# Üç kapı kasası | Seksen beşte İstanbul, Kapadokya, Divriği | UNESCO'ya giren ilk üç yer
 Marmara'dan = İstanbul
 Nevşehir'den = Kapadokya
 Sivas'tan = Divriği
-! Hattuşa
-# Başkent kasası | Hitit Hattuşa, Frig Gordion, Lidya Sardes, Likya Xanthos
+# Başkent kasası | Hitit Hattuşa, Frig Gordion, Lidya Sardes, Likya Xanthos | Uygarlıklar ve başkentleri
 Hitit = Hattuşa
 Frig = Gordion
 Lidya = Sardes
 Likya = Xanthos
-# Peri ve Pamuk | İki karma alan: periler ve pamuk
+# Peri ve Pamuk | İki karma alan: periler ve pamuk | Karma miras alanları
 Peri bacaları = Kapadokya
 Travertenler = Pamukkale
-! Nemrut, Efes
-# İstanbul'un dört semti | Sultan, Süleyman, Zeyrek, sur
+# İstanbul'un dört semti | Sultan, Süleyman, Zeyrek, sur | İstanbul'un tarihî alanları
 Ayasofya ve Topkapı = Sultanahmet
 Kanuni'nin camisi = Süleymaniye
 Eski kilise camileri = Zeyrek
 Kenti çeviren = Kara surları
 @ gk-b21
-# Sinan kasası | Çırak Şehzade, kalfa Süleymaniye, usta Selimiye
+# Sinan kasası | Çırak Şehzade, kalfa Süleymaniye, usta Selimiye | Mimar Sinan'ın eserleri
 Çırak = Şehzade
 Kalfa = Süleymaniye
 Usta = Selimiye
-! Sultanahmet
-# İki hisar kasası | Anadolu yıldırım gibi önce, Rumeli fetihten önce
+# İki hisar kasası | Anadolu yıldırım gibi önce, Rumeli fetihten önce | İstanbul'un hisarları
 Anadolu Hisarı = Yıldırım Bayezid
 Rumeli Hisarı = Fatih Sultan Mehmet
 Rumeli Hisarı'nın yılı = 1452
-! 1453, Orhan Gazi
-# Bursa kasası | Ulu Yıldırım, Yeşil Çelebi
+# Bursa kasası | Ulu Yıldırım, Yeşil Çelebi | Bursa'nın eserleri
 Ulu Cami = Yıldırım Bayezid
 Yeşil Cami ve Türbe = Çelebi Mehmet
-! II. Murat, Orhan Gazi
-# Üç padişah kasası | Üç şerefe Murat, altı minare Ahmet
+# Üç padişah kasası | Üç şerefe Murat, altı minare Ahmet | Selatin camileri
 Üç Şerefeli Cami = II. Murat
 Sultanahmet Camii = I. Ahmet
 Sultanahmet'in mimarı = Sedefkâr Mehmed Ağa
-! Mimar Sinan
 @ gk-b22
-# Yaş kasası | On sekiz ergin, on yedi evlenir, on altı hâkim, on beş mahkeme
+# Yaş kasası | On sekiz ergin, on yedi evlenir, on altı hâkim, on beş mahkeme | Erginlik ve evlenme yaşı
 Kendiliğinden ergin = 18
 Veli izniyle evlenme = 17
 Hâkim kararıyla evlenme = 16
 Mahkemeyle ergin kılınma = 15
-! 21
-# Belge kasası | Magna Carta on iki on beş, Fransız on yedi seksen dokuz, evrensel kırk sekiz, çocuk seksen dokuz
+# Belge kasası | Magna Carta on iki on beş, Fransız on yedi seksen dokuz, evrensel kırk sekiz, çocuk seksen dokuz | İnsan hakları belgeleri
 Magna Carta = 1215
 Fransız Bildirisi = 1789
 İnsan Hakları Evrensel Bildirgesi = 1948
 Çocuk Haklarına Dair Sözleşme = 1989
-! 1923
-# Yaptırım kasası | Yaptırım devletinse hukuk
+# Yaptırım kasası | Yaptırım devletinse hukuk | Hukuk kuralı ile öteki kurallar
 Yaptırımı devlet uygular = Hukuk kuralı
 Yaptırımı ayıplanma = Görgü ya da ahlak
-! Din kuralı, Örf kuralı
 @ eb-b1
-# Üç düzey kasası | Taylor işçide, Fayol müdürde, Weber binada
+# Üç düzey kasası | Taylor işçide, Fayol müdürde, Weber binada | Klasik kuramcıların baktığı düzey
 İş düzeyi = Taylor
 Yönetim düzeyi = Fayol
 Örgüt yapısı = Weber
-! Mayo
-# Weber'in üç otoritesi | Dede, yıldız, yönetmelik
+# Weber'in üç otoritesi | Dede, yıldız, yönetmelik | Weber'in otorite türleri
 Dede söyler = Geleneksel
 Yıldız söyler = Karizmatik
 Yönetmelik söyler = Yasal-ussal
-! Uzmanlık
 @ eb-b2
-# Kuram sırası | Makine, insan, sistem, öğrenen
+# Kuram sırası | Makine, insan, sistem, öğrenen | Yönetim kuramları
 Klasik = Makine
 Neoklasik = İnsan
 Modern = Sistem
 Çağdaş = Öğrenen örgüt
-# Senge kasası | Kendini yetiştir, zihnini aç, aynı düşü kur, birlikte öğren, bütünü gör
+# Senge kasası | Kendini yetiştir, zihnini aç, aynı düşü kur, birlikte öğren, bütünü gör | Senge'nin beş disiplini
 Kendini yetiştir = Kişisel ustalık
 Zihnini aç = Zihni modeller
 Aynı düşü kur = Ortak vizyon
 Birlikte öğren = Takım öğrenmesi
 Bütünü gör = Sistem düşüncesi
-# Deming çarkı | Planla, uygula, kontrol et, önlem al
+# Deming çarkı | Planla, uygula, kontrol et, önlem al | PUKÖ döngüsü
 P = Planla
 U = Uygula
 K = Kontrol et
 Ö = Önlem al
 @ eb-b3
-# Olgunluk kasası | Anlat, sat, kat, devret
+# Olgunluk kasası | Anlat, sat, kat, devret | Hersey-Blanchard: olgunluk ve liderlik tarzı
 Yetersiz ve isteksiz = Anlatma
 Yetersiz ama istekli = Satma
 Yeterli ama isteksiz = Katılma
 Yeterli ve istekli = Devretme
-# Dört İ kasası | Örnek ol, coştur, düşündür, ilgilen
+# Dört İ kasası | Örnek ol, coştur, düşündür, ilgilen | Dönüşümcü liderliğin boyutları
 Örnek ol = İdealleştirilmiş etki
 Coştur = İlham verici motivasyon
 Düşündür = Entelektüel uyarım
 İlgilen = Bireysel ilgi
-! Koşullu ödül
-# Beş güç kasası | Makam, zarf, sopa, bilgi, ışık
+# Beş güç kasası | Makam, zarf, sopa, bilgi, ışık | Güç kaynakları
 Makam = Yasal güç
 Zarf = Ödül gücü
 Sopa = Zorlayıcı güç
 Bilgi = Uzmanlık gücü
 Işık = Karizmatik güç
-# Sergiovanni kasası | Usta, insan, öğretmen, tören, kültür
+# Sergiovanni kasası | Usta, insan, öğretmen, tören, kültür | Sergiovanni'nin liderlik güçleri
 Usta planlayıcı = Teknik
 İnsan mühendisi = İnsancıl
 Öğretim uzmanı = Eğitimsel
 Tören ve simge = Sembolik
 Değer taşıyan = Kültürel
-# Goleman kasası | Tanı, ayarla, istekli ol, anla, geçin
+# Goleman kasası | Tanı, ayarla, istekli ol, anla, geçin | Goleman'ın duygusal zekâ boyutları
 Kendini tanı = Öz farkındalık
 Kendini ayarla = Öz düzenleme
 İstekli ol = Motivasyon
 Başkasını anla = Empati
 İyi geçin = Sosyal beceri
 @ eb-b4
-# Maslow'un evi | Karnını doyur, kapıyı kilitle, aileni bul, saygı gör, kendin ol
+# Maslow'un evi | Karnını doyur, kapıyı kilitle, aileni bul, saygı gör, kendin ol | Maslow'un ihtiyaçlar hiyerarşisi
 Karnını doyur = Fizyolojik
 Kapıyı kilitle = Güvenlik
 Aileni bul = Ait olma
 Saygı gör = Saygınlık
 Kendin ol = Kendini gerçekleştirme
-# Süreç kuramları kasası | Vroom bekler, Adams tartar, Locke hedefe koşar
+# Süreç kuramları kasası | Vroom bekler, Adams tartar, Locke hedefe koşar | Süreç kuramları
 Vroom = Beklenti
 Adams = Eşitlik
 Locke = Amaç belirleme
-! İki etmen
-# Herzberg kasası | Para susturur, takdir uçurur
+# Herzberg kasası | Para susturur, takdir uçurur | Herzberg'in iki etmeni
 Maaş, çalışma koşulları = Hijyen
 Tanınma, başarı = Güdüleyici
-! Fizyolojik, Beklenti
 @ eb-b5
-# Simon kasası | Simon en iyiyi değil, yeteni seçer
+# Simon kasası | Simon en iyiyi değil, yeteni seçer | Simon'ın karar kuramı
 Karar verirken aklın durumu = Sınırlı rasyonellik
 Seçilen seçenek = Tatmin edici
-! En iyi, Rastgele
-# Buzdağı kasası | Görünen yapı, söylenen değer, derinde varsayım
+# Buzdağı kasası | Görünen yapı, söylenen değer, derinde varsayım | Schein'in kültür düzeyleri
 Görünen = Yapay ürünler
 Söylenen = Değerler
 En derindeki = Varsayımlar
-! İklim
-# Kök ve hava kasası | Kültür köktür, iklim hava
+# Kök ve hava kasası | Kültür köktür, iklim hava | Örgüt kültürü ile iklimi
 Derin ve kalıcı = Kültür
 Algı ve değişken = İklim
-! Yapı, Vizyon
 @ eb-b6
-# Ölçek kasası | Adla, sırala, eşit böl, sıfırdan başla
+# Ölçek kasası | Adla, sırala, eşit böl, sıfırdan başla | Ölçek türleri
 Adla = Sınıflama
 Sırala = Sıralama
 Eşit böl, sıfırı göreceli = Eşit aralıklı
 Mutlak sıfır = Oranlı
-# Üç zaman kasası | Başta tanı, yolda biçimlendir, sonda belirle
+# Üç zaman kasası | Başta tanı, yolda biçimlendir, sonda belirle | Değerlendirme türleri
 Başta = Tanılayıcı
 Süreçte = Biçimlendirici
 Sonda = Düzey belirleyici
-! Bağıl
-# Madde kasası | p kolay der, r ayırır
+# Madde kasası | p kolay der, r ayırır | Madde güçlüğü ve ayırt edicilik
 p neyi gösterir? = Kolaylık
 r neyi gösterir? = Ayırt edicilik
 r kaçtan sonra çok iyi? = 0,40
-! 0,20
 @ eb-b7
-# Dört model kasası | Klinikte Gold, gelişimde Glick, farklıda Glat, sanatta Eis
+# Dört model kasası | Klinikte Gold, gelişimde Glick, farklıda Glat, sanatta Eis | Denetim modelleri ve kuramcıları
 Klinik = Goldhammer ve Cogan
 Geliştirici = Glickman
 Farklılaştırılmış = Glatthorn
 Sanatsal = Eisner
-# Klinik kasası | Önce konuş, gözle, çözümle, yine konuş, değerlendir
+# Klinik kasası | Önce konuş, gözle, çözümle, yine konuş, değerlendir | Klinik denetimin adımları
 1. adım = Ön görüşme
 2. adım = Gözlem
 3. adım = Analiz
 4. adım = Son görüşme
 5. adım = Değerlendirme
 @ eb-b8
-# Beş hata kasası | Işık gözü alır, ortaya kaçar, eli bol olur, dünü hatırlar, kendine benzetir
+# Beş hata kasası | Işık gözü alır, ortaya kaçar, eli bol olur, dünü hatırlar, kendine benzetir | Performans değerlendirme hataları
 Bir özellik hepsini parlatır = Hale etkisi
 Herkese orta puan = Merkezî eğilim
 Herkese yüksek ya da düşük = Hoşgörü ya da katılık
 Yalnız son olaya bakar = Yakın zaman
 Kendine benzeyeni sever = Benzerlik
-# Pil kasası | Pil biter, çocuk numaraya döner, öğretmen kendini boşa sayar
+# Pil kasası | Pil biter, çocuk numaraya döner, öğretmen kendini boşa sayar | Tükenmişliğin boyutları
 Pil biter = Duygusal tükenme
 Çocuk numaraya döner = Duyarsızlaşma
 Kendini boşa sayar = Kişisel başarıda düşme
-! Hale etkisi
-# İki belge kasası | Ne yapacak, kim yapacak
+# İki belge kasası | Ne yapacak, kim yapacak | İş analizinin iki belgesi
 İşin görev ve sorumlulukları = İş tanımı
 Aranan eğitim ve deneyim = İş gerekleri
-! Performans formu, Yetki devri
 @ eb-b9
-# Üç strateji kasası | Ausubel sunar, Bruner buldurur, Dewey araştırtır
+# Üç strateji kasası | Ausubel sunar, Bruner buldurur, Dewey araştırtır | Öğretim stratejileri ve kuramcıları
 Sunuş = Ausubel
 Buluş = Bruner
 Araştırma-inceleme = Dewey
-! Bloom
-# Yön kasası | Sunuş aşağı iner, buluş yukarı çıkar
+# Yön kasası | Sunuş aşağı iner, buluş yukarı çıkar | Stratejilerin yönü
 Sunuş = Genelden özele
 Buluş = Özelden genele
 Araştırma = Problem çözme
-! Ezberden tekrara
-# Tartışma kasası | Panel sohbet, sempozyum sunum, forum herkes, münazara karşıtlık
+# Tartışma kasası | Panel sohbet, sempozyum sunum, forum herkes, münazara karşıtlık | Tartışma teknikleri
 Sohbet = Panel
 Sunum = Sempozyum
 Herkes konuşur = Forum
 Karşıt iki grup = Münazara
-# Altı şapka kasası | Beyaz veri, kırmızı kalp, siyah risk, sarı yarar, yeşil fikir, mavi şef
+# Altı şapka kasası | Beyaz veri, kırmızı kalp, siyah risk, sarı yarar, yeşil fikir, mavi şef | Altı şapkalı düşünme
 Nesnel bilgi = Beyaz
 Duygu = Kırmızı
 Risk ve eleştiri = Siyah
 Olumlu yön = Sarı
 Yeni fikir = Yeşil
 Süreci yöneten = Mavi
-# Gagne kasası | Söyle, düşün, yol bul, iste, yap
+# Gagne kasası | Söyle, düşün, yol bul, iste, yap | Gagne'nin öğrenme ürünleri
 Söyle = Sözel bilgi
 Düşün = Zihinsel beceriler
 Yol bul = Bilişsel stratejiler
 İste = Tutumlar
 Yap = Psikomotor beceriler
 @ eb-b10
-# Kounin kasası | Gözü her yerde, uyarısı dalga dalga
+# Kounin kasası | Gözü her yerde, uyarısı dalga dalga | Kounin'in kavramları
 Gözü her yerde = Ortamın farkında olma
 Uyarı herkese yayılır = Dalgalanma etkisi
-! Ben dili, Hale etkisi
-# Dreikurs kasası | Bana bak, ben güçlüyüm, öcümü alırım, zaten yapamam
+# Dreikurs kasası | Bana bak, ben güçlüyüm, öcümü alırım, zaten yapamam | Dreikurs: yanlış davranışın amaçları
 Bana bak = İlgi çekme
 Ben güçlüyüm = Güç gösterme
 Öcümü alırım = İntikam
 Zaten yapamam = Yetersizlik gösterme
-# İki G kasası | Gordon ben der, Ginott davranışa söyler
+# İki G kasası | Gordon ben der, Ginott davranışa söyler | Gordon ile Ginott
 Ben dili = Gordon
 Kişiliğe değil davranışa konuş = Ginott
-! Glasser, Canter
 @ eb-b11
-# Dokuz hizmet 1 | Tanı, söyle, dinle, yönelt, izle
+# Dokuz hizmet 1 | Tanı, söyle, dinle, yönelt, izle | Rehberlik hizmetleri: ilk beş
 Tanı = Bireyi tanıma
 Söyle = Bilgi verme
 Dinle = Psikolojik danışma
 Yönelt = Yöneltme
 Arkasından bak = İzleme
-# Dokuz hizmet 2 | Alıştır, gönder, danış, önle
+# Dokuz hizmet 2 | Alıştır, gönder, danış, önle | Rehberlik hizmetleri: son dört
 Okula alıştır = Oryantasyon
 Uzmana gönder = Sevk
 Öğretmene yol göster = Müşavirlik
 Sorun çıkmadan = Önleme
-! Yöneltme
-# Üç alan kasası | Ders, meslek, kendim
+# Üç alan kasası | Ders, meslek, kendim | Rehberliğin üç alanı
 Ders çalışma = Eğitsel
 Geleceğim = Mesleki
 Kendim ve arkadaşlarım = Kişisel-sosyal
-! Önleyici
 @ eb-b12
-# Kayırma kasası | Akrabaya nepotizm, arkadaşa kronizm, partiye patronaj
+# Kayırma kasası | Akrabaya nepotizm, arkadaşa kronizm, partiye patronaj | Kayırmacılık türleri
 Akraba = Nepotizm
 Arkadaş = Kronizm
 Parti = Patronaj
-! Rüşvet
-# Üç etik kasası | Fayda Bentham, ödev Kant, erdem Aristoteles
+# Üç etik kasası | Fayda Bentham, ödev Kant, erdem Aristoteles | Etik yaklaşımlar
 Fayda = Bentham ve Mill
 Ödev = Kant
 Erdem = Aristoteles
-! Schwartz
-# Etik Kurulu kasası | 5176, üç ayda incele, üç kişiyle bak
+# Etik Kurulu kasası | 5176, üç ayda incele, üç kişiyle bak | Kamu Görevlileri Etik Kurulu
 Kanun numarası = 5176
 İnceleme en geç = 3 ay
 Kurum komisyonu en az = 3 kişi
-! 4982, 5 kişi
-# Spranger kasası | Bilen, kazanan, süsleyen, yardım eden, yöneten, inanan
+# Spranger kasası | Bilen, kazanan, süsleyen, yardım eden, yöneten, inanan | Spranger'in değerleri
 Bilen = Kuramsal
 Kazanan = Ekonomik
 Süsleyen = Estetik
@@ -1486,154 +1288,140 @@ Yardım eden = Sosyal
 Yöneten = Siyasal
 İnanan = Dinî
 @ eb-b13
-# Fayol'un eli | Planla, örgütle, komuta et, uyumlaştır, denetle
+# Fayol'un eli | Planla, örgütle, komuta et, uyumlaştır, denetle | Fayol'un yönetim süreçleri
 Başparmak = Planlama
 İşaret parmağı = Örgütleme
 Orta parmak = Komuta
 Yüzük parmağı = Eşgüdüm
 Serçe parmak = Denetim
-# Gulick kasası | Bütçe ve rapor görürsen Gulick
+# Gulick kasası | Bütçe ve rapor görürsen Gulick | Gulick'in POSDCORB'u
 Fayol'da olmayan 1. süreç = Bütçeleme
 Fayol'da olmayan 2. süreç = Rapor verme
 Kısaltması = POSDCORB
-! PUKÖ, Planlama
-# Doğru iş kasası | Doğru işi yap etkili, işi doğru yap verimli
+# Doğru iş kasası | Doğru işi yap etkili, işi doğru yap verimli | Etkililik ile verimlilik
 Doğru işi yapmak = Etkililik
 İşi doğru yapmak = Verimlilik
-! Ekonomiklik, Yeterlik
 @ eb-b14
-# Çatışma kasası | Kaç, uy, yarış, ortada buluş, birlikte çöz
+# Çatışma kasası | Kaç, uy, yarış, ortada buluş, birlikte çöz | Çatışma yönetimi stratejileri
 Kaç = Kaçınma
 Uy = Uyma
 Yarış = Rekabet
 Ortada buluş = Uzlaşma
 Birlikte çöz = İş birliği
-# Buz kasası | Erit, şekil ver, dondur
+# Buz kasası | Erit, şekil ver, dondur | Lewin'in değişim modeli
 Erit = Çözülme
 Şekil ver = Değişme
 Dondur = Yeniden donma
-! Direnme
-# Kotter kasası | Acele et, ekip kur, düş kur, en son kültür yap
+# Kotter kasası | Acele et, ekip kur, düş kur, en son kültür yap | Kotter'in değişim adımları
 1. adım = Aciliyet duygusu
 2. adım = Koalisyon
 3. adım = Vizyon
 Son adım = Kültüre yerleştirme
 @ eb-b15
-# Mitroff kasası | Sezdim, hazırlandım, sınırladım, iyileştim, öğrendim
+# Mitroff kasası | Sezdim, hazırlandım, sınırladım, iyileştim, öğrendim | Mitroff'un kriz aşamaları
 Sezdim = Sinyal
 Hazırlandım = Hazırlık
 Sınırladım = Zarar sınırlama
 İyileştim = İyileşme
 Öğrendim = Öğrenme
-# Dört ekip kasası | Söndür, kurtar, koru, sar
+# Dört ekip kasası | Söndür, kurtar, koru, sar | Okuldaki acil durum ekipleri
 Söndür = Söndürme
 Kurtar = Kurtarma
 Koru = Koruma
 Sar = İlk yardım
 @ eb-b16
-# Piaget kasası | Dokunur, benim der, sayar, düşünür
+# Piaget kasası | Dokunur, benim der, sayar, düşünür | Piaget'nin gelişim dönemleri
 Bebek dokunur = Duyusal-motor
 "Hepsi benim" der = İşlem öncesi
 Elma sayar = Somut işlemler
 "Ya öyleyse?" der = Soyut işlemler
-# Pekiştirme kasası | Pekiştirme artırır, ceza azaltır
+# Pekiştirme kasası | Pekiştirme artırır, ceza azaltır | Pekiştirme ve ceza
 Olumlu pekiştirme = Verir, artırır
 Olumsuz pekiştirme = Kaldırır, artırır
 Ceza = Azaltır
-! Değiştirmez
-# Erikson 1 | Güven, yürü, başlat, çalış
+# Erikson 1 | Güven, yürü, başlat, çalış | Erikson'un evreleri: ilk dört
 Bebek = Temel güven
 Yürüyen çocuk = Özerklik
 Oyun çağı = Girişimcilik
 Okul çağı = Çalışkanlık
-# Erikson 2 | Kimim, kiminle, ne ürettim, pişman mıyım
+# Erikson 2 | Kimim, kiminle, ne ürettim, pişman mıyım | Erikson'un evreleri: son dört
 Ergen: kimim? = Kimlik
 Genç: kiminle? = Yakınlık
 Yetişkin: ne ürettim? = Üretkenlik
 Yaşlı: pişman mıyım? = Benlik bütünlüğü
 @ eb-b17
-# Dört soru kasası | Niçin, ne, nasıl, ne kadar
+# Dört soru kasası | Niçin, ne, nasıl, ne kadar | Programın dört öğesi
 Niçin? = Hedef
 Ne? = İçerik
 Nasıl? = Süreç
 Ne kadar? = Değerlendirme
-# Dört isim kasası | Tyler hedef, Taba taban, Bruner sarmal, Stufflebeam CIPP
+# Dört isim kasası | Tyler hedef, Taba taban, Bruner sarmal, Stufflebeam CIPP | Program geliştirme modelleri
 Hedefle başlar = Tyler
 Tabandan yukarı = Taba
 Sarmal = Bruner
 CIPP = Stufflebeam
 @ eb-b18
-# Üç kutu kasası | Yönet, öğret, doğru davran
+# Üç kutu kasası | Yönet, öğret, doğru davran | Eğitim bilimlerinin üç kutusu
 Okulu yönet = Yönetim
 Derste öğret = Öğretim
 Doğru davran = Etik
-! Mevzuat
-# Yönetim merdiveni | Para, dost, bütün, öğrenen
+# Yönetim merdiveni | Para, dost, bütün, öğrenen | Yönetim kuramları
 Para için çalışır = Klasik
 Dostluk için çalışır = Neoklasik
 Bütünün parçasıdır = Modern sistem
 Sürekli öğrenir = Çağdaş
 @ eb-b19
-# Durum mu izleyen mi | Fiedler duruma, Hersey izleyene bakar
+# Durum mu izleyen mi | Fiedler duruma, Hersey izleyene bakar | Fiedler ile Hersey-Blanchard
 Durumun elverişliliği = Fiedler
 İzleyenin olgunluğu = Hersey ve Blanchard
-! Likert, House
-# Aşağı yukarı kasası | Ausubel iner, Bruner çıkar
+# Aşağı yukarı kasası | Ausubel iner, Bruner çıkar | Ausubel ile Bruner
 Genelden özele = Ausubel
 Örnekten ilkeye = Bruner
-! Bloom, Dewey
-# İki G kasası | Glickman gelişim, Glatthorn seçenek
+# İki G kasası | Glickman gelişim, Glatthorn seçenek | Glickman ile Glatthorn
 Gelişim düzeyi = Glickman
 Öğretmene seçenek = Glatthorn
-! Eisner, Goldhammer
-# Dört çerçeve kasası | Yapı, insan, politika, simge
+# Dört çerçeve kasası | Yapı, insan, politika, simge | Bolman ve Deal'in dört çerçevesi
 Bolman-Deal: kural ve görev = Yapısal
 İhtiyaç ve ilişki = İnsan kaynakları
 Güç ve pazarlık = Politik
 Anlam ve tören = Sembolik
 @ eb-b20
-# Kök ve ipucu kasası | Önce kök, sonra ipucu
+# Kök ve ipucu kasası | Önce kök, sonra ipucu | Senaryo sorusu nasıl okunur?
 Önce nereye bakılır? = Soru köküne
 Sonra ne aranır? = İpucu kelimeye
-! Şıkların uzunluğuna, Tarihe
-# Maaş ve takdir kasası | Maaş şikâyeti bitirir, takdir şevk verir
+# Maaş ve takdir kasası | Maaş şikâyeti bitirir, takdir şevk verir | Herzberg: maaş ve takdir
 Maaş = Hijyen
 Takdir = Güdüleyici
-! Beklenti, Eşitlik
 @ eb-b21
-# Yeterlik kasası | Beş alan, otuz altı yeterlik, yüz altmış dört gösterge
+# Yeterlik kasası | Beş alan, otuz altı yeterlik, yüz altmış dört gösterge | Yeterliklerin sayıları
 Alan = 5
 Yeterlik = 36
 Gösterge = 164
-! 11, 154
-# Beş alan kasası | Lider beş, yönetim on bir, kültür yedi, ahlak yedi, gelişim altı
+# Beş alan kasası | Lider beş, yönetim on bir, kültür yedi, ahlak yedi, gelişim altı | Beş yeterlik alanı
 Liderlik = 5
 Yönetim = 11
 Kültür = 7
 Ahlak = 7
 Gelişim = 6
-! 9
-# Şaşırtan kasa | Kriz yönetimde, veri ahlakta
+# Şaşırtan kasa | Kriz yönetimde, veri ahlakta | Karışan yeterlikler
 Kriz yönetimi hangi alanda? = Yönetim
 Kişisel veriler hangi alanda? = Ahlak
-! Liderlik, Kültür
+Öğretim programlarını izleme hangi alanda? = Liderlik
+Uyuşmazlık yönetimi hangi alanda? = Kültür
+Psikolojik sağlamlık hangi alanda? = Gelişim
 @ eb-b22
-# Ek ders listesi | Kaç saat, hangi kuralla, nasıl söylendi
+# Ek ders listesi | Kaç saat, hangi kuralla, nasıl söylendi | Örgütsel adalet türleri
 Saatlerin kendisi = Dağıtım adaleti
 Hangi kurala göre = İşlem adaleti
 Nasıl anlatıldı = Etkileşim adaleti
-! Vatandaşlık
-# Bağlılık kasası | Seven kalır, muhtaç kalır, borçlu kalır
+# Bağlılık kasası | Seven kalır, muhtaç kalır, borçlu kalır | Örgütsel bağlılık türleri
 Seven = Duygusal
 Muhtaç = Devam
 Borçlu = Normatif
-! Etkileşimsel
-# Vatandaşlık kasası | Gönüllü, görev dışı, ödülsüz
+# Vatandaşlık kasası | Gönüllü, görev dışı, ödülsüz | Örgütsel vatandaşlık
 Kim zorladı? = Gönüllü
 Görev tanımında var mı? = Görev dışı
 Karşılığında ne alır? = Ödülsüz
-! Ek ders ücretli
-# Yetki kasası | Yetki gider, sorumluluk kalır
+# Yetki kasası | Yetki gider, sorumluluk kalır | Yetki devri
 Devredilen = Yetki
 Devredende kalan = Sorumluluk
-! Maaş, Unvan
