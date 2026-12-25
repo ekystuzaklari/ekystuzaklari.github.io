@@ -1,0 +1,103 @@
+// "Karanlık oda"lar. Biçim: @ bölümler | ad | zemin · çizim | etiket | soru | cevap | anlatım · ! yanlış cevaplar
+@ mev-b1, mev-b37 | Müdürün odası | oda
+saat | geç | Göreve geç gelen memura ne verilir? | Uyarma | Saat: geç gelen uyarılır.
+cuzdan | 1-2 gün | Özürsüz 1-2 gün gelmeyene ne verilir? | Aylıktan kesme | Cüzdan: 1-2 günün parası kesilir.
+merdiven | 3-9 gün | Kesintisiz 3-9 gün gelmeyene ne verilir? | Kademe durdurma | Merdiven: 3-9 günde kademede takılır.
+koltuk | 10 gün | Kesintisiz 10 gün gelmeyen ne olur? | Çekilmiş sayılır | Boş koltuk: 10 gün gelmeyen çekilmiş sayılır. Bu bir ceza değildir.
+kapi | 20 gün | Bir yılda toplam 20 gün gelmeyene ne verilir? | Çıkarma | Çıkış kapısı: yılda toplam 20 günde kapı dışarı.
+! Kınama
+@ mev-b8 | İzin odası | oda
+bavul | 20 gün | 10 yıla kadar hizmeti olanın yıllık izni? | 20 gün | Küçük bavul: hizmeti az olan 20 gün gider.
+valiz | 30 gün | 10 yıldan fazla hizmeti olanın yıllık izni? | 30 gün | Büyük valiz: 10 yıldan fazla hizmeti olan 30 gün gider.
+tabela | 2+2 gün | Yıllık izne eklenen yol süresi? | En çok ikişer gün | Yol tabelası: gidişte 2, dönüşte 2 gün.
+yuzuk | 7 gün | Kendisi ya da çocuğu evlenen? | 7 gün | Yüzük: evlenene 7 gün.
+celenk | 7 gün | Yakını ölen? | 7 gün | Çelenk: ölümde 7 gün.
+besik | 10 gün | Eşi doğum yapan baba? | 10 gün | Beşik: babaya 10 gün.
+telefon | 10 gün | Amirin takdiriyle mazeret izni? | 10 güne kadar | Telefon: amiri ararsın, yılda 10 güne kadar verir.
+! 15 gün
+@ ink-b1, ink-b12 | Kongre yolu | yol
+gemi | Samsun | Mustafa Kemal 19 Mayıs'ta nereye çıktı? | Samsun | Gemi: yolculuk Samsun'da başlar.
+megafon | Havza | Miting çağrısı nereden yapıldı? | Havza | Megafon: Havza halkı mitinge çağırır.
+elma | Amasya | "Milletin azim ve kararı" nerede yazıldı? | Amasya | Elma: Amasya kararı verir.
+dag | Erzurum | Manda ilk kez nerede reddedildi? | Erzurum | Karlı dağ: soğuk Erzurum mandaya ilk hayırı der.
+kopek | Sivas | Cemiyetler nerede tek çatıda birleşti? | Sivas | Kangal: Sivas sürüyü bir araya toplar.
+! Balıkesir
+@ ink-b8 | Cepheler çadırı | harita
+kar | taarruz | Asker Sarıkamış'ta hangi cephede dondu? | Kafkas, taarruz | Kar tanesi: Kafkas. Biz saldırdık.
+deve | taarruz | Süveyş'i almak için açılan cephe? | Kanal, taarruz | Deve: çölü geçip Kanal'a saldırdık.
+top | savunma | Kazandığımız tek cephe? | Çanakkale, savunma | Top: Çanakkale'de savunduk ve kazandık.
+hurma | savunma | Kut'ül-Amare zaferi hangi cephede? | Irak, savunma | Hurma ağacı: Irak. Zafer var ama cephe kaybedildi.
+at | yardım | Müttefike yardıma gidilen cephe? | Galiçya, yardım | At: sınırın dışına, Galiçya'ya yardıma koşar.
+! Suriye, savunma
+@ ink-b3, ink-b11 | Cumhuriyet salonu | oda
+taht | 1922 | 1 Kasım 1922'de ne oldu? | Saltanat kalktı | Boş taht: saltanat 1 Kasım 1922'de kalktı.
+kalem | 1923 | 24 Temmuz 1923'te ne oldu? | Lozan imzalandı | Kalem: Lozan 24 Temmuz 1923'te imzalandı.
+pusula | 1923 | 13 Ekim 1923'te ne oldu? | Ankara başkent oldu | Pusula: yön Ankara, 13 Ekim 1923.
+bayrak | 1923 | 29 Ekim 1923'te ne oldu? | Cumhuriyet ilan edildi | Bayrak: Cumhuriyet, 29 Ekim 1923.
+kavuk | 1924 | 3 Mart 1924'te ne oldu? | Halifelik kalktı | Kavuk: halifelik 3 Mart 1924'te kalktı.
+sapka | 1925 | 25 Kasım 1925'te ne çıktı? | Şapka Kanunu | Şapka: 25 Kasım 1925.
+terazi | 1926 | 17 Şubat 1926'da ne kabul edildi? | Medeni Kanun | Terazi: Medeni Kanun, 17 Şubat 1926.
+harf | 1928 | 1 Kasım 1928'de ne oldu? | Harf İnkılabı | Harf küpü: 1 Kasım 1928.
+@ ink-b6 | Altı ilke odası | oda
+bayrak | 1. ok | Yönetimin millete ait olması? | Cumhuriyetçilik | Bayrak: Cumhuriyetçilik.
+gemi | 2. ok | Kabotaj Kanunu hangi ilke? | Milliyetçilik | Gemi: kıyıda yalnız Türk gemisi, Milliyetçilik.
+bugday | 3. ok | Aşarın kaldırılması hangi ilke? | Halkçılık | Buğday: aşar kalktı, köylü rahatladı, Halkçılık.
+fabrika | 4. ok | Sümerbank ve Etibank hangi ilke? | Devletçilik | Fabrika: devlet kurdu, Devletçilik.
+kavuk | 5. ok | Halifeliğin kaldırılması hangi ilke? | Laiklik | Kavuk: halifelik kalktı, Laiklik.
+kalkan | 6. ok | Öteki ilkeleri koruyan ilke? | İnkılapçılık | Kalkan: hepsini korur, İnkılapçılık.
+@ gk-b1 | Yedi kapı | harita
+gul | Kapıkule | Kapıkule nereye açılır? | Bulgaristan | Gül: Kapıkule'den güller ülkesi Bulgaristan'a.
+zeytin | İpsala | İpsala nereye açılır? | Yunanistan | Zeytin dalı: İpsala'dan Yunanistan'a.
+uzum | Sarp | Sarp nereye açılır? | Gürcistan | Üzüm: Sarp'tan bağlar ülkesi Gürcistan'a.
+hali | Gürbulak | Gürbulak nereye açılır? | İran | Halı: Gürbulak'tan İran'a.
+varil | Habur | Habur nereye açılır? | Irak | Petrol varili: Habur'dan Irak'a.
+sabun | Cilvegözü | Cilvegözü nereye açılır? | Suriye | Sabun: Cilvegözü'nden Suriye'ye, Halep sabunu.
+tuz | Dilucu | Dilucu nereye açılır? | Nahçıvan | Tuzluk: Dilucu'ndan tuzuyla bilinen Nahçıvan'a.
+@ gk-b15 | Antlaşmalar odası | oda
+terazi | 1606 | Avusturya ile eşit sayıldığımız antlaşma? | Zitvatorok | Eşit kefeli terazi: Zitvatorok, 1606.
+makas | 1699 | İlk büyük toprak kaybı? | Karlofça | Makas: harita ilk kez büyük kesildi, Karlofça 1699.
+lale | 1718 | Lale Devri'ni başlatan antlaşma? | Pasarofça | Lale: Pasarofça, 1718.
+kupa | 1739 | Son kazançlı antlaşma? | Belgrat | Kupa: son kazanç Belgrat, 1739.
+kese | 1774 | İlk tazminat ödediğimiz antlaşma? | Küçük Kaynarca | Para kesesi: ilk tazminat Küçük Kaynarca, 1774.
+! Prut
+@ eb-b1 | Kuramcılar odası | oda
+kronometre | iş | En iyi tek yolu saniye saniye arayan? | Taylor | Kronometre: Taylor işi ölçer.
+el | yönetim | Yönetim sürecinin beş öğesi kimin? | Fayol | Beş parmak: Fayol'un beş öğesi.
+dolap | yapı | Bürokrasiyi ideal örgüt sayan? | Weber | Dosya dolabı: Weber'in bürokrasisi.
+kup | 7 harf | POSDCORB kimin? | Gulick ve Urwick | Harf küpleri: Gulick ve Urwick'in POSDCORB'u.
+cizelge | şema | İş çizelgesini ekleyen? | Gantt | Çizelge: Gantt şeması.
+kamera | hareket | Hareket etüdünü yapan? | Gilbreth'ler | Kamera: Gilbreth'ler hareketi izler.
+! Mayo
+@ eb-b3 | Liderlik odası | oda
+termometre | durum | Etkili liderlik, tarz ile durumun uyumudur diyen? | Fiedler | Termometre: Fiedler durumu ölçer.
+fidan | olgunluk | İzleyenin olgunluğuna bakan? | Hersey-Blanchard | Fidan: Hersey-Blanchard izleyenin büyümesine bakar.
+izgara | 1.1 - 9.9 | Yönetim ızgarasını çizen? | Blake-Mouton | Izgara: Blake-Mouton, en iyisi 9.9.
+tepsi | hizmet | Önce izleyenine hizmet eden lider? | Hizmetkâr (Greenleaf) | Tepsi: Greenleaf'in hizmetkâr lideri.
+gunes | vizyon | İzleyenlerin değerini ve vizyonunu değiştiren? | Dönüşümcü (Burns, Bass) | Güneş: Burns ve Bass'ın dönüşümcü lideri.
+zarf | ödül | Performans karşılığında ödül veren? | Etkileşimci | Zarf: ödül alışverişi, etkileşimci lider.
+kitap | ders | Odağı öğrenme ve öğretim olan? | Öğretimsel | Kitap: öğretimsel lider.
+@ maa-b5 | Okuryazarlık sınıfı | sinif
+kitap | OB1 | Bilgiye ulaşma ve etik kullanma? | Bilgi | Kitap: OB1, bilgi.
+telefon | OB2 | Dijital araçları güvenli kullanma? | Dijital | Telefon: OB2, dijital.
+kumbara | OB3 | Bütçe ve tasarruf? | Finansal | Kumbara: OB3, finansal.
+tablo | OB4 | Görsel iletileri okuma ve üretme? | Görsel | Fotoğraf: OB4, görsel.
+saz | OB5 | Kendi kültürünü ve ötekileri tanıma? | Kültür | Saz: OB5, kültür.
+sandik | OB6 | Hak, sorumluluk, demokratik katılım? | Vatandaşlık | Sandık: OB6, vatandaşlık.
+grafik | OB7 | Veri toplama ve yorumlama? | Veri | Grafik: OB7, veri.
+fidan | OB8 | Çevre, ekonomi, toplum dengesi? | Sürdürülebilirlik | Fidan: OB8, sürdürülebilirlik.
+palet | OB9 | Sanat eserini anlama ve üretme? | Sanat | Palet: OB9, sanat.
+! Medya
+@ maa-b10 | Profil sınıfı: ilk beş | sinif
+kagit | Kerem | Kopyayı reddeden, dürüst ve adil öğrenci? | Ahlaklı | Sınav kâğıdı: Kerem kopyayı reddetti, ahlaklı.
+kursu | Zeynep | Bilgisini münazarada kullanan öğrenci? | Bilge | Kürsü: Zeynep bilgisiyle konuştu, bilge.
+fidan | Ali | Çekinmeden öne çıkıp fidan satan öğrenci? | Cesaretli | Fidan: Ali satışa çıktı, cesaretli.
+palet | Selin | Panoyu güzelleştiren öğrenci? | Estetik | Palet: Selin panoyu süsledi, estetik.
+muhur | Efe | Verdiği sözü tutan öğrenci? | İradeli | Mühür: Efe sözünü tuttu, iradeli.
+! Girişimci
+@ maa-b10 | Profil sınıfı: son beş | sinif
+kalp | Ece | Affeden, şefkatli öğrenci? | Merhametli | Kalp: Ece affetti, merhametli.
+futbol | Can | Spor yapan, kendine bakan öğrenci? | Sağlıklı | Top: Can oynadı, sağlıklı.
+buyutec | Defne | Soru sorup araştıran öğrenci? | Sorgulayıcı | Büyüteç: Defne araştırdı, sorgulayıcı.
+robot | Mert | Yeni bir şey ortaya koyan öğrenci? | Üretken | Robot: Mert yaptı, üretken.
+bayrak | Ayşe | Türkçeye ve ülkesine sahip çıkan öğrenci? | Vatansever | Bayrak: Ayşe sahip çıktı, vatansever.
+! Yaratıcı
