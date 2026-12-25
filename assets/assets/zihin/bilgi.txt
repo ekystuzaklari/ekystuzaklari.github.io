@@ -1,0 +1,275 @@
+// Elle yazılan oyun satırlarının bilgisi (dersin anlatımında hazır cümlesi
+// bulunmayanlar). Biçim: bölüm | satırın sorusu | bilgi
+mev-b1 | Cezaya kaç günde itiraz edilir? | Ceza tebliğ edildikten sonra **7 gün** içinde **yetkili disiplin kuruluna** itiraz edilir; süre geçerse ceza **kesinleşir**.
+mev-b1 | Memurluktan çıkarma ne zaman silinir? | Uyarma ve kınama **5**, ötekiler **10** yıl sonra silinebilir. **Memurluktan çıkarma** ise sicilden **hiç silinmez**.
+mev-b2 | Veteriner hangi sınıftadır? | **Veteriner hekim** şaşırtır: hayvanla uğraşsa da **sağlık hizmetleri** sınıfındadır, teknik hizmetlerde değil.
+mev-b2 | Asker hangi sınıftadır? | **Asker, akademik personel, hâkim ve savcıların** kendi kanunları vardır; 657'nin hizmet sınıfları arasında **yer almazlar**.
+mev-b3 | Alt kat | Birinci genel amaç: Atatürk ilkelerine bağlı, **yurdunu ve milletini seven**, demokratik ve laik devlete karşı görevlerini bilen **yurttaş** yetiştirmek.
+mev-b3 | Tepedeki mum | Son hedef: Türk toplumunu refaha kavuşturmak ve milletimizi **çağdaş uygarlığın** yapıcı, yaratıcı, seçkin **bir ortağı** yapmak.
+mev-b4 | Merkezde izni kim verir? | Bakanlık merkez teşkilatında çalışan memur için soruşturma iznini **o kurumun en üst idari amiri** verir.
+mev-b4 | Kaç günde itiraz edilir? | İzin kararına, tebliğden itibaren **10 gün** içinde itiraz edilir. İzin verilmezse **Cumhuriyet başsavcılığı** ve **şikâyetçi**, verilirse **memur** itiraz eder.
+mev-b4 | Vali ve kaymakam kararına itiraz nereye? | **Kaymakam ve valinin** izin kararına yapılan itiraza **bölge idare mahkemesi** bakar.
+mev-b4 | Merkezin kararına itiraz nereye? | **Bakanlık merkezindeki** üst makamların izin kararına yapılan itiraza **Danıştay** bakar.
+mev-b4 | Karar en geç ne kadar sürede? | İtirazlar öncelikle incelenir ve en geç **3 ay** içinde karara bağlanır; bu kararlar **kesindir**.
+mev-b10 | Başka yere atanan kaç günde yola çıkar? | **Başka yere** atanan memur, tebliğden itibaren **15 gün** içinde yola çıkar. **Aynı yerde** ise ertesi gün işe başlar.
+mev-b11 | Ceza kovuşturmasında kaç ayda bir incelenir? | Ceza kovuşturması nedeniyle uzaklaştırılan memurun durumunu yetkili amir **her iki ayda bir** inceler, göreve dönüp dönmeyeceğine karar verir.
+mev-b12 | Zorunlu kayıt kaç ayda? | Eylül sonunda **69 ayını** dolduran çocuğun ilkokula kaydı **zorunludur**. 66-68 ay ise **velinin isteğine** bağlıdır.
+mev-b12 | Ne olacağını söyleyen kanun | **1739 sayılı Millî Eğitim Temel Kanunu** eğitimin amaçlarını, ilkelerini ve yapısını belirler: **"ne olacak"** sorusunun kanunudur.
+mev-b12 | Nasıl olacağını söyleyen kanun | **222 sayılı İlköğretim ve Eğitim Kanunu** kaydı, devamı, muhtarı, cezayı düzenler: **"nasıl olacak"** sorusunun kanunudur.
+mev-b13 | Kurum idari kurulu yılda kaç kez toplanır? | **Kurum idari kurulu** işveren ve sendika temsilcilerinden oluşur, **yılda en az iki kez** toplanır; çalışma koşullarını ve verimliliği görüşür.
+mev-b13 | Toplu sözleşme ne sıklıkta yapılır? | Kamu görevlilerinin toplu sözleşmesi **iki yılda bir** yapılır ve iki mali yılı kapsar.
+mev-b14 | Sayıştay yapar | **Dış denetimi Sayıştay** yapar. **İç denetim** ise kurumun kendi iç denetçisinin işidir.
+mev-b14 | TBMM adına yapılır | Sayıştay dış denetimi **TBMM adına** yapar ve sonuçlarını Meclise raporlar. İç denetçi **üst yöneticiye** rapor verir.
+mev-b16 | Hangi yılda? | Bakanlıkların teşkilatı **2018**'de **1 sayılı Cumhurbaşkanlığı Kararnamesi** ile yeniden düzenlendi; eski 652 sayılı KHK'nın yerini aldı.
+mev-b18 | 3. madde | **Md. 3:** devlet ülkesi ve milletiyle **bölünmez bütündür**; dili **Türkçe**, marşı **İstiklal Marşı**, başkenti **Ankara**'dır; bayrağı da bu maddededir.
+mev-b20 | Usulüyle çekilen ne kadar dönemez? | **Usulüne uygun** çekilen memur **6 ay**, usule uymadan ayrılan ya da **çekilmiş sayılan** memur **1 yıl** geçmeden dönemez.
+mev-b26 | İyileşmezse ne kadar uzar? | İzin süresi sonunda iyileşmeyen memurun hastalık izni **bir katına kadar** uzatılır; yine iyileşmezse **emeklilik** hükümleri uygulanır.
+mev-b29 | Aday öğretmen | Öğretmenliğe **aday öğretmen** olarak başlanır. Adaylık bir kariyer basamağı **değildir**; başarılı olan **öğretmen** olur.
+mev-b29 | Uzman öğretmen | Öğretmenlikte **on yılını** doldurup eğitim ve sınav şartını tamamlayan **uzman öğretmen** olur.
+mev-b31 | Dersin malzemesi | İlköğretimde **ders kitapları ücretsiz** verilir; öğrenciden kitap parası istenemez.
+mev-b31 | Kayıt bağışa bağlanabilir mi? | Bağış **gönüllüdür**. Kayıt, not ya da belge **bağış şartına bağlanamaz**.
+mev-b32 | Dilekçeye cevap | **3071**'e göre verilen **dilekçeye 30 gün**, **4982**'ye göre yapılan **bilgi edinme** başvurusuna **15 iş günü** içinde cevap verilir.
+mev-b41 | Kararname kaç ayda onaylanır? | Olağanüstü hâl kararnameleri aynı gün Meclise sunulur. **3 ay** içinde görüşülüp karara bağlanmazsa **kendiliğinden yürürlükten kalkar**.
+mev-b41 | TBMM'nin seçtiği | Anayasa Mahkemesinin **15** üyesinden **3**'ünü **TBMM**, **12**'sini **Cumhurbaşkanı** seçer.
+mev-b42 | Kanuna aykırı emir gelince ilk iş | Emri kanuna aykırı gören memur önce **yerine getirmez** ve aykırılığı **emri verene bildirir**.
+mev-b42 | Emrin konusu suçsa | **Konusu suç olan emir** yazılı da olsa **hiçbir şekilde** yerine getirilmez; yapan da **sorumluluktan kurtulamaz**.
+maa-b3 | Kuraldan örneğe | **Tümdengelim** genel kuraldan özel duruma iner; **tümevarım** örneklerden genellemeye çıkar; **analoji** benzer iki durumu karşılaştırır.
+maa-b11 | Toplam? | Eğilimler üç gruptur: **benlik 6**, **sosyal 5**, **entelektüel 10**; toplam **21** eğilim.
+maa-b15 | Eğilim kaç tane? | Modelde **21 eğilim** vardır: benlik 6, sosyal 5, entelektüel 10. **20** sayısı değerlerindir.
+maa-b15 | Değer kaç tane? | Erdem-Değer-Eylem çerçevesinde **20 değer** vardır; çatı değerler **saygı, sorumluluk, adalet**.
+maa-b15 | Profil özelliği kaç tane? | Öğrenci profilinde **10 özellik** vardır: ahlaklı, bilge, cesaretli, estetik, iradeli, merhametli, sağlıklı, sorgulayıcı, üretken, vatansever.
+ink-b1 | İstanbul adına kim geldi? | Amasya Görüşmeleri'ne İstanbul Hükûmeti adına **Salih Paşa** katıldı. Böylece İstanbul, Temsil Heyetini **hukuken tanımış** oldu.
+ink-b1 | Güneyde halkoyu | Misak-ı Millî'ye göre **Arap çoğunluğun** yaşadığı toprakların geleceği **halkoyuyla** belirlenecekti.
+ink-b1 | Doğuda halkoyu | **Kars, Ardahan ve Batum** (Elviye-i Selâse) için gerekirse **yeniden halkoyuna** gidilecekti.
+ink-b1 | Batıda halkoyu | **Batı Trakya**'nın durumu da orada yaşayanların **halkoyuyla** belirlenecekti. Doğu Trakya bunun dışındadır.
+ink-b2 | İstanbul'un fetvasına karşı | İstanbul, Millî Mücadele'ye karşı fetva çıkarınca Ankara, Ankara Müftüsü **Rifat Börekçi** öncülüğünde **karşı fetva** yayımladı.
+ink-b2 | Sonuç | **Sevr** Mebusan Meclisinde onaylanmadı, TBMM tanımadı, **hiç uygulanmadı**; bu yüzden **ölü doğmuş** antlaşma sayılır.
+ink-b3 | Vakıf ve diyanet ayrıldı | 3 Mart 1924'te **Şer'iye ve Evkaf Vekâleti** kaldırıldı; yerine **Diyanet İşleri** ve **Vakıflar** kurumları geldi.
+ink-b3 | Lozan imzalandı | **Lozan Antlaşması 24 Temmuz 1923**'te imzalandı; başkent kararı ve Cumhuriyetin ilanı bundan **sonradır**.
+ink-b4 | Okullar tek çatıda | **Tevhid-i Tedrisat Kanunu (3 Mart 1924)** ile bütün okullar **Maarif Vekâletine** bağlandı.
+ink-b4 | Fadime Nine akşam dersinde | **Millet Mektepleri** 1 Ocak **1929**'da açıldı; yetişkinlere **yeni harfleri** öğretti.
+ink-b4 | Kıyıda Türk gemisi | **Kabotaj Kanunu 1 Temmuz 1926**'da yürürlüğe girdi: Türk kıyılarında taşımacılık yalnız **Türk gemilerinin** hakkı oldu.
+ink-b5 | Harf İnkılabı | Yeni Türk harfleri **1 Kasım 1928**'de kabul edildi; ardından yetişkinler için **Millet Mektepleri** açıldı.
+ink-b6 | Tüzükte | İlkeler ilk kez **1927**'de parti tüzüğünde yer aldı; **1931**'de altı ilke oldu, **1937**'de anayasaya girdi.
+ink-b7 | Geçici olarak İtalya'da kalan | **Uşi Antlaşması (1912)** ile On İki Ada, Balkan Savaşı'nda Yunanistan'ın eline geçmesin diye **geçici olarak** İtalya'ya bırakıldı.
+ink-b7 | I. Balkan'da Osmanlı'ya karşı kaç devlet? | I. Balkan Savaşı'nda **4** devlet vardı: **Bulgaristan, Yunanistan, Sırbistan, Karadağ**. **Romanya** yalnız ikincisindedir.
+ink-b7 | Şemsi Efendi | Mahalle Mektebinden sonra, yeni yöntemlerle ders verilen **Şemsi Efendi İlkokulu**'na geçti.
+ink-b7 | Mülkiye Rüştiyesi | **Selanik Mülkiye Rüştiyesi** sivil ortaokuldu; buradan **Askerî Rüştiye**'ye geçti.
+ink-b7 | Askerî Rüştiye | **Selanik Askerî Rüştiyesi** ile askerlik eğitimi başladı; ardından **Manastır Askerî İdadisi** gelir.
+ink-b7 | Harp Okulu | Manastır'dan sonra İstanbul'da **Harp Okulu**'nu, ardından **Harp Akademisi**'ni bitirdi.
+ink-b7 | Harp Akademisi | **1905**'te Harp Akademisi'nden **kurmay yüzbaşı** olarak mezun oldu; ilk görev yeri **Şam**'daki 5. Ordu'ydu.
+ink-b8 | Kafkas | **Kafkas taarruz cephesidir**; **Sarıkamış** burada yaşandı. Mustafa Kemal bu cephede savaştı, **Muş ve Bitlis**'i geri aldı.
+ink-b9 | Irak'a kalan | **Musul**, **1926 Ankara Antlaşması** ile Irak'a bırakıldı; Misak-ı Millî'den verilen tavizlerdendir.
+ink-b9 | Gaziantep | Antep'e **Gazi** unvanı savaş sürerken, **1921**'de TBMM kararıyla verildi. Maraş (1973) ve Urfa (1984) çok sonradır.
+ink-b9 | Şehir | **Mudanya Ateşkesi (11 Ekim 1922)** ile **İstanbul** savaş yapılmadan kurtarıldı.
+ink-b9 | Su yolu | **Mudanya Ateşkesi** ile **Boğazlar** bölgesi de savaş yapılmadan kurtarıldı.
+ink-b9 | Avrupa yakası | **Doğu Trakya** Mudanya ile savaşsız alındı. Batı Trakya ise sınırlarımızın **dışında** kaldı.
+ink-b10 | 1921 Ankara | **1921 Ankara Antlaşması**'yla Fransa savaştan çekildi, Hatay dışında **güney sınırımız** çizildi.
+ink-b11 | Doğu mu, güney cephesi mi kapandı? | **Doğu Cephesi** Aralık **1920**'de Gümrü ile kapandı; **Güney Cephesi** Ekim **1921**'de Ankara Antlaşması ile.
+ink-b12 | Halkoyu istenen yerler | **Misak-ı Millî**, Arap toprakları, Batı Trakya ve Kars-Ardahan-Batum için **halkoyu** istedi.
+ink-b14 | KKTC'nin ilanı | **Kuzey Kıbrıs Türk Cumhuriyeti 15 Kasım 1983**'te ilan edildi; kurucu cumhurbaşkanı **Rauf Denktaş**'tır.
+ink-b14 | 1971 muhtırasının anayasası | **1960** müdahalesi 1961, **1980** müdahalesi 1982 Anayasası'nı getirdi. **1971 muhtırası** yeni anayasa **getirmedi**.
+gk-b2 | Antalya'ya | **Akdeniz ikliminde** yazlar **sıcak ve kurak**, kışlar **ılık ve yağışlıdır**; bitki örtüsü **makidir**.
+gk-b2 | Konya'ya | **Karasal iklimin** görüldüğü İç Anadolu'da en çok yağış **ilkbaharda** düşer; bitki örtüsü **bozkırdır**.
+gk-b2 | Yazı kurak | **Akdeniz ikliminde** yazlar **sıcak ve kurak**, kışlar **ılık ve yağışlıdır**; bitki örtüsü **makidir**.
+gk-b2 | İlkbaharı yağışlı | **Karasal iklimin** görüldüğü İç Anadolu'da en çok yağış **ilkbaharda** düşer; bitki örtüsü **bozkırdır**.
+gk-b8 | Çıraklık | Mimar Sinan **Şehzade Camii**'ni çıraklık, **Süleymaniye**'yi kalfalık, **Selimiye**'yi ustalık eseri sayar.
+gk-b13 | Yönetim öğüdü | **Kutadgu Bilig**: **Yusuf Has Hacib** yazdı. Hükümdara iyi yönetimi öğreten bir **siyasetnamedir**.
+gk-b13 | Ahlak öğüdü | **Atabetü'l-Hakayık**: **Edip Ahmet Yükneki** yazdı; ahlak ve öğüt kitabıdır.
+gk-b14 | Cüzdan | **İlk Osmanlı parası** Orhan Bey döneminde basıldı; ilk düzenli ordu ve ilk medrese de onundur.
+gk-b14 | Okul | **İlk Osmanlı medresesi** Orhan Bey döneminde, **1331**'de **İznik**'te açıldı.
+gk-b14 | Gemi | Osmanlı, Orhan Bey döneminde **1353**'te **Çimpe Kalesi** ile **Rumeli'ye geçti**.
+gk-b18 | Vaka-i Hayriye | **1826**'da II. Mahmut **Yeniçeri Ocağı**'nı kaldırdı. Bu olaya "hayırlı olay" anlamında **Vaka-i Hayriye** denir.
+gk-b21 | Ulu Cami | **Bursa Ulu Camii**'ni **Yıldırım Bayezid** yaptırdı. Yeşil Cami ve Türbe ise **Çelebi Mehmet** dönemindendir.
+gk-b22 | Veli izniyle evlenme | Olağan evlenme yaşı **17**'nin doldurulmasıdır ve **veli izni** gerekir. **16** yaş için **hâkim kararı** şarttır.
+eb-b3 | Sopa | **Zorlayıcı güç** cezaya ve yaptırıma dayanır; en çok direnç doğuran güç kaynağıdır.
+eb-b3 | Yönetim ızgarası | **Blake ve Mouton**'un ızgarası üretime ve insana ilgiyi ölçer: **1.1 zayıf**, **9.1 görev**, **1.9 kulüp**, **5.5 orta yol**, **9.9 takım**.
+eb-b6 | r kaçtan sonra çok iyi? | Ayırt edicilik (r) **0,40 ve üstünde** madde **çok iyidir**; **0,20**'nin altındaki madde atılır ya da düzeltilir.
+eb-b7 | Son görüşme | Klinik denetimde gözlem verisi çözümlendikten sonra denetçi ile öğretmen **son görüşmede** birlikte değerlendirir.
+eb-b10 | Öcümü alırım | Dreikurs'a göre incinen öğrenci **intikam** amacıyla başkalarını incitmeye çalışır. Öteki amaçlar: ilgi, güç, yetersizlik.
+eb-b14 | Aciliyet | Kotter'in ilk adımı **aciliyet duygusu** yaratmaktır: herkes değişimin **neden şimdi** gerektiğini görmelidir.
+eb-b14 | Koalisyon | İkinci adımda değişimi taşıyacak **güçlü bir ekip (koalisyon)** kurulur.
+eb-b14 | Vizyon | Üçüncü adımda değişimin nereye varacağını gösteren **vizyon** oluşturulur; dördüncüde herkese **iletilir**.
+eb-b14 | Engelleri kaldırma | Beşinci adımda değişimin önündeki **engeller kaldırılır**, çalışanlar **yetkilendirilir**.
+mev-b1 | Amire hâl ve hareketle saygısızlık etti | Amire **hâl ve hareketle** saygısızlık **kınama**, **sözle** saygısızlık **aylıktan kesme** gerektirir.
+mev-b37 | Amire hâl ve hareketle saygısızlık etti | Amire **hâl ve hareketle** saygısızlık **kınama**, **sözle** saygısızlık **aylıktan kesme** gerektirir.
+mev-b1 | Amire sözle saygısızlık etti | Amire **sözle** saygısızlık **aylıktan kesme**, **hâl ve hareketle** saygısızlık **kınama** gerektirir.
+mev-b37 | Amire sözle saygısızlık etti | Amire **sözle** saygısızlık **aylıktan kesme**, **hâl ve hareketle** saygısızlık **kınama** gerektirir.
+mev-b1 | Resmî aracı özel işinde kullandı | Resmî aracı **özel işinde** kullanmak **kınama**dır. İşin içine **menfaat** girerse **aylıktan kesme** olur.
+mev-b37 | Resmî aracı özel işinde kullandı | Resmî aracı **özel işinde** kullanmak **kınama**dır. İşin içine **menfaat** girerse **aylıktan kesme** olur.
+mev-b1 | Resmî aracı özel menfaat için kullandı | Resmî aracı **menfaat sağlamak** için kullanmak **aylıktan kesme**dir. Yalnız özel işte kullanmak **kınama**dır.
+mev-b37 | Resmî aracı özel menfaat için kullandı | Resmî aracı **menfaat sağlamak** için kullanmak **aylıktan kesme**dir. Yalnız özel işte kullanmak **kınama**dır.
+mev-b1 | Resmî belgeyi kaybetti | Resmî belge, araç ve gereci **kaybetmek** kusurdur, cezası **kınama**dır. **Kasıtla** hor kullanmak **aylıktan kesme** gerektirir.
+mev-b37 | Resmî belgeyi kaybetti | Resmî belge, araç ve gereci **kaybetmek** kusurdur, cezası **kınama**dır. **Kasıtla** hor kullanmak **aylıktan kesme** gerektirir.
+mev-b1 | Yalan ve yanlış beyanda bulundu | Görevle ilgili konuda yükümlü olduğu kişilere **sözlü** yalan ve yanlış beyanda bulunmak **aylıktan kesme** gerektirir.
+mev-b37 | Yalan ve yanlış beyanda bulundu | Görevle ilgili konuda yükümlü olduğu kişilere **sözlü** yalan ve yanlış beyanda bulunmak **aylıktan kesme** gerektirir.
+mev-b1 | Kılık kıyafete aykırı giyindi | Belirlenen **kılık ve kıyafet** hükümlerine aykırı davranmak en hafif cezayı, **uyarma**yı gerektirir.
+mev-b37 | Kılık kıyafete aykırı giyindi | Belirlenen **kılık ve kıyafet** hükümlerine aykırı davranmak en hafif cezayı, **uyarma**yı gerektirir.
+mev-b1 | Tasarruf tedbirlerine uymadı | Belirlenen **tasarruf tedbirlerine** uymamak **uyarma** cezası gerektirir.
+mev-b37 | Tasarruf tedbirlerine uymadı | Belirlenen **tasarruf tedbirlerine** uymamak **uyarma** cezası gerektirir.
+mev-b1 | Göreve geç gelme | Göreve özürsüz **geç gelmek** ya da **erken ayrılmak** **uyarma** gerektirir. **Hiç gelmemek** daha ağırdır: 1-2 günde aylıktan kesme.
+mev-b1 | Göreve özürsüz geç geldi | Göreve özürsüz **geç gelmek** ya da **erken ayrılmak** **uyarma** gerektirir. **Hiç gelmemek** daha ağırdır: 1-2 günde aylıktan kesme.
+mev-b1 | 1-2 gün gelmeme | Özürsüz **1 ya da 2 gün** gelmemenin cezası **aylıktan kesme**dir; **3-9 gün** olursa **kademe durdurma**ya çıkar.
+mev-b1 | 3-9 gün gelmeme | Özürsüz ve kesintisiz **3-9 gün** gelmemenin cezası **kademe ilerlemesinin durdurulması**dır.
+mev-b1 | Aylıktan kesme | **Aylıktan kesme:** memurun **brüt** aylığından **1/30 ile 1/8** arasında kesinti yapılır.
+mev-b37 | Aylıktan kesme | **Aylıktan kesme:** memurun **brüt** aylığından **1/30 ile 1/8** arasında kesinti yapılır.
+mev-b1 | Kademe durdurma | **Kademe durdurma:** memurun bulunduğu kademede ilerlemesi **1-3 yıl** durdurulur.
+mev-b37 | Kademe durdurma | **Kademe durdurma:** memurun bulunduğu kademede ilerlemesi **1-3 yıl** durdurulur.
+mev-b1 | Çıkarma | **Memurluktan çıkarma:** en ağır ceza; bir daha memurluğa **atanmamak üzere** görevden çıkarılır. Yetki **yüksek disiplin kurulunda**dır.
+mev-b37 | Çıkarma | **Memurluktan çıkarma:** en ağır ceza; bir daha memurluğa **atanmamak üzere** görevden çıkarılır. Yetki **yüksek disiplin kurulunda**dır.
+mev-b37 | Kınama | **Kınama:** memura, görevinde ve davranışlarında **kusurlu olduğu** yazıyla bildirilir.
+mev-b37 | Uyarma | **Uyarma:** memura, görevinde ve davranışlarında **daha dikkatli olması gerektiği** yazıyla bildirilir.
+mev-b2 | 4/B | **4/B sözleşmeli personel:** zorunlu ve istisnai hâllerde, **özel meslek bilgisi** isteyen geçici işlerde **sözleşmeyle** çalışır; işçi sayılmaz.
+mev-b5 | Kim yazdı? | Dilekçede **ad ve soyad**, **imza** ve **iş ya da yerleşim yeri adresi** bulunur. Biri eksikse dilekçe **incelenmez**.
+mev-b5 | Altına ne atılır? | Dilekçede **ad ve soyad**, **imza** ve **iş ya da yerleşim yeri adresi** bulunur. Biri eksikse dilekçe **incelenmez**.
+mev-b5 | Cevap nereye gelecek? | Dilekçede **ad ve soyad**, **imza** ve **iş ya da yerleşim yeri adresi** bulunur. Biri eksikse dilekçe **incelenmez**.
+mev-b7 | Çok gizli | Gizlilikte sıra: **çok gizli > gizli > özel > hizmete özel**. **Çok gizli** belge açıklanırsa Devlete **son derece büyük** zarar verir.
+mev-b7 | Gizli | Gizlilikte sıra: **çok gizli > gizli > özel > hizmete özel**. **Gizli**, çok gizlinin hemen **altındadır**.
+mev-b7 | Özel | Gizlilikte sıra: **çok gizli > gizli > özel > hizmete özel**. **Özel**, üçüncü sıradadır.
+mev-b8 | 10 yıla kadar hizmet | Hizmeti **1 yıldan 10 yıla kadar** olan memurun yıllık izni **20 gün**, **10 yıldan fazla** olanın **30 gün**dür.
+mev-b8 | 10 yıldan fazla hizmet | Hizmeti **1 yıldan 10 yıla kadar** olan memurun yıllık izni **20 gün**, **10 yıldan fazla** olanın **30 gün**dür.
+mev-b8 | 10 yıla kadar hizmette kaç gün? | Hizmeti **1 yıldan 10 yıla kadar** olan memurun yıllık izni **20 gün**, **10 yıldan fazla** olanın **30 gün**dür.
+mev-b8 | 10 yıldan fazla hizmette kaç gün? | Hizmeti **1 yıldan 10 yıla kadar** olan memurun yıllık izni **20 gün**, **10 yıldan fazla** olanın **30 gün**dür.
+mev-b8 | Ölüm kaç gün? | **Eşinin, çocuğunun, kendisinin veya eşinin ana, baba ve kardeşinin** ölümünde memura **7 gün** izin verilir.
+mev-b8 | Amirin verdiği mazeret izni kaç gün? | Amir, uygun gördüğü mazeret için yılda **10 güne kadar** izin verebilir. Zorunlulukta verilen **ek 10 gün** yıllık izinden düşülür; öğretmenlere bu ek **verilmez**.
+mev-b9 | Uzman için öğretmenlikte kaç yıl? | **Uzman öğretmenlik** için **öğretmenlikte en az 10 yıl** gerekir; başöğretmenlikte ise 10 yıl **uzmanlıkta** aranır.
+mev-b9 | Uzman öğretmen | **Uzman öğretmenlik** için **öğretmenlikte en az 10 yıl** gerekir; başöğretmenlikte ise 10 yıl **uzmanlıkta** aranır.
+mev-b9 | Öğretmen | Adaylığını başarıyla bitiren **öğretmen** olur. Sonraki basamaklar **uzman öğretmen** ve **başöğretmen**dir.
+mev-b29 | Öğretmen | Adaylığını başarıyla bitiren **öğretmen** olur. Sonraki basamaklar **uzman öğretmen** ve **başöğretmen**dir.
+mev-b29 | Başöğretmen | **Uzman öğretmenlikte 10 yılını** dolduran, eğitim ve sınav şartını tamamlayınca **başöğretmen** olur.
+mev-b14 | Kurumun içinden yapılır | **İç denetim** kurumun kendi **iç denetçilerince** yapılır ve üst yöneticiye raporlanır. **Dış denetim** Sayıştayındır.
+mev-b14 | Ucuza alınır | **Ekonomiklik:** aynı işi **en az maliyetle** görmek. Verimlilik en çok sonucu, etkililik amaca ulaşmayı anlatır.
+mev-b14 | En çok sonucu verir | **Verimlilik:** eldeki kaynaktan **en çok sonucu** almak. Ekonomiklik ucuza almayı, etkililik amaca ulaşmayı anlatır.
+mev-b14 | İşe yarar yere harcanır | **Etkililik:** harcamanın **amacına ulaşması**. Ekonomiklik ucuza almayı, verimlilik en çok sonucu anlatır.
+mev-b15 | Kaymakam nerenin başıdır? | **Kaymakam ilçenin** genel idare amiridir, valiye bağlı çalışır; **vali** ise ilin başıdır.
+mev-b19 | Genel ve özel af için çoğunluk | Genel ve özel af ilanına TBMM, üye tamsayısının **beşte üç** çoğunluğuyla (**360**) karar verir.
+mev-b21 | Okulun havası: demirbaş eve gitmez | **Kontrol ortamı** öteki bileşenlerin temelidir: kurumun **etik değerleri**, dürüstlüğü ve yönetim anlayışı.
+mev-b21 | En çok ne kaybolur? | **Risk değerlendirmesi:** hedefleri tehlikeye atan **riskleri belirlemek** ve önemini tartmak.
+mev-b21 | Zimmet tutanağı, çıkış imzası | **Kontrol faaliyetleri:** riski azaltan **tutanak, imza, onay ve görev ayrımı** gibi işlemler.
+mev-b21 | Panodaki duyuru | **Bilgi ve iletişim:** gerekli bilginin doğru kişiye **zamanında ulaşması**.
+mev-b21 | Yıl sonu sayımı | **İzleme:** iç kontrolün işleyip işlemediğini **sürekli gözden geçirmek**.
+mev-b26 | Diğer hastalıklar kaç ay? | Hastalık izni **kanser, verem, akıl hastalığı** gibi uzun tedavide **18 aya**, **diğer hastalıklarda 12 aya** kadardır.
+mev-b30 | Kime bildirir? | Okul, özürsüz devam etmeyen öğrenciyi önce **velisine** bildirir; sürerse iş **mülki amire** gider.
+mev-b30 | Sürerse kime bildirir? | Veliye bildirimden sonra devamsızlık sürerse durum **mülki amire** bildirilir; para cezasını da o verir.
+mev-b30 | İlk kim takip eder? | Devamsızlığı önce **okul yönetimi** izler ve veliye bildirir; sürerse **mülki amir** devreye girer.
+mev-b39 | Küçük çiftçiye nasıl ödenir? | Kamulaştırmada **küçük çiftçinin** işlettiği toprağın bedeli **her hâlde peşin** ödenir; taksit yapılmaz.
+mev-b40 | Hangi çoğunlukla? | Anayasa Mahkemesi parti kapatmaya toplantıya katılan üyelerin **üçte iki** oy çokluğuyla karar verir.
+mev-b41 | Cumhurbaşkanının seçtiği | Anayasa Mahkemesinin **15** üyesinden **12**'sini **Cumhurbaşkanı**, **3**'ünü **TBMM** seçer.
+mev-b42 | Haftalık çalışma süresi | Memurların haftalık çalışma süresi genel olarak **40 saat**tir; **cumartesi ve pazar** tatildir.
+mev-b42 | Ödeyen kurum kime döner? | Kurum, zarar görene ödediği parayı kusurlu **memurdan geri ister**. Buna **rücu** denir.
+mev-b42 | İlde kim belirler? | Günlük çalışma saatini **merkezde Cumhurbaşkanı**, **illerde vali** belirler.
+maa-b2 | Say | **Saygı**, sorumluluk ve adaletle birlikte üç **çatı değerden** biridir; insana, kendine ve çevreye değer vermektir.
+maa-b2 | Üstlen | **Sorumluluk**, saygı ve adaletle birlikte üç **çatı değerden** biridir; görevini üstlenip sonucunu taşımaktır.
+maa-b2 | Hakkını ver | **Adalet**, saygı ve sorumlulukla birlikte üç **çatı değerden** biridir; herkese hakkını vermektir.
+maa-b3 | Zemin kat | **KB1 Temel beceriler** en basit düzeydir: **saymak, okumak, yazmak, çizmek, ölçmek**; ötekilerin temelidir.
+maa-b3 | Zemin kat: say, oku, yaz | **KB1 Temel beceriler** en basit düzeydir: **saymak, okumak, yazmak, çizmek, ölçmek**; ötekilerin temelidir.
+maa-b3 | Orta kattaki yirmi oda | **KB2 Bütünleşik beceriler 20 tanedir:** çelişki giderme, sınıflandırma, tümevarım gibi, süreç bileşenleri olan beceriler.
+maa-b3 | Örnekten kurala | **Tümevarım** örneklerden genellemeye çıkar; **tümdengelim** genel kuraldan özel duruma iner.
+maa-b3 | Benzerden benzere | **Analojik akıl yürütme** iki benzer durumu karşılaştırır; birinde geçerli olandan öteki için sonuç çıkarır.
+maa-b6 | Beş odaya gir | **Uygulamalar**, öğrenme-öğretme yaşantılarının son öğesidir; öğrenme çıktısına ulaştıran **etkinlikler** burada yer alır.
+maa-b9 | Oku | **Eğitim**, sosyal sorumluluk programının alanlarındandır; ötekiler kültür, spor, sağlık, sosyal hizmet, çevre koruma, afet ve acil durum.
+maa-b9 | İyileş | **Sağlık**, sosyal sorumluluk programının alanlarındandır; ötekiler eğitim, kültür, spor, sosyal hizmet, çevre koruma, afet ve acil durum.
+maa-b11 | Öğretmene | **Öz güven**, benlik eğilimlerindendir: kişinin kendi değerine ve yapabileceklerine **güvenmesi**.
+maa-b12 | Zorlanan Can | **Destekleme:** öğrenme çıktılarına ulaşmakta **zorlanan** öğrenciler için; ek örnek, basitleştirme ve adım adım yardım.
+maa-b13 | Yolda bakar | Değerlendirme **süreç temellidir**: öğrenmenin yalnız sonuna değil, **ilerleyişine** de bakılır.
+maa-b14 | Sosyal-duygusal (SDB) | **Sosyal-duygusal öğrenme becerileri (SDB)**, değerler ve okuryazarlıkla birlikte **programlar arası bileşendir**: bütün derslere nüfuz eder.
+maa-b14 | Sosyal-duygusal beceriler (SDB) | **Sosyal-duygusal öğrenme becerileri (SDB)**, değerler ve okuryazarlıkla birlikte **programlar arası bileşendir**: bütün derslere nüfuz eder.
+maa-b14 | Değerler (D) | **Değerler (D)**, SDB ve okuryazarlıkla birlikte **programlar arası bileşendir**: bütün derslere nüfuz eder.
+maa-b14 | Okuryazarlık (OB) | **Okuryazarlık becerileri (OB)**, SDB ve değerlerle birlikte **programlar arası bileşendir**: bütün derslere nüfuz eder.
+maa-b14 | Kavramsal beceriler (KB) | **Kavramsal beceriler (KB)**, alan becerileri ve eğilimlerle birlikte **öğrenme çıktılarını** oluşturur.
+maa-b14 | Ne? | **Ne kazandırıyoruz?** Bilgiyle birlikte **beceri, eğilim ve değer**.
+maa-b1 | Akıl ile duygu | **Akıl-duygu**, modeldeki beş dengeden biridir: düşünen ama hissetmeyi de bilen insan.
+maa-b1 | Ben ile biz | **İnsan-toplum**, modeldeki beş dengeden biridir: hem kendini hem toplumu gözeten insan.
+maa-b1 | Bugün ile burası | **Zaman-mekân**, modeldeki beş dengeden biridir: yaşadığı çağı ve yeri bilen insan.
+maa-b1 | Ekmek ile anlam | **Madde-mana**, modeldeki beş dengeden biridir: maddi ihtiyaç ile anlam arayışı bir arada.
+maa-b1 | İstek ile vicdan | **Nefis-vicdan**, modeldeki beş dengeden biridir: isteklerini vicdanıyla tartan insan.
+maa-b4 | OB | **OB = okuryazarlık becerileri**; dokuz tanedir (**OB1-OB9**).
+maa-b4 | SDB | **SDB = sosyal-duygusal öğrenme becerileri**; üç gruptur: **benlik, sosyal yaşam, ortak beceriler**.
+maa-b7 | Farklılaştırma | **Farklılaştırma** iki yanlıdır: ileride olana **zenginleştirme**, zorlanana **destekleme**.
+maa-b7 | Öğrenme kanıtları | **Öğrenme kanıtları** ölçme ve değerlendirmedir: çıktıya ulaşıldığını **neyle gördüğümüz**.
+maa-b7 | Öğrenme çıktıları | **Öğrenme çıktıları**, öğrencinin sonunda **neye ulaşacağını** süreç bileşenleriyle birlikte yazar.
+maa-b7 | Öğretmen yansıtmaları | **Öğretmen yansıtmaları:** öğretmen uygulamadan sonra **neyin iyi gittiğini**, neyin değişmesi gerektiğini yazar.
+ink-b1 | Meclis | **TBMM 23 Nisan 1920**'de **Ankara**'da açıldı; Temsil Heyeti Ankara'ya **27 Aralık 1919**'da gelmişti.
+ink-b1 | Sivas | **Sivas Kongresi (4-11 Eylül 1919):** bütün cemiyetler **Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti** adıyla birleşti.
+ink-b2 | Halifeyi öne süren | **İstanbul Hükûmeti**, halifenin adını kullanarak ayaklanma çıkardı: **Anzavur** ve **Kuva-yı İnzibatiye (Hilafet Ordusu)**.
+ink-b8 | Çanakkale | **Çanakkale savunma cephesidir** ve kazanılan **tek cephedir**. Mustafa Kemal burada savaştı, **Anafartalar**'da tanındı.
+ink-b8 | Kanal | **Kanal taarruz cephesidir:** Süveyş'i alıp İngiltere'nin sömürge yolunu kesmek istendi. Mustafa Kemal bu cephede **savaşmadı**.
+ink-b8 | Irak | **Irak Cephesi**'nde **Kut'ül-Amare** zaferi kazanıldı. Mustafa Kemal bu cephede **savaşmadı**.
+ink-b8 | Altı vilayet karışırsa işgal | **24. madde:** Doğu'daki **altı ilde (Vilayet-i Sitte)** karışıklık çıkarsa İtilaf Devletleri buraları işgal edebilecekti; amaç **Ermeni devletine** zemindi.
+ink-b9 | Davet nereye? | **I. İnönü** zaferinden sonra İtilaf Devletleri TBMM'yi **Londra Konferansı**'na (1921) çağırdı; böylece Meclis'i tanımış oldular.
+ink-b9 | Mehmet Akif'in yazdığı | **İstiklal Marşı**'nı **Mehmet Akif Ersoy** yazdı; TBMM **12 Mart 1921**'de kabul etti.
+ink-b9 | 1939'da dönen | **Hatay** 1921 Ankara Antlaşması'yla sınır dışında kalmıştı; **1939**'da Türkiye'ye katıldı.
+ink-b9 | Sakarya Zaferi | **Sakarya Meydan Muharebesi 23 Ağustos - 13 Eylül 1921** arasında sürdü; Mustafa Kemal'e **Gazilik ve Mareşallik** verildi.
+ink-b9 | Kahramanmaraş | Maraş'a **Kahraman** unvanı **1973**'te verildi. Antep **1921**'de Gazi, Urfa **1984**'te Şanlı oldu.
+ink-b9 | Şanlıurfa | Urfa'ya **Şanlı** unvanı **1984**'te verildi. Antep **1921**'de Gazi, Maraş **1973**'te Kahraman oldu.
+ink-b9 | İlk anayasa | **Teşkilat-ı Esasiye (20 Ocak 1921)**, yeni Türk devletinin **ilk anayasasıdır**; I. İnönü'den sonra kabul edildi.
+ink-b11 | Savaş mı, 1921 Anayasası mı? | **I. İnönü Savaşı 6-10 Ocak 1921**'de, **1921 Anayasası 20 Ocak 1921**'de: önce **savaş**.
+ink-b14 | Bağdat Paktı | **Bağdat Paktı (1955):** Türkiye, Irak, İran, Pakistan ve İngiltere arasında; Irak ayrılınca **CENTO** adını aldı.
+ink-b6 | Aşarın kaldırılması | **Aşar vergisi (1925)** köylünün yükünü kaldırdı; halkı eşit gören **Halkçılık** ilkesiyle ilgilidir.
+ink-b6 | Halifeliğin kaldırılması | **Halifeliğin kaldırılması (3 Mart 1924)** din ve devlet işlerini ayırdı: **Laiklik**.
+ink-b6 | Kabotaj Kanunu | **Kabotaj Kanunu** kıyılarımızda taşımacılığı **Türk gemilerine** verdi; millî bağımsızlığı güçlendirdiği için **Milliyetçilik** ilkesindendir.
+ink-b7 | Manastır İdadisi | **Manastır Askerî İdadisi** lise düzeyindeydi; buradan **İstanbul Harp Okulu**'na geçti.
+gk-b1 | Kapıkule | **Kapıkule** (Edirne) **Bulgaristan**'a açılır ve Türkiye'nin **en işlek** kara sınır kapısıdır.
+gk-b1 | İpsala | **İpsala** (Edirne) **Yunanistan**'a açılır. Yunanistan'a açılan öteki kapı **Pazarkule**'dir.
+gk-b1 | Sarp | **Sarp** (Artvin) **Gürcistan**'a açılır; Karadeniz kıyısındadır.
+gk-b1 | Gürbulak | **Gürbulak** (Ağrı) **İran**'a açılır. **Kapıköy** (Van) ve **Esendere** (Hakkâri) de İran kapısıdır.
+gk-b1 | Dilucu | **Dilucu** (Iğdır) **Nahçıvan**'a açılır; Türkiye'nin **en doğu** noktası da buradadır.
+gk-b1 | Habur | **Habur** (Şırnak) **Irak**'a açılan sınır kapısıdır.
+gk-b1 | Cilvegözü | **Cilvegözü** (Hatay) **Suriye**'ye açılır. **Öncüpınar** (Kilis) ve **Nusaybin** (Mardin) de Suriye kapısıdır.
+gk-b2 | Erzurum'a | **Erzurum-Kars** çevresi yükselti ve karasallık yüzünden Türkiye'nin **en soğuk** yeridir.
+gk-b2 | Karadeniz | Karadeniz iklimi her mevsim yağışlıdır; doğal bitki örtüsü bu yüzden **ormandır**.
+gk-b10 | Perdeli kabin | **Gizli oy:** seçmen oyunu **kimseye göstermeden** kullanır. Sayım ise tersine **açık** yapılır.
+gk-b10 | Herkes oy verir | **Genel oy:** servet, öğrenim, cinsiyet ayrımı olmadan yaş şartını taşıyan **her vatandaş** oy verir.
+gk-b10 | Herkesin oyu bir | **Eşit oy:** her seçmenin **bir oyu** vardır ve oyların ağırlığı aynıdır.
+gk-b10 | Kimse zorlamaz | **Serbest seçim:** seçmen **baskı altında kalmadan**, dilediğine oy verir.
+gk-b10 | Sandık herkesin önünde açılır | **Açık sayım ve döküm:** oylar **herkesin önünde** sayılır; oy verme ise **gizlidir**.
+gk-b14 | Asker | **Orhan Bey** döneminde **ilk düzenli ordu** (yaya ve müsellem) kuruldu; ilk medrese ve ilk para da onundur.
+gk-b18 | Son kazanç | **Belgrat Antlaşması (1739)**, Osmanlı'nın **son kazançlı** antlaşmasıdır.
+gk-b18 | İlk büyük kayıp | **Karlofça Antlaşması (1699)**, Osmanlı'nın **ilk büyük toprak kaybıdır**.
+gk-b18 | Moğol'a kaybedilir | **Kösedağ (1243):** Türkiye Selçukluları **Moğollara** yenildi, Anadolu Moğol egemenliğine girdi.
+gk-b18 | Kösedağ | **Kösedağ (1243):** Türkiye Selçukluları **Moğollara** yenildi, Anadolu Moğol egemenliğine girdi.
+eb-b2 | Neoklasik | **Neoklasik kuram** insanı **sosyal** varlık sayar; çıkışı **Hawthorne** araştırmalarıdır, öncüsü **Mayo**'dur.
+eb-b2 | P | **P = Planla.** PUKÖ'nün ilk adımı: hedefi ve yolu belirle.
+eb-b2 | U | **U = Uygula.** PUKÖ'nün ikinci adımı: planı, mümkünse küçük ölçekte dene.
+eb-b2 | K | **K = Kontrol et.** PUKÖ'nün üçüncü adımı: sonucu hedefle karşılaştır.
+eb-b2 | Ö | **Ö = Önlem al.** PUKÖ'nün son adımı: aksayanı düzelt, sonra döngü **yeniden** başlar.
+eb-b3 | Örnek ol | **İdealleştirilmiş etki:** lider davranışıyla **örnek olur**, izleyenler ona güvenir ve benzemek ister.
+eb-b3 | Coştur | **İlham verici motivasyon:** lider ortak vizyonla izleyenleri **coşturur**, onlara umut verir.
+eb-b3 | Düşündür | **Entelektüel uyarım:** lider alışılmışı **sorgulatır**, yeni çözümler üretmeye yöneltir.
+eb-b5 | Söylenen | **Değerler**, Schein'e göre kültürün ikinci düzeyidir: örgütün **benimsediğini söylediği** ilkeler. Üstte yapay ürünler, altta varsayımlar vardır.
+eb-b6 | p neyi gösterir? | **Madde güçlüğü (p)** maddeyi doğru cevaplayanların oranıdır; **1'e yaklaştıkça** madde **kolaydır**.
+eb-b6 | Eşit böl, sıfırı göreceli | **Eşit aralıklı ölçek:** aralıklar eşittir ama sıfır **görecelidir** (sıcaklık, takvim yılı). Gerçek sıfır **oranlı** ölçektedir.
+eb-b9 | Kavrama | **Kavrama:** öğrenci bilgiyi **kendi cümleleriyle** açıklar, yorumlar, özetler.
+eb-b9 | Uygulama | **Uygulama:** öğrenilen bilgiyi **yeni bir durumda** kullanmak, problem çözmek.
+eb-b9 | Analiz | **Analiz:** bütünü **parçalarına ayırıp** aralarındaki ilişkiyi görmek.
+eb-b9 | Sentez | **Sentez:** parçaları birleştirip **özgün, yeni** bir bütün kurmak.
+eb-b9 | Değerlendirme | **Değerlendirme:** ölçüte göre **yargıya varmak**; Bloom'un ilk sınıflamasında **en üst** basamaktır.
+eb-b9 | Bilgi | **Bilgi:** öğrenileni görünce **tanımak** ya da sorulunca **hatırlamak**; Bloom'un ilk basamağıdır.
+eb-b9 | Düşün | **Zihinsel beceriler:** kavram ve kuralları **kullanarak** problem çözmek. Gagne'nin beş öğrenme ürününden biridir.
+eb-b9 | Yol bul | **Bilişsel stratejiler:** kişinin **kendi öğrenmesini yönetmesi**. Gagne'nin beş öğrenme ürününden biridir.
+eb-b9 | İste | **Tutumlar:** kişinin seçimini etkileyen **eğilimler**. Gagne'nin beş öğrenme ürününden biridir.
+eb-b9 | Yap | **Psikomotor beceriler:** zihin ile kasların **birlikte** çalıştığı beceriler. Gagne'nin beş öğrenme ürününden biridir.
+eb-b10 | Bana bak | **İlgi çekme:** öğrenci ancak **fark edilince** değerli olduğunu sanır. Dreikurs'un ilk amacıdır.
+eb-b10 | Ben güçlüyüm | **Güç gösterme:** öğrenci öğretmenle **inatlaşır**, "bana yaptıramazsın" der.
+eb-b10 | Zaten yapamam | **Yetersizlik gösterme:** öğrenci **pes etmiştir**, kendisinden bir şey beklenmesin ister.
+eb-b11 | Geleceğim | **Mesleki rehberlik:** öğrencinin kendini ve meslekleri tanıyıp **geleceğini planlaması**. Öteki alanlar eğitsel ve kişisel-sosyal.
+eb-b12 | Bilen | **Kuramsal (teorik) insan:** en çok **gerçeğe ve bilgiye** değer verir. Spranger'in altı değer tipinden biridir.
+eb-b12 | Süsleyen | **Estetik insan:** en çok **güzelliğe ve uyuma** değer verir. Spranger'in altı değer tipinden biridir.
+eb-b12 | İnanan | **Dinî insan:** en çok **inanca ve maneviyata** değer verir. Spranger'in altı değer tipinden biridir.
+eb-b12 | Yöneten | **Siyasal (politik) insan:** en çok **güce ve etkilemeye** değer verir. Spranger'in altı değer tipinden biridir.
+eb-b13 | Planlama | **Planlama:** ne yapılacağını, nasıl ve ne zaman yapılacağını **önceden** kararlaştırmak. Fayol'un ilk sürecidir.
+eb-b13 | Örgütleme | **Örgütleme:** işi bölmek, görev ve yetkiyi **dağıtmak**, kaynağı yerleştirmek.
+eb-b13 | Komuta | **Emir-komuta:** çalışanları **harekete geçirmek**. Sonraki yazarlar bunu **yöneltme** diye anar.
+eb-b13 | Eşgüdüm | **Eşgüdüm:** ayrı ayrı yapılan işleri aynı amaçta **uyumlaştırmak**.
+eb-b13 | Denetim | **Denetim:** sonucun plana **uyup uymadığını** yoklamak ve düzeltmek. Fayol'un son sürecidir.
+eb-b13 | Fayol'da olmayan 1. süreç | **Bütçeleme**, Gulick ve Urwick'in **POSDCORB**'unun son harfidir (B); Fayol'un beş sürecinde **yoktur**.
+eb-b14 | Şekil ver | **Değişme (hareket):** Lewin'in ikinci aşaması; çözülen eski alışkanlığın yerine **yeni davranış** konur.
+eb-b16 | Olumlu pekiştirme | **Olumlu pekiştirme:** hoşa giden uyaranı **vermek**; davranışı **artırır**.
+eb-b17 | Ne kadar? | **Değerlendirme: Ne kadar?** Hedefe ne ölçüde ulaşıldı?
+eb-b17 | Nasıl? | **Eğitim durumları (süreç): Nasıl?** Hedefe hangi yaşantı ve yöntemle ulaşılacak?
+eb-b18 | Modern sistem | **Modern (sistem) kuram** örgütü çevresiyle etkileşen, **parçaları birbirine bağlı** bir bütün olarak görür.
+eb-b19 | Anlam ve tören | **Sembolik çerçeve:** örgütü **anlam, tören ve hikâyeler** ayakta tutar. Bolman ve Deal'in dört çerçevesinden biridir.
+eb-b19 | Güç ve pazarlık | **Politik çerçeve:** örgütte **güç, çıkar ve pazarlık** vardır. Bolman ve Deal'in dört çerçevesinden biridir.
+eb-b19 | İhtiyaç ve ilişki | **İnsan kaynakları çerçevesi:** örgüt insanın **ihtiyacını** karşılamalıdır. Bolman ve Deal'in dört çerçevesinden biridir.
+eb-b19 | Bolman-Deal: kural ve görev | **Yapısal çerçeve:** örgütü **kural, görev ve rol** düzeni yürütür. Bolman ve Deal'in dört çerçevesinden biridir.
+eb-b21 | Kriz yönetimi hangi alanda? | **Kriz ve afet yönetimi**, okulun işleyişiyle ilgili olduğu için **Yönetim ve koordinasyon** alanındadır.
