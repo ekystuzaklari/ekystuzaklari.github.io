@@ -1,0 +1,48 @@
+# Sevgi Hanım · Müdür Yardımcısı | 08:30
+> Müdürüm, aday memurumuzun dosyası önünüzde. Sizce ne yapmalıyız?
+[evrak] Aday memur dosyası
+**ADAY MEMUR DOSYASI**
+
+**Adaylığın başlangıcı:** 1 Eylül 2026
+**Temel eğitim:** başarılı
+**Hazırlayıcı eğitim:** başarılı
+**Disiplin:** 5 Ekim 2026 uyarma, 16 Kasım 2026 kınama
+[/evrak]
+? aday-ceza | Dosyaya göre hangisi doğru?
+- Uyarma ve kınama hafiftir, adaylığı etkilemez | Adaylıkta birden fazla uyarma veya kınama ilişik kesme sebebidir.
+- Yalnız aylıktan kesme alsaydı ilişiği kesilirdi | Aylıktan kesme de sebeptir ama tek sebep değildir.
++ Birden fazla uyarma/kınama aldığı için ilişiği kesilir
+= Anladım müdürüm, teklif yazısını hazırlıyorum.
+! Müdürüm, 2026 değişikliğinde sayılan sebeplere bir daha bakalım mı?
+* Adaylıkta **birden fazla uyarma ve/veya kınama** ya da aylıktan kesme, kademe durdurma cezası alanın ilişiği kesilir (2026).
+> Teklif yazısını hazırladım, imzanıza sunuyorum.
+[evrak] İlişik kesme teklifi
+**TEKLİF**
+
+Aday memurun, **memuriyetle bağdaşmayan hâl ve hareketleri** nedeniyle ilişiğinin kesilmesi hususunu arz ederim.
+[/evrak]
+? aday-yazi | Gerekçede sorun var mı?
++ Var, bu ibare kanundan çıktı
+- Yok, gerekçe doğru yazılmış | Eski metindeki bu ibare artık yok.
+- Var, ilişik ancak 57. maddeyle kesilir | 57. madde kaldırılmıştır.
+= Doğru, eski metinden almışım. Düzeltiyorum.
+! Müdürüm, bu cümle güncel kanunda duruyor mu?
+* "Memuriyetle bağdaşmayan hâl ve hareketler" ibaresi **kaldırıldı**. Adaylık sonunda başarısızlığı düzenleyen 57. madde de yürürlükte değil.
+> Peki kararı kim veriyor?
+? aday-kim | Ne dersiniz?
+- Disiplin amiri tek başına karar verir | Disiplin amiri teklif eder, onay ayrı makamdadır.
++ Atamaya yetkili amir onaylar
+- Disiplin kurulu oylayarak karar verir | Bu işlemde kurul kararı aranmaz.
+= Tamam müdürüm, onaya gönderiyorum.
+! Müdürüm, teklif ile onay aynı kişide mi?
+* İlişik kesme: **disiplin amirinin teklifi**, **atamaya yetkili amirin onayı**.
+
+# Onur Bey · Aday Memur | 15:20
+> Müdürüm, adaylığım kaldırılmadan başka bir kuruma geçmek istiyorum. Olur mu?
+? aday-nakil | Ne dersiniz?
+- Kurumlar anlaşırsa olur | Adaylıkta kurumların anlaşması yetmez, nakil yapılamaz.
+- 6 ayı doldurunca olur | Böyle bir süre yok. Adaylık bitmeden nakil yapılamaz.
++ Olmaz, adaylıkta nakil yok
+= Anladım müdürüm, adaylığın bitmesini bekleyeceğim.
+! Müdürüm, arkadaşım "adayken geçemezsin" demişti.
+* Adaylık **en az 1, en çok 2 yıldır**; bu sürede başka kuruma **nakil yapılamaz**.

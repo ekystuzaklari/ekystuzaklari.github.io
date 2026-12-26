@@ -1,0 +1,52 @@
+# Kenan Bey · Şube Müdürü | 09:15
+> Müdür Bey, ilçeye okulunuzla ilgili bir ihbar geldi. Görüşünüz ne?
+[evrak] İhbar
+**İHBAR**
+
+Bu okulda yolsuzluk var. Araştırın.
+
+**Kişi, olay, belge:** belirtilmemiş
+**Ad, imza, adres:** yok
+[/evrak]
+? soyut-ihbar | Bu ihbar 4483'e göre işleme konur mu?
+- Konur, her ihbar incelenir | Kişi ve olay belirtmeyen soyut ihbar işleme konmaz.
++ Konmaz, soyut ve imzasız
+- Doğrudan savcılık dava açar | Görev suçunda önce izin süreci işler.
+= Doğru, bu hâliyle işleme koymuyoruz.
+! Müdür Bey, ihbarda somut bir şey görüyor musunuz?
+* İhbar **ad, imza, adres** taşımalı, **ciddi bulgu ve belgeye** dayanmalı. Soyut ihbar işleme konmaz.
+@ 2 hafta sonra
+> Bu kez belgeli bir şikâyet geldi. Müdür yardımcınız hakkında, görevi sebebiyle.
+> Muhakkik görevlendirme taslağına bakar mısınız?
+[evrak] Muhakkik görevlendirme taslağı
+**ÖN İNCELEME GÖREVLENDİRMESİ**
+
+**Hakkında inceleme yapılan:** müdür yardımcısı
+**Muhakkik:** başka bir okulun **müdür yardımcısı**
+**Suçun öğrenildiği tarih:** 2 Kasım 2026
+[/evrak]
+? muhakkik | Taslaktaki sorun ne?
+- Muhakkik aynı okuldan olmalıydı | Aynı okuldan olma şartı yok.
+- Sorun yok, dereceler eşit | Eşitlik yetmez. Üst konumda ya da denetim elemanı olmalı.
++ Muhakkik üst konumda olmalıydı
+= Haklısınız, bir okul müdürünü görevlendiriyoruz.
+! Müdür Bey, aynı derecede biri inceleyebilir mi?
+* Muhakkik **denetim elemanı** ya da incelenenin **üstü** olur. Aynı derece yetmez.
+> Zorunlu uzatma da kullanılırsa karar en geç ne zaman çıkmalı?
+? onsure | Taslaktaki tarihe göre?
+- 2 Aralık 2026 | Bu, uzatmasız 30 gündür.
++ 17 Aralık 2026
+- 2 Ocak 2027 | Uzatma 1 ay değil, 15 gündür.
+= Evet, 30 artı 15 gün.
+! Müdür Bey, uzatmayı da ekledik mi?
+* Karar suçun **öğrenilmesinden** itibaren **30 gün** içinde verilir; zorunlu hâlde **15 gün** uzar.
+
+# Sevgi Hanım · Müdür Yardımcısı | 14:30 | sonra
+> Müdürüm, kaymakamlık hakkımda soruşturma izni vermiş. İtiraz edebilir miyim?
+? izin-itiraz | Ne dersiniz?
++ 10 gün içinde bölge idare mahkemesine
+- 7 gün içinde disiplin kuruluna | Bu disiplin cezası değil, soruşturma iznidir.
+- 10 gün içinde Danıştay'a | Danıştay, merkezdeki mercilerin kararları içindir.
+= Teşekkür ederim müdürüm, hemen hazırlıyorum.
+! Müdürüm, kararı kaymakam verdi. Yine Danıştay mı, disiplin mi?
+* Kaymakam ve valinin izin kararına **10 gün** içinde **bölge idare mahkemesine** itiraz edilir. Karar en geç 3 ayda ve kesindir.

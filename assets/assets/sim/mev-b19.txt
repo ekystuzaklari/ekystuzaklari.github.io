@@ -1,0 +1,32 @@
+# Efe · Öğrenci Meclisi Başkanı | 09:25
+> Müdürüm, Meclis canlandırması yapacağız. Kartlardaki sayıları kontrol eder misiniz?
+[evrak] Sayı kartları
+**MECLİS KARTLARI**
+
+**Üye sayısı:** 600
+**Toplantı yeter sayısı:** 151
+**Seçimlerin yenilenmesi:** 360
+[/evrak]
+? yeter-sayi | Hangi kart yanlış?
+- Üye sayısı | 600 doğru.
++ Toplantı yeter sayısı
+- Seçimlerin yenilenmesi | Beşte üç, yani 360 doğru.
+= 200 olarak düzeltiyoruz.
+! Müdürüm, 151 karar için değil miydi?
+* Toplantı yeter sayısı **200**, karar yeter sayısının alt sınırı **151**.
+> Canlandırmada bir arkadaşımız "bakanı gensoruyla düşürelim" dedi. Olur mu?
+? gensoru | Ne dersiniz?
++ Olmaz, gensoru 2017'de kalktı
+- Olur, 200 imza yeter | Gensoru artık yok.
+- Olur, ama bütçe zamanı | Gensoru hiçbir zaman verilemez, kaldırıldı.
+= Sahneyi yazılı soruya çeviriyoruz.
+! Müdürüm, bu yeni sistemde kaldı mı?
+* 2017'de **gensoru, sözlü soru ve kanun tasarısı** kalktı. Yazılı soruya **15 gün** içinde cevap verilir.
+> Kanun teklifini kim verecek? Bakan rolündeki arkadaş mı?
+? teklif | Ne dersiniz?
+- Evet, bakan verir | Bakanlar kanun teklif edemez.
+- Cumhurbaşkanı bütün kanunları teklif eder | Cumhurbaşkanı yalnız bütçe teklifini sunar.
++ Hayır, yalnız milletvekilleri
+= Rolleri değiştiriyoruz müdürüm!
+! Müdürüm, teklif yetkisi kimdeydi?
+* Kanunu **yalnız milletvekilleri** teklif eder. **Bütçe** teklifini Cumhurbaşkanı sunar.

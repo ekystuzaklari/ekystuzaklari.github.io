@@ -1,0 +1,92 @@
+# Ayşe Hanım · Müdür Yardımcısı | 08:20
+> Günaydın müdürüm. Selim Bey resmî bir evrakı kaybetmiş.
+[foto] bos-dosya.webp | Dosya boş müdürüm, evrak burada olmalıydı.
+> Tutanağı ekledim, bakar mısınız?
+[evrak] Tutanak
+**TUTANAK**
+**Olay tarihi:** 3 Kasım 2026
+**Müdürlüğün öğrendiği gün:** 10 Kasım 2026
+**İlgili:** Selim Bey, memur
+
+Selim Bey, sorumluluğundaki resmî evrakı kusuru sonucu kaybetmiştir. Kasıt bulunduğuna dair bir bilgi yoktur.
+[/evrak]
+? kayip-ceza | Bu fiilin cezası hangisi?
+- Uyarma | Uyarma kayıtsızlık içindir. Tutanakta kusur ve kaybetme var.
++ Kınama
+- Aylıktan kesme | Aylıktan kesme kasıt ister. Tutanakta kasıt olmadığı yazıyor.
+= Tamam müdürüm, kınama üzerinden ilerliyorum.
+! Müdürüm, tutanakta kusur yazıyor, kasıt yok. Bir daha bakar mısınız?
+* Resmî belgeyi kaybetmek **kınama** gerektirir. Kayıtsızlık uyarma, kusur kınama, kasıt aylıktan kesme.
+
+> Soruşturmaya en geç ne zaman başlamalıyız?
+? kayip-sure | Tutanaktaki tarihlere göre son gün hangisi?
+- 3 Aralık 2026 | Olay gününden saydınız. Süre, fiilin öğrenildiği günden başlar.
++ 10 Aralık 2026
+- 10 Mayıs 2027 | 6 ay yalnız memurluktan çıkarma içindir. Kınamada süre 1 aydır.
+= Takvime yazdım müdürüm: en geç 10 Aralık.
+! Müdürüm, tutanakta iki tarih var. Süre hangisinden başlıyordu?
+* Soruşturmaya fiilin **öğrenildiği** günden başlayarak **1 ay** içinde başlanır (çıkarmada 6 ay). Fiilin işlenmesinden 2 yıl geçerse ceza verilemez.
+
+> Soruşturmayı açtık. Savunma yazısını hazırladım, imzanıza sunuyorum.
+[evrak] Savunma istem yazısı
+**SAVUNMA İSTEMİ**
+
+Sayın Selim Bey,
+
+Hakkınızdaki disiplin soruşturması kapsamında yazılı savunmanızı, bu yazının tebliğinden itibaren **5 gün** içinde vermeniz gerekmektedir.
+
+Süresinde savunma vermediğiniz takdirde savunma hakkınızdan vazgeçmiş sayılacaksınız.
+
+Okul Müdürü (imzanız bekleniyor)
+[/evrak]
+? kayip-yazi | Yazıyı okuyun. Ne yaparsınız?
+- İmzalarım, yazı doğru | 5 gün verirseniz savunma hakkı kısıtlanmış olur. Süre 7 günden az olamaz.
++ İmzalamam, süre en az 7 gün olmalı
+- İmzalamam, süre en az 10 gün olmalı | 10 gün, 4483'teki itiraz süresidir. Savunmada alt sınır 7 gündür.
+= Haklısınız müdürüm. 7 gün olarak düzelttim, tebliğ ediyorum.
+! Müdürüm, bu süreyi kanunda bir kontrol edelim mi?
+* Savunma alınmadan ceza verilemez; savunma süresi **7 günden az olamaz**.
+
+@ 8 gün sonra
+> Müdürüm, 7 gün doldu. Selim Bey savunma vermedi.
+> Şimdi ceza veremeyecek miyiz?
+? kayip-savunma | Kararınız?
+- Savunma gelmeden ceza veremeyiz, bekleyelim | Şart, savunma için süre tanımaktır. Süresinde vermeyen bu hakkından vazgeçmiş sayılır.
++ Hakkından vazgeçmiş sayılır, işlem sürer
+- Savunma vermediği için bir üst ceza veririz | Savunma vermemek ayrı bir fiil değildir, cezayı ağırlaştırmaz.
+= Anladım müdürüm. Kınama yazısını tebliğ ediyorum.
+! Müdürüm, savunmayı istedik, süreyi de verdik. Yine de öyle mi?
+* Süresinde savunma vermeyen, savunma hakkından **vazgeçmiş sayılır**. İşlem devam eder.
+
+# Selim Bey · Memur | 14:10 | sonra
+> Müdürüm, kınama cezası bugün bana tebliğ edildi.
+> İtiraz etmek istiyorum. Nereye ve kaç gün içinde?
+? kayip-itiraz | Ne dersiniz?
++ Disiplin kuruluna, 7 gün içinde
+- Yüksek disiplin kuruluna, 7 gün içinde | Yüksek disiplin kurulu, kademe ilerlemesinin durdurulmasına itiraz yeridir.
+- Disiplin kuruluna, 30 gün içinde | 30 gün, kurulun karar süresidir. Sizin itiraz süreniz 7 gündür.
+= Sağ olun müdürüm, dilekçemi bu hafta veriyorum.
+! Müdürüm, hakkımı kaçırmak istemem. Bir daha bakabilir misiniz?
+* Uyarma, kınama ve aylıktan kesmeye itiraz **disiplin kuruluna**, **7 gün** içinde yapılır. Kurul 30 günde karar verir.
+
+# Fatma Hanım · Öğretmen | 09:05
+> Müdürüm, geçen yıl eski okulumda bana uyarma cezası verildi.
+> Savunmamı hiç almadılar. "Uyarma hafif ceza, gerek yok" dediler. Doğru mu?
+? uyarma-savunma | Ne dersiniz?
+- Doğru, uyarmada savunma aranmaz | Kanun hafif ceza ayrımı yapmaz. Uyarmada da savunma alınır.
++ Yanlış, hiçbir disiplin cezası savunmasız verilemez
+- Savunma yalnız memurluktan çıkarmada aranır | Savunma şartı yalnız çıkarma için değil, bütün cezalar içindir.
+= Teşekkür ederim müdürüm, demek içim boşuna rahatsız değilmiş.
+! Emin misiniz müdürüm? Ceza hafif diye savunma hakkım yok mu?
+* En hafif ceza olan uyarma bile **savunma alınmadan** verilemez.
+
+# Hakan Bey · Öğretmen | 09:40
+> Müdürüm, hakkımda kınama gerektiren bir soruşturma var.
+> Başarı belgem var. Bir alt ceza verilmesi zorunlu, değil mi?
+? basari-belgesi | Ne dersiniz?
+- Evet, bir alt ceza verilmesi zorunludur | Kanunun sözü "uygulanabilir". Zorunluluk değil, takdirdir.
++ Zorunlu değil, bir alt ceza uygulanabilir
+- Hayır, belge cezayı hiç etkilemez | Ödül veya başarı belgesi alanlara bir alt ceza uygulanabilir.
+= Anladım müdürüm, takdir sizde demek.
+! Müdürüm, kanunda "uygulanır" mı yazıyordu, "uygulanabilir" mi?
+* Ödülü veya başarı belgesi olana bir alt ceza **uygulanabilir**. Sınavda "uygulanır" derlerse yanlıştır.

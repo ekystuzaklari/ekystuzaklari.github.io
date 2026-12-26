@@ -1,0 +1,53 @@
+# Fatma Hanım · Öğretmen | 08:50
+> Müdürüm, annem ağır hasta, bakmakla yükümlüyüm. Refakat izni istiyorum. Raporu ekledim.
+[evrak] Rapor
+**HASTA RAPORU**
+
+**Hasta:** Fatma Hanım'ın annesi
+**Durum:** ağır hastalık, refakat gerekir
+**Süre:** 3 ay
+**Düzenleyen:** aile hekimi (tek hekim)
+[/evrak]
+? refakat-rapor | Raporla izin verilir mi?
+- Verilir, süre ve durum yazıyor | Süre doğru ama raporu veren doğru değil.
++ Verilmez, sağlık kurulu raporu gerekir
+- Verilmez, anne için refakat izni yoktur | Bakmakla yükümlü olunan ana için refakat izni vardır.
+= Tamam müdürüm, hastaneden sağlık kurulu raporu alıyorum.
+! Müdürüm, raporu kimin düzenlediğine bakar mısınız?
+* Refakat izni **sağlık kurulu raporuyla** verilir: 3 aya kadar aylıklı.
+@ 3 ay sonra
+> Müdürüm, annem hâlâ iyileşmedi. Süre uzar mı?
+? refakat-uzatma | Ne dersiniz?
++ Bir katı kadar uzar, toplam 6 ay
+- Uzamaz | Gerektiğinde bir katına kadar uzatılır.
+- Toplam 18 aya kadar uzar | 18 ay aylıksız izindeki süredir.
+= Çok teşekkür ederim müdürüm.
+! Müdürüm, "bir katı" denince toplam ne ediyordu?
+* Refakat izni **3 + 3 ay**. Sonrasında raporla 18 aya kadar **aylıksız** izin istenebilir.
+
+# Yusuf Bey · Memur | 11:40
+> Müdürüm, kişisel nedenle 1 yıl aylıksız izin istiyorum.
+[evrak] Aylıksız izin dilekçesi
+**DİLEKÇE**
+
+**Hizmet süresi:** 4 yıl 2 ay
+**İstenen izin:** 1 yıl aylıksız
+**Sebep:** kişisel
+[/evrak]
+? ayliksiz-hizmet | Kararınız?
+- Verilir, 1 yıl sınırın içinde | Süre uygun ama hizmet şartı eksik.
+- Verilmez, bu izin en çok 6 aydır | Toplam 1 yıla kadar verilebilir.
++ Verilmez, 5 hizmet yılı dolmamış
+= Anladım müdürüm, seneye yeniden başvururum.
+! Müdürüm, bir hizmet yılı şartı var mıydı?
+* **5 hizmet yılını** tamamlayana, en çok iki defada, toplam **1 yıla kadar** aylıksız izin verilir.
+
+# Sevgi Hanım · Müdür Yardımcısı | 15:10
+> Müdürüm, bir memurumuzun aylıksız izni 1 Haziran'da bitti. Bugün 15 Haziran, hâlâ dönmedi.
+? donmeyen | Ne olur?
++ Çekilmiş sayılır
+- Kınama cezası verilir | Bu bir disiplin cezası konusu değildir, sonuç çekilmiş sayılmadır.
+- 1 ay daha beklenir | Kanundaki süre 10 gündür.
+= Yazıyı hazırlıyorum müdürüm.
+! Müdürüm, dönüş için kaç günü vardı?
+* Aylıksız izin bitince **10 gün içinde** dönmeyen memur **çekilmiş sayılır**.

@@ -1,0 +1,45 @@
+# Sevgi Hanım · Müdür Yardımcısı | 08:45
+> Müdürüm, ilçeye gidecek yazıyı hazırladım. İmzalamadan bir okur musunuz?
+[evrak] Yazı taslağı
+**T.C.**
+**OKUL MÜDÜRLÜĞÜ**
+
+**Konu:** Okul Gezisi
+
+İLÇE MİLLÎ EĞİTİM MÜDÜRLÜĞÜNE
+
+Öğrencilerimizle yapılacak geziye izin verilmesini **rica ederim**.
+
+Okul Müdürü
+[/evrak]
+? arz-rica | Düzeltilecek yer neresi?
+- Konu satırının sonuna nokta konmalı | Konunun sonunda nokta olmaz, taslak doğru.
+- Muhatap küçük harfle yazılmalı | Muhatap büyük harfle yazılır, taslak doğru.
++ "Rica ederim" yerine "arz ederim" yazılmalı
+= Üst makama rica etmişim, hemen düzeltiyorum.
+! Müdürüm, bu yazı üst makama gidiyor. Bitişine bakar mısınız?
+* Üst ve **aynı düzey** makama **arz**, alt makama **rica** edilir.
+> Aynı yazıyı komşu lisenin müdürlüğüne de göndereceğiz. Nasıl bitirelim?
+? ayni-duzey | Ne dersiniz?
++ Arz ederim
+- Rica ederim | Rica alt makama yazılır. Komşu lise aynı düzeydedir.
+- Arz ve rica ederim | Bu, yazı hem üst hem alt makama giderse kullanılır.
+= Tamam müdürüm, arz ederim yazıyorum.
+! Müdürüm, onlar bizim altımız değil ki.
+* **Aynı düzeydeki** makama da **"arz ederim"** yazılır.
+> Siz izindeyken yerinize vekâleten ben imzalayacağım. İkinci satıra ne yazayım?
+? vekalet | Ne dersiniz?
+- Okul Müdürü a. | "a." adına demektir, yetki devrinde kullanılır.
++ Okul Müdürü V.
+- Hiçbir şey, yalnız adınızı | Vekâlet edilen makam yazılır.
+= Tamam müdürüm, V. ile yazıyorum.
+! Müdürüm, bu yetki devri değil, vekâlet.
+* **V.** vekâlet, **a.** yetki devridir.
+> Son bir şey: yazının üstünde "GÜNLÜ" yazıyor. Bu bir gizlilik derecesi mi?
+? gunlu | Ne dersiniz?
+- Evet, en düşük gizlilik | En düşük gizlilik derecesi "Hizmete özel"dir.
+- Evet, "Özel" ile aynıdır | Günlü bir gizlilik derecesi değildir.
++ Hayır, ivedilik bildirir
+= Anladım müdürüm, önce bunu bitiriyorum.
+! Müdürüm, gizlilikle ivediliği karıştırmayalım?
+* **ACELE** ve **GÜNLÜ** ivediliktir. Gizlilik: Çok gizli, Gizli, Özel, Hizmete özel.

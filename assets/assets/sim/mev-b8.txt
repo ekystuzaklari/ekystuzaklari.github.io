@@ -1,0 +1,45 @@
+# Sevgi Hanım · Müdür Yardımcısı | 08:25
+> Müdürüm, izin talepleri masanızda. Birinde hata var gibi.
+[evrak] İzin talepleri
+**İZİN TALEPLERİ**
+
+**1.** Memur Tarık Bey, hizmeti 10 yıl: 30 gün yıllık izin
+**2.** Memur Sema Hanım, hizmeti 14 yıl: 30 gün yıllık izin
+**3.** Memur Yusuf Bey, hizmeti 4 yıl: 20 gün yıllık izin
+[/evrak]
+? izin-liste | Hangi talep hatalı?
++ Tarık Bey'in talebi
+- Sema Hanım'ın talebi | 10 yıldan fazla hizmette izin 30 gündür, talep doğru.
+- Yusuf Bey'in talebi | 1 yıldan 10 yıla kadar izin 20 gündür, talep doğru.
+= Haklısınız, tam 10 yıl. 20 güne düşürüyorum.
+! Müdürüm, 10 yıl sınırına bir daha bakalım mı?
+* **10 yıl dahil** 20 gün, **10 yıldan fazla** 30 gün.
+> Tarık Bey 2024'ten kalan iznini de bu yıl, 2026'da kullanmak istiyor.
+? izin-eski | Kararınız?
+- Kullanabilir, izin hiç yanmaz | Yalnız o yılın ve bir önceki yılın izni birleştirilir.
+- Yarısını kullanabilir | Böyle bir kural yok.
++ Kullanamaz, 2024 izni düştü
+= Tamam müdürüm, yalnız 2025 ve 2026 izinlerini yazıyorum.
+! Müdürüm, iki yıl geriye gidebiliyor muyduk?
+* O yılın izni **bir önceki yılın** izniyle birleştirilir. Daha eskisi düşer.
+
+# Hakan Bey · Öğretmen | 12:05
+> Müdürüm, eşim bu sabah doğum yaptı! Kaç gün iznim var?
+? babalik | Tebrik edip ne dersiniz?
+- 7 gün | 7 gün evlenme ve ölüm içindir.
++ 10 gün
+- 3 gün | Memurun babalık izni 3 gün değildir.
+= Çok sağ olun müdürüm, 10 gün sonra buradayım.
+! Müdürüm, ölüm ve evlilikteki süreyle aynı mı?
+* Eşi doğum yapana **10 gün**; evlenme ve yakın ölümünde **7 gün**.
+
+# Derya Hanım · Öğretmen | 14:50
+> Müdürüm, bu yıl 10 günlük mazeret iznimin hepsini kullandım.
+> Zorunlu bir durum çıktı. Ek 10 gün verebilir misiniz?
+? ek-mazeret | Kararınız?
+- Veririm, zaruret varsa ek 10 gün verilir | Bu kural öğretmenleri kapsamaz.
+- Veririm, yıllık izinden düşerim | Öğretmenin yıllık izni yoktur, düşülecek izin de yok.
++ Veremem, ek 10 gün öğretmenler hariç verilir
+= Anladım müdürüm, başka bir çözüm bulayım.
+! Müdürüm, bu ek süre öğretmene de var mıydı?
+* Zaruret hâlindeki ek 10 gün **öğretmenler hariç** verilir ve yıllık izinden düşülür. Öğretmenin yıllık izni yoktur.

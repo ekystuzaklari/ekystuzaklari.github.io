@@ -1,0 +1,34 @@
+# Nihat Bey · Müdür Yardımcısı | 08:30
+> Müdürüm, bugün gelen evrakı kanunlarına göre ayırdım. Biri yanlış klasörde olabilir.
+[foto] arsiv.webp | Klasörler arşivde hazır müdürüm.
+[evrak] Evrak ayrımı
+**EVRAK AYRIMI**
+
+**Velinin şikâyet dilekçesi:** 3071
+**Bir kararın belgesini isteyen başvuru:** 3071
+**Öğretmenin hastalık raporu:** 657
+**Taşınır sayım tutanağı:** 5018
+[/evrak]
+? klasor | Hangisi yanlış yerde?
+- Velinin şikâyet dilekçesi | Dilekçe hakkı 3071'dir, yeri doğru.
++ Belge isteyen başvuru
+- Taşınır sayım tutanağı | Taşınır işlemleri 5018'dedir, yeri doğru.
+= 4982 klasörüne alıyorum müdürüm.
+! Müdürüm, belge istemek şikâyetten farklı değil mi?
+* **Şikâyet ve dilek: 3071.** **Bilgi ve belge isteme: 4982.**
+> Bir de öğretmen hakkında görevle ilgili **suç** iddiası geldi. 657 klasörüne mi?
+? suc-klasor | Ne dersiniz?
++ 4483
+- 657 | 657 disiplin içindir; suç iddiasında soruşturma izni gerekir.
+- 5442 | 5442 il ve ilçe idaresidir.
+= Tamam müdürüm, 4483'e koyuyorum.
+! Müdürüm, bu disiplin değil, suç iddiası.
+* Görevle ilgili **suç iddiası 4483**, **disiplin 657**.
+> Aynı konuda kanunla CBK farklı şey söylerse hangisine bakacağız?
+? cbk-kanun | Ne dersiniz?
+- CBK'ya, daha yeni | Yeni olması yetmez, kanun önceliklidir.
+- İkisine de bakmayız | Uygulanacak kural bellidir.
++ Kanuna
+= Not aldım müdürüm.
+! Müdürüm, 104. maddede bir öncelik kuralı vardı.
+* CBK ile kanun çatışırsa **kanun uygulanır** (Anayasa md. 104).

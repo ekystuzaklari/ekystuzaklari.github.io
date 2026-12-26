@@ -1,0 +1,60 @@
+# Sevgi Hanım · Müdür Yardımcısı | 08:15
+> Müdürüm, bir birimden emir geldi. Yönetmeliğe aykırı görünüyor ama suç değil.
+> Doğrudan uygulayayım mı?
+? emir-1 | Ne dersiniz?
+- Uygulayın, emir yine emirdir | Aykırı gördüğünüz emri yerine getirmeyip aykırılığı bildirmeniz gerekir.
++ Aykırılığı emri verene bildirin
+- Uygulamayın, cevap da vermeyin | Susmak yetmez. Aykırılık emri verene bildirilir.
+= Tamam müdürüm, aykırılığı yazıyla bildiriyorum.
+! Müdürüm, 657'de bunun bir sırası vardı sanki.
+* Emri mevzuata aykırı gören memur yerine getirmez, **aykırılığı emri verene bildirir** (md. 11).
+@ 3 gün sonra
+> Müdürüm, bildirdim. Amir ısrar etti, emri bu kez yazıyla yeniledi.
+? emir-2 | Şimdi ne olacak?
++ Yerine getirin, sorumluluk emri verene ait
+- Yine yapmayın | Yazıyla yenilenen ve suç oluşturmayan emir yerine getirilir.
+- Yerine getirin, sorumluluk size ait | Yazıyla yenileyen amir sorumluluğu üstüne alır.
+= Anladım müdürüm, yazıyı dosyaya koyup uyguluyorum.
+! Müdürüm, yazıyla yenileyince sorumluluk kimde kalıyordu?
+* Amir emri **yazıyla yenilerse** memur yerine getirir; sorumluluk **emri verene** aittir.
+> Müdürüm, bu seferki yazı çok farklı. Bir bakın.
+[evrak] Talimat yazısı
+**TALİMAT**
+
+Okulunuzda **1-5 Mart** günlerinde devamsızlık yapan öğrencilerin yoklama kayıtlarının, öğrenciler **okulda bulunmuş gibi** yeniden düzenlenmesi istenmektedir.
+
+Emir yazılı olarak verilmiştir.
+[/evrak]
+? emir-3 | Emir yazılı. Kararınız?
+- Yazılı geldiği için uygularız | Yazılı olması suç emrini meşru yapmaz. Kayıtta sahtecilik istenmektedir.
+- Önce uygular, sonra bildiririz | Suç oluşturan emir hiçbir şekilde uygulanmaz.
++ Uygulamayız, suç emridir
+= Çok haklısınız müdürüm, bunu uygulamıyorum.
+! Müdürüm, bizden gerçeğe aykırı kayıt istiyorlar. Yazılı olması yeter mi?
+* **Konusu suç olan emir** hiçbir suretle yerine getirilmez. Yapan sorumluluktan kurtulamaz.
+
+# İsmail Bey · Pansiyon Sorumlusu | 13:30
+> Müdürüm, pansiyonun gece nöbeti çizelgesi onayınızda.
+[evrak] Gece nöbeti çizelgesi
+**GECE NÖBETİ ÇİZELGESİ**
+
+**Pazartesi:** Tarık Bey
+**Salı:** Merve Hanım (26 haftalık hamile)
+**Çarşamba:** Yusuf Bey (engelli, nöbeti kendisi istedi)
+**Perşembe:** Sema Hanım (3 yıl önce doğum yaptı)
+[/evrak]
+? nobet | Kimi çizelgeden çıkarırsınız?
++ Merve Hanım
+- Yusuf Bey | Engelli memura isteği dışında nöbet verilemez. Kendisi istediyse engel yok.
+- Sema Hanım | Doğumdan sonraki koruma 2 yıldır, 3 yıl geçmiş.
+= Hemen çıkarıyorum müdürüm, yerine başkasını yazıyorum.
+! Müdürüm, hamilelikte bir hafta sınırı vardı, değil mi?
+* Hamileliğin **24. haftasından** itibaren ve doğumdan sonra **2 yıl** gece nöbeti verilemez. Engelli memura **isteği dışında** verilemez.
+> Bir de nöbetçi memur 24 saat ücretsiz fazla çalıştı. Kaç gün izin verelim?
+? fazla-calisma | Kararınız?
+- 1 gün | 24 saat, üç tane 8 saat eder.
++ 3 gün
+- 4 gün | Hesap her 8 saat için 1 gündür: 24 / 8 = 3.
+= Tamam müdürüm, 3 gün yazıyorum.
+! Müdürüm, 8 saatte bir gün değil miydi?
+* Ücreti ödenmeyen fazla çalışmada **her 8 saat için 1 gün** izin verilir (md. 178).

@@ -1,0 +1,34 @@
+# Nihat Bey · Müdür Yardımcısı | 09:05
+> Müdürüm, yıl bitiyor. Ödeneğin bir kısmı kaldı. Gelecek yıl kullanırız, değil mi?
+? kalan-odenek | Ne dersiniz?
+- Evet, kendiliğinden devreder | Kullanılmayan ödenek yıl sonunda iptal edilir.
++ Hayır, yıl sonunda iptal edilir
+- Hayır, kamu zararı olur ve biz öderiz | İptal edilen ödenek kamu zararı sayılmaz.
+= Anladım müdürüm, ihtiyaç listesini hızlandırıyorum.
+! Müdürüm, devreden yalnız şartlı bağış değil miydi?
+* Kullanılmayan **ödenek yıl sonunda iptal** edilir. Ertesi yıla devreden, **şartlı bağıştan** kalan tutardır.
+> Ödeme dosyasındaki görev dağılımına bakar mısınız?
+[evrak] Görev dağılımı
+**GÖREV DAĞILIMI**
+
+**Harcama yetkilisi:** Kemal Bey
+**Gerçekleştirme görevlisi:** Nihat Bey
+**Muhasebe yetkilisi:** Kemal Bey
+[/evrak]
+? gorev-ayri | Sorun nerede?
+- Nihat Bey iki görevi birden yapıyor | Nihat Bey'in tek görevi var.
+- Sorun yok, dağılım uygun | İki görev aynı kişide toplanmış.
++ Kemal Bey iki görevi birden yapıyor
+= Muhasebe yetkilisini değiştiriyoruz.
+! Müdürüm, Kemal Bey'in adı iki yerde geçiyor.
+* **Harcama yetkilisi** ile **muhasebe yetkilisi** görevi aynı kişide **birleşemez**.
+
+# Nurhan Hanım · Muhasebe Yetkilisi | 14:40
+> Müdür Bey, bir öğretmen "Alınan malın piyasa fiyatını neden kontrol etmediniz?" diye sordu. Bu benim işim mi?
+? muhasebe-kontrol | Ne dersiniz?
++ Hayır, siz belgeyi kontrol edersiniz
+- Evet, fiyat araştırması sizin işiniz | Fiyat uygunluğu bu kontrolün içinde değildir.
+- Evet, malı da siz teslim alırsınız | Malı gerçekleştirme görevlisi alır.
+= Teşekkür ederim, ben de öyle biliyordum.
+! Müdür Bey, benim kontrolüm belge üzerinden değil mi?
+* Muhasebe yetkilisi **yetkili imzası, belgelerin tamlığı, maddi hata ve hak sahibinin kimliğini** kontrol eder.
