@@ -1,7 +1,7 @@
 {
  "konu": "gk-b20",
  "ad": "UNESCO Mirası: Türkiye ve Dünya",
- "alt": "UNESCO'da Türkiye: 22 Dünya Mirası, 32 somut olmayan miras unsuru, aday liste ve \"listede yok\" tuzakları.",
+ "alt": "UNESCO'da Türkiye: 22 Dünya Mirası, 36 somut olmayan miras unsuru, aday liste ve \"listede yok\" tuzakları.",
  "yollar": [
   {
    "id": "kisa",
@@ -20,7 +20,7 @@
      "aciklama": "Karagöz yaşayan bir gelenektir.",
      "yanlisNeden": "Dünya Mirası yer ve yapılar içindir.",
      "anlat": [
-      "• **Dünya Mirası Listesi:** **yer ve yapılar** (antik kent, cami, kale, doğal alan)\n• **Somut Olmayan Kültürel Miras:** **yaşayan gelenekler** (el sanatı, müzik, oyun, tören, bilgi)\n• **Geçici (aday) liste:** aday gösterilen ama **henüz girmemiş** yerler\n\nTürkiye'nin Dünya Mirası'nda **22** alanı var: **20 kültürel, 2 karma**; **doğal alan yoktur**. Somut olmayan mirasta **32** unsur var. UNESCO'nun merkezi **Paris**'tir."
+      "• **Dünya Mirası Listesi:** **yer ve yapılar** (antik kent, cami, kale, doğal alan)\n• **Somut Olmayan Kültürel Miras:** **yaşayan gelenekler** (el sanatı, müzik, oyun, tören, bilgi)\n• **Geçici (aday) liste:** aday gösterilen ama **henüz girmemiş** yerler\n\nTürkiye'nin Dünya Mirası'nda **22** alanı var: **20 kültürel, 2 karma**; **doğal alan yoktur**. Somut olmayan mirasta **36** unsur var. UNESCO'nun merkezi **Paris**'tir."
      ]
     },
     {
@@ -38,11 +38,11 @@
      "id": "k3",
      "olay": "Türkiye'nin somut olmayan mirasta kaç unsuru var?",
      "soru": "",
-     "dogru": "32",
+     "dogru": "36",
      "yanlis": "22",
      "dogruSolda": true,
-     "tabela": "32",
-     "aciklama": "Somut olmayan mirasta 32 unsur var.",
+     "tabela": "36",
+     "aciklama": "Somut olmayan mirasta 36 unsur var.",
      "yanlisNeden": "22 Dünya Mirası alan sayısıdır."
     },
     {
@@ -744,8 +744,8 @@
   },
   {
    "id": "somut2",
-   "ad": "Somut olmayan miras 2017-2025 yolu",
-   "alt": "Hıdrellez'den Antep işine",
+   "ad": "Somut olmayan miras 2017-2026 yolu",
+   "alt": "Hıdrellez'den baklavaya",
    "varis": "Okul",
    "duraklar": [
     {
@@ -759,8 +759,8 @@
      "aciklama": "Hıdrellez 2017'dir.",
      "yanlisNeden": "2018 Dede Korkut'tur.",
      "anlat": [
-      "• **2017:** **Hıdrellez**\n• **2018:** **Dede Korkut** mirası\n• **2019:** **Geleneksel Türk okçuluğu**\n• **2020:** **Minyatür**; **mangala** oyunu\n• **2021:** **Hüsn-i Hat** (hat sanatı)\n• **2022:** **Nasreddin Hoca** fıkra anlatma; **çay kültürü**; **ipek böcekçiliği**\n• **2023:** **Tezhip**; **sedef kakmacılığı**; **balaban/mey**; **iftar** gelenekleri\n• **2024:** **Nevruz** (2009'dan beri listede, 2024'te genişletildi); **gayda/tulum**\n• **2025:** **Antep işi** (Gaziantep), en son giren",
-      "**Acil koruma gerektiren liste:** **Islık dili** (2017), **Ahlat taş işçiliği** (2022), **zeytin yetiştiriciliği bilgisi** (2023).\n\nAralık 2026 UNESCO oturumunda **keçe yapımı, yoğurt, baklava ve mevsimlik hayvan göçü** dosyaları görüşülüyor; sınavdan önce sonucuna bak."
+      "• **2017:** **Hıdrellez**\n• **2018:** **Dede Korkut** mirası\n• **2019:** **Geleneksel Türk okçuluğu**\n• **2020:** **Minyatür**; **mangala** oyunu\n• **2021:** **Hüsn-i Hat** (hat sanatı)\n• **2022:** **Nasreddin Hoca** fıkra anlatma; **çay kültürü**; **ipek böcekçiliği**\n• **2023:** **Tezhip**; **sedef kakmacılığı**; **balaban/mey**; **iftar** gelenekleri\n• **2024:** **Nevruz** (2009'dan beri listede, 2024'te genişletildi); **gayda/tulum**\n• **2025:** **Antep işi** (Gaziantep)\n• **2026:** **Baklava**; geleneksel **yoğurt** yapımı; **keçe** yapımı; **yaylacılık**, en son girenler",
+      "**Acil koruma gerektiren liste:** **Islık dili** (2017), **Ahlat taş işçiliği** (2022), **zeytin yetiştiriciliği bilgisi** (2023)."
      ]
     },
     {
@@ -820,14 +820,14 @@
     },
     {
      "id": "m18",
-     "olay": "Somut olmayan mirasa en son giren unsur hangisidir?",
+     "olay": "Antep işi hangi yılda listeye girdi?",
      "soru": "",
-     "dogru": "Antep işi (2025)",
-     "yanlis": "Nevruz",
+     "dogru": "2025",
+     "yanlis": "2026",
      "dogruSolda": true,
-     "tabela": "Antep işi (2025)",
-     "aciklama": "En son Antep işi girdi.",
-     "yanlisNeden": "Nevruz 2009'dan beri listede, 2024'te genişletildi."
+     "tabela": "2025",
+     "aciklama": "Antep işi 2025'tedir.",
+     "yanlisNeden": "2026 baklava, yoğurt, keçe ve yaylacılıktır."
     },
     {
      "id": "m19",
@@ -908,14 +908,47 @@
     },
     {
      "id": "m26",
-     "olay": "Aralık 2026 oturumunda görüşülen Türk dosyalarından biri hangisidir?",
+     "olay": "Somut olmayan mirasa en son giren unsurlardan biri hangisidir?",
      "soru": "",
-     "dogru": "Baklava",
+     "dogru": "Baklava (2026)",
      "yanlis": "Antep işi",
      "dogruSolda": false,
-     "tabela": "Baklava",
-     "aciklama": "Baklava, yoğurt, keçe ve mevsimlik göç dosyaları görüşülüyor.",
-     "yanlisNeden": "Antep işi 2025'te zaten girdi."
+     "tabela": "Baklava (2026)",
+     "aciklama": "En son Aralık 2026'da baklava, yoğurt, keçe yapımı ve yaylacılık girdi.",
+     "yanlisNeden": "Antep işi 2025'tedir."
+    },
+    {
+     "id": "m27",
+     "olay": "Geleneksel yoğurt yapımı hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2026",
+     "yanlis": "2022",
+     "dogruSolda": true,
+     "tabela": "2026",
+     "aciklama": "Yoğurt 2026'dadır.",
+     "yanlisNeden": "2022 çay kültürüdür."
+    },
+    {
+     "id": "m28",
+     "olay": "Keçe yapımı hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2026",
+     "yanlis": "2025",
+     "dogruSolda": false,
+     "tabela": "2026",
+     "aciklama": "Keçe 2026'dadır.",
+     "yanlisNeden": "2025 Antep işidir."
+    },
+    {
+     "id": "m29",
+     "olay": "Yaylacılık hangi yılda listeye girdi?",
+     "soru": "",
+     "dogru": "2026",
+     "yanlis": "2017",
+     "dogruSolda": true,
+     "tabela": "2026",
+     "aciklama": "Yaylacılık 2026'dadır.",
+     "yanlisNeden": "2017 Hıdrellez'dir."
     }
    ]
   }

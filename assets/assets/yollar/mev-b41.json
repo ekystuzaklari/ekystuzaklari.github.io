@@ -174,7 +174,7 @@
      "aciklama": "Önerge bir ayda görüşülür.",
      "yanlisNeden": "Üç ay Yüce Divan süresidir.",
      "anlat": [
-      "**Cumhurbaşkanının cezai sorumluluğu (md. 105):**\n• Önerge: **üye tamsayısının salt çoğunluğu**; Meclis en geç **bir ay** içinde görüşür.\n• Soruşturma açılması: **beşte üç**, **gizli oy**.\n• Soruşturma **on beş kişilik** komisyonca; rapor **iki ay** (gerekirse **bir ay** ek).\n• Yüce Divana sevk: **üçte iki**, **gizli oy**.\n• **Yüce Divan** **üç ay** içinde karar verir; bitmezse **üç ay** ek.\n• Soruşturma açılan Cumhurbaşkanı **seçim kararı alamaz**; Yüce Divana sevk edilenin **görevi sona erer**.\n\nSakın düşme: sıra **salt çoğunluk → beşte üç → üçte iki**.",
+      "**Cumhurbaşkanının cezai sorumluluğu (md. 105):**\n• Önerge: **üye tamsayısının salt çoğunluğu**; Meclis en geç **bir ay** içinde görüşür.\n• Soruşturma açılması: **beşte üç**, **gizli oy**.\n• Soruşturma **on beş kişilik** komisyonca; rapor **iki ay** (gerekirse **bir ay** ek).\n• Yüce Divana sevk: **üçte iki**, **gizli oy**.\n• **Yüce Divan** **üç ay** içinde karar verir; bitmezse **üç ay** ek.\n• Soruşturma açılan Cumhurbaşkanı **seçim kararı alamaz**; Yüce Divanda **seçilmeye engel bir suçtan mahkûm edilenin** **görevi sona erer**.\n\nSakın düşme: sıra **salt çoğunluk → beşte üç → üçte iki**.",
       "**Olağanüstü hal (md. 119):**\n• İlan eden: **Cumhurbaşkanı**.\n• Sebepler: savaş, seferberlik, ayaklanma, kalkışma, yaygın şiddet, kamu düzeninin ciddi bozulması, **tabii afet, tehlikeli salgın hastalık, ağır ekonomik bunalım**.\n• **Yurdun tamamında veya bir bölgesinde**; süre **altı ayı geçmemek** üzere.\n• Karar ilan günü **Resmî Gazete'de** yayımlanır ve **aynı gün TBMM onayına** sunulur; Meclis tatildeyse **derhâl toplanır**.\n• Meclis süreyi **kısaltabilir, uzatabilir, kaldırabilir**; uzatma **her defasında dört ayı** geçemez; **savaş hâlinde** bu sınır aranmaz.\n• **Olağanüstü hal CBK'sı:** **kanun hükmünde**; aynı gün Meclise sunulur; Meclis **üç ay içinde** karara bağlamazsa **kendiliğinden yürürlükten kalkar**.\n• Olağanüstü hal ve savaş CBK'larına karşı **Anayasa Mahkemesinde dava açılamaz** (md. 148)."
      ]
     },
@@ -213,14 +213,14 @@
     },
     {
      "id": "u5",
-     "olay": "Yüce Divana sevk edilen Cumhurbaşkanının durumu nedir?",
+     "olay": "Yüce Divanda seçilmeye engel bir suçtan mahkûm edilen Cumhurbaşkanının durumu nedir?",
      "soru": "",
      "dogru": "Görevi sona erer",
      "yanlis": "Görevine devam eder",
      "dogruSolda": false,
      "tabela": "Görevi sona erer",
-     "aciklama": "Sevk görevi bitirir.",
-     "yanlisNeden": "Devam etmez."
+     "aciklama": "Görevi mahkûmiyet bitirir; Yüce Divana sevk tek başına bitirmez.",
+     "yanlisNeden": "Seçilmeye engel suçtan mahkûm olan göreve devam edemez."
     },
     {
      "id": "u6",
@@ -918,7 +918,7 @@
    "yanlis": "Salt çoğunluk",
    "dogruSolda": false,
    "tabela": "Üçte iki, gizli oy",
-   "aciklama": "Yüce Divan 3 ay (+3 ay) içinde karar verir. Sevk edilen Cumhurbaşkanının görevi sona erer.",
+   "aciklama": "Yüce Divan 3 ay (+3 ay) içinde karar verir. Seçilmeye engel bir suçtan mahkûm edilenin görevi sona erer.",
    "kart": "wdzbjn"
   },
   {

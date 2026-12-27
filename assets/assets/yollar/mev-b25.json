@@ -97,7 +97,7 @@
      "aciklama": "Aktarma tabip raporuna bağlıdır.",
      "yanlisNeden": "Müdür onayı yetmez.",
      "anlat": [
-      "• Kadın memur **tabip raporuyla** doğum öncesi iznin bir kısmını **doğum sonrasına aktarabilir**; 2026 ile aktarılabilecek süre **bir hafta artırıldı**.\n• Doğum **erken** olursa kullanılamayan doğum öncesi süre **doğum sonrasına eklenir**.\n• **Geçiş hükmü:** değişiklikten önce doğum yapıp 24 haftalık süreyi **1 Nisan 2026** itibarıyla tamamlamamış personele, talep hâlinde **8 hafta ilave** izin.\n• Doğumda veya doğum sonrası izin sırasında annenin **ölümü** hâlinde kullanılmayan süre **babaya** verilir."
+      "• Kadın memur **tabip raporuyla** doğuma **2 hafta kalana kadar** çalışabilir (önceden 3 hafta); çalıştığı süre **doğum sonrasına aktarılır**. 2026 ile aktarılabilecek süre **bir hafta artırıldı**.\n• Doğum **erken** olursa kullanılamayan doğum öncesi süre **doğum sonrasına eklenir**.\n• **Geçiş hükmü:** değişiklikten önce doğum yapıp 24 haftalık süreyi **1 Nisan 2026** itibarıyla tamamlamamış personele, talep hâlinde **8 hafta ilave** izin.\n• Doğumda veya doğum sonrası izin sırasında annenin **ölümü** hâlinde kullanılmayan süre **babaya** verilir."
      ]
     },
     {
@@ -154,6 +154,17 @@
      "tabela": "Bir hafta",
      "aciklama": "Aktarma süresi bir hafta arttı.",
      "yanlisNeden": "Dört hafta yanlıştır."
+    },
+    {
+     "id": "a7",
+     "olay": "Kadın memur tabip raporuyla doğuma kaç hafta kalana kadar çalışabilir?",
+     "soru": "",
+     "dogru": "2 hafta",
+     "yanlis": "3 hafta",
+     "dogruSolda": false,
+     "tabela": "2 hafta",
+     "aciklama": "2026'dan beri 2 hafta kalana kadar çalışabilir.",
+     "yanlisNeden": "3 hafta eski kuraldır."
     }
    ]
   },
@@ -174,7 +185,7 @@
      "aciklama": "İlk 6 ay 3 saattir.",
      "yanlisNeden": "1,5 saat ikinci 6 aydır.",
      "anlat": [
-      "• **Süt izni:** analık izni bitiminden itibaren **ilk 6 ayda günde 3 saat**, **ikinci 6 ayda günde 1,5 saat**.\n• **Babalık izni:** eşi doğum yapan memura **10 gün**.\n• **Yarı zamanlı çalışma:** talep hâlinde **ilk doğumda 2 ay, ikinci doğumda 4 ay, sonraki doğumlarda 6 ay** günlük çalışmanın yarısı; ayrıca çocuk **ilkokula başlayana kadar** yarı zamanlı çalışma talebi (**md. 43**).\n• **Aylıksız izin (md. 108/B):** doğum yapan memura analık izni bitiminden **24 aya kadar**; eşi doğum yapan memura da aynı süre (**birlikte kullanılamaz**).\n• **Evlat edinme:** **3 yaşını doldurmamış** çocuğu evlat edinen memura analık iznine benzer izin.\n\n**Okul yöneticisi için:** analık izni süresince öğretmenin yerine **ücretli/görevlendirme** planlanmalı; 2026'dan sonra süre **8 hafta uzadı**. **Süt izni** saatleri ders programında dikkate alınmalı."
+      "• **Süt izni:** analık izni bitiminden itibaren **ilk 6 ayda günde 3 saat**, **ikinci 6 ayda günde 1,5 saat**.\n• **Babalık izni:** eşi doğum yapan memura **10 gün**.\n• **Yarı zamanlı çalışma:** talep hâlinde **ilk doğumda 2 ay, ikinci doğumda 4 ay, sonraki doğumlarda 6 ay** günlük çalışmanın yarısı; ayrıca çocuk **ilkokula başlayana kadar** yarı zamanlı çalışma talebi (**md. 43**).\n• **Aylıksız izin (md. 108/B):** doğum yapan memura analık izni bitiminden **24 aya kadar**; eşi doğum yapan memura da aynı süre (**birlikte kullanılamaz**).\n• **Evlat edinme:** **3 yaşını doldurmamış** çocuğu evlat edinen memura **8 hafta** izin.\n• **Koruyucu aile:** koruyucu aile olan memura **10 gün** izin.\n• **Yarı zamanlı çalışmada ek süre:** **çoğul doğumda** her süreye **1 ay** eklenir; çocuk **engelli** ise süre **12 ay** uygulanır.\n\n**Okul yöneticisi için:** analık izni süresince öğretmenin yerine **ücretli/görevlendirme** planlanmalı; 2026'dan sonra süre **8 hafta uzadı**. **Süt izni** saatleri ders programında dikkate alınmalı."
      ]
     },
     {
@@ -297,6 +308,50 @@
      "tabela": "108/B",
      "aciklama": "Doğum sonrası aylıksız izin 108/B'dir.",
      "yanlisNeden": "108/E beş yıl hizmet sonrası izindir."
+    },
+    {
+     "id": "d13",
+     "olay": "3 yaşını doldurmamış çocuğu evlat edinen memura kaç hafta izin verilir?",
+     "soru": "",
+     "dogru": "8 hafta",
+     "yanlis": "16 hafta",
+     "dogruSolda": false,
+     "tabela": "8 hafta",
+     "aciklama": "Evlat edinmede izin 8 haftadır.",
+     "yanlisNeden": "16 hafta doğum sonrası analık iznidir."
+    },
+    {
+     "id": "d14",
+     "olay": "Koruyucu aile olan memura kaç gün izin verilir?",
+     "soru": "",
+     "dogru": "10 gün",
+     "yanlis": "7 gün",
+     "dogruSolda": true,
+     "tabela": "10 gün",
+     "aciklama": "Koruyucu aileye 10 gün izin verilir.",
+     "yanlisNeden": "7 gün evlenme ve ölüm iznidir."
+    },
+    {
+     "id": "d15",
+     "olay": "Çocuğu engelli doğan anne kaç ay yarı zamanlı çalışabilir?",
+     "soru": "",
+     "dogru": "12 ay",
+     "yanlis": "6 ay",
+     "dogruSolda": false,
+     "tabela": "12 ay",
+     "aciklama": "Engelli çocukta süre 12 aydır.",
+     "yanlisNeden": "6 ay üçüncü ve sonraki doğumlar içindir."
+    },
+    {
+     "id": "d16",
+     "olay": "Çoğul doğumda yarı zamanlı çalışma süresine ne kadar eklenir?",
+     "soru": "",
+     "dogru": "1 ay",
+     "yanlis": "2 ay",
+     "dogruSolda": true,
+     "tabela": "1 ay",
+     "aciklama": "İkizlerde her süreye 1 ay eklenir.",
+     "yanlisNeden": "2 ay ilk doğumun kendi süresidir."
     }
    ]
   }
@@ -458,13 +513,13 @@
   },
   {
    "id": "e-1dkzuy9",
-   "olay": "Evlat edinmede analık iznine benzer izin için çocuk kaç yaşından küçük olmalı?",
+   "olay": "Evlat edinmede 8 hafta izin için çocuk kaç yaşından küçük olmalı?",
    "soru": "",
    "dogru": "3 yaşını doldurmamış",
    "yanlis": "6 yaşını doldurmamış",
    "dogruSolda": false,
    "tabela": "3 yaşını doldurmamış",
-   "aciklama": "Evlat edinen memura analık iznine benzer izin verilir. Yaş sınırı 3'tür.",
+   "aciklama": "Evlat edinen memura 8 hafta izin verilir. Yaş sınırı 3'tür.",
    "kart": "1dkzuy9"
   }
  ]

@@ -20,7 +20,7 @@
      "aciklama": "TBMM 600 üyedir.",
      "yanlisNeden": "550 eski sayıdır.",
      "anlat": [
-      "**Yasama yetkisi TBMM'ye aittir ve devredilemez**; sayılar (**200, 151, 360**) ve süreler bu bölümden sorulur.\n\n• **Üye sayısı:** **600** milletvekili.\n• **Seçilme yaşı:** **18**; en az **ilköğretim** mezunu.\n• **Seçim:** **beş yılda bir**; TBMM ve Cumhurbaşkanı seçimleri **aynı gün**.\n• **Seçimlerin yenilenmesi:** TBMM **beşte üç (360)** ile; Cumhurbaşkanı da karar verebilir. Her iki durumda **ikisi birlikte** yenilenir.\n• **Toplantı yeter sayısı:** **üçte bir (200)**.\n• **Karar yeter sayısı:** katılanların **salt çoğunluğu**; ama **dörtte birin bir fazlasından (151)** az olamaz."
+      "**Yasama yetkisi TBMM'ye aittir ve devredilemez**; sayılar (**200, 151, 360**) ve süreler bu bölümden sorulur.\n\n• **Üye sayısı:** **600** milletvekili.\n• **Seçilme yaşı:** **18**; en az **ilkokul** mezunu.\n• **Seçim:** **beş yılda bir**; TBMM ve Cumhurbaşkanı seçimleri **aynı gün**.\n• **Seçimlerin yenilenmesi:** TBMM **beşte üç (360)** ile; Cumhurbaşkanı da karar verebilir. Her iki durumda **ikisi birlikte** yenilenir.\n• **Toplantı yeter sayısı:** **üçte bir (200)**.\n• **Karar yeter sayısı:** katılanların **salt çoğunluğu**; ama **dörtte birin bir fazlasından (151)** az olamaz."
      ]
     },
     {
@@ -38,11 +38,11 @@
      "id": "k3",
      "olay": "Milletvekili adayı en az hangi öğrenimi bitirmiş olmalıdır?",
      "soru": "",
-     "dogru": "İlköğretim",
+     "dogru": "İlkokul",
      "yanlis": "Lise",
      "dogruSolda": true,
-     "tabela": "İlköğretim",
-     "aciklama": "Şart ilköğretimdir.",
+     "tabela": "İlkokul",
+     "aciklama": "Şart ilkokul mezuniyetidir.",
      "yanlisNeden": "Lise değildir."
     },
     {
@@ -542,7 +542,7 @@
    "yanlis": "450",
    "dogruSolda": false,
    "tabela": "600",
-   "aciklama": "Seçilme yaşı 18, en az ilköğretim mezunu. 550 eski sayıdır.",
+   "aciklama": "Seçilme yaşı 18, en az ilkokul mezunu. 550 eski sayıdır.",
    "kart": "14fr8uv"
   },
   {
